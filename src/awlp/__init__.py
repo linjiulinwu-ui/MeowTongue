@@ -2,4 +2,4 @@
 from .codec import decode, encode
 
 __all__ = ["encode", "decode"]
-__version__ = "0.2.0.dev113"
+__version__ = "1.0.0"
