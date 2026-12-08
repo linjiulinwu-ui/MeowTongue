@@ -19,4 +19,5 @@ jobs:
       - run: awlp-demo --no-browser
       - run: awlp-demo --no-browser --carrier fsk --x 110
       - run: awlp-bench experiments/v1.json runs/results.json
+      - run: python -X utf8 experiments/cat_emotion.py
       - run: python -m build
