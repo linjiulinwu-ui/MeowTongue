@@ -1,0 +1,19 @@
+{
+  "schema": "meowtongue.emotion/1",
+  "states": ["fear", "anger", "distress", "sadness", "loneliness", "relief", "affection", "unknown"],
+  "intents": ["express", "warn", "ask-help", "refuse", "request-distance", "reassure"],
+  "voices": ["meow", "growl", "hiss", "yowl"],
+  "examples": [
+    {"id":"afraid","text":"我怕。","terms":["我","怕"],"state":"fear","intent":"express","voice":"meow","intensity":2},
+    {"id":"angry","text":"我生气。","terms":["我","愤怒"],"state":"anger","intent":"express","voice":"growl","intensity":2},
+    {"id":"angry-warn","text":"我生气，别靠近。","terms":["我","愤怒","禁止","靠近"],"state":"anger","intent":"warn","voice":"growl","intensity":3},
+    {"id":"afraid-distance","text":"我害怕，请离远一点。","terms":["我","怕","你","远"],"state":"fear","intent":"request-distance","voice":"hiss","intensity":2},
+    {"id":"boundary","text":"别靠近。","terms":["禁止","靠近"],"state":"unknown","intent":"warn","voice":"hiss","intensity":1},
+    {"id":"hurt-help","text":"我疼，来帮我。","terms":["我","痛","求救"],"state":"distress","intent":"ask-help","voice":"yowl","intensity":3},
+    {"id":"lonely","text":"我觉得孤单，想要伙伴来。","terms":["我","孤单","想","伙伴","来"],"state":"loneliness","intent":"express","voice":"meow","intensity":1},
+    {"id":"sad","text":"我难过，想独处。","terms":["我","难过","想","独处"],"state":"sadness","intent":"request-distance","voice":"meow","intensity":1},
+    {"id":"refusal","text":"我不同意。","terms":["我","不同意"],"state":"unknown","intent":"refuse","voice":"meow","intensity":2},
+    {"id":"relieved","text":"没事了，我安心了。","terms":["安","我","安心"],"state":"relief","intent":"reassure","voice":"meow","intensity":1},
+    {"id":"affection","text":"我喜欢你。","terms":["我","喜","你"],"state":"affection","intent":"express","voice":"meow","intensity":2}
+  ]
+}

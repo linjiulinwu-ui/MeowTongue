@@ -1,0 +1,254 @@
+{
+  "version": "meowtongue.emotion/1",
+  "date": "2026-12-08",
+  "seed": null,
+  "command": "python -X utf8 experiments/cat_emotion.py",
+  "model": "deterministic reference encoder and decoder",
+  "model_tokens": null,
+  "same_glyphs_with_different_delivery": true,
+  "examples": [
+    {
+      "id": "afraid",
+      "text": "我怕。",
+      "terms": [
+        "我",
+        "怕"
+      ],
+      "payload": {
+        "schema": "meowtongue.emotion/1",
+        "glyphs": "",
+        "state": "fear",
+        "intent": "express",
+        "voice": "meow",
+        "intensity": 2
+      },
+      "bits": "000000000011000001010001",
+      "utf8_json_bytes": 114,
+      "expressive_seconds": 5.23,
+      "carrier_seconds": 103.62,
+      "carrier_wav_sha256": "31da3a1a79be8ad94c5d337f56f67e30bae3ced864e6731c2ef3394f35e993f6"
+    },
+    {
+      "id": "angry",
+      "text": "我生气。",
+      "terms": [
+        "我",
+        "愤怒"
+      ],
+      "payload": {
+        "schema": "meowtongue.emotion/1",
+        "glyphs": "",
+        "state": "anger",
+        "intent": "express",
+        "voice": "growl",
+        "intensity": 2
+      },
+      "bits": "000000000011000111110001",
+      "utf8_json_bytes": 116,
+      "expressive_seconds": 7.285,
+      "carrier_seconds": 108.9,
+      "carrier_wav_sha256": "676edaba6f571477f4e947712accc25684b2557a0b1f5c94cbbffc917c2bd359"
+    },
+    {
+      "id": "angry-warn",
+      "text": "我生气，别靠近。",
+      "terms": [
+        "我",
+        "愤怒",
+        "禁止",
+        "靠近"
+      ],
+      "payload": {
+        "schema": "meowtongue.emotion/1",
+        "glyphs": "",
+        "state": "anger",
+        "intent": "warn",
+        "voice": "growl",
+        "intensity": 3
+      },
+      "bits": "000000000011000111110001100011011101000101000000",
+      "utf8_json_bytes": 119,
+      "expressive_seconds": 12.871,
+      "carrier_seconds": 111.54,
+      "carrier_wav_sha256": "c1d96cb00ce1ca1b7afc80a90aaa30858f3fdffb9e0be10755091d311e05c1f7"
+    },
+    {
+      "id": "afraid-distance",
+      "text": "我害怕，请离远一点。",
+      "terms": [
+        "我",
+        "怕",
+        "你",
+        "远"
+      ],
+      "payload": {
+        "schema": "meowtongue.emotion/1",
+        "glyphs": "",
+        "state": "fear",
+        "intent": "request-distance",
+        "voice": "hiss",
+        "intensity": 2
+      },
+      "bits": "000000000011000001010001000000000100000000101111",
+      "utf8_json_bytes": 129,
+      "expressive_seconds": 10.245,
+      "carrier_seconds": 119.46,
+      "carrier_wav_sha256": "a03f73b9eb16d65821850f6e08f350e0566f51b1e636869929ad6b7db603e1ef"
+    },
+    {
+      "id": "boundary",
+      "text": "别靠近。",
+      "terms": [
+        "禁止",
+        "靠近"
+      ],
+      "payload": {
+        "schema": "meowtongue.emotion/1",
+        "glyphs": "",
+        "state": "unknown",
+        "intent": "warn",
+        "voice": "hiss",
+        "intensity": 1
+      },
+      "bits": "100011011101000101000000",
+      "utf8_json_bytes": 114,
+      "expressive_seconds": 6.356,
+      "carrier_seconds": 106.26,
+      "carrier_wav_sha256": "340e53b18870f421c53df4df87df93a79e87e24f935051ecd86f575c7a05c19b"
+    },
+    {
+      "id": "hurt-help",
+      "text": "我疼，来帮我。",
+      "terms": [
+        "我",
+        "痛",
+        "求救"
+      ],
+      "payload": {
+        "schema": "meowtongue.emotion/1",
+        "glyphs": "",
+        "state": "distress",
+        "intent": "ask-help",
+        "voice": "yowl",
+        "intensity": 3
+      },
+      "bits": "000000000011000001010011000110101000",
+      "utf8_json_bytes": 122,
+      "expressive_seconds": 8.702,
+      "carrier_seconds": 114.18,
+      "carrier_wav_sha256": "001a9b61b02efc66c286e734668fb8fa591d2cd3e068d6ae3b9e4408c0b2db70"
+    },
+    {
+      "id": "lonely",
+      "text": "我觉得孤单，想要伙伴来。",
+      "terms": [
+        "我",
+        "孤单",
+        "想",
+        "伙伴",
+        "来"
+      ],
+      "payload": {
+        "schema": "meowtongue.emotion/1",
+        "glyphs": "",
+        "state": "loneliness",
+        "intent": "express",
+        "voice": "meow",
+        "intensity": 1
+      },
+      "bits": "000000000011000010110011001001000001000010011100000000101000",
+      "utf8_json_bytes": 129,
+      "expressive_seconds": 11.96,
+      "carrier_seconds": 116.82,
+      "carrier_wav_sha256": "f65b4a000a06708b670333e447e289464a73d28e5309e76eef01144a94d348f5"
+    },
+    {
+      "id": "sad",
+      "text": "我难过，想独处。",
+      "terms": [
+        "我",
+        "难过",
+        "想",
+        "独处"
+      ],
+      "payload": {
+        "schema": "meowtongue.emotion/1",
+        "glyphs": "",
+        "state": "sadness",
+        "intent": "request-distance",
+        "voice": "meow",
+        "intensity": 1
+      },
+      "bits": "000000000011000111101111001001000001000010101010",
+      "utf8_json_bytes": 132,
+      "expressive_seconds": 9.495,
+      "carrier_seconds": 119.46,
+      "carrier_wav_sha256": "44ceb1627f89ff9b49883aaaf73ce52eff4f48b1d1bfa965312f7ca586e56030"
+    },
+    {
+      "id": "refusal",
+      "text": "我不同意。",
+      "terms": [
+        "我",
+        "不同意"
+      ],
+      "payload": {
+        "schema": "meowtongue.emotion/1",
+        "glyphs": "",
+        "state": "unknown",
+        "intent": "refuse",
+        "voice": "meow",
+        "intensity": 2
+      },
+      "bits": "000000000011100011011010",
+      "utf8_json_bytes": 116,
+      "expressive_seconds": 4.513,
+      "carrier_seconds": 106.26,
+      "carrier_wav_sha256": "d260e96d94002157b27f740ca5d78cec320d6ac9fb1c60bfd818ff5006247b62"
+    },
+    {
+      "id": "relieved",
+      "text": "没事了，我安心了。",
+      "terms": [
+        "安",
+        "我",
+        "安心"
+      ],
+      "payload": {
+        "schema": "meowtongue.emotion/1",
+        "glyphs": "",
+        "state": "relief",
+        "intent": "reassure",
+        "voice": "meow",
+        "intensity": 1
+      },
+      "bits": "000001010100000000000011000111110010",
+      "utf8_json_bytes": 120,
+      "expressive_seconds": 7.335,
+      "carrier_seconds": 108.9,
+      "carrier_wav_sha256": "cd3edf68dfbffd506d68b7a19558923eb91dd5f23ef2d0b7deadba827efedc0e"
+    },
+    {
+      "id": "affection",
+      "text": "我喜欢你。",
+      "terms": [
+        "我",
+        "喜",
+        "你"
+      ],
+      "payload": {
+        "schema": "meowtongue.emotion/1",
+        "glyphs": "",
+        "state": "affection",
+        "intent": "express",
+        "voice": "meow",
+        "intensity": 2
+      },
+      "bits": "000000000011000001010000000000000100",
+      "utf8_json_bytes": 122,
+      "expressive_seconds": 6.22,
+      "carrier_seconds": 108.9,
+      "carrier_wav_sha256": "15dc32a584c61c5854fe07edced92b122dfda8259270ee389094dec069028cd7"
+    }
+  ]
+}
