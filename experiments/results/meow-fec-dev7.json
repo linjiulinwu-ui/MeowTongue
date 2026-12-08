@@ -1,0 +1,249 @@
+{
+  "environment": {
+    "system": "Windows",
+    "python": "3.13.7"
+  },
+  "source": "natural-intent-dev6.json",
+  "results": [
+    {
+      "kind": "received",
+      "carrier": "short-meow",
+      "audio_seconds": 52.51,
+      "trial_results": [
+        {
+          "condition": "erasure_burst",
+          "count": 1,
+          "recovered": false
+        },
+        {
+          "condition": "erasure_burst",
+          "count": 6,
+          "recovered": false
+        },
+        {
+          "condition": "erasure_burst",
+          "count": 12,
+          "recovered": false
+        },
+        {
+          "condition": "erasure_burst",
+          "count": 13,
+          "recovered": false
+        },
+        {
+          "condition": "wrong_symbol",
+          "count": 1,
+          "recovered": false
+        },
+        {
+          "condition": "g711",
+          "snr_db": 5,
+          "seed": 391,
+          "clock_ppm": 120,
+          "recovered": false
+        },
+        {
+          "condition": "g711",
+          "snr_db": 5,
+          "seed": 815,
+          "clock_ppm": -120,
+          "recovered": false
+        },
+        {
+          "condition": "g711",
+          "snr_db": 10,
+          "seed": 391,
+          "clock_ppm": 120,
+          "recovered": true
+        },
+        {
+          "condition": "g711",
+          "snr_db": 10,
+          "seed": 815,
+          "clock_ppm": -120,
+          "recovered": true
+        }
+      ]
+    },
+    {
+      "kind": "received",
+      "carrier": "protected-meow",
+      "audio_seconds": 67.85,
+      "trial_results": [
+        {
+          "condition": "erasure_burst",
+          "count": 1,
+          "recovered": true
+        },
+        {
+          "condition": "erasure_burst",
+          "count": 6,
+          "recovered": true
+        },
+        {
+          "condition": "erasure_burst",
+          "count": 12,
+          "recovered": true
+        },
+        {
+          "condition": "erasure_burst",
+          "count": 13,
+          "recovered": false
+        },
+        {
+          "condition": "wrong_symbol",
+          "count": 1,
+          "recovered": true
+        },
+        {
+          "condition": "g711",
+          "snr_db": 5,
+          "seed": 391,
+          "clock_ppm": 120,
+          "recovered": true
+        },
+        {
+          "condition": "g711",
+          "snr_db": 5,
+          "seed": 815,
+          "clock_ppm": -120,
+          "recovered": true
+        },
+        {
+          "condition": "g711",
+          "snr_db": 10,
+          "seed": 391,
+          "clock_ppm": 120,
+          "recovered": true
+        },
+        {
+          "condition": "g711",
+          "snr_db": 10,
+          "seed": 815,
+          "clock_ppm": -120,
+          "recovered": true
+        }
+      ]
+    },
+    {
+      "kind": "answer",
+      "carrier": "short-meow",
+      "audio_seconds": 26.55,
+      "trial_results": [
+        {
+          "condition": "erasure_burst",
+          "count": 1,
+          "recovered": false
+        },
+        {
+          "condition": "erasure_burst",
+          "count": 6,
+          "recovered": false
+        },
+        {
+          "condition": "erasure_burst",
+          "count": 12,
+          "recovered": false
+        },
+        {
+          "condition": "erasure_burst",
+          "count": 13,
+          "recovered": false
+        },
+        {
+          "condition": "wrong_symbol",
+          "count": 1,
+          "recovered": false
+        },
+        {
+          "condition": "g711",
+          "snr_db": 5,
+          "seed": 391,
+          "clock_ppm": 120,
+          "recovered": false
+        },
+        {
+          "condition": "g711",
+          "snr_db": 5,
+          "seed": 815,
+          "clock_ppm": -120,
+          "recovered": false
+        },
+        {
+          "condition": "g711",
+          "snr_db": 10,
+          "seed": 391,
+          "clock_ppm": 120,
+          "recovered": true
+        },
+        {
+          "condition": "g711",
+          "snr_db": 10,
+          "seed": 815,
+          "clock_ppm": -120,
+          "recovered": true
+        }
+      ]
+    },
+    {
+      "kind": "answer",
+      "carrier": "protected-meow",
+      "audio_seconds": 34.81,
+      "trial_results": [
+        {
+          "condition": "erasure_burst",
+          "count": 1,
+          "recovered": true
+        },
+        {
+          "condition": "erasure_burst",
+          "count": 6,
+          "recovered": true
+        },
+        {
+          "condition": "erasure_burst",
+          "count": 12,
+          "recovered": true
+        },
+        {
+          "condition": "erasure_burst",
+          "count": 13,
+          "recovered": false
+        },
+        {
+          "condition": "wrong_symbol",
+          "count": 1,
+          "recovered": true
+        },
+        {
+          "condition": "g711",
+          "snr_db": 5,
+          "seed": 391,
+          "clock_ppm": 120,
+          "recovered": true
+        },
+        {
+          "condition": "g711",
+          "snr_db": 5,
+          "seed": 815,
+          "clock_ppm": -120,
+          "recovered": true
+        },
+        {
+          "condition": "g711",
+          "snr_db": 10,
+          "seed": 391,
+          "clock_ppm": 120,
+          "recovered": true
+        },
+        {
+          "condition": "g711",
+          "snr_db": 10,
+          "seed": 815,
+          "clock_ppm": -120,
+          "recovered": true
+        }
+      ]
+    }
+  ]
+}

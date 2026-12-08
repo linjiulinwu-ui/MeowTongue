@@ -1,0 +1,708 @@
+{
+  "version": "0.2.0.dev92",
+  "date": "2026-12-04",
+  "seed": null,
+  "model_tokens": null,
+  "model": "independent local AWLP reference receiver",
+  "command": [
+    "python",
+    "examples/language/lexical_composition_demo.py"
+  ],
+  "words": {
+    "溶剂": "oewn-15071880-n",
+    "溶质": "oewn-15072416-n",
+    "洗去杂物": "oewn-01538530-v"
+  },
+  "question": {
+    "decoded": {
+      "version": 1,
+      "id": 9210,
+      "kind": "request",
+      "fields": {
+        "action": "open.language/1",
+        "value": {
+          "act": "ask",
+          "ask": [
+            "and",
+            [
+              "instance_of",
+              "清洗液的液态介质",
+              "oewn-15071880-n"
+            ],
+            [
+              "instance_of",
+              "清洗液中的已溶成分",
+              "oewn-15072416-n"
+            ],
+            [
+              "instance_of",
+              "本次清洗操作",
+              "oewn-01538530-v"
+            ],
+            [
+              "happens",
+              "本次清洗操作"
+            ],
+            [
+              "agent_of",
+              "清洁端",
+              "本次清洗操作"
+            ],
+            [
+              "patient_of",
+              "所指实验杯",
+              "本次清洗操作"
+            ],
+            [
+              "instrument_of",
+              "本次使用的清洗液",
+              "本次清洗操作"
+            ],
+            [
+              "contains",
+              "本次使用的清洗液",
+              "清洗液的液态介质"
+            ],
+            [
+              "contains",
+              "本次使用的清洗液",
+              "清洗液中的已溶成分"
+            ]
+          ]
+        },
+        "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+      }
+    },
+    "canonical_packet_bytes": 556,
+    "original_speed_seconds": 283.14,
+    "sha256": "0e77a5fd2ef23a397d8c15773b80e3de4c5901dceaab74731df28479c60d5a8d"
+  },
+  "trials": {
+    "supported": {
+      "expected": "true",
+      "receiver_facts": [
+        {
+          "id": "proof:1",
+          "literal": [
+            "instance_of",
+            "清洗液的液态介质",
+            "oewn-15071880-n"
+          ]
+        },
+        {
+          "id": "proof:2",
+          "literal": [
+            "instance_of",
+            "清洗液中的已溶成分",
+            "oewn-15072416-n"
+          ]
+        },
+        {
+          "id": "proof:3",
+          "literal": [
+            "instance_of",
+            "本次清洗操作",
+            "oewn-01538530-v"
+          ]
+        },
+        {
+          "id": "proof:4",
+          "literal": [
+            "happens",
+            "本次清洗操作"
+          ]
+        },
+        {
+          "id": "proof:5",
+          "literal": [
+            "agent_of",
+            "清洁端",
+            "本次清洗操作"
+          ]
+        },
+        {
+          "id": "proof:6",
+          "literal": [
+            "patient_of",
+            "所指实验杯",
+            "本次清洗操作"
+          ]
+        },
+        {
+          "id": "proof:7",
+          "literal": [
+            "instrument_of",
+            "本次使用的清洗液",
+            "本次清洗操作"
+          ]
+        },
+        {
+          "id": "proof:8",
+          "literal": [
+            "contains",
+            "本次使用的清洗液",
+            "清洗液的液态介质"
+          ]
+        },
+        {
+          "id": "proof:9",
+          "literal": [
+            "contains",
+            "本次使用的清洗液",
+            "清洗液中的已溶成分"
+          ]
+        }
+      ],
+      "reply": {
+        "decoded": {
+          "version": 1,
+          "id": 3798338682,
+          "kind": "ack",
+          "fields": {
+            "context": 9210,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "proof:1",
+                "proof:2",
+                "proof:3",
+                "proof:4",
+                "proof:5",
+                "proof:6",
+                "proof:7",
+                "proof:8",
+                "proof:9"
+              ]
+            }
+          }
+        },
+        "canonical_packet_bytes": 122,
+        "original_speed_seconds": 50.82,
+        "sha256": "9c6170e9dd8031c1a0928abbd297a490facca0f25bc6decff4c53dbfe3aae27a"
+      }
+    },
+    "solvent-and-solute-reversed": {
+      "expected": "unknown",
+      "receiver_facts": [
+        {
+          "id": "proof:1",
+          "literal": [
+            "instance_of",
+            "清洗液的液态介质",
+            "oewn-15072416-n"
+          ]
+        },
+        {
+          "id": "proof:2",
+          "literal": [
+            "instance_of",
+            "清洗液中的已溶成分",
+            "oewn-15071880-n"
+          ]
+        },
+        {
+          "id": "proof:3",
+          "literal": [
+            "instance_of",
+            "本次清洗操作",
+            "oewn-01538530-v"
+          ]
+        },
+        {
+          "id": "proof:4",
+          "literal": [
+            "happens",
+            "本次清洗操作"
+          ]
+        },
+        {
+          "id": "proof:5",
+          "literal": [
+            "agent_of",
+            "清洁端",
+            "本次清洗操作"
+          ]
+        },
+        {
+          "id": "proof:6",
+          "literal": [
+            "patient_of",
+            "所指实验杯",
+            "本次清洗操作"
+          ]
+        },
+        {
+          "id": "proof:7",
+          "literal": [
+            "instrument_of",
+            "本次使用的清洗液",
+            "本次清洗操作"
+          ]
+        },
+        {
+          "id": "proof:8",
+          "literal": [
+            "contains",
+            "本次使用的清洗液",
+            "清洗液的液态介质"
+          ]
+        },
+        {
+          "id": "proof:9",
+          "literal": [
+            "contains",
+            "本次使用的清洗液",
+            "清洗液中的已溶成分"
+          ]
+        }
+      ],
+      "reply": {
+        "decoded": {
+          "version": 1,
+          "id": 637510382,
+          "kind": "ack",
+          "fields": {
+            "context": 9210,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "instance_of",
+                  "清洗液中的已溶成分",
+                  "oewn-15072416-n"
+                ],
+                [
+                  "instance_of",
+                  "清洗液的液态介质",
+                  "oewn-15071880-n"
+                ]
+              ]
+            }
+          }
+        },
+        "canonical_packet_bytes": 164,
+        "original_speed_seconds": 93.06,
+        "sha256": "5a695c989b17e1a8a06012deff93bcfe9d107a51b9ce62175c301276f4a1ba1a"
+      }
+    },
+    "only-a-plan": {
+      "expected": "unknown",
+      "receiver_facts": [
+        {
+          "id": "proof:1",
+          "literal": [
+            "instance_of",
+            "清洗液的液态介质",
+            "oewn-15071880-n"
+          ]
+        },
+        {
+          "id": "proof:2",
+          "literal": [
+            "instance_of",
+            "清洗液中的已溶成分",
+            "oewn-15072416-n"
+          ]
+        },
+        {
+          "id": "proof:3",
+          "literal": [
+            "instance_of",
+            "本次清洗操作",
+            "oewn-01538530-v"
+          ]
+        },
+        {
+          "id": "proof:4",
+          "literal": [
+            "scheduled_for",
+            "本次清洗操作",
+            10
+          ]
+        },
+        {
+          "id": "proof:5",
+          "literal": [
+            "agent_of",
+            "清洁端",
+            "本次清洗操作"
+          ]
+        },
+        {
+          "id": "proof:6",
+          "literal": [
+            "patient_of",
+            "所指实验杯",
+            "本次清洗操作"
+          ]
+        },
+        {
+          "id": "proof:7",
+          "literal": [
+            "instrument_of",
+            "本次使用的清洗液",
+            "本次清洗操作"
+          ]
+        },
+        {
+          "id": "proof:8",
+          "literal": [
+            "contains",
+            "本次使用的清洗液",
+            "清洗液的液态介质"
+          ]
+        },
+        {
+          "id": "proof:9",
+          "literal": [
+            "contains",
+            "本次使用的清洗液",
+            "清洗液中的已溶成分"
+          ]
+        }
+      ],
+      "reply": {
+        "decoded": {
+          "version": 1,
+          "id": 2945081734,
+          "kind": "ack",
+          "fields": {
+            "context": 9210,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "happens",
+                  "本次清洗操作"
+                ]
+              ]
+            }
+          }
+        },
+        "canonical_packet_bytes": 81,
+        "original_speed_seconds": 42.9,
+        "sha256": "698bb8347aafdc691f4f7cfde4dc66feda15f02ad2212e7cdc1af0cfdb6dae7e"
+      }
+    },
+    "wrong-cup": {
+      "expected": "unknown",
+      "receiver_facts": [
+        {
+          "id": "proof:1",
+          "literal": [
+            "instance_of",
+            "清洗液的液态介质",
+            "oewn-15071880-n"
+          ]
+        },
+        {
+          "id": "proof:2",
+          "literal": [
+            "instance_of",
+            "清洗液中的已溶成分",
+            "oewn-15072416-n"
+          ]
+        },
+        {
+          "id": "proof:3",
+          "literal": [
+            "instance_of",
+            "本次清洗操作",
+            "oewn-01538530-v"
+          ]
+        },
+        {
+          "id": "proof:4",
+          "literal": [
+            "happens",
+            "本次清洗操作"
+          ]
+        },
+        {
+          "id": "proof:5",
+          "literal": [
+            "agent_of",
+            "清洁端",
+            "本次清洗操作"
+          ]
+        },
+        {
+          "id": "proof:6",
+          "literal": [
+            "patient_of",
+            "另一只杯子",
+            "本次清洗操作"
+          ]
+        },
+        {
+          "id": "proof:7",
+          "literal": [
+            "instrument_of",
+            "本次使用的清洗液",
+            "本次清洗操作"
+          ]
+        },
+        {
+          "id": "proof:8",
+          "literal": [
+            "contains",
+            "本次使用的清洗液",
+            "清洗液的液态介质"
+          ]
+        },
+        {
+          "id": "proof:9",
+          "literal": [
+            "contains",
+            "本次使用的清洗液",
+            "清洗液中的已溶成分"
+          ]
+        }
+      ],
+      "reply": {
+        "decoded": {
+          "version": 1,
+          "id": 3158901074,
+          "kind": "ack",
+          "fields": {
+            "context": 9210,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "patient_of",
+                  "所指实验杯",
+                  "本次清洗操作"
+                ]
+              ]
+            }
+          }
+        },
+        "canonical_packet_bytes": 100,
+        "original_speed_seconds": 58.74,
+        "sha256": "0b8520814382c6a9f39a174ae1b50f34c3ae55d004ae923141f2f8a089877a5a"
+      }
+    },
+    "action-refuted": {
+      "expected": "false",
+      "receiver_facts": [
+        {
+          "id": "proof:1",
+          "literal": [
+            "instance_of",
+            "清洗液的液态介质",
+            "oewn-15071880-n"
+          ]
+        },
+        {
+          "id": "proof:2",
+          "literal": [
+            "instance_of",
+            "清洗液中的已溶成分",
+            "oewn-15072416-n"
+          ]
+        },
+        {
+          "id": "proof:3",
+          "literal": [
+            "not",
+            [
+              "instance_of",
+              "本次清洗操作",
+              "oewn-01538530-v"
+            ]
+          ]
+        },
+        {
+          "id": "proof:4",
+          "literal": [
+            "happens",
+            "本次清洗操作"
+          ]
+        },
+        {
+          "id": "proof:5",
+          "literal": [
+            "agent_of",
+            "清洁端",
+            "本次清洗操作"
+          ]
+        },
+        {
+          "id": "proof:6",
+          "literal": [
+            "patient_of",
+            "所指实验杯",
+            "本次清洗操作"
+          ]
+        },
+        {
+          "id": "proof:7",
+          "literal": [
+            "instrument_of",
+            "本次使用的清洗液",
+            "本次清洗操作"
+          ]
+        },
+        {
+          "id": "proof:8",
+          "literal": [
+            "contains",
+            "本次使用的清洗液",
+            "清洗液的液态介质"
+          ]
+        },
+        {
+          "id": "proof:9",
+          "literal": [
+            "contains",
+            "本次使用的清洗液",
+            "清洗液中的已溶成分"
+          ]
+        }
+      ],
+      "reply": {
+        "decoded": {
+          "version": 1,
+          "id": 1465153953,
+          "kind": "ack",
+          "fields": {
+            "context": 9210,
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "proof:3"
+              ]
+            }
+          }
+        },
+        "canonical_packet_bytes": 59,
+        "original_speed_seconds": 24.42,
+        "sha256": "b14aef38e4fa8310afa0162a8a62e1f32eddb24e348d0925c877d140c379cfda"
+      }
+    },
+    "action-disputed": {
+      "expected": "both",
+      "receiver_facts": [
+        {
+          "id": "proof:1",
+          "literal": [
+            "instance_of",
+            "清洗液的液态介质",
+            "oewn-15071880-n"
+          ]
+        },
+        {
+          "id": "proof:2",
+          "literal": [
+            "instance_of",
+            "清洗液中的已溶成分",
+            "oewn-15072416-n"
+          ]
+        },
+        {
+          "id": "proof:3",
+          "literal": [
+            "instance_of",
+            "本次清洗操作",
+            "oewn-01538530-v"
+          ]
+        },
+        {
+          "id": "proof:4",
+          "literal": [
+            "happens",
+            "本次清洗操作"
+          ]
+        },
+        {
+          "id": "proof:5",
+          "literal": [
+            "agent_of",
+            "清洁端",
+            "本次清洗操作"
+          ]
+        },
+        {
+          "id": "proof:6",
+          "literal": [
+            "patient_of",
+            "所指实验杯",
+            "本次清洗操作"
+          ]
+        },
+        {
+          "id": "proof:7",
+          "literal": [
+            "instrument_of",
+            "本次使用的清洗液",
+            "本次清洗操作"
+          ]
+        },
+        {
+          "id": "proof:8",
+          "literal": [
+            "contains",
+            "本次使用的清洗液",
+            "清洗液的液态介质"
+          ]
+        },
+        {
+          "id": "proof:9",
+          "literal": [
+            "contains",
+            "本次使用的清洗液",
+            "清洗液中的已溶成分"
+          ]
+        },
+        {
+          "id": "proof:10",
+          "literal": [
+            "not",
+            [
+              "instance_of",
+              "本次清洗操作",
+              "oewn-01538530-v"
+            ]
+          ]
+        }
+      ],
+      "reply": {
+        "decoded": {
+          "version": 1,
+          "id": 324528206,
+          "kind": "ack",
+          "fields": {
+            "context": 9210,
+            "state": "both",
+            "value": {
+              "state": "both",
+              "support": [
+                "proof:1",
+                "proof:2",
+                "proof:3",
+                "proof:4",
+                "proof:5",
+                "proof:6",
+                "proof:7",
+                "proof:8",
+                "proof:9"
+              ],
+              "refute": [
+                "proof:10"
+              ]
+            }
+          }
+        },
+        "canonical_packet_bytes": 139,
+        "original_speed_seconds": 56.1,
+        "sha256": "a33fb5ed435eca71533ac5d3cf1583963af0ac502b4161b45100737070450549"
+      }
+    }
+  }
+}

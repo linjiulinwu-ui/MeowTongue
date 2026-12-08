@@ -1,0 +1,428 @@
+{
+  "version": "0.2.0.dev69",
+  "date": "2026-12-02",
+  "seed": null,
+  "model": "local AWLP reference engine",
+  "command": [
+    "python",
+    "examples/language/noun_count_demo.py",
+    "--mode",
+    "exactly"
+  ],
+  "catalog_sha256": "f8de1d6a4bd3a01a6e0d55cc004e2e863bde1c73005660dd055e92d39c4aceb7",
+  "mode": "exactly",
+  "bound": 1,
+  "question": {
+    "packet": {
+      "version": 1,
+      "id": 1,
+      "kind": "request",
+      "fields": {
+        "action": "open.language/1",
+        "value": {
+          "act": "ask",
+          "ask": [
+            "count.exactly",
+            1,
+            {
+              "?w": "witnesses"
+            },
+            [
+              "and",
+              [
+                "contains",
+                "水族馆",
+                "?w"
+              ],
+              [
+                "or",
+                [
+                  "instance_of",
+                  "?w",
+                  "oewn-02065397-n"
+                ],
+                [
+                  "exists",
+                  {
+                    "?t": "witness_types"
+                  },
+                  [
+                    "and",
+                    [
+                      "instance_of",
+                      "?w",
+                      "?t"
+                    ],
+                    [
+                      "oewn_kind_of",
+                      "?t",
+                      "oewn-02065397-n"
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        },
+        "x-awlp-domains": "05bb9f786c8edbe61392ca26d9d280a3",
+        "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+      }
+    },
+    "wav_sha256": "707a88921279a498e1d62711466584cecf26f206637bcf7da77064bf1f535559",
+    "original_speed_seconds": 227.7,
+    "canonical_packet_bytes": 321,
+    "semantic_acts": 1,
+    "model_tokens": null
+  },
+  "candidate_domains": {
+    "witnesses": [
+      "鲸乙",
+      "鲸甲"
+    ],
+    "witness_types": [
+      "oewn-02067469-n"
+    ]
+  },
+  "cases": {
+    "unknown": {
+      "receiver_knowledge": {
+        "domains": {
+          "witnesses": [
+            "鲸乙",
+            "鲸甲"
+          ],
+          "witness_types": [
+            "oewn-02067469-n"
+          ]
+        },
+        "facts": [
+          {
+            "id": "f0",
+            "literal": [
+              "contains",
+              "水族馆",
+              "鲸甲"
+            ]
+          },
+          {
+            "id": "f1",
+            "literal": [
+              "instance_of",
+              "鲸甲",
+              "oewn-02067469-n"
+            ]
+          },
+          {
+            "id": "f2",
+            "literal": [
+              "instance_of",
+              "鲸甲",
+              "oewn-02065397-n"
+            ]
+          },
+          {
+            "id": "f3",
+            "literal": [
+              "instance_of",
+              "鲸乙",
+              "oewn-02067469-n"
+            ]
+          }
+        ]
+      },
+      "answer": {
+        "packet": {
+          "version": 1,
+          "id": 1319833664,
+          "kind": "ack",
+          "fields": {
+            "context": 1,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "contains",
+                  "水族馆",
+                  "鲸乙"
+                ]
+              ]
+            }
+          }
+        },
+        "wav_sha256": "9ca149a11e4a7527c401efaf7be45990becf17e2458e4b25ff2057705197640c",
+        "original_speed_seconds": 32.34,
+        "canonical_packet_bytes": 78,
+        "semantic_acts": 1,
+        "model_tokens": null
+      }
+    },
+    "true": {
+      "receiver_knowledge": {
+        "domains": {
+          "witnesses": [
+            "鲸乙",
+            "鲸甲"
+          ],
+          "witness_types": [
+            "oewn-02067469-n"
+          ]
+        },
+        "facts": [
+          {
+            "id": "f0",
+            "literal": [
+              "contains",
+              "水族馆",
+              "鲸甲"
+            ]
+          },
+          {
+            "id": "f1",
+            "literal": [
+              "instance_of",
+              "鲸甲",
+              "oewn-02067469-n"
+            ]
+          },
+          {
+            "id": "f2",
+            "literal": [
+              "instance_of",
+              "鲸甲",
+              "oewn-02065397-n"
+            ]
+          },
+          {
+            "id": "f3",
+            "literal": [
+              "instance_of",
+              "鲸乙",
+              "oewn-02067469-n"
+            ]
+          },
+          {
+            "id": "f4",
+            "literal": [
+              "not",
+              [
+                "contains",
+                "水族馆",
+                "鲸乙"
+              ]
+            ]
+          }
+        ]
+      },
+      "answer": {
+        "packet": {
+          "version": 1,
+          "id": 1542587983,
+          "kind": "ack",
+          "fields": {
+            "context": 1,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "f0",
+                "f2",
+                "f4"
+              ]
+            }
+          }
+        },
+        "wav_sha256": "9a36ff0309297afaf0172b3fca14ef82b9d25dd0a8899a93424b4c11b5163d6f",
+        "original_speed_seconds": 16.5,
+        "canonical_packet_bytes": 57,
+        "semantic_acts": 1,
+        "model_tokens": null
+      }
+    },
+    "false": {
+      "receiver_knowledge": {
+        "domains": {
+          "witnesses": [
+            "鲸乙",
+            "鲸甲"
+          ],
+          "witness_types": [
+            "oewn-02067469-n"
+          ]
+        },
+        "facts": [
+          {
+            "id": "f0",
+            "literal": [
+              "contains",
+              "水族馆",
+              "鲸甲"
+            ]
+          },
+          {
+            "id": "f1",
+            "literal": [
+              "instance_of",
+              "鲸甲",
+              "oewn-02067469-n"
+            ]
+          },
+          {
+            "id": "f2",
+            "literal": [
+              "instance_of",
+              "鲸甲",
+              "oewn-02065397-n"
+            ]
+          },
+          {
+            "id": "f3",
+            "literal": [
+              "instance_of",
+              "鲸乙",
+              "oewn-02067469-n"
+            ]
+          },
+          {
+            "id": "f4",
+            "literal": [
+              "contains",
+              "水族馆",
+              "鲸乙"
+            ]
+          }
+        ]
+      },
+      "answer": {
+        "packet": {
+          "version": 1,
+          "id": 1340243778,
+          "kind": "ack",
+          "fields": {
+            "context": 1,
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "f0",
+                "f2",
+                "f3",
+                "f4",
+                "oewn2025:oewn-02065397-n",
+                "oewn2025:oewn-02065877-n",
+                "oewn2025:oewn-02067469-n"
+              ]
+            }
+          }
+        },
+        "wav_sha256": "83692e965f703c15d42fca20913a5ce4d5fce38adaf774dc6f872a0ae664d6f2",
+        "original_speed_seconds": 45.54,
+        "canonical_packet_bytes": 136,
+        "semantic_acts": 1,
+        "model_tokens": null
+      }
+    },
+    "both": {
+      "receiver_knowledge": {
+        "domains": {
+          "witnesses": [
+            "鲸乙",
+            "鲸甲"
+          ],
+          "witness_types": [
+            "oewn-02067469-n"
+          ]
+        },
+        "facts": [
+          {
+            "id": "f0",
+            "literal": [
+              "contains",
+              "水族馆",
+              "鲸甲"
+            ]
+          },
+          {
+            "id": "f1",
+            "literal": [
+              "instance_of",
+              "鲸甲",
+              "oewn-02067469-n"
+            ]
+          },
+          {
+            "id": "f2",
+            "literal": [
+              "instance_of",
+              "鲸甲",
+              "oewn-02065397-n"
+            ]
+          },
+          {
+            "id": "f3",
+            "literal": [
+              "instance_of",
+              "鲸乙",
+              "oewn-02067469-n"
+            ]
+          },
+          {
+            "id": "f4",
+            "literal": [
+              "contains",
+              "水族馆",
+              "鲸乙"
+            ]
+          },
+          {
+            "id": "f5",
+            "literal": [
+              "not",
+              [
+                "contains",
+                "水族馆",
+                "鲸乙"
+              ]
+            ]
+          }
+        ]
+      },
+      "answer": {
+        "packet": {
+          "version": 1,
+          "id": 2080068068,
+          "kind": "ack",
+          "fields": {
+            "context": 1,
+            "state": "both",
+            "value": {
+              "state": "both",
+              "support": [
+                "f3",
+                "f4",
+                "f5",
+                "oewn2025:oewn-02065397-n",
+                "oewn2025:oewn-02065877-n",
+                "oewn2025:oewn-02067469-n"
+              ],
+              "refute": [
+                "f0",
+                "f2",
+                "f3",
+                "f4",
+                "oewn2025:oewn-02065397-n",
+                "oewn2025:oewn-02065877-n",
+                "oewn2025:oewn-02067469-n"
+              ]
+            }
+          }
+        },
+        "wav_sha256": "6f184750bfc34571f5469bb68684d814ef7051f56ad5ca659d1889a5cb447cae",
+        "original_speed_seconds": 53.46,
+        "canonical_packet_bytes": 227,
+        "semantic_acts": 1,
+        "model_tokens": null
+      }
+    }
+  }
+}

@@ -1,0 +1,1465 @@
+{
+  "version": "0.2.0.dev75",
+  "date": "2026-12-02T14:15:22.890783+00:00",
+  "command": "python -m runs.language-dev75.request-review.verify_request",
+  "model": "reference implementation, no model",
+  "seed": null,
+  "frozen_corpus_sha256": "894b49179e04033348b25b33c14fb091b3e8024f365bef9da3eb0a8a3e50909c",
+  "frozen_case": {
+    "id": "07-08",
+    "domain": "烹饪",
+    "kind": "请求与承诺",
+    "text": "请把葱切碎。",
+    "source": "本次盲建任务场景"
+  },
+  "fixed_lexical_evidence": {
+    "senses": {
+      "oewn-01563365-v": {
+        "pos": "v",
+        "definition": "cut into small pieces",
+        "aliases": [
+          "mince"
+        ]
+      },
+      "oewn-01260655-v": {
+        "pos": "v",
+        "definition": "cut into pieces with repeated blows",
+        "aliases": [
+          "chop",
+          "chop up"
+        ]
+      }
+    },
+    "edge": {
+      "child": "oewn-01563365-v",
+      "parent": "oewn-01260655-v"
+    },
+    "cow_cmn_hans": {
+      "切碎": [
+        {
+          "id": "oewn-01258531-v",
+          "definition": "cut to pieces"
+        },
+        {
+          "id": "oewn-01260655-v",
+          "definition": "cut into pieces with repeated blows"
+        }
+      ],
+      "葱": []
+    }
+  },
+  "project_fixture": {
+    "id": "07-08",
+    "text": "请把葱切碎。",
+    "request": {
+      "act": "request",
+      "goal": [
+        "and",
+        [
+          "happens",
+          "切碎葱的任务事件"
+        ],
+        [
+          "instance_of",
+          "切碎葱的任务事件",
+          "oewn-01563365-v"
+        ],
+        [
+          "agent_of",
+          "受话方",
+          "切碎葱的任务事件"
+        ],
+        [
+          "patient_of",
+          "葱",
+          "切碎葱的任务事件"
+        ]
+      ]
+    },
+    "reading": "mince the context's scallion",
+    "role_binding": {
+      "受话方": "request recipient"
+    },
+    "trials": {
+      "requested-action-completed": {
+        "facts": [
+          {
+            "id": "fact:0",
+            "literal": [
+              "happens",
+              "切碎葱的任务事件"
+            ]
+          },
+          {
+            "id": "fact:1",
+            "literal": [
+              "instance_of",
+              "切碎葱的任务事件",
+              "oewn-01563365-v"
+            ]
+          },
+          {
+            "id": "fact:2",
+            "literal": [
+              "agent_of",
+              "受话方",
+              "切碎葱的任务事件"
+            ]
+          },
+          {
+            "id": "fact:3",
+            "literal": [
+              "patient_of",
+              "葱",
+              "切碎葱的任务事件"
+            ]
+          }
+        ],
+        "expected": "true",
+        "received": {
+          "state": "true",
+          "support": [
+            "fact:0",
+            "fact:1",
+            "fact:2",
+            "fact:3"
+          ]
+        },
+        "receipt": {
+          "context": 41,
+          "state": "received",
+          "value": {
+            "act": "request"
+          }
+        }
+      },
+      "wrong-patient": {
+        "facts": [
+          {
+            "id": "fact:0",
+            "literal": [
+              "happens",
+              "切碎葱的任务事件"
+            ]
+          },
+          {
+            "id": "fact:1",
+            "literal": [
+              "instance_of",
+              "切碎葱的任务事件",
+              "oewn-01563365-v"
+            ]
+          },
+          {
+            "id": "fact:2",
+            "literal": [
+              "agent_of",
+              "受话方",
+              "切碎葱的任务事件"
+            ]
+          },
+          {
+            "id": "fact:3",
+            "literal": [
+              "patient_of",
+              "蒜",
+              "切碎葱的任务事件"
+            ]
+          },
+          {
+            "id": "fact:4",
+            "literal": [
+              "not",
+              [
+                "patient_of",
+                "葱",
+                "切碎葱的任务事件"
+              ]
+            ]
+          }
+        ],
+        "expected": "false",
+        "received": {
+          "state": "false",
+          "refute": [
+            "fact:4"
+          ]
+        },
+        "receipt": {
+          "context": 41,
+          "state": "received",
+          "value": {
+            "act": "request"
+          }
+        }
+      },
+      "different-actor": {
+        "facts": [
+          {
+            "id": "fact:0",
+            "literal": [
+              "happens",
+              "切碎葱的任务事件"
+            ]
+          },
+          {
+            "id": "fact:1",
+            "literal": [
+              "instance_of",
+              "切碎葱的任务事件",
+              "oewn-01563365-v"
+            ]
+          },
+          {
+            "id": "fact:2",
+            "literal": [
+              "patient_of",
+              "葱",
+              "切碎葱的任务事件"
+            ]
+          },
+          {
+            "id": "fact:3",
+            "literal": [
+              "agent_of",
+              "旁人",
+              "切碎葱的任务事件"
+            ]
+          },
+          {
+            "id": "fact:4",
+            "literal": [
+              "not",
+              [
+                "agent_of",
+                "受话方",
+                "切碎葱的任务事件"
+              ]
+            ]
+          }
+        ],
+        "expected": "false",
+        "received": {
+          "state": "false",
+          "refute": [
+            "fact:4"
+          ]
+        },
+        "receipt": {
+          "context": 41,
+          "state": "received",
+          "value": {
+            "act": "request"
+          }
+        }
+      },
+      "coarse-cut": {
+        "facts": [
+          {
+            "id": "fact:0",
+            "literal": [
+              "happens",
+              "切碎葱的任务事件"
+            ]
+          },
+          {
+            "id": "fact:1",
+            "literal": [
+              "not",
+              [
+                "instance_of",
+                "切碎葱的任务事件",
+                "oewn-01563365-v"
+              ]
+            ]
+          },
+          {
+            "id": "fact:2",
+            "literal": [
+              "agent_of",
+              "受话方",
+              "切碎葱的任务事件"
+            ]
+          },
+          {
+            "id": "fact:3",
+            "literal": [
+              "patient_of",
+              "葱",
+              "切碎葱的任务事件"
+            ]
+          }
+        ],
+        "expected": "false",
+        "received": {
+          "state": "false",
+          "refute": [
+            "fact:1"
+          ]
+        },
+        "receipt": {
+          "context": 41,
+          "state": "received",
+          "value": {
+            "act": "request"
+          }
+        }
+      },
+      "chopped-different-event": {
+        "facts": [
+          {
+            "id": "fact:0",
+            "literal": [
+              "happens",
+              "切碎葱的任务事件"
+            ]
+          },
+          {
+            "id": "fact:1",
+            "literal": [
+              "instance_of",
+              "另一次切碎",
+              "oewn-01563365-v"
+            ]
+          },
+          {
+            "id": "fact:2",
+            "literal": [
+              "agent_of",
+              "受话方",
+              "切碎葱的任务事件"
+            ]
+          },
+          {
+            "id": "fact:3",
+            "literal": [
+              "patient_of",
+              "葱",
+              "切碎葱的任务事件"
+            ]
+          }
+        ],
+        "expected": "unknown",
+        "received": {
+          "state": "unknown",
+          "need": [
+            [
+              "instance_of",
+              "切碎葱的任务事件",
+              "oewn-01563365-v"
+            ]
+          ]
+        },
+        "receipt": {
+          "context": 41,
+          "state": "received",
+          "value": {
+            "act": "request"
+          }
+        }
+      },
+      "conflicting-cut-detail": {
+        "facts": [
+          {
+            "id": "fact:0",
+            "literal": [
+              "happens",
+              "切碎葱的任务事件"
+            ]
+          },
+          {
+            "id": "fact:1",
+            "literal": [
+              "instance_of",
+              "切碎葱的任务事件",
+              "oewn-01563365-v"
+            ]
+          },
+          {
+            "id": "fact:2",
+            "literal": [
+              "not",
+              [
+                "instance_of",
+                "切碎葱的任务事件",
+                "oewn-01563365-v"
+              ]
+            ]
+          },
+          {
+            "id": "fact:3",
+            "literal": [
+              "agent_of",
+              "受话方",
+              "切碎葱的任务事件"
+            ]
+          },
+          {
+            "id": "fact:4",
+            "literal": [
+              "patient_of",
+              "葱",
+              "切碎葱的任务事件"
+            ]
+          }
+        ],
+        "expected": "both",
+        "received": {
+          "state": "both",
+          "support": [
+            "fact:0",
+            "fact:1",
+            "fact:3",
+            "fact:4"
+          ],
+          "refute": [
+            "fact:2"
+          ]
+        },
+        "receipt": {
+          "context": 41,
+          "state": "received",
+          "value": {
+            "act": "request"
+          }
+        }
+      },
+      "no-execution-recorded": {
+        "facts": [],
+        "expected": "unknown",
+        "received": {
+          "state": "unknown",
+          "need": [
+            [
+              "agent_of",
+              "受话方",
+              "切碎葱的任务事件"
+            ],
+            [
+              "happens",
+              "切碎葱的任务事件"
+            ],
+            [
+              "instance_of",
+              "切碎葱的任务事件",
+              "oewn-01563365-v"
+            ],
+            [
+              "patient_of",
+              "葱",
+              "切碎葱的任务事件"
+            ]
+          ]
+        },
+        "receipt": {
+          "context": 41,
+          "state": "received",
+          "value": {
+            "act": "request"
+          }
+        }
+      }
+    }
+  },
+  "probe_worlds": {
+    "correct-completion": {
+      "expected": "true",
+      "evidence": [
+        {
+          "id": "a:1",
+          "literal": [
+            "happens",
+            "切碎葱的任务事件"
+          ]
+        },
+        {
+          "id": "a:2",
+          "literal": [
+            "instance_of",
+            "切碎葱的任务事件",
+            "oewn-01563365-v"
+          ]
+        },
+        {
+          "id": "a:3",
+          "literal": [
+            "agent_of",
+            "受话方",
+            "切碎葱的任务事件"
+          ]
+        },
+        {
+          "id": "a:4",
+          "literal": [
+            "patient_of",
+            "葱",
+            "切碎葱的任务事件"
+          ]
+        }
+      ],
+      "answer": {
+        "context": 7528,
+        "state": "true",
+        "value": {
+          "state": "true",
+          "support": [
+            "a:1",
+            "a:2",
+            "a:3",
+            "a:4"
+          ]
+        }
+      },
+      "request_receipt": {
+        "context": 7528,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      }
+    },
+    "different-actor-ruled-out": {
+      "expected": "false",
+      "evidence": [
+        {
+          "id": "a:1",
+          "literal": [
+            "happens",
+            "切碎葱的任务事件"
+          ]
+        },
+        {
+          "id": "a:2",
+          "literal": [
+            "instance_of",
+            "切碎葱的任务事件",
+            "oewn-01563365-v"
+          ]
+        },
+        {
+          "id": "a:3",
+          "literal": [
+            "patient_of",
+            "葱",
+            "切碎葱的任务事件"
+          ]
+        },
+        {
+          "id": "a:4",
+          "literal": [
+            "agent_of",
+            "旁人",
+            "切碎葱的任务事件"
+          ]
+        },
+        {
+          "id": "a:5",
+          "literal": [
+            "not",
+            [
+              "agent_of",
+              "受话方",
+              "切碎葱的任务事件"
+            ]
+          ]
+        }
+      ],
+      "answer": {
+        "context": 7528,
+        "state": "false",
+        "value": {
+          "state": "false",
+          "refute": [
+            "a:5"
+          ]
+        }
+      },
+      "request_receipt": {
+        "context": 7528,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      }
+    },
+    "different-actor-without-negative": {
+      "expected": "unknown",
+      "evidence": [
+        {
+          "id": "a:1",
+          "literal": [
+            "happens",
+            "切碎葱的任务事件"
+          ]
+        },
+        {
+          "id": "a:2",
+          "literal": [
+            "instance_of",
+            "切碎葱的任务事件",
+            "oewn-01563365-v"
+          ]
+        },
+        {
+          "id": "a:3",
+          "literal": [
+            "patient_of",
+            "葱",
+            "切碎葱的任务事件"
+          ]
+        },
+        {
+          "id": "a:4",
+          "literal": [
+            "agent_of",
+            "旁人",
+            "切碎葱的任务事件"
+          ]
+        }
+      ],
+      "answer": {
+        "context": 7528,
+        "state": "unknown",
+        "value": {
+          "state": "unknown",
+          "need": [
+            [
+              "agent_of",
+              "受话方",
+              "切碎葱的任务事件"
+            ]
+          ]
+        }
+      },
+      "request_receipt": {
+        "context": 7528,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      }
+    },
+    "literal-recipient-name-without-agreed-binding": {
+      "expected": "unknown",
+      "evidence": [
+        {
+          "id": "a:1",
+          "literal": [
+            "happens",
+            "切碎葱的任务事件"
+          ]
+        },
+        {
+          "id": "a:2",
+          "literal": [
+            "instance_of",
+            "切碎葱的任务事件",
+            "oewn-01563365-v"
+          ]
+        },
+        {
+          "id": "a:3",
+          "literal": [
+            "patient_of",
+            "葱",
+            "切碎葱的任务事件"
+          ]
+        },
+        {
+          "id": "a:4",
+          "literal": [
+            "agent_of",
+            "实际接收者B",
+            "切碎葱的任务事件"
+          ]
+        }
+      ],
+      "answer": {
+        "context": 7528,
+        "state": "unknown",
+        "value": {
+          "state": "unknown",
+          "need": [
+            [
+              "agent_of",
+              "受话方",
+              "切碎葱的任务事件"
+            ]
+          ]
+        }
+      },
+      "request_receipt": {
+        "context": 7528,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      }
+    },
+    "wrong-ingredient-ruled-out": {
+      "expected": "false",
+      "evidence": [
+        {
+          "id": "a:1",
+          "literal": [
+            "happens",
+            "切碎葱的任务事件"
+          ]
+        },
+        {
+          "id": "a:2",
+          "literal": [
+            "instance_of",
+            "切碎葱的任务事件",
+            "oewn-01563365-v"
+          ]
+        },
+        {
+          "id": "a:3",
+          "literal": [
+            "agent_of",
+            "受话方",
+            "切碎葱的任务事件"
+          ]
+        },
+        {
+          "id": "a:4",
+          "literal": [
+            "patient_of",
+            "蒜",
+            "切碎葱的任务事件"
+          ]
+        },
+        {
+          "id": "a:5",
+          "literal": [
+            "not",
+            [
+              "patient_of",
+              "葱",
+              "切碎葱的任务事件"
+            ]
+          ]
+        }
+      ],
+      "answer": {
+        "context": 7528,
+        "state": "false",
+        "value": {
+          "state": "false",
+          "refute": [
+            "a:5"
+          ]
+        }
+      },
+      "request_receipt": {
+        "context": 7528,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      }
+    },
+    "wrong-ingredient-without-negative": {
+      "expected": "unknown",
+      "evidence": [
+        {
+          "id": "a:1",
+          "literal": [
+            "happens",
+            "切碎葱的任务事件"
+          ]
+        },
+        {
+          "id": "a:2",
+          "literal": [
+            "instance_of",
+            "切碎葱的任务事件",
+            "oewn-01563365-v"
+          ]
+        },
+        {
+          "id": "a:3",
+          "literal": [
+            "agent_of",
+            "受话方",
+            "切碎葱的任务事件"
+          ]
+        },
+        {
+          "id": "a:4",
+          "literal": [
+            "patient_of",
+            "蒜",
+            "切碎葱的任务事件"
+          ]
+        }
+      ],
+      "answer": {
+        "context": 7528,
+        "state": "unknown",
+        "value": {
+          "state": "unknown",
+          "need": [
+            [
+              "patient_of",
+              "葱",
+              "切碎葱的任务事件"
+            ]
+          ]
+        }
+      },
+      "request_receipt": {
+        "context": 7528,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      }
+    },
+    "large-pieces-explicitly-not-minced": {
+      "expected": "false",
+      "evidence": [
+        {
+          "id": "a:1",
+          "literal": [
+            "happens",
+            "切碎葱的任务事件"
+          ]
+        },
+        {
+          "id": "a:2",
+          "literal": [
+            "agent_of",
+            "受话方",
+            "切碎葱的任务事件"
+          ]
+        },
+        {
+          "id": "a:3",
+          "literal": [
+            "patient_of",
+            "葱",
+            "切碎葱的任务事件"
+          ]
+        },
+        {
+          "id": "a:4",
+          "literal": [
+            "instance_of",
+            "切碎葱的任务事件",
+            "oewn-01260655-v"
+          ]
+        },
+        {
+          "id": "a:5",
+          "literal": [
+            "instance_of",
+            "切碎葱的任务事件",
+            "只切成大块"
+          ]
+        },
+        {
+          "id": "a:6",
+          "literal": [
+            "not",
+            [
+              "instance_of",
+              "切碎葱的任务事件",
+              "oewn-01563365-v"
+            ]
+          ]
+        }
+      ],
+      "answer": {
+        "context": 7528,
+        "state": "false",
+        "value": {
+          "state": "false",
+          "refute": [
+            "a:6"
+          ]
+        }
+      },
+      "request_receipt": {
+        "context": 7528,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      }
+    },
+    "generic-chop-is-not-sufficient": {
+      "expected": "unknown",
+      "evidence": [
+        {
+          "id": "a:1",
+          "literal": [
+            "happens",
+            "切碎葱的任务事件"
+          ]
+        },
+        {
+          "id": "a:2",
+          "literal": [
+            "agent_of",
+            "受话方",
+            "切碎葱的任务事件"
+          ]
+        },
+        {
+          "id": "a:3",
+          "literal": [
+            "patient_of",
+            "葱",
+            "切碎葱的任务事件"
+          ]
+        },
+        {
+          "id": "a:4",
+          "literal": [
+            "instance_of",
+            "切碎葱的任务事件",
+            "oewn-01260655-v"
+          ]
+        }
+      ],
+      "answer": {
+        "context": 7528,
+        "state": "unknown",
+        "value": {
+          "state": "unknown",
+          "need": [
+            [
+              "instance_of",
+              "切碎葱的任务事件",
+              "oewn-01563365-v"
+            ]
+          ]
+        }
+      },
+      "request_receipt": {
+        "context": 7528,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      }
+    },
+    "large-pieces-name-is-not-a-custom-exclusive-rule": {
+      "expected": "unknown",
+      "evidence": [
+        {
+          "id": "a:1",
+          "literal": [
+            "happens",
+            "切碎葱的任务事件"
+          ]
+        },
+        {
+          "id": "a:2",
+          "literal": [
+            "agent_of",
+            "受话方",
+            "切碎葱的任务事件"
+          ]
+        },
+        {
+          "id": "a:3",
+          "literal": [
+            "patient_of",
+            "葱",
+            "切碎葱的任务事件"
+          ]
+        },
+        {
+          "id": "a:4",
+          "literal": [
+            "instance_of",
+            "切碎葱的任务事件",
+            "oewn-01260655-v"
+          ]
+        },
+        {
+          "id": "a:5",
+          "literal": [
+            "instance_of",
+            "切碎葱的任务事件",
+            "只切成大块"
+          ]
+        }
+      ],
+      "answer": {
+        "context": 7528,
+        "state": "unknown",
+        "value": {
+          "state": "unknown",
+          "need": [
+            [
+              "instance_of",
+              "切碎葱的任务事件",
+              "oewn-01563365-v"
+            ]
+          ]
+        }
+      },
+      "request_receipt": {
+        "context": 7528,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      }
+    },
+    "type-on-another-event": {
+      "expected": "unknown",
+      "evidence": [
+        {
+          "id": "a:1",
+          "literal": [
+            "happens",
+            "切碎葱的任务事件"
+          ]
+        },
+        {
+          "id": "a:2",
+          "literal": [
+            "agent_of",
+            "受话方",
+            "切碎葱的任务事件"
+          ]
+        },
+        {
+          "id": "a:3",
+          "literal": [
+            "patient_of",
+            "葱",
+            "切碎葱的任务事件"
+          ]
+        },
+        {
+          "id": "a:4",
+          "literal": [
+            "instance_of",
+            "另一个事件",
+            "oewn-01563365-v"
+          ]
+        }
+      ],
+      "answer": {
+        "context": 7528,
+        "state": "unknown",
+        "value": {
+          "state": "unknown",
+          "need": [
+            [
+              "instance_of",
+              "切碎葱的任务事件",
+              "oewn-01563365-v"
+            ]
+          ]
+        }
+      },
+      "request_receipt": {
+        "context": 7528,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      }
+    },
+    "actor-on-another-event": {
+      "expected": "unknown",
+      "evidence": [
+        {
+          "id": "a:1",
+          "literal": [
+            "happens",
+            "切碎葱的任务事件"
+          ]
+        },
+        {
+          "id": "a:2",
+          "literal": [
+            "instance_of",
+            "切碎葱的任务事件",
+            "oewn-01563365-v"
+          ]
+        },
+        {
+          "id": "a:3",
+          "literal": [
+            "patient_of",
+            "葱",
+            "切碎葱的任务事件"
+          ]
+        },
+        {
+          "id": "a:4",
+          "literal": [
+            "agent_of",
+            "受话方",
+            "另一个事件"
+          ]
+        }
+      ],
+      "answer": {
+        "context": 7528,
+        "state": "unknown",
+        "value": {
+          "state": "unknown",
+          "need": [
+            [
+              "agent_of",
+              "受话方",
+              "切碎葱的任务事件"
+            ]
+          ]
+        }
+      },
+      "request_receipt": {
+        "context": 7528,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      }
+    },
+    "ingredient-on-another-event": {
+      "expected": "unknown",
+      "evidence": [
+        {
+          "id": "a:1",
+          "literal": [
+            "happens",
+            "切碎葱的任务事件"
+          ]
+        },
+        {
+          "id": "a:2",
+          "literal": [
+            "instance_of",
+            "切碎葱的任务事件",
+            "oewn-01563365-v"
+          ]
+        },
+        {
+          "id": "a:3",
+          "literal": [
+            "agent_of",
+            "受话方",
+            "切碎葱的任务事件"
+          ]
+        },
+        {
+          "id": "a:4",
+          "literal": [
+            "patient_of",
+            "葱",
+            "另一个事件"
+          ]
+        }
+      ],
+      "answer": {
+        "context": 7528,
+        "state": "unknown",
+        "value": {
+          "state": "unknown",
+          "need": [
+            [
+              "patient_of",
+              "葱",
+              "切碎葱的任务事件"
+            ]
+          ]
+        }
+      },
+      "request_receipt": {
+        "context": 7528,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      }
+    },
+    "no-event-occurrence-evidence": {
+      "expected": "unknown",
+      "evidence": [
+        {
+          "id": "a:1",
+          "literal": [
+            "instance_of",
+            "切碎葱的任务事件",
+            "oewn-01563365-v"
+          ]
+        },
+        {
+          "id": "a:2",
+          "literal": [
+            "agent_of",
+            "受话方",
+            "切碎葱的任务事件"
+          ]
+        },
+        {
+          "id": "a:3",
+          "literal": [
+            "patient_of",
+            "葱",
+            "切碎葱的任务事件"
+          ]
+        }
+      ],
+      "answer": {
+        "context": 7528,
+        "state": "unknown",
+        "value": {
+          "state": "unknown",
+          "need": [
+            [
+              "happens",
+              "切碎葱的任务事件"
+            ]
+          ]
+        }
+      },
+      "request_receipt": {
+        "context": 7528,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      }
+    },
+    "conflicting-small-piece-evidence": {
+      "expected": "both",
+      "evidence": [
+        {
+          "id": "a:1",
+          "literal": [
+            "happens",
+            "切碎葱的任务事件"
+          ]
+        },
+        {
+          "id": "a:2",
+          "literal": [
+            "instance_of",
+            "切碎葱的任务事件",
+            "oewn-01563365-v"
+          ]
+        },
+        {
+          "id": "a:3",
+          "literal": [
+            "not",
+            [
+              "instance_of",
+              "切碎葱的任务事件",
+              "oewn-01563365-v"
+            ]
+          ]
+        },
+        {
+          "id": "a:4",
+          "literal": [
+            "agent_of",
+            "受话方",
+            "切碎葱的任务事件"
+          ]
+        },
+        {
+          "id": "a:5",
+          "literal": [
+            "patient_of",
+            "葱",
+            "切碎葱的任务事件"
+          ]
+        }
+      ],
+      "answer": {
+        "context": 7528,
+        "state": "both",
+        "value": {
+          "state": "both",
+          "support": [
+            "a:1",
+            "a:2",
+            "a:4",
+            "a:5"
+          ],
+          "refute": [
+            "a:3"
+          ]
+        }
+      },
+      "request_receipt": {
+        "context": 7528,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      }
+    },
+    "conflicting-patient-evidence": {
+      "expected": "both",
+      "evidence": [
+        {
+          "id": "a:1",
+          "literal": [
+            "happens",
+            "切碎葱的任务事件"
+          ]
+        },
+        {
+          "id": "a:2",
+          "literal": [
+            "instance_of",
+            "切碎葱的任务事件",
+            "oewn-01563365-v"
+          ]
+        },
+        {
+          "id": "a:3",
+          "literal": [
+            "agent_of",
+            "受话方",
+            "切碎葱的任务事件"
+          ]
+        },
+        {
+          "id": "a:4",
+          "literal": [
+            "patient_of",
+            "葱",
+            "切碎葱的任务事件"
+          ]
+        },
+        {
+          "id": "a:5",
+          "literal": [
+            "not",
+            [
+              "patient_of",
+              "葱",
+              "切碎葱的任务事件"
+            ]
+          ]
+        }
+      ],
+      "answer": {
+        "context": 7528,
+        "state": "both",
+        "value": {
+          "state": "both",
+          "support": [
+            "a:1",
+            "a:2",
+            "a:3",
+            "a:4"
+          ],
+          "refute": [
+            "a:5"
+          ]
+        }
+      },
+      "request_receipt": {
+        "context": 7528,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      }
+    },
+    "no-execution-evidence": {
+      "expected": "unknown",
+      "evidence": [],
+      "answer": {
+        "context": 7528,
+        "state": "unknown",
+        "value": {
+          "state": "unknown",
+          "need": [
+            [
+              "agent_of",
+              "受话方",
+              "切碎葱的任务事件"
+            ],
+            [
+              "happens",
+              "切碎葱的任务事件"
+            ],
+            [
+              "instance_of",
+              "切碎葱的任务事件",
+              "oewn-01563365-v"
+            ],
+            [
+              "patient_of",
+              "葱",
+              "切碎葱的任务事件"
+            ]
+          ]
+        }
+      },
+      "request_receipt": {
+        "context": 7528,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      }
+    }
+  },
+  "same_goal_explicit_assertion_receipt": {
+    "context": 7528,
+    "state": "received",
+    "value": {
+      "act": "assert"
+    }
+  },
+  "wav_roundtrip": {
+    "independent_process": true,
+    "receiver_input": "request WAV and installed codebook, no task facts",
+    "path": "request-07-08.wav",
+    "carrier": "brief-meow",
+    "audio_frames": 4641120,
+    "sample_rate": 24000,
+    "original_speed_audio_seconds": 193.38,
+    "sha256": "db1fedbd3f72fcd7c281631ece3eed1262da45f52f635abf6cfe77de78f69204",
+    "binary_codec_bytes": 280,
+    "model_tokens": null,
+    "decoded_act": {
+      "act": "request",
+      "goal": [
+        "and",
+        [
+          "happens",
+          "切碎葱的任务事件"
+        ],
+        [
+          "instance_of",
+          "切碎葱的任务事件",
+          "oewn-01563365-v"
+        ],
+        [
+          "agent_of",
+          "受话方",
+          "切碎葱的任务事件"
+        ],
+        [
+          "patient_of",
+          "葱",
+          "切碎葱的任务事件"
+        ]
+      ]
+    },
+    "receipt": {
+      "context": 7528,
+      "state": "received",
+      "value": {
+        "act": "request"
+      }
+    }
+  }
+}

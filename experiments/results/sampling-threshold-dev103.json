@@ -1,0 +1,388 @@
+{
+  "version": "0.2.0.dev103",
+  "date": "2026-12-04",
+  "seed": null,
+  "model": "independent local AWLP reference receiver",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "runs/language-dev103/verify_sampling.py"
+  ],
+  "assumption": "A supplied threshold in a finite teaching example; signal reconstruction is outside this trial.",
+  "word": {
+    "label": "奈奎斯特率",
+    "sense": "oewn-15307406-n"
+  },
+  "domains": {
+    "readings": [
+      7999,
+      8000
+    ]
+  },
+  "question": {
+    "decoded": {
+      "version": 1,
+      "id": 10301,
+      "kind": "request",
+      "fields": {
+        "action": "open.language/1",
+        "value": {
+          "act": "ask",
+          "ask": [
+            "and",
+            [
+              "instance_of",
+              "本题门槛",
+              "oewn-15307406-n"
+            ],
+            [
+              "measured",
+              "本题门槛",
+              "速率",
+              8000,
+              "赫兹"
+            ],
+            [
+              "exists",
+              {
+                "?rate": "readings"
+              },
+              [
+                "and",
+                [
+                  "measured",
+                  "本题采样器",
+                  "速率",
+                  "?rate",
+                  "赫兹"
+                ],
+                [
+                  "ge",
+                  "?rate",
+                  8000
+                ]
+              ]
+            ]
+          ]
+        },
+        "x-awlp-domains": "850fa73741b4c6a31cc2216a8192797f",
+        "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+      }
+    },
+    "canonical_packet_bytes": 321,
+    "original_speed_seconds": 246.18,
+    "sha256": "dbd4eea36de079cf049a85760621f0a1c0805c827bb2eff3b81ed3510b9a906c"
+  },
+  "trials": {
+    "at-the-threshold": {
+      "expected": "true",
+      "receiver_facts": [
+        {
+          "id": "reading:0",
+          "literal": [
+            "instance_of",
+            "本题门槛",
+            "oewn-15307406-n"
+          ]
+        },
+        {
+          "id": "reading:1",
+          "literal": [
+            "measured",
+            "本题门槛",
+            "速率",
+            8000,
+            "赫兹"
+          ]
+        },
+        {
+          "id": "reading:2",
+          "literal": [
+            "measured",
+            "本题采样器",
+            "速率",
+            8000,
+            "赫兹"
+          ]
+        }
+      ],
+      "reply": {
+        "decoded": {
+          "version": 1,
+          "id": 2457528541,
+          "kind": "ack",
+          "fields": {
+            "context": 10301,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "reading:0",
+                "reading:1",
+                "reading:2"
+              ]
+            }
+          }
+        },
+        "canonical_packet_bytes": 80,
+        "original_speed_seconds": 37.62,
+        "sha256": "3cdb6f946b8a0bad9e97a7b6ab528983866d72de9b8a38fd6fcfa3fbfb993ec4"
+      }
+    },
+    "below-with-explicit-refutation": {
+      "expected": "false",
+      "receiver_facts": [
+        {
+          "id": "reading:0",
+          "literal": [
+            "instance_of",
+            "本题门槛",
+            "oewn-15307406-n"
+          ]
+        },
+        {
+          "id": "reading:1",
+          "literal": [
+            "measured",
+            "本题门槛",
+            "速率",
+            8000,
+            "赫兹"
+          ]
+        },
+        {
+          "id": "reading:2",
+          "literal": [
+            "measured",
+            "本题采样器",
+            "速率",
+            7999,
+            "赫兹"
+          ]
+        },
+        {
+          "id": "reading:3",
+          "literal": [
+            "not",
+            [
+              "measured",
+              "本题采样器",
+              "速率",
+              8000,
+              "赫兹"
+            ]
+          ]
+        }
+      ],
+      "reply": {
+        "decoded": {
+          "version": 1,
+          "id": 3856081709,
+          "kind": "ack",
+          "fields": {
+            "context": 10301,
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "reading:3"
+              ]
+            }
+          }
+        },
+        "canonical_packet_bytes": 61,
+        "original_speed_seconds": 27.06,
+        "sha256": "5d91920f446391d39d9db545d7398023adb492f09253d16e4af0618b29decb46"
+      }
+    },
+    "below-with-missing-evidence": {
+      "expected": "unknown",
+      "receiver_facts": [
+        {
+          "id": "reading:0",
+          "literal": [
+            "instance_of",
+            "本题门槛",
+            "oewn-15307406-n"
+          ]
+        },
+        {
+          "id": "reading:1",
+          "literal": [
+            "measured",
+            "本题门槛",
+            "速率",
+            8000,
+            "赫兹"
+          ]
+        },
+        {
+          "id": "reading:2",
+          "literal": [
+            "measured",
+            "本题采样器",
+            "速率",
+            7999,
+            "赫兹"
+          ]
+        }
+      ],
+      "reply": {
+        "decoded": {
+          "version": 1,
+          "id": 2970349752,
+          "kind": "ack",
+          "fields": {
+            "context": 10301,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "measured",
+                  "本题采样器",
+                  "速率",
+                  8000,
+                  "赫兹"
+                ]
+              ]
+            }
+          }
+        },
+        "canonical_packet_bytes": 96,
+        "original_speed_seconds": 56.1,
+        "sha256": "99c4c5aa30ee3618e6b61da82090d753682663c3a9e97a4203332795363b722a"
+      }
+    },
+    "measured-a-different-sampler": {
+      "expected": "unknown",
+      "receiver_facts": [
+        {
+          "id": "reading:0",
+          "literal": [
+            "instance_of",
+            "本题门槛",
+            "oewn-15307406-n"
+          ]
+        },
+        {
+          "id": "reading:1",
+          "literal": [
+            "measured",
+            "本题门槛",
+            "速率",
+            8000,
+            "赫兹"
+          ]
+        },
+        {
+          "id": "reading:2",
+          "literal": [
+            "measured",
+            "另一台采样器",
+            "速率",
+            8000,
+            "赫兹"
+          ]
+        }
+      ],
+      "reply": {
+        "decoded": {
+          "version": 1,
+          "id": 2918422754,
+          "kind": "ack",
+          "fields": {
+            "context": 10301,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "measured",
+                  "本题采样器",
+                  "速率",
+                  8000,
+                  "赫兹"
+                ]
+              ]
+            }
+          }
+        },
+        "canonical_packet_bytes": 96,
+        "original_speed_seconds": 56.1,
+        "sha256": "862d72c64ffa86be8c8f7d2c34f68b523e10f84e45fe5f65870cbff0d3d050b7"
+      }
+    },
+    "contradictory-at-the-threshold": {
+      "expected": "both",
+      "receiver_facts": [
+        {
+          "id": "reading:0",
+          "literal": [
+            "instance_of",
+            "本题门槛",
+            "oewn-15307406-n"
+          ]
+        },
+        {
+          "id": "reading:1",
+          "literal": [
+            "measured",
+            "本题门槛",
+            "速率",
+            8000,
+            "赫兹"
+          ]
+        },
+        {
+          "id": "reading:2",
+          "literal": [
+            "measured",
+            "本题采样器",
+            "速率",
+            8000,
+            "赫兹"
+          ]
+        },
+        {
+          "id": "reading:3",
+          "literal": [
+            "not",
+            [
+              "measured",
+              "本题采样器",
+              "速率",
+              8000,
+              "赫兹"
+            ]
+          ]
+        }
+      ],
+      "reply": {
+        "decoded": {
+          "version": 1,
+          "id": 3278281040,
+          "kind": "ack",
+          "fields": {
+            "context": 10301,
+            "state": "both",
+            "value": {
+              "state": "both",
+              "support": [
+                "reading:0",
+                "reading:1",
+                "reading:2"
+              ],
+              "refute": [
+                "reading:3"
+              ]
+            }
+          }
+        },
+        "canonical_packet_bytes": 98,
+        "original_speed_seconds": 42.9,
+        "sha256": "07cf97b1db90880590d9ae14422f39feec7e79d5f5770ab07c99b8e424b18035"
+      }
+    }
+  }
+}

@@ -1,0 +1,3063 @@
+{
+  "version": "0.2.0.dev80",
+  "date": "2026-12-02",
+  "seed": null,
+  "model": "local AWLP reference engine",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "examples/language/conditional_request_demo.py"
+  ],
+  "semantic_acts": {
+    "requests": 3,
+    "evidence_replies": 52
+  },
+  "exchanges": [
+    {
+      "id": "06-04",
+      "text": "如果温度超过四度，就弃用该样本。",
+      "agreement": {
+        "sample": "所指样本",
+        "experiment": "此次试验",
+        "observation": "该样本本次贮存测温",
+        "scale": "百分之一摄氏度",
+        "threshold": 400,
+        "recipient": "the recipient who can exclude the sample from this experiment"
+      },
+      "sent": {
+        "request": {
+          "decoded": {
+            "version": 1,
+            "id": 8010,
+            "kind": "request",
+            "fields": {
+              "action": "open.language/1",
+              "value": {
+                "act": "request",
+                "goal": [
+                  "excluded_from",
+                  "所指样本",
+                  "此次试验"
+                ],
+                "when": [
+                  "and",
+                  [
+                    "patient_of",
+                    "所指样本",
+                    "该样本本次贮存测温"
+                  ],
+                  [
+                    "exists.open",
+                    "?value",
+                    [
+                      "measured",
+                      "该样本本次贮存测温",
+                      "贮存温度",
+                      "?value",
+                      "百分之一摄氏度"
+                    ],
+                    [
+                      "gt",
+                      "?value",
+                      400
+                    ]
+                  ]
+                ]
+              },
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          },
+          "canonical_packet_bytes": 319,
+          "original_speed_seconds": 243.54,
+          "sha256": "e4bfcd3d4a614e19b9f1444b068973d89624291a9462be736cffa448338969a8"
+        },
+        "when": {
+          "decoded": {
+            "version": 1,
+            "id": 8011,
+            "kind": "request",
+            "fields": {
+              "action": "open.language/1",
+              "value": {
+                "act": "ask",
+                "ask": [
+                  "and",
+                  [
+                    "patient_of",
+                    "所指样本",
+                    "该样本本次贮存测温"
+                  ],
+                  [
+                    "exists.open",
+                    "?value",
+                    [
+                      "measured",
+                      "该样本本次贮存测温",
+                      "贮存温度",
+                      "?value",
+                      "百分之一摄氏度"
+                    ],
+                    [
+                      "gt",
+                      "?value",
+                      400
+                    ]
+                  ]
+                ]
+              },
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          },
+          "canonical_packet_bytes": 268,
+          "original_speed_seconds": 203.94,
+          "sha256": "f4e30e160a8eab706a74cda7f1465e743e37fa35648114678c8eb940b591157d"
+        },
+        "goal": {
+          "decoded": {
+            "version": 1,
+            "id": 8012,
+            "kind": "request",
+            "fields": {
+              "action": "open.language/1",
+              "value": {
+                "act": "ask",
+                "ask": [
+                  "excluded_from",
+                  "所指样本",
+                  "此次试验"
+                ]
+              },
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          },
+          "canonical_packet_bytes": 137,
+          "original_speed_seconds": 122.1,
+          "sha256": "5017f6f7b6a87ad07bf25420e7a9905525dfa1daafead129bf31caf3e250f34c"
+        },
+        "counter": {
+          "decoded": {
+            "version": 1,
+            "id": 8013,
+            "kind": "request",
+            "fields": {
+              "action": "open.language/1",
+              "value": {
+                "act": "ask",
+                "ask": [
+                  "and",
+                  [
+                    "patient_of",
+                    "所指样本",
+                    "该样本本次贮存测温"
+                  ],
+                  [
+                    "exists.open",
+                    "?value",
+                    [
+                      "measured",
+                      "该样本本次贮存测温",
+                      "贮存温度",
+                      "?value",
+                      "百分之一摄氏度"
+                    ],
+                    [
+                      "le",
+                      "?value",
+                      400
+                    ]
+                  ]
+                ]
+              },
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          },
+          "canonical_packet_bytes": 268,
+          "original_speed_seconds": 203.94,
+          "sha256": "3dc15d685f1d5e6a7b6764f7ce84dbde6e894606c44e38e474e9f69b4c4f89eb"
+        }
+      },
+      "receipt": {
+        "decoded": {
+          "version": 1,
+          "id": 3900244418,
+          "kind": "ack",
+          "fields": {
+            "context": 8010,
+            "value": {
+              "act": "request"
+            },
+            "state": "received"
+          }
+        },
+        "canonical_packet_bytes": 46,
+        "original_speed_seconds": 42.9,
+        "sha256": "1452dd0164ea1154195a21975cb458c3360c68b945839a5f83724947e6797f3e"
+      },
+      "trials": {
+        "above-and-excluded": {
+          "facts": [
+            {
+              "id": "local:0",
+              "literal": [
+                "patient_of",
+                "所指样本",
+                "该样本本次贮存测温"
+              ]
+            },
+            {
+              "id": "local:1",
+              "literal": [
+                "measured",
+                "该样本本次贮存测温",
+                "贮存温度",
+                401,
+                "百分之一摄氏度"
+              ]
+            },
+            {
+              "id": "local:2",
+              "literal": [
+                "excluded_from",
+                "所指样本",
+                "此次试验"
+              ]
+            },
+            {
+              "id": "local:3",
+              "literal": [
+                "holds",
+                "保管人",
+                "所指样本"
+              ]
+            }
+          ],
+          "replies": {
+            "when": {
+              "decoded": {
+                "version": 1,
+                "id": 4193776791,
+                "kind": "ack",
+                "fields": {
+                  "context": 8011,
+                  "state": "true",
+                  "value": {
+                    "state": "true",
+                    "support": [
+                      "local:0",
+                      "local:1"
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 66,
+              "original_speed_seconds": 32.34,
+              "sha256": "5b0b98bc3bc28afabcd9f936f0fe0b04d216ec6ed6b492a86c9015ac05e57892"
+            },
+            "goal": {
+              "decoded": {
+                "version": 1,
+                "id": 1914190551,
+                "kind": "ack",
+                "fields": {
+                  "context": 8012,
+                  "state": "true",
+                  "value": {
+                    "state": "true",
+                    "support": [
+                      "local:2"
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 58,
+              "original_speed_seconds": 24.42,
+              "sha256": "10ab32e3b88983a4c8f3bd35dc3d0a6369516793d42029d05a0a8d166d7a2d48"
+            },
+            "counter": {
+              "decoded": {
+                "version": 1,
+                "id": 979792101,
+                "kind": "ack",
+                "fields": {
+                  "context": 8013,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown"
+                  }
+                }
+              },
+              "canonical_packet_bytes": 47,
+              "original_speed_seconds": 13.86,
+              "sha256": "f728f4caf1fe2768ded73d357a45cec5ea871ba70d3958ec6dbe42132f3d4895"
+            }
+          },
+          "guard": "true",
+          "goal": "true"
+        },
+        "exactly-four": {
+          "facts": [
+            {
+              "id": "local:0",
+              "literal": [
+                "patient_of",
+                "所指样本",
+                "该样本本次贮存测温"
+              ]
+            },
+            {
+              "id": "local:1",
+              "literal": [
+                "measured",
+                "该样本本次贮存测温",
+                "贮存温度",
+                400,
+                "百分之一摄氏度"
+              ]
+            }
+          ],
+          "replies": {
+            "when": {
+              "decoded": {
+                "version": 1,
+                "id": 323951446,
+                "kind": "ack",
+                "fields": {
+                  "context": 8011,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown"
+                  }
+                }
+              },
+              "canonical_packet_bytes": 47,
+              "original_speed_seconds": 13.86,
+              "sha256": "d60e1534e8d718ead2c78927886755e4eff2f629fe57e2360b40fa0d0430bd83"
+            },
+            "goal": {
+              "decoded": {
+                "version": 1,
+                "id": 518858299,
+                "kind": "ack",
+                "fields": {
+                  "context": 8012,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "excluded_from",
+                        "所指样本",
+                        "此次试验"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 94,
+              "original_speed_seconds": 53.46,
+              "sha256": "10d22fbfb9b0f70ed637ecc4be1009ccc127e4ab2cb4cc020579517dd2379282"
+            },
+            "counter": {
+              "decoded": {
+                "version": 1,
+                "id": 3515168230,
+                "kind": "ack",
+                "fields": {
+                  "context": 8013,
+                  "state": "true",
+                  "value": {
+                    "state": "true",
+                    "support": [
+                      "local:0",
+                      "local:1"
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 66,
+              "original_speed_seconds": 32.34,
+              "sha256": "93299b5a456124fa1e8836f65c7c77aa542186e09d051f7c189ac8eb7a7e9e1b"
+            }
+          },
+          "guard": "false",
+          "goal": "unknown"
+        },
+        "contradictory-observations": {
+          "facts": [
+            {
+              "id": "local:0",
+              "literal": [
+                "patient_of",
+                "所指样本",
+                "该样本本次贮存测温"
+              ]
+            },
+            {
+              "id": "local:1",
+              "literal": [
+                "measured",
+                "该样本本次贮存测温",
+                "贮存温度",
+                401,
+                "百分之一摄氏度"
+              ]
+            },
+            {
+              "id": "local:2",
+              "literal": [
+                "measured",
+                "该样本本次贮存测温",
+                "贮存温度",
+                400,
+                "百分之一摄氏度"
+              ]
+            }
+          ],
+          "replies": {
+            "when": {
+              "decoded": {
+                "version": 1,
+                "id": 2000410440,
+                "kind": "ack",
+                "fields": {
+                  "context": 8011,
+                  "state": "true",
+                  "value": {
+                    "state": "true",
+                    "support": [
+                      "local:0",
+                      "local:1"
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 66,
+              "original_speed_seconds": 32.34,
+              "sha256": "b404134a320d562543fdee87463d995cc6700a04704bd1a3464f495aece90ffe"
+            },
+            "goal": {
+              "decoded": {
+                "version": 1,
+                "id": 1400319269,
+                "kind": "ack",
+                "fields": {
+                  "context": 8012,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "excluded_from",
+                        "所指样本",
+                        "此次试验"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 94,
+              "original_speed_seconds": 53.46,
+              "sha256": "33c26c777aadbfff6905c95f97f0b618777047c8b545d8c3b69b06cbdb967f44"
+            },
+            "counter": {
+              "decoded": {
+                "version": 1,
+                "id": 3757377783,
+                "kind": "ack",
+                "fields": {
+                  "context": 8013,
+                  "state": "true",
+                  "value": {
+                    "state": "true",
+                    "support": [
+                      "local:0",
+                      "local:2"
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 66,
+              "original_speed_seconds": 32.34,
+              "sha256": "81f3c53d8d8bc012016d73df709d0c220a03f3c35572dddfc9e9b8d7bbdc4d7b"
+            }
+          },
+          "guard": "both",
+          "goal": "unknown"
+        },
+        "measured-another-sample": {
+          "facts": [
+            {
+              "id": "local:0",
+              "literal": [
+                "patient_of",
+                "另一样本",
+                "该样本本次贮存测温"
+              ]
+            },
+            {
+              "id": "local:1",
+              "literal": [
+                "measured",
+                "该样本本次贮存测温",
+                "贮存温度",
+                401,
+                "百分之一摄氏度"
+              ]
+            }
+          ],
+          "replies": {
+            "when": {
+              "decoded": {
+                "version": 1,
+                "id": 2704001355,
+                "kind": "ack",
+                "fields": {
+                  "context": 8011,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "patient_of",
+                        "所指样本",
+                        "该样本本次贮存测温"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 106,
+              "original_speed_seconds": 64.02,
+              "sha256": "6075ff782dabb00b85bf731168c0c97ea9d2db068e2a92954ea70ea1747410fc"
+            },
+            "goal": {
+              "decoded": {
+                "version": 1,
+                "id": 665519750,
+                "kind": "ack",
+                "fields": {
+                  "context": 8012,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "excluded_from",
+                        "所指样本",
+                        "此次试验"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 94,
+              "original_speed_seconds": 53.46,
+              "sha256": "9b1d10f008741bb0167c263de03ad4b3173e858b27db79fc1d86d490c837a3fd"
+            },
+            "counter": {
+              "decoded": {
+                "version": 1,
+                "id": 3501319782,
+                "kind": "ack",
+                "fields": {
+                  "context": 8013,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "patient_of",
+                        "所指样本",
+                        "该样本本次贮存测温"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 106,
+              "original_speed_seconds": 64.02,
+              "sha256": "077d5f1817e5b1bdafbbe15c9fefea038a6d17780a7947ac0de7c1a0ae73f89d"
+            }
+          },
+          "guard": "unknown",
+          "goal": "unknown"
+        },
+        "different-unit": {
+          "facts": [
+            {
+              "id": "local:0",
+              "literal": [
+                "patient_of",
+                "所指样本",
+                "该样本本次贮存测温"
+              ]
+            },
+            {
+              "id": "local:1",
+              "literal": [
+                "measured",
+                "该样本本次贮存测温",
+                "贮存温度",
+                401,
+                "华氏度"
+              ]
+            }
+          ],
+          "replies": {
+            "when": {
+              "decoded": {
+                "version": 1,
+                "id": 3290765965,
+                "kind": "ack",
+                "fields": {
+                  "context": 8011,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown"
+                  }
+                }
+              },
+              "canonical_packet_bytes": 47,
+              "original_speed_seconds": 13.86,
+              "sha256": "bf74a4dae4574d2ed9a5db1148ee061e77c551f867e2336fa995adeada11b724"
+            },
+            "goal": {
+              "decoded": {
+                "version": 1,
+                "id": 533864033,
+                "kind": "ack",
+                "fields": {
+                  "context": 8012,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "excluded_from",
+                        "所指样本",
+                        "此次试验"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 94,
+              "original_speed_seconds": 53.46,
+              "sha256": "ad31ad88843fbb6a54639e215faae378a856eef7345e2430d268875392c01509"
+            },
+            "counter": {
+              "decoded": {
+                "version": 1,
+                "id": 1534815367,
+                "kind": "ack",
+                "fields": {
+                  "context": 8013,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown"
+                  }
+                }
+              },
+              "canonical_packet_bytes": 47,
+              "original_speed_seconds": 13.86,
+              "sha256": "b5da1778c1fe6c4b8abe2f93ba6d3c1319f6b2fe46330e01d8398ecea1bcdc20"
+            }
+          },
+          "guard": "unknown",
+          "goal": "unknown"
+        },
+        "estimate-only": {
+          "facts": [
+            {
+              "id": "local:0",
+              "literal": [
+                "patient_of",
+                "所指样本",
+                "该样本本次贮存测温"
+              ]
+            },
+            {
+              "id": "local:1",
+              "literal": [
+                "estimated",
+                "该样本本次贮存测温",
+                "贮存温度",
+                401,
+                "百分之一摄氏度"
+              ]
+            }
+          ],
+          "replies": {
+            "when": {
+              "decoded": {
+                "version": 1,
+                "id": 169876185,
+                "kind": "ack",
+                "fields": {
+                  "context": 8011,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown"
+                  }
+                }
+              },
+              "canonical_packet_bytes": 47,
+              "original_speed_seconds": 13.86,
+              "sha256": "23b389ae2c944a1f085110808ca088c86f98fe48b92359cb851972a77c002ded"
+            },
+            "goal": {
+              "decoded": {
+                "version": 1,
+                "id": 4283362459,
+                "kind": "ack",
+                "fields": {
+                  "context": 8012,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "excluded_from",
+                        "所指样本",
+                        "此次试验"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 94,
+              "original_speed_seconds": 53.46,
+              "sha256": "33a41888319fb2b00551d972fa22a2cbddddfe49ad9984ae1e21747cf2686c38"
+            },
+            "counter": {
+              "decoded": {
+                "version": 1,
+                "id": 2398074299,
+                "kind": "ack",
+                "fields": {
+                  "context": 8013,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown"
+                  }
+                }
+              },
+              "canonical_packet_bytes": 47,
+              "original_speed_seconds": 13.86,
+              "sha256": "4071e7b88ea9e6602fe5db99da5beaac05d0d4cd0268e4ffd1931ba79ce230d8"
+            }
+          },
+          "guard": "unknown",
+          "goal": "unknown"
+        },
+        "wrong-experiment": {
+          "facts": [
+            {
+              "id": "local:0",
+              "literal": [
+                "patient_of",
+                "所指样本",
+                "该样本本次贮存测温"
+              ]
+            },
+            {
+              "id": "local:1",
+              "literal": [
+                "measured",
+                "该样本本次贮存测温",
+                "贮存温度",
+                401,
+                "百分之一摄氏度"
+              ]
+            },
+            {
+              "id": "local:2",
+              "literal": [
+                "excluded_from",
+                "所指样本",
+                "另一次试验"
+              ]
+            }
+          ],
+          "replies": {
+            "when": {
+              "decoded": {
+                "version": 1,
+                "id": 104233542,
+                "kind": "ack",
+                "fields": {
+                  "context": 8011,
+                  "state": "true",
+                  "value": {
+                    "state": "true",
+                    "support": [
+                      "local:0",
+                      "local:1"
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 66,
+              "original_speed_seconds": 32.34,
+              "sha256": "3cae1a37cd7d9acd543936df4a591edce748bb8690e8e117725962ebacbd9ff7"
+            },
+            "goal": {
+              "decoded": {
+                "version": 1,
+                "id": 3555229662,
+                "kind": "ack",
+                "fields": {
+                  "context": 8012,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "excluded_from",
+                        "所指样本",
+                        "此次试验"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 94,
+              "original_speed_seconds": 53.46,
+              "sha256": "a035b637c86ab30388e73c8f192771babbfb32b17d456d14e5334660bed742a0"
+            },
+            "counter": {
+              "decoded": {
+                "version": 1,
+                "id": 1113135621,
+                "kind": "ack",
+                "fields": {
+                  "context": 8013,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown"
+                  }
+                }
+              },
+              "canonical_packet_bytes": 47,
+              "original_speed_seconds": 13.86,
+              "sha256": "c4b9b74bd97506f09603593d8a08b5a449f3121b1806c900c2d0f9203ac4ced8"
+            }
+          },
+          "guard": "true",
+          "goal": "unknown"
+        },
+        "guard-known-goal-denied": {
+          "facts": [
+            {
+              "id": "local:0",
+              "literal": [
+                "patient_of",
+                "所指样本",
+                "该样本本次贮存测温"
+              ]
+            },
+            {
+              "id": "local:1",
+              "literal": [
+                "measured",
+                "该样本本次贮存测温",
+                "贮存温度",
+                401,
+                "百分之一摄氏度"
+              ]
+            },
+            {
+              "id": "local:2",
+              "literal": [
+                "not",
+                [
+                  "excluded_from",
+                  "所指样本",
+                  "此次试验"
+                ]
+              ]
+            }
+          ],
+          "replies": {
+            "when": {
+              "decoded": {
+                "version": 1,
+                "id": 2143971619,
+                "kind": "ack",
+                "fields": {
+                  "context": 8011,
+                  "state": "true",
+                  "value": {
+                    "state": "true",
+                    "support": [
+                      "local:0",
+                      "local:1"
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 66,
+              "original_speed_seconds": 32.34,
+              "sha256": "e53c59cbb8a521691bcb6bdce7a37af7475b7afc520b5cebccce5b1bc64bf153"
+            },
+            "goal": {
+              "decoded": {
+                "version": 1,
+                "id": 1139889286,
+                "kind": "ack",
+                "fields": {
+                  "context": 8012,
+                  "state": "false",
+                  "value": {
+                    "state": "false",
+                    "refute": [
+                      "local:2"
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 59,
+              "original_speed_seconds": 24.42,
+              "sha256": "2ed21b4bf3197f63815016be231f4406b2cc6c04dd4b9518b02d367dff303221"
+            },
+            "counter": {
+              "decoded": {
+                "version": 1,
+                "id": 1213840917,
+                "kind": "ack",
+                "fields": {
+                  "context": 8013,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown"
+                  }
+                }
+              },
+              "canonical_packet_bytes": 47,
+              "original_speed_seconds": 13.86,
+              "sha256": "1f4380fbb1df5eea09e559ae2ced20a70b7d7158945d2981254707e0a24cb550"
+            }
+          },
+          "guard": "true",
+          "goal": "false"
+        }
+      }
+    },
+    {
+      "id": "10-04",
+      "text": "如果明早降霜，就给幼苗盖膜。",
+      "agreement": {
+        "utterance_time": "2026-12-02T22:15:00+08:00",
+        "shared_morning_utc": [
+          1796248800,
+          1796270400
+        ],
+        "upper": "exclusive",
+        "bed": "所指苗床",
+        "plants": "所指幼苗",
+        "film": "所指薄膜",
+        "effect": "所指幼苗由所指薄膜覆盖的状态"
+      },
+      "sent": {
+        "request": {
+          "decoded": {
+            "version": 1,
+            "id": 8020,
+            "kind": "request",
+            "fields": {
+              "action": "open.language/1",
+              "value": {
+                "act": "request",
+                "goal": [
+                  "and",
+                  [
+                    "happens",
+                    "此次盖膜"
+                  ],
+                  [
+                    "instance_of",
+                    "此次盖膜",
+                    "oewn-01335412-v"
+                  ],
+                  [
+                    "agent_of",
+                    "受话执行者",
+                    "此次盖膜"
+                  ],
+                  [
+                    "patient_of",
+                    "所指幼苗",
+                    "此次盖膜"
+                  ],
+                  [
+                    "instrument_of",
+                    "所指薄膜",
+                    "此次盖膜"
+                  ],
+                  [
+                    "covered_by",
+                    "所指幼苗",
+                    "所指薄膜"
+                  ],
+                  [
+                    "result_of",
+                    "所指幼苗由所指薄膜覆盖的状态",
+                    "此次盖膜"
+                  ]
+                ],
+                "when": [
+                  "and",
+                  [
+                    "happens",
+                    "本苗床这次降霜"
+                  ],
+                  [
+                    "instance_of",
+                    "本苗床这次降霜",
+                    "实际降霜事件"
+                  ],
+                  [
+                    "located",
+                    "本苗床这次降霜",
+                    "所指苗床"
+                  ],
+                  [
+                    "exists.open",
+                    "?t",
+                    [
+                      "occurs_at",
+                      "本苗床这次降霜",
+                      "?t"
+                    ],
+                    [
+                      "and",
+                      [
+                        "ge",
+                        "?t",
+                        1796248800
+                      ],
+                      [
+                        "lt",
+                        "?t",
+                        1796270400
+                      ]
+                    ]
+                  ]
+                ]
+              },
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          },
+          "canonical_packet_bytes": 614,
+          "original_speed_seconds": 351.78,
+          "sha256": "c86964a68a6989795949923a9057b7017c7d97358754e6807dca87c3aae7d214"
+        },
+        "when": {
+          "decoded": {
+            "version": 1,
+            "id": 8021,
+            "kind": "request",
+            "fields": {
+              "action": "open.language/1",
+              "value": {
+                "act": "ask",
+                "ask": [
+                  "and",
+                  [
+                    "happens",
+                    "本苗床这次降霜"
+                  ],
+                  [
+                    "instance_of",
+                    "本苗床这次降霜",
+                    "实际降霜事件"
+                  ],
+                  [
+                    "located",
+                    "本苗床这次降霜",
+                    "所指苗床"
+                  ],
+                  [
+                    "exists.open",
+                    "?t",
+                    [
+                      "occurs_at",
+                      "本苗床这次降霜",
+                      "?t"
+                    ],
+                    [
+                      "and",
+                      [
+                        "ge",
+                        "?t",
+                        1796248800
+                      ],
+                      [
+                        "lt",
+                        "?t",
+                        1796270400
+                      ]
+                    ]
+                  ]
+                ]
+              },
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          },
+          "canonical_packet_bytes": 311,
+          "original_speed_seconds": 217.14,
+          "sha256": "273ac893cf6165c33cb0fdf4cfda86e3330d0aab3cf49e45559e8d7aac17835b"
+        },
+        "goal": {
+          "decoded": {
+            "version": 1,
+            "id": 8022,
+            "kind": "request",
+            "fields": {
+              "action": "open.language/1",
+              "value": {
+                "act": "ask",
+                "ask": [
+                  "and",
+                  [
+                    "happens",
+                    "此次盖膜"
+                  ],
+                  [
+                    "instance_of",
+                    "此次盖膜",
+                    "oewn-01335412-v"
+                  ],
+                  [
+                    "agent_of",
+                    "受话执行者",
+                    "此次盖膜"
+                  ],
+                  [
+                    "patient_of",
+                    "所指幼苗",
+                    "此次盖膜"
+                  ],
+                  [
+                    "instrument_of",
+                    "所指薄膜",
+                    "此次盖膜"
+                  ],
+                  [
+                    "covered_by",
+                    "所指幼苗",
+                    "所指薄膜"
+                  ],
+                  [
+                    "result_of",
+                    "所指幼苗由所指薄膜覆盖的状态",
+                    "此次盖膜"
+                  ]
+                ]
+              },
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          },
+          "canonical_packet_bytes": 389,
+          "original_speed_seconds": 248.82,
+          "sha256": "ba03b75a80483720482716320706fbc99048b6234049ed53a8d98ef2458c38c6"
+        }
+      },
+      "receipt": {
+        "decoded": {
+          "version": 1,
+          "id": 2673226231,
+          "kind": "ack",
+          "fields": {
+            "context": 8020,
+            "value": {
+              "act": "request"
+            },
+            "state": "received"
+          }
+        },
+        "canonical_packet_bytes": 46,
+        "original_speed_seconds": 42.9,
+        "sha256": "22ca835bb6921004a3674bb6ad403a931ea71ec310fc4072f749df193db1a74e"
+      },
+      "trials": {
+        "morning-start-and-correct-cover": {
+          "facts": [
+            {
+              "id": "local:0",
+              "literal": [
+                "happens",
+                "本苗床这次降霜"
+              ]
+            },
+            {
+              "id": "local:1",
+              "literal": [
+                "instance_of",
+                "本苗床这次降霜",
+                "实际降霜事件"
+              ]
+            },
+            {
+              "id": "local:2",
+              "literal": [
+                "located",
+                "本苗床这次降霜",
+                "所指苗床"
+              ]
+            },
+            {
+              "id": "local:3",
+              "literal": [
+                "occurs_at",
+                "本苗床这次降霜",
+                1796248800
+              ]
+            },
+            {
+              "id": "local:4",
+              "literal": [
+                "happens",
+                "此次盖膜"
+              ]
+            },
+            {
+              "id": "local:5",
+              "literal": [
+                "instance_of",
+                "此次盖膜",
+                "oewn-01335412-v"
+              ]
+            },
+            {
+              "id": "local:6",
+              "literal": [
+                "agent_of",
+                "受话执行者",
+                "此次盖膜"
+              ]
+            },
+            {
+              "id": "local:7",
+              "literal": [
+                "patient_of",
+                "所指幼苗",
+                "此次盖膜"
+              ]
+            },
+            {
+              "id": "local:8",
+              "literal": [
+                "instrument_of",
+                "所指薄膜",
+                "此次盖膜"
+              ]
+            },
+            {
+              "id": "local:9",
+              "literal": [
+                "covered_by",
+                "所指幼苗",
+                "所指薄膜"
+              ]
+            },
+            {
+              "id": "local:10",
+              "literal": [
+                "result_of",
+                "所指幼苗由所指薄膜覆盖的状态",
+                "此次盖膜"
+              ]
+            }
+          ],
+          "replies": {
+            "when": {
+              "decoded": {
+                "version": 1,
+                "id": 125753687,
+                "kind": "ack",
+                "fields": {
+                  "context": 8021,
+                  "state": "true",
+                  "value": {
+                    "state": "true",
+                    "support": [
+                      "local:0",
+                      "local:1",
+                      "local:2",
+                      "local:3"
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 82,
+              "original_speed_seconds": 40.26,
+              "sha256": "16bcc7867083b7253c988c59f2600ab8569139710f1e5c4b10aaa925954952ad"
+            },
+            "goal": {
+              "decoded": {
+                "version": 1,
+                "id": 3848258962,
+                "kind": "ack",
+                "fields": {
+                  "context": 8022,
+                  "state": "true",
+                  "value": {
+                    "state": "true",
+                    "support": [
+                      "local:10",
+                      "local:4",
+                      "local:5",
+                      "local:6",
+                      "local:7",
+                      "local:8",
+                      "local:9"
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 107,
+              "original_speed_seconds": 50.82,
+              "sha256": "868d069abc225971705c27cf71c69498558c07c3819cd5dace973c69e123248b"
+            }
+          },
+          "guard": "true",
+          "goal": "true"
+        },
+        "noon-boundary": {
+          "facts": [
+            {
+              "id": "local:0",
+              "literal": [
+                "happens",
+                "本苗床这次降霜"
+              ]
+            },
+            {
+              "id": "local:1",
+              "literal": [
+                "instance_of",
+                "本苗床这次降霜",
+                "实际降霜事件"
+              ]
+            },
+            {
+              "id": "local:2",
+              "literal": [
+                "located",
+                "本苗床这次降霜",
+                "所指苗床"
+              ]
+            },
+            {
+              "id": "local:3",
+              "literal": [
+                "occurs_at",
+                "本苗床这次降霜",
+                1796270400
+              ]
+            }
+          ],
+          "replies": {
+            "when": {
+              "decoded": {
+                "version": 1,
+                "id": 2022683960,
+                "kind": "ack",
+                "fields": {
+                  "context": 8021,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown"
+                  }
+                }
+              },
+              "canonical_packet_bytes": 47,
+              "original_speed_seconds": 13.86,
+              "sha256": "7d9e3c2cc52fa4b125764b13ca8a0a020351cd7e73127058abda845ba6183a5c"
+            },
+            "goal": {
+              "decoded": {
+                "version": 1,
+                "id": 3328624864,
+                "kind": "ack",
+                "fields": {
+                  "context": 8022,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "受话执行者",
+                        "此次盖膜"
+                      ],
+                      [
+                        "covered_by",
+                        "所指幼苗",
+                        "所指薄膜"
+                      ],
+                      [
+                        "happens",
+                        "此次盖膜"
+                      ],
+                      [
+                        "instance_of",
+                        "此次盖膜",
+                        "oewn-01335412-v"
+                      ],
+                      [
+                        "instrument_of",
+                        "所指薄膜",
+                        "此次盖膜"
+                      ],
+                      [
+                        "patient_of",
+                        "所指幼苗",
+                        "此次盖膜"
+                      ],
+                      [
+                        "result_of",
+                        "所指幼苗由所指薄膜覆盖的状态",
+                        "此次盖膜"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 341,
+              "original_speed_seconds": 174.9,
+              "sha256": "dab806e4f54a91250671fb17c4dfb9f3a0d1ee6103b82c3bdb37077a688d740d"
+            }
+          },
+          "guard": "unknown",
+          "goal": "unknown"
+        },
+        "wrong-day": {
+          "facts": [
+            {
+              "id": "local:0",
+              "literal": [
+                "happens",
+                "本苗床这次降霜"
+              ]
+            },
+            {
+              "id": "local:1",
+              "literal": [
+                "instance_of",
+                "本苗床这次降霜",
+                "实际降霜事件"
+              ]
+            },
+            {
+              "id": "local:2",
+              "literal": [
+                "located",
+                "本苗床这次降霜",
+                "所指苗床"
+              ]
+            },
+            {
+              "id": "local:3",
+              "literal": [
+                "occurs_at",
+                "本苗床这次降霜",
+                1796162400
+              ]
+            }
+          ],
+          "replies": {
+            "when": {
+              "decoded": {
+                "version": 1,
+                "id": 1026307613,
+                "kind": "ack",
+                "fields": {
+                  "context": 8021,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown"
+                  }
+                }
+              },
+              "canonical_packet_bytes": 47,
+              "original_speed_seconds": 13.86,
+              "sha256": "18a3032f8c121a3ccd5ccda893891786703b5ba6b8cdcbf6ad3bdb1885fcd854"
+            },
+            "goal": {
+              "decoded": {
+                "version": 1,
+                "id": 2200348370,
+                "kind": "ack",
+                "fields": {
+                  "context": 8022,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "受话执行者",
+                        "此次盖膜"
+                      ],
+                      [
+                        "covered_by",
+                        "所指幼苗",
+                        "所指薄膜"
+                      ],
+                      [
+                        "happens",
+                        "此次盖膜"
+                      ],
+                      [
+                        "instance_of",
+                        "此次盖膜",
+                        "oewn-01335412-v"
+                      ],
+                      [
+                        "instrument_of",
+                        "所指薄膜",
+                        "此次盖膜"
+                      ],
+                      [
+                        "patient_of",
+                        "所指幼苗",
+                        "此次盖膜"
+                      ],
+                      [
+                        "result_of",
+                        "所指幼苗由所指薄膜覆盖的状态",
+                        "此次盖膜"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 341,
+              "original_speed_seconds": 174.9,
+              "sha256": "90184c5ad2401a4eb403264fe04f163e4091357e6fadbf43c64d85b9b33cc1b9"
+            }
+          },
+          "guard": "unknown",
+          "goal": "unknown"
+        },
+        "forecast-is-not-observation": {
+          "facts": [
+            {
+              "id": "local:0",
+              "literal": [
+                "instance_of",
+                "本苗床这次降霜",
+                "实际降霜事件"
+              ]
+            },
+            {
+              "id": "local:1",
+              "literal": [
+                "located",
+                "本苗床这次降霜",
+                "所指苗床"
+              ]
+            },
+            {
+              "id": "local:2",
+              "literal": [
+                "scheduled_for",
+                "本苗床这次降霜",
+                1796248800
+              ]
+            }
+          ],
+          "replies": {
+            "when": {
+              "decoded": {
+                "version": 1,
+                "id": 4151442669,
+                "kind": "ack",
+                "fields": {
+                  "context": 8021,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "happens",
+                        "本苗床这次降霜"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 84,
+              "original_speed_seconds": 45.54,
+              "sha256": "fc209a5d0787c0bef61d38ddf793723b2413c158c4a86d6cb5d67290aa54aae7"
+            },
+            "goal": {
+              "decoded": {
+                "version": 1,
+                "id": 4116327862,
+                "kind": "ack",
+                "fields": {
+                  "context": 8022,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "受话执行者",
+                        "此次盖膜"
+                      ],
+                      [
+                        "covered_by",
+                        "所指幼苗",
+                        "所指薄膜"
+                      ],
+                      [
+                        "happens",
+                        "此次盖膜"
+                      ],
+                      [
+                        "instance_of",
+                        "此次盖膜",
+                        "oewn-01335412-v"
+                      ],
+                      [
+                        "instrument_of",
+                        "所指薄膜",
+                        "此次盖膜"
+                      ],
+                      [
+                        "patient_of",
+                        "所指幼苗",
+                        "此次盖膜"
+                      ],
+                      [
+                        "result_of",
+                        "所指幼苗由所指薄膜覆盖的状态",
+                        "此次盖膜"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 341,
+              "original_speed_seconds": 174.9,
+              "sha256": "79b5c85edeb256ac19d6f92bb441fd248f309a2a7c9c7938cff85f69082a4246"
+            }
+          },
+          "guard": "unknown",
+          "goal": "unknown"
+        },
+        "another-bed": {
+          "facts": [
+            {
+              "id": "local:0",
+              "literal": [
+                "happens",
+                "本苗床这次降霜"
+              ]
+            },
+            {
+              "id": "local:1",
+              "literal": [
+                "instance_of",
+                "本苗床这次降霜",
+                "实际降霜事件"
+              ]
+            },
+            {
+              "id": "local:2",
+              "literal": [
+                "located",
+                "本苗床这次降霜",
+                "另一苗床"
+              ]
+            },
+            {
+              "id": "local:3",
+              "literal": [
+                "occurs_at",
+                "本苗床这次降霜",
+                1796248800
+              ]
+            }
+          ],
+          "replies": {
+            "when": {
+              "decoded": {
+                "version": 1,
+                "id": 1516531612,
+                "kind": "ack",
+                "fields": {
+                  "context": 8021,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "located",
+                        "本苗床这次降霜",
+                        "所指苗床"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 97,
+              "original_speed_seconds": 50.82,
+              "sha256": "f23b0ccdcbddfcc754f342cf5c9919cd1386f803994b295c82d70477e334fa87"
+            },
+            "goal": {
+              "decoded": {
+                "version": 1,
+                "id": 3991055763,
+                "kind": "ack",
+                "fields": {
+                  "context": 8022,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "受话执行者",
+                        "此次盖膜"
+                      ],
+                      [
+                        "covered_by",
+                        "所指幼苗",
+                        "所指薄膜"
+                      ],
+                      [
+                        "happens",
+                        "此次盖膜"
+                      ],
+                      [
+                        "instance_of",
+                        "此次盖膜",
+                        "oewn-01335412-v"
+                      ],
+                      [
+                        "instrument_of",
+                        "所指薄膜",
+                        "此次盖膜"
+                      ],
+                      [
+                        "patient_of",
+                        "所指幼苗",
+                        "此次盖膜"
+                      ],
+                      [
+                        "result_of",
+                        "所指幼苗由所指薄膜覆盖的状态",
+                        "此次盖膜"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 341,
+              "original_speed_seconds": 174.9,
+              "sha256": "77dece099f34345092b708056ceae9766bd795161e7e261b38861ceff50bf347"
+            }
+          },
+          "guard": "unknown",
+          "goal": "unknown"
+        },
+        "wrong-cover-material": {
+          "facts": [
+            {
+              "id": "local:0",
+              "literal": [
+                "happens",
+                "本苗床这次降霜"
+              ]
+            },
+            {
+              "id": "local:1",
+              "literal": [
+                "instance_of",
+                "本苗床这次降霜",
+                "实际降霜事件"
+              ]
+            },
+            {
+              "id": "local:2",
+              "literal": [
+                "located",
+                "本苗床这次降霜",
+                "所指苗床"
+              ]
+            },
+            {
+              "id": "local:3",
+              "literal": [
+                "occurs_at",
+                "本苗床这次降霜",
+                1796248800
+              ]
+            },
+            {
+              "id": "local:4",
+              "literal": [
+                "happens",
+                "此次盖膜"
+              ]
+            },
+            {
+              "id": "local:5",
+              "literal": [
+                "instance_of",
+                "此次盖膜",
+                "oewn-01335412-v"
+              ]
+            },
+            {
+              "id": "local:6",
+              "literal": [
+                "agent_of",
+                "受话执行者",
+                "此次盖膜"
+              ]
+            },
+            {
+              "id": "local:7",
+              "literal": [
+                "patient_of",
+                "所指幼苗",
+                "此次盖膜"
+              ]
+            },
+            {
+              "id": "local:8",
+              "literal": [
+                "instrument_of",
+                "布毯",
+                "此次盖膜"
+              ]
+            },
+            {
+              "id": "local:9",
+              "literal": [
+                "covered_by",
+                "所指幼苗",
+                "布毯"
+              ]
+            }
+          ],
+          "replies": {
+            "when": {
+              "decoded": {
+                "version": 1,
+                "id": 3449694256,
+                "kind": "ack",
+                "fields": {
+                  "context": 8021,
+                  "state": "true",
+                  "value": {
+                    "state": "true",
+                    "support": [
+                      "local:0",
+                      "local:1",
+                      "local:2",
+                      "local:3"
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 82,
+              "original_speed_seconds": 40.26,
+              "sha256": "8003f399fb1b66322e033048cb548a9e416ccb745086b6a75cb22589d0dafe50"
+            },
+            "goal": {
+              "decoded": {
+                "version": 1,
+                "id": 2023638241,
+                "kind": "ack",
+                "fields": {
+                  "context": 8022,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "covered_by",
+                        "所指幼苗",
+                        "所指薄膜"
+                      ],
+                      [
+                        "instrument_of",
+                        "所指薄膜",
+                        "此次盖膜"
+                      ],
+                      [
+                        "result_of",
+                        "所指幼苗由所指薄膜覆盖的状态",
+                        "此次盖膜"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 200,
+              "original_speed_seconds": 111.54,
+              "sha256": "33f6bc6087b69bf31940a396e9c02de67da0a547ec50885d58533f8f9455c1ef"
+            }
+          },
+          "guard": "true",
+          "goal": "unknown"
+        },
+        "another-event-produced-covering": {
+          "facts": [
+            {
+              "id": "local:0",
+              "literal": [
+                "happens",
+                "本苗床这次降霜"
+              ]
+            },
+            {
+              "id": "local:1",
+              "literal": [
+                "instance_of",
+                "本苗床这次降霜",
+                "实际降霜事件"
+              ]
+            },
+            {
+              "id": "local:2",
+              "literal": [
+                "located",
+                "本苗床这次降霜",
+                "所指苗床"
+              ]
+            },
+            {
+              "id": "local:3",
+              "literal": [
+                "occurs_at",
+                "本苗床这次降霜",
+                1796248800
+              ]
+            },
+            {
+              "id": "local:4",
+              "literal": [
+                "happens",
+                "此次盖膜"
+              ]
+            },
+            {
+              "id": "local:5",
+              "literal": [
+                "instance_of",
+                "此次盖膜",
+                "oewn-01335412-v"
+              ]
+            },
+            {
+              "id": "local:6",
+              "literal": [
+                "agent_of",
+                "受话执行者",
+                "此次盖膜"
+              ]
+            },
+            {
+              "id": "local:7",
+              "literal": [
+                "patient_of",
+                "所指幼苗",
+                "此次盖膜"
+              ]
+            },
+            {
+              "id": "local:8",
+              "literal": [
+                "instrument_of",
+                "所指薄膜",
+                "此次盖膜"
+              ]
+            },
+            {
+              "id": "local:9",
+              "literal": [
+                "covered_by",
+                "所指幼苗",
+                "所指薄膜"
+              ]
+            },
+            {
+              "id": "local:10",
+              "literal": [
+                "result_of",
+                "所指幼苗由所指薄膜覆盖的状态",
+                "他人后续盖膜"
+              ]
+            }
+          ],
+          "replies": {
+            "when": {
+              "decoded": {
+                "version": 1,
+                "id": 2106661770,
+                "kind": "ack",
+                "fields": {
+                  "context": 8021,
+                  "state": "true",
+                  "value": {
+                    "state": "true",
+                    "support": [
+                      "local:0",
+                      "local:1",
+                      "local:2",
+                      "local:3"
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 82,
+              "original_speed_seconds": 40.26,
+              "sha256": "64e778eccd0383f00bfc55732b0b4a1098e58a760cac9dd2a5badffaee47e200"
+            },
+            "goal": {
+              "decoded": {
+                "version": 1,
+                "id": 624111211,
+                "kind": "ack",
+                "fields": {
+                  "context": 8022,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "result_of",
+                        "所指幼苗由所指薄膜覆盖的状态",
+                        "此次盖膜"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 121,
+              "original_speed_seconds": 77.22,
+              "sha256": "6d634847611444c256c599716b024a1ceec1815d452c6490c6c7328bc001fd0f"
+            }
+          },
+          "guard": "true",
+          "goal": "unknown"
+        },
+        "explicit-no-frost": {
+          "facts": [
+            {
+              "id": "local:0",
+              "literal": [
+                "not",
+                [
+                  "happens",
+                  "本苗床这次降霜"
+                ]
+              ]
+            }
+          ],
+          "replies": {
+            "when": {
+              "decoded": {
+                "version": 1,
+                "id": 4098378431,
+                "kind": "ack",
+                "fields": {
+                  "context": 8021,
+                  "state": "false",
+                  "value": {
+                    "state": "false",
+                    "refute": [
+                      "local:0"
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 59,
+              "original_speed_seconds": 24.42,
+              "sha256": "aeebea1f95e49cc58715da2391078e943ca987f65b20554454dcd12453dc498b"
+            },
+            "goal": {
+              "decoded": {
+                "version": 1,
+                "id": 2446131698,
+                "kind": "ack",
+                "fields": {
+                  "context": 8022,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "受话执行者",
+                        "此次盖膜"
+                      ],
+                      [
+                        "covered_by",
+                        "所指幼苗",
+                        "所指薄膜"
+                      ],
+                      [
+                        "happens",
+                        "此次盖膜"
+                      ],
+                      [
+                        "instance_of",
+                        "此次盖膜",
+                        "oewn-01335412-v"
+                      ],
+                      [
+                        "instrument_of",
+                        "所指薄膜",
+                        "此次盖膜"
+                      ],
+                      [
+                        "patient_of",
+                        "所指幼苗",
+                        "此次盖膜"
+                      ],
+                      [
+                        "result_of",
+                        "所指幼苗由所指薄膜覆盖的状态",
+                        "此次盖膜"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 341,
+              "original_speed_seconds": 174.9,
+              "sha256": "3b320cc0581c9eeebd3e5ea8677dc89fb162b309b470e526cd5da53135a51140"
+            }
+          },
+          "guard": "false",
+          "goal": "unknown"
+        }
+      }
+    },
+    {
+      "id": "02-04",
+      "text": "如果末班车停运，就改乘出租车。",
+      "agreement": {
+        "bus": "此次末班班次",
+        "plan": "双方所指行程",
+        "passenger": "所指乘客",
+        "reading": "conditional directive to replace the bus in the same trip and ride the taxi"
+      },
+      "sent": {
+        "request": {
+          "decoded": {
+            "version": 1,
+            "id": 8030,
+            "kind": "request",
+            "fields": {
+              "action": "open.language/1",
+              "value": {
+                "act": "request",
+                "goal": [
+                  "and",
+                  [
+                    "has_step",
+                    "双方所指行程",
+                    "旅客乘出租车"
+                  ],
+                  [
+                    "excluded_from",
+                    "此次末班班次",
+                    "双方所指行程"
+                  ],
+                  [
+                    "alternative_to",
+                    "旅客乘出租车",
+                    "此次末班班次"
+                  ],
+                  [
+                    "happens",
+                    "旅客乘出租车"
+                  ],
+                  [
+                    "instance_of",
+                    "旅客乘出租车",
+                    "出租车乘坐事件"
+                  ],
+                  [
+                    "agent_of",
+                    "所指乘客",
+                    "旅客乘出租车"
+                  ],
+                  [
+                    "instrument_of",
+                    "此趟出租车",
+                    "旅客乘出租车"
+                  ]
+                ],
+                "when": [
+                  "and",
+                  [
+                    "happens",
+                    "此班次停运"
+                  ],
+                  [
+                    "instance_of",
+                    "此班次停运",
+                    "实际停运事件"
+                  ],
+                  [
+                    "patient_of",
+                    "此次末班班次",
+                    "此班次停运"
+                  ]
+                ]
+              },
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          },
+          "canonical_packet_bytes": 565,
+          "original_speed_seconds": 304.26,
+          "sha256": "8de35e4345e9e59d19ac88eeb76b4d8659f6434beebfe7a89adf322b75f4f2c6"
+        },
+        "when": {
+          "decoded": {
+            "version": 1,
+            "id": 8031,
+            "kind": "request",
+            "fields": {
+              "action": "open.language/1",
+              "value": {
+                "act": "ask",
+                "ask": [
+                  "and",
+                  [
+                    "happens",
+                    "此班次停运"
+                  ],
+                  [
+                    "instance_of",
+                    "此班次停运",
+                    "实际停运事件"
+                  ],
+                  [
+                    "patient_of",
+                    "此次末班班次",
+                    "此班次停运"
+                  ]
+                ]
+              },
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          },
+          "canonical_packet_bytes": 221,
+          "original_speed_seconds": 169.62,
+          "sha256": "fb6a2d59b3e0213b6f8a69ef8987f31b4579bf4985f95f58ad19f720d1bf0011"
+        },
+        "goal": {
+          "decoded": {
+            "version": 1,
+            "id": 8032,
+            "kind": "request",
+            "fields": {
+              "action": "open.language/1",
+              "value": {
+                "act": "ask",
+                "ask": [
+                  "and",
+                  [
+                    "has_step",
+                    "双方所指行程",
+                    "旅客乘出租车"
+                  ],
+                  [
+                    "excluded_from",
+                    "此次末班班次",
+                    "双方所指行程"
+                  ],
+                  [
+                    "alternative_to",
+                    "旅客乘出租车",
+                    "此次末班班次"
+                  ],
+                  [
+                    "happens",
+                    "旅客乘出租车"
+                  ],
+                  [
+                    "instance_of",
+                    "旅客乘出租车",
+                    "出租车乘坐事件"
+                  ],
+                  [
+                    "agent_of",
+                    "所指乘客",
+                    "旅客乘出租车"
+                  ],
+                  [
+                    "instrument_of",
+                    "此趟出租车",
+                    "旅客乘出租车"
+                  ]
+                ]
+              },
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          },
+          "canonical_packet_bytes": 430,
+          "original_speed_seconds": 259.38,
+          "sha256": "c1143ace6e307ab7f25a2bfe49aa42fdb52d40a2168304592d2cb23b1254346b"
+        }
+      },
+      "receipt": {
+        "decoded": {
+          "version": 1,
+          "id": 3870153998,
+          "kind": "ack",
+          "fields": {
+            "context": 8030,
+            "value": {
+              "act": "request"
+            },
+            "state": "received"
+          }
+        },
+        "canonical_packet_bytes": 46,
+        "original_speed_seconds": 42.9,
+        "sha256": "262d20b97261cfaaf87995951f8071bcd398a5d86155bb7a85b5d70b4ab1f23f"
+      },
+      "trials": {
+        "canceled-and-taxi-replacement": {
+          "facts": [
+            {
+              "id": "local:0",
+              "literal": [
+                "happens",
+                "此班次停运"
+              ]
+            },
+            {
+              "id": "local:1",
+              "literal": [
+                "instance_of",
+                "此班次停运",
+                "实际停运事件"
+              ]
+            },
+            {
+              "id": "local:2",
+              "literal": [
+                "patient_of",
+                "此次末班班次",
+                "此班次停运"
+              ]
+            },
+            {
+              "id": "local:3",
+              "literal": [
+                "has_step",
+                "双方所指行程",
+                "旅客乘出租车"
+              ]
+            },
+            {
+              "id": "local:4",
+              "literal": [
+                "excluded_from",
+                "此次末班班次",
+                "双方所指行程"
+              ]
+            },
+            {
+              "id": "local:5",
+              "literal": [
+                "alternative_to",
+                "旅客乘出租车",
+                "此次末班班次"
+              ]
+            },
+            {
+              "id": "local:6",
+              "literal": [
+                "happens",
+                "旅客乘出租车"
+              ]
+            },
+            {
+              "id": "local:7",
+              "literal": [
+                "instance_of",
+                "旅客乘出租车",
+                "出租车乘坐事件"
+              ]
+            },
+            {
+              "id": "local:8",
+              "literal": [
+                "agent_of",
+                "所指乘客",
+                "旅客乘出租车"
+              ]
+            },
+            {
+              "id": "local:9",
+              "literal": [
+                "instrument_of",
+                "此趟出租车",
+                "旅客乘出租车"
+              ]
+            }
+          ],
+          "replies": {
+            "when": {
+              "decoded": {
+                "version": 1,
+                "id": 1072223985,
+                "kind": "ack",
+                "fields": {
+                  "context": 8031,
+                  "state": "true",
+                  "value": {
+                    "state": "true",
+                    "support": [
+                      "local:0",
+                      "local:1",
+                      "local:2"
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 74,
+              "original_speed_seconds": 37.62,
+              "sha256": "eea9fb8215748413dbb1e8e5e583d5ec54f4e71207f81f157ec64135b54c0668"
+            },
+            "goal": {
+              "decoded": {
+                "version": 1,
+                "id": 830097085,
+                "kind": "ack",
+                "fields": {
+                  "context": 8032,
+                  "state": "true",
+                  "value": {
+                    "state": "true",
+                    "support": [
+                      "local:3",
+                      "local:4",
+                      "local:5",
+                      "local:6",
+                      "local:7",
+                      "local:8",
+                      "local:9"
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 106,
+              "original_speed_seconds": 45.54,
+              "sha256": "9a12730c34b77b7c8a614a2baa720de52695b2365065968ee2ae2b458ce33a47"
+            }
+          },
+          "guard": "true",
+          "goal": "true"
+        },
+        "missed-operating-bus": {
+          "facts": [
+            {
+              "id": "local:0",
+              "literal": [
+                "not",
+                [
+                  "happens",
+                  "此班次停运"
+                ]
+              ]
+            },
+            {
+              "id": "local:1",
+              "literal": [
+                "happens",
+                "旅客晚到"
+              ]
+            }
+          ],
+          "replies": {
+            "when": {
+              "decoded": {
+                "version": 1,
+                "id": 163410111,
+                "kind": "ack",
+                "fields": {
+                  "context": 8031,
+                  "state": "false",
+                  "value": {
+                    "state": "false",
+                    "refute": [
+                      "local:0"
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 59,
+              "original_speed_seconds": 24.42,
+              "sha256": "49dea9eedd5f393caa71674a33239d9aee4455d10e05836ce2b95b67ba6e4987"
+            },
+            "goal": {
+              "decoded": {
+                "version": 1,
+                "id": 857910986,
+                "kind": "ack",
+                "fields": {
+                  "context": 8032,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "所指乘客",
+                        "旅客乘出租车"
+                      ],
+                      [
+                        "alternative_to",
+                        "旅客乘出租车",
+                        "此次末班班次"
+                      ],
+                      [
+                        "excluded_from",
+                        "此次末班班次",
+                        "双方所指行程"
+                      ],
+                      [
+                        "happens",
+                        "旅客乘出租车"
+                      ],
+                      [
+                        "has_step",
+                        "双方所指行程",
+                        "旅客乘出租车"
+                      ],
+                      [
+                        "instance_of",
+                        "旅客乘出租车",
+                        "出租车乘坐事件"
+                      ],
+                      [
+                        "instrument_of",
+                        "此趟出租车",
+                        "旅客乘出租车"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 382,
+              "original_speed_seconds": 190.74,
+              "sha256": "9a1bb98c4e5197bea7e91ba698790dc0ae0d72d74de6193b4959f6642929d957"
+            }
+          },
+          "guard": "false",
+          "goal": "unknown"
+        },
+        "different-service-is-canceled": {
+          "facts": [
+            {
+              "id": "local:0",
+              "literal": [
+                "happens",
+                "此班次停运"
+              ]
+            },
+            {
+              "id": "local:1",
+              "literal": [
+                "instance_of",
+                "此班次停运",
+                "实际停运事件"
+              ]
+            },
+            {
+              "id": "local:2",
+              "literal": [
+                "patient_of",
+                "另一个班次",
+                "此班次停运"
+              ]
+            }
+          ],
+          "replies": {
+            "when": {
+              "decoded": {
+                "version": 1,
+                "id": 2710913033,
+                "kind": "ack",
+                "fields": {
+                  "context": 8031,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "patient_of",
+                        "此次末班班次",
+                        "此班次停运"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 100,
+              "original_speed_seconds": 58.74,
+              "sha256": "2764a26ca81821ed5cb67baf479d88e03f69c884c29701937c79d30888f17616"
+            },
+            "goal": {
+              "decoded": {
+                "version": 1,
+                "id": 687931184,
+                "kind": "ack",
+                "fields": {
+                  "context": 8032,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "所指乘客",
+                        "旅客乘出租车"
+                      ],
+                      [
+                        "alternative_to",
+                        "旅客乘出租车",
+                        "此次末班班次"
+                      ],
+                      [
+                        "excluded_from",
+                        "此次末班班次",
+                        "双方所指行程"
+                      ],
+                      [
+                        "happens",
+                        "旅客乘出租车"
+                      ],
+                      [
+                        "has_step",
+                        "双方所指行程",
+                        "旅客乘出租车"
+                      ],
+                      [
+                        "instance_of",
+                        "旅客乘出租车",
+                        "出租车乘坐事件"
+                      ],
+                      [
+                        "instrument_of",
+                        "此趟出租车",
+                        "旅客乘出租车"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 382,
+              "original_speed_seconds": 190.74,
+              "sha256": "d7283ca72da1669e30070bde57c05a276b3c9ed7b4e91ee649de6821c6d71473"
+            }
+          },
+          "guard": "unknown",
+          "goal": "unknown"
+        },
+        "only-booked-a-taxi": {
+          "facts": [
+            {
+              "id": "local:0",
+              "literal": [
+                "happens",
+                "此班次停运"
+              ]
+            },
+            {
+              "id": "local:1",
+              "literal": [
+                "instance_of",
+                "此班次停运",
+                "实际停运事件"
+              ]
+            },
+            {
+              "id": "local:2",
+              "literal": [
+                "patient_of",
+                "此次末班班次",
+                "此班次停运"
+              ]
+            },
+            {
+              "id": "local:3",
+              "literal": [
+                "has_step",
+                "双方所指行程",
+                "旅客乘出租车"
+              ]
+            },
+            {
+              "id": "local:4",
+              "literal": [
+                "excluded_from",
+                "此次末班班次",
+                "双方所指行程"
+              ]
+            },
+            {
+              "id": "local:5",
+              "literal": [
+                "alternative_to",
+                "旅客乘出租车",
+                "此次末班班次"
+              ]
+            },
+            {
+              "id": "local:6",
+              "literal": [
+                "scheduled_for",
+                "旅客乘出租车",
+                60
+              ]
+            }
+          ],
+          "replies": {
+            "when": {
+              "decoded": {
+                "version": 1,
+                "id": 2222317940,
+                "kind": "ack",
+                "fields": {
+                  "context": 8031,
+                  "state": "true",
+                  "value": {
+                    "state": "true",
+                    "support": [
+                      "local:0",
+                      "local:1",
+                      "local:2"
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 74,
+              "original_speed_seconds": 37.62,
+              "sha256": "10f4956ed5617cf59cea0a05837b08ea919d03409e4b7791936bf82d1fe7b14c"
+            },
+            "goal": {
+              "decoded": {
+                "version": 1,
+                "id": 816234519,
+                "kind": "ack",
+                "fields": {
+                  "context": 8032,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "所指乘客",
+                        "旅客乘出租车"
+                      ],
+                      [
+                        "happens",
+                        "旅客乘出租车"
+                      ],
+                      [
+                        "instance_of",
+                        "旅客乘出租车",
+                        "出租车乘坐事件"
+                      ],
+                      [
+                        "instrument_of",
+                        "此趟出租车",
+                        "旅客乘出租车"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 227,
+              "original_speed_seconds": 116.82,
+              "sha256": "23721abf8450fb25490243b88fe89402429921073849d12de1b8b172addd2f97"
+            }
+          },
+          "guard": "true",
+          "goal": "unknown"
+        },
+        "replacement-in-another-trip": {
+          "facts": [
+            {
+              "id": "local:0",
+              "literal": [
+                "happens",
+                "此班次停运"
+              ]
+            },
+            {
+              "id": "local:1",
+              "literal": [
+                "instance_of",
+                "此班次停运",
+                "实际停运事件"
+              ]
+            },
+            {
+              "id": "local:2",
+              "literal": [
+                "patient_of",
+                "此次末班班次",
+                "此班次停运"
+              ]
+            },
+            {
+              "id": "local:3",
+              "literal": [
+                "has_step",
+                "另一行程",
+                "旅客乘出租车"
+              ]
+            },
+            {
+              "id": "local:4",
+              "literal": [
+                "excluded_from",
+                "此次末班班次",
+                "双方所指行程"
+              ]
+            },
+            {
+              "id": "local:5",
+              "literal": [
+                "alternative_to",
+                "旅客乘出租车",
+                "此次末班班次"
+              ]
+            },
+            {
+              "id": "local:6",
+              "literal": [
+                "happens",
+                "旅客乘出租车"
+              ]
+            },
+            {
+              "id": "local:7",
+              "literal": [
+                "instance_of",
+                "旅客乘出租车",
+                "出租车乘坐事件"
+              ]
+            },
+            {
+              "id": "local:8",
+              "literal": [
+                "agent_of",
+                "所指乘客",
+                "旅客乘出租车"
+              ]
+            },
+            {
+              "id": "local:9",
+              "literal": [
+                "instrument_of",
+                "此趟出租车",
+                "旅客乘出租车"
+              ]
+            }
+          ],
+          "replies": {
+            "when": {
+              "decoded": {
+                "version": 1,
+                "id": 3313882983,
+                "kind": "ack",
+                "fields": {
+                  "context": 8031,
+                  "state": "true",
+                  "value": {
+                    "state": "true",
+                    "support": [
+                      "local:0",
+                      "local:1",
+                      "local:2"
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 74,
+              "original_speed_seconds": 37.62,
+              "sha256": "c8818a0ea927a6792f227f7e925b19c5629aaa76156f353b97b9437da0ec5ca9"
+            },
+            "goal": {
+              "decoded": {
+                "version": 1,
+                "id": 858654258,
+                "kind": "ack",
+                "fields": {
+                  "context": 8032,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "has_step",
+                        "双方所指行程",
+                        "旅客乘出租车"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 101,
+              "original_speed_seconds": 61.38,
+              "sha256": "a00acfb3fdbfcfa058eb9a52c11fa6086fa6470093798d1ec8895535fb10a662"
+            }
+          },
+          "guard": "true",
+          "goal": "unknown"
+        },
+        "old-bus-leg-still-present": {
+          "facts": [
+            {
+              "id": "local:0",
+              "literal": [
+                "happens",
+                "此班次停运"
+              ]
+            },
+            {
+              "id": "local:1",
+              "literal": [
+                "instance_of",
+                "此班次停运",
+                "实际停运事件"
+              ]
+            },
+            {
+              "id": "local:2",
+              "literal": [
+                "patient_of",
+                "此次末班班次",
+                "此班次停运"
+              ]
+            },
+            {
+              "id": "local:3",
+              "literal": [
+                "has_step",
+                "双方所指行程",
+                "旅客乘出租车"
+              ]
+            },
+            {
+              "id": "local:4",
+              "literal": [
+                "not",
+                [
+                  "excluded_from",
+                  "此次末班班次",
+                  "双方所指行程"
+                ]
+              ]
+            },
+            {
+              "id": "local:5",
+              "literal": [
+                "alternative_to",
+                "旅客乘出租车",
+                "此次末班班次"
+              ]
+            },
+            {
+              "id": "local:6",
+              "literal": [
+                "happens",
+                "旅客乘出租车"
+              ]
+            },
+            {
+              "id": "local:7",
+              "literal": [
+                "instance_of",
+                "旅客乘出租车",
+                "出租车乘坐事件"
+              ]
+            },
+            {
+              "id": "local:8",
+              "literal": [
+                "agent_of",
+                "所指乘客",
+                "旅客乘出租车"
+              ]
+            },
+            {
+              "id": "local:9",
+              "literal": [
+                "instrument_of",
+                "此趟出租车",
+                "旅客乘出租车"
+              ]
+            }
+          ],
+          "replies": {
+            "when": {
+              "decoded": {
+                "version": 1,
+                "id": 4116435660,
+                "kind": "ack",
+                "fields": {
+                  "context": 8031,
+                  "state": "true",
+                  "value": {
+                    "state": "true",
+                    "support": [
+                      "local:0",
+                      "local:1",
+                      "local:2"
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 74,
+              "original_speed_seconds": 37.62,
+              "sha256": "40a629a7a0f90ed0e47b39eff53d7640a4a48ded46b7cd7dcae43d1504c0a50e"
+            },
+            "goal": {
+              "decoded": {
+                "version": 1,
+                "id": 403369515,
+                "kind": "ack",
+                "fields": {
+                  "context": 8032,
+                  "state": "false",
+                  "value": {
+                    "state": "false",
+                    "refute": [
+                      "local:4"
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 59,
+              "original_speed_seconds": 24.42,
+              "sha256": "b140bf9805ab15a4ece4eab904c094f0a51a36a0ef7be83e8e3187533ad3ab1e"
+            }
+          },
+          "guard": "true",
+          "goal": "false"
+        }
+      }
+    }
+  ]
+}

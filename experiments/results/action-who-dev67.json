@@ -1,0 +1,292 @@
+{
+  "version": "0.2.0.dev67",
+  "date": "2026-12-02",
+  "seed": null,
+  "model": "local AWLP reference engine",
+  "command": [
+    "python",
+    "examples/language/action_who_demo.py"
+  ],
+  "catalog_sha256": "144347fff531f75229e42fcb8c5c5ea8aad97ba59280bfdbe6ab7ff5b70d02b6",
+  "public_domains": {
+    "action_events": [
+      "门牌归还甲",
+      "门牌归还乙"
+    ],
+    "action_actors": [
+      "栗栗",
+      "绵绵",
+      "墨墨",
+      "点点"
+    ]
+  },
+  "receiver_knowledge": {
+    "domains": {
+      "action_events": [
+        "门牌归还甲",
+        "门牌归还乙"
+      ],
+      "action_actors": [
+        "栗栗",
+        "绵绵",
+        "墨墨",
+        "点点"
+      ]
+    },
+    "facts": [
+      {
+        "id": "f0",
+        "literal": [
+          "happens",
+          "门牌归还甲"
+        ]
+      },
+      {
+        "id": "f1",
+        "literal": [
+          "instance_of",
+          "门牌归还甲",
+          "oewn-02315462-v"
+        ]
+      },
+      {
+        "id": "f2",
+        "literal": [
+          "patient_of",
+          "门牌",
+          "门牌归还甲"
+        ]
+      },
+      {
+        "id": "f3",
+        "literal": [
+          "agent_of",
+          "栗栗",
+          "门牌归还甲"
+        ]
+      },
+      {
+        "id": "f4",
+        "literal": [
+          "agent_of",
+          "点点",
+          "门牌归还甲"
+        ]
+      },
+      {
+        "id": "f5",
+        "literal": [
+          "not",
+          [
+            "agent_of",
+            "点点",
+            "门牌归还甲"
+          ]
+        ]
+      },
+      {
+        "id": "f6",
+        "literal": [
+          "not",
+          [
+            "agent_of",
+            "墨墨",
+            "门牌归还甲"
+          ]
+        ]
+      },
+      {
+        "id": "f7",
+        "literal": [
+          "not",
+          [
+            "agent_of",
+            "墨墨",
+            "门牌归还乙"
+          ]
+        ]
+      },
+      {
+        "id": "f8",
+        "literal": [
+          "not",
+          [
+            "agent_of",
+            "点点",
+            "门牌归还乙"
+          ]
+        ]
+      },
+      {
+        "id": "f9",
+        "literal": [
+          "agent_of",
+          "绵绵",
+          "门牌归还乙"
+        ]
+      },
+      {
+        "id": "f10",
+        "literal": [
+          "happens",
+          "门牌归还乙"
+        ]
+      },
+      {
+        "id": "f11",
+        "literal": [
+          "instance_of",
+          "门牌归还乙",
+          "oewn-02315462-v"
+        ]
+      },
+      {
+        "id": "f12",
+        "literal": [
+          "patient_of",
+          "门钥匙",
+          "门牌归还乙"
+        ]
+      }
+    ]
+  },
+  "question": {
+    "packet": {
+      "version": 1,
+      "id": 1,
+      "kind": "request",
+      "fields": {
+        "action": "open.language/1",
+        "value": {
+          "act": "ask",
+          "ask": [
+            "exists",
+            {
+              "?event": "action_events"
+            },
+            [
+              "and",
+              [
+                "happens",
+                "?event"
+              ],
+              [
+                "instance_of",
+                "?event",
+                "oewn-02315462-v"
+              ],
+              [
+                "agent_of",
+                "?actor",
+                "?event"
+              ],
+              [
+                "patient_of",
+                "门牌",
+                "?event"
+              ]
+            ]
+          ],
+          "bind": {
+            "?actor": "action_actors"
+          }
+        },
+        "x-awlp-domains": "832f655b4838e5715282164282959093",
+        "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+      }
+    },
+    "pcm_sha256": "faca6205f3a0269324f4b47dd8625ca0400e65366f0783a0c9a416c6e327309f",
+    "original_speed_seconds": 219.78,
+    "canonical_packet_bytes": 308,
+    "semantic_acts": 1,
+    "model_tokens": null
+  },
+  "answer": {
+    "packet": {
+      "version": 1,
+      "id": 2385352277,
+      "kind": "ack",
+      "fields": {
+        "context": 1,
+        "state": "bindings",
+        "value": {
+          "rows": [
+            {
+              "state": "true",
+              "support": [
+                "f0",
+                "f1",
+                "f2",
+                "f3"
+              ],
+              "bind": {
+                "?actor": "栗栗"
+              }
+            },
+            {
+              "state": "unknown",
+              "need": [
+                [
+                  "agent_of",
+                  "绵绵",
+                  "门牌归还甲"
+                ],
+                [
+                  "patient_of",
+                  "门牌",
+                  "门牌归还乙"
+                ]
+              ],
+              "bind": {
+                "?actor": "绵绵"
+              }
+            },
+            {
+              "state": "false",
+              "refute": [
+                "f6",
+                "f7"
+              ],
+              "bind": {
+                "?actor": "墨墨"
+              }
+            },
+            {
+              "state": "both",
+              "support": [
+                "f0",
+                "f1",
+                "f2",
+                "f4"
+              ],
+              "refute": [
+                "f5",
+                "f8"
+              ],
+              "bind": {
+                "?actor": "点点"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "pcm_sha256": "c6f2ad6da0e049d8ba60731aecf7a68f174ea8d6ecba9ed1b61d8cead5bdeeb7",
+    "original_speed_seconds": 111.54,
+    "canonical_packet_bytes": 314,
+    "semantic_acts": 1,
+    "model_tokens": null
+  },
+  "expected": {
+    "栗栗": "true",
+    "绵绵": "unknown",
+    "墨墨": "false",
+    "点点": "both"
+  },
+  "decoded_states": {
+    "栗栗": "true",
+    "绵绵": "unknown",
+    "墨墨": "false",
+    "点点": "both"
+  }
+}

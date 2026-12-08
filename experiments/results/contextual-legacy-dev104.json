@@ -1,0 +1,712 @@
+{
+  "version": "0.2.0.dev104",
+  "receiver_version": "0.2.0.dev77",
+  "date": "2026-12-04",
+  "seed": null,
+  "model_tokens": null,
+  "model": "installed legacy AWLP reference engine",
+  "command": [
+    "python",
+    "runs/language-dev104/verify_legacy.py"
+  ],
+  "environment": {
+    "PYTHONPATH": "runs/language-dev77/installed"
+  },
+  "trials": [
+    {
+      "case": "09-11",
+      "trial": "supported-role",
+      "decoded": {
+        "version": 1,
+        "id": 10421,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "and",
+              [
+                "listed_in",
+                "代出租方签约",
+                "本合同可核验的代理事项"
+              ],
+              [
+                "authorized",
+                "?who",
+                "代出租方签约",
+                "双方所指的合同"
+              ]
+            ],
+            "bind": {
+              "?who": "candidates"
+            }
+          },
+          "x-awlp-domains": "ea78ac637813ba6d80b9e18b0a1891a8",
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "reply": {
+        "context": 10421,
+        "state": "bindings",
+        "value": {
+          "rows": [
+            {
+              "bind": {
+                "?who": "甲"
+              },
+              "state": "true",
+              "support": [
+                "local-1",
+                "local-2"
+              ]
+            },
+            {
+              "bind": {
+                "?who": "乙"
+              },
+              "state": "unknown",
+              "need": [
+                [
+                  "authorized",
+                  "乙",
+                  "代出租方签约",
+                  "双方所指的合同"
+                ]
+              ]
+            },
+            {
+              "bind": {
+                "?who": "丙"
+              },
+              "state": "unknown",
+              "need": [
+                [
+                  "authorized",
+                  "丙",
+                  "代出租方签约",
+                  "双方所指的合同"
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "09-11",
+      "trial": "lookalike-not-the-role",
+      "decoded": {
+        "version": 1,
+        "id": 10421,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "and",
+              [
+                "listed_in",
+                "代出租方签约",
+                "本合同可核验的代理事项"
+              ],
+              [
+                "authorized",
+                "?who",
+                "代出租方签约",
+                "双方所指的合同"
+              ]
+            ],
+            "bind": {
+              "?who": "candidates"
+            }
+          },
+          "x-awlp-domains": "ea78ac637813ba6d80b9e18b0a1891a8",
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "reply": {
+        "context": 10421,
+        "state": "bindings",
+        "value": {
+          "rows": [
+            {
+              "bind": {
+                "?who": "甲"
+              },
+              "state": "unknown",
+              "need": [
+                [
+                  "authorized",
+                  "甲",
+                  "代出租方签约",
+                  "双方所指的合同"
+                ]
+              ]
+            },
+            {
+              "bind": {
+                "?who": "乙"
+              },
+              "state": "unknown",
+              "need": [
+                [
+                  "authorized",
+                  "乙",
+                  "代出租方签约",
+                  "双方所指的合同"
+                ]
+              ]
+            },
+            {
+              "bind": {
+                "?who": "丙"
+              },
+              "state": "unknown",
+              "need": [
+                [
+                  "authorized",
+                  "丙",
+                  "代出租方签约",
+                  "双方所指的合同"
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "03-12",
+      "trial": "earlier-slot-unchecked",
+      "decoded": {
+        "version": 1,
+        "id": 10445,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "and",
+              [
+                "listed_in",
+                "?when",
+                "本病案复诊当前已核实可预约表"
+              ],
+              [
+                "forall",
+                {
+                  "?earlier": "times"
+                },
+                [
+                  "or",
+                  [
+                    "ge",
+                    "?earlier",
+                    "?when"
+                  ],
+                  [
+                    "not",
+                    [
+                      "listed_in",
+                      "?earlier",
+                      "本病案复诊当前已核实可预约表"
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            "bind": {
+              "?when": "times"
+            }
+          },
+          "x-awlp-domains": "01b0a77dc0ba8a7a9f9422d03b035b6f",
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "reply": {
+        "context": 10445,
+        "state": "bindings",
+        "value": {
+          "rows": [
+            {
+              "bind": {
+                "?when": 100
+              },
+              "state": "unknown",
+              "need": [
+                [
+                  "listed_in",
+                  100,
+                  "本病案复诊当前已核实可预约表"
+                ]
+              ]
+            },
+            {
+              "bind": {
+                "?when": 200
+              },
+              "state": "unknown",
+              "need": [
+                [
+                  "listed_in",
+                  100,
+                  "本病案复诊当前已核实可预约表"
+                ]
+              ]
+            },
+            {
+              "bind": {
+                "?when": 300
+              },
+              "state": "false",
+              "refute": [
+                "local-1"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "03-12",
+      "trial": "earlier-slot-explicitly-unavailable",
+      "decoded": {
+        "version": 1,
+        "id": 10445,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "and",
+              [
+                "listed_in",
+                "?when",
+                "本病案复诊当前已核实可预约表"
+              ],
+              [
+                "forall",
+                {
+                  "?earlier": "times"
+                },
+                [
+                  "or",
+                  [
+                    "ge",
+                    "?earlier",
+                    "?when"
+                  ],
+                  [
+                    "not",
+                    [
+                      "listed_in",
+                      "?earlier",
+                      "本病案复诊当前已核实可预约表"
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            "bind": {
+              "?when": "times"
+            }
+          },
+          "x-awlp-domains": "01b0a77dc0ba8a7a9f9422d03b035b6f",
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "reply": {
+        "context": 10445,
+        "state": "bindings",
+        "value": {
+          "rows": [
+            {
+              "bind": {
+                "?when": 100
+              },
+              "state": "false",
+              "refute": [
+                "local-2"
+              ]
+            },
+            {
+              "bind": {
+                "?when": 200
+              },
+              "state": "true",
+              "support": [
+                "local-1",
+                "local-2"
+              ]
+            },
+            {
+              "bind": {
+                "?when": 300
+              },
+              "state": "false",
+              "refute": [
+                "local-1"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "03-12",
+      "trial": "contested-earlier-slot",
+      "decoded": {
+        "version": 1,
+        "id": 10445,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "and",
+              [
+                "listed_in",
+                "?when",
+                "本病案复诊当前已核实可预约表"
+              ],
+              [
+                "forall",
+                {
+                  "?earlier": "times"
+                },
+                [
+                  "or",
+                  [
+                    "ge",
+                    "?earlier",
+                    "?when"
+                  ],
+                  [
+                    "not",
+                    [
+                      "listed_in",
+                      "?earlier",
+                      "本病案复诊当前已核实可预约表"
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            "bind": {
+              "?when": "times"
+            }
+          },
+          "x-awlp-domains": "01b0a77dc0ba8a7a9f9422d03b035b6f",
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "reply": {
+        "context": 10445,
+        "state": "bindings",
+        "value": {
+          "rows": [
+            {
+              "bind": {
+                "?when": 100
+              },
+              "state": "both",
+              "support": [
+                "local-1"
+              ],
+              "refute": [
+                "local-2"
+              ]
+            },
+            {
+              "bind": {
+                "?when": 200
+              },
+              "state": "both",
+              "support": [
+                "local-2",
+                "local-3"
+              ],
+              "refute": [
+                "local-1"
+              ]
+            },
+            {
+              "bind": {
+                "?when": 300
+              },
+              "state": "false",
+              "refute": [
+                "local-1"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "03-20",
+      "trial": "source-reported-permission",
+      "decoded": {
+        "version": 1,
+        "id": 10461,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "and",
+              [
+                "agent_of",
+                "上句指认的她",
+                "她就这项检查的本次发话"
+              ],
+              [
+                "happens",
+                "她就这项检查的本次发话"
+              ],
+              [
+                "describes",
+                "她就这项检查的本次发话",
+                "awlp-quote/1:[\"authorized\",\"所指受检人\",\"免去\",\"上句指认的本次检查\"]"
+              ]
+            ]
+          },
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "reply": {
+        "context": 10461,
+        "state": "true",
+        "value": {
+          "state": "true",
+          "support": [
+            "evidence:1",
+            "evidence:2",
+            "evidence:3"
+          ]
+        }
+      }
+    },
+    {
+      "case": "03-20",
+      "trial": "source-did-not-say-it",
+      "decoded": {
+        "version": 1,
+        "id": 10461,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "and",
+              [
+                "agent_of",
+                "上句指认的她",
+                "她就这项检查的本次发话"
+              ],
+              [
+                "happens",
+                "她就这项检查的本次发话"
+              ],
+              [
+                "describes",
+                "她就这项检查的本次发话",
+                "awlp-quote/1:[\"authorized\",\"所指受检人\",\"免去\",\"上句指认的本次检查\"]"
+              ]
+            ]
+          },
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "reply": {
+        "context": 10461,
+        "state": "false",
+        "value": {
+          "state": "false",
+          "refute": [
+            "evidence:3"
+          ]
+        }
+      }
+    },
+    {
+      "case": "03-20",
+      "trial": "quote",
+      "decoded": {
+        "version": 1,
+        "id": 10462,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "authorized",
+              "所指受检人",
+              "免去",
+              "上句指认的本次检查"
+            ]
+          },
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "reply": {
+        "context": 10462,
+        "state": "unknown",
+        "value": {
+          "state": "unknown",
+          "need": [
+            [
+              "authorized",
+              "所指受检人",
+              "免去",
+              "上句指认的本次检查"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "case": "05-20",
+      "trial": "same-context",
+      "decoded": {
+        "version": 1,
+        "id": 10464,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "and",
+              [
+                "has_step",
+                "所指任务这轮重试",
+                "第一轮重试实例"
+              ],
+              [
+                "has_step",
+                "所指任务这轮重试",
+                "第二轮重试实例"
+              ],
+              [
+                "measured",
+                "第一轮重试实例",
+                "重试顺位",
+                1,
+                "次"
+              ],
+              [
+                "measured",
+                "第二轮重试实例",
+                "重试顺位",
+                2,
+                "次"
+              ],
+              [
+                "instance_of",
+                "第一轮重试实例",
+                "已经结束的失败尝试"
+              ],
+              [
+                "instance_of",
+                "第二轮重试实例",
+                "已经结束的失败尝试"
+              ]
+            ]
+          },
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "reply": {
+        "context": 10464,
+        "state": "true",
+        "value": {
+          "state": "true",
+          "support": [
+            "evidence:1",
+            "evidence:2",
+            "evidence:3",
+            "evidence:4",
+            "evidence:5",
+            "evidence:6"
+          ]
+        }
+      }
+    },
+    {
+      "case": "05-20",
+      "trial": "wrong-context",
+      "decoded": {
+        "version": 1,
+        "id": 10464,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "and",
+              [
+                "has_step",
+                "所指任务这轮重试",
+                "第一轮重试实例"
+              ],
+              [
+                "has_step",
+                "所指任务这轮重试",
+                "第二轮重试实例"
+              ],
+              [
+                "measured",
+                "第一轮重试实例",
+                "重试顺位",
+                1,
+                "次"
+              ],
+              [
+                "measured",
+                "第二轮重试实例",
+                "重试顺位",
+                2,
+                "次"
+              ],
+              [
+                "instance_of",
+                "第一轮重试实例",
+                "已经结束的失败尝试"
+              ],
+              [
+                "instance_of",
+                "第二轮重试实例",
+                "已经结束的失败尝试"
+              ]
+            ]
+          },
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "reply": {
+        "context": 10464,
+        "state": "unknown",
+        "value": {
+          "state": "unknown",
+          "need": [
+            [
+              "instance_of",
+              "第二轮重试实例",
+              "已经结束的失败尝试"
+            ]
+          ]
+        }
+      }
+    }
+  ]
+}

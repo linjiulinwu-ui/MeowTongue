@@ -1,0 +1,1312 @@
+{
+  "version": "0.2.0.dev84",
+  "date": "2026-12-03",
+  "seed": null,
+  "model": "offline AWLP dev77 reference engine",
+  "model_tokens": null,
+  "receiver_version": "0.2.0.dev77",
+  "command": "With PYTHONPATH=runs/language-dev77/installed, python runs/language-dev84/verify_legacy.py",
+  "exchanges": {
+    "02-03": {
+      "assertion": {
+        "utterance": {
+          "version": 1,
+          "id": 8410,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "assert",
+              "claim": [
+                "count.exactly",
+                2,
+                {
+                  "?unit": "survey_units"
+                },
+                [
+                  "and",
+                  [
+                    "listed_in",
+                    "?unit",
+                    "T2次07号车厢@1000"
+                  ],
+                  [
+                    "part_of",
+                    "?unit",
+                    "T2次07号车厢"
+                  ],
+                  [
+                    "measured",
+                    "?unit",
+                    "发话时点1000座位实际乘客占位数",
+                    0,
+                    "人"
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-domains": "072a9081f859e4a4c7b8bb16c9c4117d",
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "reply": {
+          "version": 1,
+          "id": 872684191,
+          "kind": "ack",
+          "fields": {
+            "context": 8410,
+            "value": {
+              "act": "assert"
+            },
+            "state": "received"
+          }
+        }
+      },
+      "questions": {
+        "complete-exact": {
+          "utterance": {
+            "version": 1,
+            "id": 8411,
+            "kind": "request",
+            "fields": {
+              "action": "open.language/1",
+              "context": 872684191,
+              "value": {
+                "act": "ask",
+                "ask": [
+                  "count.exactly",
+                  2,
+                  {
+                    "?unit": "survey_units"
+                  },
+                  [
+                    "and",
+                    [
+                      "listed_in",
+                      "?unit",
+                      "T2次07号车厢@1000"
+                    ],
+                    [
+                      "part_of",
+                      "?unit",
+                      "T2次07号车厢"
+                    ],
+                    [
+                      "measured",
+                      "?unit",
+                      "发话时点1000座位实际乘客占位数",
+                      0,
+                      "人"
+                    ]
+                  ]
+                ]
+              },
+              "x-awlp-domains": "072a9081f859e4a4c7b8bb16c9c4117d",
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          },
+          "reply": {
+            "version": 1,
+            "id": 1198050412,
+            "kind": "ack",
+            "fields": {
+              "context": 8411,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "survey:1",
+                  "survey:10",
+                  "survey:2",
+                  "survey:3",
+                  "survey:4",
+                  "survey:5",
+                  "survey:6"
+                ]
+              }
+            }
+          }
+        },
+        "complete-one-too-many": {
+          "utterance": {
+            "version": 1,
+            "id": 8412,
+            "kind": "request",
+            "fields": {
+              "action": "open.language/1",
+              "context": 872684191,
+              "value": {
+                "act": "ask",
+                "ask": [
+                  "count.exactly",
+                  2,
+                  {
+                    "?unit": "survey_units"
+                  },
+                  [
+                    "and",
+                    [
+                      "listed_in",
+                      "?unit",
+                      "T2次07号车厢@1000"
+                    ],
+                    [
+                      "part_of",
+                      "?unit",
+                      "T2次07号车厢"
+                    ],
+                    [
+                      "measured",
+                      "?unit",
+                      "发话时点1000座位实际乘客占位数",
+                      0,
+                      "人"
+                    ]
+                  ]
+                ]
+              },
+              "x-awlp-domains": "072a9081f859e4a4c7b8bb16c9c4117d",
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          },
+          "reply": {
+            "version": 1,
+            "id": 1797264928,
+            "kind": "ack",
+            "fields": {
+              "context": 8412,
+              "state": "false",
+              "value": {
+                "state": "false",
+                "refute": [
+                  "survey:1",
+                  "survey:2",
+                  "survey:3",
+                  "survey:4",
+                  "survey:5",
+                  "survey:6",
+                  "survey:7",
+                  "survey:8",
+                  "survey:9"
+                ]
+              }
+            }
+          }
+        },
+        "unobserved-extra-category": {
+          "utterance": {
+            "version": 1,
+            "id": 8413,
+            "kind": "request",
+            "fields": {
+              "action": "open.language/1",
+              "context": 872684191,
+              "value": {
+                "act": "ask",
+                "ask": [
+                  "count.exactly",
+                  2,
+                  {
+                    "?unit": "survey_units"
+                  },
+                  [
+                    "and",
+                    [
+                      "listed_in",
+                      "?unit",
+                      "T2次07号车厢@1000"
+                    ],
+                    [
+                      "part_of",
+                      "?unit",
+                      "T2次07号车厢"
+                    ],
+                    [
+                      "measured",
+                      "?unit",
+                      "发话时点1000座位实际乘客占位数",
+                      0,
+                      "人"
+                    ]
+                  ]
+                ]
+              },
+              "x-awlp-domains": "072a9081f859e4a4c7b8bb16c9c4117d",
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          },
+          "reply": {
+            "version": 1,
+            "id": 142469872,
+            "kind": "ack",
+            "fields": {
+              "context": 8413,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "measured",
+                    "02-03/03",
+                    "发话时点1000座位实际乘客占位数",
+                    0,
+                    "人"
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        "contradictory-extra-category": {
+          "utterance": {
+            "version": 1,
+            "id": 8414,
+            "kind": "request",
+            "fields": {
+              "action": "open.language/1",
+              "context": 872684191,
+              "value": {
+                "act": "ask",
+                "ask": [
+                  "count.exactly",
+                  2,
+                  {
+                    "?unit": "survey_units"
+                  },
+                  [
+                    "and",
+                    [
+                      "listed_in",
+                      "?unit",
+                      "T2次07号车厢@1000"
+                    ],
+                    [
+                      "part_of",
+                      "?unit",
+                      "T2次07号车厢"
+                    ],
+                    [
+                      "measured",
+                      "?unit",
+                      "发话时点1000座位实际乘客占位数",
+                      0,
+                      "人"
+                    ]
+                  ]
+                ]
+              },
+              "x-awlp-domains": "072a9081f859e4a4c7b8bb16c9c4117d",
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          },
+          "reply": {
+            "version": 1,
+            "id": 2343926299,
+            "kind": "ack",
+            "fields": {
+              "context": 8414,
+              "state": "both",
+              "value": {
+                "state": "both",
+                "support": [
+                  "survey:1",
+                  "survey:11",
+                  "survey:2",
+                  "survey:3",
+                  "survey:4",
+                  "survey:5",
+                  "survey:6"
+                ],
+                "refute": [
+                  "survey:1",
+                  "survey:2",
+                  "survey:3",
+                  "survey:4",
+                  "survey:5",
+                  "survey:6",
+                  "survey:7",
+                  "survey:8",
+                  "survey:9"
+                ]
+              }
+            }
+          }
+        },
+        "one-partition-unexamined": {
+          "utterance": {
+            "version": 1,
+            "id": 8415,
+            "kind": "request",
+            "fields": {
+              "action": "open.language/1",
+              "context": 872684191,
+              "value": {
+                "act": "ask",
+                "ask": [
+                  "count.exactly",
+                  2,
+                  {
+                    "?unit": "survey_units"
+                  },
+                  [
+                    "and",
+                    [
+                      "listed_in",
+                      "?unit",
+                      "T2次07号车厢@1000"
+                    ],
+                    [
+                      "part_of",
+                      "?unit",
+                      "T2次07号车厢"
+                    ],
+                    [
+                      "measured",
+                      "?unit",
+                      "发话时点1000座位实际乘客占位数",
+                      0,
+                      "人"
+                    ]
+                  ]
+                ]
+              },
+              "x-awlp-domains": "072a9081f859e4a4c7b8bb16c9c4117d",
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          },
+          "reply": {
+            "version": 1,
+            "id": 9415,
+            "kind": "error",
+            "fields": {
+              "context": 8415,
+              "detail": "survey-scope-unverified"
+            }
+          }
+        }
+      }
+    },
+    "07-03": {
+      "assertion": {
+        "utterance": {
+          "version": 1,
+          "id": 8420,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "assert",
+              "claim": [
+                "count.exactly",
+                8,
+                {
+                  "?unit": "survey_units"
+                },
+                [
+                  "and",
+                  [
+                    "listed_in",
+                    "?unit",
+                    "K1篮子@1000"
+                  ],
+                  [
+                    "contains",
+                    "K1篮子",
+                    "?unit"
+                  ],
+                  [
+                    "instance_of",
+                    "?unit",
+                    "oewn-07726361-n"
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-domains": "93878967cc51f05ae42e78e34b7acb41",
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "reply": {
+          "version": 1,
+          "id": 479640442,
+          "kind": "ack",
+          "fields": {
+            "context": 8420,
+            "value": {
+              "act": "assert"
+            },
+            "state": "received"
+          }
+        }
+      },
+      "questions": {
+        "complete-exact": {
+          "utterance": {
+            "version": 1,
+            "id": 8421,
+            "kind": "request",
+            "fields": {
+              "action": "open.language/1",
+              "context": 479640442,
+              "value": {
+                "act": "ask",
+                "ask": [
+                  "count.exactly",
+                  8,
+                  {
+                    "?unit": "survey_units"
+                  },
+                  [
+                    "and",
+                    [
+                      "listed_in",
+                      "?unit",
+                      "K1篮子@1000"
+                    ],
+                    [
+                      "contains",
+                      "K1篮子",
+                      "?unit"
+                    ],
+                    [
+                      "instance_of",
+                      "?unit",
+                      "oewn-07726361-n"
+                    ]
+                  ]
+                ]
+              },
+              "x-awlp-domains": "93878967cc51f05ae42e78e34b7acb41",
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          },
+          "reply": {
+            "version": 1,
+            "id": 3999923388,
+            "kind": "ack",
+            "fields": {
+              "context": 8421,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "survey:1",
+                  "survey:10",
+                  "survey:11",
+                  "survey:12",
+                  "survey:13",
+                  "survey:14",
+                  "survey:15",
+                  "survey:16",
+                  "survey:17",
+                  "survey:18",
+                  "survey:19",
+                  "survey:2",
+                  "survey:20",
+                  "survey:21",
+                  "survey:22",
+                  "survey:23",
+                  "survey:24",
+                  "survey:28",
+                  "survey:3",
+                  "survey:4",
+                  "survey:5",
+                  "survey:6",
+                  "survey:7",
+                  "survey:8",
+                  "survey:9"
+                ]
+              }
+            }
+          }
+        },
+        "complete-one-too-many": {
+          "utterance": {
+            "version": 1,
+            "id": 8422,
+            "kind": "request",
+            "fields": {
+              "action": "open.language/1",
+              "context": 479640442,
+              "value": {
+                "act": "ask",
+                "ask": [
+                  "count.exactly",
+                  8,
+                  {
+                    "?unit": "survey_units"
+                  },
+                  [
+                    "and",
+                    [
+                      "listed_in",
+                      "?unit",
+                      "K1篮子@1000"
+                    ],
+                    [
+                      "contains",
+                      "K1篮子",
+                      "?unit"
+                    ],
+                    [
+                      "instance_of",
+                      "?unit",
+                      "oewn-07726361-n"
+                    ]
+                  ]
+                ]
+              },
+              "x-awlp-domains": "93878967cc51f05ae42e78e34b7acb41",
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          },
+          "reply": {
+            "version": 1,
+            "id": 269057641,
+            "kind": "ack",
+            "fields": {
+              "context": 8422,
+              "state": "false",
+              "value": {
+                "state": "false",
+                "refute": [
+                  "survey:1",
+                  "survey:10",
+                  "survey:11",
+                  "survey:12",
+                  "survey:13",
+                  "survey:14",
+                  "survey:15",
+                  "survey:16",
+                  "survey:17",
+                  "survey:18",
+                  "survey:19",
+                  "survey:2",
+                  "survey:20",
+                  "survey:21",
+                  "survey:22",
+                  "survey:23",
+                  "survey:24",
+                  "survey:25",
+                  "survey:26",
+                  "survey:27",
+                  "survey:3",
+                  "survey:4",
+                  "survey:5",
+                  "survey:6",
+                  "survey:7",
+                  "survey:8",
+                  "survey:9"
+                ]
+              }
+            }
+          }
+        },
+        "unobserved-extra-category": {
+          "utterance": {
+            "version": 1,
+            "id": 8423,
+            "kind": "request",
+            "fields": {
+              "action": "open.language/1",
+              "context": 479640442,
+              "value": {
+                "act": "ask",
+                "ask": [
+                  "count.exactly",
+                  8,
+                  {
+                    "?unit": "survey_units"
+                  },
+                  [
+                    "and",
+                    [
+                      "listed_in",
+                      "?unit",
+                      "K1篮子@1000"
+                    ],
+                    [
+                      "contains",
+                      "K1篮子",
+                      "?unit"
+                    ],
+                    [
+                      "instance_of",
+                      "?unit",
+                      "oewn-07726361-n"
+                    ]
+                  ]
+                ]
+              },
+              "x-awlp-domains": "93878967cc51f05ae42e78e34b7acb41",
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          },
+          "reply": {
+            "version": 1,
+            "id": 4289968058,
+            "kind": "ack",
+            "fields": {
+              "context": 8423,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "instance_of",
+                    "07-03/09",
+                    "oewn-07726361-n"
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        "contradictory-extra-category": {
+          "utterance": {
+            "version": 1,
+            "id": 8424,
+            "kind": "request",
+            "fields": {
+              "action": "open.language/1",
+              "context": 479640442,
+              "value": {
+                "act": "ask",
+                "ask": [
+                  "count.exactly",
+                  8,
+                  {
+                    "?unit": "survey_units"
+                  },
+                  [
+                    "and",
+                    [
+                      "listed_in",
+                      "?unit",
+                      "K1篮子@1000"
+                    ],
+                    [
+                      "contains",
+                      "K1篮子",
+                      "?unit"
+                    ],
+                    [
+                      "instance_of",
+                      "?unit",
+                      "oewn-07726361-n"
+                    ]
+                  ]
+                ]
+              },
+              "x-awlp-domains": "93878967cc51f05ae42e78e34b7acb41",
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          },
+          "reply": {
+            "version": 1,
+            "id": 643820394,
+            "kind": "ack",
+            "fields": {
+              "context": 8424,
+              "state": "both",
+              "value": {
+                "state": "both",
+                "support": [
+                  "survey:1",
+                  "survey:10",
+                  "survey:11",
+                  "survey:12",
+                  "survey:13",
+                  "survey:14",
+                  "survey:15",
+                  "survey:16",
+                  "survey:17",
+                  "survey:18",
+                  "survey:19",
+                  "survey:2",
+                  "survey:20",
+                  "survey:21",
+                  "survey:22",
+                  "survey:23",
+                  "survey:24",
+                  "survey:29",
+                  "survey:3",
+                  "survey:4",
+                  "survey:5",
+                  "survey:6",
+                  "survey:7",
+                  "survey:8",
+                  "survey:9"
+                ],
+                "refute": [
+                  "survey:1",
+                  "survey:10",
+                  "survey:11",
+                  "survey:12",
+                  "survey:13",
+                  "survey:14",
+                  "survey:15",
+                  "survey:16",
+                  "survey:17",
+                  "survey:18",
+                  "survey:19",
+                  "survey:2",
+                  "survey:20",
+                  "survey:21",
+                  "survey:22",
+                  "survey:23",
+                  "survey:24",
+                  "survey:25",
+                  "survey:26",
+                  "survey:27",
+                  "survey:3",
+                  "survey:4",
+                  "survey:5",
+                  "survey:6",
+                  "survey:7",
+                  "survey:8",
+                  "survey:9"
+                ]
+              }
+            }
+          }
+        },
+        "one-partition-unexamined": {
+          "utterance": {
+            "version": 1,
+            "id": 8425,
+            "kind": "request",
+            "fields": {
+              "action": "open.language/1",
+              "context": 479640442,
+              "value": {
+                "act": "ask",
+                "ask": [
+                  "count.exactly",
+                  8,
+                  {
+                    "?unit": "survey_units"
+                  },
+                  [
+                    "and",
+                    [
+                      "listed_in",
+                      "?unit",
+                      "K1篮子@1000"
+                    ],
+                    [
+                      "contains",
+                      "K1篮子",
+                      "?unit"
+                    ],
+                    [
+                      "instance_of",
+                      "?unit",
+                      "oewn-07726361-n"
+                    ]
+                  ]
+                ]
+              },
+              "x-awlp-domains": "93878967cc51f05ae42e78e34b7acb41",
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          },
+          "reply": {
+            "version": 1,
+            "id": 9425,
+            "kind": "error",
+            "fields": {
+              "context": 8425,
+              "detail": "survey-scope-unverified"
+            }
+          }
+        }
+      }
+    },
+    "11-03": {
+      "assertion": {
+        "utterance": {
+          "version": 1,
+          "id": 8430,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "assert",
+              "claim": [
+                "count.exactly",
+                12,
+                {
+                  "?unit": "survey_units"
+                },
+                [
+                  "and",
+                  [
+                    "listed_in",
+                    "?unit",
+                    "G8柜子@1000"
+                  ],
+                  [
+                    "contains",
+                    "G8柜子",
+                    "?unit"
+                  ],
+                  [
+                    "instance_of",
+                    "?unit",
+                    "餐用实体碗"
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-domains": "78e193ad9ba40d8b6dd5d5ac23418131",
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "reply": {
+          "version": 1,
+          "id": 1165043151,
+          "kind": "ack",
+          "fields": {
+            "context": 8430,
+            "value": {
+              "act": "assert"
+            },
+            "state": "received"
+          }
+        }
+      },
+      "questions": {
+        "complete-exact": {
+          "utterance": {
+            "version": 1,
+            "id": 8431,
+            "kind": "request",
+            "fields": {
+              "action": "open.language/1",
+              "context": 1165043151,
+              "value": {
+                "act": "ask",
+                "ask": [
+                  "count.exactly",
+                  12,
+                  {
+                    "?unit": "survey_units"
+                  },
+                  [
+                    "and",
+                    [
+                      "listed_in",
+                      "?unit",
+                      "G8柜子@1000"
+                    ],
+                    [
+                      "contains",
+                      "G8柜子",
+                      "?unit"
+                    ],
+                    [
+                      "instance_of",
+                      "?unit",
+                      "餐用实体碗"
+                    ]
+                  ]
+                ]
+              },
+              "x-awlp-domains": "78e193ad9ba40d8b6dd5d5ac23418131",
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          },
+          "reply": {
+            "version": 1,
+            "id": 1793610944,
+            "kind": "ack",
+            "fields": {
+              "context": 8431,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "survey:1",
+                  "survey:10",
+                  "survey:11",
+                  "survey:12",
+                  "survey:13",
+                  "survey:14",
+                  "survey:15",
+                  "survey:16",
+                  "survey:17",
+                  "survey:18",
+                  "survey:19",
+                  "survey:2",
+                  "survey:20",
+                  "survey:21",
+                  "survey:22",
+                  "survey:23",
+                  "survey:24",
+                  "survey:25",
+                  "survey:26",
+                  "survey:27",
+                  "survey:28",
+                  "survey:29",
+                  "survey:3",
+                  "survey:30",
+                  "survey:31",
+                  "survey:32",
+                  "survey:33",
+                  "survey:34",
+                  "survey:35",
+                  "survey:36",
+                  "survey:4",
+                  "survey:40",
+                  "survey:5",
+                  "survey:6",
+                  "survey:7",
+                  "survey:8",
+                  "survey:9"
+                ]
+              }
+            }
+          }
+        },
+        "complete-one-too-many": {
+          "utterance": {
+            "version": 1,
+            "id": 8432,
+            "kind": "request",
+            "fields": {
+              "action": "open.language/1",
+              "context": 1165043151,
+              "value": {
+                "act": "ask",
+                "ask": [
+                  "count.exactly",
+                  12,
+                  {
+                    "?unit": "survey_units"
+                  },
+                  [
+                    "and",
+                    [
+                      "listed_in",
+                      "?unit",
+                      "G8柜子@1000"
+                    ],
+                    [
+                      "contains",
+                      "G8柜子",
+                      "?unit"
+                    ],
+                    [
+                      "instance_of",
+                      "?unit",
+                      "餐用实体碗"
+                    ]
+                  ]
+                ]
+              },
+              "x-awlp-domains": "78e193ad9ba40d8b6dd5d5ac23418131",
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          },
+          "reply": {
+            "version": 1,
+            "id": 1942873249,
+            "kind": "ack",
+            "fields": {
+              "context": 8432,
+              "state": "false",
+              "value": {
+                "state": "false",
+                "refute": [
+                  "survey:1",
+                  "survey:10",
+                  "survey:11",
+                  "survey:12",
+                  "survey:13",
+                  "survey:14",
+                  "survey:15",
+                  "survey:16",
+                  "survey:17",
+                  "survey:18",
+                  "survey:19",
+                  "survey:2",
+                  "survey:20",
+                  "survey:21",
+                  "survey:22",
+                  "survey:23",
+                  "survey:24",
+                  "survey:25",
+                  "survey:26",
+                  "survey:27",
+                  "survey:28",
+                  "survey:29",
+                  "survey:3",
+                  "survey:30",
+                  "survey:31",
+                  "survey:32",
+                  "survey:33",
+                  "survey:34",
+                  "survey:35",
+                  "survey:36",
+                  "survey:37",
+                  "survey:38",
+                  "survey:39",
+                  "survey:4",
+                  "survey:5",
+                  "survey:6",
+                  "survey:7",
+                  "survey:8",
+                  "survey:9"
+                ]
+              }
+            }
+          }
+        },
+        "unobserved-extra-category": {
+          "utterance": {
+            "version": 1,
+            "id": 8433,
+            "kind": "request",
+            "fields": {
+              "action": "open.language/1",
+              "context": 1165043151,
+              "value": {
+                "act": "ask",
+                "ask": [
+                  "count.exactly",
+                  12,
+                  {
+                    "?unit": "survey_units"
+                  },
+                  [
+                    "and",
+                    [
+                      "listed_in",
+                      "?unit",
+                      "G8柜子@1000"
+                    ],
+                    [
+                      "contains",
+                      "G8柜子",
+                      "?unit"
+                    ],
+                    [
+                      "instance_of",
+                      "?unit",
+                      "餐用实体碗"
+                    ]
+                  ]
+                ]
+              },
+              "x-awlp-domains": "78e193ad9ba40d8b6dd5d5ac23418131",
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          },
+          "reply": {
+            "version": 1,
+            "id": 3367698799,
+            "kind": "ack",
+            "fields": {
+              "context": 8433,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "instance_of",
+                    "11-03/13",
+                    "餐用实体碗"
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        "contradictory-extra-category": {
+          "utterance": {
+            "version": 1,
+            "id": 8434,
+            "kind": "request",
+            "fields": {
+              "action": "open.language/1",
+              "context": 1165043151,
+              "value": {
+                "act": "ask",
+                "ask": [
+                  "count.exactly",
+                  12,
+                  {
+                    "?unit": "survey_units"
+                  },
+                  [
+                    "and",
+                    [
+                      "listed_in",
+                      "?unit",
+                      "G8柜子@1000"
+                    ],
+                    [
+                      "contains",
+                      "G8柜子",
+                      "?unit"
+                    ],
+                    [
+                      "instance_of",
+                      "?unit",
+                      "餐用实体碗"
+                    ]
+                  ]
+                ]
+              },
+              "x-awlp-domains": "78e193ad9ba40d8b6dd5d5ac23418131",
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          },
+          "reply": {
+            "version": 1,
+            "id": 304187041,
+            "kind": "ack",
+            "fields": {
+              "context": 8434,
+              "state": "both",
+              "value": {
+                "state": "both",
+                "support": [
+                  "survey:1",
+                  "survey:10",
+                  "survey:11",
+                  "survey:12",
+                  "survey:13",
+                  "survey:14",
+                  "survey:15",
+                  "survey:16",
+                  "survey:17",
+                  "survey:18",
+                  "survey:19",
+                  "survey:2",
+                  "survey:20",
+                  "survey:21",
+                  "survey:22",
+                  "survey:23",
+                  "survey:24",
+                  "survey:25",
+                  "survey:26",
+                  "survey:27",
+                  "survey:28",
+                  "survey:29",
+                  "survey:3",
+                  "survey:30",
+                  "survey:31",
+                  "survey:32",
+                  "survey:33",
+                  "survey:34",
+                  "survey:35",
+                  "survey:36",
+                  "survey:4",
+                  "survey:41",
+                  "survey:5",
+                  "survey:6",
+                  "survey:7",
+                  "survey:8",
+                  "survey:9"
+                ],
+                "refute": [
+                  "survey:1",
+                  "survey:10",
+                  "survey:11",
+                  "survey:12",
+                  "survey:13",
+                  "survey:14",
+                  "survey:15",
+                  "survey:16",
+                  "survey:17",
+                  "survey:18",
+                  "survey:19",
+                  "survey:2",
+                  "survey:20",
+                  "survey:21",
+                  "survey:22",
+                  "survey:23",
+                  "survey:24",
+                  "survey:25",
+                  "survey:26",
+                  "survey:27",
+                  "survey:28",
+                  "survey:29",
+                  "survey:3",
+                  "survey:30",
+                  "survey:31",
+                  "survey:32",
+                  "survey:33",
+                  "survey:34",
+                  "survey:35",
+                  "survey:36",
+                  "survey:37",
+                  "survey:38",
+                  "survey:39",
+                  "survey:4",
+                  "survey:5",
+                  "survey:6",
+                  "survey:7",
+                  "survey:8",
+                  "survey:9"
+                ]
+              }
+            }
+          }
+        },
+        "one-partition-unexamined": {
+          "utterance": {
+            "version": 1,
+            "id": 8435,
+            "kind": "request",
+            "fields": {
+              "action": "open.language/1",
+              "context": 1165043151,
+              "value": {
+                "act": "ask",
+                "ask": [
+                  "count.exactly",
+                  12,
+                  {
+                    "?unit": "survey_units"
+                  },
+                  [
+                    "and",
+                    [
+                      "listed_in",
+                      "?unit",
+                      "G8柜子@1000"
+                    ],
+                    [
+                      "contains",
+                      "G8柜子",
+                      "?unit"
+                    ],
+                    [
+                      "instance_of",
+                      "?unit",
+                      "餐用实体碗"
+                    ]
+                  ]
+                ]
+              },
+              "x-awlp-domains": "78e193ad9ba40d8b6dd5d5ac23418131",
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          },
+          "reply": {
+            "version": 1,
+            "id": 9435,
+            "kind": "error",
+            "fields": {
+              "context": 8435,
+              "detail": "survey-scope-unverified"
+            }
+          }
+        }
+      }
+    }
+  }
+}

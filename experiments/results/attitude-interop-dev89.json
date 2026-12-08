@@ -1,0 +1,1633 @@
+{
+  "version": "0.2.0.dev89",
+  "date": "2026-12-04",
+  "seed": null,
+  "model": "offline AWLP dev77 reference engine",
+  "model_tokens": null,
+  "receiver_version": "0.2.0.dev77",
+  "command": "With PYTHONPATH=runs/language-dev77/installed, python runs/language-dev89/verify_attitude.py --legacy",
+  "sessions": {
+    "01-07": {
+      "statement": {
+        "assertion": {
+          "version": 1,
+          "id": 1662838010,
+          "kind": "ack",
+          "fields": {
+            "context": 8902,
+            "value": {
+              "act": "assert"
+            },
+            "state": "received"
+          }
+        }
+      },
+      "question": {
+        "explicit-attitude": {
+          "version": 1,
+          "id": 864811586,
+          "kind": "ack",
+          "fields": {
+            "context": 8903,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "fact:0",
+                "fact:1",
+                "fact:2",
+                "fact:3",
+                "fact:4"
+              ]
+            }
+          }
+        },
+        "attitude-disputed": {
+          "version": 1,
+          "id": 213963710,
+          "kind": "ack",
+          "fields": {
+            "context": 8903,
+            "state": "both",
+            "value": {
+              "state": "both",
+              "support": [
+                "fact:0",
+                "fact:1",
+                "fact:2",
+                "fact:3",
+                "fact:4"
+              ],
+              "refute": [
+                "fact:5"
+              ]
+            }
+          }
+        },
+        "explicitly-denied": {
+          "version": 1,
+          "id": 2304415608,
+          "kind": "ack",
+          "fields": {
+            "context": 8903,
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "fact:4"
+              ]
+            }
+          }
+        },
+        "no-record": {
+          "version": 1,
+          "id": 629682269,
+          "kind": "ack",
+          "fields": {
+            "context": 8903,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "agent_of",
+                  "本句说话者",
+                  "当时的回家判断"
+                ],
+                [
+                  "before",
+                  "当时的回家判断",
+                  "本次发话"
+                ],
+                [
+                  "describes",
+                  "当时的回家判断",
+                  "awlp-quote/1:[\"and\",[\"happens\",\"所指回家事件\"],[\"agent_of\",\"小林\",\"所指回家事件\"],[\"instance_of\",\"所指回家事件\",\"回家\"],[\"before\",\"所指回家事件\",\"当时的回家判断\"]]"
+                ],
+                [
+                  "happens",
+                  "当时的回家判断"
+                ],
+                [
+                  "instance_of",
+                  "当时的回家判断",
+                  "曾持有所引命题的信念"
+                ]
+              ]
+            }
+          }
+        },
+        "different-holder": {
+          "version": 1,
+          "id": 2767959300,
+          "kind": "ack",
+          "fields": {
+            "context": 8903,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "agent_of",
+                  "本句说话者",
+                  "当时的回家判断"
+                ]
+              ]
+            }
+          }
+        },
+        "different-proposition": {
+          "version": 1,
+          "id": 1993255924,
+          "kind": "ack",
+          "fields": {
+            "context": 8903,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "describes",
+                  "当时的回家判断",
+                  "awlp-quote/1:[\"and\",[\"happens\",\"所指回家事件\"],[\"agent_of\",\"小林\",\"所指回家事件\"],[\"instance_of\",\"所指回家事件\",\"回家\"],[\"before\",\"所指回家事件\",\"当时的回家判断\"]]"
+                ]
+              ]
+            }
+          }
+        },
+        "only-content-confirmed": {
+          "version": 1,
+          "id": 1805853702,
+          "kind": "ack",
+          "fields": {
+            "context": 8903,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "agent_of",
+                  "本句说话者",
+                  "当时的回家判断"
+                ],
+                [
+                  "before",
+                  "当时的回家判断",
+                  "本次发话"
+                ],
+                [
+                  "describes",
+                  "当时的回家判断",
+                  "awlp-quote/1:[\"and\",[\"happens\",\"所指回家事件\"],[\"agent_of\",\"小林\",\"所指回家事件\"],[\"instance_of\",\"所指回家事件\",\"回家\"],[\"before\",\"所指回家事件\",\"当时的回家判断\"]]"
+                ],
+                [
+                  "happens",
+                  "当时的回家判断"
+                ],
+                [
+                  "instance_of",
+                  "当时的回家判断",
+                  "曾持有所引命题的信念"
+                ]
+              ]
+            }
+          }
+        },
+        "attitude-with-contrary-world-evidence": {
+          "version": 1,
+          "id": 742209450,
+          "kind": "ack",
+          "fields": {
+            "context": 8903,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "fact:0",
+                "fact:1",
+                "fact:2",
+                "fact:3",
+                "fact:4"
+              ]
+            }
+          }
+        },
+        "unqualified-current-belief": {
+          "version": 1,
+          "id": 251328826,
+          "kind": "ack",
+          "fields": {
+            "context": 8903,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "agent_of",
+                  "本句说话者",
+                  "当时的回家判断"
+                ],
+                [
+                  "before",
+                  "当时的回家判断",
+                  "本次发话"
+                ],
+                [
+                  "describes",
+                  "当时的回家判断",
+                  "awlp-quote/1:[\"and\",[\"happens\",\"所指回家事件\"],[\"agent_of\",\"小林\",\"所指回家事件\"],[\"instance_of\",\"所指回家事件\",\"回家\"],[\"before\",\"所指回家事件\",\"当时的回家判断\"]]"
+                ],
+                [
+                  "happens",
+                  "当时的回家判断"
+                ],
+                [
+                  "instance_of",
+                  "当时的回家判断",
+                  "曾持有所引命题的信念"
+                ]
+              ]
+            }
+          }
+        },
+        "different-reference-utterance": {
+          "version": 1,
+          "id": 3952552783,
+          "kind": "ack",
+          "fields": {
+            "context": 8903,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "before",
+                  "当时的回家判断",
+                  "本次发话"
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "content-query": {
+        "only-attitude": {
+          "version": 1,
+          "id": 555257812,
+          "kind": "ack",
+          "fields": {
+            "context": 8951,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "agent_of",
+                  "小林",
+                  "所指回家事件"
+                ],
+                [
+                  "before",
+                  "所指回家事件",
+                  "当时的回家判断"
+                ],
+                [
+                  "happens",
+                  "所指回家事件"
+                ],
+                [
+                  "instance_of",
+                  "所指回家事件",
+                  "回家"
+                ]
+              ]
+            }
+          }
+        },
+        "content-confirmed": {
+          "version": 1,
+          "id": 3707330845,
+          "kind": "ack",
+          "fields": {
+            "context": 8951,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "content:0",
+                "content:1",
+                "content:2",
+                "content:3"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "04-07": {
+      "statement": {
+        "assertion": {
+          "version": 1,
+          "id": 2614127801,
+          "kind": "ack",
+          "fields": {
+            "context": 8904,
+            "value": {
+              "act": "assert"
+            },
+            "state": "received"
+          }
+        }
+      },
+      "question": {
+        "explicit-attitude": {
+          "version": 1,
+          "id": 2697005651,
+          "kind": "ack",
+          "fields": {
+            "context": 8905,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "fact:0",
+                "fact:1",
+                "fact:2",
+                "fact:3"
+              ]
+            }
+          }
+        },
+        "attitude-disputed": {
+          "version": 1,
+          "id": 2791861599,
+          "kind": "ack",
+          "fields": {
+            "context": 8905,
+            "state": "both",
+            "value": {
+              "state": "both",
+              "support": [
+                "fact:0",
+                "fact:1",
+                "fact:2",
+                "fact:3"
+              ],
+              "refute": [
+                "fact:4"
+              ]
+            }
+          }
+        },
+        "explicitly-denied": {
+          "version": 1,
+          "id": 2255847437,
+          "kind": "ack",
+          "fields": {
+            "context": 8905,
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "fact:3"
+              ]
+            }
+          }
+        },
+        "no-record": {
+          "version": 1,
+          "id": 2553004712,
+          "kind": "ack",
+          "fields": {
+            "context": 8905,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "agent_of",
+                  "本句说话者",
+                  "这笔报销的怀疑记录"
+                ],
+                [
+                  "describes",
+                  "这笔报销的怀疑记录",
+                  "awlp-quote/1:[\"measured\",\"这笔报销\",\"截至发话的提交总次数\",2,\"次\"]"
+                ],
+                [
+                  "instance_of",
+                  "这笔报销的怀疑记录",
+                  "倾向怀疑所引命题为真的状态"
+                ],
+                [
+                  "uncertain_about",
+                  "本句说话者",
+                  "awlp-quote/1:[\"measured\",\"这笔报销\",\"截至发话的提交总次数\",2,\"次\"]"
+                ]
+              ]
+            }
+          }
+        },
+        "different-holder": {
+          "version": 1,
+          "id": 3070270424,
+          "kind": "ack",
+          "fields": {
+            "context": 8905,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "agent_of",
+                  "本句说话者",
+                  "这笔报销的怀疑记录"
+                ],
+                [
+                  "uncertain_about",
+                  "本句说话者",
+                  "awlp-quote/1:[\"measured\",\"这笔报销\",\"截至发话的提交总次数\",2,\"次\"]"
+                ]
+              ]
+            }
+          }
+        },
+        "different-proposition": {
+          "version": 1,
+          "id": 692431279,
+          "kind": "ack",
+          "fields": {
+            "context": 8905,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "describes",
+                  "这笔报销的怀疑记录",
+                  "awlp-quote/1:[\"measured\",\"这笔报销\",\"截至发话的提交总次数\",2,\"次\"]"
+                ],
+                [
+                  "uncertain_about",
+                  "本句说话者",
+                  "awlp-quote/1:[\"measured\",\"这笔报销\",\"截至发话的提交总次数\",2,\"次\"]"
+                ]
+              ]
+            }
+          }
+        },
+        "only-content-confirmed": {
+          "version": 1,
+          "id": 2342080740,
+          "kind": "ack",
+          "fields": {
+            "context": 8905,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "agent_of",
+                  "本句说话者",
+                  "这笔报销的怀疑记录"
+                ],
+                [
+                  "describes",
+                  "这笔报销的怀疑记录",
+                  "awlp-quote/1:[\"measured\",\"这笔报销\",\"截至发话的提交总次数\",2,\"次\"]"
+                ],
+                [
+                  "instance_of",
+                  "这笔报销的怀疑记录",
+                  "倾向怀疑所引命题为真的状态"
+                ],
+                [
+                  "uncertain_about",
+                  "本句说话者",
+                  "awlp-quote/1:[\"measured\",\"这笔报销\",\"截至发话的提交总次数\",2,\"次\"]"
+                ]
+              ]
+            }
+          }
+        },
+        "attitude-with-contrary-world-evidence": {
+          "version": 1,
+          "id": 1152704972,
+          "kind": "ack",
+          "fields": {
+            "context": 8905,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "fact:0",
+                "fact:1",
+                "fact:2",
+                "fact:3"
+              ]
+            }
+          }
+        },
+        "unqualified-current-belief": {
+          "version": 1,
+          "id": 3033531578,
+          "kind": "ack",
+          "fields": {
+            "context": 8905,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "agent_of",
+                  "本句说话者",
+                  "这笔报销的怀疑记录"
+                ],
+                [
+                  "describes",
+                  "这笔报销的怀疑记录",
+                  "awlp-quote/1:[\"measured\",\"这笔报销\",\"截至发话的提交总次数\",2,\"次\"]"
+                ],
+                [
+                  "instance_of",
+                  "这笔报销的怀疑记录",
+                  "倾向怀疑所引命题为真的状态"
+                ],
+                [
+                  "uncertain_about",
+                  "本句说话者",
+                  "awlp-quote/1:[\"measured\",\"这笔报销\",\"截至发话的提交总次数\",2,\"次\"]"
+                ]
+              ]
+            }
+          }
+        },
+        "generic-uncertainty": {
+          "version": 1,
+          "id": 2660514185,
+          "kind": "ack",
+          "fields": {
+            "context": 8905,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "agent_of",
+                  "本句说话者",
+                  "这笔报销的怀疑记录"
+                ],
+                [
+                  "describes",
+                  "这笔报销的怀疑记录",
+                  "awlp-quote/1:[\"measured\",\"这笔报销\",\"截至发话的提交总次数\",2,\"次\"]"
+                ],
+                [
+                  "instance_of",
+                  "这笔报销的怀疑记录",
+                  "倾向怀疑所引命题为真的状态"
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "content-query": {
+        "only-attitude": {
+          "version": 1,
+          "id": 114138652,
+          "kind": "ack",
+          "fields": {
+            "context": 8952,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "measured",
+                  "这笔报销",
+                  "截至发话的提交总次数",
+                  2,
+                  "次"
+                ]
+              ]
+            }
+          }
+        },
+        "content-confirmed": {
+          "version": 1,
+          "id": 1767073238,
+          "kind": "ack",
+          "fields": {
+            "context": 8952,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "content:0"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "05-07": {
+      "statement": {
+        "assertion": {
+          "version": 1,
+          "id": 3794243617,
+          "kind": "ack",
+          "fields": {
+            "context": 8906,
+            "value": {
+              "act": "assert"
+            },
+            "state": "received"
+          }
+        }
+      },
+      "question": {
+        "explicit-attitude": {
+          "version": 1,
+          "id": 3557192956,
+          "kind": "ack",
+          "fields": {
+            "context": 8907,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "fact:0",
+                "fact:1",
+                "fact:2",
+                "fact:3"
+              ]
+            }
+          }
+        },
+        "attitude-disputed": {
+          "version": 1,
+          "id": 61594114,
+          "kind": "ack",
+          "fields": {
+            "context": 8907,
+            "state": "both",
+            "value": {
+              "state": "both",
+              "support": [
+                "fact:0",
+                "fact:1",
+                "fact:2",
+                "fact:3"
+              ],
+              "refute": [
+                "fact:4"
+              ]
+            }
+          }
+        },
+        "explicitly-denied": {
+          "version": 1,
+          "id": 90742789,
+          "kind": "ack",
+          "fields": {
+            "context": 8907,
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "fact:3"
+              ]
+            }
+          }
+        },
+        "no-record": {
+          "version": 1,
+          "id": 3231109313,
+          "kind": "ack",
+          "fields": {
+            "context": 8907,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "agent_of",
+                  "本句说话者",
+                  "昨晚告警的怀疑记录"
+                ],
+                [
+                  "describes",
+                  "昨晚告警的怀疑记录",
+                  "awlp-quote/1:[\"and\",[\"instance_of\",\"昨晚的这次告警\",\"误报\"],[\"during\",\"昨晚的这次告警\",\"相对于本次发话的昨晚\"]]"
+                ],
+                [
+                  "instance_of",
+                  "昨晚告警的怀疑记录",
+                  "倾向怀疑所引命题为真的状态"
+                ],
+                [
+                  "uncertain_about",
+                  "本句说话者",
+                  "awlp-quote/1:[\"and\",[\"instance_of\",\"昨晚的这次告警\",\"误报\"],[\"during\",\"昨晚的这次告警\",\"相对于本次发话的昨晚\"]]"
+                ]
+              ]
+            }
+          }
+        },
+        "different-holder": {
+          "version": 1,
+          "id": 2907473473,
+          "kind": "ack",
+          "fields": {
+            "context": 8907,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "agent_of",
+                  "本句说话者",
+                  "昨晚告警的怀疑记录"
+                ],
+                [
+                  "uncertain_about",
+                  "本句说话者",
+                  "awlp-quote/1:[\"and\",[\"instance_of\",\"昨晚的这次告警\",\"误报\"],[\"during\",\"昨晚的这次告警\",\"相对于本次发话的昨晚\"]]"
+                ]
+              ]
+            }
+          }
+        },
+        "different-proposition": {
+          "version": 1,
+          "id": 3616081777,
+          "kind": "ack",
+          "fields": {
+            "context": 8907,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "describes",
+                  "昨晚告警的怀疑记录",
+                  "awlp-quote/1:[\"and\",[\"instance_of\",\"昨晚的这次告警\",\"误报\"],[\"during\",\"昨晚的这次告警\",\"相对于本次发话的昨晚\"]]"
+                ],
+                [
+                  "uncertain_about",
+                  "本句说话者",
+                  "awlp-quote/1:[\"and\",[\"instance_of\",\"昨晚的这次告警\",\"误报\"],[\"during\",\"昨晚的这次告警\",\"相对于本次发话的昨晚\"]]"
+                ]
+              ]
+            }
+          }
+        },
+        "only-content-confirmed": {
+          "version": 1,
+          "id": 3452659724,
+          "kind": "ack",
+          "fields": {
+            "context": 8907,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "agent_of",
+                  "本句说话者",
+                  "昨晚告警的怀疑记录"
+                ],
+                [
+                  "describes",
+                  "昨晚告警的怀疑记录",
+                  "awlp-quote/1:[\"and\",[\"instance_of\",\"昨晚的这次告警\",\"误报\"],[\"during\",\"昨晚的这次告警\",\"相对于本次发话的昨晚\"]]"
+                ],
+                [
+                  "instance_of",
+                  "昨晚告警的怀疑记录",
+                  "倾向怀疑所引命题为真的状态"
+                ],
+                [
+                  "uncertain_about",
+                  "本句说话者",
+                  "awlp-quote/1:[\"and\",[\"instance_of\",\"昨晚的这次告警\",\"误报\"],[\"during\",\"昨晚的这次告警\",\"相对于本次发话的昨晚\"]]"
+                ]
+              ]
+            }
+          }
+        },
+        "attitude-with-contrary-world-evidence": {
+          "version": 1,
+          "id": 375441468,
+          "kind": "ack",
+          "fields": {
+            "context": 8907,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "fact:0",
+                "fact:1",
+                "fact:2",
+                "fact:3"
+              ]
+            }
+          }
+        },
+        "unqualified-current-belief": {
+          "version": 1,
+          "id": 2533347394,
+          "kind": "ack",
+          "fields": {
+            "context": 8907,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "agent_of",
+                  "本句说话者",
+                  "昨晚告警的怀疑记录"
+                ],
+                [
+                  "describes",
+                  "昨晚告警的怀疑记录",
+                  "awlp-quote/1:[\"and\",[\"instance_of\",\"昨晚的这次告警\",\"误报\"],[\"during\",\"昨晚的这次告警\",\"相对于本次发话的昨晚\"]]"
+                ],
+                [
+                  "instance_of",
+                  "昨晚告警的怀疑记录",
+                  "倾向怀疑所引命题为真的状态"
+                ],
+                [
+                  "uncertain_about",
+                  "本句说话者",
+                  "awlp-quote/1:[\"and\",[\"instance_of\",\"昨晚的这次告警\",\"误报\"],[\"during\",\"昨晚的这次告警\",\"相对于本次发话的昨晚\"]]"
+                ]
+              ]
+            }
+          }
+        },
+        "generic-uncertainty": {
+          "version": 1,
+          "id": 1659198452,
+          "kind": "ack",
+          "fields": {
+            "context": 8907,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "agent_of",
+                  "本句说话者",
+                  "昨晚告警的怀疑记录"
+                ],
+                [
+                  "describes",
+                  "昨晚告警的怀疑记录",
+                  "awlp-quote/1:[\"and\",[\"instance_of\",\"昨晚的这次告警\",\"误报\"],[\"during\",\"昨晚的这次告警\",\"相对于本次发话的昨晚\"]]"
+                ],
+                [
+                  "instance_of",
+                  "昨晚告警的怀疑记录",
+                  "倾向怀疑所引命题为真的状态"
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "content-query": {
+        "only-attitude": {
+          "version": 1,
+          "id": 1299469554,
+          "kind": "ack",
+          "fields": {
+            "context": 8953,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "during",
+                  "昨晚的这次告警",
+                  "相对于本次发话的昨晚"
+                ],
+                [
+                  "instance_of",
+                  "昨晚的这次告警",
+                  "误报"
+                ]
+              ]
+            }
+          }
+        },
+        "content-confirmed": {
+          "version": 1,
+          "id": 3953670530,
+          "kind": "ack",
+          "fields": {
+            "context": 8953,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "content:0",
+                "content:1"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "06-07": {
+      "statement": {
+        "assertion": {
+          "version": 1,
+          "id": 2838926305,
+          "kind": "ack",
+          "fields": {
+            "context": 8908,
+            "value": {
+              "act": "assert"
+            },
+            "state": "received"
+          }
+        }
+      },
+      "question": {
+        "explicit-attitude": {
+          "version": 1,
+          "id": 1820612622,
+          "kind": "ack",
+          "fields": {
+            "context": 8909,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "fact:0"
+              ]
+            }
+          }
+        },
+        "attitude-disputed": {
+          "version": 1,
+          "id": 556237056,
+          "kind": "ack",
+          "fields": {
+            "context": 8909,
+            "state": "both",
+            "value": {
+              "state": "both",
+              "support": [
+                "fact:0"
+              ],
+              "refute": [
+                "fact:1"
+              ]
+            }
+          }
+        },
+        "explicitly-denied": {
+          "version": 1,
+          "id": 4269497284,
+          "kind": "ack",
+          "fields": {
+            "context": 8909,
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "fact:0"
+              ]
+            }
+          }
+        },
+        "no-record": {
+          "version": 1,
+          "id": 4153520288,
+          "kind": "ack",
+          "fields": {
+            "context": 8909,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "believes",
+                  "本句说话者",
+                  "awlp-quote/1:[\"exists.open\",\"?substance\",[\"instance_of\",\"?substance\",\"物质类别\"],[\"and\",[\"source_of\",\"?substance\",\"所指峰甲\"],[\"source_of\",\"?substance\",\"所指峰乙\"]]]"
+                ]
+              ]
+            }
+          }
+        },
+        "different-holder": {
+          "version": 1,
+          "id": 307506588,
+          "kind": "ack",
+          "fields": {
+            "context": 8909,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "believes",
+                  "本句说话者",
+                  "awlp-quote/1:[\"exists.open\",\"?substance\",[\"instance_of\",\"?substance\",\"物质类别\"],[\"and\",[\"source_of\",\"?substance\",\"所指峰甲\"],[\"source_of\",\"?substance\",\"所指峰乙\"]]]"
+                ]
+              ]
+            }
+          }
+        },
+        "different-proposition": {
+          "version": 1,
+          "id": 1113295686,
+          "kind": "ack",
+          "fields": {
+            "context": 8909,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "believes",
+                  "本句说话者",
+                  "awlp-quote/1:[\"exists.open\",\"?substance\",[\"instance_of\",\"?substance\",\"物质类别\"],[\"and\",[\"source_of\",\"?substance\",\"所指峰甲\"],[\"source_of\",\"?substance\",\"所指峰乙\"]]]"
+                ]
+              ]
+            }
+          }
+        },
+        "only-content-confirmed": {
+          "version": 1,
+          "id": 1592754434,
+          "kind": "ack",
+          "fields": {
+            "context": 8909,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "believes",
+                  "本句说话者",
+                  "awlp-quote/1:[\"exists.open\",\"?substance\",[\"instance_of\",\"?substance\",\"物质类别\"],[\"and\",[\"source_of\",\"?substance\",\"所指峰甲\"],[\"source_of\",\"?substance\",\"所指峰乙\"]]]"
+                ]
+              ]
+            }
+          }
+        },
+        "attitude-with-contrary-world-evidence": {
+          "version": 1,
+          "id": 638471570,
+          "kind": "ack",
+          "fields": {
+            "context": 8909,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "fact:0"
+              ]
+            }
+          }
+        }
+      },
+      "content-query": {
+        "only-attitude": {
+          "version": 1,
+          "id": 1604615087,
+          "kind": "ack",
+          "fields": {
+            "context": 8954,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          }
+        },
+        "content-confirmed": {
+          "version": 1,
+          "id": 669274184,
+          "kind": "ack",
+          "fields": {
+            "context": 8954,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "content:0",
+                "content:1",
+                "content:2"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "08-07": {
+      "statement": {
+        "assertion": {
+          "version": 1,
+          "id": 2212359475,
+          "kind": "ack",
+          "fields": {
+            "context": 8910,
+            "value": {
+              "act": "assert"
+            },
+            "state": "received"
+          }
+        }
+      },
+      "question": {
+        "explicit-attitude": {
+          "version": 1,
+          "id": 3666099988,
+          "kind": "ack",
+          "fields": {
+            "context": 8911,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "fact:0",
+                "fact:1",
+                "fact:2",
+                "fact:3",
+                "fact:4"
+              ]
+            }
+          }
+        },
+        "attitude-disputed": {
+          "version": 1,
+          "id": 913841656,
+          "kind": "ack",
+          "fields": {
+            "context": 8911,
+            "state": "both",
+            "value": {
+              "state": "both",
+              "support": [
+                "fact:0",
+                "fact:1",
+                "fact:2",
+                "fact:3",
+                "fact:4"
+              ],
+              "refute": [
+                "fact:5"
+              ]
+            }
+          }
+        },
+        "explicitly-denied": {
+          "version": 1,
+          "id": 755544625,
+          "kind": "ack",
+          "fields": {
+            "context": 8911,
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "fact:4"
+              ]
+            }
+          }
+        },
+        "no-record": {
+          "version": 1,
+          "id": 113412117,
+          "kind": "ack",
+          "fields": {
+            "context": 8911,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "agent_of",
+                  "本句说话者",
+                  "当时的约分判断"
+                ],
+                [
+                  "before",
+                  "当时的约分判断",
+                  "本次发话"
+                ],
+                [
+                  "describes",
+                  "当时的约分判断",
+                  "awlp-quote/1:[\"and\",[\"learned\",\"参与者甲\",\"分数约分的理解与操作\"],[\"learned\",\"参与者乙\",\"分数约分的理解与操作\"]]"
+                ],
+                [
+                  "happens",
+                  "当时的约分判断"
+                ],
+                [
+                  "instance_of",
+                  "当时的约分判断",
+                  "曾持有所引命题的信念"
+                ]
+              ]
+            }
+          }
+        },
+        "different-holder": {
+          "version": 1,
+          "id": 2416034943,
+          "kind": "ack",
+          "fields": {
+            "context": 8911,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "agent_of",
+                  "本句说话者",
+                  "当时的约分判断"
+                ]
+              ]
+            }
+          }
+        },
+        "different-proposition": {
+          "version": 1,
+          "id": 1205360548,
+          "kind": "ack",
+          "fields": {
+            "context": 8911,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "describes",
+                  "当时的约分判断",
+                  "awlp-quote/1:[\"and\",[\"learned\",\"参与者甲\",\"分数约分的理解与操作\"],[\"learned\",\"参与者乙\",\"分数约分的理解与操作\"]]"
+                ]
+              ]
+            }
+          }
+        },
+        "only-content-confirmed": {
+          "version": 1,
+          "id": 2514944968,
+          "kind": "ack",
+          "fields": {
+            "context": 8911,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "agent_of",
+                  "本句说话者",
+                  "当时的约分判断"
+                ],
+                [
+                  "before",
+                  "当时的约分判断",
+                  "本次发话"
+                ],
+                [
+                  "describes",
+                  "当时的约分判断",
+                  "awlp-quote/1:[\"and\",[\"learned\",\"参与者甲\",\"分数约分的理解与操作\"],[\"learned\",\"参与者乙\",\"分数约分的理解与操作\"]]"
+                ],
+                [
+                  "happens",
+                  "当时的约分判断"
+                ],
+                [
+                  "instance_of",
+                  "当时的约分判断",
+                  "曾持有所引命题的信念"
+                ]
+              ]
+            }
+          }
+        },
+        "attitude-with-contrary-world-evidence": {
+          "version": 1,
+          "id": 2416515040,
+          "kind": "ack",
+          "fields": {
+            "context": 8911,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "fact:0",
+                "fact:1",
+                "fact:2",
+                "fact:3",
+                "fact:4"
+              ]
+            }
+          }
+        },
+        "unqualified-current-belief": {
+          "version": 1,
+          "id": 2953878889,
+          "kind": "ack",
+          "fields": {
+            "context": 8911,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "agent_of",
+                  "本句说话者",
+                  "当时的约分判断"
+                ],
+                [
+                  "before",
+                  "当时的约分判断",
+                  "本次发话"
+                ],
+                [
+                  "describes",
+                  "当时的约分判断",
+                  "awlp-quote/1:[\"and\",[\"learned\",\"参与者甲\",\"分数约分的理解与操作\"],[\"learned\",\"参与者乙\",\"分数约分的理解与操作\"]]"
+                ],
+                [
+                  "happens",
+                  "当时的约分判断"
+                ],
+                [
+                  "instance_of",
+                  "当时的约分判断",
+                  "曾持有所引命题的信念"
+                ]
+              ]
+            }
+          }
+        },
+        "different-reference-utterance": {
+          "version": 1,
+          "id": 2779839052,
+          "kind": "ack",
+          "fields": {
+            "context": 8911,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "before",
+                  "当时的约分判断",
+                  "本次发话"
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "content-query": {
+        "only-attitude": {
+          "version": 1,
+          "id": 2963694432,
+          "kind": "ack",
+          "fields": {
+            "context": 8955,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "learned",
+                  "参与者乙",
+                  "分数约分的理解与操作"
+                ],
+                [
+                  "learned",
+                  "参与者甲",
+                  "分数约分的理解与操作"
+                ]
+              ]
+            }
+          }
+        },
+        "content-confirmed": {
+          "version": 1,
+          "id": 2111014065,
+          "kind": "ack",
+          "fields": {
+            "context": 8955,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "content:0",
+                "content:1"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "09-07": {
+      "statement": {
+        "assertion": {
+          "version": 1,
+          "id": 1051016604,
+          "kind": "ack",
+          "fields": {
+            "context": 8912,
+            "value": {
+              "act": "assert"
+            },
+            "state": "received"
+          }
+        }
+      },
+      "question": {
+        "explicit-attitude": {
+          "version": 1,
+          "id": 4233830668,
+          "kind": "ack",
+          "fields": {
+            "context": 8913,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "fact:0"
+              ]
+            }
+          }
+        },
+        "attitude-disputed": {
+          "version": 1,
+          "id": 2257308230,
+          "kind": "ack",
+          "fields": {
+            "context": 8913,
+            "state": "both",
+            "value": {
+              "state": "both",
+              "support": [
+                "fact:0"
+              ],
+              "refute": [
+                "fact:1"
+              ]
+            }
+          }
+        },
+        "explicitly-denied": {
+          "version": 1,
+          "id": 997450820,
+          "kind": "ack",
+          "fields": {
+            "context": 8913,
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "fact:0"
+              ]
+            }
+          }
+        },
+        "no-record": {
+          "version": 1,
+          "id": 3054056026,
+          "kind": "ack",
+          "fields": {
+            "context": 8913,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "believes",
+                  "本句说话者",
+                  "awlp-quote/1:[\"valid_for\",\"这条规定\",\"在当前事项中适用于实习生\"]"
+                ]
+              ]
+            }
+          }
+        },
+        "different-holder": {
+          "version": 1,
+          "id": 4266083522,
+          "kind": "ack",
+          "fields": {
+            "context": 8913,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "believes",
+                  "本句说话者",
+                  "awlp-quote/1:[\"valid_for\",\"这条规定\",\"在当前事项中适用于实习生\"]"
+                ]
+              ]
+            }
+          }
+        },
+        "different-proposition": {
+          "version": 1,
+          "id": 1852004377,
+          "kind": "ack",
+          "fields": {
+            "context": 8913,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "believes",
+                  "本句说话者",
+                  "awlp-quote/1:[\"valid_for\",\"这条规定\",\"在当前事项中适用于实习生\"]"
+                ]
+              ]
+            }
+          }
+        },
+        "only-content-confirmed": {
+          "version": 1,
+          "id": 1514957256,
+          "kind": "ack",
+          "fields": {
+            "context": 8913,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "believes",
+                  "本句说话者",
+                  "awlp-quote/1:[\"valid_for\",\"这条规定\",\"在当前事项中适用于实习生\"]"
+                ]
+              ]
+            }
+          }
+        },
+        "attitude-with-contrary-world-evidence": {
+          "version": 1,
+          "id": 2055173604,
+          "kind": "ack",
+          "fields": {
+            "context": 8913,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "fact:0"
+              ]
+            }
+          }
+        }
+      },
+      "content-query": {
+        "only-attitude": {
+          "version": 1,
+          "id": 3636130090,
+          "kind": "ack",
+          "fields": {
+            "context": 8956,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "valid_for",
+                  "这条规定",
+                  "在当前事项中适用于实习生"
+                ]
+              ]
+            }
+          }
+        },
+        "content-confirmed": {
+          "version": 1,
+          "id": 2681868716,
+          "kind": "ack",
+          "fields": {
+            "context": 8956,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "content:0"
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,438 @@
+{
+  "version": "0.2.0.dev49",
+  "python": "3.13.7",
+  "platform": "Windows",
+  "carrier": "brief-meow",
+  "compact_session": true,
+  "model": "scripted HTTP transport substitute",
+  "cases": {
+    "seal": {
+      "events": [
+        {
+          "request": {
+            "version": 1,
+            "id": 1936931833,
+            "kind": "hello",
+            "fields": {
+              "sender": "A",
+              "versions": [
+                1
+              ],
+              "action": "logic.dialogue/1",
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8",
+              "x-awlp-compact-open": 1,
+              "x-awlp-compact-turns": 1,
+              "x-awlp-definitions": 1,
+              "x-awlp-indexed-definitions": 1
+            }
+          },
+          "reply": {
+            "version": 1,
+            "id": 1936931834,
+            "kind": "ack",
+            "fields": {
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8",
+              "x-awlp-compact-open": 1,
+              "x-awlp-compact-turns": 1,
+              "x-awlp-definitions": 1,
+              "x-awlp-indexed-definitions": 1,
+              "state": "ready",
+              "context": 1936931833,
+              "x-awlp-session": 1936931833
+            }
+          }
+        },
+        {
+          "request": {
+            "version": 1,
+            "id": 1936931835,
+            "kind": "request",
+            "fields": {
+              "context": 1936931834,
+              "x-awlp-session": 1936931833,
+              "action": "logic.dialogue.define/1",
+              "value": [
+                {
+                  "body": [
+                    "and",
+                    [
+                      "wet",
+                      "?film"
+                    ],
+                    [
+                      "intact",
+                      "?seal"
+                    ]
+                  ],
+                  "name": "涂膜闩",
+                  "params": [
+                    "?film",
+                    "?seal"
+                  ]
+                }
+              ]
+            }
+          },
+          "reply": {
+            "version": 1,
+            "id": 1936931836,
+            "kind": "ack",
+            "fields": {
+              "context": 1936931835,
+              "x-awlp-session": 1936931833,
+              "state": "defined",
+              "value": "384f18487b44ddadf4a40e0c3b3e6070"
+            }
+          }
+        },
+        {
+          "request": {
+            "version": 1,
+            "id": 1936931837,
+            "kind": "request",
+            "fields": {
+              "context": 1936931836,
+              "x-awlp-session": 1936931833,
+              "action": "logic.dialogue.ask-indexed/1",
+              "value": {
+                "ask": [
+                  "$def",
+                  0,
+                  "M1",
+                  "S1"
+                ]
+              },
+              "x-awlp-definition-ref": 1936931836
+            }
+          },
+          "reply": {
+            "version": 1,
+            "id": 1936931838,
+            "kind": "ack",
+            "fields": {
+              "context": 1936931837,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "intact",
+                    "S1"
+                  ]
+                ]
+              },
+              "x-awlp-session": 1936931833
+            }
+          }
+        },
+        {
+          "request": {
+            "version": 1,
+            "id": 1936931839,
+            "kind": "request",
+            "fields": {
+              "context": 1936931838,
+              "x-awlp-session": 1936931833,
+              "action": "logic.dialogue.supply/1",
+              "value": [
+                [
+                  "intact",
+                  "S1"
+                ]
+              ]
+            }
+          },
+          "reply": {
+            "version": 1,
+            "id": 1936931840,
+            "kind": "ack",
+            "fields": {
+              "context": 1936931839,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "peer_private_film",
+                  "premise:0"
+                ]
+              },
+              "x-awlp-session": 1936931833
+            }
+          }
+        },
+        {
+          "request": {
+            "version": 1,
+            "id": 1936931841,
+            "kind": "close",
+            "fields": {
+              "context": 1936931840,
+              "x-awlp-session": 1936931833
+            }
+          },
+          "reply": {
+            "version": 1,
+            "id": 1936931842,
+            "kind": "ack",
+            "fields": {
+              "context": 1936931841,
+              "x-awlp-session": 1936931833,
+              "state": "closed"
+            }
+          }
+        }
+      ],
+      "result": {
+        "version": 1,
+        "id": 1936931840,
+        "kind": "ack",
+        "fields": {
+          "context": 1936931839,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer_private_film",
+              "premise:0"
+            ]
+          },
+          "x-awlp-session": 1936931833
+        }
+      },
+      "evidence_rounds": 1,
+      "unresolved": [],
+      "draft": {
+        "schema": "awlp.goal-draft/1",
+        "lexicon": "b33b0d0704e951475ba749e2621bcaf8",
+        "status": "ready",
+        "goal": {
+          "ask": [
+            "涂膜闩",
+            "M1",
+            "S1"
+          ],
+          "define": [
+            {
+              "body": [
+                "and",
+                [
+                  "wet",
+                  "?film"
+                ],
+                [
+                  "intact",
+                  "?seal"
+                ]
+              ],
+              "name": "涂膜闩",
+              "params": [
+                "?film",
+                "?seal"
+              ]
+            }
+          ]
+        },
+        "domains": null
+      },
+      "request_audio_seconds": 127.38,
+      "reply_audio_seconds": 111.54
+    },
+    "prints": {
+      "events": [
+        {
+          "request": {
+            "version": 1,
+            "id": 604923035,
+            "kind": "hello",
+            "fields": {
+              "sender": "A",
+              "versions": [
+                2
+              ],
+              "action": "logic.dialogue/2",
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8",
+              "x-awlp-compact-open": 1,
+              "x-awlp-compact-turns": 1,
+              "x-awlp-domain-names": [
+                "prints"
+              ],
+              "x-awlp-domains": "957072e338e092a1aceacbf931ccb59b"
+            }
+          },
+          "reply": {
+            "version": 1,
+            "id": 604923036,
+            "kind": "ack",
+            "fields": {
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8",
+              "x-awlp-compact-open": 1,
+              "x-awlp-compact-turns": 1,
+              "x-awlp-domain-names": [
+                "prints"
+              ],
+              "x-awlp-domains": "957072e338e092a1aceacbf931ccb59b",
+              "state": "ready",
+              "context": 604923035,
+              "x-awlp-session": 604923035
+            }
+          }
+        },
+        {
+          "request": {
+            "version": 1,
+            "id": 604923037,
+            "kind": "request",
+            "fields": {
+              "context": 604923036,
+              "x-awlp-session": 604923035,
+              "action": "logic.dialogue.ask/1",
+              "value": {
+                "ask": [
+                  "count.atleast",
+                  2,
+                  {
+                    "?page": "prints"
+                  },
+                  [
+                    "verified_by",
+                    "?page",
+                    "Q1"
+                  ]
+                ]
+              }
+            }
+          },
+          "reply": {
+            "version": 1,
+            "id": 604923038,
+            "kind": "ack",
+            "fields": {
+              "context": 604923037,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "verified_by",
+                    "P2",
+                    "Q1"
+                  ]
+                ]
+              },
+              "x-awlp-session": 604923035
+            }
+          }
+        },
+        {
+          "request": {
+            "version": 1,
+            "id": 604923039,
+            "kind": "request",
+            "fields": {
+              "context": 604923038,
+              "x-awlp-session": 604923035,
+              "action": "logic.dialogue.supply/1",
+              "value": [
+                [
+                  "verified_by",
+                  "P2",
+                  "Q1"
+                ]
+              ]
+            }
+          },
+          "reply": {
+            "version": 1,
+            "id": 604923040,
+            "kind": "ack",
+            "fields": {
+              "context": 604923039,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "peer_private_first_print",
+                  "premise:0"
+                ]
+              },
+              "x-awlp-session": 604923035
+            }
+          }
+        },
+        {
+          "request": {
+            "version": 1,
+            "id": 604923041,
+            "kind": "close",
+            "fields": {
+              "context": 604923040,
+              "x-awlp-session": 604923035
+            }
+          },
+          "reply": {
+            "version": 1,
+            "id": 604923042,
+            "kind": "ack",
+            "fields": {
+              "context": 604923041,
+              "x-awlp-session": 604923035,
+              "state": "closed"
+            }
+          }
+        }
+      ],
+      "result": {
+        "version": 1,
+        "id": 604923040,
+        "kind": "ack",
+        "fields": {
+          "context": 604923039,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer_private_first_print",
+              "premise:0"
+            ]
+          },
+          "x-awlp-session": 604923035
+        }
+      },
+      "evidence_rounds": 1,
+      "unresolved": [],
+      "draft": {
+        "schema": "awlp.goal-draft/1",
+        "lexicon": "b33b0d0704e951475ba749e2621bcaf8",
+        "status": "ready",
+        "goal": {
+          "ask": [
+            "count.atleast",
+            2,
+            {
+              "?page": "prints"
+            },
+            [
+              "verified_by",
+              "?page",
+              "Q1"
+            ]
+          ]
+        },
+        "domains": "957072e338e092a1aceacbf931ccb59b"
+      },
+      "request_audio_seconds": 116.16,
+      "reply_audio_seconds": 116.16
+    }
+  },
+  "clarification": {
+    "draft": {
+      "schema": "awlp.goal-draft/1",
+      "lexicon": "b33b0d0704e951475ba749e2621bcaf8",
+      "status": "clarify",
+      "question": "「那里」指哪个地点，要核对哪项检查？"
+    }
+  },
+  "requests": 3,
+  "private_data_sent_to_model": false,
+  "clarification_pcm_bytes": 0
+}

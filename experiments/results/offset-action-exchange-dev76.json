@@ -1,0 +1,759 @@
+{
+  "version": "0.2.0.dev76",
+  "date": "2026-12-02",
+  "model": "local AWLP reference engine",
+  "seed": null,
+  "model_tokens": null,
+  "command": [
+    "python",
+    "examples/language/offset_action_demo.py"
+  ],
+  "action_catalog_sha256": "63fd8922bcbdba5d78fbadb046067615b089e06487441e0318cd2cb4e490af2f",
+  "semantic_acts": {
+    "assertion": 1,
+    "elapsed_time_question": 1,
+    "action_question": 1
+  },
+  "timing": {
+    "id": "06-05",
+    "text": "读数在加热结束三分钟后取得。",
+    "agreement": {
+      "earlier": "同次加热",
+      "later": "本次取得读数",
+      "unit": "second",
+      "offset": 180
+    },
+    "recordings": {
+      "claim": {
+        "decoded": {
+          "version": 1,
+          "id": 761,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "assert",
+              "claim": [
+                "exists.open",
+                "?end",
+                [
+                  "ends_at",
+                  "同次加热",
+                  "?end"
+                ],
+                [
+                  "exists.open",
+                  "?taken",
+                  [
+                    "occurs_at",
+                    "本次取得读数",
+                    "?taken"
+                  ],
+                  [
+                    "eq",
+                    "?taken",
+                    [
+                      "add",
+                      "?end",
+                      180
+                    ]
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 226,
+        "original_speed_seconds": 180.18,
+        "sha256": "fb17c8a69e739f73c68f609c46b623d9c260b7192aca5c1d151e51e6cd483035"
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 762,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "exists.open",
+                "?end",
+                [
+                  "ends_at",
+                  "同次加热",
+                  "?end"
+                ],
+                [
+                  "exists.open",
+                  "?taken",
+                  [
+                    "occurs_at",
+                    "本次取得读数",
+                    "?taken"
+                  ],
+                  [
+                    "eq",
+                    "?taken",
+                    [
+                      "add",
+                      "?end",
+                      180
+                    ]
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 221,
+        "original_speed_seconds": 172.26,
+        "sha256": "a6f5ca56730bcdeb6e1edb3e63f3f5652cf9e5689db7c307a8269efdc0b32d78"
+      }
+    },
+    "receipt": {
+      "decoded": {
+        "version": 1,
+        "id": 1287891882,
+        "kind": "ack",
+        "fields": {
+          "context": 761,
+          "value": {
+            "act": "assert"
+          },
+          "state": "received"
+        }
+      },
+      "canonical_packet_bytes": 45,
+      "original_speed_seconds": 40.26,
+      "sha256": "56aa0b63b621ed26709f32d5c83272e033946993c13148353834ec4c0a9eb8ab"
+    },
+    "trials": {
+      "at-three-minutes": {
+        "receiver_facts": [
+          {
+            "id": "fact:0",
+            "literal": [
+              "ends_at",
+              "同次加热",
+              1000
+            ]
+          },
+          {
+            "id": "fact:1",
+            "literal": [
+              "occurs_at",
+              "本次取得读数",
+              1180
+            ]
+          }
+        ],
+        "reply": {
+          "decoded": {
+            "version": 1,
+            "id": 1646325809,
+            "kind": "ack",
+            "fields": {
+              "context": 762,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "fact:0",
+                  "fact:1"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 64,
+          "original_speed_seconds": 32.34,
+          "sha256": "6bb8ba62520fdb5935c7f841d195dc325bb9df73979317807cbd88c554db9313"
+        }
+      },
+      "one-second-early": {
+        "receiver_facts": [
+          {
+            "id": "fact:0",
+            "literal": [
+              "ends_at",
+              "同次加热",
+              1000
+            ]
+          },
+          {
+            "id": "fact:1",
+            "literal": [
+              "occurs_at",
+              "本次取得读数",
+              1179
+            ]
+          }
+        ],
+        "reply": {
+          "decoded": {
+            "version": 1,
+            "id": 1291838977,
+            "kind": "ack",
+            "fields": {
+              "context": 762,
+              "state": "unknown",
+              "value": {
+                "state": "unknown"
+              }
+            }
+          },
+          "canonical_packet_bytes": 47,
+          "original_speed_seconds": 13.86,
+          "sha256": "b6325ce82e1f06d9216f594ed48f4ee23de87075668cbc4d3646da58c7eb517f"
+        }
+      },
+      "one-second-late": {
+        "receiver_facts": [
+          {
+            "id": "fact:0",
+            "literal": [
+              "ends_at",
+              "同次加热",
+              1000
+            ]
+          },
+          {
+            "id": "fact:1",
+            "literal": [
+              "occurs_at",
+              "本次取得读数",
+              1181
+            ]
+          }
+        ],
+        "reply": {
+          "decoded": {
+            "version": 1,
+            "id": 3214635013,
+            "kind": "ack",
+            "fields": {
+              "context": 762,
+              "state": "unknown",
+              "value": {
+                "state": "unknown"
+              }
+            }
+          },
+          "canonical_packet_bytes": 47,
+          "original_speed_seconds": 13.86,
+          "sha256": "b82546e605e08887b5b77807bcff560c851b9b2046987e466271670bee6c7ac5"
+        }
+      },
+      "planned-only": {
+        "receiver_facts": [
+          {
+            "id": "fact:0",
+            "literal": [
+              "scheduled_for",
+              "同次加热",
+              1000
+            ]
+          },
+          {
+            "id": "fact:1",
+            "literal": [
+              "scheduled_for",
+              "本次取得读数",
+              1180
+            ]
+          }
+        ],
+        "reply": {
+          "decoded": {
+            "version": 1,
+            "id": 3562749428,
+            "kind": "ack",
+            "fields": {
+              "context": 762,
+              "state": "unknown",
+              "value": {
+                "state": "unknown"
+              }
+            }
+          },
+          "canonical_packet_bytes": 47,
+          "original_speed_seconds": 13.86,
+          "sha256": "368f828e47f1b10b8a57c17810f4ea145dfef37dc48d3bf5cf8398bfaa593d76"
+        }
+      },
+      "another-reading": {
+        "receiver_facts": [
+          {
+            "id": "fact:0",
+            "literal": [
+              "ends_at",
+              "同次加热",
+              1000
+            ]
+          },
+          {
+            "id": "fact:1",
+            "literal": [
+              "occurs_at",
+              "其它读数",
+              1180
+            ]
+          }
+        ],
+        "reply": {
+          "decoded": {
+            "version": 1,
+            "id": 3658591169,
+            "kind": "ack",
+            "fields": {
+              "context": 762,
+              "state": "unknown",
+              "value": {
+                "state": "unknown"
+              }
+            }
+          },
+          "canonical_packet_bytes": 47,
+          "original_speed_seconds": 13.86,
+          "sha256": "8b41973ba51deb5a72b99a792f75fb5a95e7d2af794c59b257c204adbba67eea"
+        }
+      },
+      "another-heating": {
+        "receiver_facts": [
+          {
+            "id": "fact:0",
+            "literal": [
+              "ends_at",
+              "其它加热",
+              1000
+            ]
+          },
+          {
+            "id": "fact:1",
+            "literal": [
+              "occurs_at",
+              "本次取得读数",
+              1180
+            ]
+          }
+        ],
+        "reply": {
+          "decoded": {
+            "version": 1,
+            "id": 3396238456,
+            "kind": "ack",
+            "fields": {
+              "context": 762,
+              "state": "unknown",
+              "value": {
+                "state": "unknown"
+              }
+            }
+          },
+          "canonical_packet_bytes": 47,
+          "original_speed_seconds": 13.86,
+          "sha256": "87d256c2a7c6532bc49f98e998a9af25bfb5d0ab12fb4c075958ae5b5acca4b6"
+        }
+      },
+      "position-of-end-required": {
+        "receiver_facts": [
+          {
+            "id": "fact:0",
+            "literal": [
+              "starts_at",
+              "同次加热",
+              1000
+            ]
+          },
+          {
+            "id": "fact:1",
+            "literal": [
+              "occurs_at",
+              "本次取得读数",
+              1180
+            ]
+          }
+        ],
+        "reply": {
+          "decoded": {
+            "version": 1,
+            "id": 828694062,
+            "kind": "ack",
+            "fields": {
+              "context": 762,
+              "state": "unknown",
+              "value": {
+                "state": "unknown"
+              }
+            }
+          },
+          "canonical_packet_bytes": 47,
+          "original_speed_seconds": 13.86,
+          "sha256": "b33d3b605ec4dccb840d75239cf460c778277b4c32fb96e45b212954390d8d33"
+        }
+      },
+      "time-conflict-with-support": {
+        "receiver_facts": [
+          {
+            "id": "fact:0",
+            "literal": [
+              "ends_at",
+              "同次加热",
+              1000
+            ]
+          },
+          {
+            "id": "fact:1",
+            "literal": [
+              "occurs_at",
+              "本次取得读数",
+              1180
+            ]
+          },
+          {
+            "id": "fact:2",
+            "literal": [
+              "not",
+              [
+                "occurs_at",
+                "本次取得读数",
+                1180
+              ]
+            ]
+          },
+          {
+            "id": "fact:3",
+            "literal": [
+              "occurs_at",
+              "本次取得读数",
+              1181
+            ]
+          }
+        ],
+        "reply": {
+          "decoded": {
+            "version": 1,
+            "id": 884550304,
+            "kind": "ack",
+            "fields": {
+              "context": 762,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "fact:0",
+                  "fact:1"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 64,
+          "original_speed_seconds": 32.34,
+          "sha256": "7c67f18106c4c12f62c5915b0f9203c0515906e4448e2bd92ba029a6ef434687"
+        }
+      }
+    }
+  },
+  "action": {
+    "label": "登记入册",
+    "sense": "oewn-01001613-v",
+    "query": {
+      "decoded": {
+        "version": 1,
+        "id": 763,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "and",
+              [
+                "happens",
+                "入藏登记甲"
+              ],
+              [
+                "instance_of",
+                "入藏登记甲",
+                "oewn-01001613-v"
+              ],
+              [
+                "agent_of",
+                "猫甲",
+                "入藏登记甲"
+              ],
+              [
+                "patient_of",
+                "书册乙",
+                "入藏登记甲"
+              ]
+            ]
+          },
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "canonical_packet_bytes": 242,
+      "original_speed_seconds": 180.18,
+      "sha256": "b2a214f7c497656ad24bba7307d7b837573262fcbc0df40f62f147662be5b7bb"
+    },
+    "trials": {
+      "all-evidence": {
+        "receiver_facts": [
+          {
+            "id": "fact:0",
+            "literal": [
+              "happens",
+              "入藏登记甲"
+            ]
+          },
+          {
+            "id": "fact:1",
+            "literal": [
+              "instance_of",
+              "入藏登记甲",
+              "oewn-01001613-v"
+            ]
+          },
+          {
+            "id": "fact:2",
+            "literal": [
+              "agent_of",
+              "猫甲",
+              "入藏登记甲"
+            ]
+          },
+          {
+            "id": "fact:3",
+            "literal": [
+              "patient_of",
+              "书册乙",
+              "入藏登记甲"
+            ]
+          }
+        ],
+        "reply": {
+          "decoded": {
+            "version": 1,
+            "id": 2374967694,
+            "kind": "ack",
+            "fields": {
+              "context": 763,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "fact:0",
+                  "fact:1",
+                  "fact:2",
+                  "fact:3"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 78,
+          "original_speed_seconds": 37.62,
+          "sha256": "cc0916137c511d8c6667025805a75ab64ffb426fa29eb79ab46eaeada1f61804"
+        }
+      },
+      "patient-on-other-event": {
+        "receiver_facts": [
+          {
+            "id": "fact:0",
+            "literal": [
+              "happens",
+              "入藏登记甲"
+            ]
+          },
+          {
+            "id": "fact:1",
+            "literal": [
+              "instance_of",
+              "入藏登记甲",
+              "oewn-01001613-v"
+            ]
+          },
+          {
+            "id": "fact:2",
+            "literal": [
+              "agent_of",
+              "猫甲",
+              "入藏登记甲"
+            ]
+          },
+          {
+            "id": "fact:3",
+            "literal": [
+              "patient_of",
+              "书册乙",
+              "另一次登记"
+            ]
+          }
+        ],
+        "reply": {
+          "decoded": {
+            "version": 1,
+            "id": 2000850329,
+            "kind": "ack",
+            "fields": {
+              "context": 763,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "patient_of",
+                    "书册乙",
+                    "入藏登记甲"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 91,
+          "original_speed_seconds": 50.82,
+          "sha256": "1168a0c53a678a95a54e47814e4a2e3f94c9c082760b88c22e426c2d2a9ed515"
+        }
+      },
+      "wrong-patient-explicitly": {
+        "receiver_facts": [
+          {
+            "id": "fact:0",
+            "literal": [
+              "happens",
+              "入藏登记甲"
+            ]
+          },
+          {
+            "id": "fact:1",
+            "literal": [
+              "instance_of",
+              "入藏登记甲",
+              "oewn-01001613-v"
+            ]
+          },
+          {
+            "id": "fact:2",
+            "literal": [
+              "agent_of",
+              "猫甲",
+              "入藏登记甲"
+            ]
+          },
+          {
+            "id": "fact:3",
+            "literal": [
+              "patient_of",
+              "书册丙",
+              "入藏登记甲"
+            ]
+          },
+          {
+            "id": "fact:4",
+            "literal": [
+              "not",
+              [
+                "patient_of",
+                "书册乙",
+                "入藏登记甲"
+              ]
+            ]
+          }
+        ],
+        "reply": {
+          "decoded": {
+            "version": 1,
+            "id": 2280548225,
+            "kind": "ack",
+            "fields": {
+              "context": 763,
+              "state": "false",
+              "value": {
+                "state": "false",
+                "refute": [
+                  "fact:4"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 58,
+          "original_speed_seconds": 24.42,
+          "sha256": "0e93debf73e997d8c08291753e2b03c6c32f19df457dc54e711b22abadd78a57"
+        }
+      },
+      "both-patient-records": {
+        "receiver_facts": [
+          {
+            "id": "fact:0",
+            "literal": [
+              "happens",
+              "入藏登记甲"
+            ]
+          },
+          {
+            "id": "fact:1",
+            "literal": [
+              "instance_of",
+              "入藏登记甲",
+              "oewn-01001613-v"
+            ]
+          },
+          {
+            "id": "fact:2",
+            "literal": [
+              "agent_of",
+              "猫甲",
+              "入藏登记甲"
+            ]
+          },
+          {
+            "id": "fact:3",
+            "literal": [
+              "patient_of",
+              "书册乙",
+              "入藏登记甲"
+            ]
+          },
+          {
+            "id": "fact:4",
+            "literal": [
+              "not",
+              [
+                "patient_of",
+                "书册乙",
+                "入藏登记甲"
+              ]
+            ]
+          }
+        ],
+        "reply": {
+          "decoded": {
+            "version": 1,
+            "id": 2404524117,
+            "kind": "ack",
+            "fields": {
+              "context": 763,
+              "state": "both",
+              "value": {
+                "state": "both",
+                "support": [
+                  "fact:0",
+                  "fact:1",
+                  "fact:2",
+                  "fact:3"
+                ],
+                "refute": [
+                  "fact:4"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 93,
+          "original_speed_seconds": 40.26,
+          "sha256": "921619d3805c70bba3c08cd584230fc1cc1dde0310662a04365dc8c1618efdd0"
+        }
+      }
+    }
+  }
+}

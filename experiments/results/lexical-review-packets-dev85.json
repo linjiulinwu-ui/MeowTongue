@@ -1,0 +1,107 @@
+{
+  "version": "0.2.0.dev85",
+  "date": "2026-12-04",
+  "seed": null,
+  "model": "local retrieval",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "experiments/lexical_review_packets.py",
+    "--batch",
+    "runs/language-dev84/batch.json",
+    "--tokenizer",
+    "C:/Users/Administrator/.cache/huggingface\\hub\\models--ResembleAI--chatterbox\\snapshots\\5bb1f6ee58e50c3b8d408bc82a6d3740c2db6e18\\tokenizer.json",
+    "--out",
+    "runs/language-dev85/review-packets/dev84.jsonl",
+    "--report",
+    "experiments/results/lexical-review-packets-dev85.json"
+  ],
+  "batch": "runs/language-dev84/batch.json",
+  "baseline_entries": 15710,
+  "candidates": 711,
+  "comparison_limit": 4,
+  "packets": 30,
+  "packet_size": 24,
+  "full_context_utf8_bytes": 3445745,
+  "targeted_context_utf8_bytes": 581068,
+  "packet_sha256": "826c35514c56b6ee3e7eb00e4514e84fbaabf76e987da5e33132180b384e19f0",
+  "known_overlap_results": {
+    "oewn-04154356-n": {
+      "expected_overlap": "oewn-02826892-n",
+      "retrieved": [
+        "oewn-02826892-n",
+        "oewn-02826990-n",
+        "oewn-02826570-n",
+        "oewn-02826652-n"
+      ],
+      "rank": 1
+    },
+    "oewn-04167647-n": {
+      "expected_overlap": "oewn-02707504-n",
+      "retrieved": [
+        "oewn-04237549-n",
+        "oewn-03398985-n",
+        "oewn-04258254-n",
+        "oewn-02707504-n"
+      ],
+      "rank": 4
+    },
+    "oewn-04312348-n": {
+      "expected_overlap": "oewn-02960135-n",
+      "retrieved": [
+        "oewn-02960135-n",
+        "oewn-08336128-n",
+        "oewn-03403962-n",
+        "oewn-10159834-n"
+      ],
+      "rank": 1
+    },
+    "oewn-04551912-n": {
+      "expected_overlap": "oewn-02734905-n",
+      "retrieved": [
+        "oewn-02734905-n",
+        "oewn-03237379-n",
+        "oewn-03523393-n",
+        "oewn-03220783-n"
+      ],
+      "rank": 1
+    },
+    "oewn-04602069-n": {
+      "expected_overlap": "oewn-03640621-n",
+      "retrieved": [
+        "oewn-03640621-n",
+        "oewn-04139912-n",
+        "oewn-14651424-n",
+        "oewn-14881888-n"
+      ],
+      "rank": 1
+    },
+    "oewn-03890990-n": {
+      "expected_overlap": "oewn-04495786-n",
+      "retrieved": [
+        "oewn-04495786-n",
+        "oewn-05569023-n",
+        "oewn-03693931-n",
+        "oewn-02466958-n"
+      ],
+      "rank": 1
+    },
+    "oewn-14903398-n": {
+      "expected_overlap": "oewn-03441459-n",
+      "retrieved": [
+        "oewn-03441459-n",
+        "oewn-03441327-n",
+        "oewn-03877202-n",
+        "oewn-02855619-n"
+      ],
+      "rank": 1
+    }
+  },
+  "admitted_fixed_entries": 0,
+  "proxy_tokenizer": {
+    "name": "tokenizer.json",
+    "sha256": "d71e3a44eabb1784df9a68e9f95b251ecbf1a7af6a9f50835856b2ca9d8c14a5",
+    "full_context_tokens": 1907251,
+    "targeted_context_tokens": 300319
+  }
+}

@@ -1,0 +1,6223 @@
+{
+  "version": "0.2.0.dev96",
+  "date": "2026-12-04",
+  "seed": null,
+  "model": "independent local AWLP reference receivers",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "examples/language/polarity_order_demo.py"
+  ],
+  "corpus_sha256": "894b49179e04033348b25b33c14fb091b3e8024f365bef9da3eb0a8a3e50909c",
+  "exchanges": [
+    {
+      "id": "02-02",
+      "text": "这趟车不停南站。",
+      "primary": {
+        "decoded": {
+          "version": 1,
+          "id": 9600,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "assert",
+              "claim": [
+                "and",
+                [
+                  "valid_for",
+                  "该班次正式停站表",
+                  "这个日期的所指班次"
+                ],
+                [
+                  "not",
+                  [
+                    "has_step",
+                    "该班次正式停站表",
+                    "在南站实际安排停靠"
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 238,
+        "original_speed_seconds": 201.3,
+        "sha256": "8f728573078f63106b697bda5b54556fcb835bb70c0f905828d7329ab239b4d7"
+      },
+      "receipt": {
+        "decoded": {
+          "version": 1,
+          "id": 67152277,
+          "kind": "ack",
+          "fields": {
+            "context": 9600,
+            "value": {
+              "act": "assert"
+            },
+            "state": "received"
+          }
+        },
+        "canonical_packet_bytes": 45,
+        "original_speed_seconds": 40.26,
+        "sha256": "5540846fda85fff638e884e8314f6e6bb01afd24a825209ae275303d76091ff6"
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 9601,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "valid_for",
+                  "该班次正式停站表",
+                  "这个日期的所指班次"
+                ],
+                [
+                  "not",
+                  [
+                    "has_step",
+                    "该班次正式停站表",
+                    "在南站实际安排停靠"
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 233,
+        "original_speed_seconds": 193.38,
+        "sha256": "bc530c1c5d2db445ab71c2e3fbadf4e2962bef912dafb026fb26b31b331a3225"
+      },
+      "trials": {
+        "supported": {
+          "decoded": {
+            "version": 1,
+            "id": 2332685009,
+            "kind": "ack",
+            "fields": {
+              "context": 9601,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "evidence:1",
+                  "evidence:2"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 72,
+          "original_speed_seconds": 37.62,
+          "sha256": "a6e8a3b422e1c996cd242603bc16c83d19a53b70919756d83a8801d1b770c6f2"
+        },
+        "explicitly-opposed": {
+          "decoded": {
+            "version": 1,
+            "id": 1200066476,
+            "kind": "ack",
+            "fields": {
+              "context": 9601,
+              "state": "false",
+              "value": {
+                "state": "false",
+                "refute": [
+                  "evidence:2"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 62,
+          "original_speed_seconds": 27.06,
+          "sha256": "5663f9f01fc140866b1a6cbc55cc6a6767589a7f0706b6aa476c87eeb7183314"
+        },
+        "contradictory": {
+          "decoded": {
+            "version": 1,
+            "id": 917573890,
+            "kind": "ack",
+            "fields": {
+              "context": 9601,
+              "state": "both",
+              "value": {
+                "state": "both",
+                "support": [
+                  "evidence:1",
+                  "evidence:2"
+                ],
+                "refute": [
+                  "evidence:3"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 91,
+          "original_speed_seconds": 40.26,
+          "sha256": "08db8268cf737ce97c165682152e4782c97a506177fe487718bec9eb34cb5108"
+        },
+        "no-record": {
+          "decoded": {
+            "version": 1,
+            "id": 949182617,
+            "kind": "ack",
+            "fields": {
+              "context": 9601,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "has_step",
+                    "该班次正式停站表",
+                    "在南站实际安排停靠"
+                  ],
+                  [
+                    "valid_for",
+                    "该班次正式停站表",
+                    "这个日期的所指班次"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 180,
+          "original_speed_seconds": 116.82,
+          "sha256": "a4641ab5695217e271577eb7c6c6cd6e168a024b598209ef3f8f6c9952377ec0"
+        },
+        "no-relevant-entry": {
+          "decoded": {
+            "version": 1,
+            "id": 3173527585,
+            "kind": "ack",
+            "fields": {
+              "context": 9601,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "has_step",
+                    "该班次正式停站表",
+                    "在南站实际安排停靠"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 116,
+          "original_speed_seconds": 74.58,
+          "sha256": "7e5f5e56dde36eb335cb8a9c7ce8702768b478027eef0d3c614154a390758dfb"
+        },
+        "unsupported-scope": {
+          "decoded": {
+            "version": 1,
+            "id": 2131884963,
+            "kind": "ack",
+            "fields": {
+              "context": 9601,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "valid_for",
+                    "该班次正式停站表",
+                    "这个日期的所指班次"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 117,
+          "original_speed_seconds": 74.58,
+          "sha256": "86bef8df3899fde90e3e5531f4b640a3b15eba9f5b92ee929169349dff288f2c"
+        },
+        "nearby-but-different": {
+          "decoded": {
+            "version": 1,
+            "id": 3873482297,
+            "kind": "ack",
+            "fields": {
+              "context": 9601,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "has_step",
+                    "该班次正式停站表",
+                    "在南站实际安排停靠"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 116,
+          "original_speed_seconds": 74.58,
+          "sha256": "417ad51b96da5c4e4f3aa3dd559d6af6a573c1eed2671a5a81777ec31e7a8b36"
+        }
+      }
+    },
+    {
+      "id": "03-02",
+      "text": "我没有药物过敏史。",
+      "primary": {
+        "decoded": {
+          "version": 1,
+          "id": 9603,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "assert",
+              "claim": [
+                "and",
+                [
+                  "describes",
+                  "当前核实的既往史",
+                  "发话者的用药过敏历史"
+                ],
+                [
+                  "not",
+                  [
+                    "listed_in",
+                    "已核定的任一药物过敏经历",
+                    "当前核实的既往史"
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 252,
+        "original_speed_seconds": 206.58,
+        "sha256": "e087ff17cfa53321c7bad0ee56d71a7aeb15dea1c731da0b39a19181356cadc1"
+      },
+      "receipt": {
+        "decoded": {
+          "version": 1,
+          "id": 1099876399,
+          "kind": "ack",
+          "fields": {
+            "context": 9603,
+            "value": {
+              "act": "assert"
+            },
+            "state": "received"
+          }
+        },
+        "canonical_packet_bytes": 45,
+        "original_speed_seconds": 40.26,
+        "sha256": "17b3ac86d29828ca6f255af5a006a13dcf85c8223945922461a38e30596e39e0"
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 9604,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "describes",
+                  "当前核实的既往史",
+                  "发话者的用药过敏历史"
+                ],
+                [
+                  "not",
+                  [
+                    "listed_in",
+                    "已核定的任一药物过敏经历",
+                    "当前核实的既往史"
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 247,
+        "original_speed_seconds": 198.66,
+        "sha256": "a10bd23ced7981a5f108b86aa4cc539d19424e777cdc44f0361c8a64672d5a50"
+      },
+      "trials": {
+        "supported": {
+          "decoded": {
+            "version": 1,
+            "id": 2632312562,
+            "kind": "ack",
+            "fields": {
+              "context": 9604,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "evidence:1",
+                  "evidence:2"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 72,
+          "original_speed_seconds": 37.62,
+          "sha256": "e1756a40f9448688610cefc047865492c952ccac2d31ddcf87b350aaba448eb7"
+        },
+        "explicitly-opposed": {
+          "decoded": {
+            "version": 1,
+            "id": 733901499,
+            "kind": "ack",
+            "fields": {
+              "context": 9604,
+              "state": "false",
+              "value": {
+                "state": "false",
+                "refute": [
+                  "evidence:2"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 62,
+          "original_speed_seconds": 27.06,
+          "sha256": "311940b075dc88c8ceeb4ec47b722024ac0a0bfee0b430fd2bcb0940cebe7a77"
+        },
+        "contradictory": {
+          "decoded": {
+            "version": 1,
+            "id": 3416212702,
+            "kind": "ack",
+            "fields": {
+              "context": 9604,
+              "state": "both",
+              "value": {
+                "state": "both",
+                "support": [
+                  "evidence:1",
+                  "evidence:2"
+                ],
+                "refute": [
+                  "evidence:3"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 91,
+          "original_speed_seconds": 40.26,
+          "sha256": "e223241e2ca39f9a6f93827cbe230a72959ca2c06985c25afb0f44ab15a92f0b"
+        },
+        "no-record": {
+          "decoded": {
+            "version": 1,
+            "id": 1876199509,
+            "kind": "ack",
+            "fields": {
+              "context": 9604,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "describes",
+                    "当前核实的既往史",
+                    "发话者的用药过敏历史"
+                  ],
+                  [
+                    "listed_in",
+                    "已核定的任一药物过敏经历",
+                    "当前核实的既往史"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 194,
+          "original_speed_seconds": 124.74,
+          "sha256": "5fd20d6958d41b5b67b604d3fd4f6e95f9a934c12d49a7c62eb274fbd9c1fe5a"
+        },
+        "no-relevant-entry": {
+          "decoded": {
+            "version": 1,
+            "id": 979293277,
+            "kind": "ack",
+            "fields": {
+              "context": 9604,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "listed_in",
+                    "已核定的任一药物过敏经历",
+                    "当前核实的既往史"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 127,
+          "original_speed_seconds": 82.5,
+          "sha256": "0925c4c42a1e6ca97cdf85b9ebd9c97f9c1aa0bfd2a2aee2e7dc771e582d3161"
+        },
+        "unsupported-scope": {
+          "decoded": {
+            "version": 1,
+            "id": 4147737048,
+            "kind": "ack",
+            "fields": {
+              "context": 9604,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "describes",
+                    "当前核实的既往史",
+                    "发话者的用药过敏历史"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 120,
+          "original_speed_seconds": 77.22,
+          "sha256": "4c932f9f2493249a0ac48ef91e061d7193e0cadccaf7b030fec2c6d41eeeee8a"
+        },
+        "nearby-but-different": {
+          "decoded": {
+            "version": 1,
+            "id": 265724777,
+            "kind": "ack",
+            "fields": {
+              "context": 9604,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "listed_in",
+                    "已核定的任一药物过敏经历",
+                    "当前核实的既往史"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 127,
+          "original_speed_seconds": 82.5,
+          "sha256": "5a385882037a4770038e74d6943fc9330506fc521be21330574932a09522c750"
+        }
+      }
+    },
+    {
+      "id": "04-02",
+      "text": "这笔款没有到账。",
+      "primary": {
+        "decoded": {
+          "version": 1,
+          "id": 9606,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "assert",
+              "claim": [
+                "and",
+                [
+                  "describes",
+                  "本次对账任务",
+                  "这笔款向该指定收款账户的实际入账"
+                ],
+                [
+                  "not",
+                  [
+                    "received",
+                    "指定收款账户",
+                    "所指转账款项"
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 239,
+        "original_speed_seconds": 209.22,
+        "sha256": "c69975a7db0080a37a0301a28b1fd77071d46661e6b0689ef9bf9449cd20cd89"
+      },
+      "receipt": {
+        "decoded": {
+          "version": 1,
+          "id": 301099982,
+          "kind": "ack",
+          "fields": {
+            "context": 9606,
+            "value": {
+              "act": "assert"
+            },
+            "state": "received"
+          }
+        },
+        "canonical_packet_bytes": 45,
+        "original_speed_seconds": 40.26,
+        "sha256": "f4159af9162e89d8f2b293f57468a06e5389003cabf70aab93a4a5b142970ff2"
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 9607,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "describes",
+                  "本次对账任务",
+                  "这笔款向该指定收款账户的实际入账"
+                ],
+                [
+                  "not",
+                  [
+                    "received",
+                    "指定收款账户",
+                    "所指转账款项"
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 234,
+        "original_speed_seconds": 201.3,
+        "sha256": "900cf8681d544f3660b762f507a93edd6c1b9e4095409f5ed725bd1b3a4f5947"
+      },
+      "trials": {
+        "supported": {
+          "decoded": {
+            "version": 1,
+            "id": 1036609131,
+            "kind": "ack",
+            "fields": {
+              "context": 9607,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "evidence:1",
+                  "evidence:2"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 72,
+          "original_speed_seconds": 37.62,
+          "sha256": "01c5d28679064ad957cc5182e6b42c57fc463361a9cf131ae18609710dedced7"
+        },
+        "explicitly-opposed": {
+          "decoded": {
+            "version": 1,
+            "id": 3644597592,
+            "kind": "ack",
+            "fields": {
+              "context": 9607,
+              "state": "false",
+              "value": {
+                "state": "false",
+                "refute": [
+                  "evidence:2"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 62,
+          "original_speed_seconds": 27.06,
+          "sha256": "f6b99e8aa2e5fb13e59e07d2de8a706c7673267c393669d8430a9f19154fcf0b"
+        },
+        "contradictory": {
+          "decoded": {
+            "version": 1,
+            "id": 3920865943,
+            "kind": "ack",
+            "fields": {
+              "context": 9607,
+              "state": "both",
+              "value": {
+                "state": "both",
+                "support": [
+                  "evidence:1",
+                  "evidence:2"
+                ],
+                "refute": [
+                  "evidence:3"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 91,
+          "original_speed_seconds": 40.26,
+          "sha256": "ea12aa7f23c4881506cab3e5c57af7a217c35d16d193a6c8d854b5cd34636b4f"
+        },
+        "no-record": {
+          "decoded": {
+            "version": 1,
+            "id": 3001797783,
+            "kind": "ack",
+            "fields": {
+              "context": 9607,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "describes",
+                    "本次对账任务",
+                    "这笔款向该指定收款账户的实际入账"
+                  ],
+                  [
+                    "received",
+                    "指定收款账户",
+                    "所指转账款项"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 181,
+          "original_speed_seconds": 124.74,
+          "sha256": "298b9b29d841947162c134c5927b04651628c015f4d53e5ec7cb538cc91f4ac4"
+        },
+        "no-relevant-entry": {
+          "decoded": {
+            "version": 1,
+            "id": 1382083920,
+            "kind": "ack",
+            "fields": {
+              "context": 9607,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "received",
+                    "指定收款账户",
+                    "所指转账款项"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 101,
+          "original_speed_seconds": 61.38,
+          "sha256": "374e76dc8ada0976de5ab30564b2195209006e0c7f066bdb17d6ee38103995a3"
+        },
+        "unsupported-scope": {
+          "decoded": {
+            "version": 1,
+            "id": 3628635928,
+            "kind": "ack",
+            "fields": {
+              "context": 9607,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "describes",
+                    "本次对账任务",
+                    "这笔款向该指定收款账户的实际入账"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 133,
+          "original_speed_seconds": 87.78,
+          "sha256": "18f9e0c34b351070a901ea09962b0fac55857c5985a9fa46a26419b8021fa921"
+        },
+        "nearby-but-different": {
+          "decoded": {
+            "version": 1,
+            "id": 1917306557,
+            "kind": "ack",
+            "fields": {
+              "context": 9607,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "received",
+                    "指定收款账户",
+                    "所指转账款项"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 101,
+          "original_speed_seconds": 61.38,
+          "sha256": "12bfead269ab864279e93414ac56204b89301153a944f4005a9d51daa2d6a417"
+        }
+      }
+    },
+    {
+      "id": "06-02",
+      "text": "空白对照没有变色。",
+      "primary": {
+        "decoded": {
+          "version": 1,
+          "id": 9609,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "assert",
+              "claim": [
+                "and",
+                [
+                  "describes",
+                  "本次比色监测",
+                  "该空白对照相对初始颜色的变化"
+                ],
+                [
+                  "not",
+                  [
+                    "happens",
+                    "所指对照在本次监测中的颜色改变"
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 241,
+        "original_speed_seconds": 209.22,
+        "sha256": "a2325c8b623c9b23f416f2cbcffac30c4e2a65ffa90cb43b5cee9b47871f78b7"
+      },
+      "receipt": {
+        "decoded": {
+          "version": 1,
+          "id": 3606498461,
+          "kind": "ack",
+          "fields": {
+            "context": 9609,
+            "value": {
+              "act": "assert"
+            },
+            "state": "received"
+          }
+        },
+        "canonical_packet_bytes": 45,
+        "original_speed_seconds": 40.26,
+        "sha256": "3b4535df9de723738cf70c71cad73de1b0848feb97a1489d277b65274cf97384"
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 9610,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "describes",
+                  "本次比色监测",
+                  "该空白对照相对初始颜色的变化"
+                ],
+                [
+                  "not",
+                  [
+                    "happens",
+                    "所指对照在本次监测中的颜色改变"
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 236,
+        "original_speed_seconds": 203.94,
+        "sha256": "0a2d363bfa720e581b8dc9cf1d7a95f569978c0a592a106816e0bac54ea860ad"
+      },
+      "trials": {
+        "supported": {
+          "decoded": {
+            "version": 1,
+            "id": 1138770257,
+            "kind": "ack",
+            "fields": {
+              "context": 9610,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "evidence:1",
+                  "evidence:2"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 72,
+          "original_speed_seconds": 37.62,
+          "sha256": "399dea94d4cdcbdf5f7ed4e5dbe82768a4bd0d3ab294806c628d6ecb791cc665"
+        },
+        "explicitly-opposed": {
+          "decoded": {
+            "version": 1,
+            "id": 1621027830,
+            "kind": "ack",
+            "fields": {
+              "context": 9610,
+              "state": "false",
+              "value": {
+                "state": "false",
+                "refute": [
+                  "evidence:2"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 62,
+          "original_speed_seconds": 27.06,
+          "sha256": "19690b1ad3d6e97f83f14fb826e963ef23709e1479fdbe2465c74639a6ad90cd"
+        },
+        "contradictory": {
+          "decoded": {
+            "version": 1,
+            "id": 346190276,
+            "kind": "ack",
+            "fields": {
+              "context": 9610,
+              "state": "both",
+              "value": {
+                "state": "both",
+                "support": [
+                  "evidence:1",
+                  "evidence:2"
+                ],
+                "refute": [
+                  "evidence:3"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 91,
+          "original_speed_seconds": 40.26,
+          "sha256": "9b8a414a922b31c634dad3b0fa3aa6a669f6243dbc36ff25aa5365f8a2efc93e"
+        },
+        "no-record": {
+          "decoded": {
+            "version": 1,
+            "id": 3216776002,
+            "kind": "ack",
+            "fields": {
+              "context": 9610,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "describes",
+                    "本次比色监测",
+                    "该空白对照相对初始颜色的变化"
+                  ],
+                  [
+                    "happens",
+                    "所指对照在本次监测中的颜色改变"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 183,
+          "original_speed_seconds": 127.38,
+          "sha256": "6e4b0ebe73c97afd5e20ccdd9383b832252044a69f3728453b1086aca564b64d"
+        },
+        "no-relevant-entry": {
+          "decoded": {
+            "version": 1,
+            "id": 776560154,
+            "kind": "ack",
+            "fields": {
+              "context": 9610,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "happens",
+                    "所指对照在本次监测中的颜色改变"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 109,
+          "original_speed_seconds": 66.66,
+          "sha256": "755566339e28722a1f3c2e823077f8eb904e979a4684a2933125c5ceeb7c9047"
+        },
+        "unsupported-scope": {
+          "decoded": {
+            "version": 1,
+            "id": 1309487942,
+            "kind": "ack",
+            "fields": {
+              "context": 9610,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "describes",
+                    "本次比色监测",
+                    "该空白对照相对初始颜色的变化"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 127,
+          "original_speed_seconds": 82.5,
+          "sha256": "d3385785f9f58cab0109be9dfe3892a7c1381d28d4291107466de0b25e6aaaa7"
+        },
+        "nearby-but-different": {
+          "decoded": {
+            "version": 1,
+            "id": 914822917,
+            "kind": "ack",
+            "fields": {
+              "context": 9610,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "happens",
+                    "所指对照在本次监测中的颜色改变"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 109,
+          "original_speed_seconds": 66.66,
+          "sha256": "5247debd718bfa408b70130ef5cfb820773284d1a79239af5f28594f3bd3dc5d"
+        }
+      }
+    },
+    {
+      "id": "07-02",
+      "text": "锅里没有水。",
+      "primary": {
+        "decoded": {
+          "version": 1,
+          "id": 9612,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "assert",
+              "claim": [
+                "and",
+                [
+                  "describes",
+                  "当前锅内检查记录",
+                  "本次所指锅的液态水内容物"
+                ],
+                [
+                  "not",
+                  [
+                    "contains",
+                    "这口锅",
+                    "作为内容物的液态水"
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 233,
+        "original_speed_seconds": 203.94,
+        "sha256": "438286a9363175aeed573b483b14aa55b916e842250ee0a8c8e144d3c1581229"
+      },
+      "receipt": {
+        "decoded": {
+          "version": 1,
+          "id": 823207043,
+          "kind": "ack",
+          "fields": {
+            "context": 9612,
+            "value": {
+              "act": "assert"
+            },
+            "state": "received"
+          }
+        },
+        "canonical_packet_bytes": 45,
+        "original_speed_seconds": 40.26,
+        "sha256": "a91fa37eb278915364ad1ae5e4bd59d764118e3d76e1662933e8823d9592947e"
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 9613,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "describes",
+                  "当前锅内检查记录",
+                  "本次所指锅的液态水内容物"
+                ],
+                [
+                  "not",
+                  [
+                    "contains",
+                    "这口锅",
+                    "作为内容物的液态水"
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 228,
+        "original_speed_seconds": 196.02,
+        "sha256": "096f43acb4150b491c9a2d3d30c0bb356d3aa5503bd009cf26a2cd61af44e868"
+      },
+      "trials": {
+        "supported": {
+          "decoded": {
+            "version": 1,
+            "id": 1022801630,
+            "kind": "ack",
+            "fields": {
+              "context": 9613,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "evidence:1",
+                  "evidence:2"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 72,
+          "original_speed_seconds": 37.62,
+          "sha256": "92b0b400994c0ff58698b0e5738c5dfb236d99c7660de617d3bbcc2af5ae24f4"
+        },
+        "explicitly-opposed": {
+          "decoded": {
+            "version": 1,
+            "id": 3595988005,
+            "kind": "ack",
+            "fields": {
+              "context": 9613,
+              "state": "false",
+              "value": {
+                "state": "false",
+                "refute": [
+                  "evidence:2"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 62,
+          "original_speed_seconds": 27.06,
+          "sha256": "d12aff33637a3ae37ac4b1cce4720e842a954ce7154414ab6464257c2a56f854"
+        },
+        "contradictory": {
+          "decoded": {
+            "version": 1,
+            "id": 3171452050,
+            "kind": "ack",
+            "fields": {
+              "context": 9613,
+              "state": "both",
+              "value": {
+                "state": "both",
+                "support": [
+                  "evidence:1",
+                  "evidence:2"
+                ],
+                "refute": [
+                  "evidence:3"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 91,
+          "original_speed_seconds": 40.26,
+          "sha256": "887f0fa67efccf7a384933714b601cbbee51c77c0c1f2028fcb104ca16528e54"
+        },
+        "no-record": {
+          "decoded": {
+            "version": 1,
+            "id": 2780290858,
+            "kind": "ack",
+            "fields": {
+              "context": 9613,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "contains",
+                    "这口锅",
+                    "作为内容物的液态水"
+                  ],
+                  [
+                    "describes",
+                    "当前锅内检查记录",
+                    "本次所指锅的液态水内容物"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 175,
+          "original_speed_seconds": 114.18,
+          "sha256": "06ea1c8a3efdf855228c8a914fca697324c2e701845675c3bae91434e8262b5c"
+        },
+        "no-relevant-entry": {
+          "decoded": {
+            "version": 1,
+            "id": 281554557,
+            "kind": "ack",
+            "fields": {
+              "context": 9613,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "contains",
+                    "这口锅",
+                    "作为内容物的液态水"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 101,
+          "original_speed_seconds": 53.46,
+          "sha256": "dd523885f75fe45732e20ac6d5b0b3d970a9708b813b7e2bbcae6c2f7ce21830"
+        },
+        "unsupported-scope": {
+          "decoded": {
+            "version": 1,
+            "id": 3489381251,
+            "kind": "ack",
+            "fields": {
+              "context": 9613,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "describes",
+                    "当前锅内检查记录",
+                    "本次所指锅的液态水内容物"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 127,
+          "original_speed_seconds": 82.5,
+          "sha256": "6edf7b2efcdf899dee37aa6e13f7599275dd3eb2662d8a1d52b1f55e1986de40"
+        },
+        "nearby-but-different": {
+          "decoded": {
+            "version": 1,
+            "id": 1240198168,
+            "kind": "ack",
+            "fields": {
+              "context": 9613,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "contains",
+                    "这口锅",
+                    "作为内容物的液态水"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 101,
+          "original_speed_seconds": 53.46,
+          "sha256": "421bbddd5e08fb69b2ce343a8932817873c5c88bde100f0c4c7f9b4aa465d9d9"
+        }
+      }
+    },
+    {
+      "id": "08-02",
+      "text": "今天没有布置作业。",
+      "primary": {
+        "decoded": {
+          "version": 1,
+          "id": 9615,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "assert",
+              "claim": [
+                "and",
+                [
+                  "describes",
+                  "班级本地今日的登记核对",
+                  "今日截至发话的作业布置"
+                ],
+                [
+                  "not",
+                  [
+                    "happens",
+                    "该班本地今日截至发话布置作业"
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 245,
+        "original_speed_seconds": 201.3,
+        "sha256": "fc8609f6f0181485f2d27821c68b79afc582043dbf1405c2d03ae9f1ab259467"
+      },
+      "receipt": {
+        "decoded": {
+          "version": 1,
+          "id": 3214867678,
+          "kind": "ack",
+          "fields": {
+            "context": 9615,
+            "value": {
+              "act": "assert"
+            },
+            "state": "received"
+          }
+        },
+        "canonical_packet_bytes": 45,
+        "original_speed_seconds": 40.26,
+        "sha256": "1297e0a83ab9d01c0b7411fc35993fa13723b0acc9af62832a7b8db609e46694"
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 9616,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "describes",
+                  "班级本地今日的登记核对",
+                  "今日截至发话的作业布置"
+                ],
+                [
+                  "not",
+                  [
+                    "happens",
+                    "该班本地今日截至发话布置作业"
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 240,
+        "original_speed_seconds": 196.02,
+        "sha256": "c24a9a34a0fd2232dbd594c1dd565eec00c91fd0e047daec0254c794c4fddeb3"
+      },
+      "trials": {
+        "supported": {
+          "decoded": {
+            "version": 1,
+            "id": 4239541031,
+            "kind": "ack",
+            "fields": {
+              "context": 9616,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "evidence:1",
+                  "evidence:2"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 72,
+          "original_speed_seconds": 37.62,
+          "sha256": "4a91eddc10ed7ba498bbdc4be6d405026950709f2944b0777b8dd01e80bd3e9c"
+        },
+        "explicitly-opposed": {
+          "decoded": {
+            "version": 1,
+            "id": 1911298518,
+            "kind": "ack",
+            "fields": {
+              "context": 9616,
+              "state": "false",
+              "value": {
+                "state": "false",
+                "refute": [
+                  "evidence:2"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 62,
+          "original_speed_seconds": 27.06,
+          "sha256": "bd4b978f7559a5c6f11a7d1b937d32293eaf7dfc647fc1e9ebeb3a7d62c92c7b"
+        },
+        "contradictory": {
+          "decoded": {
+            "version": 1,
+            "id": 2040123542,
+            "kind": "ack",
+            "fields": {
+              "context": 9616,
+              "state": "both",
+              "value": {
+                "state": "both",
+                "support": [
+                  "evidence:1",
+                  "evidence:2"
+                ],
+                "refute": [
+                  "evidence:3"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 91,
+          "original_speed_seconds": 40.26,
+          "sha256": "9ec289585b0ebb1ca0d81b38034b14f2ac790aa2e31627acb1414ac99caaf2f1"
+        },
+        "no-record": {
+          "decoded": {
+            "version": 1,
+            "id": 2051737295,
+            "kind": "ack",
+            "fields": {
+              "context": 9616,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "describes",
+                    "班级本地今日的登记核对",
+                    "今日截至发话的作业布置"
+                  ],
+                  [
+                    "happens",
+                    "该班本地今日截至发话布置作业"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 187,
+          "original_speed_seconds": 119.46,
+          "sha256": "3a6d19b03f8f9c27bb4cbe190dda5ad398cd59c7d368005e22eeb66460e3f0c5"
+        },
+        "no-relevant-entry": {
+          "decoded": {
+            "version": 1,
+            "id": 2678528881,
+            "kind": "ack",
+            "fields": {
+              "context": 9616,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "happens",
+                    "该班本地今日截至发话布置作业"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 106,
+          "original_speed_seconds": 64.02,
+          "sha256": "a5390d9f36a697642c6c3b932bbb2150728124c0f5ca8927afe36a9427ce71fe"
+        },
+        "unsupported-scope": {
+          "decoded": {
+            "version": 1,
+            "id": 289239934,
+            "kind": "ack",
+            "fields": {
+              "context": 9616,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "describes",
+                    "班级本地今日的登记核对",
+                    "今日截至发话的作业布置"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 134,
+          "original_speed_seconds": 87.78,
+          "sha256": "834c58bb9a223ceac2b59fea5859ac2bf6f02533fbc8479e270708d5322b5346"
+        },
+        "nearby-but-different": {
+          "decoded": {
+            "version": 1,
+            "id": 1675611715,
+            "kind": "ack",
+            "fields": {
+              "context": 9616,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "happens",
+                    "该班本地今日截至发话布置作业"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 106,
+          "original_speed_seconds": 64.02,
+          "sha256": "0ff089760439822c8acfcca83dad2053ca93b0f3a7ea23b330d1689838af8978"
+        }
+      }
+    },
+    {
+      "id": "10-02",
+      "text": "昨天没有下雨。",
+      "primary": {
+        "decoded": {
+          "version": 1,
+          "id": 9618,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "assert",
+              "claim": [
+                "and",
+                [
+                  "describes",
+                  "昨日同地点的已核实天气记录",
+                  "指定地点昨日实况"
+                ],
+                [
+                  "not",
+                  [
+                    "weather_at",
+                    "约定地点在当地昨日发生降雨",
+                    "双方所指地点"
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 260,
+        "original_speed_seconds": 222.42,
+        "sha256": "4e2ca4e025a5498c07ae274568a4005e467f78e4da73b456144725ce0134a397"
+      },
+      "receipt": {
+        "decoded": {
+          "version": 1,
+          "id": 2654688079,
+          "kind": "ack",
+          "fields": {
+            "context": 9618,
+            "value": {
+              "act": "assert"
+            },
+            "state": "received"
+          }
+        },
+        "canonical_packet_bytes": 45,
+        "original_speed_seconds": 40.26,
+        "sha256": "2d614cbd26c74cc6f3734677d49290cb6bbdc2981da23be145bc6c406196dbbe"
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 9619,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "describes",
+                  "昨日同地点的已核实天气记录",
+                  "指定地点昨日实况"
+                ],
+                [
+                  "not",
+                  [
+                    "weather_at",
+                    "约定地点在当地昨日发生降雨",
+                    "双方所指地点"
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 255,
+        "original_speed_seconds": 214.5,
+        "sha256": "99b43d305e9f2f8cecfb2b447db2f952e086c3bbca3171265c3d9bf784c86d3c"
+      },
+      "trials": {
+        "supported": {
+          "decoded": {
+            "version": 1,
+            "id": 2570081726,
+            "kind": "ack",
+            "fields": {
+              "context": 9619,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "evidence:1",
+                  "evidence:2"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 72,
+          "original_speed_seconds": 37.62,
+          "sha256": "b8bc17e55f7619e54e3aa5b1a45f95e5989b1caf2e33d40e7f868572c4122db2"
+        },
+        "explicitly-opposed": {
+          "decoded": {
+            "version": 1,
+            "id": 479680586,
+            "kind": "ack",
+            "fields": {
+              "context": 9619,
+              "state": "false",
+              "value": {
+                "state": "false",
+                "refute": [
+                  "evidence:2"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 62,
+          "original_speed_seconds": 27.06,
+          "sha256": "232226edf008924c89f12ee23a5e2ba6c14c8badcf657c987d90a048317e8caf"
+        },
+        "contradictory": {
+          "decoded": {
+            "version": 1,
+            "id": 2438857842,
+            "kind": "ack",
+            "fields": {
+              "context": 9619,
+              "state": "both",
+              "value": {
+                "state": "both",
+                "support": [
+                  "evidence:1",
+                  "evidence:2"
+                ],
+                "refute": [
+                  "evidence:3"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 91,
+          "original_speed_seconds": 40.26,
+          "sha256": "eb1de2f003893e3a734fffae181399dbba7c74b2b866add4b5750c5e641c28b6"
+        },
+        "no-record": {
+          "decoded": {
+            "version": 1,
+            "id": 1425642677,
+            "kind": "ack",
+            "fields": {
+              "context": 9619,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "describes",
+                    "昨日同地点的已核实天气记录",
+                    "指定地点昨日实况"
+                  ],
+                  [
+                    "weather_at",
+                    "约定地点在当地昨日发生降雨",
+                    "双方所指地点"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 202,
+          "original_speed_seconds": 137.94,
+          "sha256": "abd8617e96a3aa8be2a8c29acdd73069a1ffa44acf9573fc1e24e38dfee3ba6b"
+        },
+        "no-relevant-entry": {
+          "decoded": {
+            "version": 1,
+            "id": 3900181907,
+            "kind": "ack",
+            "fields": {
+              "context": 9619,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "weather_at",
+                    "约定地点在当地昨日发生降雨",
+                    "双方所指地点"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 125,
+          "original_speed_seconds": 79.86,
+          "sha256": "f36031c7b0d01ca594e451acd8d9b60b8317ec17fe5534a64e08ebfd195d6cf4"
+        },
+        "unsupported-scope": {
+          "decoded": {
+            "version": 1,
+            "id": 1842525403,
+            "kind": "ack",
+            "fields": {
+              "context": 9619,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "describes",
+                    "昨日同地点的已核实天气记录",
+                    "指定地点昨日实况"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 130,
+          "original_speed_seconds": 85.14,
+          "sha256": "dc3106b5903158c8ecbecd1e9fe4b39b9a92fb4e4ff5b073b91ebec176357e59"
+        },
+        "nearby-but-different": {
+          "decoded": {
+            "version": 1,
+            "id": 1045737340,
+            "kind": "ack",
+            "fields": {
+              "context": 9619,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "weather_at",
+                    "约定地点在当地昨日发生降雨",
+                    "双方所指地点"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 125,
+          "original_speed_seconds": 79.86,
+          "sha256": "bdeeb2c4fd66c15db4bd3ef33535665308f4b0c751b37d2aa907ba373795e029"
+        }
+      }
+    },
+    {
+      "id": "12-02",
+      "text": "阿明没有养狗。",
+      "primary": {
+        "decoded": {
+          "version": 1,
+          "id": 9621,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "assert",
+              "claim": [
+                "and",
+                [
+                  "describes",
+                  "当前饲养核对",
+                  "阿明实际持续饲养犬只的情况"
+                ],
+                [
+                  "not",
+                  [
+                    "instance_of",
+                    "阿明当前实际饲养状态",
+                    "存在实际饲养犬只的关系"
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 261,
+        "original_speed_seconds": 211.86,
+        "sha256": "bade03b9f8faffab5b8e6c1a614bb049659fe76df190f42b745a582f4b2a3016"
+      },
+      "receipt": {
+        "decoded": {
+          "version": 1,
+          "id": 1297807987,
+          "kind": "ack",
+          "fields": {
+            "context": 9621,
+            "value": {
+              "act": "assert"
+            },
+            "state": "received"
+          }
+        },
+        "canonical_packet_bytes": 45,
+        "original_speed_seconds": 40.26,
+        "sha256": "d94d324f00ed8c365a6467df1486546bd3d7d2d484debfeddc15359b08ddc725"
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 9622,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "describes",
+                  "当前饲养核对",
+                  "阿明实际持续饲养犬只的情况"
+                ],
+                [
+                  "not",
+                  [
+                    "instance_of",
+                    "阿明当前实际饲养状态",
+                    "存在实际饲养犬只的关系"
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 256,
+        "original_speed_seconds": 206.58,
+        "sha256": "9c3baf0dfffb95a2348944d61f2249bd6bc7f7002b8df1a32b482acb52bca0a1"
+      },
+      "trials": {
+        "supported": {
+          "decoded": {
+            "version": 1,
+            "id": 1292299052,
+            "kind": "ack",
+            "fields": {
+              "context": 9622,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "evidence:1",
+                  "evidence:2"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 72,
+          "original_speed_seconds": 37.62,
+          "sha256": "7e40f00ace30e922d0e485339931ab8356adea58ef598b4a15c50ee41086caed"
+        },
+        "explicitly-opposed": {
+          "decoded": {
+            "version": 1,
+            "id": 3920548351,
+            "kind": "ack",
+            "fields": {
+              "context": 9622,
+              "state": "false",
+              "value": {
+                "state": "false",
+                "refute": [
+                  "evidence:2"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 62,
+          "original_speed_seconds": 27.06,
+          "sha256": "8c8352762aaaf509a26fb72a66fb9eb63af4b46ce0794c7bd68917fc32f78e07"
+        },
+        "contradictory": {
+          "decoded": {
+            "version": 1,
+            "id": 3438434583,
+            "kind": "ack",
+            "fields": {
+              "context": 9622,
+              "state": "both",
+              "value": {
+                "state": "both",
+                "support": [
+                  "evidence:1",
+                  "evidence:2"
+                ],
+                "refute": [
+                  "evidence:3"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 91,
+          "original_speed_seconds": 40.26,
+          "sha256": "0872d66f455f40fb6fbf7b5098a072908575517c85fe9e82ad3dc57136af84ad"
+        },
+        "no-record": {
+          "decoded": {
+            "version": 1,
+            "id": 3197842693,
+            "kind": "ack",
+            "fields": {
+              "context": 9622,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "describes",
+                    "当前饲养核对",
+                    "阿明实际持续饲养犬只的情况"
+                  ],
+                  [
+                    "instance_of",
+                    "阿明当前实际饲养状态",
+                    "存在实际饲养犬只的关系"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 203,
+          "original_speed_seconds": 130.02,
+          "sha256": "9fa999d7ab25b037cafe7a544d0589aed75b8376a6f7dd97fc0f9f5d97850b5c"
+        },
+        "no-relevant-entry": {
+          "decoded": {
+            "version": 1,
+            "id": 3753184657,
+            "kind": "ack",
+            "fields": {
+              "context": 9622,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "instance_of",
+                    "阿明当前实际饲养状态",
+                    "存在实际饲养犬只的关系"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 132,
+          "original_speed_seconds": 87.78,
+          "sha256": "005dac33a7f085662ff65e2f017258c679322057be45a4e4c578ba0c2424a3b3"
+        },
+        "unsupported-scope": {
+          "decoded": {
+            "version": 1,
+            "id": 4176666734,
+            "kind": "ack",
+            "fields": {
+              "context": 9622,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "describes",
+                    "当前饲养核对",
+                    "阿明实际持续饲养犬只的情况"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 124,
+          "original_speed_seconds": 79.86,
+          "sha256": "97375dec9fb5b29915f7494470940b22922d1c379dbd1d310d950f656154f0dd"
+        },
+        "nearby-but-different": {
+          "decoded": {
+            "version": 1,
+            "id": 4044061249,
+            "kind": "ack",
+            "fields": {
+              "context": 9622,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "instance_of",
+                    "阿明当前实际饲养状态",
+                    "存在实际饲养犬只的关系"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 132,
+          "original_speed_seconds": 87.78,
+          "sha256": "479d13e3dde2b4e211bb4b73153d7791d8a0e6ebebfa76af6d96e741d1ae1d94"
+        }
+      }
+    },
+    {
+      "id": "01-10",
+      "text": "门锁了吗？",
+      "primary": {
+        "decoded": {
+          "version": 1,
+          "id": 9624,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "describes",
+                  "当次门锁实测",
+                  "双方所指门锁的状态"
+                ],
+                [
+                  "instance_of",
+                  "所指门的当次状态",
+                  "已经闭锁"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 210,
+        "original_speed_seconds": 177.54,
+        "sha256": "b5a40ede09a2d3dda4096abcd9f3fbf7730feb184b10051debed82be2608bab5"
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 9624,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "describes",
+                  "当次门锁实测",
+                  "双方所指门锁的状态"
+                ],
+                [
+                  "instance_of",
+                  "所指门的当次状态",
+                  "已经闭锁"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 210,
+        "original_speed_seconds": 177.54,
+        "sha256": "b5a40ede09a2d3dda4096abcd9f3fbf7730feb184b10051debed82be2608bab5"
+      },
+      "trials": {
+        "supported": {
+          "decoded": {
+            "version": 1,
+            "id": 3664213403,
+            "kind": "ack",
+            "fields": {
+              "context": 9624,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "evidence:1",
+                  "evidence:2"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 72,
+          "original_speed_seconds": 37.62,
+          "sha256": "ec1f8f49b2c45b646e20a6293c1f398227d67a443477839b8caa4da5f0a0bada"
+        },
+        "explicitly-opposed": {
+          "decoded": {
+            "version": 1,
+            "id": 458948042,
+            "kind": "ack",
+            "fields": {
+              "context": 9624,
+              "state": "false",
+              "value": {
+                "state": "false",
+                "refute": [
+                  "evidence:2"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 62,
+          "original_speed_seconds": 27.06,
+          "sha256": "4ce67654799e3175a1d9e833019792e76a885bf5290f8ffb362ec4601df3ff17"
+        },
+        "contradictory": {
+          "decoded": {
+            "version": 1,
+            "id": 2857592421,
+            "kind": "ack",
+            "fields": {
+              "context": 9624,
+              "state": "both",
+              "value": {
+                "state": "both",
+                "support": [
+                  "evidence:1",
+                  "evidence:2"
+                ],
+                "refute": [
+                  "evidence:3"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 91,
+          "original_speed_seconds": 40.26,
+          "sha256": "0595f9791f0aac4c517ed2b260dcc5cc81b4fbc9a1042e79c748a0d6dadea287"
+        },
+        "no-record": {
+          "decoded": {
+            "version": 1,
+            "id": 1308751064,
+            "kind": "ack",
+            "fields": {
+              "context": 9624,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "describes",
+                    "当次门锁实测",
+                    "双方所指门锁的状态"
+                  ],
+                  [
+                    "instance_of",
+                    "所指门的当次状态",
+                    "已经闭锁"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 162,
+          "original_speed_seconds": 111.54,
+          "sha256": "89035d7aee547c4060dafe3895650107d8857c00763585604fb8cb9afc6e3c0c"
+        },
+        "no-relevant-entry": {
+          "decoded": {
+            "version": 1,
+            "id": 2169570917,
+            "kind": "ack",
+            "fields": {
+              "context": 9624,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "instance_of",
+                    "所指门的当次状态",
+                    "已经闭锁"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 104,
+          "original_speed_seconds": 64.02,
+          "sha256": "af27623b9058db24c78bb1ae7e1a765a7dd7e36ffa17cbf76d0503bc2b968408"
+        },
+        "unsupported-scope": {
+          "decoded": {
+            "version": 1,
+            "id": 2802070282,
+            "kind": "ack",
+            "fields": {
+              "context": 9624,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "describes",
+                    "当次门锁实测",
+                    "双方所指门锁的状态"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 111,
+          "original_speed_seconds": 69.3,
+          "sha256": "b0899b9ccc4632a7c96eb1b6b4445206446676fcc5c1215a9a859f029f09829b"
+        },
+        "nearby-but-different": {
+          "decoded": {
+            "version": 1,
+            "id": 4142439511,
+            "kind": "ack",
+            "fields": {
+              "context": 9624,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "instance_of",
+                    "所指门的当次状态",
+                    "已经闭锁"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 104,
+          "original_speed_seconds": 64.02,
+          "sha256": "6a59928941c40ab139a6f99049dedbc2477143c95b68514fe535c50af3e4cc6d"
+        }
+      }
+    },
+    {
+      "id": "02-10",
+      "text": "这班车直达机场吗？",
+      "primary": {
+        "decoded": {
+          "version": 1,
+          "id": 9627,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "valid_for",
+                  "当前行驶方案",
+                  "这个日期的所指班次"
+                ],
+                [
+                  "satisfies",
+                  "当前行驶方案",
+                  "从约定登车点到机场无需换车"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 230,
+        "original_speed_seconds": 201.3,
+        "sha256": "f85f2586553c870ea98c60a5f9ccea0713dc955c71b236a5995ae68d22e20cd5"
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 9627,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "valid_for",
+                  "当前行驶方案",
+                  "这个日期的所指班次"
+                ],
+                [
+                  "satisfies",
+                  "当前行驶方案",
+                  "从约定登车点到机场无需换车"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 230,
+        "original_speed_seconds": 201.3,
+        "sha256": "f85f2586553c870ea98c60a5f9ccea0713dc955c71b236a5995ae68d22e20cd5"
+      },
+      "trials": {
+        "supported": {
+          "decoded": {
+            "version": 1,
+            "id": 4133923894,
+            "kind": "ack",
+            "fields": {
+              "context": 9627,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "evidence:1",
+                  "evidence:2"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 72,
+          "original_speed_seconds": 37.62,
+          "sha256": "a9e176ae4f5344e999084164067d2931d8c41ecb8e6dff0a6f3f2a04e216082c"
+        },
+        "explicitly-opposed": {
+          "decoded": {
+            "version": 1,
+            "id": 1569067956,
+            "kind": "ack",
+            "fields": {
+              "context": 9627,
+              "state": "false",
+              "value": {
+                "state": "false",
+                "refute": [
+                  "evidence:2"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 62,
+          "original_speed_seconds": 27.06,
+          "sha256": "551513adb499db3f2f809dbbb98c321d66b49b5358b33623dec1d5b09d00fbfb"
+        },
+        "contradictory": {
+          "decoded": {
+            "version": 1,
+            "id": 2831018483,
+            "kind": "ack",
+            "fields": {
+              "context": 9627,
+              "state": "both",
+              "value": {
+                "state": "both",
+                "support": [
+                  "evidence:1",
+                  "evidence:2"
+                ],
+                "refute": [
+                  "evidence:3"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 91,
+          "original_speed_seconds": 40.26,
+          "sha256": "3dc35bc5fba63e1f0d9bbe8767841e1dd9d0c02e79f11d9250d482bf1f3cb412"
+        },
+        "no-record": {
+          "decoded": {
+            "version": 1,
+            "id": 3100385689,
+            "kind": "ack",
+            "fields": {
+              "context": 9627,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "satisfies",
+                    "当前行驶方案",
+                    "从约定登车点到机场无需换车"
+                  ],
+                  [
+                    "valid_for",
+                    "当前行驶方案",
+                    "这个日期的所指班次"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 182,
+          "original_speed_seconds": 130.02,
+          "sha256": "f54722bcdbfd55815dd8049d7c4f32b6a0547dab842ffbc496a638e357124088"
+        },
+        "no-relevant-entry": {
+          "decoded": {
+            "version": 1,
+            "id": 1801244289,
+            "kind": "ack",
+            "fields": {
+              "context": 9627,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "satisfies",
+                    "当前行驶方案",
+                    "从约定登车点到机场无需换车"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 124,
+          "original_speed_seconds": 79.86,
+          "sha256": "cae34aba572f972c03617706adc740ce0ade26311cd67adc5017e66fddd78792"
+        },
+        "unsupported-scope": {
+          "decoded": {
+            "version": 1,
+            "id": 3449976265,
+            "kind": "ack",
+            "fields": {
+              "context": 9627,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "valid_for",
+                    "当前行驶方案",
+                    "这个日期的所指班次"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 111,
+          "original_speed_seconds": 69.3,
+          "sha256": "8fc0870b0aa356eeb3e4b27acd424c15016e7db0563a132fec09851f814e3977"
+        },
+        "nearby-but-different": {
+          "decoded": {
+            "version": 1,
+            "id": 3466506555,
+            "kind": "ack",
+            "fields": {
+              "context": 9627,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "satisfies",
+                    "当前行驶方案",
+                    "从约定登车点到机场无需换车"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 124,
+          "original_speed_seconds": 79.86,
+          "sha256": "daa7ceba14592f77a397fa6d3ea4290240bdf78470b04cef3e8eed3496e497ee"
+        }
+      }
+    },
+    {
+      "id": "03-10",
+      "text": "这次需要空腹吗？",
+      "primary": {
+        "decoded": {
+          "version": 1,
+          "id": 9630,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "valid_for",
+                  "本次正式准备事项",
+                  "双方所指预约"
+                ],
+                [
+                  "depends_on",
+                  "本次正式准备事项",
+                  "遵照流程要求保持空腹"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 224,
+        "original_speed_seconds": 190.74,
+        "sha256": "368b315db986a9bef951860393ccc6d5c85b2ffcaee152cb041fbb1490864c6f"
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 9630,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "valid_for",
+                  "本次正式准备事项",
+                  "双方所指预约"
+                ],
+                [
+                  "depends_on",
+                  "本次正式准备事项",
+                  "遵照流程要求保持空腹"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 224,
+        "original_speed_seconds": 190.74,
+        "sha256": "368b315db986a9bef951860393ccc6d5c85b2ffcaee152cb041fbb1490864c6f"
+      },
+      "trials": {
+        "supported": {
+          "decoded": {
+            "version": 1,
+            "id": 2405493838,
+            "kind": "ack",
+            "fields": {
+              "context": 9630,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "evidence:1",
+                  "evidence:2"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 72,
+          "original_speed_seconds": 37.62,
+          "sha256": "56151b716f1a5dbc3916c84eab9d487975e1d1ef9022f39c7710ffbe3033c761"
+        },
+        "explicitly-opposed": {
+          "decoded": {
+            "version": 1,
+            "id": 1399125015,
+            "kind": "ack",
+            "fields": {
+              "context": 9630,
+              "state": "false",
+              "value": {
+                "state": "false",
+                "refute": [
+                  "evidence:2"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 62,
+          "original_speed_seconds": 27.06,
+          "sha256": "dad839fa3125a71c1ef9c92e102e47e1e1aea361edd8cb1566aaac2c2485a966"
+        },
+        "contradictory": {
+          "decoded": {
+            "version": 1,
+            "id": 1463212952,
+            "kind": "ack",
+            "fields": {
+              "context": 9630,
+              "state": "both",
+              "value": {
+                "state": "both",
+                "support": [
+                  "evidence:1",
+                  "evidence:2"
+                ],
+                "refute": [
+                  "evidence:3"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 91,
+          "original_speed_seconds": 40.26,
+          "sha256": "0f2fdfbf7874e7fd749e2fd897f45166e5ea4ce1abd47715b9779ab581286b20"
+        },
+        "no-record": {
+          "decoded": {
+            "version": 1,
+            "id": 3183521890,
+            "kind": "ack",
+            "fields": {
+              "context": 9630,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "depends_on",
+                    "本次正式准备事项",
+                    "遵照流程要求保持空腹"
+                  ],
+                  [
+                    "valid_for",
+                    "本次正式准备事项",
+                    "双方所指预约"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 176,
+          "original_speed_seconds": 111.54,
+          "sha256": "1c038ba8d3a101078584d24e1f2ee33e19124370ae4ba5e4e2b7deb9bec906f1"
+        },
+        "no-relevant-entry": {
+          "decoded": {
+            "version": 1,
+            "id": 153910006,
+            "kind": "ack",
+            "fields": {
+              "context": 9630,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "depends_on",
+                    "本次正式准备事项",
+                    "遵照流程要求保持空腹"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 121,
+          "original_speed_seconds": 69.3,
+          "sha256": "06e2b85829cdf956eb161aa41303d8d2f6d87e46d80b8a77cdd82ea1ddffbe28"
+        },
+        "unsupported-scope": {
+          "decoded": {
+            "version": 1,
+            "id": 1953682077,
+            "kind": "ack",
+            "fields": {
+              "context": 9630,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "valid_for",
+                    "本次正式准备事项",
+                    "双方所指预约"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 108,
+          "original_speed_seconds": 66.66,
+          "sha256": "7180b96596da44b55e5efcd9abb715e2069a24a56710d83f57e7a448b8edbaee"
+        },
+        "nearby-but-different": {
+          "decoded": {
+            "version": 1,
+            "id": 443348843,
+            "kind": "ack",
+            "fields": {
+              "context": 9630,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "depends_on",
+                    "本次正式准备事项",
+                    "遵照流程要求保持空腹"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 121,
+          "original_speed_seconds": 69.3,
+          "sha256": "566d0a3e005d5f749eb96b5e69bfe99a13a08a9f6cf163f896d8c5182e5642be"
+        }
+      }
+    },
+    {
+      "id": "04-10",
+      "text": "这笔付款含税吗？",
+      "primary": {
+        "decoded": {
+          "version": 1,
+          "id": 9633,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "describes",
+                  "这笔付款的金额分解",
+                  "已指认的付款"
+                ],
+                [
+                  "listed_in",
+                  "所指交易的税额列入已付款项",
+                  "这笔付款的金额分解"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 239,
+        "original_speed_seconds": 188.1,
+        "sha256": "4029351c5048b55835c1efb6058852a1c5f9a44ecf7031931696cb3b2e3230ce"
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 9633,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "describes",
+                  "这笔付款的金额分解",
+                  "已指认的付款"
+                ],
+                [
+                  "listed_in",
+                  "所指交易的税额列入已付款项",
+                  "这笔付款的金额分解"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 239,
+        "original_speed_seconds": 188.1,
+        "sha256": "4029351c5048b55835c1efb6058852a1c5f9a44ecf7031931696cb3b2e3230ce"
+      },
+      "trials": {
+        "supported": {
+          "decoded": {
+            "version": 1,
+            "id": 871452354,
+            "kind": "ack",
+            "fields": {
+              "context": 9633,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "evidence:1",
+                  "evidence:2"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 72,
+          "original_speed_seconds": 37.62,
+          "sha256": "7dbfe8207b6b5c821b18d9234ebd504f60c2c81aca006aa45715a573e11585dd"
+        },
+        "explicitly-opposed": {
+          "decoded": {
+            "version": 1,
+            "id": 2279886578,
+            "kind": "ack",
+            "fields": {
+              "context": 9633,
+              "state": "false",
+              "value": {
+                "state": "false",
+                "refute": [
+                  "evidence:2"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 62,
+          "original_speed_seconds": 27.06,
+          "sha256": "7566dda0c768df47caf824cfc5c839d2c699334eea486e15238ca92ec2faddc6"
+        },
+        "contradictory": {
+          "decoded": {
+            "version": 1,
+            "id": 3336307680,
+            "kind": "ack",
+            "fields": {
+              "context": 9633,
+              "state": "both",
+              "value": {
+                "state": "both",
+                "support": [
+                  "evidence:1",
+                  "evidence:2"
+                ],
+                "refute": [
+                  "evidence:3"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 91,
+          "original_speed_seconds": 40.26,
+          "sha256": "402db2e93309bba87d8df319fda62f2a47223611aeb9fb86929010d4da42dac8"
+        },
+        "no-record": {
+          "decoded": {
+            "version": 1,
+            "id": 3989465905,
+            "kind": "ack",
+            "fields": {
+              "context": 9633,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "describes",
+                    "这笔付款的金额分解",
+                    "已指认的付款"
+                  ],
+                  [
+                    "listed_in",
+                    "所指交易的税额列入已付款项",
+                    "这笔付款的金额分解"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 191,
+          "original_speed_seconds": 116.82,
+          "sha256": "ea5daaacf338dd6843f9f408e07c98626f49999fc9a2a5e5042c16548051987d"
+        },
+        "no-relevant-entry": {
+          "decoded": {
+            "version": 1,
+            "id": 1693444925,
+            "kind": "ack",
+            "fields": {
+              "context": 9633,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "listed_in",
+                    "所指交易的税额列入已付款项",
+                    "这笔付款的金额分解"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 133,
+          "original_speed_seconds": 87.78,
+          "sha256": "2e259237585b2360d08c4172c64ea9d600b1a4c8ad9a04164109b69dfd691a79"
+        },
+        "unsupported-scope": {
+          "decoded": {
+            "version": 1,
+            "id": 515856050,
+            "kind": "ack",
+            "fields": {
+              "context": 9633,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "describes",
+                    "这笔付款的金额分解",
+                    "已指认的付款"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 111,
+          "original_speed_seconds": 69.3,
+          "sha256": "692b51c22d4f5d12fe7660bac0323209451c21d4eda2c79b63a3ba69e10f8e04"
+        },
+        "nearby-but-different": {
+          "decoded": {
+            "version": 1,
+            "id": 546107971,
+            "kind": "ack",
+            "fields": {
+              "context": 9633,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "listed_in",
+                    "所指交易的税额列入已付款项",
+                    "这笔付款的金额分解"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 133,
+          "original_speed_seconds": 87.78,
+          "sha256": "07b1a33a4f5f12cf8f6d98aabc0f7b3501f230d72d06a5797221162fea858f78"
+        }
+      }
+    },
+    {
+      "id": "05-10",
+      "text": "缓存服务在线吗？",
+      "primary": {
+        "decoded": {
+          "version": 1,
+          "id": 9636,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "describes",
+                  "当前缓存健康检查",
+                  "所指缓存实例的运行状态"
+                ],
+                [
+                  "test_passed",
+                  "所指缓存实例",
+                  "当前时点响应检查"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 229,
+        "original_speed_seconds": 188.1,
+        "sha256": "97bb84b8276eb406fbd343f085303be6c673be9c2eed25c73207884dcc59d2ac"
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 9636,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "describes",
+                  "当前缓存健康检查",
+                  "所指缓存实例的运行状态"
+                ],
+                [
+                  "test_passed",
+                  "所指缓存实例",
+                  "当前时点响应检查"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 229,
+        "original_speed_seconds": 188.1,
+        "sha256": "97bb84b8276eb406fbd343f085303be6c673be9c2eed25c73207884dcc59d2ac"
+      },
+      "trials": {
+        "supported": {
+          "decoded": {
+            "version": 1,
+            "id": 1274190660,
+            "kind": "ack",
+            "fields": {
+              "context": 9636,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "evidence:1",
+                  "evidence:2"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 72,
+          "original_speed_seconds": 37.62,
+          "sha256": "cad417d26bfbf5c810d34d9381290a1ac1a5b0b460368a3a427cd1078b843ced"
+        },
+        "explicitly-opposed": {
+          "decoded": {
+            "version": 1,
+            "id": 851258345,
+            "kind": "ack",
+            "fields": {
+              "context": 9636,
+              "state": "false",
+              "value": {
+                "state": "false",
+                "refute": [
+                  "evidence:2"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 62,
+          "original_speed_seconds": 27.06,
+          "sha256": "c294216027d38582d0487d2070372c52382d4cabc3ae9d810bbc2ad2d0ffcf7e"
+        },
+        "contradictory": {
+          "decoded": {
+            "version": 1,
+            "id": 1035746693,
+            "kind": "ack",
+            "fields": {
+              "context": 9636,
+              "state": "both",
+              "value": {
+                "state": "both",
+                "support": [
+                  "evidence:1",
+                  "evidence:2"
+                ],
+                "refute": [
+                  "evidence:3"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 91,
+          "original_speed_seconds": 40.26,
+          "sha256": "3757af829153e4d7dd3c3ceb18c86a832fcf0b30ab9dc56010eb54d376afd9c2"
+        },
+        "no-record": {
+          "decoded": {
+            "version": 1,
+            "id": 979420948,
+            "kind": "ack",
+            "fields": {
+              "context": 9636,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "describes",
+                    "当前缓存健康检查",
+                    "所指缓存实例的运行状态"
+                  ],
+                  [
+                    "test_passed",
+                    "所指缓存实例",
+                    "当前时点响应检查"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 181,
+          "original_speed_seconds": 116.82,
+          "sha256": "80675629128264f19d43baaaed6292fb570a11142407acbe6325b475c8d98ad6"
+        },
+        "no-relevant-entry": {
+          "decoded": {
+            "version": 1,
+            "id": 3420176180,
+            "kind": "ack",
+            "fields": {
+              "context": 9636,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "test_passed",
+                    "所指缓存实例",
+                    "当前时点响应检查"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 110,
+          "original_speed_seconds": 69.3,
+          "sha256": "783d37ee2455a4cbc1e1131909c70cf4a08574593733a0e789052e1fbeba74b0"
+        },
+        "unsupported-scope": {
+          "decoded": {
+            "version": 1,
+            "id": 3377175204,
+            "kind": "ack",
+            "fields": {
+              "context": 9636,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "describes",
+                    "当前缓存健康检查",
+                    "所指缓存实例的运行状态"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 124,
+          "original_speed_seconds": 79.86,
+          "sha256": "0416e31f0a32363e2d9d82b34098197f3c4e27ed1460eb41cbc81f2bd8e2f0bb"
+        },
+        "nearby-but-different": {
+          "decoded": {
+            "version": 1,
+            "id": 2689885574,
+            "kind": "ack",
+            "fields": {
+              "context": 9636,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "test_passed",
+                    "所指缓存实例",
+                    "当前时点响应检查"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 110,
+          "original_speed_seconds": 69.3,
+          "sha256": "e7cbbf89e2f86a8bfccbc3351176bc1810ce6a28273480de0381f66e6abbfcc9"
+        }
+      }
+    },
+    {
+      "id": "07-10",
+      "text": "米饭煮熟了吗？",
+      "primary": {
+        "decoded": {
+          "version": 1,
+          "id": 9639,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "describes",
+                  "当前米饭熟度检查",
+                  "所指这锅米饭"
+                ],
+                [
+                  "test_passed",
+                  "所指这锅米饭",
+                  "当前米饭熟度检查"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 213,
+        "original_speed_seconds": 161.7,
+        "sha256": "208b320a0619eb45be008183214d14958b55c291e7845ccfa57735abdbdf81fc"
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 9639,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "describes",
+                  "当前米饭熟度检查",
+                  "所指这锅米饭"
+                ],
+                [
+                  "test_passed",
+                  "所指这锅米饭",
+                  "当前米饭熟度检查"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 213,
+        "original_speed_seconds": 161.7,
+        "sha256": "208b320a0619eb45be008183214d14958b55c291e7845ccfa57735abdbdf81fc"
+      },
+      "trials": {
+        "supported": {
+          "decoded": {
+            "version": 1,
+            "id": 3012846800,
+            "kind": "ack",
+            "fields": {
+              "context": 9639,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "evidence:1",
+                  "evidence:2"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 72,
+          "original_speed_seconds": 37.62,
+          "sha256": "1cc6c8b42767ee6ae4eb0c02bab0972a2631c92625b4b64baa5e083d2d44c82e"
+        },
+        "explicitly-opposed": {
+          "decoded": {
+            "version": 1,
+            "id": 138529567,
+            "kind": "ack",
+            "fields": {
+              "context": 9639,
+              "state": "false",
+              "value": {
+                "state": "false",
+                "refute": [
+                  "evidence:2"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 62,
+          "original_speed_seconds": 27.06,
+          "sha256": "f67163afc2bb5e728a8d2755182c1b504a540248d005526ad239fe4f8d1c7802"
+        },
+        "contradictory": {
+          "decoded": {
+            "version": 1,
+            "id": 530831215,
+            "kind": "ack",
+            "fields": {
+              "context": 9639,
+              "state": "both",
+              "value": {
+                "state": "both",
+                "support": [
+                  "evidence:1",
+                  "evidence:2"
+                ],
+                "refute": [
+                  "evidence:3"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 91,
+          "original_speed_seconds": 40.26,
+          "sha256": "72d3feed6173abfe22f48072ff749af1a7df3c1ea87db864c11de7ad370b19ca"
+        },
+        "no-record": {
+          "decoded": {
+            "version": 1,
+            "id": 3386780621,
+            "kind": "ack",
+            "fields": {
+              "context": 9639,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "describes",
+                    "当前米饭熟度检查",
+                    "所指这锅米饭"
+                  ],
+                  [
+                    "test_passed",
+                    "所指这锅米饭",
+                    "当前米饭熟度检查"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 165,
+          "original_speed_seconds": 90.42,
+          "sha256": "dcef2bda288b0149e8238c9ab89057bf3140b25f2ca7db97073e387fbb880ab6"
+        },
+        "no-relevant-entry": {
+          "decoded": {
+            "version": 1,
+            "id": 3592646404,
+            "kind": "ack",
+            "fields": {
+              "context": 9639,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "test_passed",
+                    "所指这锅米饭",
+                    "当前米饭熟度检查"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 110,
+          "original_speed_seconds": 69.3,
+          "sha256": "601113dae0ee34ba5533f74b1b4a936860c9b0a03fcb44504d346e147d12a813"
+        },
+        "unsupported-scope": {
+          "decoded": {
+            "version": 1,
+            "id": 3536850527,
+            "kind": "ack",
+            "fields": {
+              "context": 9639,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "describes",
+                    "当前米饭熟度检查",
+                    "所指这锅米饭"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 108,
+          "original_speed_seconds": 66.66,
+          "sha256": "24ac3b26cdfac8425e0b2990795d147ad78b4b031a7e4042c7972068f9e56bf9"
+        },
+        "nearby-but-different": {
+          "decoded": {
+            "version": 1,
+            "id": 2041031882,
+            "kind": "ack",
+            "fields": {
+              "context": 9639,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "test_passed",
+                    "所指这锅米饭",
+                    "当前米饭熟度检查"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 110,
+          "original_speed_seconds": 69.3,
+          "sha256": "fa3e8d5817a8e9bb112259b347b191b1ea3847cd27c8cd32b9e2fbd38d2fc9d2"
+        }
+      }
+    },
+    {
+      "id": "09-10",
+      "text": "这项授权可以转让吗？",
+      "primary": {
+        "decoded": {
+          "version": 1,
+          "id": 9642,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "valid_for",
+                  "本事项的现行授权规则",
+                  "所指授权"
+                ],
+                [
+                  "authorized",
+                  "原获授权的人",
+                  "转让",
+                  "所指授权"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 207,
+        "original_speed_seconds": 177.54,
+        "sha256": "7d5820bffce929e4c6f8a2fba91de26171dcc78ad2de0b73faf9745418bfe557"
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 9642,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "valid_for",
+                  "本事项的现行授权规则",
+                  "所指授权"
+                ],
+                [
+                  "authorized",
+                  "原获授权的人",
+                  "转让",
+                  "所指授权"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 207,
+        "original_speed_seconds": 177.54,
+        "sha256": "7d5820bffce929e4c6f8a2fba91de26171dcc78ad2de0b73faf9745418bfe557"
+      },
+      "trials": {
+        "supported": {
+          "decoded": {
+            "version": 1,
+            "id": 548075542,
+            "kind": "ack",
+            "fields": {
+              "context": 9642,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "evidence:1",
+                  "evidence:2"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 72,
+          "original_speed_seconds": 37.62,
+          "sha256": "e2edff01aa913640d62f42459fccf32d9b156cb2f795a6dd6bf82eeb12ed5d41"
+        },
+        "explicitly-opposed": {
+          "decoded": {
+            "version": 1,
+            "id": 1179176774,
+            "kind": "ack",
+            "fields": {
+              "context": 9642,
+              "state": "false",
+              "value": {
+                "state": "false",
+                "refute": [
+                  "evidence:2"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 62,
+          "original_speed_seconds": 27.06,
+          "sha256": "ff02bc3e7be0740b641fb4e7e9a11dc8bcb7a917841fecc7e60f49c5361476f5"
+        },
+        "contradictory": {
+          "decoded": {
+            "version": 1,
+            "id": 1409373505,
+            "kind": "ack",
+            "fields": {
+              "context": 9642,
+              "state": "both",
+              "value": {
+                "state": "both",
+                "support": [
+                  "evidence:1",
+                  "evidence:2"
+                ],
+                "refute": [
+                  "evidence:3"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 91,
+          "original_speed_seconds": 40.26,
+          "sha256": "e45785e8d54004c7cd9e2042bc974ae146fc078ac80af027b50a5d6bd6387174"
+        },
+        "no-record": {
+          "decoded": {
+            "version": 1,
+            "id": 4201662439,
+            "kind": "ack",
+            "fields": {
+              "context": 9642,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "authorized",
+                    "原获授权的人",
+                    "转让",
+                    "所指授权"
+                  ],
+                  [
+                    "valid_for",
+                    "本事项的现行授权规则",
+                    "所指授权"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 159,
+          "original_speed_seconds": 98.34,
+          "sha256": "164e510d2fd0fd078140d0ad89b02d69f342c20ec0682f5612d0c71c625114ce"
+        },
+        "no-relevant-entry": {
+          "decoded": {
+            "version": 1,
+            "id": 2194107813,
+            "kind": "ack",
+            "fields": {
+              "context": 9642,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "authorized",
+                    "原获授权的人",
+                    "转让",
+                    "所指授权"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 104,
+          "original_speed_seconds": 53.46,
+          "sha256": "f775703af55e3265f8e6a9f2e65b31f1f1e3dc19fb1258964744cd82bdbbcf2c"
+        },
+        "unsupported-scope": {
+          "decoded": {
+            "version": 1,
+            "id": 396512629,
+            "kind": "ack",
+            "fields": {
+              "context": 9642,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "valid_for",
+                    "本事项的现行授权规则",
+                    "所指授权"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 108,
+          "original_speed_seconds": 66.66,
+          "sha256": "8b5be5fe5a4e36b0d504d0274c57dd6e38799c150e33f47b1eb5c5879ccbff80"
+        },
+        "nearby-but-different": {
+          "decoded": {
+            "version": 1,
+            "id": 2642433452,
+            "kind": "ack",
+            "fields": {
+              "context": 9642,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "authorized",
+                    "原获授权的人",
+                    "转让",
+                    "所指授权"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 104,
+          "original_speed_seconds": 53.46,
+          "sha256": "8fca334da2fdb6cb069bc45c4036bdbb00b63e016ed9d7ccb5be60b397762f7b"
+        }
+      }
+    },
+    {
+      "id": "10-10",
+      "text": "今天夜里会下雨吗？",
+      "primary": {
+        "decoded": {
+          "version": 1,
+          "id": 9645,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "valid_for",
+                  "当前采用的夜间预报",
+                  "所指地点本地今夜"
+                ],
+                [
+                  "describes",
+                  "当前采用的夜间预报",
+                  "指定地点本地今夜预计出现降雨"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 248,
+        "original_speed_seconds": 190.74,
+        "sha256": "70d41d56a8dcb61375bb838bd4029c434500cb20b600835e0cab2fa7a524f7b0"
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 9645,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "valid_for",
+                  "当前采用的夜间预报",
+                  "所指地点本地今夜"
+                ],
+                [
+                  "describes",
+                  "当前采用的夜间预报",
+                  "指定地点本地今夜预计出现降雨"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 248,
+        "original_speed_seconds": 190.74,
+        "sha256": "70d41d56a8dcb61375bb838bd4029c434500cb20b600835e0cab2fa7a524f7b0"
+      },
+      "trials": {
+        "supported": {
+          "decoded": {
+            "version": 1,
+            "id": 3090582242,
+            "kind": "ack",
+            "fields": {
+              "context": 9645,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "evidence:1",
+                  "evidence:2"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 72,
+          "original_speed_seconds": 37.62,
+          "sha256": "05cc0373c52656c42444fd6269a46230cb07c4daea5f3c003c8b0793df40eaa9"
+        },
+        "explicitly-opposed": {
+          "decoded": {
+            "version": 1,
+            "id": 1068207939,
+            "kind": "ack",
+            "fields": {
+              "context": 9645,
+              "state": "false",
+              "value": {
+                "state": "false",
+                "refute": [
+                  "evidence:2"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 62,
+          "original_speed_seconds": 27.06,
+          "sha256": "7ffa9f1b5a8153f07fb11b6ac02f3a50726d69d859ed371b4ca75dd035c5d4c2"
+        },
+        "contradictory": {
+          "decoded": {
+            "version": 1,
+            "id": 350636902,
+            "kind": "ack",
+            "fields": {
+              "context": 9645,
+              "state": "both",
+              "value": {
+                "state": "both",
+                "support": [
+                  "evidence:1",
+                  "evidence:2"
+                ],
+                "refute": [
+                  "evidence:3"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 91,
+          "original_speed_seconds": 40.26,
+          "sha256": "81912b1fa7fe126f25af0d0dc9929325c773c5b700753f514419c4185ce46145"
+        },
+        "no-record": {
+          "decoded": {
+            "version": 1,
+            "id": 3076420362,
+            "kind": "ack",
+            "fields": {
+              "context": 9645,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "describes",
+                    "当前采用的夜间预报",
+                    "指定地点本地今夜预计出现降雨"
+                  ],
+                  [
+                    "valid_for",
+                    "当前采用的夜间预报",
+                    "所指地点本地今夜"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 200,
+          "original_speed_seconds": 119.46,
+          "sha256": "a20e2eeb785b7d00c82230e2a7ca0f9eb8ed1588acd60d63d72404bf164874f5"
+        },
+        "no-relevant-entry": {
+          "decoded": {
+            "version": 1,
+            "id": 2786056850,
+            "kind": "ack",
+            "fields": {
+              "context": 9645,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "describes",
+                    "当前采用的夜间预报",
+                    "指定地点本地今夜预计出现降雨"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 136,
+          "original_speed_seconds": 90.42,
+          "sha256": "b96c961591abdeaaea7d4bfb485d722edc89df5e0944c0726a828a7aba4e8082"
+        },
+        "unsupported-scope": {
+          "decoded": {
+            "version": 1,
+            "id": 734826239,
+            "kind": "ack",
+            "fields": {
+              "context": 9645,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "valid_for",
+                    "当前采用的夜间预报",
+                    "所指地点本地今夜"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 117,
+          "original_speed_seconds": 74.58,
+          "sha256": "a198ef22a586ddcc7d923fc26d436be32d81ae6114bca18103a9f83c953e9822"
+        },
+        "nearby-but-different": {
+          "decoded": {
+            "version": 1,
+            "id": 3558327629,
+            "kind": "ack",
+            "fields": {
+              "context": 9645,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "describes",
+                    "当前采用的夜间预报",
+                    "指定地点本地今夜预计出现降雨"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 136,
+          "original_speed_seconds": 90.42,
+          "sha256": "bbb53cf3a66ca65e2f0ab05e73b13bb7c0d01f2ee386f07b5d660dc0844fb17b"
+        }
+      }
+    },
+    {
+      "id": "11-10",
+      "text": "窗户关好了吗？",
+      "primary": {
+        "decoded": {
+          "version": 1,
+          "id": 9648,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "describes",
+                  "本次关窗检查",
+                  "所指窗扇与其窗框"
+                ],
+                [
+                  "test_passed",
+                  "该窗扇",
+                  "本次已正确闭合检查"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 207,
+        "original_speed_seconds": 180.18,
+        "sha256": "6aeca61ad67d127e31fab2a590d41114200dc2eefebfa2f3a84f644b16531f4c"
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 9648,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "describes",
+                  "本次关窗检查",
+                  "所指窗扇与其窗框"
+                ],
+                [
+                  "test_passed",
+                  "该窗扇",
+                  "本次已正确闭合检查"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 207,
+        "original_speed_seconds": 180.18,
+        "sha256": "6aeca61ad67d127e31fab2a590d41114200dc2eefebfa2f3a84f644b16531f4c"
+      },
+      "trials": {
+        "supported": {
+          "decoded": {
+            "version": 1,
+            "id": 608175747,
+            "kind": "ack",
+            "fields": {
+              "context": 9648,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "evidence:1",
+                  "evidence:2"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 72,
+          "original_speed_seconds": 37.62,
+          "sha256": "870c3e4ca7de530a625fb9da0c3d932e2189e881a887f6f86c7ed829d6b845bd"
+        },
+        "explicitly-opposed": {
+          "decoded": {
+            "version": 1,
+            "id": 4285989765,
+            "kind": "ack",
+            "fields": {
+              "context": 9648,
+              "state": "false",
+              "value": {
+                "state": "false",
+                "refute": [
+                  "evidence:2"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 62,
+          "original_speed_seconds": 27.06,
+          "sha256": "0a7e15244c7e543518ac7f137812fb6945214276bf5562e1fabdb9ed9395d31d"
+        },
+        "contradictory": {
+          "decoded": {
+            "version": 1,
+            "id": 4267464459,
+            "kind": "ack",
+            "fields": {
+              "context": 9648,
+              "state": "both",
+              "value": {
+                "state": "both",
+                "support": [
+                  "evidence:1",
+                  "evidence:2"
+                ],
+                "refute": [
+                  "evidence:3"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 91,
+          "original_speed_seconds": 40.26,
+          "sha256": "a86d90ec0d6af5d0f589264645105036221356a1597ba3058fca5a5f5a09b4ae"
+        },
+        "no-record": {
+          "decoded": {
+            "version": 1,
+            "id": 1050417941,
+            "kind": "ack",
+            "fields": {
+              "context": 9648,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "describes",
+                    "本次关窗检查",
+                    "所指窗扇与其窗框"
+                  ],
+                  [
+                    "test_passed",
+                    "该窗扇",
+                    "本次已正确闭合检查"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 159,
+          "original_speed_seconds": 111.54,
+          "sha256": "2f93bafa8db01f88d32cd94744fa1c0e4f9853e17d5aeecc676a55955b7fdf16"
+        },
+        "no-relevant-entry": {
+          "decoded": {
+            "version": 1,
+            "id": 2162239934,
+            "kind": "ack",
+            "fields": {
+              "context": 9648,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "test_passed",
+                    "该窗扇",
+                    "本次已正确闭合检查"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 104,
+          "original_speed_seconds": 64.02,
+          "sha256": "29a77c08b3df8ec5948195696a6a9453fbf87e5e1d5fddcec15cbe887e942c5b"
+        },
+        "unsupported-scope": {
+          "decoded": {
+            "version": 1,
+            "id": 1422847559,
+            "kind": "ack",
+            "fields": {
+              "context": 9648,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "describes",
+                    "本次关窗检查",
+                    "所指窗扇与其窗框"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 108,
+          "original_speed_seconds": 66.66,
+          "sha256": "94fc9c5681ae11a27455007d3a4dc68a1011820149b254c0d97c73d047a703e4"
+        },
+        "nearby-but-different": {
+          "decoded": {
+            "version": 1,
+            "id": 249001804,
+            "kind": "ack",
+            "fields": {
+              "context": 9648,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "test_passed",
+                    "该窗扇",
+                    "本次已正确闭合检查"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 104,
+          "original_speed_seconds": 64.02,
+          "sha256": "4b82820b6d4e7ebbdd734eee6c157ad90a584f729734931976746999237bf1da"
+        }
+      }
+    },
+    {
+      "id": "12-10",
+      "text": "那家咖啡店换老板了吗？",
+      "primary": {
+        "decoded": {
+          "version": 1,
+          "id": 9651,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "describes",
+                  "该店本期正式所有权记录",
+                  "这家咖啡店"
+                ],
+                [
+                  "listed_in",
+                  "确认发生该咖啡店所有权转移",
+                  "该店本期正式所有权记录"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 250,
+        "original_speed_seconds": 190.74,
+        "sha256": "ba6d6e632df4f654c138dcc3f3558bf55eb7d52084d0559189159dd2edddb930"
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 9651,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "describes",
+                  "该店本期正式所有权记录",
+                  "这家咖啡店"
+                ],
+                [
+                  "listed_in",
+                  "确认发生该咖啡店所有权转移",
+                  "该店本期正式所有权记录"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 250,
+        "original_speed_seconds": 190.74,
+        "sha256": "ba6d6e632df4f654c138dcc3f3558bf55eb7d52084d0559189159dd2edddb930"
+      },
+      "trials": {
+        "supported": {
+          "decoded": {
+            "version": 1,
+            "id": 4111944434,
+            "kind": "ack",
+            "fields": {
+              "context": 9651,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "evidence:1",
+                  "evidence:2"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 72,
+          "original_speed_seconds": 37.62,
+          "sha256": "3c07401a10eee6792331e478ae8b7d8a1c4f1e86698522bd78a37246fad3178b"
+        },
+        "explicitly-opposed": {
+          "decoded": {
+            "version": 1,
+            "id": 714803150,
+            "kind": "ack",
+            "fields": {
+              "context": 9651,
+              "state": "false",
+              "value": {
+                "state": "false",
+                "refute": [
+                  "evidence:2"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 62,
+          "original_speed_seconds": 27.06,
+          "sha256": "c4dfcbb0e5e9669cf53be3e933f94b8e6d6dc4b8e60bf72759e4417bb33ef71f"
+        },
+        "contradictory": {
+          "decoded": {
+            "version": 1,
+            "id": 2994706101,
+            "kind": "ack",
+            "fields": {
+              "context": 9651,
+              "state": "both",
+              "value": {
+                "state": "both",
+                "support": [
+                  "evidence:1",
+                  "evidence:2"
+                ],
+                "refute": [
+                  "evidence:3"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 91,
+          "original_speed_seconds": 40.26,
+          "sha256": "1a9771f3dff82acfe779ca4723c5ef7e1e1e451dc9cf5bf6b15f4417dfd7e46b"
+        },
+        "no-record": {
+          "decoded": {
+            "version": 1,
+            "id": 1349704135,
+            "kind": "ack",
+            "fields": {
+              "context": 9651,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "describes",
+                    "该店本期正式所有权记录",
+                    "这家咖啡店"
+                  ],
+                  [
+                    "listed_in",
+                    "确认发生该咖啡店所有权转移",
+                    "该店本期正式所有权记录"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 202,
+          "original_speed_seconds": 119.46,
+          "sha256": "87d7b9fc39daca4418f5cd31a2b44e822a0b95445f20dc2c9660d0bb2ab48378"
+        },
+        "no-relevant-entry": {
+          "decoded": {
+            "version": 1,
+            "id": 2938685633,
+            "kind": "ack",
+            "fields": {
+              "context": 9651,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "listed_in",
+                    "确认发生该咖啡店所有权转移",
+                    "该店本期正式所有权记录"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 140,
+          "original_speed_seconds": 93.06,
+          "sha256": "ba7f5f0a503915d985e5566baea38361b45d2913f4efe4916abbd5be1bfb7722"
+        },
+        "unsupported-scope": {
+          "decoded": {
+            "version": 1,
+            "id": 3871625907,
+            "kind": "ack",
+            "fields": {
+              "context": 9651,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "describes",
+                    "该店本期正式所有权记录",
+                    "这家咖啡店"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 115,
+          "original_speed_seconds": 71.94,
+          "sha256": "94f8e9628175f1699d6cc6c49f3fb5eae062bca23ab0afcb8d3ae5fed9556c46"
+        },
+        "nearby-but-different": {
+          "decoded": {
+            "version": 1,
+            "id": 3786280788,
+            "kind": "ack",
+            "fields": {
+              "context": 9651,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "listed_in",
+                    "确认发生该咖啡店所有权转移",
+                    "该店本期正式所有权记录"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 140,
+          "original_speed_seconds": 93.06,
+          "sha256": "4f8248bd1bb78fa4e7d116f98f77bb111a8d46aa977c6b1eff4ae0b8cc4c2747"
+        }
+      }
+    },
+    {
+      "id": "01-02",
+      "text": "访客没有门禁卡。",
+      "primary": {
+        "decoded": {
+          "version": 1,
+          "id": 9654,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "assert",
+              "claim": [
+                "and",
+                [
+                  "completed",
+                  "本访客当前所需门禁卡的完整盘点"
+                ],
+                [
+                  "forall",
+                  {
+                    "?item": "closed_roster"
+                  },
+                  [
+                    "not",
+                    [
+                      "holds",
+                      "本次所指访客",
+                      "?item"
+                    ]
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-domains": "2fd695837108d67b20b75c52a1637d84",
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 280,
+        "original_speed_seconds": 238.26,
+        "sha256": "45af62d9a558ed1a6daded2d116557e21b81480166cfa57628b036500c2a5f38"
+      },
+      "receipt": {
+        "decoded": {
+          "version": 1,
+          "id": 2212804245,
+          "kind": "ack",
+          "fields": {
+            "context": 9654,
+            "value": {
+              "act": "assert"
+            },
+            "state": "received"
+          }
+        },
+        "canonical_packet_bytes": 45,
+        "original_speed_seconds": 40.26,
+        "sha256": "5fc4978bff34ada8c99607759ec700975ea549e99009e5a75c255084e8a1af32"
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 9655,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "completed",
+                  "本访客当前所需门禁卡的完整盘点"
+                ],
+                [
+                  "forall",
+                  {
+                    "?item": "closed_roster"
+                  },
+                  [
+                    "not",
+                    [
+                      "holds",
+                      "本次所指访客",
+                      "?item"
+                    ]
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-domains": "2fd695837108d67b20b75c52a1637d84",
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 275,
+        "original_speed_seconds": 238.26,
+        "sha256": "9f9d4ee1eceb24d1622e900a22a26e662ea4d8fbb08c33ddbe29e7e9359d0dd2"
+      },
+      "trials": {
+        "all-reviewed-absent": {
+          "decoded": {
+            "version": 1,
+            "id": 3478732671,
+            "kind": "ack",
+            "fields": {
+              "context": 9655,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "evidence:1",
+                  "evidence:2",
+                  "evidence:3"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 83,
+          "original_speed_seconds": 40.26,
+          "sha256": "b7887ee45333811ad8629929d405d5db79ccc1a987b598639188e018541577a0"
+        },
+        "verified-witness": {
+          "decoded": {
+            "version": 1,
+            "id": 3127667698,
+            "kind": "ack",
+            "fields": {
+              "context": 9655,
+              "state": "false",
+              "value": {
+                "state": "false",
+                "refute": [
+                  "evidence:2"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 62,
+          "original_speed_seconds": 27.06,
+          "sha256": "0286e9ab0ff434c9f209d0fcf364c569182c60a79d5e8f9aabe348ce70a1ecba"
+        },
+        "conflicting-entry": {
+          "decoded": {
+            "version": 1,
+            "id": 2927242783,
+            "kind": "ack",
+            "fields": {
+              "context": 9655,
+              "state": "both",
+              "value": {
+                "state": "both",
+                "support": [
+                  "evidence:1",
+                  "evidence:2",
+                  "evidence:3"
+                ],
+                "refute": [
+                  "evidence:4"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 102,
+          "original_speed_seconds": 42.9,
+          "sha256": "fda3bae80fd30c091661c99a8986904ba19ad7ff87f6dcf70e996f1c6e831aa1"
+        },
+        "roster-not-verified": {
+          "decoded": {
+            "version": 1,
+            "id": 2331237263,
+            "kind": "ack",
+            "fields": {
+              "context": 9655,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "completed",
+                    "本访客当前所需门禁卡的完整盘点"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 111,
+          "original_speed_seconds": 66.66,
+          "sha256": "a852b87aaf4947db40554de8b77ec49d01e2f4bb9a1f645a995575a5987bff1c"
+        },
+        "one-entry-unreviewed": {
+          "decoded": {
+            "version": 1,
+            "id": 877601383,
+            "kind": "ack",
+            "fields": {
+              "context": 9655,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "holds",
+                    "本次所指访客",
+                    "本入口有效卡乙"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 101,
+          "original_speed_seconds": 61.38,
+          "sha256": "a68121c4bb435f4ca3f979b05b20a8358ddc84dd2683a092d5489402d61b6f0e"
+        },
+        "another-scope": {
+          "decoded": {
+            "version": 1,
+            "id": 2678184263,
+            "kind": "ack",
+            "fields": {
+              "context": 9655,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "completed",
+                    "本访客当前所需门禁卡的完整盘点"
+                  ],
+                  [
+                    "holds",
+                    "本次所指访客",
+                    "本入口有效卡乙"
+                  ],
+                  [
+                    "holds",
+                    "本次所指访客",
+                    "本入口有效卡甲"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 207,
+          "original_speed_seconds": 124.74,
+          "sha256": "80b88984f0389a3429e9e1d67904be368dc0a51deb17ac89d2f2f3d484795429"
+        },
+        "no-record": {
+          "decoded": {
+            "version": 1,
+            "id": 2511989004,
+            "kind": "ack",
+            "fields": {
+              "context": 9655,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "completed",
+                    "本访客当前所需门禁卡的完整盘点"
+                  ],
+                  [
+                    "holds",
+                    "本次所指访客",
+                    "本入口有效卡乙"
+                  ],
+                  [
+                    "holds",
+                    "本次所指访客",
+                    "本入口有效卡甲"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 207,
+          "original_speed_seconds": 124.74,
+          "sha256": "70edfeb422184d5a45bd6619408861a54f0336b30f488486892fb2a116ead28b"
+        }
+      },
+      "scope_refusal": {
+        "decoded": {
+          "version": 1,
+          "id": 3470758276,
+          "kind": "error",
+          "fields": {
+            "context": 9655,
+            "detail": "domain-mismatch"
+          }
+        },
+        "canonical_packet_bytes": 38,
+        "original_speed_seconds": 34.98,
+        "sha256": "bbcdef70679a78a27af19a4b0517e5eaafdeaa3526a8a778c8f38dbb30dd2380"
+      }
+    },
+    {
+      "id": "09-02",
+      "text": "本合同没有自动续期条款。",
+      "primary": {
+        "decoded": {
+          "version": 1,
+          "id": 9657,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "assert",
+              "claim": [
+                "and",
+                [
+                  "completed",
+                  "本合同生效版本的完整自动续期条款核对"
+                ],
+                [
+                  "forall",
+                  {
+                    "?item": "closed_roster"
+                  },
+                  [
+                    "not",
+                    [
+                      "instance_of",
+                      "?item",
+                      "本合同生效版本的自动续期条款"
+                    ]
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-domains": "ef7b839b18a7d96ae055aca7947e4a9d",
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 320,
+        "original_speed_seconds": 248.82,
+        "sha256": "29d24df503b3020eb60b55d1feca7d3a099a9d5e67969350941fb4aa9247e4be"
+      },
+      "receipt": {
+        "decoded": {
+          "version": 1,
+          "id": 3876383076,
+          "kind": "ack",
+          "fields": {
+            "context": 9657,
+            "value": {
+              "act": "assert"
+            },
+            "state": "received"
+          }
+        },
+        "canonical_packet_bytes": 45,
+        "original_speed_seconds": 40.26,
+        "sha256": "634ed21c0b9ccaf86aa5651e220924a3d8b4ab143cb70233e7a5bfa25ec9a840"
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 9658,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "completed",
+                  "本合同生效版本的完整自动续期条款核对"
+                ],
+                [
+                  "forall",
+                  {
+                    "?item": "closed_roster"
+                  },
+                  [
+                    "not",
+                    [
+                      "instance_of",
+                      "?item",
+                      "本合同生效版本的自动续期条款"
+                    ]
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-domains": "ef7b839b18a7d96ae055aca7947e4a9d",
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 315,
+        "original_speed_seconds": 243.54,
+        "sha256": "5708b2427342e74d694be8cab435bbccd54598288132278c7fedb369e5f6304b"
+      },
+      "trials": {
+        "all-reviewed-absent": {
+          "decoded": {
+            "version": 1,
+            "id": 439572164,
+            "kind": "ack",
+            "fields": {
+              "context": 9658,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "evidence:1",
+                  "evidence:2",
+                  "evidence:3"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 83,
+          "original_speed_seconds": 40.26,
+          "sha256": "442c1acc197f95a1a4f63a8cd6593a54d2ce34e9b0a87b5a8e58094e2e2dcb48"
+        },
+        "verified-witness": {
+          "decoded": {
+            "version": 1,
+            "id": 1801089188,
+            "kind": "ack",
+            "fields": {
+              "context": 9658,
+              "state": "false",
+              "value": {
+                "state": "false",
+                "refute": [
+                  "evidence:2"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 62,
+          "original_speed_seconds": 27.06,
+          "sha256": "3e9534c6ba0389c85488a827fd14b72c10a7eb1c68b26cf5ecc96b76bb375238"
+        },
+        "conflicting-entry": {
+          "decoded": {
+            "version": 1,
+            "id": 4194010475,
+            "kind": "ack",
+            "fields": {
+              "context": 9658,
+              "state": "both",
+              "value": {
+                "state": "both",
+                "support": [
+                  "evidence:1",
+                  "evidence:2",
+                  "evidence:3"
+                ],
+                "refute": [
+                  "evidence:4"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 102,
+          "original_speed_seconds": 42.9,
+          "sha256": "ab771f95c62ecc28a0c8cba23628d1ce43379c5e32c7414038a9f0a72cc09f05"
+        },
+        "roster-not-verified": {
+          "decoded": {
+            "version": 1,
+            "id": 2710831853,
+            "kind": "ack",
+            "fields": {
+              "context": 9658,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "completed",
+                    "本合同生效版本的完整自动续期条款核对"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 120,
+          "original_speed_seconds": 74.58,
+          "sha256": "e698342376e7c72ae9ce065893e24383535e1260f85b50f87eabd872b82ecf76"
+        },
+        "one-entry-unreviewed": {
+          "decoded": {
+            "version": 1,
+            "id": 867800294,
+            "kind": "ack",
+            "fields": {
+              "context": 9658,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "instance_of",
+                    "本合同候选条款乙",
+                    "本合同生效版本的自动续期条款"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 135,
+          "original_speed_seconds": 90.42,
+          "sha256": "25e01655c9d65558a8f5fa523b7273c7e33c5b3576052b3069c366b6e35399f9"
+        },
+        "another-scope": {
+          "decoded": {
+            "version": 1,
+            "id": 2914165464,
+            "kind": "ack",
+            "fields": {
+              "context": 9658,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "completed",
+                    "本合同生效版本的完整自动续期条款核对"
+                  ],
+                  [
+                    "instance_of",
+                    "本合同候选条款乙",
+                    "本合同生效版本的自动续期条款"
+                  ],
+                  [
+                    "instance_of",
+                    "本合同候选条款甲",
+                    "本合同生效版本的自动续期条款"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 284,
+          "original_speed_seconds": 127.38,
+          "sha256": "0f9449cc6bf5b7a0f2bd8685ff724bc242de2e654f7099bb8e8d5a8d53ab903c"
+        },
+        "no-record": {
+          "decoded": {
+            "version": 1,
+            "id": 709012083,
+            "kind": "ack",
+            "fields": {
+              "context": 9658,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "completed",
+                    "本合同生效版本的完整自动续期条款核对"
+                  ],
+                  [
+                    "instance_of",
+                    "本合同候选条款乙",
+                    "本合同生效版本的自动续期条款"
+                  ],
+                  [
+                    "instance_of",
+                    "本合同候选条款甲",
+                    "本合同生效版本的自动续期条款"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 284,
+          "original_speed_seconds": 127.38,
+          "sha256": "2fd65efcaeb2bc65da0e36df30a9b8de4a4fb8c8aeed01b91d5919172d881398"
+        }
+      },
+      "scope_refusal": {
+        "decoded": {
+          "version": 1,
+          "id": 2458680696,
+          "kind": "error",
+          "fields": {
+            "context": 9658,
+            "detail": "domain-mismatch"
+          }
+        },
+        "canonical_packet_bytes": 38,
+        "original_speed_seconds": 34.98,
+        "sha256": "e72cff514c49e468f38caa3f225ae195981279c6b3f7a6d2721f12e16a6dbe59"
+      }
+    },
+    {
+      "id": "02-05",
+      "text": "我在列车开走后才到车站。",
+      "primary": {
+        "decoded": {
+          "version": 1,
+          "id": 9660,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "assert",
+              "claim": [
+                "and",
+                [
+                  "happens",
+                  "所指列车实际离开本车站"
+                ],
+                [
+                  "happens",
+                  "发话人的本次抵达"
+                ],
+                [
+                  "agent_of",
+                  "本句说话者",
+                  "发话人的本次抵达"
+                ],
+                [
+                  "located",
+                  "发话人的本次抵达",
+                  "所指车站"
+                ],
+                [
+                  "before",
+                  "所指列车实际离开本车站",
+                  "发话人的本次抵达"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 350,
+        "original_speed_seconds": 217.14,
+        "sha256": "dac56316aceee69e8dd87a8596062f907b247532d34db89e9d13162ae69bf796"
+      },
+      "receipt": {
+        "decoded": {
+          "version": 1,
+          "id": 3740766183,
+          "kind": "ack",
+          "fields": {
+            "context": 9660,
+            "value": {
+              "act": "assert"
+            },
+            "state": "received"
+          }
+        },
+        "canonical_packet_bytes": 45,
+        "original_speed_seconds": 40.26,
+        "sha256": "093a1cb18221248b6c84fe506671603b9f853f98c0def21c06f6deb5463baf10"
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 9661,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "happens",
+                  "所指列车实际离开本车站"
+                ],
+                [
+                  "happens",
+                  "发话人的本次抵达"
+                ],
+                [
+                  "agent_of",
+                  "本句说话者",
+                  "发话人的本次抵达"
+                ],
+                [
+                  "located",
+                  "发话人的本次抵达",
+                  "所指车站"
+                ],
+                [
+                  "before",
+                  "所指列车实际离开本车站",
+                  "发话人的本次抵达"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 345,
+        "original_speed_seconds": 209.22,
+        "sha256": "cd147ba92e7943ceb0313fc1ffadb91247b50896a9b98e4677e4f1eb6e9b76c3"
+      },
+      "trials": {
+        "confirmed-order": {
+          "decoded": {
+            "version": 1,
+            "id": 1471743735,
+            "kind": "ack",
+            "fields": {
+              "context": 9661,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "evidence:1",
+                  "evidence:2",
+                  "evidence:3",
+                  "evidence:4",
+                  "evidence:5"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 105,
+          "original_speed_seconds": 45.54,
+          "sha256": "ff86352cb31831bd4a483ad68891bf2eaa4378d671496c212152eb32a995747f"
+        },
+        "explicitly-ruled-out": {
+          "decoded": {
+            "version": 1,
+            "id": 602201527,
+            "kind": "ack",
+            "fields": {
+              "context": 9661,
+              "state": "false",
+              "value": {
+                "state": "false",
+                "refute": [
+                  "evidence:5"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 62,
+          "original_speed_seconds": 27.06,
+          "sha256": "37a6860c22d9e2d0d09cd36b975015c04c21e9add0245bb5a230fd11aae878ee"
+        },
+        "conflicting-order": {
+          "decoded": {
+            "version": 1,
+            "id": 4202611084,
+            "kind": "ack",
+            "fields": {
+              "context": 9661,
+              "state": "both",
+              "value": {
+                "state": "both",
+                "support": [
+                  "evidence:1",
+                  "evidence:2",
+                  "evidence:3",
+                  "evidence:4",
+                  "evidence:5"
+                ],
+                "refute": [
+                  "evidence:6"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 124,
+          "original_speed_seconds": 48.18,
+          "sha256": "40b7c5ad8154845b016f9fd686ede2ff93669004c7deae5cb66fff9b592b4719"
+        },
+        "no-order-record": {
+          "decoded": {
+            "version": 1,
+            "id": 4056401259,
+            "kind": "ack",
+            "fields": {
+              "context": 9661,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "before",
+                    "所指列车实际离开本车站",
+                    "发话人的本次抵达"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 121,
+          "original_speed_seconds": 71.94,
+          "sha256": "db37d4b7095b17de9b467a146f9b389a39c89cb67b4d5b0897af1f766723f145"
+        },
+        "other-event-order": {
+          "decoded": {
+            "version": 1,
+            "id": 2216096217,
+            "kind": "ack",
+            "fields": {
+              "context": 9661,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "before",
+                    "所指列车实际离开本车站",
+                    "发话人的本次抵达"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 121,
+          "original_speed_seconds": 71.94,
+          "sha256": "7eaaf406c3f02a6f21fc98a9aa2500ea6259b1b5d70d3a909e5b4c4593c9744b"
+        },
+        "scheduled-but-not-actual": {
+          "decoded": {
+            "version": 1,
+            "id": 1201983380,
+            "kind": "ack",
+            "fields": {
+              "context": 9661,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "happens",
+                    "所指列车实际离开本车站"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 97,
+          "original_speed_seconds": 56.1,
+          "sha256": "13ef0e899ef5cf6606cf3ecab08b40add009e6c93696a86361a9088a96455881"
+        },
+        "no-record": {
+          "decoded": {
+            "version": 1,
+            "id": 2557946284,
+            "kind": "ack",
+            "fields": {
+              "context": 9661,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "agent_of",
+                    "本句说话者",
+                    "发话人的本次抵达"
+                  ],
+                  [
+                    "before",
+                    "所指列车实际离开本车站",
+                    "发话人的本次抵达"
+                  ],
+                  [
+                    "happens",
+                    "发话人的本次抵达"
+                  ],
+                  [
+                    "happens",
+                    "所指列车实际离开本车站"
+                  ],
+                  [
+                    "located",
+                    "发话人的本次抵达",
+                    "所指车站"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 297,
+          "original_speed_seconds": 130.02,
+          "sha256": "e0c755cb6ea941f7499cf0f7e0c9b91f92a9beed61fc5bc4e1f287b09482b473"
+        }
+      }
+    },
+    {
+      "id": "07-05",
+      "text": "水开以后再放面条。",
+      "primary": {
+        "decoded": {
+          "version": 1,
+          "id": 9663,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "request",
+              "goal": [
+                "and",
+                [
+                  "happens",
+                  "这锅水达到沸腾"
+                ],
+                [
+                  "happens",
+                  "本次向该锅投放面条"
+                ],
+                [
+                  "patient_of",
+                  "所指面条",
+                  "本次向该锅投放面条"
+                ],
+                [
+                  "before",
+                  "这锅水达到沸腾",
+                  "本次向该锅投放面条"
+                ]
+              ],
+              "when": [
+                "and",
+                [
+                  "happens",
+                  "这锅水达到沸腾"
+                ],
+                [
+                  "patient_of",
+                  "这锅中的水",
+                  "这锅水达到沸腾"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 376,
+        "original_speed_seconds": 211.86,
+        "sha256": "827bcb051724571a1aa81771e318e886611713ee63d25d97b760078d30b7d88b"
+      },
+      "receipt": {
+        "decoded": {
+          "version": 1,
+          "id": 3007125829,
+          "kind": "ack",
+          "fields": {
+            "context": 9663,
+            "value": {
+              "act": "request"
+            },
+            "state": "received"
+          }
+        },
+        "canonical_packet_bytes": 46,
+        "original_speed_seconds": 42.9,
+        "sha256": "acf2ae37e85d4a6a2dfbda9d556a8bb7d968634dd1c789ef966f2523f9f94859"
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 9664,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "happens",
+                  "这锅水达到沸腾"
+                ],
+                [
+                  "happens",
+                  "本次向该锅投放面条"
+                ],
+                [
+                  "patient_of",
+                  "所指面条",
+                  "本次向该锅投放面条"
+                ],
+                [
+                  "before",
+                  "这锅水达到沸腾",
+                  "本次向该锅投放面条"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 280,
+        "original_speed_seconds": 182.82,
+        "sha256": "6252b4ca3e83de35e9631e1d4d7da260d50971a6e4c6ff2194a0e70abcc35d82"
+      },
+      "trials": {
+        "confirmed-order": {
+          "decoded": {
+            "version": 1,
+            "id": 958261697,
+            "kind": "ack",
+            "fields": {
+              "context": 9664,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "evidence:1",
+                  "evidence:2",
+                  "evidence:3",
+                  "evidence:4"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 94,
+          "original_speed_seconds": 42.9,
+          "sha256": "e7c5edbdd2501a5ec816d9211d82597e3f382e60c64b1e7dce4db181474ab87c"
+        },
+        "explicitly-ruled-out": {
+          "decoded": {
+            "version": 1,
+            "id": 3829911421,
+            "kind": "ack",
+            "fields": {
+              "context": 9664,
+              "state": "false",
+              "value": {
+                "state": "false",
+                "refute": [
+                  "evidence:4"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 62,
+          "original_speed_seconds": 27.06,
+          "sha256": "1f3285ab77cdbe1b9507a56ee78536546d447d1505d85aed90791354c9ed6d67"
+        },
+        "conflicting-order": {
+          "decoded": {
+            "version": 1,
+            "id": 3083522715,
+            "kind": "ack",
+            "fields": {
+              "context": 9664,
+              "state": "both",
+              "value": {
+                "state": "both",
+                "support": [
+                  "evidence:1",
+                  "evidence:2",
+                  "evidence:3",
+                  "evidence:4"
+                ],
+                "refute": [
+                  "evidence:5"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 113,
+          "original_speed_seconds": 45.54,
+          "sha256": "081af8985e4de729d6a8d30c5e10d7f1b4e1c0c934ea722cbb85b0954f44a174"
+        },
+        "no-order-record": {
+          "decoded": {
+            "version": 1,
+            "id": 4020710602,
+            "kind": "ack",
+            "fields": {
+              "context": 9664,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "before",
+                    "这锅水达到沸腾",
+                    "本次向该锅投放面条"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 111,
+          "original_speed_seconds": 64.02,
+          "sha256": "48089acc874159baba2055049488a4f8658aba5c7974987802e379a5dda46055"
+        },
+        "other-event-order": {
+          "decoded": {
+            "version": 1,
+            "id": 1510342811,
+            "kind": "ack",
+            "fields": {
+              "context": 9664,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "before",
+                    "这锅水达到沸腾",
+                    "本次向该锅投放面条"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 111,
+          "original_speed_seconds": 64.02,
+          "sha256": "355c6b6831982e621848dd65fe30844bcc8a8e8e1acf0afe99ea20f2dd325d84"
+        },
+        "scheduled-but-not-actual": {
+          "decoded": {
+            "version": 1,
+            "id": 68926642,
+            "kind": "ack",
+            "fields": {
+              "context": 9664,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "happens",
+                    "这锅水达到沸腾"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 84,
+          "original_speed_seconds": 45.54,
+          "sha256": "b4da5ef35a4bccb2aedbda4d64a016bb052ba60a97e50b3a28ee59694c950daf"
+        },
+        "no-record": {
+          "decoded": {
+            "version": 1,
+            "id": 410546267,
+            "kind": "ack",
+            "fields": {
+              "context": 9664,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "before",
+                    "这锅水达到沸腾",
+                    "本次向该锅投放面条"
+                  ],
+                  [
+                    "happens",
+                    "本次向该锅投放面条"
+                  ],
+                  [
+                    "happens",
+                    "这锅水达到沸腾"
+                  ],
+                  [
+                    "patient_of",
+                    "所指面条",
+                    "本次向该锅投放面条"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 232,
+          "original_speed_seconds": 108.9,
+          "sha256": "e6d15bb6ff890e518e5ea2d3147efd4de1858ac77c6a519b28ffa2947bde7f11"
+        }
+      },
+      "trigger_question": {
+        "decoded": {
+          "version": 1,
+          "id": 9665,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "happens",
+                  "这锅水达到沸腾"
+                ],
+                [
+                  "patient_of",
+                  "这锅中的水",
+                  "这锅水达到沸腾"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 182,
+        "original_speed_seconds": 148.5,
+        "sha256": "edbe87f33ad4edb7e551adaad0bf7f1ecb9f0333594bc157af61736a62266458"
+      },
+      "trigger_trials": {
+        "boiling-confirmed": {
+          "decoded": {
+            "version": 1,
+            "id": 1425503883,
+            "kind": "ack",
+            "fields": {
+              "context": 9665,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "trigger:0",
+                  "trigger:1"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 70,
+          "original_speed_seconds": 34.98,
+          "sha256": "4ee9212ea267fa3eecdfda62f97206444d4a27edf7998f4502b081b4ae10fce1"
+        },
+        "only-heating": {
+          "decoded": {
+            "version": 1,
+            "id": 303425700,
+            "kind": "ack",
+            "fields": {
+              "context": 9665,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "happens",
+                    "这锅水达到沸腾"
+                  ],
+                  [
+                    "patient_of",
+                    "这锅中的水",
+                    "这锅水达到沸腾"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 134,
+          "original_speed_seconds": 79.86,
+          "sha256": "fa68cdf783c717ef99691ae4f4bf34992985b827704fddaa7d96f62f903d8a05"
+        }
+      }
+    },
+    {
+      "id": "08-05",
+      "text": "下课之前交作业。",
+      "primary": {
+        "decoded": {
+          "version": 1,
+          "id": 9666,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "request",
+              "goal": [
+                "and",
+                [
+                  "happens",
+                  "本次交作业"
+                ],
+                [
+                  "patient_of",
+                  "这份指定作业",
+                  "本次交作业"
+                ],
+                [
+                  "happens",
+                  "所指课程实际结束"
+                ],
+                [
+                  "before",
+                  "本次交作业",
+                  "所指课程实际结束"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 261,
+        "original_speed_seconds": 190.74,
+        "sha256": "44274bc03be71f53f6fb9b56e532a9c09249cf1cf9c78fe9b3ff2500a0591ede"
+      },
+      "receipt": {
+        "decoded": {
+          "version": 1,
+          "id": 3199163444,
+          "kind": "ack",
+          "fields": {
+            "context": 9666,
+            "value": {
+              "act": "request"
+            },
+            "state": "received"
+          }
+        },
+        "canonical_packet_bytes": 46,
+        "original_speed_seconds": 42.9,
+        "sha256": "42c55f315d497c1a9b511aaa39ba1f681d8803e83cb40fa1ad462f7e5a13b73a"
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 9667,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "happens",
+                  "本次交作业"
+                ],
+                [
+                  "patient_of",
+                  "这份指定作业",
+                  "本次交作业"
+                ],
+                [
+                  "happens",
+                  "所指课程实际结束"
+                ],
+                [
+                  "before",
+                  "本次交作业",
+                  "所指课程实际结束"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 256,
+        "original_speed_seconds": 182.82,
+        "sha256": "4870d85744ef9c2389cae87d7c8ec38481afc388f7970a7adce33785dda5c401"
+      },
+      "trials": {
+        "confirmed-order": {
+          "decoded": {
+            "version": 1,
+            "id": 1998320014,
+            "kind": "ack",
+            "fields": {
+              "context": 9667,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "evidence:1",
+                  "evidence:2",
+                  "evidence:3",
+                  "evidence:4"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 94,
+          "original_speed_seconds": 42.9,
+          "sha256": "b141e2f4c0e69298e8429b3b5d1966816330d9367fb91e744436d30bf6efb8bc"
+        },
+        "explicitly-ruled-out": {
+          "decoded": {
+            "version": 1,
+            "id": 1453172539,
+            "kind": "ack",
+            "fields": {
+              "context": 9667,
+              "state": "false",
+              "value": {
+                "state": "false",
+                "refute": [
+                  "evidence:4"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 62,
+          "original_speed_seconds": 27.06,
+          "sha256": "dddfcf5ed1c6796a27ff2f9edb35e84cab66bcee16e0622596f6a51622b84579"
+        },
+        "conflicting-order": {
+          "decoded": {
+            "version": 1,
+            "id": 879034517,
+            "kind": "ack",
+            "fields": {
+              "context": 9667,
+              "state": "both",
+              "value": {
+                "state": "both",
+                "support": [
+                  "evidence:1",
+                  "evidence:2",
+                  "evidence:3",
+                  "evidence:4"
+                ],
+                "refute": [
+                  "evidence:5"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 113,
+          "original_speed_seconds": 45.54,
+          "sha256": "105ad23465829bdd03fedadab93f93927def29416dd26e0a0c7526630fcaff45"
+        },
+        "no-order-record": {
+          "decoded": {
+            "version": 1,
+            "id": 3825062410,
+            "kind": "ack",
+            "fields": {
+              "context": 9667,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "before",
+                    "本次交作业",
+                    "所指课程实际结束"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 102,
+          "original_speed_seconds": 56.1,
+          "sha256": "0bdd36c14785ac84cdda4e6feeaf1cf0bc9b1901e157e1a67f8eb934608a1576"
+        },
+        "other-event-order": {
+          "decoded": {
+            "version": 1,
+            "id": 2652500803,
+            "kind": "ack",
+            "fields": {
+              "context": 9667,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "before",
+                    "本次交作业",
+                    "所指课程实际结束"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 102,
+          "original_speed_seconds": 56.1,
+          "sha256": "6703bc1901a88dcbc33b8f76904280aa842364ba767f4bdb90a5e305bb754105"
+        },
+        "scheduled-but-not-actual": {
+          "decoded": {
+            "version": 1,
+            "id": 2937417329,
+            "kind": "ack",
+            "fields": {
+              "context": 9667,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "happens",
+                    "本次交作业"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 78,
+          "original_speed_seconds": 40.26,
+          "sha256": "cfb68d6db629e403541551e4a977c5abe10ff0f17d127c10a2af2f05dce0d3b2"
+        },
+        "no-record": {
+          "decoded": {
+            "version": 1,
+            "id": 1657228637,
+            "kind": "ack",
+            "fields": {
+              "context": 9667,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "before",
+                    "本次交作业",
+                    "所指课程实际结束"
+                  ],
+                  [
+                    "happens",
+                    "所指课程实际结束"
+                  ],
+                  [
+                    "happens",
+                    "本次交作业"
+                  ],
+                  [
+                    "patient_of",
+                    "这份指定作业",
+                    "本次交作业"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 208,
+          "original_speed_seconds": 106.26,
+          "sha256": "f4358f1943e00b79618eab6b2c042013fb7c5fe7f0f6c2f9dbfa073b27bb975b"
+        }
+      }
+    },
+    {
+      "id": "12-05",
+      "text": "去年搬家后，我才认识阿明。",
+      "primary": {
+        "decoded": {
+          "version": 1,
+          "id": 9669,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "assert",
+              "claim": [
+                "and",
+                [
+                  "happens",
+                  "说话者所指的搬家事件"
+                ],
+                [
+                  "happens",
+                  "发话者首次认识阿明"
+                ],
+                [
+                  "during",
+                  "说话者所指的搬家事件",
+                  "发话地日历中的去年"
+                ],
+                [
+                  "agent_of",
+                  "本句说话者",
+                  "说话者所指的搬家事件"
+                ],
+                [
+                  "agent_of",
+                  "本句说话者",
+                  "发话者首次认识阿明"
+                ],
+                [
+                  "participant_in",
+                  "双方指认的阿明",
+                  "发话者首次认识阿明"
+                ],
+                [
+                  "before",
+                  "说话者所指的搬家事件",
+                  "发话者首次认识阿明"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 494,
+        "original_speed_seconds": 256.74,
+        "sha256": "7eea8b7940c661667c3974abf4fdd8bbb519c618c225339aa3cf85e72df40cd5"
+      },
+      "receipt": {
+        "decoded": {
+          "version": 1,
+          "id": 370611438,
+          "kind": "ack",
+          "fields": {
+            "context": 9669,
+            "value": {
+              "act": "assert"
+            },
+            "state": "received"
+          }
+        },
+        "canonical_packet_bytes": 45,
+        "original_speed_seconds": 40.26,
+        "sha256": "c980dac3b94accf84207b6d6afcadf0a77f07d3069967eaf56f5a54128185ff4"
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 9670,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "happens",
+                  "说话者所指的搬家事件"
+                ],
+                [
+                  "happens",
+                  "发话者首次认识阿明"
+                ],
+                [
+                  "during",
+                  "说话者所指的搬家事件",
+                  "发话地日历中的去年"
+                ],
+                [
+                  "agent_of",
+                  "本句说话者",
+                  "说话者所指的搬家事件"
+                ],
+                [
+                  "agent_of",
+                  "本句说话者",
+                  "发话者首次认识阿明"
+                ],
+                [
+                  "participant_in",
+                  "双方指认的阿明",
+                  "发话者首次认识阿明"
+                ],
+                [
+                  "before",
+                  "说话者所指的搬家事件",
+                  "发话者首次认识阿明"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 489,
+        "original_speed_seconds": 251.46,
+        "sha256": "52e0bb07a7dd2d9128f7a89212af11381c8df84519e6defb17ec600eeb4e00a2"
+      },
+      "trials": {
+        "confirmed-order": {
+          "decoded": {
+            "version": 1,
+            "id": 271203534,
+            "kind": "ack",
+            "fields": {
+              "context": 9670,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "evidence:1",
+                  "evidence:2",
+                  "evidence:3",
+                  "evidence:4",
+                  "evidence:5",
+                  "evidence:6",
+                  "evidence:7"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 127,
+          "original_speed_seconds": 50.82,
+          "sha256": "1f413b194dbb1bf681238863dd7f6f7fc2c80c6dadd9f08c80311e7b68241ebb"
+        },
+        "explicitly-ruled-out": {
+          "decoded": {
+            "version": 1,
+            "id": 4125700888,
+            "kind": "ack",
+            "fields": {
+              "context": 9670,
+              "state": "false",
+              "value": {
+                "state": "false",
+                "refute": [
+                  "evidence:7"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 62,
+          "original_speed_seconds": 27.06,
+          "sha256": "03e8c29044b6f36156103caf2689553bd767c86650403c889fd5084f8fb02be0"
+        },
+        "conflicting-order": {
+          "decoded": {
+            "version": 1,
+            "id": 2684826510,
+            "kind": "ack",
+            "fields": {
+              "context": 9670,
+              "state": "both",
+              "value": {
+                "state": "both",
+                "support": [
+                  "evidence:1",
+                  "evidence:2",
+                  "evidence:3",
+                  "evidence:4",
+                  "evidence:5",
+                  "evidence:6",
+                  "evidence:7"
+                ],
+                "refute": [
+                  "evidence:8"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 146,
+          "original_speed_seconds": 53.46,
+          "sha256": "438777cd37b41597105b2747d31019dbcaf18ff1e1a9df268a630df7cbb18192"
+        },
+        "no-order-record": {
+          "decoded": {
+            "version": 1,
+            "id": 4168073275,
+            "kind": "ack",
+            "fields": {
+              "context": 9670,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "before",
+                    "说话者所指的搬家事件",
+                    "发话者首次认识阿明"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 120,
+          "original_speed_seconds": 71.94,
+          "sha256": "e7ce00b2bd7f624ce5c44108178628759d89050e46e888beece9d7a435004062"
+        },
+        "other-event-order": {
+          "decoded": {
+            "version": 1,
+            "id": 4280484998,
+            "kind": "ack",
+            "fields": {
+              "context": 9670,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "before",
+                    "说话者所指的搬家事件",
+                    "发话者首次认识阿明"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 120,
+          "original_speed_seconds": 71.94,
+          "sha256": "fef485677591fb894c220bef318b2707ee0ef6e594b8bd7061d7e9b8b88e98d7"
+        },
+        "scheduled-but-not-actual": {
+          "decoded": {
+            "version": 1,
+            "id": 1057143657,
+            "kind": "ack",
+            "fields": {
+              "context": 9670,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "happens",
+                    "说话者所指的搬家事件"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 93,
+          "original_speed_seconds": 53.46,
+          "sha256": "7d02608efa81af951f65a7d5cf0d393b4816df46b0c7d87d27b4eab581f494f0"
+        },
+        "no-record": {
+          "decoded": {
+            "version": 1,
+            "id": 938998896,
+            "kind": "ack",
+            "fields": {
+              "context": 9670,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "agent_of",
+                    "本句说话者",
+                    "发话者首次认识阿明"
+                  ],
+                  [
+                    "agent_of",
+                    "本句说话者",
+                    "说话者所指的搬家事件"
+                  ],
+                  [
+                    "before",
+                    "说话者所指的搬家事件",
+                    "发话者首次认识阿明"
+                  ],
+                  [
+                    "during",
+                    "说话者所指的搬家事件",
+                    "发话地日历中的去年"
+                  ],
+                  [
+                    "happens",
+                    "发话者首次认识阿明"
+                  ],
+                  [
+                    "happens",
+                    "说话者所指的搬家事件"
+                  ],
+                  [
+                    "participant_in",
+                    "双方指认的阿明",
+                    "发话者首次认识阿明"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 441,
+          "original_speed_seconds": 177.54,
+          "sha256": "c09cdee8001dd87527083e2fe68edad183fed3dff689d480ec06315960040877"
+        }
+      }
+    }
+  ]
+}

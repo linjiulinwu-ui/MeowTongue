@@ -1,0 +1,373 @@
+{
+  "version": "0.2.0.dev82",
+  "date": "2026-12-02",
+  "seed": null,
+  "model": "local AWLP reference engine with fictional issuance archives",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "examples/language/annex_scope_demo.py"
+  ],
+  "sentence": {
+    "id": "09-03",
+    "domain": "法律条款",
+    "kind": "数量与计数",
+    "text": "本协议包含十份附件。",
+    "source": "本次盲建任务场景"
+  },
+  "corpus_sha256": "894b49179e04033348b25b33c14fb091b3e8024f365bef9da3eb0a8a3e50909c",
+  "exchanges": {
+    "ten-issued": {
+      "scoped_state": "true",
+      "receiver_inputs": {
+        "version": "A9协议正式v4",
+        "count": 10,
+        "shared_members": [
+          "A9-v4/附件-01",
+          "A9-v4/附件-02",
+          "A9-v4/附件-03",
+          "A9-v4/附件-04",
+          "A9-v4/附件-05",
+          "A9-v4/附件-06",
+          "A9-v4/附件-07",
+          "A9-v4/附件-08",
+          "A9-v4/附件-09",
+          "A9-v4/附件-10"
+        ],
+        "registry": "{\"incorporated_annex_ids\": [\"A9-v4/附件-01\", \"A9-v4/附件-02\", \"A9-v4/附件-03\", \"A9-v4/附件-04\", \"A9-v4/附件-05\", \"A9-v4/附件-06\", \"A9-v4/附件-07\", \"A9-v4/附件-08\", \"A9-v4/附件-09\", \"A9-v4/附件-10\"], \"issued_version\": \"A9协议正式v4\"}",
+        "issued_registry_digests": {
+          "A9协议正式v4": "b28d9aaf6e4f9c31a0feb30484031b56eea3aabe431a329f9add15e1e90c6d19"
+        }
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 8261,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "count.exactly",
+                10,
+                {
+                  "?annex": "annexes"
+                },
+                [
+                  "and",
+                  [
+                    "part_of",
+                    "?annex",
+                    "A9协议正式v4"
+                  ],
+                  [
+                    "instance_of",
+                    "?annex",
+                    "正式纳入的协议附件单元"
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-domains": "03e1ad3b8b4ea46cb73f16d2f81a867a",
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 271,
+        "original_speed_seconds": 219.78,
+        "sha256": "a5b54027e0d5137f271e2ad8dd51fe9649ec90a98b5ae5f20a642ee0bf1e59ff"
+      },
+      "reply": {
+        "decoded": {
+          "version": 1,
+          "id": 1810089445,
+          "kind": "ack",
+          "fields": {
+            "context": 8261,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "issued-registry:1",
+                "issued-registry:10",
+                "issued-registry:11",
+                "issued-registry:12",
+                "issued-registry:13",
+                "issued-registry:14",
+                "issued-registry:15",
+                "issued-registry:16",
+                "issued-registry:17",
+                "issued-registry:18",
+                "issued-registry:19",
+                "issued-registry:2",
+                "issued-registry:20",
+                "issued-registry:3",
+                "issued-registry:4",
+                "issued-registry:5",
+                "issued-registry:6",
+                "issued-registry:7",
+                "issued-registry:8",
+                "issued-registry:9"
+              ]
+            }
+          }
+        },
+        "canonical_packet_bytes": 423,
+        "original_speed_seconds": 95.7,
+        "sha256": "55acb7f4fc84afe63c943e407d93dde93549ceaa4f82f22ed8bd4b8998ff6027"
+      }
+    },
+    "eleven-issued": {
+      "scoped_state": "false",
+      "receiver_inputs": {
+        "version": "A9协议正式v4",
+        "count": 10,
+        "shared_members": [
+          "A9-v4/附件-01",
+          "A9-v4/附件-02",
+          "A9-v4/附件-03",
+          "A9-v4/附件-04",
+          "A9-v4/附件-05",
+          "A9-v4/附件-06",
+          "A9-v4/附件-07",
+          "A9-v4/附件-08",
+          "A9-v4/附件-09",
+          "A9-v4/附件-10",
+          "A9-v4/附件-11"
+        ],
+        "registry": "{\"incorporated_annex_ids\": [\"A9-v4/附件-01\", \"A9-v4/附件-02\", \"A9-v4/附件-03\", \"A9-v4/附件-04\", \"A9-v4/附件-05\", \"A9-v4/附件-06\", \"A9-v4/附件-07\", \"A9-v4/附件-08\", \"A9-v4/附件-09\", \"A9-v4/附件-10\", \"A9-v4/附件-11\"], \"issued_version\": \"A9协议正式v4\"}",
+        "issued_registry_digests": {
+          "A9协议正式v4": "bdfb8cd500d64f513efa420461b69d3791d752c755fe35110166d4d724e919f6"
+        }
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 8262,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "count.exactly",
+                10,
+                {
+                  "?annex": "annexes"
+                },
+                [
+                  "and",
+                  [
+                    "part_of",
+                    "?annex",
+                    "A9协议正式v4"
+                  ],
+                  [
+                    "instance_of",
+                    "?annex",
+                    "正式纳入的协议附件单元"
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-domains": "748ef3cefceba145d458312d45cf7c2f",
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 271,
+        "original_speed_seconds": 219.78,
+        "sha256": "9d3d1659d732c409c3b47108f39a365fb35c4c517ade30048038315644a2adbd"
+      },
+      "reply": {
+        "decoded": {
+          "version": 1,
+          "id": 1650487785,
+          "kind": "ack",
+          "fields": {
+            "context": 8262,
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "issued-registry:1",
+                "issued-registry:10",
+                "issued-registry:11",
+                "issued-registry:12",
+                "issued-registry:13",
+                "issued-registry:14",
+                "issued-registry:15",
+                "issued-registry:16",
+                "issued-registry:17",
+                "issued-registry:18",
+                "issued-registry:19",
+                "issued-registry:2",
+                "issued-registry:20",
+                "issued-registry:21",
+                "issued-registry:22",
+                "issued-registry:3",
+                "issued-registry:4",
+                "issued-registry:5",
+                "issued-registry:6",
+                "issued-registry:7",
+                "issued-registry:8",
+                "issued-registry:9"
+              ]
+            }
+          }
+        },
+        "canonical_packet_bytes": 462,
+        "original_speed_seconds": 100.98,
+        "sha256": "739fd62421eb37f7b6e552a805f8dddc40aef94db00b7d1903ec28a33730809b"
+      }
+    },
+    "shared-ten-omits-eleventh": {
+      "scoped_state": "unknown",
+      "receiver_inputs": {
+        "version": "A9协议正式v4",
+        "count": 10,
+        "shared_members": [
+          "A9-v4/附件-01",
+          "A9-v4/附件-02",
+          "A9-v4/附件-03",
+          "A9-v4/附件-04",
+          "A9-v4/附件-05",
+          "A9-v4/附件-06",
+          "A9-v4/附件-07",
+          "A9-v4/附件-08",
+          "A9-v4/附件-09",
+          "A9-v4/附件-10"
+        ],
+        "registry": "{\"incorporated_annex_ids\": [\"A9-v4/附件-01\", \"A9-v4/附件-02\", \"A9-v4/附件-03\", \"A9-v4/附件-04\", \"A9-v4/附件-05\", \"A9-v4/附件-06\", \"A9-v4/附件-07\", \"A9-v4/附件-08\", \"A9-v4/附件-09\", \"A9-v4/附件-10\", \"A9-v4/附件-11\"], \"issued_version\": \"A9协议正式v4\"}",
+        "issued_registry_digests": {
+          "A9协议正式v4": "bdfb8cd500d64f513efa420461b69d3791d752c755fe35110166d4d724e919f6"
+        }
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 8263,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "count.exactly",
+                10,
+                {
+                  "?annex": "annexes"
+                },
+                [
+                  "and",
+                  [
+                    "part_of",
+                    "?annex",
+                    "A9协议正式v4"
+                  ],
+                  [
+                    "instance_of",
+                    "?annex",
+                    "正式纳入的协议附件单元"
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-domains": "03e1ad3b8b4ea46cb73f16d2f81a867a",
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 271,
+        "original_speed_seconds": 219.78,
+        "sha256": "aff9875c3ffacd220f2cfe1b0adb37363330d4258b6f732609daf377466c24cc"
+      },
+      "reply": {
+        "decoded": {
+          "version": 1,
+          "id": 9263,
+          "kind": "error",
+          "fields": {
+            "context": 8263,
+            "detail": "scope-membership-mismatch"
+          }
+        },
+        "canonical_packet_bytes": 46,
+        "original_speed_seconds": 42.9,
+        "sha256": "e58d975858d6914dd04e6e0e4c5ef6be09b15d5a5f603e9b151244c95afd94fc"
+      }
+    },
+    "shared-shortlist-omits-tenth": {
+      "scoped_state": "unknown",
+      "receiver_inputs": {
+        "version": "A9协议正式v4",
+        "count": 10,
+        "shared_members": [
+          "A9-v4/附件-01",
+          "A9-v4/附件-02",
+          "A9-v4/附件-03",
+          "A9-v4/附件-04",
+          "A9-v4/附件-05",
+          "A9-v4/附件-06",
+          "A9-v4/附件-07",
+          "A9-v4/附件-08",
+          "A9-v4/附件-09"
+        ],
+        "registry": "{\"incorporated_annex_ids\": [\"A9-v4/附件-01\", \"A9-v4/附件-02\", \"A9-v4/附件-03\", \"A9-v4/附件-04\", \"A9-v4/附件-05\", \"A9-v4/附件-06\", \"A9-v4/附件-07\", \"A9-v4/附件-08\", \"A9-v4/附件-09\", \"A9-v4/附件-10\"], \"issued_version\": \"A9协议正式v4\"}",
+        "issued_registry_digests": {
+          "A9协议正式v4": "b28d9aaf6e4f9c31a0feb30484031b56eea3aabe431a329f9add15e1e90c6d19"
+        }
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 8264,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "count.exactly",
+                10,
+                {
+                  "?annex": "annexes"
+                },
+                [
+                  "and",
+                  [
+                    "part_of",
+                    "?annex",
+                    "A9协议正式v4"
+                  ],
+                  [
+                    "instance_of",
+                    "?annex",
+                    "正式纳入的协议附件单元"
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-domains": "0c9dfd76848676ca3da2316d5c63a107",
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 271,
+        "original_speed_seconds": 219.78,
+        "sha256": "ff09199f17abb4e7d38ba1accd81a3ea3c4597ea75bb9c2774eacb39cbfa1be4"
+      },
+      "reply": {
+        "decoded": {
+          "version": 1,
+          "id": 9264,
+          "kind": "error",
+          "fields": {
+            "context": 8264,
+            "detail": "scope-membership-mismatch"
+          }
+        },
+        "canonical_packet_bytes": 46,
+        "original_speed_seconds": 42.9,
+        "sha256": "41e8e9873d2202ba05b461680f0d59c4d39f9c565fb536ee0dc9bfb2c6677348"
+      }
+    }
+  }
+}

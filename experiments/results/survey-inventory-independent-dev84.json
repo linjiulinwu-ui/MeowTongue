@@ -1,0 +1,7558 @@
+{
+  "version": "0.2.0.dev84",
+  "date": "2026-12-03",
+  "seed": null,
+  "model": null,
+  "command": "python runs/language-dev84/survey-review/probe.py",
+  "corpus_sha256": "894b49179e04033348b25b33c14fb091b3e8024f365bef9da3eb0a8a3e50909c",
+  "source_sha256": {
+    "survey_inventory.py": "55b1aae0ff1be9bd597df3a56dfbbab463639f5e2817157cb02e0f3177592b96",
+    "issued_scope.py": "8da84e73cb89a189ea108ec9dc811b377c41e5b769a5148e56c2e642b9f5d326"
+  },
+  "backend": "local AWLP reference engine; constructed receiver-side survey records",
+  "formal_cases": 59,
+  "independent_cases": 24,
+  "limits": {
+    "identity": "The source must furnish one stable physical key for each object. Explicit ID aliases with the same physical key are rejected; differently assigned physical keys cannot be resolved by this survey alone.",
+    "seats": "Empty seat is scoped to zero simultaneous occupants. These results do not determine sale, booking, assigned right of use, or availability under other policies.",
+    "authority": "The local pin authenticates the chosen bytes by agreement and does not reconstruct missing physical observations."
+  },
+  "evidence": [
+    {
+      "case": "02-03",
+      "trial": "two-actual-vacancies-control",
+      "survey": {
+        "issued_version": "T2次07号车厢@1000",
+        "subject": "T2次07号车厢",
+        "at": 1000,
+        "visited": [
+          "前段",
+          "后段"
+        ],
+        "units": [
+          {
+            "id": "独立02-03-01",
+            "unit_key": "实物清册/02-03/01",
+            "zone": "前段",
+            "readings": [
+              {
+                "subject": "T2次07号车厢",
+                "item": "独立02-03-01",
+                "unit_key": "实物清册/02-03/01",
+                "at": 1000,
+                "property": "实际乘客占位数",
+                "unit": "人",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "id": "独立02-03-02",
+            "unit_key": "实物清册/02-03/02",
+            "zone": "后段",
+            "readings": [
+              {
+                "subject": "T2次07号车厢",
+                "item": "独立02-03-02",
+                "unit_key": "实物清册/02-03/02",
+                "at": 1000,
+                "property": "实际乘客占位数",
+                "unit": "人",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "id": "独立02-03-03",
+            "unit_key": "实物清册/02-03/03",
+            "zone": "前段",
+            "readings": [
+              {
+                "subject": "T2次07号车厢",
+                "item": "独立02-03-03",
+                "unit_key": "实物清册/02-03/03",
+                "at": 1000,
+                "property": "实际乘客占位数",
+                "unit": "人",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "total_units": 3
+      },
+      "local_pin": "5dee5d0016f984bdeacf8a61de4844282b76569247dbb07ffb7d6d97ed8aa621",
+      "shared_roster": [
+        "独立02-03-01",
+        "独立02-03-02",
+        "独立02-03-03"
+      ],
+      "expected": {
+        "state": "true",
+        "reason": "verified-survey"
+      },
+      "received": {
+        "state": "true",
+        "reason": "verified-survey",
+        "facts": [
+          {
+            "id": "survey:1",
+            "literal": [
+              "listed_in",
+              "独立02-03-01",
+              "T2次07号车厢@1000"
+            ]
+          },
+          {
+            "id": "survey:2",
+            "literal": [
+              "part_of",
+              "独立02-03-01",
+              "T2次07号车厢"
+            ]
+          },
+          {
+            "id": "survey:3",
+            "literal": [
+              "measured",
+              "独立02-03-01",
+              "发话时点1000座位实际乘客占位数",
+              0,
+              "人"
+            ]
+          },
+          {
+            "id": "survey:4",
+            "literal": [
+              "listed_in",
+              "独立02-03-02",
+              "T2次07号车厢@1000"
+            ]
+          },
+          {
+            "id": "survey:5",
+            "literal": [
+              "part_of",
+              "独立02-03-02",
+              "T2次07号车厢"
+            ]
+          },
+          {
+            "id": "survey:6",
+            "literal": [
+              "measured",
+              "独立02-03-02",
+              "发话时点1000座位实际乘客占位数",
+              0,
+              "人"
+            ]
+          },
+          {
+            "id": "survey:7",
+            "literal": [
+              "listed_in",
+              "独立02-03-03",
+              "T2次07号车厢@1000"
+            ]
+          },
+          {
+            "id": "survey:8",
+            "literal": [
+              "part_of",
+              "独立02-03-03",
+              "T2次07号车厢"
+            ]
+          },
+          {
+            "id": "survey:9",
+            "literal": [
+              "measured",
+              "独立02-03-03",
+              "发话时点1000座位实际乘客占位数",
+              1,
+              "人"
+            ]
+          },
+          {
+            "id": "survey:10",
+            "literal": [
+              "not",
+              [
+                "measured",
+                "独立02-03-03",
+                "发话时点1000座位实际乘客占位数",
+                0,
+                "人"
+              ]
+            ]
+          }
+        ],
+        "receipt": {
+          "context": 41,
+          "state": "received",
+          "value": {
+            "act": "assert"
+          }
+        },
+        "reply": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "survey:1",
+              "survey:10",
+              "survey:2",
+              "survey:3",
+              "survey:4",
+              "survey:5",
+              "survey:6"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "case": "02-03",
+      "trial": "booking-zero-does-not-prove-actual-emptiness",
+      "survey": {
+        "issued_version": "T2次07号车厢@1000",
+        "subject": "T2次07号车厢",
+        "at": 1000,
+        "visited": [
+          "前段",
+          "后段"
+        ],
+        "units": [
+          {
+            "id": "独立02-03-01",
+            "unit_key": "实物清册/02-03/01",
+            "zone": "前段",
+            "readings": [
+              {
+                "subject": "T2次07号车厢",
+                "item": "独立02-03-01",
+                "unit_key": "实物清册/02-03/01",
+                "at": 1000,
+                "property": "实际乘客占位数",
+                "unit": "人",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "id": "独立02-03-02",
+            "unit_key": "实物清册/02-03/02",
+            "zone": "后段",
+            "readings": [
+              {
+                "subject": "T2次07号车厢",
+                "item": "独立02-03-02",
+                "unit_key": "实物清册/02-03/02",
+                "at": 1000,
+                "property": "实际乘客占位数",
+                "unit": "人",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "id": "独立02-03-03",
+            "unit_key": "实物清册/02-03/03",
+            "zone": "前段",
+            "readings": [
+              {
+                "subject": "T2次07号车厢",
+                "item": "独立02-03-03",
+                "unit_key": "实物清册/02-03/03",
+                "at": 1000,
+                "property": "已预约人数",
+                "unit": "人",
+                "value": 0
+              }
+            ]
+          }
+        ],
+        "total_units": 3
+      },
+      "local_pin": "fcd681fc57c57d51459ffee6a5cbde338c294ab634b26580f44886111084e9bb",
+      "shared_roster": [
+        "独立02-03-01",
+        "独立02-03-02",
+        "独立02-03-03"
+      ],
+      "expected": {
+        "state": "unknown",
+        "reason": "verified-survey"
+      },
+      "received": {
+        "state": "unknown",
+        "reason": "verified-survey",
+        "facts": [
+          {
+            "id": "survey:1",
+            "literal": [
+              "listed_in",
+              "独立02-03-01",
+              "T2次07号车厢@1000"
+            ]
+          },
+          {
+            "id": "survey:2",
+            "literal": [
+              "part_of",
+              "独立02-03-01",
+              "T2次07号车厢"
+            ]
+          },
+          {
+            "id": "survey:3",
+            "literal": [
+              "measured",
+              "独立02-03-01",
+              "发话时点1000座位实际乘客占位数",
+              0,
+              "人"
+            ]
+          },
+          {
+            "id": "survey:4",
+            "literal": [
+              "listed_in",
+              "独立02-03-02",
+              "T2次07号车厢@1000"
+            ]
+          },
+          {
+            "id": "survey:5",
+            "literal": [
+              "part_of",
+              "独立02-03-02",
+              "T2次07号车厢"
+            ]
+          },
+          {
+            "id": "survey:6",
+            "literal": [
+              "measured",
+              "独立02-03-02",
+              "发话时点1000座位实际乘客占位数",
+              0,
+              "人"
+            ]
+          },
+          {
+            "id": "survey:7",
+            "literal": [
+              "listed_in",
+              "独立02-03-03",
+              "T2次07号车厢@1000"
+            ]
+          },
+          {
+            "id": "survey:8",
+            "literal": [
+              "part_of",
+              "独立02-03-03",
+              "T2次07号车厢"
+            ]
+          }
+        ],
+        "receipt": {
+          "context": 41,
+          "state": "received",
+          "value": {
+            "act": "assert"
+          }
+        },
+        "reply": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "measured",
+                "独立02-03-03",
+                "发话时点1000座位实际乘客占位数",
+                0,
+                "人"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    {
+      "case": "02-03",
+      "trial": "ticket-available-does-not-refute-actual-occupancy",
+      "survey": {
+        "issued_version": "T2次07号车厢@1000",
+        "subject": "T2次07号车厢",
+        "at": 1000,
+        "visited": [
+          "前段",
+          "后段"
+        ],
+        "units": [
+          {
+            "id": "独立02-03-01",
+            "unit_key": "实物清册/02-03/01",
+            "zone": "前段",
+            "readings": [
+              {
+                "subject": "T2次07号车厢",
+                "item": "独立02-03-01",
+                "unit_key": "实物清册/02-03/01",
+                "at": 1000,
+                "property": "实际乘客占位数",
+                "unit": "人",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "id": "独立02-03-02",
+            "unit_key": "实物清册/02-03/02",
+            "zone": "后段",
+            "readings": [
+              {
+                "subject": "T2次07号车厢",
+                "item": "独立02-03-02",
+                "unit_key": "实物清册/02-03/02",
+                "at": 1000,
+                "property": "实际乘客占位数",
+                "unit": "人",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "id": "独立02-03-03",
+            "unit_key": "实物清册/02-03/03",
+            "zone": "前段",
+            "readings": [
+              {
+                "subject": "T2次07号车厢",
+                "item": "独立02-03-03",
+                "unit_key": "实物清册/02-03/03",
+                "at": 1000,
+                "property": "售票状态",
+                "unit": "人",
+                "value": "可售"
+              },
+              {
+                "subject": "T2次07号车厢",
+                "item": "独立02-03-03",
+                "unit_key": "实物清册/02-03/03",
+                "at": 1000,
+                "property": "实际乘客占位数",
+                "unit": "人",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "total_units": 3
+      },
+      "local_pin": "45b7027b92a290d7a527741f5a241f0d4a834fdb07c4e1f72e37dc88e2f56ca4",
+      "shared_roster": [
+        "独立02-03-01",
+        "独立02-03-02",
+        "独立02-03-03"
+      ],
+      "expected": {
+        "state": "true",
+        "reason": "verified-survey"
+      },
+      "received": {
+        "state": "true",
+        "reason": "verified-survey",
+        "facts": [
+          {
+            "id": "survey:1",
+            "literal": [
+              "listed_in",
+              "独立02-03-01",
+              "T2次07号车厢@1000"
+            ]
+          },
+          {
+            "id": "survey:2",
+            "literal": [
+              "part_of",
+              "独立02-03-01",
+              "T2次07号车厢"
+            ]
+          },
+          {
+            "id": "survey:3",
+            "literal": [
+              "measured",
+              "独立02-03-01",
+              "发话时点1000座位实际乘客占位数",
+              0,
+              "人"
+            ]
+          },
+          {
+            "id": "survey:4",
+            "literal": [
+              "listed_in",
+              "独立02-03-02",
+              "T2次07号车厢@1000"
+            ]
+          },
+          {
+            "id": "survey:5",
+            "literal": [
+              "part_of",
+              "独立02-03-02",
+              "T2次07号车厢"
+            ]
+          },
+          {
+            "id": "survey:6",
+            "literal": [
+              "measured",
+              "独立02-03-02",
+              "发话时点1000座位实际乘客占位数",
+              0,
+              "人"
+            ]
+          },
+          {
+            "id": "survey:7",
+            "literal": [
+              "listed_in",
+              "独立02-03-03",
+              "T2次07号车厢@1000"
+            ]
+          },
+          {
+            "id": "survey:8",
+            "literal": [
+              "part_of",
+              "独立02-03-03",
+              "T2次07号车厢"
+            ]
+          },
+          {
+            "id": "survey:9",
+            "literal": [
+              "measured",
+              "独立02-03-03",
+              "发话时点1000座位实际乘客占位数",
+              1,
+              "人"
+            ]
+          },
+          {
+            "id": "survey:10",
+            "literal": [
+              "not",
+              [
+                "measured",
+                "独立02-03-03",
+                "发话时点1000座位实际乘客占位数",
+                0,
+                "人"
+              ]
+            ]
+          }
+        ],
+        "receipt": {
+          "context": 41,
+          "state": "received",
+          "value": {
+            "act": "assert"
+          }
+        },
+        "reply": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "survey:1",
+              "survey:10",
+              "survey:2",
+              "survey:3",
+              "survey:4",
+              "survey:5",
+              "survey:6"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "case": "02-03",
+      "trial": "reservation-count-positive-cannot-establish-occupancy",
+      "survey": {
+        "issued_version": "T2次07号车厢@1000",
+        "subject": "T2次07号车厢",
+        "at": 1000,
+        "visited": [
+          "前段",
+          "后段"
+        ],
+        "units": [
+          {
+            "id": "独立02-03-01",
+            "unit_key": "实物清册/02-03/01",
+            "zone": "前段",
+            "readings": [
+              {
+                "subject": "T2次07号车厢",
+                "item": "独立02-03-01",
+                "unit_key": "实物清册/02-03/01",
+                "at": 1000,
+                "property": "实际乘客占位数",
+                "unit": "人",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "id": "独立02-03-02",
+            "unit_key": "实物清册/02-03/02",
+            "zone": "后段",
+            "readings": [
+              {
+                "subject": "T2次07号车厢",
+                "item": "独立02-03-02",
+                "unit_key": "实物清册/02-03/02",
+                "at": 1000,
+                "property": "实际乘客占位数",
+                "unit": "人",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "id": "独立02-03-03",
+            "unit_key": "实物清册/02-03/03",
+            "zone": "前段",
+            "readings": [
+              {
+                "subject": "T2次07号车厢",
+                "item": "独立02-03-03",
+                "unit_key": "实物清册/02-03/03",
+                "at": 1000,
+                "property": "已预约人数",
+                "unit": "人",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "total_units": 3
+      },
+      "local_pin": "edc5f15581a1d7afadd31d1fbcad496b1ff402e35b33e24d04efca388c84f859",
+      "shared_roster": [
+        "独立02-03-01",
+        "独立02-03-02",
+        "独立02-03-03"
+      ],
+      "expected": {
+        "state": "unknown",
+        "reason": "verified-survey"
+      },
+      "received": {
+        "state": "unknown",
+        "reason": "verified-survey",
+        "facts": [
+          {
+            "id": "survey:1",
+            "literal": [
+              "listed_in",
+              "独立02-03-01",
+              "T2次07号车厢@1000"
+            ]
+          },
+          {
+            "id": "survey:2",
+            "literal": [
+              "part_of",
+              "独立02-03-01",
+              "T2次07号车厢"
+            ]
+          },
+          {
+            "id": "survey:3",
+            "literal": [
+              "measured",
+              "独立02-03-01",
+              "发话时点1000座位实际乘客占位数",
+              0,
+              "人"
+            ]
+          },
+          {
+            "id": "survey:4",
+            "literal": [
+              "listed_in",
+              "独立02-03-02",
+              "T2次07号车厢@1000"
+            ]
+          },
+          {
+            "id": "survey:5",
+            "literal": [
+              "part_of",
+              "独立02-03-02",
+              "T2次07号车厢"
+            ]
+          },
+          {
+            "id": "survey:6",
+            "literal": [
+              "measured",
+              "独立02-03-02",
+              "发话时点1000座位实际乘客占位数",
+              0,
+              "人"
+            ]
+          },
+          {
+            "id": "survey:7",
+            "literal": [
+              "listed_in",
+              "独立02-03-03",
+              "T2次07号车厢@1000"
+            ]
+          },
+          {
+            "id": "survey:8",
+            "literal": [
+              "part_of",
+              "独立02-03-03",
+              "T2次07号车厢"
+            ]
+          }
+        ],
+        "receipt": {
+          "context": 41,
+          "state": "received",
+          "value": {
+            "act": "assert"
+          }
+        },
+        "reply": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "measured",
+                "独立02-03-03",
+                "发话时点1000座位实际乘客占位数",
+                0,
+                "人"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    {
+      "case": "02-03",
+      "trial": "reserved-but-currently-empty-is-physically-empty",
+      "survey": {
+        "issued_version": "T2次07号车厢@1000",
+        "subject": "T2次07号车厢",
+        "at": 1000,
+        "visited": [
+          "前段",
+          "后段"
+        ],
+        "units": [
+          {
+            "id": "独立02-03-01",
+            "unit_key": "实物清册/02-03/01",
+            "zone": "前段",
+            "readings": [
+              {
+                "subject": "T2次07号车厢",
+                "item": "独立02-03-01",
+                "unit_key": "实物清册/02-03/01",
+                "at": 1000,
+                "property": "实际乘客占位数",
+                "unit": "人",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "id": "独立02-03-02",
+            "unit_key": "实物清册/02-03/02",
+            "zone": "后段",
+            "readings": [
+              {
+                "subject": "T2次07号车厢",
+                "item": "独立02-03-02",
+                "unit_key": "实物清册/02-03/02",
+                "at": 1000,
+                "property": "实际乘客占位数",
+                "unit": "人",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "id": "独立02-03-03",
+            "unit_key": "实物清册/02-03/03",
+            "zone": "前段",
+            "readings": [
+              {
+                "subject": "T2次07号车厢",
+                "item": "独立02-03-03",
+                "unit_key": "实物清册/02-03/03",
+                "at": 1000,
+                "property": "已预约人数",
+                "unit": "人",
+                "value": 1
+              },
+              {
+                "subject": "T2次07号车厢",
+                "item": "独立02-03-03",
+                "unit_key": "实物清册/02-03/03",
+                "at": 1000,
+                "property": "实际乘客占位数",
+                "unit": "人",
+                "value": 0
+              }
+            ]
+          }
+        ],
+        "total_units": 3
+      },
+      "local_pin": "d06a2e3d846ce14ab39bd7748f69173edb4a939f55abc79a4fca16988c2f254c",
+      "shared_roster": [
+        "独立02-03-01",
+        "独立02-03-02",
+        "独立02-03-03"
+      ],
+      "expected": {
+        "state": "false",
+        "reason": "verified-survey"
+      },
+      "received": {
+        "state": "false",
+        "reason": "verified-survey",
+        "facts": [
+          {
+            "id": "survey:1",
+            "literal": [
+              "listed_in",
+              "独立02-03-01",
+              "T2次07号车厢@1000"
+            ]
+          },
+          {
+            "id": "survey:2",
+            "literal": [
+              "part_of",
+              "独立02-03-01",
+              "T2次07号车厢"
+            ]
+          },
+          {
+            "id": "survey:3",
+            "literal": [
+              "measured",
+              "独立02-03-01",
+              "发话时点1000座位实际乘客占位数",
+              0,
+              "人"
+            ]
+          },
+          {
+            "id": "survey:4",
+            "literal": [
+              "listed_in",
+              "独立02-03-02",
+              "T2次07号车厢@1000"
+            ]
+          },
+          {
+            "id": "survey:5",
+            "literal": [
+              "part_of",
+              "独立02-03-02",
+              "T2次07号车厢"
+            ]
+          },
+          {
+            "id": "survey:6",
+            "literal": [
+              "measured",
+              "独立02-03-02",
+              "发话时点1000座位实际乘客占位数",
+              0,
+              "人"
+            ]
+          },
+          {
+            "id": "survey:7",
+            "literal": [
+              "listed_in",
+              "独立02-03-03",
+              "T2次07号车厢@1000"
+            ]
+          },
+          {
+            "id": "survey:8",
+            "literal": [
+              "part_of",
+              "独立02-03-03",
+              "T2次07号车厢"
+            ]
+          },
+          {
+            "id": "survey:9",
+            "literal": [
+              "measured",
+              "独立02-03-03",
+              "发话时点1000座位实际乘客占位数",
+              0,
+              "人"
+            ]
+          }
+        ],
+        "receipt": {
+          "context": 41,
+          "state": "received",
+          "value": {
+            "act": "assert"
+          }
+        },
+        "reply": {
+          "context": 41,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "survey:1",
+              "survey:2",
+              "survey:3",
+              "survey:4",
+              "survey:5",
+              "survey:6",
+              "survey:7",
+              "survey:8",
+              "survey:9"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "case": "02-03",
+      "trial": "pre-utterance-zero-does-not-conflict-with-current-one",
+      "survey": {
+        "issued_version": "T2次07号车厢@1000",
+        "subject": "T2次07号车厢",
+        "at": 1000,
+        "visited": [
+          "前段",
+          "后段"
+        ],
+        "units": [
+          {
+            "id": "独立02-03-01",
+            "unit_key": "实物清册/02-03/01",
+            "zone": "前段",
+            "readings": [
+              {
+                "subject": "T2次07号车厢",
+                "item": "独立02-03-01",
+                "unit_key": "实物清册/02-03/01",
+                "at": 1000,
+                "property": "实际乘客占位数",
+                "unit": "人",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "id": "独立02-03-02",
+            "unit_key": "实物清册/02-03/02",
+            "zone": "后段",
+            "readings": [
+              {
+                "subject": "T2次07号车厢",
+                "item": "独立02-03-02",
+                "unit_key": "实物清册/02-03/02",
+                "at": 1000,
+                "property": "实际乘客占位数",
+                "unit": "人",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "id": "独立02-03-03",
+            "unit_key": "实物清册/02-03/03",
+            "zone": "前段",
+            "readings": [
+              {
+                "subject": "T2次07号车厢",
+                "item": "独立02-03-03",
+                "unit_key": "实物清册/02-03/03",
+                "at": 999,
+                "property": "实际乘客占位数",
+                "unit": "人",
+                "value": 0
+              },
+              {
+                "subject": "T2次07号车厢",
+                "item": "独立02-03-03",
+                "unit_key": "实物清册/02-03/03",
+                "at": 1000,
+                "property": "实际乘客占位数",
+                "unit": "人",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "total_units": 3
+      },
+      "local_pin": "6a7539257815e4423555b1619218a092e4f1f39760938a5f12b5085b6f393ea0",
+      "shared_roster": [
+        "独立02-03-01",
+        "独立02-03-02",
+        "独立02-03-03"
+      ],
+      "expected": {
+        "state": "true",
+        "reason": "verified-survey"
+      },
+      "received": {
+        "state": "true",
+        "reason": "verified-survey",
+        "facts": [
+          {
+            "id": "survey:1",
+            "literal": [
+              "listed_in",
+              "独立02-03-01",
+              "T2次07号车厢@1000"
+            ]
+          },
+          {
+            "id": "survey:2",
+            "literal": [
+              "part_of",
+              "独立02-03-01",
+              "T2次07号车厢"
+            ]
+          },
+          {
+            "id": "survey:3",
+            "literal": [
+              "measured",
+              "独立02-03-01",
+              "发话时点1000座位实际乘客占位数",
+              0,
+              "人"
+            ]
+          },
+          {
+            "id": "survey:4",
+            "literal": [
+              "listed_in",
+              "独立02-03-02",
+              "T2次07号车厢@1000"
+            ]
+          },
+          {
+            "id": "survey:5",
+            "literal": [
+              "part_of",
+              "独立02-03-02",
+              "T2次07号车厢"
+            ]
+          },
+          {
+            "id": "survey:6",
+            "literal": [
+              "measured",
+              "独立02-03-02",
+              "发话时点1000座位实际乘客占位数",
+              0,
+              "人"
+            ]
+          },
+          {
+            "id": "survey:7",
+            "literal": [
+              "listed_in",
+              "独立02-03-03",
+              "T2次07号车厢@1000"
+            ]
+          },
+          {
+            "id": "survey:8",
+            "literal": [
+              "part_of",
+              "独立02-03-03",
+              "T2次07号车厢"
+            ]
+          },
+          {
+            "id": "survey:9",
+            "literal": [
+              "measured",
+              "独立02-03-03",
+              "发话时点1000座位实际乘客占位数",
+              1,
+              "人"
+            ]
+          },
+          {
+            "id": "survey:10",
+            "literal": [
+              "not",
+              [
+                "measured",
+                "独立02-03-03",
+                "发话时点1000座位实际乘客占位数",
+                0,
+                "人"
+              ]
+            ]
+          }
+        ],
+        "receipt": {
+          "context": 41,
+          "state": "received",
+          "value": {
+            "act": "assert"
+          }
+        },
+        "reply": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "survey:1",
+              "survey:10",
+              "survey:2",
+              "survey:3",
+              "survey:4",
+              "survey:5",
+              "survey:6"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "case": "02-03",
+      "trial": "python-boolean-and-floating-count-are-not-person-counts",
+      "survey": {
+        "issued_version": "T2次07号车厢@1000",
+        "subject": "T2次07号车厢",
+        "at": 1000,
+        "visited": [
+          "前段",
+          "后段"
+        ],
+        "units": [
+          {
+            "id": "独立02-03-01",
+            "unit_key": "实物清册/02-03/01",
+            "zone": "前段",
+            "readings": [
+              {
+                "subject": "T2次07号车厢",
+                "item": "独立02-03-01",
+                "unit_key": "实物清册/02-03/01",
+                "at": 1000,
+                "property": "实际乘客占位数",
+                "unit": "人",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "id": "独立02-03-02",
+            "unit_key": "实物清册/02-03/02",
+            "zone": "后段",
+            "readings": [
+              {
+                "subject": "T2次07号车厢",
+                "item": "独立02-03-02",
+                "unit_key": "实物清册/02-03/02",
+                "at": 1000,
+                "property": "实际乘客占位数",
+                "unit": "人",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "id": "独立02-03-03",
+            "unit_key": "实物清册/02-03/03",
+            "zone": "前段",
+            "readings": [
+              {
+                "subject": "T2次07号车厢",
+                "item": "独立02-03-03",
+                "unit_key": "实物清册/02-03/03",
+                "at": 1000,
+                "property": "实际乘客占位数",
+                "unit": "人",
+                "value": false
+              },
+              {
+                "subject": "T2次07号车厢",
+                "item": "独立02-03-03",
+                "unit_key": "实物清册/02-03/03",
+                "at": 1000,
+                "property": "实际乘客占位数",
+                "unit": "人",
+                "value": 1.0
+              }
+            ]
+          }
+        ],
+        "total_units": 3
+      },
+      "local_pin": "362ed937af58345ab3268197702aad2219fc6b15b601eeae699cbbbe8f677f85",
+      "shared_roster": [
+        "独立02-03-01",
+        "独立02-03-02",
+        "独立02-03-03"
+      ],
+      "expected": {
+        "state": "unknown",
+        "reason": "verified-survey"
+      },
+      "received": {
+        "state": "unknown",
+        "reason": "verified-survey",
+        "facts": [
+          {
+            "id": "survey:1",
+            "literal": [
+              "listed_in",
+              "独立02-03-01",
+              "T2次07号车厢@1000"
+            ]
+          },
+          {
+            "id": "survey:2",
+            "literal": [
+              "part_of",
+              "独立02-03-01",
+              "T2次07号车厢"
+            ]
+          },
+          {
+            "id": "survey:3",
+            "literal": [
+              "measured",
+              "独立02-03-01",
+              "发话时点1000座位实际乘客占位数",
+              0,
+              "人"
+            ]
+          },
+          {
+            "id": "survey:4",
+            "literal": [
+              "listed_in",
+              "独立02-03-02",
+              "T2次07号车厢@1000"
+            ]
+          },
+          {
+            "id": "survey:5",
+            "literal": [
+              "part_of",
+              "独立02-03-02",
+              "T2次07号车厢"
+            ]
+          },
+          {
+            "id": "survey:6",
+            "literal": [
+              "measured",
+              "独立02-03-02",
+              "发话时点1000座位实际乘客占位数",
+              0,
+              "人"
+            ]
+          },
+          {
+            "id": "survey:7",
+            "literal": [
+              "listed_in",
+              "独立02-03-03",
+              "T2次07号车厢@1000"
+            ]
+          },
+          {
+            "id": "survey:8",
+            "literal": [
+              "part_of",
+              "独立02-03-03",
+              "T2次07号车厢"
+            ]
+          }
+        ],
+        "receipt": {
+          "context": 41,
+          "state": "received",
+          "value": {
+            "act": "assert"
+          }
+        },
+        "reply": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "measured",
+                "独立02-03-03",
+                "发话时点1000座位实际乘客占位数",
+                0,
+                "人"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    {
+      "case": "02-03",
+      "trial": "wrong-unit-measurement-does-not-prove-occupied",
+      "survey": {
+        "issued_version": "T2次07号车厢@1000",
+        "subject": "T2次07号车厢",
+        "at": 1000,
+        "visited": [
+          "前段",
+          "后段"
+        ],
+        "units": [
+          {
+            "id": "独立02-03-01",
+            "unit_key": "实物清册/02-03/01",
+            "zone": "前段",
+            "readings": [
+              {
+                "subject": "T2次07号车厢",
+                "item": "独立02-03-01",
+                "unit_key": "实物清册/02-03/01",
+                "at": 1000,
+                "property": "实际乘客占位数",
+                "unit": "人",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "id": "独立02-03-02",
+            "unit_key": "实物清册/02-03/02",
+            "zone": "后段",
+            "readings": [
+              {
+                "subject": "T2次07号车厢",
+                "item": "独立02-03-02",
+                "unit_key": "实物清册/02-03/02",
+                "at": 1000,
+                "property": "实际乘客占位数",
+                "unit": "人",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "id": "独立02-03-03",
+            "unit_key": "实物清册/02-03/03",
+            "zone": "前段",
+            "readings": [
+              {
+                "subject": "T2次07号车厢",
+                "item": "独立02-03-03",
+                "unit_key": "实物清册/02-03/03",
+                "at": 1000,
+                "property": "实际乘客占位数",
+                "unit": "张",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "total_units": 3
+      },
+      "local_pin": "7149d4164ce8b48ebd0bcbfdc322f6ccb1b1eb661a3a1321a9fe90e422561b9e",
+      "shared_roster": [
+        "独立02-03-01",
+        "独立02-03-02",
+        "独立02-03-03"
+      ],
+      "expected": {
+        "state": "unknown",
+        "reason": "verified-survey"
+      },
+      "received": {
+        "state": "unknown",
+        "reason": "verified-survey",
+        "facts": [
+          {
+            "id": "survey:1",
+            "literal": [
+              "listed_in",
+              "独立02-03-01",
+              "T2次07号车厢@1000"
+            ]
+          },
+          {
+            "id": "survey:2",
+            "literal": [
+              "part_of",
+              "独立02-03-01",
+              "T2次07号车厢"
+            ]
+          },
+          {
+            "id": "survey:3",
+            "literal": [
+              "measured",
+              "独立02-03-01",
+              "发话时点1000座位实际乘客占位数",
+              0,
+              "人"
+            ]
+          },
+          {
+            "id": "survey:4",
+            "literal": [
+              "listed_in",
+              "独立02-03-02",
+              "T2次07号车厢@1000"
+            ]
+          },
+          {
+            "id": "survey:5",
+            "literal": [
+              "part_of",
+              "独立02-03-02",
+              "T2次07号车厢"
+            ]
+          },
+          {
+            "id": "survey:6",
+            "literal": [
+              "measured",
+              "独立02-03-02",
+              "发话时点1000座位实际乘客占位数",
+              0,
+              "人"
+            ]
+          },
+          {
+            "id": "survey:7",
+            "literal": [
+              "listed_in",
+              "独立02-03-03",
+              "T2次07号车厢@1000"
+            ]
+          },
+          {
+            "id": "survey:8",
+            "literal": [
+              "part_of",
+              "独立02-03-03",
+              "T2次07号车厢"
+            ]
+          }
+        ],
+        "receipt": {
+          "context": 41,
+          "state": "received",
+          "value": {
+            "act": "assert"
+          }
+        },
+        "reply": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "measured",
+                "独立02-03-03",
+                "发话时点1000座位实际乘客占位数",
+                0,
+                "人"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    {
+      "case": "02-03",
+      "trial": "same-seat-same-time-reported-occupied-and-empty",
+      "survey": {
+        "issued_version": "T2次07号车厢@1000",
+        "subject": "T2次07号车厢",
+        "at": 1000,
+        "visited": [
+          "前段",
+          "后段"
+        ],
+        "units": [
+          {
+            "id": "独立02-03-01",
+            "unit_key": "实物清册/02-03/01",
+            "zone": "前段",
+            "readings": [
+              {
+                "subject": "T2次07号车厢",
+                "item": "独立02-03-01",
+                "unit_key": "实物清册/02-03/01",
+                "at": 1000,
+                "property": "实际乘客占位数",
+                "unit": "人",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "id": "独立02-03-02",
+            "unit_key": "实物清册/02-03/02",
+            "zone": "后段",
+            "readings": [
+              {
+                "subject": "T2次07号车厢",
+                "item": "独立02-03-02",
+                "unit_key": "实物清册/02-03/02",
+                "at": 1000,
+                "property": "实际乘客占位数",
+                "unit": "人",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "id": "独立02-03-03",
+            "unit_key": "实物清册/02-03/03",
+            "zone": "前段",
+            "readings": [
+              {
+                "subject": "T2次07号车厢",
+                "item": "独立02-03-03",
+                "unit_key": "实物清册/02-03/03",
+                "at": 1000,
+                "property": "实际乘客占位数",
+                "unit": "人",
+                "value": 0
+              },
+              {
+                "subject": "T2次07号车厢",
+                "item": "独立02-03-03",
+                "unit_key": "实物清册/02-03/03",
+                "at": 1000,
+                "property": "实际乘客占位数",
+                "unit": "人",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "total_units": 3
+      },
+      "local_pin": "7a9cd6bea2b17bfe194137142de5b026692800f73029cd1f00ddac430c0598aa",
+      "shared_roster": [
+        "独立02-03-01",
+        "独立02-03-02",
+        "独立02-03-03"
+      ],
+      "expected": {
+        "state": "both",
+        "reason": "verified-survey"
+      },
+      "received": {
+        "state": "both",
+        "reason": "verified-survey",
+        "facts": [
+          {
+            "id": "survey:1",
+            "literal": [
+              "listed_in",
+              "独立02-03-01",
+              "T2次07号车厢@1000"
+            ]
+          },
+          {
+            "id": "survey:2",
+            "literal": [
+              "part_of",
+              "独立02-03-01",
+              "T2次07号车厢"
+            ]
+          },
+          {
+            "id": "survey:3",
+            "literal": [
+              "measured",
+              "独立02-03-01",
+              "发话时点1000座位实际乘客占位数",
+              0,
+              "人"
+            ]
+          },
+          {
+            "id": "survey:4",
+            "literal": [
+              "listed_in",
+              "独立02-03-02",
+              "T2次07号车厢@1000"
+            ]
+          },
+          {
+            "id": "survey:5",
+            "literal": [
+              "part_of",
+              "独立02-03-02",
+              "T2次07号车厢"
+            ]
+          },
+          {
+            "id": "survey:6",
+            "literal": [
+              "measured",
+              "独立02-03-02",
+              "发话时点1000座位实际乘客占位数",
+              0,
+              "人"
+            ]
+          },
+          {
+            "id": "survey:7",
+            "literal": [
+              "listed_in",
+              "独立02-03-03",
+              "T2次07号车厢@1000"
+            ]
+          },
+          {
+            "id": "survey:8",
+            "literal": [
+              "part_of",
+              "独立02-03-03",
+              "T2次07号车厢"
+            ]
+          },
+          {
+            "id": "survey:9",
+            "literal": [
+              "measured",
+              "独立02-03-03",
+              "发话时点1000座位实际乘客占位数",
+              0,
+              "人"
+            ]
+          },
+          {
+            "id": "survey:10",
+            "literal": [
+              "measured",
+              "独立02-03-03",
+              "发话时点1000座位实际乘客占位数",
+              1,
+              "人"
+            ]
+          },
+          {
+            "id": "survey:11",
+            "literal": [
+              "not",
+              [
+                "measured",
+                "独立02-03-03",
+                "发话时点1000座位实际乘客占位数",
+                0,
+                "人"
+              ]
+            ]
+          }
+        ],
+        "receipt": {
+          "context": 41,
+          "state": "received",
+          "value": {
+            "act": "assert"
+          }
+        },
+        "reply": {
+          "context": 41,
+          "state": "both",
+          "value": {
+            "state": "both",
+            "support": [
+              "survey:1",
+              "survey:11",
+              "survey:2",
+              "survey:3",
+              "survey:4",
+              "survey:5",
+              "survey:6"
+            ],
+            "refute": [
+              "survey:1",
+              "survey:2",
+              "survey:3",
+              "survey:4",
+              "survey:5",
+              "survey:6",
+              "survey:7",
+              "survey:8",
+              "survey:9"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "case": "07-03",
+      "trial": "same-label-different-physical-key-does-not-prove-exclusion",
+      "survey": {
+        "issued_version": "K1篮子@1000",
+        "subject": "K1篮子",
+        "at": 1000,
+        "visited": [
+          "直接可见",
+          "遮挡及内袋"
+        ],
+        "units": [
+          {
+            "id": "独立07-03-01",
+            "unit_key": "实物清册/07-03/01",
+            "zone": "直接可见",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-01",
+                "unit_key": "实物清册/07-03/01",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-02",
+            "unit_key": "实物清册/07-03/02",
+            "zone": "遮挡及内袋",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-02",
+                "unit_key": "实物清册/07-03/02",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-03",
+            "unit_key": "实物清册/07-03/03",
+            "zone": "直接可见",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-03",
+                "unit_key": "实物清册/07-03/03",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-04",
+            "unit_key": "实物清册/07-03/04",
+            "zone": "遮挡及内袋",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-04",
+                "unit_key": "实物清册/07-03/04",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-05",
+            "unit_key": "实物清册/07-03/05",
+            "zone": "直接可见",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-05",
+                "unit_key": "实物清册/07-03/05",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-06",
+            "unit_key": "实物清册/07-03/06",
+            "zone": "遮挡及内袋",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-06",
+                "unit_key": "实物清册/07-03/06",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-07",
+            "unit_key": "实物清册/07-03/07",
+            "zone": "直接可见",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-07",
+                "unit_key": "实物清册/07-03/07",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-08",
+            "unit_key": "实物清册/07-03/08",
+            "zone": "遮挡及内袋",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-08",
+                "unit_key": "实物清册/07-03/08",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-09",
+            "unit_key": "实物清册/07-03/09",
+            "zone": "直接可见",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-09",
+                "unit_key": "实物清册/07-03/01",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "土豆植株"
+              }
+            ]
+          }
+        ],
+        "total_units": 9
+      },
+      "local_pin": "1e7e5c9fede68e668194330c3819c5e8bd66320aa12fde19e85232e26524eb8b",
+      "shared_roster": [
+        "独立07-03-01",
+        "独立07-03-02",
+        "独立07-03-03",
+        "独立07-03-04",
+        "独立07-03-05",
+        "独立07-03-06",
+        "独立07-03-07",
+        "独立07-03-08",
+        "独立07-03-09"
+      ],
+      "expected": {
+        "state": "unknown",
+        "reason": "verified-survey"
+      },
+      "received": {
+        "state": "unknown",
+        "reason": "verified-survey",
+        "facts": [
+          {
+            "id": "survey:1",
+            "literal": [
+              "listed_in",
+              "独立07-03-01",
+              "K1篮子@1000"
+            ]
+          },
+          {
+            "id": "survey:2",
+            "literal": [
+              "contains",
+              "K1篮子",
+              "独立07-03-01"
+            ]
+          },
+          {
+            "id": "survey:3",
+            "literal": [
+              "instance_of",
+              "独立07-03-01",
+              "oewn-07726361-n"
+            ]
+          },
+          {
+            "id": "survey:4",
+            "literal": [
+              "listed_in",
+              "独立07-03-02",
+              "K1篮子@1000"
+            ]
+          },
+          {
+            "id": "survey:5",
+            "literal": [
+              "contains",
+              "K1篮子",
+              "独立07-03-02"
+            ]
+          },
+          {
+            "id": "survey:6",
+            "literal": [
+              "instance_of",
+              "独立07-03-02",
+              "oewn-07726361-n"
+            ]
+          },
+          {
+            "id": "survey:7",
+            "literal": [
+              "listed_in",
+              "独立07-03-03",
+              "K1篮子@1000"
+            ]
+          },
+          {
+            "id": "survey:8",
+            "literal": [
+              "contains",
+              "K1篮子",
+              "独立07-03-03"
+            ]
+          },
+          {
+            "id": "survey:9",
+            "literal": [
+              "instance_of",
+              "独立07-03-03",
+              "oewn-07726361-n"
+            ]
+          },
+          {
+            "id": "survey:10",
+            "literal": [
+              "listed_in",
+              "独立07-03-04",
+              "K1篮子@1000"
+            ]
+          },
+          {
+            "id": "survey:11",
+            "literal": [
+              "contains",
+              "K1篮子",
+              "独立07-03-04"
+            ]
+          },
+          {
+            "id": "survey:12",
+            "literal": [
+              "instance_of",
+              "独立07-03-04",
+              "oewn-07726361-n"
+            ]
+          },
+          {
+            "id": "survey:13",
+            "literal": [
+              "listed_in",
+              "独立07-03-05",
+              "K1篮子@1000"
+            ]
+          },
+          {
+            "id": "survey:14",
+            "literal": [
+              "contains",
+              "K1篮子",
+              "独立07-03-05"
+            ]
+          },
+          {
+            "id": "survey:15",
+            "literal": [
+              "instance_of",
+              "独立07-03-05",
+              "oewn-07726361-n"
+            ]
+          },
+          {
+            "id": "survey:16",
+            "literal": [
+              "listed_in",
+              "独立07-03-06",
+              "K1篮子@1000"
+            ]
+          },
+          {
+            "id": "survey:17",
+            "literal": [
+              "contains",
+              "K1篮子",
+              "独立07-03-06"
+            ]
+          },
+          {
+            "id": "survey:18",
+            "literal": [
+              "instance_of",
+              "独立07-03-06",
+              "oewn-07726361-n"
+            ]
+          },
+          {
+            "id": "survey:19",
+            "literal": [
+              "listed_in",
+              "独立07-03-07",
+              "K1篮子@1000"
+            ]
+          },
+          {
+            "id": "survey:20",
+            "literal": [
+              "contains",
+              "K1篮子",
+              "独立07-03-07"
+            ]
+          },
+          {
+            "id": "survey:21",
+            "literal": [
+              "instance_of",
+              "独立07-03-07",
+              "oewn-07726361-n"
+            ]
+          },
+          {
+            "id": "survey:22",
+            "literal": [
+              "listed_in",
+              "独立07-03-08",
+              "K1篮子@1000"
+            ]
+          },
+          {
+            "id": "survey:23",
+            "literal": [
+              "contains",
+              "K1篮子",
+              "独立07-03-08"
+            ]
+          },
+          {
+            "id": "survey:24",
+            "literal": [
+              "instance_of",
+              "独立07-03-08",
+              "oewn-07726361-n"
+            ]
+          },
+          {
+            "id": "survey:25",
+            "literal": [
+              "listed_in",
+              "独立07-03-09",
+              "K1篮子@1000"
+            ]
+          },
+          {
+            "id": "survey:26",
+            "literal": [
+              "contains",
+              "K1篮子",
+              "独立07-03-09"
+            ]
+          }
+        ],
+        "receipt": {
+          "context": 41,
+          "state": "received",
+          "value": {
+            "act": "assert"
+          }
+        },
+        "reply": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "instance_of",
+                "独立07-03-09",
+                "oewn-07726361-n"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    {
+      "case": "07-03",
+      "trial": "same-physical-key-different-label-is-not-a-matching-observation",
+      "survey": {
+        "issued_version": "K1篮子@1000",
+        "subject": "K1篮子",
+        "at": 1000,
+        "visited": [
+          "直接可见",
+          "遮挡及内袋"
+        ],
+        "units": [
+          {
+            "id": "独立07-03-01",
+            "unit_key": "实物清册/07-03/01",
+            "zone": "直接可见",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-01",
+                "unit_key": "实物清册/07-03/01",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-02",
+            "unit_key": "实物清册/07-03/02",
+            "zone": "遮挡及内袋",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-02",
+                "unit_key": "实物清册/07-03/02",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-03",
+            "unit_key": "实物清册/07-03/03",
+            "zone": "直接可见",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-03",
+                "unit_key": "实物清册/07-03/03",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-04",
+            "unit_key": "实物清册/07-03/04",
+            "zone": "遮挡及内袋",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-04",
+                "unit_key": "实物清册/07-03/04",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-05",
+            "unit_key": "实物清册/07-03/05",
+            "zone": "直接可见",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-05",
+                "unit_key": "实物清册/07-03/05",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-06",
+            "unit_key": "实物清册/07-03/06",
+            "zone": "遮挡及内袋",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-06",
+                "unit_key": "实物清册/07-03/06",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-07",
+            "unit_key": "实物清册/07-03/07",
+            "zone": "直接可见",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-07",
+                "unit_key": "实物清册/07-03/07",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-08",
+            "unit_key": "实物清册/07-03/08",
+            "zone": "遮挡及内袋",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-08",
+                "unit_key": "实物清册/07-03/08",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-09",
+            "unit_key": "实物清册/07-03/09",
+            "zone": "直接可见",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-01",
+                "unit_key": "实物清册/07-03/09",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "土豆植株"
+              }
+            ]
+          }
+        ],
+        "total_units": 9
+      },
+      "local_pin": "2bccddffb8ac5d188556ae69f12c04b05b74b6ef9a15bdb6a299de79036e34d9",
+      "shared_roster": [
+        "独立07-03-01",
+        "独立07-03-02",
+        "独立07-03-03",
+        "独立07-03-04",
+        "独立07-03-05",
+        "独立07-03-06",
+        "独立07-03-07",
+        "独立07-03-08",
+        "独立07-03-09"
+      ],
+      "expected": {
+        "state": "unknown",
+        "reason": "verified-survey"
+      },
+      "received": {
+        "state": "unknown",
+        "reason": "verified-survey",
+        "facts": [
+          {
+            "id": "survey:1",
+            "literal": [
+              "listed_in",
+              "独立07-03-01",
+              "K1篮子@1000"
+            ]
+          },
+          {
+            "id": "survey:2",
+            "literal": [
+              "contains",
+              "K1篮子",
+              "独立07-03-01"
+            ]
+          },
+          {
+            "id": "survey:3",
+            "literal": [
+              "instance_of",
+              "独立07-03-01",
+              "oewn-07726361-n"
+            ]
+          },
+          {
+            "id": "survey:4",
+            "literal": [
+              "listed_in",
+              "独立07-03-02",
+              "K1篮子@1000"
+            ]
+          },
+          {
+            "id": "survey:5",
+            "literal": [
+              "contains",
+              "K1篮子",
+              "独立07-03-02"
+            ]
+          },
+          {
+            "id": "survey:6",
+            "literal": [
+              "instance_of",
+              "独立07-03-02",
+              "oewn-07726361-n"
+            ]
+          },
+          {
+            "id": "survey:7",
+            "literal": [
+              "listed_in",
+              "独立07-03-03",
+              "K1篮子@1000"
+            ]
+          },
+          {
+            "id": "survey:8",
+            "literal": [
+              "contains",
+              "K1篮子",
+              "独立07-03-03"
+            ]
+          },
+          {
+            "id": "survey:9",
+            "literal": [
+              "instance_of",
+              "独立07-03-03",
+              "oewn-07726361-n"
+            ]
+          },
+          {
+            "id": "survey:10",
+            "literal": [
+              "listed_in",
+              "独立07-03-04",
+              "K1篮子@1000"
+            ]
+          },
+          {
+            "id": "survey:11",
+            "literal": [
+              "contains",
+              "K1篮子",
+              "独立07-03-04"
+            ]
+          },
+          {
+            "id": "survey:12",
+            "literal": [
+              "instance_of",
+              "独立07-03-04",
+              "oewn-07726361-n"
+            ]
+          },
+          {
+            "id": "survey:13",
+            "literal": [
+              "listed_in",
+              "独立07-03-05",
+              "K1篮子@1000"
+            ]
+          },
+          {
+            "id": "survey:14",
+            "literal": [
+              "contains",
+              "K1篮子",
+              "独立07-03-05"
+            ]
+          },
+          {
+            "id": "survey:15",
+            "literal": [
+              "instance_of",
+              "独立07-03-05",
+              "oewn-07726361-n"
+            ]
+          },
+          {
+            "id": "survey:16",
+            "literal": [
+              "listed_in",
+              "独立07-03-06",
+              "K1篮子@1000"
+            ]
+          },
+          {
+            "id": "survey:17",
+            "literal": [
+              "contains",
+              "K1篮子",
+              "独立07-03-06"
+            ]
+          },
+          {
+            "id": "survey:18",
+            "literal": [
+              "instance_of",
+              "独立07-03-06",
+              "oewn-07726361-n"
+            ]
+          },
+          {
+            "id": "survey:19",
+            "literal": [
+              "listed_in",
+              "独立07-03-07",
+              "K1篮子@1000"
+            ]
+          },
+          {
+            "id": "survey:20",
+            "literal": [
+              "contains",
+              "K1篮子",
+              "独立07-03-07"
+            ]
+          },
+          {
+            "id": "survey:21",
+            "literal": [
+              "instance_of",
+              "独立07-03-07",
+              "oewn-07726361-n"
+            ]
+          },
+          {
+            "id": "survey:22",
+            "literal": [
+              "listed_in",
+              "独立07-03-08",
+              "K1篮子@1000"
+            ]
+          },
+          {
+            "id": "survey:23",
+            "literal": [
+              "contains",
+              "K1篮子",
+              "独立07-03-08"
+            ]
+          },
+          {
+            "id": "survey:24",
+            "literal": [
+              "instance_of",
+              "独立07-03-08",
+              "oewn-07726361-n"
+            ]
+          },
+          {
+            "id": "survey:25",
+            "literal": [
+              "listed_in",
+              "独立07-03-09",
+              "K1篮子@1000"
+            ]
+          },
+          {
+            "id": "survey:26",
+            "literal": [
+              "contains",
+              "K1篮子",
+              "独立07-03-09"
+            ]
+          }
+        ],
+        "receipt": {
+          "context": 41,
+          "state": "received",
+          "value": {
+            "act": "assert"
+          }
+        },
+        "reply": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "instance_of",
+                "独立07-03-09",
+                "oewn-07726361-n"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    {
+      "case": "07-03",
+      "trial": "ambiguous-near-category-is-not-an-explicit-exclusion",
+      "survey": {
+        "issued_version": "K1篮子@1000",
+        "subject": "K1篮子",
+        "at": 1000,
+        "visited": [
+          "直接可见",
+          "遮挡及内袋"
+        ],
+        "units": [
+          {
+            "id": "独立07-03-01",
+            "unit_key": "实物清册/07-03/01",
+            "zone": "直接可见",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-01",
+                "unit_key": "实物清册/07-03/01",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-02",
+            "unit_key": "实物清册/07-03/02",
+            "zone": "遮挡及内袋",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-02",
+                "unit_key": "实物清册/07-03/02",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-03",
+            "unit_key": "实物清册/07-03/03",
+            "zone": "直接可见",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-03",
+                "unit_key": "实物清册/07-03/03",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-04",
+            "unit_key": "实物清册/07-03/04",
+            "zone": "遮挡及内袋",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-04",
+                "unit_key": "实物清册/07-03/04",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-05",
+            "unit_key": "实物清册/07-03/05",
+            "zone": "直接可见",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-05",
+                "unit_key": "实物清册/07-03/05",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-06",
+            "unit_key": "实物清册/07-03/06",
+            "zone": "遮挡及内袋",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-06",
+                "unit_key": "实物清册/07-03/06",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-07",
+            "unit_key": "实物清册/07-03/07",
+            "zone": "直接可见",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-07",
+                "unit_key": "实物清册/07-03/07",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-08",
+            "unit_key": "实物清册/07-03/08",
+            "zone": "遮挡及内袋",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-08",
+                "unit_key": "实物清册/07-03/08",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-09",
+            "unit_key": "实物清册/07-03/09",
+            "zone": "直接可见",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-09",
+                "unit_key": "实物清册/07-03/09",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "未归类根块形物"
+              }
+            ]
+          }
+        ],
+        "total_units": 9
+      },
+      "local_pin": "cb84f46a098c463ed9c4d09a764caddd97a0a25692ad5a28adc292b53e4838c1",
+      "shared_roster": [
+        "独立07-03-01",
+        "独立07-03-02",
+        "独立07-03-03",
+        "独立07-03-04",
+        "独立07-03-05",
+        "独立07-03-06",
+        "独立07-03-07",
+        "独立07-03-08",
+        "独立07-03-09"
+      ],
+      "expected": {
+        "state": "unknown",
+        "reason": "verified-survey"
+      },
+      "received": {
+        "state": "unknown",
+        "reason": "verified-survey",
+        "facts": [
+          {
+            "id": "survey:1",
+            "literal": [
+              "listed_in",
+              "独立07-03-01",
+              "K1篮子@1000"
+            ]
+          },
+          {
+            "id": "survey:2",
+            "literal": [
+              "contains",
+              "K1篮子",
+              "独立07-03-01"
+            ]
+          },
+          {
+            "id": "survey:3",
+            "literal": [
+              "instance_of",
+              "独立07-03-01",
+              "oewn-07726361-n"
+            ]
+          },
+          {
+            "id": "survey:4",
+            "literal": [
+              "listed_in",
+              "独立07-03-02",
+              "K1篮子@1000"
+            ]
+          },
+          {
+            "id": "survey:5",
+            "literal": [
+              "contains",
+              "K1篮子",
+              "独立07-03-02"
+            ]
+          },
+          {
+            "id": "survey:6",
+            "literal": [
+              "instance_of",
+              "独立07-03-02",
+              "oewn-07726361-n"
+            ]
+          },
+          {
+            "id": "survey:7",
+            "literal": [
+              "listed_in",
+              "独立07-03-03",
+              "K1篮子@1000"
+            ]
+          },
+          {
+            "id": "survey:8",
+            "literal": [
+              "contains",
+              "K1篮子",
+              "独立07-03-03"
+            ]
+          },
+          {
+            "id": "survey:9",
+            "literal": [
+              "instance_of",
+              "独立07-03-03",
+              "oewn-07726361-n"
+            ]
+          },
+          {
+            "id": "survey:10",
+            "literal": [
+              "listed_in",
+              "独立07-03-04",
+              "K1篮子@1000"
+            ]
+          },
+          {
+            "id": "survey:11",
+            "literal": [
+              "contains",
+              "K1篮子",
+              "独立07-03-04"
+            ]
+          },
+          {
+            "id": "survey:12",
+            "literal": [
+              "instance_of",
+              "独立07-03-04",
+              "oewn-07726361-n"
+            ]
+          },
+          {
+            "id": "survey:13",
+            "literal": [
+              "listed_in",
+              "独立07-03-05",
+              "K1篮子@1000"
+            ]
+          },
+          {
+            "id": "survey:14",
+            "literal": [
+              "contains",
+              "K1篮子",
+              "独立07-03-05"
+            ]
+          },
+          {
+            "id": "survey:15",
+            "literal": [
+              "instance_of",
+              "独立07-03-05",
+              "oewn-07726361-n"
+            ]
+          },
+          {
+            "id": "survey:16",
+            "literal": [
+              "listed_in",
+              "独立07-03-06",
+              "K1篮子@1000"
+            ]
+          },
+          {
+            "id": "survey:17",
+            "literal": [
+              "contains",
+              "K1篮子",
+              "独立07-03-06"
+            ]
+          },
+          {
+            "id": "survey:18",
+            "literal": [
+              "instance_of",
+              "独立07-03-06",
+              "oewn-07726361-n"
+            ]
+          },
+          {
+            "id": "survey:19",
+            "literal": [
+              "listed_in",
+              "独立07-03-07",
+              "K1篮子@1000"
+            ]
+          },
+          {
+            "id": "survey:20",
+            "literal": [
+              "contains",
+              "K1篮子",
+              "独立07-03-07"
+            ]
+          },
+          {
+            "id": "survey:21",
+            "literal": [
+              "instance_of",
+              "独立07-03-07",
+              "oewn-07726361-n"
+            ]
+          },
+          {
+            "id": "survey:22",
+            "literal": [
+              "listed_in",
+              "独立07-03-08",
+              "K1篮子@1000"
+            ]
+          },
+          {
+            "id": "survey:23",
+            "literal": [
+              "contains",
+              "K1篮子",
+              "独立07-03-08"
+            ]
+          },
+          {
+            "id": "survey:24",
+            "literal": [
+              "instance_of",
+              "独立07-03-08",
+              "oewn-07726361-n"
+            ]
+          },
+          {
+            "id": "survey:25",
+            "literal": [
+              "listed_in",
+              "独立07-03-09",
+              "K1篮子@1000"
+            ]
+          },
+          {
+            "id": "survey:26",
+            "literal": [
+              "contains",
+              "K1篮子",
+              "独立07-03-09"
+            ]
+          }
+        ],
+        "receipt": {
+          "context": 41,
+          "state": "received",
+          "value": {
+            "act": "assert"
+          }
+        },
+        "reply": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "instance_of",
+                "独立07-03-09",
+                "oewn-07726361-n"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    {
+      "case": "07-03",
+      "trial": "source-explicitly-identifies-a-model",
+      "survey": {
+        "issued_version": "K1篮子@1000",
+        "subject": "K1篮子",
+        "at": 1000,
+        "visited": [
+          "直接可见",
+          "遮挡及内袋"
+        ],
+        "units": [
+          {
+            "id": "独立07-03-01",
+            "unit_key": "实物清册/07-03/01",
+            "zone": "直接可见",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-01",
+                "unit_key": "实物清册/07-03/01",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-02",
+            "unit_key": "实物清册/07-03/02",
+            "zone": "遮挡及内袋",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-02",
+                "unit_key": "实物清册/07-03/02",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-03",
+            "unit_key": "实物清册/07-03/03",
+            "zone": "直接可见",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-03",
+                "unit_key": "实物清册/07-03/03",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-04",
+            "unit_key": "实物清册/07-03/04",
+            "zone": "遮挡及内袋",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-04",
+                "unit_key": "实物清册/07-03/04",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-05",
+            "unit_key": "实物清册/07-03/05",
+            "zone": "直接可见",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-05",
+                "unit_key": "实物清册/07-03/05",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-06",
+            "unit_key": "实物清册/07-03/06",
+            "zone": "遮挡及内袋",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-06",
+                "unit_key": "实物清册/07-03/06",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-07",
+            "unit_key": "实物清册/07-03/07",
+            "zone": "直接可见",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-07",
+                "unit_key": "实物清册/07-03/07",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-08",
+            "unit_key": "实物清册/07-03/08",
+            "zone": "遮挡及内袋",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-08",
+                "unit_key": "实物清册/07-03/08",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-09",
+            "unit_key": "实物清册/07-03/09",
+            "zone": "直接可见",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-09",
+                "unit_key": "实物清册/07-03/09",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "仿真土豆模型"
+              }
+            ]
+          }
+        ],
+        "total_units": 9
+      },
+      "local_pin": "a89aea566ae8d1b7c5301f20280f66343fa800f7aa1a7a4e7056dd24a0df0a34",
+      "shared_roster": [
+        "独立07-03-01",
+        "独立07-03-02",
+        "独立07-03-03",
+        "独立07-03-04",
+        "独立07-03-05",
+        "独立07-03-06",
+        "独立07-03-07",
+        "独立07-03-08",
+        "独立07-03-09"
+      ],
+      "expected": {
+        "state": "true",
+        "reason": "verified-survey"
+      },
+      "received": {
+        "state": "true",
+        "reason": "verified-survey",
+        "facts": [
+          {
+            "id": "survey:1",
+            "literal": [
+              "listed_in",
+              "独立07-03-01",
+              "K1篮子@1000"
+            ]
+          },
+          {
+            "id": "survey:2",
+            "literal": [
+              "contains",
+              "K1篮子",
+              "独立07-03-01"
+            ]
+          },
+          {
+            "id": "survey:3",
+            "literal": [
+              "instance_of",
+              "独立07-03-01",
+              "oewn-07726361-n"
+            ]
+          },
+          {
+            "id": "survey:4",
+            "literal": [
+              "listed_in",
+              "独立07-03-02",
+              "K1篮子@1000"
+            ]
+          },
+          {
+            "id": "survey:5",
+            "literal": [
+              "contains",
+              "K1篮子",
+              "独立07-03-02"
+            ]
+          },
+          {
+            "id": "survey:6",
+            "literal": [
+              "instance_of",
+              "独立07-03-02",
+              "oewn-07726361-n"
+            ]
+          },
+          {
+            "id": "survey:7",
+            "literal": [
+              "listed_in",
+              "独立07-03-03",
+              "K1篮子@1000"
+            ]
+          },
+          {
+            "id": "survey:8",
+            "literal": [
+              "contains",
+              "K1篮子",
+              "独立07-03-03"
+            ]
+          },
+          {
+            "id": "survey:9",
+            "literal": [
+              "instance_of",
+              "独立07-03-03",
+              "oewn-07726361-n"
+            ]
+          },
+          {
+            "id": "survey:10",
+            "literal": [
+              "listed_in",
+              "独立07-03-04",
+              "K1篮子@1000"
+            ]
+          },
+          {
+            "id": "survey:11",
+            "literal": [
+              "contains",
+              "K1篮子",
+              "独立07-03-04"
+            ]
+          },
+          {
+            "id": "survey:12",
+            "literal": [
+              "instance_of",
+              "独立07-03-04",
+              "oewn-07726361-n"
+            ]
+          },
+          {
+            "id": "survey:13",
+            "literal": [
+              "listed_in",
+              "独立07-03-05",
+              "K1篮子@1000"
+            ]
+          },
+          {
+            "id": "survey:14",
+            "literal": [
+              "contains",
+              "K1篮子",
+              "独立07-03-05"
+            ]
+          },
+          {
+            "id": "survey:15",
+            "literal": [
+              "instance_of",
+              "独立07-03-05",
+              "oewn-07726361-n"
+            ]
+          },
+          {
+            "id": "survey:16",
+            "literal": [
+              "listed_in",
+              "独立07-03-06",
+              "K1篮子@1000"
+            ]
+          },
+          {
+            "id": "survey:17",
+            "literal": [
+              "contains",
+              "K1篮子",
+              "独立07-03-06"
+            ]
+          },
+          {
+            "id": "survey:18",
+            "literal": [
+              "instance_of",
+              "独立07-03-06",
+              "oewn-07726361-n"
+            ]
+          },
+          {
+            "id": "survey:19",
+            "literal": [
+              "listed_in",
+              "独立07-03-07",
+              "K1篮子@1000"
+            ]
+          },
+          {
+            "id": "survey:20",
+            "literal": [
+              "contains",
+              "K1篮子",
+              "独立07-03-07"
+            ]
+          },
+          {
+            "id": "survey:21",
+            "literal": [
+              "instance_of",
+              "独立07-03-07",
+              "oewn-07726361-n"
+            ]
+          },
+          {
+            "id": "survey:22",
+            "literal": [
+              "listed_in",
+              "独立07-03-08",
+              "K1篮子@1000"
+            ]
+          },
+          {
+            "id": "survey:23",
+            "literal": [
+              "contains",
+              "K1篮子",
+              "独立07-03-08"
+            ]
+          },
+          {
+            "id": "survey:24",
+            "literal": [
+              "instance_of",
+              "独立07-03-08",
+              "oewn-07726361-n"
+            ]
+          },
+          {
+            "id": "survey:25",
+            "literal": [
+              "listed_in",
+              "独立07-03-09",
+              "K1篮子@1000"
+            ]
+          },
+          {
+            "id": "survey:26",
+            "literal": [
+              "contains",
+              "K1篮子",
+              "独立07-03-09"
+            ]
+          },
+          {
+            "id": "survey:27",
+            "literal": [
+              "instance_of",
+              "独立07-03-09",
+              "仿真土豆模型"
+            ]
+          },
+          {
+            "id": "survey:28",
+            "literal": [
+              "not",
+              [
+                "instance_of",
+                "独立07-03-09",
+                "oewn-07726361-n"
+              ]
+            ]
+          }
+        ],
+        "receipt": {
+          "context": 41,
+          "state": "received",
+          "value": {
+            "act": "assert"
+          }
+        },
+        "reply": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "survey:1",
+              "survey:10",
+              "survey:11",
+              "survey:12",
+              "survey:13",
+              "survey:14",
+              "survey:15",
+              "survey:16",
+              "survey:17",
+              "survey:18",
+              "survey:19",
+              "survey:2",
+              "survey:20",
+              "survey:21",
+              "survey:22",
+              "survey:23",
+              "survey:24",
+              "survey:28",
+              "survey:3",
+              "survey:4",
+              "survey:5",
+              "survey:6",
+              "survey:7",
+              "survey:8",
+              "survey:9"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "case": "07-03",
+      "trial": "different-labels-cannot-count-the-same-registered-object-twice",
+      "survey": {
+        "issued_version": "K1篮子@1000",
+        "subject": "K1篮子",
+        "at": 1000,
+        "visited": [
+          "直接可见",
+          "遮挡及内袋"
+        ],
+        "units": [
+          {
+            "id": "独立07-03-01",
+            "unit_key": "实物清册/07-03/01",
+            "zone": "直接可见",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-01",
+                "unit_key": "实物清册/07-03/01",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-02",
+            "unit_key": "实物清册/07-03/02",
+            "zone": "遮挡及内袋",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-02",
+                "unit_key": "实物清册/07-03/02",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-03",
+            "unit_key": "实物清册/07-03/03",
+            "zone": "直接可见",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-03",
+                "unit_key": "实物清册/07-03/03",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-04",
+            "unit_key": "实物清册/07-03/04",
+            "zone": "遮挡及内袋",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-04",
+                "unit_key": "实物清册/07-03/04",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-05",
+            "unit_key": "实物清册/07-03/05",
+            "zone": "直接可见",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-05",
+                "unit_key": "实物清册/07-03/05",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-06",
+            "unit_key": "实物清册/07-03/06",
+            "zone": "遮挡及内袋",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-06",
+                "unit_key": "实物清册/07-03/06",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-07",
+            "unit_key": "实物清册/07-03/07",
+            "zone": "直接可见",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-07",
+                "unit_key": "实物清册/07-03/07",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-08",
+            "unit_key": "实物清册/07-03/08",
+            "zone": "遮挡及内袋",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-08",
+                "unit_key": "实物清册/07-03/08",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-09",
+            "unit_key": "实物清册/07-03/01",
+            "zone": "直接可见",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-09",
+                "unit_key": "实物清册/07-03/09",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "土豆植株"
+              }
+            ]
+          }
+        ],
+        "total_units": 9
+      },
+      "local_pin": "138555947d6fb6633e6605ae1ef4c6d7f6a58fa33514064091892d39e79e54ad",
+      "shared_roster": [
+        "独立07-03-01",
+        "独立07-03-02",
+        "独立07-03-03",
+        "独立07-03-04",
+        "独立07-03-05",
+        "独立07-03-06",
+        "独立07-03-07",
+        "独立07-03-08",
+        "独立07-03-09"
+      ],
+      "expected": {
+        "state": "unknown",
+        "reason": "survey-scope-unverified"
+      },
+      "received": {
+        "state": "unknown",
+        "reason": "survey-scope-unverified"
+      }
+    },
+    {
+      "case": "07-03",
+      "trial": "peer-roster-duplicate-same-length-is-still-mismatch",
+      "survey": {
+        "issued_version": "K1篮子@1000",
+        "subject": "K1篮子",
+        "at": 1000,
+        "visited": [
+          "直接可见",
+          "遮挡及内袋"
+        ],
+        "units": [
+          {
+            "id": "独立07-03-01",
+            "unit_key": "实物清册/07-03/01",
+            "zone": "直接可见",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-01",
+                "unit_key": "实物清册/07-03/01",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-02",
+            "unit_key": "实物清册/07-03/02",
+            "zone": "遮挡及内袋",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-02",
+                "unit_key": "实物清册/07-03/02",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-03",
+            "unit_key": "实物清册/07-03/03",
+            "zone": "直接可见",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-03",
+                "unit_key": "实物清册/07-03/03",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-04",
+            "unit_key": "实物清册/07-03/04",
+            "zone": "遮挡及内袋",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-04",
+                "unit_key": "实物清册/07-03/04",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-05",
+            "unit_key": "实物清册/07-03/05",
+            "zone": "直接可见",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-05",
+                "unit_key": "实物清册/07-03/05",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-06",
+            "unit_key": "实物清册/07-03/06",
+            "zone": "遮挡及内袋",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-06",
+                "unit_key": "实物清册/07-03/06",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-07",
+            "unit_key": "实物清册/07-03/07",
+            "zone": "直接可见",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-07",
+                "unit_key": "实物清册/07-03/07",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-08",
+            "unit_key": "实物清册/07-03/08",
+            "zone": "遮挡及内袋",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-08",
+                "unit_key": "实物清册/07-03/08",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-09",
+            "unit_key": "实物清册/07-03/09",
+            "zone": "直接可见",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-09",
+                "unit_key": "实物清册/07-03/09",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "土豆植株"
+              }
+            ]
+          }
+        ],
+        "total_units": 9
+      },
+      "local_pin": "15f8668bd516943aee917476b79686d559d2664e854a220214895b128f69d463",
+      "shared_roster": [
+        "独立07-03-01",
+        "独立07-03-02",
+        "独立07-03-03",
+        "独立07-03-04",
+        "独立07-03-05",
+        "独立07-03-06",
+        "独立07-03-07",
+        "独立07-03-08",
+        "独立07-03-01"
+      ],
+      "expected": {
+        "state": "unknown",
+        "reason": "scope-membership-mismatch"
+      },
+      "received": {
+        "state": "unknown",
+        "reason": "scope-membership-mismatch"
+      }
+    },
+    {
+      "case": "07-03",
+      "trial": "permutation-of-visited-and-peer-roster-is-still-same-scope",
+      "survey": {
+        "issued_version": "K1篮子@1000",
+        "subject": "K1篮子",
+        "at": 1000,
+        "visited": [
+          "遮挡及内袋",
+          "直接可见"
+        ],
+        "units": [
+          {
+            "id": "独立07-03-01",
+            "unit_key": "实物清册/07-03/01",
+            "zone": "直接可见",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-01",
+                "unit_key": "实物清册/07-03/01",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-02",
+            "unit_key": "实物清册/07-03/02",
+            "zone": "遮挡及内袋",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-02",
+                "unit_key": "实物清册/07-03/02",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-03",
+            "unit_key": "实物清册/07-03/03",
+            "zone": "直接可见",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-03",
+                "unit_key": "实物清册/07-03/03",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-04",
+            "unit_key": "实物清册/07-03/04",
+            "zone": "遮挡及内袋",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-04",
+                "unit_key": "实物清册/07-03/04",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-05",
+            "unit_key": "实物清册/07-03/05",
+            "zone": "直接可见",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-05",
+                "unit_key": "实物清册/07-03/05",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-06",
+            "unit_key": "实物清册/07-03/06",
+            "zone": "遮挡及内袋",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-06",
+                "unit_key": "实物清册/07-03/06",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-07",
+            "unit_key": "实物清册/07-03/07",
+            "zone": "直接可见",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-07",
+                "unit_key": "实物清册/07-03/07",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-08",
+            "unit_key": "实物清册/07-03/08",
+            "zone": "遮挡及内袋",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-08",
+                "unit_key": "实物清册/07-03/08",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "oewn-07726361-n"
+              }
+            ]
+          },
+          {
+            "id": "独立07-03-09",
+            "unit_key": "实物清册/07-03/09",
+            "zone": "直接可见",
+            "readings": [
+              {
+                "subject": "K1篮子",
+                "item": "独立07-03-09",
+                "unit_key": "实物清册/07-03/09",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "土豆植株"
+              }
+            ]
+          }
+        ],
+        "total_units": 9
+      },
+      "local_pin": "93083a21d89b9fd658a6a14c62788790b1e635f66a7e634a041f60739e166893",
+      "shared_roster": [
+        "独立07-03-09",
+        "独立07-03-08",
+        "独立07-03-07",
+        "独立07-03-06",
+        "独立07-03-05",
+        "独立07-03-04",
+        "独立07-03-03",
+        "独立07-03-02",
+        "独立07-03-01"
+      ],
+      "expected": {
+        "state": "true",
+        "reason": "verified-survey"
+      },
+      "received": {
+        "state": "true",
+        "reason": "verified-survey",
+        "facts": [
+          {
+            "id": "survey:1",
+            "literal": [
+              "listed_in",
+              "独立07-03-01",
+              "K1篮子@1000"
+            ]
+          },
+          {
+            "id": "survey:2",
+            "literal": [
+              "contains",
+              "K1篮子",
+              "独立07-03-01"
+            ]
+          },
+          {
+            "id": "survey:3",
+            "literal": [
+              "instance_of",
+              "独立07-03-01",
+              "oewn-07726361-n"
+            ]
+          },
+          {
+            "id": "survey:4",
+            "literal": [
+              "listed_in",
+              "独立07-03-02",
+              "K1篮子@1000"
+            ]
+          },
+          {
+            "id": "survey:5",
+            "literal": [
+              "contains",
+              "K1篮子",
+              "独立07-03-02"
+            ]
+          },
+          {
+            "id": "survey:6",
+            "literal": [
+              "instance_of",
+              "独立07-03-02",
+              "oewn-07726361-n"
+            ]
+          },
+          {
+            "id": "survey:7",
+            "literal": [
+              "listed_in",
+              "独立07-03-03",
+              "K1篮子@1000"
+            ]
+          },
+          {
+            "id": "survey:8",
+            "literal": [
+              "contains",
+              "K1篮子",
+              "独立07-03-03"
+            ]
+          },
+          {
+            "id": "survey:9",
+            "literal": [
+              "instance_of",
+              "独立07-03-03",
+              "oewn-07726361-n"
+            ]
+          },
+          {
+            "id": "survey:10",
+            "literal": [
+              "listed_in",
+              "独立07-03-04",
+              "K1篮子@1000"
+            ]
+          },
+          {
+            "id": "survey:11",
+            "literal": [
+              "contains",
+              "K1篮子",
+              "独立07-03-04"
+            ]
+          },
+          {
+            "id": "survey:12",
+            "literal": [
+              "instance_of",
+              "独立07-03-04",
+              "oewn-07726361-n"
+            ]
+          },
+          {
+            "id": "survey:13",
+            "literal": [
+              "listed_in",
+              "独立07-03-05",
+              "K1篮子@1000"
+            ]
+          },
+          {
+            "id": "survey:14",
+            "literal": [
+              "contains",
+              "K1篮子",
+              "独立07-03-05"
+            ]
+          },
+          {
+            "id": "survey:15",
+            "literal": [
+              "instance_of",
+              "独立07-03-05",
+              "oewn-07726361-n"
+            ]
+          },
+          {
+            "id": "survey:16",
+            "literal": [
+              "listed_in",
+              "独立07-03-06",
+              "K1篮子@1000"
+            ]
+          },
+          {
+            "id": "survey:17",
+            "literal": [
+              "contains",
+              "K1篮子",
+              "独立07-03-06"
+            ]
+          },
+          {
+            "id": "survey:18",
+            "literal": [
+              "instance_of",
+              "独立07-03-06",
+              "oewn-07726361-n"
+            ]
+          },
+          {
+            "id": "survey:19",
+            "literal": [
+              "listed_in",
+              "独立07-03-07",
+              "K1篮子@1000"
+            ]
+          },
+          {
+            "id": "survey:20",
+            "literal": [
+              "contains",
+              "K1篮子",
+              "独立07-03-07"
+            ]
+          },
+          {
+            "id": "survey:21",
+            "literal": [
+              "instance_of",
+              "独立07-03-07",
+              "oewn-07726361-n"
+            ]
+          },
+          {
+            "id": "survey:22",
+            "literal": [
+              "listed_in",
+              "独立07-03-08",
+              "K1篮子@1000"
+            ]
+          },
+          {
+            "id": "survey:23",
+            "literal": [
+              "contains",
+              "K1篮子",
+              "独立07-03-08"
+            ]
+          },
+          {
+            "id": "survey:24",
+            "literal": [
+              "instance_of",
+              "独立07-03-08",
+              "oewn-07726361-n"
+            ]
+          },
+          {
+            "id": "survey:25",
+            "literal": [
+              "listed_in",
+              "独立07-03-09",
+              "K1篮子@1000"
+            ]
+          },
+          {
+            "id": "survey:26",
+            "literal": [
+              "contains",
+              "K1篮子",
+              "独立07-03-09"
+            ]
+          },
+          {
+            "id": "survey:27",
+            "literal": [
+              "instance_of",
+              "独立07-03-09",
+              "土豆植株"
+            ]
+          },
+          {
+            "id": "survey:28",
+            "literal": [
+              "not",
+              [
+                "instance_of",
+                "独立07-03-09",
+                "oewn-07726361-n"
+              ]
+            ]
+          }
+        ],
+        "receipt": {
+          "context": 41,
+          "state": "received",
+          "value": {
+            "act": "assert"
+          }
+        },
+        "reply": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "survey:1",
+              "survey:10",
+              "survey:11",
+              "survey:12",
+              "survey:13",
+              "survey:14",
+              "survey:15",
+              "survey:16",
+              "survey:17",
+              "survey:18",
+              "survey:19",
+              "survey:2",
+              "survey:20",
+              "survey:21",
+              "survey:22",
+              "survey:23",
+              "survey:24",
+              "survey:28",
+              "survey:3",
+              "survey:4",
+              "survey:5",
+              "survey:6",
+              "survey:7",
+              "survey:8",
+              "survey:9"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "case": "11-03",
+      "trial": "recorded-at-another-cupboard-does-not-exclude",
+      "survey": {
+        "issued_version": "G8柜子@1000",
+        "subject": "G8柜子",
+        "at": 1000,
+        "visited": [
+          "上格及套叠",
+          "下格及套叠"
+        ],
+        "units": [
+          {
+            "id": "独立11-03-01",
+            "unit_key": "实物清册/11-03/01",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-01",
+                "unit_key": "实物清册/11-03/01",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-02",
+            "unit_key": "实物清册/11-03/02",
+            "zone": "下格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-02",
+                "unit_key": "实物清册/11-03/02",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-03",
+            "unit_key": "实物清册/11-03/03",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-03",
+                "unit_key": "实物清册/11-03/03",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-04",
+            "unit_key": "实物清册/11-03/04",
+            "zone": "下格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-04",
+                "unit_key": "实物清册/11-03/04",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-05",
+            "unit_key": "实物清册/11-03/05",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-05",
+                "unit_key": "实物清册/11-03/05",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-06",
+            "unit_key": "实物清册/11-03/06",
+            "zone": "下格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-06",
+                "unit_key": "实物清册/11-03/06",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-07",
+            "unit_key": "实物清册/11-03/07",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-07",
+                "unit_key": "实物清册/11-03/07",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-08",
+            "unit_key": "实物清册/11-03/08",
+            "zone": "下格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-08",
+                "unit_key": "实物清册/11-03/08",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-09",
+            "unit_key": "实物清册/11-03/09",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-09",
+                "unit_key": "实物清册/11-03/09",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-10",
+            "unit_key": "实物清册/11-03/10",
+            "zone": "下格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-10",
+                "unit_key": "实物清册/11-03/10",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-11",
+            "unit_key": "实物清册/11-03/11",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-11",
+                "unit_key": "实物清册/11-03/11",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-12",
+            "unit_key": "实物清册/11-03/12",
+            "zone": "下格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-12",
+                "unit_key": "实物清册/11-03/12",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-13",
+            "unit_key": "实物清册/11-03/13",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "邻柜",
+                "item": "独立11-03-13",
+                "unit_key": "实物清册/11-03/13",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "有把杯"
+              }
+            ]
+          }
+        ],
+        "total_units": 13
+      },
+      "local_pin": "f5d626195440219a8b6af0fb4a766cf554d315e95a3d95a91d149297e4c7b5a7",
+      "shared_roster": [
+        "独立11-03-01",
+        "独立11-03-02",
+        "独立11-03-03",
+        "独立11-03-04",
+        "独立11-03-05",
+        "独立11-03-06",
+        "独立11-03-07",
+        "独立11-03-08",
+        "独立11-03-09",
+        "独立11-03-10",
+        "独立11-03-11",
+        "独立11-03-12",
+        "独立11-03-13"
+      ],
+      "expected": {
+        "state": "unknown",
+        "reason": "verified-survey"
+      },
+      "received": {
+        "state": "unknown",
+        "reason": "verified-survey",
+        "facts": [
+          {
+            "id": "survey:1",
+            "literal": [
+              "listed_in",
+              "独立11-03-01",
+              "G8柜子@1000"
+            ]
+          },
+          {
+            "id": "survey:2",
+            "literal": [
+              "contains",
+              "G8柜子",
+              "独立11-03-01"
+            ]
+          },
+          {
+            "id": "survey:3",
+            "literal": [
+              "instance_of",
+              "独立11-03-01",
+              "餐用实体碗"
+            ]
+          },
+          {
+            "id": "survey:4",
+            "literal": [
+              "listed_in",
+              "独立11-03-02",
+              "G8柜子@1000"
+            ]
+          },
+          {
+            "id": "survey:5",
+            "literal": [
+              "contains",
+              "G8柜子",
+              "独立11-03-02"
+            ]
+          },
+          {
+            "id": "survey:6",
+            "literal": [
+              "instance_of",
+              "独立11-03-02",
+              "餐用实体碗"
+            ]
+          },
+          {
+            "id": "survey:7",
+            "literal": [
+              "listed_in",
+              "独立11-03-03",
+              "G8柜子@1000"
+            ]
+          },
+          {
+            "id": "survey:8",
+            "literal": [
+              "contains",
+              "G8柜子",
+              "独立11-03-03"
+            ]
+          },
+          {
+            "id": "survey:9",
+            "literal": [
+              "instance_of",
+              "独立11-03-03",
+              "餐用实体碗"
+            ]
+          },
+          {
+            "id": "survey:10",
+            "literal": [
+              "listed_in",
+              "独立11-03-04",
+              "G8柜子@1000"
+            ]
+          },
+          {
+            "id": "survey:11",
+            "literal": [
+              "contains",
+              "G8柜子",
+              "独立11-03-04"
+            ]
+          },
+          {
+            "id": "survey:12",
+            "literal": [
+              "instance_of",
+              "独立11-03-04",
+              "餐用实体碗"
+            ]
+          },
+          {
+            "id": "survey:13",
+            "literal": [
+              "listed_in",
+              "独立11-03-05",
+              "G8柜子@1000"
+            ]
+          },
+          {
+            "id": "survey:14",
+            "literal": [
+              "contains",
+              "G8柜子",
+              "独立11-03-05"
+            ]
+          },
+          {
+            "id": "survey:15",
+            "literal": [
+              "instance_of",
+              "独立11-03-05",
+              "餐用实体碗"
+            ]
+          },
+          {
+            "id": "survey:16",
+            "literal": [
+              "listed_in",
+              "独立11-03-06",
+              "G8柜子@1000"
+            ]
+          },
+          {
+            "id": "survey:17",
+            "literal": [
+              "contains",
+              "G8柜子",
+              "独立11-03-06"
+            ]
+          },
+          {
+            "id": "survey:18",
+            "literal": [
+              "instance_of",
+              "独立11-03-06",
+              "餐用实体碗"
+            ]
+          },
+          {
+            "id": "survey:19",
+            "literal": [
+              "listed_in",
+              "独立11-03-07",
+              "G8柜子@1000"
+            ]
+          },
+          {
+            "id": "survey:20",
+            "literal": [
+              "contains",
+              "G8柜子",
+              "独立11-03-07"
+            ]
+          },
+          {
+            "id": "survey:21",
+            "literal": [
+              "instance_of",
+              "独立11-03-07",
+              "餐用实体碗"
+            ]
+          },
+          {
+            "id": "survey:22",
+            "literal": [
+              "listed_in",
+              "独立11-03-08",
+              "G8柜子@1000"
+            ]
+          },
+          {
+            "id": "survey:23",
+            "literal": [
+              "contains",
+              "G8柜子",
+              "独立11-03-08"
+            ]
+          },
+          {
+            "id": "survey:24",
+            "literal": [
+              "instance_of",
+              "独立11-03-08",
+              "餐用实体碗"
+            ]
+          },
+          {
+            "id": "survey:25",
+            "literal": [
+              "listed_in",
+              "独立11-03-09",
+              "G8柜子@1000"
+            ]
+          },
+          {
+            "id": "survey:26",
+            "literal": [
+              "contains",
+              "G8柜子",
+              "独立11-03-09"
+            ]
+          },
+          {
+            "id": "survey:27",
+            "literal": [
+              "instance_of",
+              "独立11-03-09",
+              "餐用实体碗"
+            ]
+          },
+          {
+            "id": "survey:28",
+            "literal": [
+              "listed_in",
+              "独立11-03-10",
+              "G8柜子@1000"
+            ]
+          },
+          {
+            "id": "survey:29",
+            "literal": [
+              "contains",
+              "G8柜子",
+              "独立11-03-10"
+            ]
+          },
+          {
+            "id": "survey:30",
+            "literal": [
+              "instance_of",
+              "独立11-03-10",
+              "餐用实体碗"
+            ]
+          },
+          {
+            "id": "survey:31",
+            "literal": [
+              "listed_in",
+              "独立11-03-11",
+              "G8柜子@1000"
+            ]
+          },
+          {
+            "id": "survey:32",
+            "literal": [
+              "contains",
+              "G8柜子",
+              "独立11-03-11"
+            ]
+          },
+          {
+            "id": "survey:33",
+            "literal": [
+              "instance_of",
+              "独立11-03-11",
+              "餐用实体碗"
+            ]
+          },
+          {
+            "id": "survey:34",
+            "literal": [
+              "listed_in",
+              "独立11-03-12",
+              "G8柜子@1000"
+            ]
+          },
+          {
+            "id": "survey:35",
+            "literal": [
+              "contains",
+              "G8柜子",
+              "独立11-03-12"
+            ]
+          },
+          {
+            "id": "survey:36",
+            "literal": [
+              "instance_of",
+              "独立11-03-12",
+              "餐用实体碗"
+            ]
+          },
+          {
+            "id": "survey:37",
+            "literal": [
+              "listed_in",
+              "独立11-03-13",
+              "G8柜子@1000"
+            ]
+          },
+          {
+            "id": "survey:38",
+            "literal": [
+              "contains",
+              "G8柜子",
+              "独立11-03-13"
+            ]
+          }
+        ],
+        "receipt": {
+          "context": 41,
+          "state": "received",
+          "value": {
+            "act": "assert"
+          }
+        },
+        "reply": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "instance_of",
+                "独立11-03-13",
+                "餐用实体碗"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    {
+      "case": "11-03",
+      "trial": "current-item-is-explicitly-a-plate",
+      "survey": {
+        "issued_version": "G8柜子@1000",
+        "subject": "G8柜子",
+        "at": 1000,
+        "visited": [
+          "上格及套叠",
+          "下格及套叠"
+        ],
+        "units": [
+          {
+            "id": "独立11-03-01",
+            "unit_key": "实物清册/11-03/01",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-01",
+                "unit_key": "实物清册/11-03/01",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-02",
+            "unit_key": "实物清册/11-03/02",
+            "zone": "下格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-02",
+                "unit_key": "实物清册/11-03/02",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-03",
+            "unit_key": "实物清册/11-03/03",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-03",
+                "unit_key": "实物清册/11-03/03",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-04",
+            "unit_key": "实物清册/11-03/04",
+            "zone": "下格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-04",
+                "unit_key": "实物清册/11-03/04",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-05",
+            "unit_key": "实物清册/11-03/05",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-05",
+                "unit_key": "实物清册/11-03/05",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-06",
+            "unit_key": "实物清册/11-03/06",
+            "zone": "下格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-06",
+                "unit_key": "实物清册/11-03/06",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-07",
+            "unit_key": "实物清册/11-03/07",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-07",
+                "unit_key": "实物清册/11-03/07",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-08",
+            "unit_key": "实物清册/11-03/08",
+            "zone": "下格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-08",
+                "unit_key": "实物清册/11-03/08",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-09",
+            "unit_key": "实物清册/11-03/09",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-09",
+                "unit_key": "实物清册/11-03/09",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-10",
+            "unit_key": "实物清册/11-03/10",
+            "zone": "下格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-10",
+                "unit_key": "实物清册/11-03/10",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-11",
+            "unit_key": "实物清册/11-03/11",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-11",
+                "unit_key": "实物清册/11-03/11",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-12",
+            "unit_key": "实物清册/11-03/12",
+            "zone": "下格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-12",
+                "unit_key": "实物清册/11-03/12",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-13",
+            "unit_key": "实物清册/11-03/13",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-13",
+                "unit_key": "实物清册/11-03/13",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐盘"
+              }
+            ]
+          }
+        ],
+        "total_units": 13
+      },
+      "local_pin": "34c45e126b2148a8c90bac0f215760767d60e10870aa6f0d02ba06dbc397bcba",
+      "shared_roster": [
+        "独立11-03-01",
+        "独立11-03-02",
+        "独立11-03-03",
+        "独立11-03-04",
+        "独立11-03-05",
+        "独立11-03-06",
+        "独立11-03-07",
+        "独立11-03-08",
+        "独立11-03-09",
+        "独立11-03-10",
+        "独立11-03-11",
+        "独立11-03-12",
+        "独立11-03-13"
+      ],
+      "expected": {
+        "state": "true",
+        "reason": "verified-survey"
+      },
+      "received": {
+        "state": "true",
+        "reason": "verified-survey",
+        "facts": [
+          {
+            "id": "survey:1",
+            "literal": [
+              "listed_in",
+              "独立11-03-01",
+              "G8柜子@1000"
+            ]
+          },
+          {
+            "id": "survey:2",
+            "literal": [
+              "contains",
+              "G8柜子",
+              "独立11-03-01"
+            ]
+          },
+          {
+            "id": "survey:3",
+            "literal": [
+              "instance_of",
+              "独立11-03-01",
+              "餐用实体碗"
+            ]
+          },
+          {
+            "id": "survey:4",
+            "literal": [
+              "listed_in",
+              "独立11-03-02",
+              "G8柜子@1000"
+            ]
+          },
+          {
+            "id": "survey:5",
+            "literal": [
+              "contains",
+              "G8柜子",
+              "独立11-03-02"
+            ]
+          },
+          {
+            "id": "survey:6",
+            "literal": [
+              "instance_of",
+              "独立11-03-02",
+              "餐用实体碗"
+            ]
+          },
+          {
+            "id": "survey:7",
+            "literal": [
+              "listed_in",
+              "独立11-03-03",
+              "G8柜子@1000"
+            ]
+          },
+          {
+            "id": "survey:8",
+            "literal": [
+              "contains",
+              "G8柜子",
+              "独立11-03-03"
+            ]
+          },
+          {
+            "id": "survey:9",
+            "literal": [
+              "instance_of",
+              "独立11-03-03",
+              "餐用实体碗"
+            ]
+          },
+          {
+            "id": "survey:10",
+            "literal": [
+              "listed_in",
+              "独立11-03-04",
+              "G8柜子@1000"
+            ]
+          },
+          {
+            "id": "survey:11",
+            "literal": [
+              "contains",
+              "G8柜子",
+              "独立11-03-04"
+            ]
+          },
+          {
+            "id": "survey:12",
+            "literal": [
+              "instance_of",
+              "独立11-03-04",
+              "餐用实体碗"
+            ]
+          },
+          {
+            "id": "survey:13",
+            "literal": [
+              "listed_in",
+              "独立11-03-05",
+              "G8柜子@1000"
+            ]
+          },
+          {
+            "id": "survey:14",
+            "literal": [
+              "contains",
+              "G8柜子",
+              "独立11-03-05"
+            ]
+          },
+          {
+            "id": "survey:15",
+            "literal": [
+              "instance_of",
+              "独立11-03-05",
+              "餐用实体碗"
+            ]
+          },
+          {
+            "id": "survey:16",
+            "literal": [
+              "listed_in",
+              "独立11-03-06",
+              "G8柜子@1000"
+            ]
+          },
+          {
+            "id": "survey:17",
+            "literal": [
+              "contains",
+              "G8柜子",
+              "独立11-03-06"
+            ]
+          },
+          {
+            "id": "survey:18",
+            "literal": [
+              "instance_of",
+              "独立11-03-06",
+              "餐用实体碗"
+            ]
+          },
+          {
+            "id": "survey:19",
+            "literal": [
+              "listed_in",
+              "独立11-03-07",
+              "G8柜子@1000"
+            ]
+          },
+          {
+            "id": "survey:20",
+            "literal": [
+              "contains",
+              "G8柜子",
+              "独立11-03-07"
+            ]
+          },
+          {
+            "id": "survey:21",
+            "literal": [
+              "instance_of",
+              "独立11-03-07",
+              "餐用实体碗"
+            ]
+          },
+          {
+            "id": "survey:22",
+            "literal": [
+              "listed_in",
+              "独立11-03-08",
+              "G8柜子@1000"
+            ]
+          },
+          {
+            "id": "survey:23",
+            "literal": [
+              "contains",
+              "G8柜子",
+              "独立11-03-08"
+            ]
+          },
+          {
+            "id": "survey:24",
+            "literal": [
+              "instance_of",
+              "独立11-03-08",
+              "餐用实体碗"
+            ]
+          },
+          {
+            "id": "survey:25",
+            "literal": [
+              "listed_in",
+              "独立11-03-09",
+              "G8柜子@1000"
+            ]
+          },
+          {
+            "id": "survey:26",
+            "literal": [
+              "contains",
+              "G8柜子",
+              "独立11-03-09"
+            ]
+          },
+          {
+            "id": "survey:27",
+            "literal": [
+              "instance_of",
+              "独立11-03-09",
+              "餐用实体碗"
+            ]
+          },
+          {
+            "id": "survey:28",
+            "literal": [
+              "listed_in",
+              "独立11-03-10",
+              "G8柜子@1000"
+            ]
+          },
+          {
+            "id": "survey:29",
+            "literal": [
+              "contains",
+              "G8柜子",
+              "独立11-03-10"
+            ]
+          },
+          {
+            "id": "survey:30",
+            "literal": [
+              "instance_of",
+              "独立11-03-10",
+              "餐用实体碗"
+            ]
+          },
+          {
+            "id": "survey:31",
+            "literal": [
+              "listed_in",
+              "独立11-03-11",
+              "G8柜子@1000"
+            ]
+          },
+          {
+            "id": "survey:32",
+            "literal": [
+              "contains",
+              "G8柜子",
+              "独立11-03-11"
+            ]
+          },
+          {
+            "id": "survey:33",
+            "literal": [
+              "instance_of",
+              "独立11-03-11",
+              "餐用实体碗"
+            ]
+          },
+          {
+            "id": "survey:34",
+            "literal": [
+              "listed_in",
+              "独立11-03-12",
+              "G8柜子@1000"
+            ]
+          },
+          {
+            "id": "survey:35",
+            "literal": [
+              "contains",
+              "G8柜子",
+              "独立11-03-12"
+            ]
+          },
+          {
+            "id": "survey:36",
+            "literal": [
+              "instance_of",
+              "独立11-03-12",
+              "餐用实体碗"
+            ]
+          },
+          {
+            "id": "survey:37",
+            "literal": [
+              "listed_in",
+              "独立11-03-13",
+              "G8柜子@1000"
+            ]
+          },
+          {
+            "id": "survey:38",
+            "literal": [
+              "contains",
+              "G8柜子",
+              "独立11-03-13"
+            ]
+          },
+          {
+            "id": "survey:39",
+            "literal": [
+              "instance_of",
+              "独立11-03-13",
+              "餐盘"
+            ]
+          },
+          {
+            "id": "survey:40",
+            "literal": [
+              "not",
+              [
+                "instance_of",
+                "独立11-03-13",
+                "餐用实体碗"
+              ]
+            ]
+          }
+        ],
+        "receipt": {
+          "context": 41,
+          "state": "received",
+          "value": {
+            "act": "assert"
+          }
+        },
+        "reply": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "survey:1",
+              "survey:10",
+              "survey:11",
+              "survey:12",
+              "survey:13",
+              "survey:14",
+              "survey:15",
+              "survey:16",
+              "survey:17",
+              "survey:18",
+              "survey:19",
+              "survey:2",
+              "survey:20",
+              "survey:21",
+              "survey:22",
+              "survey:23",
+              "survey:24",
+              "survey:25",
+              "survey:26",
+              "survey:27",
+              "survey:28",
+              "survey:29",
+              "survey:3",
+              "survey:30",
+              "survey:31",
+              "survey:32",
+              "survey:33",
+              "survey:34",
+              "survey:35",
+              "survey:36",
+              "survey:4",
+              "survey:40",
+              "survey:5",
+              "survey:6",
+              "survey:7",
+              "survey:8",
+              "survey:9"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "case": "11-03",
+      "trial": "coherent-positive-and-negative-categories-remain-both",
+      "survey": {
+        "issued_version": "G8柜子@1000",
+        "subject": "G8柜子",
+        "at": 1000,
+        "visited": [
+          "上格及套叠",
+          "下格及套叠"
+        ],
+        "units": [
+          {
+            "id": "独立11-03-01",
+            "unit_key": "实物清册/11-03/01",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-01",
+                "unit_key": "实物清册/11-03/01",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-02",
+            "unit_key": "实物清册/11-03/02",
+            "zone": "下格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-02",
+                "unit_key": "实物清册/11-03/02",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-03",
+            "unit_key": "实物清册/11-03/03",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-03",
+                "unit_key": "实物清册/11-03/03",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-04",
+            "unit_key": "实物清册/11-03/04",
+            "zone": "下格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-04",
+                "unit_key": "实物清册/11-03/04",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-05",
+            "unit_key": "实物清册/11-03/05",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-05",
+                "unit_key": "实物清册/11-03/05",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-06",
+            "unit_key": "实物清册/11-03/06",
+            "zone": "下格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-06",
+                "unit_key": "实物清册/11-03/06",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-07",
+            "unit_key": "实物清册/11-03/07",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-07",
+                "unit_key": "实物清册/11-03/07",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-08",
+            "unit_key": "实物清册/11-03/08",
+            "zone": "下格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-08",
+                "unit_key": "实物清册/11-03/08",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-09",
+            "unit_key": "实物清册/11-03/09",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-09",
+                "unit_key": "实物清册/11-03/09",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-10",
+            "unit_key": "实物清册/11-03/10",
+            "zone": "下格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-10",
+                "unit_key": "实物清册/11-03/10",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-11",
+            "unit_key": "实物清册/11-03/11",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-11",
+                "unit_key": "实物清册/11-03/11",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-12",
+            "unit_key": "实物清册/11-03/12",
+            "zone": "下格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-12",
+                "unit_key": "实物清册/11-03/12",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-13",
+            "unit_key": "实物清册/11-03/13",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-13",
+                "unit_key": "实物清册/11-03/13",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              },
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-13",
+                "unit_key": "实物清册/11-03/13",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐盘"
+              }
+            ]
+          }
+        ],
+        "total_units": 13
+      },
+      "local_pin": "7bef2228201afa8e61d25b701a5adab028280bd8bb26d3ad78db96f6fdcd7b29",
+      "shared_roster": [
+        "独立11-03-01",
+        "独立11-03-02",
+        "独立11-03-03",
+        "独立11-03-04",
+        "独立11-03-05",
+        "独立11-03-06",
+        "独立11-03-07",
+        "独立11-03-08",
+        "独立11-03-09",
+        "独立11-03-10",
+        "独立11-03-11",
+        "独立11-03-12",
+        "独立11-03-13"
+      ],
+      "expected": {
+        "state": "both",
+        "reason": "verified-survey"
+      },
+      "received": {
+        "state": "both",
+        "reason": "verified-survey",
+        "facts": [
+          {
+            "id": "survey:1",
+            "literal": [
+              "listed_in",
+              "独立11-03-01",
+              "G8柜子@1000"
+            ]
+          },
+          {
+            "id": "survey:2",
+            "literal": [
+              "contains",
+              "G8柜子",
+              "独立11-03-01"
+            ]
+          },
+          {
+            "id": "survey:3",
+            "literal": [
+              "instance_of",
+              "独立11-03-01",
+              "餐用实体碗"
+            ]
+          },
+          {
+            "id": "survey:4",
+            "literal": [
+              "listed_in",
+              "独立11-03-02",
+              "G8柜子@1000"
+            ]
+          },
+          {
+            "id": "survey:5",
+            "literal": [
+              "contains",
+              "G8柜子",
+              "独立11-03-02"
+            ]
+          },
+          {
+            "id": "survey:6",
+            "literal": [
+              "instance_of",
+              "独立11-03-02",
+              "餐用实体碗"
+            ]
+          },
+          {
+            "id": "survey:7",
+            "literal": [
+              "listed_in",
+              "独立11-03-03",
+              "G8柜子@1000"
+            ]
+          },
+          {
+            "id": "survey:8",
+            "literal": [
+              "contains",
+              "G8柜子",
+              "独立11-03-03"
+            ]
+          },
+          {
+            "id": "survey:9",
+            "literal": [
+              "instance_of",
+              "独立11-03-03",
+              "餐用实体碗"
+            ]
+          },
+          {
+            "id": "survey:10",
+            "literal": [
+              "listed_in",
+              "独立11-03-04",
+              "G8柜子@1000"
+            ]
+          },
+          {
+            "id": "survey:11",
+            "literal": [
+              "contains",
+              "G8柜子",
+              "独立11-03-04"
+            ]
+          },
+          {
+            "id": "survey:12",
+            "literal": [
+              "instance_of",
+              "独立11-03-04",
+              "餐用实体碗"
+            ]
+          },
+          {
+            "id": "survey:13",
+            "literal": [
+              "listed_in",
+              "独立11-03-05",
+              "G8柜子@1000"
+            ]
+          },
+          {
+            "id": "survey:14",
+            "literal": [
+              "contains",
+              "G8柜子",
+              "独立11-03-05"
+            ]
+          },
+          {
+            "id": "survey:15",
+            "literal": [
+              "instance_of",
+              "独立11-03-05",
+              "餐用实体碗"
+            ]
+          },
+          {
+            "id": "survey:16",
+            "literal": [
+              "listed_in",
+              "独立11-03-06",
+              "G8柜子@1000"
+            ]
+          },
+          {
+            "id": "survey:17",
+            "literal": [
+              "contains",
+              "G8柜子",
+              "独立11-03-06"
+            ]
+          },
+          {
+            "id": "survey:18",
+            "literal": [
+              "instance_of",
+              "独立11-03-06",
+              "餐用实体碗"
+            ]
+          },
+          {
+            "id": "survey:19",
+            "literal": [
+              "listed_in",
+              "独立11-03-07",
+              "G8柜子@1000"
+            ]
+          },
+          {
+            "id": "survey:20",
+            "literal": [
+              "contains",
+              "G8柜子",
+              "独立11-03-07"
+            ]
+          },
+          {
+            "id": "survey:21",
+            "literal": [
+              "instance_of",
+              "独立11-03-07",
+              "餐用实体碗"
+            ]
+          },
+          {
+            "id": "survey:22",
+            "literal": [
+              "listed_in",
+              "独立11-03-08",
+              "G8柜子@1000"
+            ]
+          },
+          {
+            "id": "survey:23",
+            "literal": [
+              "contains",
+              "G8柜子",
+              "独立11-03-08"
+            ]
+          },
+          {
+            "id": "survey:24",
+            "literal": [
+              "instance_of",
+              "独立11-03-08",
+              "餐用实体碗"
+            ]
+          },
+          {
+            "id": "survey:25",
+            "literal": [
+              "listed_in",
+              "独立11-03-09",
+              "G8柜子@1000"
+            ]
+          },
+          {
+            "id": "survey:26",
+            "literal": [
+              "contains",
+              "G8柜子",
+              "独立11-03-09"
+            ]
+          },
+          {
+            "id": "survey:27",
+            "literal": [
+              "instance_of",
+              "独立11-03-09",
+              "餐用实体碗"
+            ]
+          },
+          {
+            "id": "survey:28",
+            "literal": [
+              "listed_in",
+              "独立11-03-10",
+              "G8柜子@1000"
+            ]
+          },
+          {
+            "id": "survey:29",
+            "literal": [
+              "contains",
+              "G8柜子",
+              "独立11-03-10"
+            ]
+          },
+          {
+            "id": "survey:30",
+            "literal": [
+              "instance_of",
+              "独立11-03-10",
+              "餐用实体碗"
+            ]
+          },
+          {
+            "id": "survey:31",
+            "literal": [
+              "listed_in",
+              "独立11-03-11",
+              "G8柜子@1000"
+            ]
+          },
+          {
+            "id": "survey:32",
+            "literal": [
+              "contains",
+              "G8柜子",
+              "独立11-03-11"
+            ]
+          },
+          {
+            "id": "survey:33",
+            "literal": [
+              "instance_of",
+              "独立11-03-11",
+              "餐用实体碗"
+            ]
+          },
+          {
+            "id": "survey:34",
+            "literal": [
+              "listed_in",
+              "独立11-03-12",
+              "G8柜子@1000"
+            ]
+          },
+          {
+            "id": "survey:35",
+            "literal": [
+              "contains",
+              "G8柜子",
+              "独立11-03-12"
+            ]
+          },
+          {
+            "id": "survey:36",
+            "literal": [
+              "instance_of",
+              "独立11-03-12",
+              "餐用实体碗"
+            ]
+          },
+          {
+            "id": "survey:37",
+            "literal": [
+              "listed_in",
+              "独立11-03-13",
+              "G8柜子@1000"
+            ]
+          },
+          {
+            "id": "survey:38",
+            "literal": [
+              "contains",
+              "G8柜子",
+              "独立11-03-13"
+            ]
+          },
+          {
+            "id": "survey:39",
+            "literal": [
+              "instance_of",
+              "独立11-03-13",
+              "餐用实体碗"
+            ]
+          },
+          {
+            "id": "survey:40",
+            "literal": [
+              "instance_of",
+              "独立11-03-13",
+              "餐盘"
+            ]
+          },
+          {
+            "id": "survey:41",
+            "literal": [
+              "not",
+              [
+                "instance_of",
+                "独立11-03-13",
+                "餐用实体碗"
+              ]
+            ]
+          }
+        ],
+        "receipt": {
+          "context": 41,
+          "state": "received",
+          "value": {
+            "act": "assert"
+          }
+        },
+        "reply": {
+          "context": 41,
+          "state": "both",
+          "value": {
+            "state": "both",
+            "support": [
+              "survey:1",
+              "survey:10",
+              "survey:11",
+              "survey:12",
+              "survey:13",
+              "survey:14",
+              "survey:15",
+              "survey:16",
+              "survey:17",
+              "survey:18",
+              "survey:19",
+              "survey:2",
+              "survey:20",
+              "survey:21",
+              "survey:22",
+              "survey:23",
+              "survey:24",
+              "survey:25",
+              "survey:26",
+              "survey:27",
+              "survey:28",
+              "survey:29",
+              "survey:3",
+              "survey:30",
+              "survey:31",
+              "survey:32",
+              "survey:33",
+              "survey:34",
+              "survey:35",
+              "survey:36",
+              "survey:4",
+              "survey:41",
+              "survey:5",
+              "survey:6",
+              "survey:7",
+              "survey:8",
+              "survey:9"
+            ],
+            "refute": [
+              "survey:1",
+              "survey:10",
+              "survey:11",
+              "survey:12",
+              "survey:13",
+              "survey:14",
+              "survey:15",
+              "survey:16",
+              "survey:17",
+              "survey:18",
+              "survey:19",
+              "survey:2",
+              "survey:20",
+              "survey:21",
+              "survey:22",
+              "survey:23",
+              "survey:24",
+              "survey:25",
+              "survey:26",
+              "survey:27",
+              "survey:28",
+              "survey:29",
+              "survey:3",
+              "survey:30",
+              "survey:31",
+              "survey:32",
+              "survey:33",
+              "survey:34",
+              "survey:35",
+              "survey:36",
+              "survey:37",
+              "survey:38",
+              "survey:39",
+              "survey:4",
+              "survey:5",
+              "survey:6",
+              "survey:7",
+              "survey:8",
+              "survey:9"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "case": "11-03",
+      "trial": "old-cup-category-does-not-refute-current-bowl",
+      "survey": {
+        "issued_version": "G8柜子@1000",
+        "subject": "G8柜子",
+        "at": 1000,
+        "visited": [
+          "上格及套叠",
+          "下格及套叠"
+        ],
+        "units": [
+          {
+            "id": "独立11-03-01",
+            "unit_key": "实物清册/11-03/01",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-01",
+                "unit_key": "实物清册/11-03/01",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-02",
+            "unit_key": "实物清册/11-03/02",
+            "zone": "下格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-02",
+                "unit_key": "实物清册/11-03/02",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-03",
+            "unit_key": "实物清册/11-03/03",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-03",
+                "unit_key": "实物清册/11-03/03",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-04",
+            "unit_key": "实物清册/11-03/04",
+            "zone": "下格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-04",
+                "unit_key": "实物清册/11-03/04",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-05",
+            "unit_key": "实物清册/11-03/05",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-05",
+                "unit_key": "实物清册/11-03/05",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-06",
+            "unit_key": "实物清册/11-03/06",
+            "zone": "下格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-06",
+                "unit_key": "实物清册/11-03/06",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-07",
+            "unit_key": "实物清册/11-03/07",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-07",
+                "unit_key": "实物清册/11-03/07",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-08",
+            "unit_key": "实物清册/11-03/08",
+            "zone": "下格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-08",
+                "unit_key": "实物清册/11-03/08",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-09",
+            "unit_key": "实物清册/11-03/09",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-09",
+                "unit_key": "实物清册/11-03/09",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-10",
+            "unit_key": "实物清册/11-03/10",
+            "zone": "下格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-10",
+                "unit_key": "实物清册/11-03/10",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-11",
+            "unit_key": "实物清册/11-03/11",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-11",
+                "unit_key": "实物清册/11-03/11",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-12",
+            "unit_key": "实物清册/11-03/12",
+            "zone": "下格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-12",
+                "unit_key": "实物清册/11-03/12",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-13",
+            "unit_key": "实物清册/11-03/13",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-13",
+                "unit_key": "实物清册/11-03/13",
+                "at": 999,
+                "property": "物品类别",
+                "value": "有把杯"
+              },
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-13",
+                "unit_key": "实物清册/11-03/13",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          }
+        ],
+        "total_units": 13
+      },
+      "local_pin": "0258197e33cff29e7a29780e5a5f04ed501f19a4bd91f5312e297621f5116dd3",
+      "shared_roster": [
+        "独立11-03-01",
+        "独立11-03-02",
+        "独立11-03-03",
+        "独立11-03-04",
+        "独立11-03-05",
+        "独立11-03-06",
+        "独立11-03-07",
+        "独立11-03-08",
+        "独立11-03-09",
+        "独立11-03-10",
+        "独立11-03-11",
+        "独立11-03-12",
+        "独立11-03-13"
+      ],
+      "expected": {
+        "state": "false",
+        "reason": "verified-survey"
+      },
+      "received": {
+        "state": "false",
+        "reason": "verified-survey",
+        "facts": [
+          {
+            "id": "survey:1",
+            "literal": [
+              "listed_in",
+              "独立11-03-01",
+              "G8柜子@1000"
+            ]
+          },
+          {
+            "id": "survey:2",
+            "literal": [
+              "contains",
+              "G8柜子",
+              "独立11-03-01"
+            ]
+          },
+          {
+            "id": "survey:3",
+            "literal": [
+              "instance_of",
+              "独立11-03-01",
+              "餐用实体碗"
+            ]
+          },
+          {
+            "id": "survey:4",
+            "literal": [
+              "listed_in",
+              "独立11-03-02",
+              "G8柜子@1000"
+            ]
+          },
+          {
+            "id": "survey:5",
+            "literal": [
+              "contains",
+              "G8柜子",
+              "独立11-03-02"
+            ]
+          },
+          {
+            "id": "survey:6",
+            "literal": [
+              "instance_of",
+              "独立11-03-02",
+              "餐用实体碗"
+            ]
+          },
+          {
+            "id": "survey:7",
+            "literal": [
+              "listed_in",
+              "独立11-03-03",
+              "G8柜子@1000"
+            ]
+          },
+          {
+            "id": "survey:8",
+            "literal": [
+              "contains",
+              "G8柜子",
+              "独立11-03-03"
+            ]
+          },
+          {
+            "id": "survey:9",
+            "literal": [
+              "instance_of",
+              "独立11-03-03",
+              "餐用实体碗"
+            ]
+          },
+          {
+            "id": "survey:10",
+            "literal": [
+              "listed_in",
+              "独立11-03-04",
+              "G8柜子@1000"
+            ]
+          },
+          {
+            "id": "survey:11",
+            "literal": [
+              "contains",
+              "G8柜子",
+              "独立11-03-04"
+            ]
+          },
+          {
+            "id": "survey:12",
+            "literal": [
+              "instance_of",
+              "独立11-03-04",
+              "餐用实体碗"
+            ]
+          },
+          {
+            "id": "survey:13",
+            "literal": [
+              "listed_in",
+              "独立11-03-05",
+              "G8柜子@1000"
+            ]
+          },
+          {
+            "id": "survey:14",
+            "literal": [
+              "contains",
+              "G8柜子",
+              "独立11-03-05"
+            ]
+          },
+          {
+            "id": "survey:15",
+            "literal": [
+              "instance_of",
+              "独立11-03-05",
+              "餐用实体碗"
+            ]
+          },
+          {
+            "id": "survey:16",
+            "literal": [
+              "listed_in",
+              "独立11-03-06",
+              "G8柜子@1000"
+            ]
+          },
+          {
+            "id": "survey:17",
+            "literal": [
+              "contains",
+              "G8柜子",
+              "独立11-03-06"
+            ]
+          },
+          {
+            "id": "survey:18",
+            "literal": [
+              "instance_of",
+              "独立11-03-06",
+              "餐用实体碗"
+            ]
+          },
+          {
+            "id": "survey:19",
+            "literal": [
+              "listed_in",
+              "独立11-03-07",
+              "G8柜子@1000"
+            ]
+          },
+          {
+            "id": "survey:20",
+            "literal": [
+              "contains",
+              "G8柜子",
+              "独立11-03-07"
+            ]
+          },
+          {
+            "id": "survey:21",
+            "literal": [
+              "instance_of",
+              "独立11-03-07",
+              "餐用实体碗"
+            ]
+          },
+          {
+            "id": "survey:22",
+            "literal": [
+              "listed_in",
+              "独立11-03-08",
+              "G8柜子@1000"
+            ]
+          },
+          {
+            "id": "survey:23",
+            "literal": [
+              "contains",
+              "G8柜子",
+              "独立11-03-08"
+            ]
+          },
+          {
+            "id": "survey:24",
+            "literal": [
+              "instance_of",
+              "独立11-03-08",
+              "餐用实体碗"
+            ]
+          },
+          {
+            "id": "survey:25",
+            "literal": [
+              "listed_in",
+              "独立11-03-09",
+              "G8柜子@1000"
+            ]
+          },
+          {
+            "id": "survey:26",
+            "literal": [
+              "contains",
+              "G8柜子",
+              "独立11-03-09"
+            ]
+          },
+          {
+            "id": "survey:27",
+            "literal": [
+              "instance_of",
+              "独立11-03-09",
+              "餐用实体碗"
+            ]
+          },
+          {
+            "id": "survey:28",
+            "literal": [
+              "listed_in",
+              "独立11-03-10",
+              "G8柜子@1000"
+            ]
+          },
+          {
+            "id": "survey:29",
+            "literal": [
+              "contains",
+              "G8柜子",
+              "独立11-03-10"
+            ]
+          },
+          {
+            "id": "survey:30",
+            "literal": [
+              "instance_of",
+              "独立11-03-10",
+              "餐用实体碗"
+            ]
+          },
+          {
+            "id": "survey:31",
+            "literal": [
+              "listed_in",
+              "独立11-03-11",
+              "G8柜子@1000"
+            ]
+          },
+          {
+            "id": "survey:32",
+            "literal": [
+              "contains",
+              "G8柜子",
+              "独立11-03-11"
+            ]
+          },
+          {
+            "id": "survey:33",
+            "literal": [
+              "instance_of",
+              "独立11-03-11",
+              "餐用实体碗"
+            ]
+          },
+          {
+            "id": "survey:34",
+            "literal": [
+              "listed_in",
+              "独立11-03-12",
+              "G8柜子@1000"
+            ]
+          },
+          {
+            "id": "survey:35",
+            "literal": [
+              "contains",
+              "G8柜子",
+              "独立11-03-12"
+            ]
+          },
+          {
+            "id": "survey:36",
+            "literal": [
+              "instance_of",
+              "独立11-03-12",
+              "餐用实体碗"
+            ]
+          },
+          {
+            "id": "survey:37",
+            "literal": [
+              "listed_in",
+              "独立11-03-13",
+              "G8柜子@1000"
+            ]
+          },
+          {
+            "id": "survey:38",
+            "literal": [
+              "contains",
+              "G8柜子",
+              "独立11-03-13"
+            ]
+          },
+          {
+            "id": "survey:39",
+            "literal": [
+              "instance_of",
+              "独立11-03-13",
+              "餐用实体碗"
+            ]
+          }
+        ],
+        "receipt": {
+          "context": 41,
+          "state": "received",
+          "value": {
+            "act": "assert"
+          }
+        },
+        "reply": {
+          "context": 41,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "survey:1",
+              "survey:10",
+              "survey:11",
+              "survey:12",
+              "survey:13",
+              "survey:14",
+              "survey:15",
+              "survey:16",
+              "survey:17",
+              "survey:18",
+              "survey:19",
+              "survey:2",
+              "survey:20",
+              "survey:21",
+              "survey:22",
+              "survey:23",
+              "survey:24",
+              "survey:25",
+              "survey:26",
+              "survey:27",
+              "survey:28",
+              "survey:29",
+              "survey:3",
+              "survey:30",
+              "survey:31",
+              "survey:32",
+              "survey:33",
+              "survey:34",
+              "survey:35",
+              "survey:36",
+              "survey:37",
+              "survey:38",
+              "survey:39",
+              "survey:4",
+              "survey:5",
+              "survey:6",
+              "survey:7",
+              "survey:8",
+              "survey:9"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "case": "11-03",
+      "trial": "map-with-member-keys-is-not-an-array",
+      "survey": {
+        "issued_version": "G8柜子@1000",
+        "subject": "G8柜子",
+        "at": 1000,
+        "visited": [
+          "上格及套叠",
+          "下格及套叠"
+        ],
+        "units": [
+          {
+            "id": "独立11-03-01",
+            "unit_key": "实物清册/11-03/01",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-01",
+                "unit_key": "实物清册/11-03/01",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-02",
+            "unit_key": "实物清册/11-03/02",
+            "zone": "下格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-02",
+                "unit_key": "实物清册/11-03/02",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-03",
+            "unit_key": "实物清册/11-03/03",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-03",
+                "unit_key": "实物清册/11-03/03",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-04",
+            "unit_key": "实物清册/11-03/04",
+            "zone": "下格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-04",
+                "unit_key": "实物清册/11-03/04",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-05",
+            "unit_key": "实物清册/11-03/05",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-05",
+                "unit_key": "实物清册/11-03/05",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-06",
+            "unit_key": "实物清册/11-03/06",
+            "zone": "下格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-06",
+                "unit_key": "实物清册/11-03/06",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-07",
+            "unit_key": "实物清册/11-03/07",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-07",
+                "unit_key": "实物清册/11-03/07",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-08",
+            "unit_key": "实物清册/11-03/08",
+            "zone": "下格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-08",
+                "unit_key": "实物清册/11-03/08",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-09",
+            "unit_key": "实物清册/11-03/09",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-09",
+                "unit_key": "实物清册/11-03/09",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-10",
+            "unit_key": "实物清册/11-03/10",
+            "zone": "下格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-10",
+                "unit_key": "实物清册/11-03/10",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-11",
+            "unit_key": "实物清册/11-03/11",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-11",
+                "unit_key": "实物清册/11-03/11",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-12",
+            "unit_key": "实物清册/11-03/12",
+            "zone": "下格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-12",
+                "unit_key": "实物清册/11-03/12",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-13",
+            "unit_key": "实物清册/11-03/13",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-13",
+                "unit_key": "实物清册/11-03/13",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "有把杯"
+              }
+            ]
+          }
+        ],
+        "total_units": 13
+      },
+      "local_pin": "6e6653cfe1e2e213e332f00c2fc5f077d6cfff3d5cd515c83422bfaf884fbd01",
+      "shared_roster": {
+        "独立11-03-01": true,
+        "独立11-03-02": true,
+        "独立11-03-03": true,
+        "独立11-03-04": true,
+        "独立11-03-05": true,
+        "独立11-03-06": true,
+        "独立11-03-07": true,
+        "独立11-03-08": true,
+        "独立11-03-09": true,
+        "独立11-03-10": true,
+        "独立11-03-11": true,
+        "独立11-03-12": true,
+        "独立11-03-13": true
+      },
+      "expected": {
+        "state": "unknown",
+        "reason": "scope-membership-mismatch"
+      },
+      "received": {
+        "state": "unknown",
+        "reason": "scope-membership-mismatch"
+      }
+    },
+    {
+      "case": "11-03",
+      "trial": "repeating-visited-zone-does-not-cover-the-other-zone",
+      "survey": {
+        "issued_version": "G8柜子@1000",
+        "subject": "G8柜子",
+        "at": 1000,
+        "visited": [
+          "上格及套叠",
+          "上格及套叠"
+        ],
+        "units": [
+          {
+            "id": "独立11-03-01",
+            "unit_key": "实物清册/11-03/01",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-01",
+                "unit_key": "实物清册/11-03/01",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-02",
+            "unit_key": "实物清册/11-03/02",
+            "zone": "下格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-02",
+                "unit_key": "实物清册/11-03/02",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-03",
+            "unit_key": "实物清册/11-03/03",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-03",
+                "unit_key": "实物清册/11-03/03",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-04",
+            "unit_key": "实物清册/11-03/04",
+            "zone": "下格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-04",
+                "unit_key": "实物清册/11-03/04",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-05",
+            "unit_key": "实物清册/11-03/05",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-05",
+                "unit_key": "实物清册/11-03/05",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-06",
+            "unit_key": "实物清册/11-03/06",
+            "zone": "下格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-06",
+                "unit_key": "实物清册/11-03/06",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-07",
+            "unit_key": "实物清册/11-03/07",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-07",
+                "unit_key": "实物清册/11-03/07",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-08",
+            "unit_key": "实物清册/11-03/08",
+            "zone": "下格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-08",
+                "unit_key": "实物清册/11-03/08",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-09",
+            "unit_key": "实物清册/11-03/09",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-09",
+                "unit_key": "实物清册/11-03/09",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-10",
+            "unit_key": "实物清册/11-03/10",
+            "zone": "下格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-10",
+                "unit_key": "实物清册/11-03/10",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-11",
+            "unit_key": "实物清册/11-03/11",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-11",
+                "unit_key": "实物清册/11-03/11",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-12",
+            "unit_key": "实物清册/11-03/12",
+            "zone": "下格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-12",
+                "unit_key": "实物清册/11-03/12",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-13",
+            "unit_key": "实物清册/11-03/13",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-13",
+                "unit_key": "实物清册/11-03/13",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "有把杯"
+              }
+            ]
+          }
+        ],
+        "total_units": 13
+      },
+      "local_pin": "c472fff0b5f6654d1b06dc22e615a6a43035710ddeed4b333419d1ed246f573b",
+      "shared_roster": [
+        "独立11-03-01",
+        "独立11-03-02",
+        "独立11-03-03",
+        "独立11-03-04",
+        "独立11-03-05",
+        "独立11-03-06",
+        "独立11-03-07",
+        "独立11-03-08",
+        "独立11-03-09",
+        "独立11-03-10",
+        "独立11-03-11",
+        "独立11-03-12",
+        "独立11-03-13"
+      ],
+      "expected": {
+        "state": "unknown",
+        "reason": "survey-scope-unverified"
+      },
+      "received": {
+        "state": "unknown",
+        "reason": "survey-scope-unverified"
+      }
+    },
+    {
+      "case": "11-03",
+      "trial": "stale-but-pinned-snapshot-does-not-qualify",
+      "survey": {
+        "issued_version": "G8柜子@1000",
+        "subject": "G8柜子",
+        "at": 999,
+        "visited": [
+          "上格及套叠",
+          "下格及套叠"
+        ],
+        "units": [
+          {
+            "id": "独立11-03-01",
+            "unit_key": "实物清册/11-03/01",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-01",
+                "unit_key": "实物清册/11-03/01",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-02",
+            "unit_key": "实物清册/11-03/02",
+            "zone": "下格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-02",
+                "unit_key": "实物清册/11-03/02",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-03",
+            "unit_key": "实物清册/11-03/03",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-03",
+                "unit_key": "实物清册/11-03/03",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-04",
+            "unit_key": "实物清册/11-03/04",
+            "zone": "下格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-04",
+                "unit_key": "实物清册/11-03/04",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-05",
+            "unit_key": "实物清册/11-03/05",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-05",
+                "unit_key": "实物清册/11-03/05",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-06",
+            "unit_key": "实物清册/11-03/06",
+            "zone": "下格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-06",
+                "unit_key": "实物清册/11-03/06",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-07",
+            "unit_key": "实物清册/11-03/07",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-07",
+                "unit_key": "实物清册/11-03/07",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-08",
+            "unit_key": "实物清册/11-03/08",
+            "zone": "下格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-08",
+                "unit_key": "实物清册/11-03/08",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-09",
+            "unit_key": "实物清册/11-03/09",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-09",
+                "unit_key": "实物清册/11-03/09",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-10",
+            "unit_key": "实物清册/11-03/10",
+            "zone": "下格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-10",
+                "unit_key": "实物清册/11-03/10",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-11",
+            "unit_key": "实物清册/11-03/11",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-11",
+                "unit_key": "实物清册/11-03/11",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-12",
+            "unit_key": "实物清册/11-03/12",
+            "zone": "下格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-12",
+                "unit_key": "实物清册/11-03/12",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-13",
+            "unit_key": "实物清册/11-03/13",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-13",
+                "unit_key": "实物清册/11-03/13",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "有把杯"
+              }
+            ]
+          }
+        ],
+        "total_units": 13
+      },
+      "local_pin": "d60b0b7bb8690839771e7fa14bad67285745242c449b0f482139784b87554ef2",
+      "shared_roster": [
+        "独立11-03-01",
+        "独立11-03-02",
+        "独立11-03-03",
+        "独立11-03-04",
+        "独立11-03-05",
+        "独立11-03-06",
+        "独立11-03-07",
+        "独立11-03-08",
+        "独立11-03-09",
+        "独立11-03-10",
+        "独立11-03-11",
+        "独立11-03-12",
+        "独立11-03-13"
+      ],
+      "expected": {
+        "state": "unknown",
+        "reason": "survey-scope-unverified"
+      },
+      "received": {
+        "state": "unknown",
+        "reason": "survey-scope-unverified"
+      }
+    },
+    {
+      "case": "11-03",
+      "trial": "unapproved-local-snapshot-does-not-prove-count",
+      "survey": {
+        "issued_version": "G8柜子@1000",
+        "subject": "G8柜子",
+        "at": 1000,
+        "visited": [
+          "上格及套叠",
+          "下格及套叠"
+        ],
+        "units": [
+          {
+            "id": "独立11-03-01",
+            "unit_key": "实物清册/11-03/01",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-01",
+                "unit_key": "实物清册/11-03/01",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-02",
+            "unit_key": "实物清册/11-03/02",
+            "zone": "下格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-02",
+                "unit_key": "实物清册/11-03/02",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-03",
+            "unit_key": "实物清册/11-03/03",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-03",
+                "unit_key": "实物清册/11-03/03",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-04",
+            "unit_key": "实物清册/11-03/04",
+            "zone": "下格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-04",
+                "unit_key": "实物清册/11-03/04",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-05",
+            "unit_key": "实物清册/11-03/05",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-05",
+                "unit_key": "实物清册/11-03/05",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-06",
+            "unit_key": "实物清册/11-03/06",
+            "zone": "下格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-06",
+                "unit_key": "实物清册/11-03/06",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-07",
+            "unit_key": "实物清册/11-03/07",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-07",
+                "unit_key": "实物清册/11-03/07",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-08",
+            "unit_key": "实物清册/11-03/08",
+            "zone": "下格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-08",
+                "unit_key": "实物清册/11-03/08",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-09",
+            "unit_key": "实物清册/11-03/09",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-09",
+                "unit_key": "实物清册/11-03/09",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-10",
+            "unit_key": "实物清册/11-03/10",
+            "zone": "下格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-10",
+                "unit_key": "实物清册/11-03/10",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-11",
+            "unit_key": "实物清册/11-03/11",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-11",
+                "unit_key": "实物清册/11-03/11",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-12",
+            "unit_key": "实物清册/11-03/12",
+            "zone": "下格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-12",
+                "unit_key": "实物清册/11-03/12",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "餐用实体碗"
+              }
+            ]
+          },
+          {
+            "id": "独立11-03-13",
+            "unit_key": "实物清册/11-03/13",
+            "zone": "上格及套叠",
+            "readings": [
+              {
+                "subject": "G8柜子",
+                "item": "独立11-03-13",
+                "unit_key": "实物清册/11-03/13",
+                "at": 1000,
+                "property": "物品类别",
+                "value": "有把杯"
+              }
+            ]
+          }
+        ],
+        "total_units": 13
+      },
+      "local_pin": null,
+      "shared_roster": [
+        "独立11-03-01",
+        "独立11-03-02",
+        "独立11-03-03",
+        "独立11-03-04",
+        "独立11-03-05",
+        "独立11-03-06",
+        "独立11-03-07",
+        "独立11-03-08",
+        "独立11-03-09",
+        "独立11-03-10",
+        "独立11-03-11",
+        "独立11-03-12",
+        "独立11-03-13"
+      ],
+      "expected": {
+        "state": "unknown",
+        "reason": "survey-not-verified"
+      },
+      "received": {
+        "state": "unknown",
+        "reason": "survey-not-verified"
+      }
+    }
+  ]
+}

@@ -1,0 +1,566 @@
+{
+  "environment": {
+    "python": "3.13.7",
+    "system": "Windows",
+    "numpy": "2.2.6",
+    "ffmpeg": "ffmpeg version 7.1-essentials_build-www.gyan.dev Copyright (c) 2000-2024 the FFmpeg developers"
+  },
+  "channel": {
+    "sample_rate_hz": 8000,
+    "band_hz": [
+      300,
+      3400
+    ],
+    "codec": "G.711 mu-law"
+  },
+  "cleanup": [
+    {
+      "source": "impatient-cat.ogg",
+      "source_sha256": "5591a74b3dd34e1444ea1786718de2f6acc580b1e816f028c3bc6165560b2fcc",
+      "band_hz": [
+        125,
+        6300
+      ],
+      "measurement_seconds": [
+        5.6,
+        6.15
+      ],
+      "noise_rms_change_db": -11.51,
+      "clips": [
+        {
+          "file": "meow-4.wav",
+          "frames": 22560,
+          "sha256": "c64a7f2a97fb353ef51803a8121098c22e6ba2c927654fa4b4c6e2bfeb6e27b3",
+          "source_seconds": [
+            4.615,
+            5.555
+          ]
+        },
+        {
+          "file": "meow-5.wav",
+          "frames": 24480,
+          "sha256": "eec63c44a128e7148c8220ad395933a1b9afe05c4fc5aca4fddbb707150fdd18",
+          "source_seconds": [
+            6.185,
+            7.205
+          ]
+        }
+      ]
+    },
+    {
+      "source": "female-cat.ogg",
+      "source_sha256": "2bd3c189bcd8f668fb5a32a97dc6f222882be06ca3a8a9e03b5a895844aa088a",
+      "band_hz": [
+        215,
+        5900
+      ],
+      "measurement_seconds": [
+        1.45,
+        1.72
+      ],
+      "noise_rms_change_db": -17.09,
+      "clips": [
+        {
+          "file": "meow-6.wav",
+          "frames": 23832,
+          "sha256": "3e4e323773371f338cc1bf38545f50bfb256296a9610c09151f31aac984fa912",
+          "source_seconds": [
+            0.0,
+            0.993
+          ]
+        }
+      ]
+    },
+    {
+      "source": "young-cat.ogg",
+      "source_sha256": "dfe040906e879e92ea0521717a304786e0694a47b436c8faf7e773aa46b5bbf2",
+      "band_hz": [
+        400,
+        5900
+      ],
+      "measurement_seconds": [
+        0.86,
+        1.14
+      ],
+      "noise_rms_change_db": -29.36,
+      "clips": [
+        {
+          "file": "meow-7.wav",
+          "frames": 17160,
+          "sha256": "3a4b6e23ca547f1acf8da5ac1e8f1d58c420a68810cfa090e2cdbfa7dfd32725",
+          "source_seconds": [
+            0.095,
+            0.81
+          ]
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "name": "conditional-zh",
+      "message": {
+        "version": 1,
+        "id": 3922846751,
+        "kind": "data",
+        "fields": {
+          "media": "text/plain; charset=utf-8",
+          "content": "不下雨就等我。"
+        }
+      },
+      "carriers": {
+        "short-meow": {
+          "seconds": 21.83,
+          "clean_exact": true,
+          "captures": [
+            {
+              "snr_db": 10,
+              "seed": 391,
+              "drift_ppm": 120,
+              "exact": true
+            },
+            {
+              "snr_db": 10,
+              "seed": 815,
+              "drift_ppm": -120,
+              "exact": true
+            },
+            {
+              "snr_db": 16,
+              "seed": 391,
+              "drift_ppm": 120,
+              "exact": true
+            },
+            {
+              "snr_db": 16,
+              "seed": 815,
+              "drift_ppm": -120,
+              "exact": true
+            }
+          ]
+        },
+        "natural-meow": {
+          "seconds": 58.46,
+          "clean_exact": true,
+          "captures": [
+            {
+              "snr_db": 10,
+              "seed": 391,
+              "drift_ppm": 120,
+              "exact": true
+            },
+            {
+              "snr_db": 10,
+              "seed": 815,
+              "drift_ppm": -120,
+              "exact": true
+            },
+            {
+              "snr_db": 16,
+              "seed": 391,
+              "drift_ppm": 120,
+              "exact": true
+            },
+            {
+              "snr_db": 16,
+              "seed": 815,
+              "drift_ppm": -120,
+              "exact": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "location-en",
+      "message": {
+        "version": 1,
+        "id": 3922846752,
+        "kind": "data",
+        "fields": {
+          "media": "text/plain; charset=utf-8",
+          "content": "Meet Zoë at gate 27."
+        }
+      },
+      "carriers": {
+        "short-meow": {
+          "seconds": 26.55,
+          "clean_exact": true,
+          "captures": [
+            {
+              "snr_db": 10,
+              "seed": 391,
+              "drift_ppm": 120,
+              "exact": true
+            },
+            {
+              "snr_db": 10,
+              "seed": 815,
+              "drift_ppm": -120,
+              "exact": true
+            },
+            {
+              "snr_db": 16,
+              "seed": 391,
+              "drift_ppm": 120,
+              "exact": true
+            },
+            {
+              "snr_db": 16,
+              "seed": 815,
+              "drift_ppm": -120,
+              "exact": true
+            }
+          ]
+        },
+        "natural-meow": {
+          "seconds": 71.1,
+          "clean_exact": true,
+          "captures": [
+            {
+              "snr_db": 10,
+              "seed": 391,
+              "drift_ppm": 120,
+              "exact": true
+            },
+            {
+              "snr_db": 10,
+              "seed": 815,
+              "drift_ppm": -120,
+              "exact": true
+            },
+            {
+              "snr_db": 16,
+              "seed": 391,
+              "drift_ppm": 120,
+              "exact": true
+            },
+            {
+              "snr_db": 16,
+              "seed": 815,
+              "drift_ppm": -120,
+              "exact": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "reply-mixed",
+      "message": {
+        "version": 1,
+        "id": 3922846753,
+        "kind": "data",
+        "fields": {
+          "media": "text/plain; charset=utf-8",
+          "content": "收到。等門磁為 open 再進去。🐈\r\nTime 17:35.",
+          "context": 3922846751
+        }
+      },
+      "carriers": {
+        "short-meow": {
+          "seconds": 57.23,
+          "clean_exact": true,
+          "captures": [
+            {
+              "snr_db": 10,
+              "seed": 391,
+              "drift_ppm": 120,
+              "exact": true
+            },
+            {
+              "snr_db": 10,
+              "seed": 815,
+              "drift_ppm": -120,
+              "exact": true
+            },
+            {
+              "snr_db": 16,
+              "seed": 391,
+              "drift_ppm": 120,
+              "exact": true
+            },
+            {
+              "snr_db": 16,
+              "seed": 815,
+              "drift_ppm": -120,
+              "exact": true
+            }
+          ]
+        },
+        "natural-meow": {
+          "seconds": 153.26,
+          "clean_exact": true,
+          "captures": [
+            {
+              "snr_db": 10,
+              "seed": 391,
+              "drift_ppm": 120,
+              "exact": true
+            },
+            {
+              "snr_db": 10,
+              "seed": 815,
+              "drift_ppm": -120,
+              "exact": true
+            },
+            {
+              "snr_db": 16,
+              "seed": 391,
+              "drift_ppm": 120,
+              "exact": true
+            },
+            {
+              "snr_db": 16,
+              "seed": 815,
+              "drift_ppm": -120,
+              "exact": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "conditional-ja",
+      "message": {
+        "version": 1,
+        "id": 3922846754,
+        "kind": "data",
+        "fields": {
+          "media": "text/plain; charset=utf-8",
+          "content": "雨が降らなければ、駅で待って。"
+        }
+      },
+      "carriers": {
+        "short-meow": {
+          "seconds": 33.63,
+          "clean_exact": true,
+          "captures": [
+            {
+              "snr_db": 10,
+              "seed": 391,
+              "drift_ppm": 120,
+              "exact": true
+            },
+            {
+              "snr_db": 10,
+              "seed": 815,
+              "drift_ppm": -120,
+              "exact": true
+            },
+            {
+              "snr_db": 16,
+              "seed": 391,
+              "drift_ppm": 120,
+              "exact": true
+            },
+            {
+              "snr_db": 16,
+              "seed": 815,
+              "drift_ppm": -120,
+              "exact": true
+            }
+          ]
+        },
+        "natural-meow": {
+          "seconds": 90.06,
+          "clean_exact": true,
+          "captures": [
+            {
+              "snr_db": 10,
+              "seed": 391,
+              "drift_ppm": 120,
+              "exact": true
+            },
+            {
+              "snr_db": 10,
+              "seed": 815,
+              "drift_ppm": -120,
+              "exact": true
+            },
+            {
+              "snr_db": 16,
+              "seed": 391,
+              "drift_ppm": 120,
+              "exact": true
+            },
+            {
+              "snr_db": 16,
+              "seed": 815,
+              "drift_ppm": -120,
+              "exact": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "repetition-zh",
+      "message": {
+        "version": 1,
+        "id": 3922846755,
+        "kind": "data",
+        "fields": {
+          "media": "text/plain; charset=utf-8",
+          "content": "先确认三楼的门关着。先确认三楼的门关着。先确认三楼的门关着。先确认三楼的门关着。先确认三楼的门关着。先确认三楼的门关着。先确认三楼的门关着。先确认三楼的门关着。先确认三楼的门关着。先确认三楼的门关着。先确认三楼的门关着。先确认三楼的门关着。先确认三楼的门关着。先确认三楼的门关着。先确认三楼的门关着。"
+        }
+      },
+      "carriers": {
+        "short-meow": {
+          "seconds": 35.99,
+          "clean_exact": true,
+          "captures": [
+            {
+              "snr_db": 10,
+              "seed": 391,
+              "drift_ppm": 120,
+              "exact": true
+            },
+            {
+              "snr_db": 10,
+              "seed": 815,
+              "drift_ppm": -120,
+              "exact": true
+            },
+            {
+              "snr_db": 16,
+              "seed": 391,
+              "drift_ppm": 120,
+              "exact": true
+            },
+            {
+              "snr_db": 16,
+              "seed": 815,
+              "drift_ppm": -120,
+              "exact": true
+            }
+          ]
+        },
+        "natural-meow": {
+          "seconds": 96.38,
+          "clean_exact": true,
+          "captures": [
+            {
+              "snr_db": 10,
+              "seed": 391,
+              "drift_ppm": 120,
+              "exact": true
+            },
+            {
+              "snr_db": 10,
+              "seed": 815,
+              "drift_ppm": -120,
+              "exact": true
+            },
+            {
+              "snr_db": 16,
+              "seed": 391,
+              "drift_ppm": 120,
+              "exact": true
+            },
+            {
+              "snr_db": 16,
+              "seed": 815,
+              "drift_ppm": -120,
+              "exact": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "logic-question",
+      "message": {
+        "version": 1,
+        "id": 40,
+        "kind": "request",
+        "fields": {
+          "action": "logic.ask/1",
+          "value": {
+            "ask": [
+              "and",
+              [
+                "reachable",
+                "hub",
+                "lab"
+              ],
+              [
+                "authorized",
+                "lab"
+              ],
+              [
+                "not",
+                [
+                  "closed",
+                  "lab"
+                ]
+              ]
+            ]
+          }
+        }
+      },
+      "carriers": {
+        "short-meow": {
+          "seconds": 50.15,
+          "clean_exact": true,
+          "captures": [
+            {
+              "snr_db": 10,
+              "seed": 391,
+              "drift_ppm": 120,
+              "exact": true
+            },
+            {
+              "snr_db": 10,
+              "seed": 815,
+              "drift_ppm": -120,
+              "exact": true
+            },
+            {
+              "snr_db": 16,
+              "seed": 391,
+              "drift_ppm": 120,
+              "exact": true
+            },
+            {
+              "snr_db": 16,
+              "seed": 815,
+              "drift_ppm": -120,
+              "exact": true
+            }
+          ]
+        },
+        "natural-meow": {
+          "seconds": 134.3,
+          "clean_exact": true,
+          "captures": [
+            {
+              "snr_db": 10,
+              "seed": 391,
+              "drift_ppm": 120,
+              "exact": true
+            },
+            {
+              "snr_db": 10,
+              "seed": 815,
+              "drift_ppm": -120,
+              "exact": true
+            },
+            {
+              "snr_db": 16,
+              "seed": 391,
+              "drift_ppm": 120,
+              "exact": true
+            },
+            {
+              "snr_db": 16,
+              "seed": 815,
+              "drift_ppm": -120,
+              "exact": true
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

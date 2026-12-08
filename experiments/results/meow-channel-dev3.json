@@ -1,0 +1,566 @@
+{
+  "environment": {
+    "python": "3.13.7",
+    "system": "Windows",
+    "numpy": "2.2.6",
+    "ffmpeg": "ffmpeg version 7.1-essentials_build-www.gyan.dev Copyright (c) 2000-2024 the FFmpeg developers"
+  },
+  "channel": {
+    "rate": 8000,
+    "band_hz": [
+      300,
+      3400
+    ],
+    "gain": 0.35,
+    "leading_samples": 5203,
+    "trailing_samples": 8000,
+    "codec": "G.711 mu-law",
+    "snr_reference": "unpadded filtered frame"
+  },
+  "measurements": [
+    {
+      "case": "domestic-cat",
+      "turn": "question",
+      "carrier": "meow",
+      "seconds": 92.92,
+      "captures": [
+        {
+          "snr_db": 0,
+          "seed": 391,
+          "clock_ppm": 120,
+          "recovered": false
+        },
+        {
+          "snr_db": 0,
+          "seed": 815,
+          "clock_ppm": -120,
+          "recovered": false
+        },
+        {
+          "snr_db": 5,
+          "seed": 391,
+          "clock_ppm": 120,
+          "recovered": false
+        },
+        {
+          "snr_db": 5,
+          "seed": 815,
+          "clock_ppm": -120,
+          "recovered": false
+        },
+        {
+          "snr_db": 10,
+          "seed": 391,
+          "clock_ppm": 120,
+          "recovered": true
+        },
+        {
+          "snr_db": 10,
+          "seed": 815,
+          "clock_ppm": -120,
+          "recovered": true
+        },
+        {
+          "snr_db": 16,
+          "seed": 391,
+          "clock_ppm": 120,
+          "recovered": true
+        },
+        {
+          "snr_db": 16,
+          "seed": 815,
+          "clock_ppm": -120,
+          "recovered": true
+        },
+        {
+          "snr_db": 22,
+          "seed": 391,
+          "clock_ppm": 120,
+          "recovered": true
+        },
+        {
+          "snr_db": 22,
+          "seed": 815,
+          "clock_ppm": -120,
+          "recovered": true
+        }
+      ]
+    },
+    {
+      "case": "domestic-cat",
+      "turn": "question",
+      "carrier": "short-meow",
+      "seconds": 45.43,
+      "captures": [
+        {
+          "snr_db": 0,
+          "seed": 391,
+          "clock_ppm": 120,
+          "recovered": false
+        },
+        {
+          "snr_db": 0,
+          "seed": 815,
+          "clock_ppm": -120,
+          "recovered": false
+        },
+        {
+          "snr_db": 5,
+          "seed": 391,
+          "clock_ppm": 120,
+          "recovered": true
+        },
+        {
+          "snr_db": 5,
+          "seed": 815,
+          "clock_ppm": -120,
+          "recovered": true
+        },
+        {
+          "snr_db": 10,
+          "seed": 391,
+          "clock_ppm": 120,
+          "recovered": true
+        },
+        {
+          "snr_db": 10,
+          "seed": 815,
+          "clock_ppm": -120,
+          "recovered": true
+        },
+        {
+          "snr_db": 16,
+          "seed": 391,
+          "clock_ppm": 120,
+          "recovered": true
+        },
+        {
+          "snr_db": 16,
+          "seed": 815,
+          "clock_ppm": -120,
+          "recovered": true
+        },
+        {
+          "snr_db": 22,
+          "seed": 391,
+          "clock_ppm": 120,
+          "recovered": true
+        },
+        {
+          "snr_db": 22,
+          "seed": 815,
+          "clock_ppm": -120,
+          "recovered": true
+        }
+      ]
+    },
+    {
+      "case": "domestic-cat",
+      "turn": "reply",
+      "carrier": "meow",
+      "seconds": 103.96,
+      "captures": [
+        {
+          "snr_db": 0,
+          "seed": 391,
+          "clock_ppm": 120,
+          "recovered": false
+        },
+        {
+          "snr_db": 0,
+          "seed": 815,
+          "clock_ppm": -120,
+          "recovered": false
+        },
+        {
+          "snr_db": 5,
+          "seed": 391,
+          "clock_ppm": 120,
+          "recovered": false
+        },
+        {
+          "snr_db": 5,
+          "seed": 815,
+          "clock_ppm": -120,
+          "recovered": false
+        },
+        {
+          "snr_db": 10,
+          "seed": 391,
+          "clock_ppm": 120,
+          "recovered": true
+        },
+        {
+          "snr_db": 10,
+          "seed": 815,
+          "clock_ppm": -120,
+          "recovered": true
+        },
+        {
+          "snr_db": 16,
+          "seed": 391,
+          "clock_ppm": 120,
+          "recovered": true
+        },
+        {
+          "snr_db": 16,
+          "seed": 815,
+          "clock_ppm": -120,
+          "recovered": true
+        },
+        {
+          "snr_db": 22,
+          "seed": 391,
+          "clock_ppm": 120,
+          "recovered": true
+        },
+        {
+          "snr_db": 22,
+          "seed": 815,
+          "clock_ppm": -120,
+          "recovered": true
+        }
+      ]
+    },
+    {
+      "case": "domestic-cat",
+      "turn": "reply",
+      "carrier": "short-meow",
+      "seconds": 38.35,
+      "captures": [
+        {
+          "snr_db": 0,
+          "seed": 391,
+          "clock_ppm": 120,
+          "recovered": false
+        },
+        {
+          "snr_db": 0,
+          "seed": 815,
+          "clock_ppm": -120,
+          "recovered": false
+        },
+        {
+          "snr_db": 5,
+          "seed": 391,
+          "clock_ppm": 120,
+          "recovered": false
+        },
+        {
+          "snr_db": 5,
+          "seed": 815,
+          "clock_ppm": -120,
+          "recovered": false
+        },
+        {
+          "snr_db": 10,
+          "seed": 391,
+          "clock_ppm": 120,
+          "recovered": true
+        },
+        {
+          "snr_db": 10,
+          "seed": 815,
+          "clock_ppm": -120,
+          "recovered": true
+        },
+        {
+          "snr_db": 16,
+          "seed": 391,
+          "clock_ppm": 120,
+          "recovered": true
+        },
+        {
+          "snr_db": 16,
+          "seed": 815,
+          "clock_ppm": -120,
+          "recovered": true
+        },
+        {
+          "snr_db": 22,
+          "seed": 391,
+          "clock_ppm": 120,
+          "recovered": true
+        },
+        {
+          "snr_db": 22,
+          "seed": 815,
+          "clock_ppm": -120,
+          "recovered": true
+        }
+      ]
+    },
+    {
+      "case": "tracked-vehicle",
+      "turn": "question",
+      "carrier": "meow",
+      "seconds": 92.92,
+      "captures": [
+        {
+          "snr_db": 0,
+          "seed": 391,
+          "clock_ppm": 120,
+          "recovered": false
+        },
+        {
+          "snr_db": 0,
+          "seed": 815,
+          "clock_ppm": -120,
+          "recovered": false
+        },
+        {
+          "snr_db": 5,
+          "seed": 391,
+          "clock_ppm": 120,
+          "recovered": false
+        },
+        {
+          "snr_db": 5,
+          "seed": 815,
+          "clock_ppm": -120,
+          "recovered": false
+        },
+        {
+          "snr_db": 10,
+          "seed": 391,
+          "clock_ppm": 120,
+          "recovered": true
+        },
+        {
+          "snr_db": 10,
+          "seed": 815,
+          "clock_ppm": -120,
+          "recovered": true
+        },
+        {
+          "snr_db": 16,
+          "seed": 391,
+          "clock_ppm": 120,
+          "recovered": true
+        },
+        {
+          "snr_db": 16,
+          "seed": 815,
+          "clock_ppm": -120,
+          "recovered": true
+        },
+        {
+          "snr_db": 22,
+          "seed": 391,
+          "clock_ppm": 120,
+          "recovered": true
+        },
+        {
+          "snr_db": 22,
+          "seed": 815,
+          "clock_ppm": -120,
+          "recovered": true
+        }
+      ]
+    },
+    {
+      "case": "tracked-vehicle",
+      "turn": "question",
+      "carrier": "short-meow",
+      "seconds": 45.43,
+      "captures": [
+        {
+          "snr_db": 0,
+          "seed": 391,
+          "clock_ppm": 120,
+          "recovered": false
+        },
+        {
+          "snr_db": 0,
+          "seed": 815,
+          "clock_ppm": -120,
+          "recovered": false
+        },
+        {
+          "snr_db": 5,
+          "seed": 391,
+          "clock_ppm": 120,
+          "recovered": true
+        },
+        {
+          "snr_db": 5,
+          "seed": 815,
+          "clock_ppm": -120,
+          "recovered": true
+        },
+        {
+          "snr_db": 10,
+          "seed": 391,
+          "clock_ppm": 120,
+          "recovered": true
+        },
+        {
+          "snr_db": 10,
+          "seed": 815,
+          "clock_ppm": -120,
+          "recovered": true
+        },
+        {
+          "snr_db": 16,
+          "seed": 391,
+          "clock_ppm": 120,
+          "recovered": true
+        },
+        {
+          "snr_db": 16,
+          "seed": 815,
+          "clock_ppm": -120,
+          "recovered": true
+        },
+        {
+          "snr_db": 22,
+          "seed": 391,
+          "clock_ppm": 120,
+          "recovered": true
+        },
+        {
+          "snr_db": 22,
+          "seed": 815,
+          "clock_ppm": -120,
+          "recovered": true
+        }
+      ]
+    },
+    {
+      "case": "tracked-vehicle",
+      "turn": "reply",
+      "carrier": "meow",
+      "seconds": 81.88,
+      "captures": [
+        {
+          "snr_db": 0,
+          "seed": 391,
+          "clock_ppm": 120,
+          "recovered": false
+        },
+        {
+          "snr_db": 0,
+          "seed": 815,
+          "clock_ppm": -120,
+          "recovered": false
+        },
+        {
+          "snr_db": 5,
+          "seed": 391,
+          "clock_ppm": 120,
+          "recovered": false
+        },
+        {
+          "snr_db": 5,
+          "seed": 815,
+          "clock_ppm": -120,
+          "recovered": false
+        },
+        {
+          "snr_db": 10,
+          "seed": 391,
+          "clock_ppm": 120,
+          "recovered": true
+        },
+        {
+          "snr_db": 10,
+          "seed": 815,
+          "clock_ppm": -120,
+          "recovered": true
+        },
+        {
+          "snr_db": 16,
+          "seed": 391,
+          "clock_ppm": 120,
+          "recovered": true
+        },
+        {
+          "snr_db": 16,
+          "seed": 815,
+          "clock_ppm": -120,
+          "recovered": true
+        },
+        {
+          "snr_db": 22,
+          "seed": 391,
+          "clock_ppm": 120,
+          "recovered": true
+        },
+        {
+          "snr_db": 22,
+          "seed": 815,
+          "clock_ppm": -120,
+          "recovered": true
+        }
+      ]
+    },
+    {
+      "case": "tracked-vehicle",
+      "turn": "reply",
+      "carrier": "short-meow",
+      "seconds": 38.35,
+      "captures": [
+        {
+          "snr_db": 0,
+          "seed": 391,
+          "clock_ppm": 120,
+          "recovered": false
+        },
+        {
+          "snr_db": 0,
+          "seed": 815,
+          "clock_ppm": -120,
+          "recovered": false
+        },
+        {
+          "snr_db": 5,
+          "seed": 391,
+          "clock_ppm": 120,
+          "recovered": true
+        },
+        {
+          "snr_db": 5,
+          "seed": 815,
+          "clock_ppm": -120,
+          "recovered": false
+        },
+        {
+          "snr_db": 10,
+          "seed": 391,
+          "clock_ppm": 120,
+          "recovered": true
+        },
+        {
+          "snr_db": 10,
+          "seed": 815,
+          "clock_ppm": -120,
+          "recovered": true
+        },
+        {
+          "snr_db": 16,
+          "seed": 391,
+          "clock_ppm": 120,
+          "recovered": true
+        },
+        {
+          "snr_db": 16,
+          "seed": 815,
+          "clock_ppm": -120,
+          "recovered": true
+        },
+        {
+          "snr_db": 22,
+          "seed": 391,
+          "clock_ppm": 120,
+          "recovered": true
+        },
+        {
+          "snr_db": 22,
+          "seed": 815,
+          "clock_ppm": -120,
+          "recovered": true
+        }
+      ]
+    }
+  ]
+}

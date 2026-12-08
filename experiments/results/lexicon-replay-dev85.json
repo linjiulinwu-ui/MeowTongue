@@ -1,0 +1,54 @@
+{
+  "version": "0.2.0.dev85",
+  "date": "2026-12-04",
+  "seed": null,
+  "model": "local AWLP reference engine",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "runs/language-dev85/verify_replay.py"
+  ],
+  "volume": {
+    "numerator": 17371,
+    "denominator": 69000,
+    "percent": 25.175362,
+    "reached_gates": [
+      10,
+      20
+    ],
+    "audited_gates": [
+      10,
+      20
+    ],
+    "pending_gates": []
+  },
+  "logic_quality_gate": {
+    "numerator": 66,
+    "denominator": 240,
+    "percent": 27.5,
+    "reached_gates": [
+      10,
+      20
+    ],
+    "audited_gates": [
+      10,
+      20
+    ],
+    "pending_gates": []
+  },
+  "previous_counts_preserved": {
+    "nouns": 14057,
+    "actions": 2353
+  },
+  "retained_checkpoints": [
+    10,
+    20
+  ],
+  "reproduced_evidence_evaluations": 85805,
+  "reproduced_sampled_wav_hashes": 40,
+  "definition_exchange": {
+    "definitions": 3,
+    "shared_sessions": 13,
+    "legacy_semantic_matches": 12
+  }
+}

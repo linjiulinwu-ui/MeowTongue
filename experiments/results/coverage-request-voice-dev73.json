@@ -1,0 +1,442 @@
+{
+  "version": "0.2.0.dev73",
+  "date": "2026-12-02",
+  "seed": null,
+  "model": "AWLP reference engine",
+  "model_tokens": null,
+  "source_case": "07-08",
+  "source_sha256": "c48c3ffe94a5f8a6d1249c39ed443e0cf9d10b9d418ad3bd310921385eeb97e5",
+  "classification": "candidate for review",
+  "promoted_cases": 0,
+  "command": [
+    "python",
+    "runs/language-dev73/logic-review/replay_candidate.py"
+  ],
+  "semantic_acts_tested": {
+    "request": 1,
+    "goal_check": 1
+  },
+  "request": {
+    "decoded": {
+      "version": 1,
+      "id": 73,
+      "kind": "request",
+      "fields": {
+        "action": "open.language/1",
+        "value": {
+          "act": "request",
+          "goal": [
+            "and",
+            [
+              "happens",
+              "切碎葱的目标事件"
+            ],
+            [
+              "instance_of",
+              "切碎葱的目标事件",
+              "oewn-01563365-v"
+            ],
+            [
+              "patient_of",
+              "葱",
+              "切碎葱的目标事件"
+            ]
+          ]
+        },
+        "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+      }
+    },
+    "canonical_packet_bytes": 233,
+    "file": "runs\\language-dev73\\logic-review\\candidate-wav\\request.wav",
+    "sha256": "42073eb9534950842b54e5d6e562c9385e104909bec2d528b68fef96be8b053f",
+    "original_speed_seconds": 174.9
+  },
+  "receipt": {
+    "decoded": {
+      "version": 1,
+      "id": 1211414911,
+      "kind": "ack",
+      "fields": {
+        "context": 73,
+        "value": {
+          "act": "request"
+        },
+        "state": "received"
+      }
+    },
+    "canonical_packet_bytes": 44,
+    "file": "runs\\language-dev73\\logic-review\\candidate-wav\\request-receipt.wav",
+    "sha256": "4ee77d0abd7fe50dc034c1ff1a21e4d03915c4f2365d71a46b89b5df0898c479",
+    "original_speed_seconds": 40.26
+  },
+  "goal_question": {
+    "decoded": {
+      "version": 1,
+      "id": 73,
+      "kind": "request",
+      "fields": {
+        "action": "open.language/1",
+        "value": {
+          "act": "ask",
+          "ask": [
+            "and",
+            [
+              "happens",
+              "切碎葱的目标事件"
+            ],
+            [
+              "instance_of",
+              "切碎葱的目标事件",
+              "oewn-01563365-v"
+            ],
+            [
+              "patient_of",
+              "葱",
+              "切碎葱的目标事件"
+            ]
+          ]
+        },
+        "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+      }
+    },
+    "canonical_packet_bytes": 228,
+    "file": "runs\\language-dev73\\logic-review\\candidate-wav\\goal-check.wav",
+    "sha256": "ed6b162ee59e196e81a105ec36ee117a6e8e50d88de268bffec8545191599a72",
+    "original_speed_seconds": 169.62
+  },
+  "prior_evidence": {
+    "right_kind_and_patient": {
+      "facts": {
+        "facts": [
+          {
+            "id": "local_0",
+            "literal": [
+              "happens",
+              "切碎葱的目标事件"
+            ]
+          },
+          {
+            "id": "local_1",
+            "literal": [
+              "instance_of",
+              "切碎葱的目标事件",
+              "oewn-01563365-v"
+            ]
+          },
+          {
+            "id": "local_2",
+            "literal": [
+              "patient_of",
+              "葱",
+              "切碎葱的目标事件"
+            ]
+          }
+        ]
+      },
+      "goal_check": {
+        "decoded": {
+          "version": 1,
+          "id": 2302921800,
+          "kind": "ack",
+          "fields": {
+            "context": 73,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "local_0",
+                "local_1",
+                "local_2"
+              ]
+            }
+          }
+        },
+        "canonical_packet_bytes": 72,
+        "file": "runs\\language-dev73\\logic-review\\candidate-wav\\right_kind_and_patient-result.wav",
+        "sha256": "debe6309788b732b4921fc7503e4300ffa5396c747fc3020ab013b6d22fcc1ac",
+        "original_speed_seconds": 34.98
+      }
+    },
+    "type_unspecified": {
+      "facts": {
+        "facts": [
+          {
+            "id": "local_0",
+            "literal": [
+              "happens",
+              "切碎葱的目标事件"
+            ]
+          },
+          {
+            "id": "local_1",
+            "literal": [
+              "instance_of",
+              "切碎葱的目标事件",
+              "oewn-01258531-v"
+            ]
+          },
+          {
+            "id": "local_2",
+            "literal": [
+              "patient_of",
+              "葱",
+              "切碎葱的目标事件"
+            ]
+          }
+        ]
+      },
+      "goal_check": {
+        "decoded": {
+          "version": 1,
+          "id": 3814908454,
+          "kind": "ack",
+          "fields": {
+            "context": 73,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "instance_of",
+                  "切碎葱的目标事件",
+                  "oewn-01563365-v"
+                ]
+              ]
+            }
+          }
+        },
+        "canonical_packet_bytes": 105,
+        "file": "runs\\language-dev73\\logic-review\\candidate-wav\\type_unspecified-result.wav",
+        "sha256": "4b0195b127579d52a2ac6818b8ac81b64dc8a51e488686ef55bf56cd4430835d",
+        "original_speed_seconds": 58.74
+      }
+    },
+    "cut_into_large_pieces": {
+      "facts": {
+        "facts": [
+          {
+            "id": "local_0",
+            "literal": [
+              "happens",
+              "切碎葱的目标事件"
+            ]
+          },
+          {
+            "id": "local_1",
+            "literal": [
+              "instance_of",
+              "切碎葱的目标事件",
+              "oewn-01258531-v"
+            ]
+          },
+          {
+            "id": "local_2",
+            "literal": [
+              "patient_of",
+              "葱",
+              "切碎葱的目标事件"
+            ]
+          },
+          {
+            "id": "local_3",
+            "literal": [
+              "not",
+              [
+                "instance_of",
+                "切碎葱的目标事件",
+                "oewn-01563365-v"
+              ]
+            ]
+          }
+        ]
+      },
+      "goal_check": {
+        "decoded": {
+          "version": 1,
+          "id": 3908108775,
+          "kind": "ack",
+          "fields": {
+            "context": 73,
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "local_3"
+              ]
+            }
+          }
+        },
+        "canonical_packet_bytes": 57,
+        "file": "runs\\language-dev73\\logic-review\\candidate-wav\\cut_into_large_pieces-result.wav",
+        "sha256": "3f5b5b9b7a5ad0aba458e40af5284670042ff420155e4c2b60e393f0962dacad",
+        "original_speed_seconds": 24.42
+      }
+    },
+    "minced_a_different_patient": {
+      "facts": {
+        "facts": [
+          {
+            "id": "local_0",
+            "literal": [
+              "happens",
+              "切碎葱的目标事件"
+            ]
+          },
+          {
+            "id": "local_1",
+            "literal": [
+              "instance_of",
+              "切碎葱的目标事件",
+              "oewn-01563365-v"
+            ]
+          },
+          {
+            "id": "local_2",
+            "literal": [
+              "patient_of",
+              "蒜",
+              "切碎葱的目标事件"
+            ]
+          },
+          {
+            "id": "local_3",
+            "literal": [
+              "not",
+              [
+                "patient_of",
+                "葱",
+                "切碎葱的目标事件"
+              ]
+            ]
+          }
+        ]
+      },
+      "goal_check": {
+        "decoded": {
+          "version": 1,
+          "id": 1431726234,
+          "kind": "ack",
+          "fields": {
+            "context": 73,
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "local_3"
+              ]
+            }
+          }
+        },
+        "canonical_packet_bytes": 57,
+        "file": "runs\\language-dev73\\logic-review\\candidate-wav\\minced_a_different_patient-result.wav",
+        "sha256": "769ca1c91abf8c2febcd9fa99929a6eb801d069d88fb3631611bee86d3c6b4d9",
+        "original_speed_seconds": 24.42
+      }
+    },
+    "classification_conflict": {
+      "facts": {
+        "facts": [
+          {
+            "id": "local_0",
+            "literal": [
+              "happens",
+              "切碎葱的目标事件"
+            ]
+          },
+          {
+            "id": "local_1",
+            "literal": [
+              "instance_of",
+              "切碎葱的目标事件",
+              "oewn-01563365-v"
+            ]
+          },
+          {
+            "id": "local_2",
+            "literal": [
+              "patient_of",
+              "葱",
+              "切碎葱的目标事件"
+            ]
+          },
+          {
+            "id": "local_3",
+            "literal": [
+              "not",
+              [
+                "instance_of",
+                "切碎葱的目标事件",
+                "oewn-01563365-v"
+              ]
+            ]
+          }
+        ]
+      },
+      "goal_check": {
+        "decoded": {
+          "version": 1,
+          "id": 1612198914,
+          "kind": "ack",
+          "fields": {
+            "context": 73,
+            "state": "both",
+            "value": {
+              "state": "both",
+              "support": [
+                "local_0",
+                "local_1",
+                "local_2"
+              ],
+              "refute": [
+                "local_3"
+              ]
+            }
+          }
+        },
+        "canonical_packet_bytes": 88,
+        "file": "runs\\language-dev73\\logic-review\\candidate-wav\\classification_conflict-result.wav",
+        "sha256": "f9043fb9072a33aaec338962f6b5e325a8bc6053a348c25179eaf0fc4e9043b2",
+        "original_speed_seconds": 37.62
+      }
+    },
+    "not_yet_done": {
+      "facts": {
+        "facts": []
+      },
+      "goal_check": {
+        "decoded": {
+          "version": 1,
+          "id": 1136474136,
+          "kind": "ack",
+          "fields": {
+            "context": 73,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "happens",
+                  "切碎葱的目标事件"
+                ],
+                [
+                  "instance_of",
+                  "切碎葱的目标事件",
+                  "oewn-01563365-v"
+                ],
+                [
+                  "patient_of",
+                  "葱",
+                  "切碎葱的目标事件"
+                ]
+              ]
+            }
+          }
+        },
+        "canonical_packet_bytes": 180,
+        "file": "runs\\language-dev73\\logic-review\\candidate-wav\\not_yet_done-result.wav",
+        "sha256": "1bea406cfd32b5607b68959fffdeb4730e7688ba087bee9f82faa38534d74a92",
+        "original_speed_seconds": 93.06
+      }
+    }
+  }
+}

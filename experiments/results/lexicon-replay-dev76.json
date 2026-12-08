@@ -1,0 +1,99 @@
+{
+  "version": "0.2.0.dev76",
+  "date": "2026-12-02",
+  "seed": null,
+  "model": "local AWLP reference engine",
+  "command": [
+    "python",
+    "runs/language-dev76/verify_replay.py"
+  ],
+  "volume": {
+    "numerator": 10027,
+    "denominator": 69000,
+    "percent": 14.531884,
+    "reached_gates": [
+      10
+    ],
+    "audited_gates": [
+      10
+    ],
+    "pending_gates": []
+  },
+  "logic_quality_gate": {
+    "numerator": 40,
+    "denominator": 240,
+    "percent": 16.666667,
+    "reached_gates": [
+      10
+    ],
+    "audited_gates": [
+      10
+    ],
+    "pending_gates": []
+  },
+  "old_nouns_preserved": 8168,
+  "old_actions_preserved": 490,
+  "reproduced_evidence_evaluations": 49085,
+  "reproduced_sampled_wav_hashes": 40,
+  "combined_review": {
+    "count_by_shard": {
+      "nature": 529,
+      "tools": 390,
+      "actions": 193,
+      "polysemy": 47
+    },
+    "source_sha256": {
+      "nature": "24f94e3fcce4a06ee0f75bee4711a8e974c5b4ef3da4381d440ae9013d6cec90",
+      "tools": "84160f720d22c5b76cefce70cf1426f1ab996d3e6c31eadf0e4e5c37b58ded12",
+      "actions": "9dc3ae9cb0403a3761ad5eaf02b36c41cd077933b91c0bc31535aa672866ee87",
+      "polysemy": "d26762677a0413e76c8c61378ef7349b1a22d2c06f483720e90443776c9a1a4f"
+    },
+    "retained_in_other_shards": [],
+    "held_source_senses": [
+      {
+        "sense": "oewn-02851761-n",
+        "label": "机械叶片",
+        "reason": "the source classifies a blade as the entire rotating mechanism"
+      },
+      {
+        "sense": "oewn-03621196-n",
+        "label": "矿井吊桶",
+        "reason": "the fixed Chinese parent denotes a liquid bucket and cannot justify the ore-hoisting meaning"
+      },
+      {
+        "sense": "oewn-03706974-n",
+        "label": "机械设备",
+        "reason": "the source classifies a collection of machines as an individual machine"
+      },
+      {
+        "sense": "oewn-03022366-n",
+        "label": "折叠纸灯笼",
+        "reason": "the source parent requires a transparent cover and the current fixed lantern reading is narrower"
+      },
+      {
+        "sense": "oewn-03313242-n",
+        "label": "缝衣针眼",
+        "reason": "the reviewed sewing-needle name constrains a generic small hole or loop"
+      },
+      {
+        "sense": "oewn-06627082-n",
+        "label": "影视镜头",
+        "reason": "the source classifies a continuous screen sequence as a single photograph"
+      },
+      {
+        "sense": "oewn-03260025-n",
+        "label": "餐用小电梯",
+        "reason": "the source classifies a food lift as a lift for carrying people"
+      }
+    ],
+    "entry_count": 10027,
+    "checks": {
+      "canonical labels": 10027,
+      "source sense IDs": 9817,
+      "reviewed definitions": 9817,
+      "source definitions (n)": 9134,
+      "source definitions (v)": 683
+    }
+  },
+  "dialogue_sha256": "a750376e5d73a06b965fb128a898f8ea2f64363620377f6daa17bc4dde2d405e"
+}

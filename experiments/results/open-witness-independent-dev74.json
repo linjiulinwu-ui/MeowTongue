@@ -1,0 +1,782 @@
+{
+  "version": "dev74 independent reference implementation replay",
+  "date": "2026-12-02",
+  "command": "python runs/language-dev74/open-review/independent.py",
+  "seed": null,
+  "model": null,
+  "corpus_case": "12-17",
+  "blind_reading_sha256": "2ab6d072dbf168e114c38b3b4a2e55967a4459b38593837cd3e68cfee3854b5c",
+  "frozen_corpus_sha256": "894b49179e04033348b25b33c14fb091b3e8024f365bef9da3eb0a8a3e50909c",
+  "frozen_archive_sha256": "3bac203f6c249c75e1b22b27c8adc5893c8d5643ce8e0f79eac1b51a96896d25",
+  "old_count": 37,
+  "regraded_count": 38,
+  "type_wordnet_sense": "oewn-02837983-n",
+  "nonexhaustive_local_roster": {
+    "objects": [
+      "校登记旧车",
+      "校登记道具"
+    ]
+  },
+  "tests": {
+    "no-facts": {
+      "inputs": [],
+      "open_reply": {
+        "state": "unknown"
+      },
+      "grounded_outside_conjunction": {
+        "state": "unknown",
+        "need": [
+          [
+            "instance_of",
+            "街角未登记车",
+            "oewn-02837983-n"
+          ],
+          [
+            "owns",
+            "小周",
+            "街角未登记车"
+          ]
+        ]
+      },
+      "assertion_receipt": {
+        "context": 173,
+        "state": "received",
+        "value": {
+          "act": "assert"
+        }
+      },
+      "without_local_roster_equal": true
+    },
+    "only-other-owner": {
+      "inputs": [
+        [
+          "owns",
+          "小吴",
+          "校登记旧车"
+        ],
+        [
+          "instance_of",
+          "校登记旧车",
+          "oewn-02837983-n"
+        ]
+      ],
+      "open_reply": {
+        "state": "unknown"
+      },
+      "grounded_outside_conjunction": {
+        "state": "unknown",
+        "need": [
+          [
+            "instance_of",
+            "街角未登记车",
+            "oewn-02837983-n"
+          ],
+          [
+            "owns",
+            "小周",
+            "街角未登记车"
+          ]
+        ]
+      },
+      "assertion_receipt": {
+        "context": 173,
+        "state": "received",
+        "value": {
+          "act": "assert"
+        }
+      },
+      "without_local_roster_equal": true
+    },
+    "split-owner-and-type": {
+      "inputs": [
+        [
+          "owns",
+          "小周",
+          "校登记旧车"
+        ],
+        [
+          "owns",
+          "小吴",
+          "街角未登记车"
+        ],
+        [
+          "instance_of",
+          "街角未登记车",
+          "oewn-02837983-n"
+        ]
+      ],
+      "open_reply": {
+        "state": "unknown",
+        "need": [
+          [
+            "instance_of",
+            "校登记旧车",
+            "oewn-02837983-n"
+          ]
+        ]
+      },
+      "grounded_outside_conjunction": {
+        "state": "unknown",
+        "need": [
+          [
+            "owns",
+            "小周",
+            "街角未登记车"
+          ]
+        ]
+      },
+      "assertion_receipt": {
+        "context": 173,
+        "state": "received",
+        "value": {
+          "act": "assert"
+        }
+      },
+      "without_local_roster_equal": true
+    },
+    "wrong-relation": {
+      "inputs": [
+        [
+          "contains",
+          "小周",
+          "校登记旧车"
+        ],
+        [
+          "instance_of",
+          "校登记旧车",
+          "oewn-02837983-n"
+        ]
+      ],
+      "open_reply": {
+        "state": "unknown"
+      },
+      "grounded_outside_conjunction": {
+        "state": "unknown",
+        "need": [
+          [
+            "instance_of",
+            "街角未登记车",
+            "oewn-02837983-n"
+          ],
+          [
+            "owns",
+            "小周",
+            "街角未登记车"
+          ]
+        ]
+      },
+      "assertion_receipt": {
+        "context": 173,
+        "state": "received",
+        "value": {
+          "act": "assert"
+        }
+      },
+      "without_local_roster_equal": true
+    },
+    "known-owner-refuted": {
+      "inputs": [
+        [
+          "not",
+          [
+            "owns",
+            "小周",
+            "校登记旧车"
+          ]
+        ],
+        [
+          "instance_of",
+          "校登记旧车",
+          "oewn-02837983-n"
+        ]
+      ],
+      "open_reply": {
+        "state": "unknown"
+      },
+      "grounded_outside_conjunction": {
+        "state": "unknown",
+        "need": [
+          [
+            "instance_of",
+            "街角未登记车",
+            "oewn-02837983-n"
+          ],
+          [
+            "owns",
+            "小周",
+            "街角未登记车"
+          ]
+        ]
+      },
+      "assertion_receipt": {
+        "context": 173,
+        "state": "received",
+        "value": {
+          "act": "assert"
+        }
+      },
+      "without_local_roster_equal": true
+    },
+    "known-type-refuted": {
+      "inputs": [
+        [
+          "owns",
+          "小周",
+          "校登记旧车"
+        ],
+        [
+          "not",
+          [
+            "instance_of",
+            "校登记旧车",
+            "oewn-02837983-n"
+          ]
+        ]
+      ],
+      "open_reply": {
+        "state": "unknown"
+      },
+      "grounded_outside_conjunction": {
+        "state": "unknown",
+        "need": [
+          [
+            "instance_of",
+            "街角未登记车",
+            "oewn-02837983-n"
+          ],
+          [
+            "owns",
+            "小周",
+            "街角未登记车"
+          ]
+        ]
+      },
+      "assertion_receipt": {
+        "context": 173,
+        "state": "received",
+        "value": {
+          "act": "assert"
+        }
+      },
+      "without_local_roster_equal": true
+    },
+    "all-enumerated-objects-refuted": {
+      "inputs": [
+        [
+          "not",
+          [
+            "owns",
+            "小周",
+            "校登记旧车"
+          ]
+        ],
+        [
+          "instance_of",
+          "校登记旧车",
+          "oewn-02837983-n"
+        ],
+        [
+          "owns",
+          "小周",
+          "校登记道具"
+        ],
+        [
+          "not",
+          [
+            "instance_of",
+            "校登记道具",
+            "oewn-02837983-n"
+          ]
+        ]
+      ],
+      "open_reply": {
+        "state": "unknown"
+      },
+      "grounded_outside_conjunction": {
+        "state": "unknown",
+        "need": [
+          [
+            "instance_of",
+            "街角未登记车",
+            "oewn-02837983-n"
+          ],
+          [
+            "owns",
+            "小周",
+            "街角未登记车"
+          ]
+        ]
+      },
+      "assertion_receipt": {
+        "context": 173,
+        "state": "received",
+        "value": {
+          "act": "assert"
+        }
+      },
+      "without_local_roster_equal": true
+    },
+    "outside-roster": {
+      "inputs": [
+        [
+          "owns",
+          "小周",
+          "街角未登记车"
+        ],
+        [
+          "instance_of",
+          "街角未登记车",
+          "oewn-02837983-n"
+        ]
+      ],
+      "open_reply": {
+        "state": "true",
+        "support": [
+          "fact:0",
+          "fact:1"
+        ]
+      },
+      "grounded_outside_conjunction": {
+        "state": "true",
+        "support": [
+          "fact:0",
+          "fact:1"
+        ]
+      },
+      "assertion_receipt": {
+        "context": 173,
+        "state": "received",
+        "value": {
+          "act": "assert"
+        }
+      },
+      "without_local_roster_equal": true
+    },
+    "typed-only-outside": {
+      "inputs": [
+        [
+          "instance_of",
+          "街角未登记车",
+          "oewn-02837983-n"
+        ]
+      ],
+      "open_reply": {
+        "state": "unknown"
+      },
+      "grounded_outside_conjunction": {
+        "state": "unknown",
+        "need": [
+          [
+            "owns",
+            "小周",
+            "街角未登记车"
+          ]
+        ]
+      },
+      "assertion_receipt": {
+        "context": 173,
+        "state": "received",
+        "value": {
+          "act": "assert"
+        }
+      },
+      "without_local_roster_equal": true
+    },
+    "owned-only-outside": {
+      "inputs": [
+        [
+          "owns",
+          "小周",
+          "街角未登记车"
+        ]
+      ],
+      "open_reply": {
+        "state": "unknown",
+        "need": [
+          [
+            "instance_of",
+            "街角未登记车",
+            "oewn-02837983-n"
+          ]
+        ]
+      },
+      "grounded_outside_conjunction": {
+        "state": "unknown",
+        "need": [
+          [
+            "instance_of",
+            "街角未登记车",
+            "oewn-02837983-n"
+          ]
+        ]
+      },
+      "assertion_receipt": {
+        "context": 173,
+        "state": "received",
+        "value": {
+          "act": "assert"
+        }
+      },
+      "without_local_roster_equal": true
+    },
+    "two-valid-witnesses": {
+      "inputs": [
+        [
+          "owns",
+          "小周",
+          "校登记旧车"
+        ],
+        [
+          "instance_of",
+          "校登记旧车",
+          "oewn-02837983-n"
+        ],
+        [
+          "owns",
+          "小周",
+          "街角未登记车"
+        ],
+        [
+          "instance_of",
+          "街角未登记车",
+          "oewn-02837983-n"
+        ]
+      ],
+      "open_reply": {
+        "state": "true",
+        "support": [
+          "fact:0",
+          "fact:1"
+        ]
+      },
+      "grounded_outside_conjunction": {
+        "state": "true",
+        "support": [
+          "fact:2",
+          "fact:3"
+        ]
+      },
+      "assertion_receipt": {
+        "context": 173,
+        "state": "received",
+        "value": {
+          "act": "assert"
+        }
+      },
+      "without_local_roster_equal": true
+    },
+    "only-witness-type-conflict": {
+      "inputs": [
+        [
+          "owns",
+          "小周",
+          "街角未登记车"
+        ],
+        [
+          "instance_of",
+          "街角未登记车",
+          "oewn-02837983-n"
+        ],
+        [
+          "not",
+          [
+            "instance_of",
+            "街角未登记车",
+            "oewn-02837983-n"
+          ]
+        ]
+      ],
+      "open_reply": {
+        "state": "true",
+        "support": [
+          "fact:0",
+          "fact:1"
+        ]
+      },
+      "grounded_outside_conjunction": {
+        "state": "both",
+        "support": [
+          "fact:0",
+          "fact:1"
+        ],
+        "refute": [
+          "fact:2"
+        ]
+      },
+      "assertion_receipt": {
+        "context": 173,
+        "state": "received",
+        "value": {
+          "act": "assert"
+        }
+      },
+      "without_local_roster_equal": true
+    },
+    "only-witness-owner-conflict": {
+      "inputs": [
+        [
+          "owns",
+          "小周",
+          "街角未登记车"
+        ],
+        [
+          "not",
+          [
+            "owns",
+            "小周",
+            "街角未登记车"
+          ]
+        ],
+        [
+          "instance_of",
+          "街角未登记车",
+          "oewn-02837983-n"
+        ]
+      ],
+      "open_reply": {
+        "state": "true",
+        "support": [
+          "fact:0",
+          "fact:2"
+        ]
+      },
+      "grounded_outside_conjunction": {
+        "state": "both",
+        "support": [
+          "fact:0",
+          "fact:2"
+        ],
+        "refute": [
+          "fact:1"
+        ]
+      },
+      "assertion_receipt": {
+        "context": 173,
+        "state": "received",
+        "value": {
+          "act": "assert"
+        }
+      },
+      "without_local_roster_equal": true
+    },
+    "only-witness-both-conflict": {
+      "inputs": [
+        [
+          "owns",
+          "小周",
+          "街角未登记车"
+        ],
+        [
+          "not",
+          [
+            "owns",
+            "小周",
+            "街角未登记车"
+          ]
+        ],
+        [
+          "instance_of",
+          "街角未登记车",
+          "oewn-02837983-n"
+        ],
+        [
+          "not",
+          [
+            "instance_of",
+            "街角未登记车",
+            "oewn-02837983-n"
+          ]
+        ]
+      ],
+      "open_reply": {
+        "state": "true",
+        "support": [
+          "fact:0",
+          "fact:2"
+        ]
+      },
+      "grounded_outside_conjunction": {
+        "state": "both",
+        "support": [
+          "fact:0",
+          "fact:2"
+        ],
+        "refute": [
+          "fact:1"
+        ]
+      },
+      "assertion_receipt": {
+        "context": 173,
+        "state": "received",
+        "value": {
+          "act": "assert"
+        }
+      },
+      "without_local_roster_equal": true
+    },
+    "conflicted-witness-before-clean-witness": {
+      "inputs": [
+        [
+          "owns",
+          "小周",
+          "街角未登记车"
+        ],
+        [
+          "instance_of",
+          "街角未登记车",
+          "oewn-02837983-n"
+        ],
+        [
+          "not",
+          [
+            "instance_of",
+            "街角未登记车",
+            "oewn-02837983-n"
+          ]
+        ],
+        [
+          "owns",
+          "小周",
+          "备用踏板车"
+        ],
+        [
+          "instance_of",
+          "备用踏板车",
+          "oewn-02837983-n"
+        ]
+      ],
+      "open_reply": {
+        "state": "true",
+        "support": [
+          "fact:0",
+          "fact:1"
+        ]
+      },
+      "grounded_outside_conjunction": {
+        "state": "both",
+        "support": [
+          "fact:0",
+          "fact:1"
+        ],
+        "refute": [
+          "fact:2"
+        ]
+      },
+      "assertion_receipt": {
+        "context": 173,
+        "state": "received",
+        "value": {
+          "act": "assert"
+        }
+      },
+      "without_local_roster_equal": true
+    }
+  },
+  "subtype_probe": {
+    "inputs": [
+      [
+        "owns",
+        "小周",
+        "街角未登记车"
+      ],
+      [
+        "instance_of",
+        "街角未登记车",
+        "oewn-03798315-n"
+      ]
+    ],
+    "lexical_relationship": [
+      "oewn_kind_of",
+      "oewn-03798315-n",
+      "oewn-02837983-n"
+    ],
+    "explicit_receiver_rule": [
+      {
+        "id": "local-bicycle-category-rule",
+        "vars": {},
+        "if": [
+          "and",
+          [
+            "instance_of",
+            "街角未登记车",
+            "oewn-03798315-n"
+          ],
+          [
+            "oewn_kind_of",
+            "oewn-03798315-n",
+            "oewn-02837983-n"
+          ]
+        ],
+        "then": [
+          "instance_of",
+          "街角未登记车",
+          "oewn-02837983-n"
+        ]
+      }
+    ],
+    "source_taxonomy": {
+      "state": "true",
+      "support": [
+        "oewn2025:oewn-02837983-n",
+        "oewn2025:oewn-03798315-n"
+      ]
+    },
+    "untaught_bicycle_type": {
+      "state": "unknown",
+      "need": [
+        [
+          "instance_of",
+          "街角未登记车",
+          "oewn-02837983-n"
+        ]
+      ]
+    },
+    "receiver_rule_proves_bicycle_type": {
+      "state": "true",
+      "support": [
+        "fact:0",
+        "fact:1",
+        "local-bicycle-category-rule",
+        "oewn2025:oewn-02837983-n",
+        "oewn2025:oewn-03798315-n"
+      ]
+    }
+  },
+  "statement": {
+    "version": 1,
+    "id": 173,
+    "kind": "request",
+    "fields": {
+      "action": "open.language/1",
+      "value": {
+        "act": "assert",
+        "claim": [
+          "exists.open",
+          "?w",
+          [
+            "owns",
+            "小周",
+            "?w"
+          ],
+          [
+            "instance_of",
+            "?w",
+            "oewn-02837983-n"
+          ]
+        ]
+      },
+      "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+    }
+  },
+  "proof_scope": {
+    "positive": "open existential supports at least one qualifying witness",
+    "negative": "ground negative facts alone do not refute all possible witnesses",
+    "conflict": "ground conflict persists, open-existence response returns support only",
+    "assertion": "protocol receipt acknowledges the statement without evaluating or adding it to receiver knowledge"
+  },
+  "effective_semantic_acts": 1,
+  "packet_bytes": 164,
+  "original_speed_audio_seconds": 145.86,
+  "wav_sha256": "ce2c43795b3b60c4a286614b62724f333c9b675a03eae3584c818f4016093e84",
+  "model_tokens": null
+}

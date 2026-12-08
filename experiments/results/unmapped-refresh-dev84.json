@@ -1,0 +1,24 @@
+{
+  "version": "0.2.0.dev84",
+  "date": "2026-12-03",
+  "seed": null,
+  "model": "local lexical query",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "runs/language-dev85/source-intake/refresh.py"
+  ],
+  "index_sha256": "671c664b9a27b120c5445faa64ddc9dd7140fb2e2cf6db528f187765b147a8c3",
+  "prior_queue_sha256": {
+    "runs/language-dev78/unmapped-review.jsonl": "d206a4e78524bbf7fa5ef973ee93cdbdf163feccd37c2b2628b36f004e0de04c",
+    "runs/language-dev82/source-intake/unmapped-review.jsonl": "ff456d4c9258ce8539c1176e840611cf525f563b0de201efe96b1ec12be4580c"
+  },
+  "prior_queue_overlap": 0,
+  "formal_inventory_overlap": 0,
+  "queue_sha256": "3fa8d8af352a748442fb133a75dfb48ef35317a8f0a9f41ff43b99ff77d57557",
+  "queued": {
+    "v": 1400,
+    "n": 5500
+  },
+  "admitted_fixed_entries": 0
+}

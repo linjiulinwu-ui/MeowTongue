@@ -1,0 +1,4006 @@
+{
+  "version": "0.2.0.dev87",
+  "date": "2026-12-04",
+  "seed": null,
+  "model": "independent local AWLP reference receivers",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "examples/language/time_questions_demo.py"
+  ],
+  "corpus_sha256": "894b49179e04033348b25b33c14fb091b3e8024f365bef9da3eb0a8a3e50909c",
+  "exchanges": [
+    {
+      "id": "04-12",
+      "text": "手续费什么时候入账？",
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 8701,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "happens",
+                  "该手续费实际入账事件"
+                ],
+                [
+                  "instance_of",
+                  "该手续费实际入账事件",
+                  "已执行入账"
+                ],
+                [
+                  "patient_of",
+                  "所指这笔手续费",
+                  "该手续费实际入账事件"
+                ],
+                [
+                  "listed_in",
+                  "该手续费实际入账事件",
+                  "双方约定的实际入账账本"
+                ],
+                [
+                  "occurs_at",
+                  "该手续费实际入账事件",
+                  "?when"
+                ]
+              ],
+              "bind": {
+                "?when": "times"
+              }
+            },
+            "x-awlp-domains": "01b0a77dc0ba8a7a9f9422d03b035b6f",
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 459,
+        "original_speed_seconds": 283.14,
+        "sha256": "3a7f3b10acf0b1872f755c9523a2f4bf630b2039bcaaa8ac2d70d0df62e67a27"
+      },
+      "trials": {
+        "recorded-answer": {
+          "decoded": {
+            "version": 1,
+            "id": 1538407071,
+            "kind": "ack",
+            "fields": {
+              "context": 8701,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "true",
+                    "support": [
+                      "local-1",
+                      "local-2",
+                      "local-3",
+                      "local-4",
+                      "local-5"
+                    ],
+                    "bind": {
+                      "?when": 100
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "occurs_at",
+                        "该手续费实际入账事件",
+                        200
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 200
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "occurs_at",
+                        "该手续费实际入账事件",
+                        300
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 300
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 274,
+          "original_speed_seconds": 106.26,
+          "sha256": "d1b51b402e2016bf4caacf9317b9d74d8b1e3c381ad68588ab2fb10727345133"
+        },
+        "two-unreconciled-times": {
+          "decoded": {
+            "version": 1,
+            "id": 2868627897,
+            "kind": "ack",
+            "fields": {
+              "context": 8701,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "true",
+                    "support": [
+                      "local-1",
+                      "local-2",
+                      "local-3",
+                      "local-4",
+                      "local-5"
+                    ],
+                    "bind": {
+                      "?when": 100
+                    }
+                  },
+                  {
+                    "state": "true",
+                    "support": [
+                      "local-1",
+                      "local-2",
+                      "local-3",
+                      "local-4",
+                      "local-6"
+                    ],
+                    "bind": {
+                      "?when": 200
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "occurs_at",
+                        "该手续费实际入账事件",
+                        300
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 300
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 270,
+          "original_speed_seconds": 106.26,
+          "sha256": "f587ae38ab1fdd680e4bea33f3cdbc2e57945a4cb610301dbe66e55e12c7bcbf"
+        },
+        "time-disputed": {
+          "decoded": {
+            "version": 1,
+            "id": 1654336862,
+            "kind": "ack",
+            "fields": {
+              "context": 8701,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "both",
+                    "support": [
+                      "local-1",
+                      "local-2",
+                      "local-3",
+                      "local-4",
+                      "local-5"
+                    ],
+                    "refute": [
+                      "local-6"
+                    ],
+                    "bind": {
+                      "?when": 100
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "occurs_at",
+                        "该手续费实际入账事件",
+                        200
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 200
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "occurs_at",
+                        "该手续费实际入账事件",
+                        300
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 300
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 290,
+          "original_speed_seconds": 108.9,
+          "sha256": "ebfd967e952672cde091716640a5c414ef42030d5c339188f4f3dd5a6adc9c1e"
+        },
+        "time-explicitly-excluded": {
+          "decoded": {
+            "version": 1,
+            "id": 162915524,
+            "kind": "ack",
+            "fields": {
+              "context": 8701,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "false",
+                    "refute": [
+                      "local-5"
+                    ],
+                    "bind": {
+                      "?when": 100
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "occurs_at",
+                        "该手续费实际入账事件",
+                        200
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 200
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "occurs_at",
+                        "该手续费实际入账事件",
+                        300
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 300
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 242,
+          "original_speed_seconds": 98.34,
+          "sha256": "8ab139a5cd8b249dea6ea3bb49c264d55424de80fbd89bdd4084f467c6a9fd93"
+        },
+        "evidence-absent": {
+          "decoded": {
+            "version": 1,
+            "id": 2889241093,
+            "kind": "ack",
+            "fields": {
+              "context": 8701,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "happens",
+                        "该手续费实际入账事件"
+                      ],
+                      [
+                        "instance_of",
+                        "该手续费实际入账事件",
+                        "已执行入账"
+                      ],
+                      [
+                        "listed_in",
+                        "该手续费实际入账事件",
+                        "双方约定的实际入账账本"
+                      ],
+                      [
+                        "occurs_at",
+                        "该手续费实际入账事件",
+                        100
+                      ],
+                      [
+                        "patient_of",
+                        "所指这笔手续费",
+                        "该手续费实际入账事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 100
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "happens",
+                        "该手续费实际入账事件"
+                      ],
+                      [
+                        "instance_of",
+                        "该手续费实际入账事件",
+                        "已执行入账"
+                      ],
+                      [
+                        "listed_in",
+                        "该手续费实际入账事件",
+                        "双方约定的实际入账账本"
+                      ],
+                      [
+                        "occurs_at",
+                        "该手续费实际入账事件",
+                        200
+                      ],
+                      [
+                        "patient_of",
+                        "所指这笔手续费",
+                        "该手续费实际入账事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 200
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "happens",
+                        "该手续费实际入账事件"
+                      ],
+                      [
+                        "instance_of",
+                        "该手续费实际入账事件",
+                        "已执行入账"
+                      ],
+                      [
+                        "listed_in",
+                        "该手续费实际入账事件",
+                        "双方约定的实际入账账本"
+                      ],
+                      [
+                        "occurs_at",
+                        "该手续费实际入账事件",
+                        300
+                      ],
+                      [
+                        "patient_of",
+                        "所指这笔手续费",
+                        "该手续费实际入账事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 300
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 1003,
+          "original_speed_seconds": 193.38,
+          "sha256": "1c7df2eec456e33547b94a9d16a8c06b713387a694e0a174473a3d316b048b4a"
+        },
+        "planned-only": {
+          "decoded": {
+            "version": 1,
+            "id": 2559797632,
+            "kind": "ack",
+            "fields": {
+              "context": 8701,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "happens",
+                        "该手续费实际入账事件"
+                      ],
+                      [
+                        "occurs_at",
+                        "该手续费实际入账事件",
+                        100
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 100
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "happens",
+                        "该手续费实际入账事件"
+                      ],
+                      [
+                        "occurs_at",
+                        "该手续费实际入账事件",
+                        200
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 200
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "happens",
+                        "该手续费实际入账事件"
+                      ],
+                      [
+                        "occurs_at",
+                        "该手续费实际入账事件",
+                        300
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 300
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 397,
+          "original_speed_seconds": 103.62,
+          "sha256": "cd923516b0a7afa4db794642bfb6586e12d3c8105f337858965c3041e2d48a20"
+        },
+        "transaction-day-not-posting-time": {
+          "decoded": {
+            "version": 1,
+            "id": 3041132872,
+            "kind": "ack",
+            "fields": {
+              "context": 8701,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "occurs_at",
+                        "该手续费实际入账事件",
+                        100
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 100
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "occurs_at",
+                        "该手续费实际入账事件",
+                        200
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 200
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "occurs_at",
+                        "该手续费实际入账事件",
+                        300
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 300
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 277,
+          "original_speed_seconds": 93.06,
+          "sha256": "51ae78ff5a297886dbedcb5c1ca6709af2505fed05b5802e7afc42f0738aae8e"
+        },
+        "report-write-time": {
+          "decoded": {
+            "version": 1,
+            "id": 431855977,
+            "kind": "ack",
+            "fields": {
+              "context": 8701,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "occurs_at",
+                        "该手续费实际入账事件",
+                        100
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 100
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "occurs_at",
+                        "该手续费实际入账事件",
+                        200
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 200
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "occurs_at",
+                        "该手续费实际入账事件",
+                        300
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 300
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 277,
+          "original_speed_seconds": 93.06,
+          "sha256": "d5ce60a5e80ff68ead17200ca60604ec7307d6dc3f6a6624063f5ff643c4a798"
+        },
+        "other-fee": {
+          "decoded": {
+            "version": 1,
+            "id": 2148356564,
+            "kind": "ack",
+            "fields": {
+              "context": 8701,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "patient_of",
+                        "所指这笔手续费",
+                        "该手续费实际入账事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 100
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "occurs_at",
+                        "该手续费实际入账事件",
+                        200
+                      ],
+                      [
+                        "patient_of",
+                        "所指这笔手续费",
+                        "该手续费实际入账事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 200
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "occurs_at",
+                        "该手续费实际入账事件",
+                        300
+                      ],
+                      [
+                        "patient_of",
+                        "所指这笔手续费",
+                        "该手续费实际入账事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 300
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 429,
+          "original_speed_seconds": 119.46,
+          "sha256": "f8de9188e3472bd260fe880e5c225032ab3e825b2912ab444ad733cd90744e67"
+        },
+        "wrong-ledger": {
+          "decoded": {
+            "version": 1,
+            "id": 3627914717,
+            "kind": "ack",
+            "fields": {
+              "context": 8701,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "listed_in",
+                        "该手续费实际入账事件",
+                        "双方约定的实际入账账本"
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 100
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "listed_in",
+                        "该手续费实际入账事件",
+                        "双方约定的实际入账账本"
+                      ],
+                      [
+                        "occurs_at",
+                        "该手续费实际入账事件",
+                        200
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 200
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "listed_in",
+                        "该手续费实际入账事件",
+                        "双方约定的实际入账账本"
+                      ],
+                      [
+                        "occurs_at",
+                        "该手续费实际入账事件",
+                        300
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 300
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 465,
+          "original_speed_seconds": 127.38,
+          "sha256": "2a7061ae1ac711ca1f3eb5aa24e1f2ae40a5941d08173bb9a7083d16efb18116"
+        }
+      },
+      "mismatched_scope": {
+        "decoded": {
+          "version": 1,
+          "id": 1031778749,
+          "kind": "error",
+          "fields": {
+            "context": 8701,
+            "detail": "domain-mismatch"
+          }
+        },
+        "canonical_packet_bytes": 38,
+        "original_speed_seconds": 34.98,
+        "sha256": "758f474e42958a7cd984b9a6afea663b06cc6398f3b7fa222f5e3b6b0bfefb84"
+      }
+    },
+    {
+      "id": "05-12",
+      "text": "证书什么时候过期？",
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 8702,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "version_of",
+                  "该证书当前选中的正式版本",
+                  "所指证书"
+                ],
+                [
+                  "listed_in",
+                  "该证书当前选中的正式版本",
+                  "已核验的证书档案"
+                ],
+                [
+                  "expires_at",
+                  "该证书当前选中的正式版本",
+                  "?when"
+                ]
+              ],
+              "bind": {
+                "?when": "times"
+              }
+            },
+            "x-awlp-domains": "01b0a77dc0ba8a7a9f9422d03b035b6f",
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 362,
+        "original_speed_seconds": 251.46,
+        "sha256": "b9b8d00b67498c417f0ada82ef0f3c5abbc21ae5f0ccb02f7707ade91c484850"
+      },
+      "trials": {
+        "recorded-answer": {
+          "decoded": {
+            "version": 1,
+            "id": 509217534,
+            "kind": "ack",
+            "fields": {
+              "context": 8702,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "true",
+                    "support": [
+                      "local-1",
+                      "local-2",
+                      "local-3"
+                    ],
+                    "bind": {
+                      "?when": 100
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "expires_at",
+                        "该证书当前选中的正式版本",
+                        200
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 200
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "expires_at",
+                        "该证书当前选中的正式版本",
+                        300
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 300
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 274,
+          "original_speed_seconds": 108.9,
+          "sha256": "80269b46b82f4855cbab080618891ba4bd04783ae50500f2defb1fb096d8b161"
+        },
+        "two-unreconciled-times": {
+          "decoded": {
+            "version": 1,
+            "id": 3038508707,
+            "kind": "ack",
+            "fields": {
+              "context": 8702,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "true",
+                    "support": [
+                      "local-1",
+                      "local-2",
+                      "local-3"
+                    ],
+                    "bind": {
+                      "?when": 100
+                    }
+                  },
+                  {
+                    "state": "true",
+                    "support": [
+                      "local-1",
+                      "local-2",
+                      "local-4"
+                    ],
+                    "bind": {
+                      "?when": 200
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "expires_at",
+                        "该证书当前选中的正式版本",
+                        300
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 300
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 246,
+          "original_speed_seconds": 108.9,
+          "sha256": "d5ef5f4ddea761ad7e5aa41c1e82ad44f43ebb01651225ecea6f9645dfa73e25"
+        },
+        "time-disputed": {
+          "decoded": {
+            "version": 1,
+            "id": 3762470239,
+            "kind": "ack",
+            "fields": {
+              "context": 8702,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "both",
+                    "support": [
+                      "local-1",
+                      "local-2",
+                      "local-3"
+                    ],
+                    "refute": [
+                      "local-4"
+                    ],
+                    "bind": {
+                      "?when": 100
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "expires_at",
+                        "该证书当前选中的正式版本",
+                        200
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 200
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "expires_at",
+                        "该证书当前选中的正式版本",
+                        300
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 300
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 290,
+          "original_speed_seconds": 114.18,
+          "sha256": "d3c85519586e5bc272a695bb71908465389f6032fb90092405dd2eadfdb36e7e"
+        },
+        "time-explicitly-excluded": {
+          "decoded": {
+            "version": 1,
+            "id": 1004913332,
+            "kind": "ack",
+            "fields": {
+              "context": 8702,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "false",
+                    "refute": [
+                      "local-3"
+                    ],
+                    "bind": {
+                      "?when": 100
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "expires_at",
+                        "该证书当前选中的正式版本",
+                        200
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 200
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "expires_at",
+                        "该证书当前选中的正式版本",
+                        300
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 300
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 258,
+          "original_speed_seconds": 106.26,
+          "sha256": "7300f46feaf6204594998c7027b3f0bed50b0e9033d6c0fe4abb724e06123964"
+        },
+        "evidence-absent": {
+          "decoded": {
+            "version": 1,
+            "id": 72658519,
+            "kind": "ack",
+            "fields": {
+              "context": 8702,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "expires_at",
+                        "该证书当前选中的正式版本",
+                        100
+                      ],
+                      [
+                        "listed_in",
+                        "该证书当前选中的正式版本",
+                        "已核验的证书档案"
+                      ],
+                      [
+                        "version_of",
+                        "该证书当前选中的正式版本",
+                        "所指证书"
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 100
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "expires_at",
+                        "该证书当前选中的正式版本",
+                        200
+                      ],
+                      [
+                        "listed_in",
+                        "该证书当前选中的正式版本",
+                        "已核验的证书档案"
+                      ],
+                      [
+                        "version_of",
+                        "该证书当前选中的正式版本",
+                        "所指证书"
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 200
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "expires_at",
+                        "该证书当前选中的正式版本",
+                        300
+                      ],
+                      [
+                        "listed_in",
+                        "该证书当前选中的正式版本",
+                        "已核验的证书档案"
+                      ],
+                      [
+                        "version_of",
+                        "该证书当前选中的正式版本",
+                        "所指证书"
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 300
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 712,
+          "original_speed_seconds": 156.42,
+          "sha256": "cb28caf5176cb6dc0dcc47d832b654324c2cbd5f8f32d53e21986d63c097f16d"
+        },
+        "old-revision": {
+          "decoded": {
+            "version": 1,
+            "id": 1935783309,
+            "kind": "ack",
+            "fields": {
+              "context": 8702,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "expires_at",
+                        "该证书当前选中的正式版本",
+                        100
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 100
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "expires_at",
+                        "该证书当前选中的正式版本",
+                        200
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 200
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "expires_at",
+                        "该证书当前选中的正式版本",
+                        300
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 300
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 301,
+          "original_speed_seconds": 100.98,
+          "sha256": "1e5061ca272b6c963cef39e8aa161b52e085918e7f48ceb5b98e6a41ad9ad5f0"
+        },
+        "issue-time": {
+          "decoded": {
+            "version": 1,
+            "id": 2034196085,
+            "kind": "ack",
+            "fields": {
+              "context": 8702,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "expires_at",
+                        "该证书当前选中的正式版本",
+                        100
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 100
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "expires_at",
+                        "该证书当前选中的正式版本",
+                        200
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 200
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "expires_at",
+                        "该证书当前选中的正式版本",
+                        300
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 300
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 301,
+          "original_speed_seconds": 98.34,
+          "sha256": "5bffdb607cdff08b6f7024c39e34a8a2bec41c2954515a2bb32934d2174d4310"
+        },
+        "renewal-plan": {
+          "decoded": {
+            "version": 1,
+            "id": 3068081811,
+            "kind": "ack",
+            "fields": {
+              "context": 8702,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "expires_at",
+                        "该证书当前选中的正式版本",
+                        100
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 100
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "expires_at",
+                        "该证书当前选中的正式版本",
+                        200
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 200
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "expires_at",
+                        "该证书当前选中的正式版本",
+                        300
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 300
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 301,
+          "original_speed_seconds": 100.98,
+          "sha256": "457ccc573f8acd799c23467519b377890a356974491070fb73b04f4f351d5095"
+        },
+        "revocation-only": {
+          "decoded": {
+            "version": 1,
+            "id": 3699707656,
+            "kind": "ack",
+            "fields": {
+              "context": 8702,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "expires_at",
+                        "该证书当前选中的正式版本",
+                        100
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 100
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "expires_at",
+                        "该证书当前选中的正式版本",
+                        200
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 200
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "expires_at",
+                        "该证书当前选中的正式版本",
+                        300
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 300
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 301,
+          "original_speed_seconds": 100.98,
+          "sha256": "6dacade6d4f2aa5280c05eef3a04076fb2fa2999145b4fe4d261e1777b635fd6"
+        }
+      },
+      "mismatched_scope": {
+        "decoded": {
+          "version": 1,
+          "id": 1306904753,
+          "kind": "error",
+          "fields": {
+            "context": 8702,
+            "detail": "domain-mismatch"
+          }
+        },
+        "canonical_packet_bytes": 38,
+        "original_speed_seconds": 34.98,
+        "sha256": "32d44f94d7689a001f96b57774e7dcffecef7b7fc200c7184ca6ea8b976cbd92"
+      }
+    },
+    {
+      "id": "08-12",
+      "text": "补课什么时候开始？",
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 8703,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "version_of",
+                  "当前有效的补课通知中的所指补课场次排期",
+                  "所指补课场次"
+                ],
+                [
+                  "listed_in",
+                  "当前有效的补课通知中的所指补课场次排期",
+                  "当前有效的补课通知"
+                ],
+                [
+                  "scheduled_for",
+                  "当前有效的补课通知中的所指补课场次排期",
+                  "?when"
+                ]
+              ],
+              "bind": {
+                "?when": "times"
+              }
+            },
+            "x-awlp-domains": "99527884ffb5b1e55345b5cd43a13270",
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 437,
+        "original_speed_seconds": 246.18,
+        "sha256": "23462ff768b8e49c491aa226a2b8774b5803742a70cc7a70de0f3f7596044552"
+      },
+      "trials": {
+        "one-scheduled-time": {
+          "decoded": {
+            "version": 1,
+            "id": 2049062170,
+            "kind": "ack",
+            "fields": {
+              "context": 8703,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "true",
+                    "support": [
+                      "local-1",
+                      "local-2",
+                      "local-3"
+                    ],
+                    "bind": {
+                      "?when": 1796256000
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "当前有效的补课通知中的所指补课场次排期",
+                        1796259600
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796259600
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "当前有效的补课通知中的所指补课场次排期",
+                        1796313600
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796313600
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 336,
+          "original_speed_seconds": 132.66,
+          "sha256": "032781f81f200c861f6d1d21650396ad86ed2bd41701f72d788ab70bcfefe5d6"
+        },
+        "two-unreconciled-scheduled-options": {
+          "decoded": {
+            "version": 1,
+            "id": 775646509,
+            "kind": "ack",
+            "fields": {
+              "context": 8703,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "true",
+                    "support": [
+                      "local-1",
+                      "local-2",
+                      "local-3"
+                    ],
+                    "bind": {
+                      "?when": 1796256000
+                    }
+                  },
+                  {
+                    "state": "true",
+                    "support": [
+                      "local-1",
+                      "local-2",
+                      "local-4"
+                    ],
+                    "bind": {
+                      "?when": 1796259600
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "当前有效的补课通知中的所指补课场次排期",
+                        1796313600
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796313600
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 281,
+          "original_speed_seconds": 130.02,
+          "sha256": "5aadea5c168f391a18da25857b38e48e175641b917e99e027aa5011bc49ec051"
+        },
+        "one-time-disputed": {
+          "decoded": {
+            "version": 1,
+            "id": 639647758,
+            "kind": "ack",
+            "fields": {
+              "context": 8703,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "both",
+                    "support": [
+                      "local-1",
+                      "local-2",
+                      "local-3"
+                    ],
+                    "refute": [
+                      "local-4"
+                    ],
+                    "bind": {
+                      "?when": 1796256000
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "当前有效的补课通知中的所指补课场次排期",
+                        1796259600
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796259600
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "当前有效的补课通知中的所指补课场次排期",
+                        1796313600
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796313600
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 352,
+          "original_speed_seconds": 135.3,
+          "sha256": "31db17ad0e45996537593571a3d4ca4300d64e21ca5bf2b975302fe33c3baeb6"
+        },
+        "only-time-revoked": {
+          "decoded": {
+            "version": 1,
+            "id": 4110816217,
+            "kind": "ack",
+            "fields": {
+              "context": 8703,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "false",
+                    "refute": [
+                      "local-3"
+                    ],
+                    "bind": {
+                      "?when": 1796256000
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "当前有效的补课通知中的所指补课场次排期",
+                        1796259600
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796259600
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "当前有效的补课通知中的所指补课场次排期",
+                        1796313600
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796313600
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 320,
+          "original_speed_seconds": 127.38,
+          "sha256": "e50cf8740b6e8345d0b3bcb3f8542d1d58801d53af70e75d081987bf2f3f08f6"
+        },
+        "actual-start-without-schedule": {
+          "decoded": {
+            "version": 1,
+            "id": 2724928856,
+            "kind": "ack",
+            "fields": {
+              "context": 8703,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "当前有效的补课通知中的所指补课场次排期",
+                        1796256000
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796256000
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "当前有效的补课通知中的所指补课场次排期",
+                        1796259600
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796259600
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "当前有效的补课通知中的所指补课场次排期",
+                        1796313600
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796313600
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 391,
+          "original_speed_seconds": 122.1,
+          "sha256": "041b51a88805523bc92a09ec89b8b64559ca6d42c0badd743e763ee205066ab0"
+        },
+        "next-midnight": {
+          "decoded": {
+            "version": 1,
+            "id": 956900530,
+            "kind": "ack",
+            "fields": {
+              "context": 8703,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "当前有效的补课通知中的所指补课场次排期",
+                        1796256000
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796256000
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "当前有效的补课通知中的所指补课场次排期",
+                        1796259600
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796259600
+                    }
+                  },
+                  {
+                    "state": "true",
+                    "support": [
+                      "local-1",
+                      "local-2",
+                      "local-3"
+                    ],
+                    "bind": {
+                      "?when": 1796313600
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 336,
+          "original_speed_seconds": 132.66,
+          "sha256": "f1c38de5c230157ca64b701eb66a9408bfa030c84db6796128b5b18f14b56367"
+        },
+        "previous-timetable-with-active-row": {
+          "decoded": {
+            "version": 1,
+            "id": 2820603602,
+            "kind": "ack",
+            "fields": {
+              "context": 8703,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "当前有效的补课通知中的所指补课场次排期",
+                        1796256000
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796256000
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "当前有效的补课通知中的所指补课场次排期",
+                        1796259600
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796259600
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "当前有效的补课通知中的所指补课场次排期",
+                        1796313600
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796313600
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 391,
+          "original_speed_seconds": 122.1,
+          "sha256": "b9e87ed3e0aec5bf1efa8450fc28cce805db6923592580eea73bf516313fb8eb"
+        },
+        "other-trip-same-time": {
+          "decoded": {
+            "version": 1,
+            "id": 3509512611,
+            "kind": "ack",
+            "fields": {
+              "context": 8703,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "当前有效的补课通知中的所指补课场次排期",
+                        1796256000
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796256000
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "当前有效的补课通知中的所指补课场次排期",
+                        1796259600
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796259600
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "当前有效的补课通知中的所指补课场次排期",
+                        1796313600
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796313600
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 391,
+          "original_speed_seconds": 122.1,
+          "sha256": "665d4da63bc4413a20be6baa9d6f3f55a70628e031da849c14cb65c6e9dafddc"
+        },
+        "no-recorded-evidence": {
+          "decoded": {
+            "version": 1,
+            "id": 895072981,
+            "kind": "ack",
+            "fields": {
+              "context": 8703,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "listed_in",
+                        "当前有效的补课通知中的所指补课场次排期",
+                        "当前有效的补课通知"
+                      ],
+                      [
+                        "scheduled_for",
+                        "当前有效的补课通知中的所指补课场次排期",
+                        1796256000
+                      ],
+                      [
+                        "version_of",
+                        "当前有效的补课通知中的所指补课场次排期",
+                        "所指补课场次"
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796256000
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "listed_in",
+                        "当前有效的补课通知中的所指补课场次排期",
+                        "当前有效的补课通知"
+                      ],
+                      [
+                        "scheduled_for",
+                        "当前有效的补课通知中的所指补课场次排期",
+                        1796259600
+                      ],
+                      [
+                        "version_of",
+                        "当前有效的补课通知中的所指补课场次排期",
+                        "所指补课场次"
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796259600
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "listed_in",
+                        "当前有效的补课通知中的所指补课场次排期",
+                        "当前有效的补课通知"
+                      ],
+                      [
+                        "scheduled_for",
+                        "当前有效的补课通知中的所指补课场次排期",
+                        1796313600
+                      ],
+                      [
+                        "version_of",
+                        "当前有效的补课通知中的所指补课场次排期",
+                        "所指补课场次"
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796313600
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 955,
+          "original_speed_seconds": 156.42,
+          "sha256": "715caaefb59e4043eac1b4d479cade9a6681096ce0858c5853763356e130a68b"
+        }
+      },
+      "mismatched_scope": {
+        "decoded": {
+          "version": 1,
+          "id": 4062099429,
+          "kind": "error",
+          "fields": {
+            "context": 8703,
+            "detail": "domain-mismatch"
+          }
+        },
+        "canonical_packet_bytes": 38,
+        "original_speed_seconds": 34.98,
+        "sha256": "236ea5ad10bad920d45485c8d7eb34c281ec2a5aa70b25bad843b0f815f7de69"
+      }
+    },
+    {
+      "id": "10-12",
+      "text": "这场雨什么时候停？",
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 8704,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "describes",
+                  "当前采用的降雨预报记录",
+                  "所指这场雨"
+                ],
+                [
+                  "listed_in",
+                  "当前采用的降雨预报记录",
+                  "已核验的当前预报单"
+                ],
+                [
+                  "estimated",
+                  "当前采用的降雨预报记录",
+                  "停止降雨的时点",
+                  "?when",
+                  "秒"
+                ]
+              ],
+              "bind": {
+                "?when": "times"
+              }
+            },
+            "x-awlp-domains": "01b0a77dc0ba8a7a9f9422d03b035b6f",
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 383,
+        "original_speed_seconds": 267.3,
+        "sha256": "567157370faa106e417594b92f0f28935a71ba776e82e782ac72b4d8724d4232"
+      },
+      "trials": {
+        "current-estimate": {
+          "decoded": {
+            "version": 1,
+            "id": 135711208,
+            "kind": "ack",
+            "fields": {
+              "context": 8704,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "true",
+                    "support": [
+                      "local-1",
+                      "local-2",
+                      "local-3"
+                    ],
+                    "bind": {
+                      "?when": 100
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "estimated",
+                        "当前采用的降雨预报记录",
+                        "停止降雨的时点",
+                        200,
+                        "秒"
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 200
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "estimated",
+                        "当前采用的降雨预报记录",
+                        "停止降雨的时点",
+                        300,
+                        "秒"
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 300
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 318,
+          "original_speed_seconds": 127.38,
+          "sha256": "68cb910c391643aee71bd1f8ebf40a8e283c2ca60bd08c7e1af8efd129717e0b"
+        },
+        "alternative-estimates": {
+          "decoded": {
+            "version": 1,
+            "id": 3208622334,
+            "kind": "ack",
+            "fields": {
+              "context": 8704,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "true",
+                    "support": [
+                      "local-1",
+                      "local-2",
+                      "local-3"
+                    ],
+                    "bind": {
+                      "?when": 100
+                    }
+                  },
+                  {
+                    "state": "true",
+                    "support": [
+                      "local-1",
+                      "local-2",
+                      "local-4"
+                    ],
+                    "bind": {
+                      "?when": 200
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "estimated",
+                        "当前采用的降雨预报记录",
+                        "停止降雨的时点",
+                        300,
+                        "秒"
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 300
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 268,
+          "original_speed_seconds": 124.74,
+          "sha256": "51fdb561187ca4b794da2ee0a258d64cc9505e56b7950c1a053e0052026ee8af"
+        },
+        "disputed-estimate": {
+          "decoded": {
+            "version": 1,
+            "id": 643478950,
+            "kind": "ack",
+            "fields": {
+              "context": 8704,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "both",
+                    "support": [
+                      "local-1",
+                      "local-2",
+                      "local-3"
+                    ],
+                    "refute": [
+                      "local-4"
+                    ],
+                    "bind": {
+                      "?when": 100
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "estimated",
+                        "当前采用的降雨预报记录",
+                        "停止降雨的时点",
+                        200,
+                        "秒"
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 200
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "estimated",
+                        "当前采用的降雨预报记录",
+                        "停止降雨的时点",
+                        300,
+                        "秒"
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 300
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 334,
+          "original_speed_seconds": 132.66,
+          "sha256": "8987daffcc70883dd9929b4805f4e478564776bddff32efa06f431b9cc9dbffd"
+        },
+        "withdrawn-estimate": {
+          "decoded": {
+            "version": 1,
+            "id": 2153209475,
+            "kind": "ack",
+            "fields": {
+              "context": 8704,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "false",
+                    "refute": [
+                      "local-3"
+                    ],
+                    "bind": {
+                      "?when": 100
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "estimated",
+                        "当前采用的降雨预报记录",
+                        "停止降雨的时点",
+                        200,
+                        "秒"
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 200
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "estimated",
+                        "当前采用的降雨预报记录",
+                        "停止降雨的时点",
+                        300,
+                        "秒"
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 300
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 302,
+          "original_speed_seconds": 122.1,
+          "sha256": "38055470b9e0081e3d2da3345ca7562b4579cc3d8762eb1b1f163b7bebf0129b"
+        },
+        "earlier-forecast": {
+          "decoded": {
+            "version": 1,
+            "id": 1969655323,
+            "kind": "ack",
+            "fields": {
+              "context": 8704,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "estimated",
+                        "当前采用的降雨预报记录",
+                        "停止降雨的时点",
+                        100,
+                        "秒"
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 100
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "estimated",
+                        "当前采用的降雨预报记录",
+                        "停止降雨的时点",
+                        200,
+                        "秒"
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 200
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "estimated",
+                        "当前采用的降雨预报记录",
+                        "停止降雨的时点",
+                        300,
+                        "秒"
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 300
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 367,
+          "original_speed_seconds": 119.46,
+          "sha256": "02a044594cd2b6bbf6a7551628053cc4a7c5f3fdc1fddb6674d29c3bf91faa8b"
+        },
+        "bulletin-issue-time": {
+          "decoded": {
+            "version": 1,
+            "id": 1335665127,
+            "kind": "ack",
+            "fields": {
+              "context": 8704,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "estimated",
+                        "当前采用的降雨预报记录",
+                        "停止降雨的时点",
+                        100,
+                        "秒"
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 100
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "estimated",
+                        "当前采用的降雨预报记录",
+                        "停止降雨的时点",
+                        200,
+                        "秒"
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 200
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "estimated",
+                        "当前采用的降雨预报记录",
+                        "停止降雨的时点",
+                        300,
+                        "秒"
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 300
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 367,
+          "original_speed_seconds": 119.46,
+          "sha256": "f49da43773763ef37d69e63367d89ee89144926925f0cbcd20cac75f08d60849"
+        },
+        "actual-rain-end": {
+          "decoded": {
+            "version": 1,
+            "id": 630132770,
+            "kind": "ack",
+            "fields": {
+              "context": 8704,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "estimated",
+                        "当前采用的降雨预报记录",
+                        "停止降雨的时点",
+                        100,
+                        "秒"
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 100
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "estimated",
+                        "当前采用的降雨预报记录",
+                        "停止降雨的时点",
+                        200,
+                        "秒"
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 200
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "estimated",
+                        "当前采用的降雨预报记录",
+                        "停止降雨的时点",
+                        300,
+                        "秒"
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 300
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 367,
+          "original_speed_seconds": 119.46,
+          "sha256": "684d3c8fa3b6a26cd52eb08d0511de9b86b352a94f1194642258724cb90fde57"
+        },
+        "unrelated-estimate": {
+          "decoded": {
+            "version": 1,
+            "id": 872096279,
+            "kind": "ack",
+            "fields": {
+              "context": 8704,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "estimated",
+                        "当前采用的降雨预报记录",
+                        "停止降雨的时点",
+                        100,
+                        "秒"
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 100
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "estimated",
+                        "当前采用的降雨预报记录",
+                        "停止降雨的时点",
+                        200,
+                        "秒"
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 200
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "estimated",
+                        "当前采用的降雨预报记录",
+                        "停止降雨的时点",
+                        300,
+                        "秒"
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 300
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 367,
+          "original_speed_seconds": 119.46,
+          "sha256": "60451d6e9519c7afe35e8406230a356908f022b9b848f2c9e86a4d5cef1dd326"
+        },
+        "no-estimate": {
+          "decoded": {
+            "version": 1,
+            "id": 98955059,
+            "kind": "ack",
+            "fields": {
+              "context": 8704,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "describes",
+                        "当前采用的降雨预报记录",
+                        "所指这场雨"
+                      ],
+                      [
+                        "estimated",
+                        "当前采用的降雨预报记录",
+                        "停止降雨的时点",
+                        100,
+                        "秒"
+                      ],
+                      [
+                        "listed_in",
+                        "当前采用的降雨预报记录",
+                        "已核验的当前预报单"
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 100
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "describes",
+                        "当前采用的降雨预报记录",
+                        "所指这场雨"
+                      ],
+                      [
+                        "estimated",
+                        "当前采用的降雨预报记录",
+                        "停止降雨的时点",
+                        200,
+                        "秒"
+                      ],
+                      [
+                        "listed_in",
+                        "当前采用的降雨预报记录",
+                        "已核验的当前预报单"
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 200
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "describes",
+                        "当前采用的降雨预报记录",
+                        "所指这场雨"
+                      ],
+                      [
+                        "estimated",
+                        "当前采用的降雨预报记录",
+                        "停止降雨的时点",
+                        300,
+                        "秒"
+                      ],
+                      [
+                        "listed_in",
+                        "当前采用的降雨预报记录",
+                        "已核验的当前预报单"
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 300
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 775,
+          "original_speed_seconds": 174.9,
+          "sha256": "40cc8bc32d8ccd0de21f99aaffca3b7387b30af827ed227756577652732faac2"
+        }
+      },
+      "mismatched_scope": {
+        "decoded": {
+          "version": 1,
+          "id": 1460182948,
+          "kind": "error",
+          "fields": {
+            "context": 8704,
+            "detail": "domain-mismatch"
+          }
+        },
+        "canonical_packet_bytes": 38,
+        "original_speed_seconds": 34.98,
+        "sha256": "7f4ddb769dac16fda377bc6727dbbc91dbcfdbed28f45fb12b48eb2b72128290"
+      }
+    },
+    {
+      "id": "11-12",
+      "text": "冰箱什么时候除霜？",
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 8705,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "version_of",
+                  "当前有效的除霜计划中的这台冰箱的下一次除霜排期",
+                  "这台冰箱的下一次除霜"
+                ],
+                [
+                  "listed_in",
+                  "当前有效的除霜计划中的这台冰箱的下一次除霜排期",
+                  "当前有效的除霜计划"
+                ],
+                [
+                  "scheduled_for",
+                  "当前有效的除霜计划中的这台冰箱的下一次除霜排期",
+                  "?when"
+                ]
+              ],
+              "bind": {
+                "?when": "times"
+              }
+            },
+            "x-awlp-domains": "99527884ffb5b1e55345b5cd43a13270",
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 485,
+        "original_speed_seconds": 259.38,
+        "sha256": "5e8775488eb926d35904b08503b4efbfed78aef67771fccf8079f1a36d3b1e6f"
+      },
+      "trials": {
+        "one-scheduled-time": {
+          "decoded": {
+            "version": 1,
+            "id": 1186968304,
+            "kind": "ack",
+            "fields": {
+              "context": 8705,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "true",
+                    "support": [
+                      "local-1",
+                      "local-2",
+                      "local-3"
+                    ],
+                    "bind": {
+                      "?when": 1796256000
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "当前有效的除霜计划中的这台冰箱的下一次除霜排期",
+                        1796259600
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796259600
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "当前有效的除霜计划中的这台冰箱的下一次除霜排期",
+                        1796313600
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796313600
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 360,
+          "original_speed_seconds": 143.22,
+          "sha256": "434b46440e277742488e3d809dffe431f4bda57736260d9f7dc20ebe162e12f5"
+        },
+        "two-unreconciled-scheduled-options": {
+          "decoded": {
+            "version": 1,
+            "id": 3009961948,
+            "kind": "ack",
+            "fields": {
+              "context": 8705,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "true",
+                    "support": [
+                      "local-1",
+                      "local-2",
+                      "local-3"
+                    ],
+                    "bind": {
+                      "?when": 1796256000
+                    }
+                  },
+                  {
+                    "state": "true",
+                    "support": [
+                      "local-1",
+                      "local-2",
+                      "local-4"
+                    ],
+                    "bind": {
+                      "?when": 1796259600
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "当前有效的除霜计划中的这台冰箱的下一次除霜排期",
+                        1796313600
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796313600
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 293,
+          "original_speed_seconds": 140.58,
+          "sha256": "7482108d7921d92c7110fae31659f873f7b7dc001dbf0ecbeb85a12850daae8d"
+        },
+        "one-time-disputed": {
+          "decoded": {
+            "version": 1,
+            "id": 2744133584,
+            "kind": "ack",
+            "fields": {
+              "context": 8705,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "both",
+                    "support": [
+                      "local-1",
+                      "local-2",
+                      "local-3"
+                    ],
+                    "refute": [
+                      "local-4"
+                    ],
+                    "bind": {
+                      "?when": 1796256000
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "当前有效的除霜计划中的这台冰箱的下一次除霜排期",
+                        1796259600
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796259600
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "当前有效的除霜计划中的这台冰箱的下一次除霜排期",
+                        1796313600
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796313600
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 376,
+          "original_speed_seconds": 145.86,
+          "sha256": "0d1ba182e83599e3fadd5c16ff65e26a489bde4a5007a6ce4091e9f19b42f74c"
+        },
+        "only-time-revoked": {
+          "decoded": {
+            "version": 1,
+            "id": 2619440654,
+            "kind": "ack",
+            "fields": {
+              "context": 8705,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "false",
+                    "refute": [
+                      "local-3"
+                    ],
+                    "bind": {
+                      "?when": 1796256000
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "当前有效的除霜计划中的这台冰箱的下一次除霜排期",
+                        1796259600
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796259600
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "当前有效的除霜计划中的这台冰箱的下一次除霜排期",
+                        1796313600
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796313600
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 344,
+          "original_speed_seconds": 137.94,
+          "sha256": "a097ed2db0184c43d9ada493502b09076d4704e6be3edeb68aecb9b7cb9b8810"
+        },
+        "actual-start-without-schedule": {
+          "decoded": {
+            "version": 1,
+            "id": 1534418333,
+            "kind": "ack",
+            "fields": {
+              "context": 8705,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "当前有效的除霜计划中的这台冰箱的下一次除霜排期",
+                        1796256000
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796256000
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "当前有效的除霜计划中的这台冰箱的下一次除霜排期",
+                        1796259600
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796259600
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "当前有效的除霜计划中的这台冰箱的下一次除霜排期",
+                        1796313600
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796313600
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 427,
+          "original_speed_seconds": 130.02,
+          "sha256": "377f3e75a033ca492ebae6f2c1aaed9dfd9a554ec0a5d08cc0df8e77aa87c6e1"
+        },
+        "next-midnight": {
+          "decoded": {
+            "version": 1,
+            "id": 1178588802,
+            "kind": "ack",
+            "fields": {
+              "context": 8705,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "当前有效的除霜计划中的这台冰箱的下一次除霜排期",
+                        1796256000
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796256000
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "当前有效的除霜计划中的这台冰箱的下一次除霜排期",
+                        1796259600
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796259600
+                    }
+                  },
+                  {
+                    "state": "true",
+                    "support": [
+                      "local-1",
+                      "local-2",
+                      "local-3"
+                    ],
+                    "bind": {
+                      "?when": 1796313600
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 360,
+          "original_speed_seconds": 143.22,
+          "sha256": "e714f1d640510494b52bd86d336ad7679f4ea92468b38d0b53d477eb1bbbf569"
+        },
+        "previous-timetable-with-active-row": {
+          "decoded": {
+            "version": 1,
+            "id": 100783595,
+            "kind": "ack",
+            "fields": {
+              "context": 8705,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "当前有效的除霜计划中的这台冰箱的下一次除霜排期",
+                        1796256000
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796256000
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "当前有效的除霜计划中的这台冰箱的下一次除霜排期",
+                        1796259600
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796259600
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "当前有效的除霜计划中的这台冰箱的下一次除霜排期",
+                        1796313600
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796313600
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 427,
+          "original_speed_seconds": 132.66,
+          "sha256": "c83073c3955678876aca67fc60676bebd09be3e12511c1aedb8e31f44794cfe6"
+        },
+        "other-trip-same-time": {
+          "decoded": {
+            "version": 1,
+            "id": 3717471811,
+            "kind": "ack",
+            "fields": {
+              "context": 8705,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "当前有效的除霜计划中的这台冰箱的下一次除霜排期",
+                        1796256000
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796256000
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "当前有效的除霜计划中的这台冰箱的下一次除霜排期",
+                        1796259600
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796259600
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "当前有效的除霜计划中的这台冰箱的下一次除霜排期",
+                        1796313600
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796313600
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 427,
+          "original_speed_seconds": 132.66,
+          "sha256": "b4d7964067b0216fc2abfa7344d0aaee545392b5e09b77a3f22530950eb61bcf"
+        },
+        "no-recorded-evidence": {
+          "decoded": {
+            "version": 1,
+            "id": 493401585,
+            "kind": "ack",
+            "fields": {
+              "context": 8705,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "listed_in",
+                        "当前有效的除霜计划中的这台冰箱的下一次除霜排期",
+                        "当前有效的除霜计划"
+                      ],
+                      [
+                        "scheduled_for",
+                        "当前有效的除霜计划中的这台冰箱的下一次除霜排期",
+                        1796256000
+                      ],
+                      [
+                        "version_of",
+                        "当前有效的除霜计划中的这台冰箱的下一次除霜排期",
+                        "这台冰箱的下一次除霜"
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796256000
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "listed_in",
+                        "当前有效的除霜计划中的这台冰箱的下一次除霜排期",
+                        "当前有效的除霜计划"
+                      ],
+                      [
+                        "scheduled_for",
+                        "当前有效的除霜计划中的这台冰箱的下一次除霜排期",
+                        1796259600
+                      ],
+                      [
+                        "version_of",
+                        "当前有效的除霜计划中的这台冰箱的下一次除霜排期",
+                        "这台冰箱的下一次除霜"
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796259600
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "listed_in",
+                        "当前有效的除霜计划中的这台冰箱的下一次除霜排期",
+                        "当前有效的除霜计划"
+                      ],
+                      [
+                        "scheduled_for",
+                        "当前有效的除霜计划中的这台冰箱的下一次除霜排期",
+                        1796313600
+                      ],
+                      [
+                        "version_of",
+                        "当前有效的除霜计划中的这台冰箱的下一次除霜排期",
+                        "这台冰箱的下一次除霜"
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796313600
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 1099,
+          "original_speed_seconds": 166.98,
+          "sha256": "0f7eaca03779d7a8b159ab5eebaac2533c23850d6f6e1ca55d4479c225e62c8f"
+        }
+      },
+      "mismatched_scope": {
+        "decoded": {
+          "version": 1,
+          "id": 1442406230,
+          "kind": "error",
+          "fields": {
+            "context": 8705,
+            "detail": "domain-mismatch"
+          }
+        },
+        "canonical_packet_bytes": 38,
+        "original_speed_seconds": 34.98,
+        "sha256": "f75496351e8c119e9683c32c115984d966a64bb9668e5902e24f4ac57e807134"
+      }
+    },
+    {
+      "id": "12-12",
+      "text": "你什么时候开始养猫的？",
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 8706,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "happens",
+                  "所查的开始养猫事件"
+                ],
+                [
+                  "instance_of",
+                  "所查的开始养猫事件",
+                  "开始饲养猫"
+                ],
+                [
+                  "agent_of",
+                  "当前问话的受话人",
+                  "所查的开始养猫事件"
+                ],
+                [
+                  "has_step",
+                  "受话人的养猫经历",
+                  "所查的开始养猫事件"
+                ],
+                [
+                  "measured",
+                  "所查的开始养猫事件",
+                  "该照料者养猫起点的顺位",
+                  1,
+                  "次"
+                ],
+                [
+                  "occurs_at",
+                  "所查的开始养猫事件",
+                  "?when"
+                ]
+              ],
+              "bind": {
+                "?when": "times"
+              }
+            },
+            "x-awlp-domains": "01b0a77dc0ba8a7a9f9422d03b035b6f",
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 512,
+        "original_speed_seconds": 306.9,
+        "sha256": "faf601cbd9dfd2beb3d863226fcda0b6ada1f01d961af957d7debbd14435d593"
+      },
+      "trials": {
+        "recorded-answer": {
+          "decoded": {
+            "version": 1,
+            "id": 3235401697,
+            "kind": "ack",
+            "fields": {
+              "context": 8706,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "true",
+                    "support": [
+                      "local-1",
+                      "local-2",
+                      "local-3",
+                      "local-4",
+                      "local-5",
+                      "local-6"
+                    ],
+                    "bind": {
+                      "?when": 100
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "occurs_at",
+                        "所查的开始养猫事件",
+                        200
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 200
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "occurs_at",
+                        "所查的开始养猫事件",
+                        300
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 300
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 276,
+          "original_speed_seconds": 106.26,
+          "sha256": "01bbd1f6faeadc9382445956eb389bf47b05049e7a7675b582d3f3ac3669d095"
+        },
+        "two-unreconciled-times": {
+          "decoded": {
+            "version": 1,
+            "id": 2034491389,
+            "kind": "ack",
+            "fields": {
+              "context": 8706,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "true",
+                    "support": [
+                      "local-1",
+                      "local-2",
+                      "local-3",
+                      "local-4",
+                      "local-5",
+                      "local-6"
+                    ],
+                    "bind": {
+                      "?when": 100
+                    }
+                  },
+                  {
+                    "state": "true",
+                    "support": [
+                      "local-1",
+                      "local-2",
+                      "local-3",
+                      "local-4",
+                      "local-5",
+                      "local-7"
+                    ],
+                    "bind": {
+                      "?when": 200
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "occurs_at",
+                        "所查的开始养猫事件",
+                        300
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 300
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 283,
+          "original_speed_seconds": 103.62,
+          "sha256": "bbef08da39ca3e7c9d2e5f54ec8852024a7b8678469af1c25433dfe2bb60f511"
+        },
+        "time-disputed": {
+          "decoded": {
+            "version": 1,
+            "id": 914627211,
+            "kind": "ack",
+            "fields": {
+              "context": 8706,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "both",
+                    "support": [
+                      "local-1",
+                      "local-2",
+                      "local-3",
+                      "local-4",
+                      "local-5",
+                      "local-6"
+                    ],
+                    "refute": [
+                      "local-7"
+                    ],
+                    "bind": {
+                      "?when": 100
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "occurs_at",
+                        "所查的开始养猫事件",
+                        200
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 200
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "occurs_at",
+                        "所查的开始养猫事件",
+                        300
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 300
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 292,
+          "original_speed_seconds": 108.9,
+          "sha256": "e1c141e3ec39f71e452508828b4fb92bcdc73c382ba79362218ac2a7ed8f380e"
+        },
+        "time-explicitly-excluded": {
+          "decoded": {
+            "version": 1,
+            "id": 919607435,
+            "kind": "ack",
+            "fields": {
+              "context": 8706,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "false",
+                    "refute": [
+                      "local-6"
+                    ],
+                    "bind": {
+                      "?when": 100
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "occurs_at",
+                        "所查的开始养猫事件",
+                        200
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 200
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "occurs_at",
+                        "所查的开始养猫事件",
+                        300
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 300
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 236,
+          "original_speed_seconds": 93.06,
+          "sha256": "45314ffaef8c669a8046c948e4066f12d7202e768b6eaa9aa911d9ce7b6048ac"
+        },
+        "evidence-absent": {
+          "decoded": {
+            "version": 1,
+            "id": 2181451044,
+            "kind": "ack",
+            "fields": {
+              "context": 8706,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "当前问话的受话人",
+                        "所查的开始养猫事件"
+                      ],
+                      [
+                        "happens",
+                        "所查的开始养猫事件"
+                      ],
+                      [
+                        "has_step",
+                        "受话人的养猫经历",
+                        "所查的开始养猫事件"
+                      ],
+                      [
+                        "instance_of",
+                        "所查的开始养猫事件",
+                        "开始饲养猫"
+                      ],
+                      [
+                        "measured",
+                        "所查的开始养猫事件",
+                        "该照料者养猫起点的顺位",
+                        1,
+                        "次"
+                      ],
+                      [
+                        "occurs_at",
+                        "所查的开始养猫事件",
+                        100
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 100
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "当前问话的受话人",
+                        "所查的开始养猫事件"
+                      ],
+                      [
+                        "happens",
+                        "所查的开始养猫事件"
+                      ],
+                      [
+                        "has_step",
+                        "受话人的养猫经历",
+                        "所查的开始养猫事件"
+                      ],
+                      [
+                        "instance_of",
+                        "所查的开始养猫事件",
+                        "开始饲养猫"
+                      ],
+                      [
+                        "measured",
+                        "所查的开始养猫事件",
+                        "该照料者养猫起点的顺位",
+                        1,
+                        "次"
+                      ],
+                      [
+                        "occurs_at",
+                        "所查的开始养猫事件",
+                        200
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 200
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "当前问话的受话人",
+                        "所查的开始养猫事件"
+                      ],
+                      [
+                        "happens",
+                        "所查的开始养猫事件"
+                      ],
+                      [
+                        "has_step",
+                        "受话人的养猫经历",
+                        "所查的开始养猫事件"
+                      ],
+                      [
+                        "instance_of",
+                        "所查的开始养猫事件",
+                        "开始饲养猫"
+                      ],
+                      [
+                        "measured",
+                        "所查的开始养猫事件",
+                        "该照料者养猫起点的顺位",
+                        1,
+                        "次"
+                      ],
+                      [
+                        "occurs_at",
+                        "所查的开始养猫事件",
+                        300
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 300
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 1162,
+          "original_speed_seconds": 222.42,
+          "sha256": "d4f0ad047e1f1cdb2d9dbb8782a971ec69ec7103bc23774ef496a829dc121e12"
+        },
+        "future-adoption-plan": {
+          "decoded": {
+            "version": 1,
+            "id": 2066407912,
+            "kind": "ack",
+            "fields": {
+              "context": 8706,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "happens",
+                        "所查的开始养猫事件"
+                      ],
+                      [
+                        "occurs_at",
+                        "所查的开始养猫事件",
+                        100
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 100
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "happens",
+                        "所查的开始养猫事件"
+                      ],
+                      [
+                        "occurs_at",
+                        "所查的开始养猫事件",
+                        200
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 200
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "happens",
+                        "所查的开始养猫事件"
+                      ],
+                      [
+                        "occurs_at",
+                        "所查的开始养猫事件",
+                        300
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 300
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 379,
+          "original_speed_seconds": 100.98,
+          "sha256": "d50f98c73b03e072f589144b0a82ef88d6ec9aab4c26c0208f7cd740fc33d9a5"
+        },
+        "ownership-without-onset": {
+          "decoded": {
+            "version": 1,
+            "id": 3877199051,
+            "kind": "ack",
+            "fields": {
+              "context": 8706,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "当前问话的受话人",
+                        "所查的开始养猫事件"
+                      ],
+                      [
+                        "happens",
+                        "所查的开始养猫事件"
+                      ],
+                      [
+                        "has_step",
+                        "受话人的养猫经历",
+                        "所查的开始养猫事件"
+                      ],
+                      [
+                        "instance_of",
+                        "所查的开始养猫事件",
+                        "开始饲养猫"
+                      ],
+                      [
+                        "measured",
+                        "所查的开始养猫事件",
+                        "该照料者养猫起点的顺位",
+                        1,
+                        "次"
+                      ],
+                      [
+                        "occurs_at",
+                        "所查的开始养猫事件",
+                        100
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 100
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "当前问话的受话人",
+                        "所查的开始养猫事件"
+                      ],
+                      [
+                        "happens",
+                        "所查的开始养猫事件"
+                      ],
+                      [
+                        "has_step",
+                        "受话人的养猫经历",
+                        "所查的开始养猫事件"
+                      ],
+                      [
+                        "instance_of",
+                        "所查的开始养猫事件",
+                        "开始饲养猫"
+                      ],
+                      [
+                        "measured",
+                        "所查的开始养猫事件",
+                        "该照料者养猫起点的顺位",
+                        1,
+                        "次"
+                      ],
+                      [
+                        "occurs_at",
+                        "所查的开始养猫事件",
+                        200
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 200
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "当前问话的受话人",
+                        "所查的开始养猫事件"
+                      ],
+                      [
+                        "happens",
+                        "所查的开始养猫事件"
+                      ],
+                      [
+                        "has_step",
+                        "受话人的养猫经历",
+                        "所查的开始养猫事件"
+                      ],
+                      [
+                        "instance_of",
+                        "所查的开始养猫事件",
+                        "开始饲养猫"
+                      ],
+                      [
+                        "measured",
+                        "所查的开始养猫事件",
+                        "该照料者养猫起点的顺位",
+                        1,
+                        "次"
+                      ],
+                      [
+                        "occurs_at",
+                        "所查的开始养猫事件",
+                        300
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 300
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 1162,
+          "original_speed_seconds": 222.42,
+          "sha256": "adf3055bd2bbf8952c8d840201a6692b382e44a84dd56e08af847f2cf2bab605"
+        },
+        "meeting-without-keeping": {
+          "decoded": {
+            "version": 1,
+            "id": 3044140257,
+            "kind": "ack",
+            "fields": {
+              "context": 8706,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "instance_of",
+                        "所查的开始养猫事件",
+                        "开始饲养猫"
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 100
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "instance_of",
+                        "所查的开始养猫事件",
+                        "开始饲养猫"
+                      ],
+                      [
+                        "occurs_at",
+                        "所查的开始养猫事件",
+                        200
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 200
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "instance_of",
+                        "所查的开始养猫事件",
+                        "开始饲养猫"
+                      ],
+                      [
+                        "occurs_at",
+                        "所查的开始养猫事件",
+                        300
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 300
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 399,
+          "original_speed_seconds": 108.9,
+          "sha256": "fb03f5cedecb306791366919dfa50ffd7f64e61f3540cf8a23755a0378cc19b5"
+        },
+        "different-caregiver": {
+          "decoded": {
+            "version": 1,
+            "id": 47614740,
+            "kind": "ack",
+            "fields": {
+              "context": 8706,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "当前问话的受话人",
+                        "所查的开始养猫事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 100
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "当前问话的受话人",
+                        "所查的开始养猫事件"
+                      ],
+                      [
+                        "occurs_at",
+                        "所查的开始养猫事件",
+                        200
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 200
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "当前问话的受话人",
+                        "所查的开始养猫事件"
+                      ],
+                      [
+                        "occurs_at",
+                        "所查的开始养猫事件",
+                        300
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 300
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 417,
+          "original_speed_seconds": 119.46,
+          "sha256": "cb4cecd4fa6bf370f14f40f5a1975963a2a89d4fea9c4bb3ac3e7fc9344f1ef9"
+        },
+        "later-start-with-another-cat": {
+          "decoded": {
+            "version": 1,
+            "id": 422571298,
+            "kind": "ack",
+            "fields": {
+              "context": 8706,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "measured",
+                        "所查的开始养猫事件",
+                        "该照料者养猫起点的顺位",
+                        1,
+                        "次"
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 100
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "measured",
+                        "所查的开始养猫事件",
+                        "该照料者养猫起点的顺位",
+                        1,
+                        "次"
+                      ],
+                      [
+                        "occurs_at",
+                        "所查的开始养猫事件",
+                        200
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 200
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "measured",
+                        "所查的开始养猫事件",
+                        "该照料者养猫起点的顺位",
+                        1,
+                        "次"
+                      ],
+                      [
+                        "occurs_at",
+                        "所查的开始养猫事件",
+                        300
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 300
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 462,
+          "original_speed_seconds": 132.66,
+          "sha256": "e101cb8bdab77806e94d58b5aae7377cdf2da1943f821542e239bc9741282a87"
+        }
+      },
+      "mismatched_scope": {
+        "decoded": {
+          "version": 1,
+          "id": 2072959389,
+          "kind": "error",
+          "fields": {
+            "context": 8706,
+            "detail": "domain-mismatch"
+          }
+        },
+        "canonical_packet_bytes": 38,
+        "original_speed_seconds": 34.98,
+        "sha256": "aafdfcc6e3a0b1af3acafbe700336c414fc495f977b58fe202f59644e10025ca"
+      }
+    }
+  ]
+}

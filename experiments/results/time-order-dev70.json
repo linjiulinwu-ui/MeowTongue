@@ -1,0 +1,878 @@
+{
+  "version": "0.2.0.dev70",
+  "date": "2026-12-02",
+  "seed": null,
+  "model": "local AWLP reference engine",
+  "candidate_instants": [
+    "2026-12-03T08:00:00+08:00",
+    "2026-12-03T00:00:00Z",
+    "2026-12-03T00:05:00Z"
+  ],
+  "command": [
+    "python",
+    "examples/language/time_order_demo.py"
+  ],
+  "question": {
+    "packet": {
+      "version": 1,
+      "id": 70,
+      "kind": "request",
+      "fields": {
+        "action": "open.language/1",
+        "value": {
+          "act": "ask",
+          "ask": [
+            "before",
+            "结账甲",
+            "退款乙"
+          ]
+        },
+        "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+      }
+    },
+    "wav_sha256": "0f45fac9df6ebd5e174718700c2b4a6b0c29dce7d4e07c186724e9876f8b5301",
+    "canonical_packet_bytes": 122,
+    "original_speed_seconds": 108.9,
+    "semantic_acts": 1,
+    "model_tokens": null
+  },
+  "cases": {
+    "ordered": {
+      "expected": "true",
+      "receiver_knowledge": {
+        "facts": [
+          {
+            "id": "obs:0",
+            "literal": [
+              "ends_at",
+              "结账甲",
+              1796256000
+            ]
+          },
+          {
+            "id": "obs:1",
+            "literal": [
+              "starts_at",
+              "退款乙",
+              1796256300
+            ]
+          }
+        ],
+        "domains": {
+          "order_2abc5d8f96f5ec85d2af": [
+            1796256000,
+            1796256300
+          ]
+        },
+        "rules": [
+          {
+            "id": "order:2abc5d8f96f5ec85d2af:lt",
+            "vars": {
+              "?end": "order_2abc5d8f96f5ec85d2af",
+              "?start": "order_2abc5d8f96f5ec85d2af"
+            },
+            "if": [
+              "and",
+              [
+                "ends_at",
+                "结账甲",
+                "?end"
+              ],
+              [
+                "starts_at",
+                "退款乙",
+                "?start"
+              ],
+              [
+                "lt",
+                "?end",
+                "?start"
+              ]
+            ],
+            "then": [
+              "before",
+              "结账甲",
+              "退款乙"
+            ]
+          },
+          {
+            "id": "order:2abc5d8f96f5ec85d2af:ge",
+            "vars": {
+              "?end": "order_2abc5d8f96f5ec85d2af",
+              "?start": "order_2abc5d8f96f5ec85d2af"
+            },
+            "if": [
+              "and",
+              [
+                "ends_at",
+                "结账甲",
+                "?end"
+              ],
+              [
+                "starts_at",
+                "退款乙",
+                "?start"
+              ],
+              [
+                "ge",
+                "?end",
+                "?start"
+              ]
+            ],
+            "then": [
+              "not",
+              [
+                "before",
+                "结账甲",
+                "退款乙"
+              ]
+            ]
+          }
+        ]
+      },
+      "response": {
+        "packet": {
+          "version": 1,
+          "id": 3513655246,
+          "kind": "ack",
+          "fields": {
+            "context": 70,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "obs:0",
+                "obs:1",
+                "order:2abc5d8f96f5ec85d2af:lt"
+              ]
+            }
+          }
+        },
+        "wav_sha256": "3717cb686e0c1d0896ee2b4c411a0adae9c8aa231bd9300f03e63842ab3f4d77",
+        "canonical_packet_bytes": 90,
+        "original_speed_seconds": 53.46,
+        "semantic_acts": 1,
+        "model_tokens": null
+      }
+    },
+    "equal": {
+      "expected": "false",
+      "receiver_knowledge": {
+        "facts": [
+          {
+            "id": "obs:0",
+            "literal": [
+              "ends_at",
+              "结账甲",
+              1796256300
+            ]
+          },
+          {
+            "id": "obs:1",
+            "literal": [
+              "starts_at",
+              "退款乙",
+              1796256300
+            ]
+          }
+        ],
+        "domains": {
+          "order_2abc5d8f96f5ec85d2af": [
+            1796256000,
+            1796256300
+          ]
+        },
+        "rules": [
+          {
+            "id": "order:2abc5d8f96f5ec85d2af:lt",
+            "vars": {
+              "?end": "order_2abc5d8f96f5ec85d2af",
+              "?start": "order_2abc5d8f96f5ec85d2af"
+            },
+            "if": [
+              "and",
+              [
+                "ends_at",
+                "结账甲",
+                "?end"
+              ],
+              [
+                "starts_at",
+                "退款乙",
+                "?start"
+              ],
+              [
+                "lt",
+                "?end",
+                "?start"
+              ]
+            ],
+            "then": [
+              "before",
+              "结账甲",
+              "退款乙"
+            ]
+          },
+          {
+            "id": "order:2abc5d8f96f5ec85d2af:ge",
+            "vars": {
+              "?end": "order_2abc5d8f96f5ec85d2af",
+              "?start": "order_2abc5d8f96f5ec85d2af"
+            },
+            "if": [
+              "and",
+              [
+                "ends_at",
+                "结账甲",
+                "?end"
+              ],
+              [
+                "starts_at",
+                "退款乙",
+                "?start"
+              ],
+              [
+                "ge",
+                "?end",
+                "?start"
+              ]
+            ],
+            "then": [
+              "not",
+              [
+                "before",
+                "结账甲",
+                "退款乙"
+              ]
+            ]
+          }
+        ]
+      },
+      "response": {
+        "packet": {
+          "version": 1,
+          "id": 1002090111,
+          "kind": "ack",
+          "fields": {
+            "context": 70,
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "obs:0",
+                "obs:1",
+                "order:2abc5d8f96f5ec85d2af:ge"
+              ]
+            }
+          }
+        },
+        "wav_sha256": "c8c2ab83153fff9a4be132f079a05f5437069b7e1c993fcecf3b5523fa0ba749",
+        "canonical_packet_bytes": 91,
+        "original_speed_seconds": 56.1,
+        "semantic_acts": 1,
+        "model_tokens": null
+      }
+    },
+    "reversed": {
+      "expected": "false",
+      "receiver_knowledge": {
+        "facts": [
+          {
+            "id": "obs:0",
+            "literal": [
+              "ends_at",
+              "结账甲",
+              1796256300
+            ]
+          },
+          {
+            "id": "obs:1",
+            "literal": [
+              "starts_at",
+              "退款乙",
+              1796256000
+            ]
+          }
+        ],
+        "domains": {
+          "order_2abc5d8f96f5ec85d2af": [
+            1796256000,
+            1796256300
+          ]
+        },
+        "rules": [
+          {
+            "id": "order:2abc5d8f96f5ec85d2af:lt",
+            "vars": {
+              "?end": "order_2abc5d8f96f5ec85d2af",
+              "?start": "order_2abc5d8f96f5ec85d2af"
+            },
+            "if": [
+              "and",
+              [
+                "ends_at",
+                "结账甲",
+                "?end"
+              ],
+              [
+                "starts_at",
+                "退款乙",
+                "?start"
+              ],
+              [
+                "lt",
+                "?end",
+                "?start"
+              ]
+            ],
+            "then": [
+              "before",
+              "结账甲",
+              "退款乙"
+            ]
+          },
+          {
+            "id": "order:2abc5d8f96f5ec85d2af:ge",
+            "vars": {
+              "?end": "order_2abc5d8f96f5ec85d2af",
+              "?start": "order_2abc5d8f96f5ec85d2af"
+            },
+            "if": [
+              "and",
+              [
+                "ends_at",
+                "结账甲",
+                "?end"
+              ],
+              [
+                "starts_at",
+                "退款乙",
+                "?start"
+              ],
+              [
+                "ge",
+                "?end",
+                "?start"
+              ]
+            ],
+            "then": [
+              "not",
+              [
+                "before",
+                "结账甲",
+                "退款乙"
+              ]
+            ]
+          }
+        ]
+      },
+      "response": {
+        "packet": {
+          "version": 1,
+          "id": 2785978415,
+          "kind": "ack",
+          "fields": {
+            "context": 70,
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "obs:0",
+                "obs:1",
+                "order:2abc5d8f96f5ec85d2af:ge"
+              ]
+            }
+          }
+        },
+        "wav_sha256": "acb5c95027b5b22a7070151c15c34ffe2c836d3fb68692b2c50308db7f01ebae",
+        "canonical_packet_bytes": 91,
+        "original_speed_seconds": 56.1,
+        "semantic_acts": 1,
+        "model_tokens": null
+      }
+    },
+    "schedule_only": {
+      "expected": "unknown",
+      "receiver_knowledge": {
+        "facts": [
+          {
+            "id": "obs:0",
+            "literal": [
+              "scheduled_for",
+              "结账甲",
+              1796256000
+            ]
+          },
+          {
+            "id": "obs:1",
+            "literal": [
+              "scheduled_for",
+              "退款乙",
+              1796256300
+            ]
+          }
+        ],
+        "domains": {
+          "order_2abc5d8f96f5ec85d2af": [
+            1796256000,
+            1796256300
+          ]
+        },
+        "rules": [
+          {
+            "id": "order:2abc5d8f96f5ec85d2af:lt",
+            "vars": {
+              "?end": "order_2abc5d8f96f5ec85d2af",
+              "?start": "order_2abc5d8f96f5ec85d2af"
+            },
+            "if": [
+              "and",
+              [
+                "ends_at",
+                "结账甲",
+                "?end"
+              ],
+              [
+                "starts_at",
+                "退款乙",
+                "?start"
+              ],
+              [
+                "lt",
+                "?end",
+                "?start"
+              ]
+            ],
+            "then": [
+              "before",
+              "结账甲",
+              "退款乙"
+            ]
+          },
+          {
+            "id": "order:2abc5d8f96f5ec85d2af:ge",
+            "vars": {
+              "?end": "order_2abc5d8f96f5ec85d2af",
+              "?start": "order_2abc5d8f96f5ec85d2af"
+            },
+            "if": [
+              "and",
+              [
+                "ends_at",
+                "结账甲",
+                "?end"
+              ],
+              [
+                "starts_at",
+                "退款乙",
+                "?start"
+              ],
+              [
+                "ge",
+                "?end",
+                "?start"
+              ]
+            ],
+            "then": [
+              "not",
+              [
+                "before",
+                "结账甲",
+                "退款乙"
+              ]
+            ]
+          }
+        ]
+      },
+      "response": {
+        "packet": {
+          "version": 1,
+          "id": 3537905294,
+          "kind": "ack",
+          "fields": {
+            "context": 70,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "before",
+                  "结账甲",
+                  "退款乙"
+                ]
+              ]
+            }
+          }
+        },
+        "wav_sha256": "d86b39aac3610620f4ea37b1f651cd142df9f7814f31d2a3e3619c1a95f0cbdc",
+        "canonical_packet_bytes": 79,
+        "original_speed_seconds": 34.98,
+        "semantic_acts": 1,
+        "model_tokens": null
+      }
+    },
+    "missing": {
+      "expected": "unknown",
+      "receiver_knowledge": {
+        "facts": [
+          {
+            "id": "obs:0",
+            "literal": [
+              "ends_at",
+              "结账甲",
+              1796256000
+            ]
+          }
+        ],
+        "domains": {
+          "order_2abc5d8f96f5ec85d2af": [
+            1796256000,
+            1796256300
+          ]
+        },
+        "rules": [
+          {
+            "id": "order:2abc5d8f96f5ec85d2af:lt",
+            "vars": {
+              "?end": "order_2abc5d8f96f5ec85d2af",
+              "?start": "order_2abc5d8f96f5ec85d2af"
+            },
+            "if": [
+              "and",
+              [
+                "ends_at",
+                "结账甲",
+                "?end"
+              ],
+              [
+                "starts_at",
+                "退款乙",
+                "?start"
+              ],
+              [
+                "lt",
+                "?end",
+                "?start"
+              ]
+            ],
+            "then": [
+              "before",
+              "结账甲",
+              "退款乙"
+            ]
+          },
+          {
+            "id": "order:2abc5d8f96f5ec85d2af:ge",
+            "vars": {
+              "?end": "order_2abc5d8f96f5ec85d2af",
+              "?start": "order_2abc5d8f96f5ec85d2af"
+            },
+            "if": [
+              "and",
+              [
+                "ends_at",
+                "结账甲",
+                "?end"
+              ],
+              [
+                "starts_at",
+                "退款乙",
+                "?start"
+              ],
+              [
+                "ge",
+                "?end",
+                "?start"
+              ]
+            ],
+            "then": [
+              "not",
+              [
+                "before",
+                "结账甲",
+                "退款乙"
+              ]
+            ]
+          }
+        ]
+      },
+      "response": {
+        "packet": {
+          "version": 1,
+          "id": 3955197749,
+          "kind": "ack",
+          "fields": {
+            "context": 70,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "before",
+                  "结账甲",
+                  "退款乙"
+                ]
+              ]
+            }
+          }
+        },
+        "wav_sha256": "e7c24a6a527570f80e38fc741e08b5c7bc21f0bf6dbf62123cfab8722c8dae52",
+        "canonical_packet_bytes": 79,
+        "original_speed_seconds": 34.98,
+        "semantic_acts": 1,
+        "model_tokens": null
+      }
+    },
+    "other_event": {
+      "expected": "unknown",
+      "receiver_knowledge": {
+        "facts": [
+          {
+            "id": "obs:0",
+            "literal": [
+              "ends_at",
+              "结账甲",
+              1796256000
+            ]
+          },
+          {
+            "id": "obs:1",
+            "literal": [
+              "starts_at",
+              "退款丙",
+              1796256300
+            ]
+          }
+        ],
+        "domains": {
+          "order_2abc5d8f96f5ec85d2af": [
+            1796256000,
+            1796256300
+          ]
+        },
+        "rules": [
+          {
+            "id": "order:2abc5d8f96f5ec85d2af:lt",
+            "vars": {
+              "?end": "order_2abc5d8f96f5ec85d2af",
+              "?start": "order_2abc5d8f96f5ec85d2af"
+            },
+            "if": [
+              "and",
+              [
+                "ends_at",
+                "结账甲",
+                "?end"
+              ],
+              [
+                "starts_at",
+                "退款乙",
+                "?start"
+              ],
+              [
+                "lt",
+                "?end",
+                "?start"
+              ]
+            ],
+            "then": [
+              "before",
+              "结账甲",
+              "退款乙"
+            ]
+          },
+          {
+            "id": "order:2abc5d8f96f5ec85d2af:ge",
+            "vars": {
+              "?end": "order_2abc5d8f96f5ec85d2af",
+              "?start": "order_2abc5d8f96f5ec85d2af"
+            },
+            "if": [
+              "and",
+              [
+                "ends_at",
+                "结账甲",
+                "?end"
+              ],
+              [
+                "starts_at",
+                "退款乙",
+                "?start"
+              ],
+              [
+                "ge",
+                "?end",
+                "?start"
+              ]
+            ],
+            "then": [
+              "not",
+              [
+                "before",
+                "结账甲",
+                "退款乙"
+              ]
+            ]
+          }
+        ]
+      },
+      "response": {
+        "packet": {
+          "version": 1,
+          "id": 2232868662,
+          "kind": "ack",
+          "fields": {
+            "context": 70,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "before",
+                  "结账甲",
+                  "退款乙"
+                ]
+              ]
+            }
+          }
+        },
+        "wav_sha256": "a48fdf7ab8529335e6bdf6318fc6b2b47f03f135e10a8905f4842eb1a7672148",
+        "canonical_packet_bytes": 79,
+        "original_speed_seconds": 34.98,
+        "semantic_acts": 1,
+        "model_tokens": null
+      }
+    },
+    "conflicting": {
+      "expected": "both",
+      "receiver_knowledge": {
+        "facts": [
+          {
+            "id": "obs:0",
+            "literal": [
+              "ends_at",
+              "结账甲",
+              1796256000
+            ]
+          },
+          {
+            "id": "obs:1",
+            "literal": [
+              "starts_at",
+              "退款乙",
+              1796256300
+            ]
+          },
+          {
+            "id": "obs:2",
+            "literal": [
+              "ends_at",
+              "结账甲",
+              1796256300
+            ]
+          }
+        ],
+        "domains": {
+          "order_2abc5d8f96f5ec85d2af": [
+            1796256000,
+            1796256300
+          ]
+        },
+        "rules": [
+          {
+            "id": "order:2abc5d8f96f5ec85d2af:lt",
+            "vars": {
+              "?end": "order_2abc5d8f96f5ec85d2af",
+              "?start": "order_2abc5d8f96f5ec85d2af"
+            },
+            "if": [
+              "and",
+              [
+                "ends_at",
+                "结账甲",
+                "?end"
+              ],
+              [
+                "starts_at",
+                "退款乙",
+                "?start"
+              ],
+              [
+                "lt",
+                "?end",
+                "?start"
+              ]
+            ],
+            "then": [
+              "before",
+              "结账甲",
+              "退款乙"
+            ]
+          },
+          {
+            "id": "order:2abc5d8f96f5ec85d2af:ge",
+            "vars": {
+              "?end": "order_2abc5d8f96f5ec85d2af",
+              "?start": "order_2abc5d8f96f5ec85d2af"
+            },
+            "if": [
+              "and",
+              [
+                "ends_at",
+                "结账甲",
+                "?end"
+              ],
+              [
+                "starts_at",
+                "退款乙",
+                "?start"
+              ],
+              [
+                "ge",
+                "?end",
+                "?start"
+              ]
+            ],
+            "then": [
+              "not",
+              [
+                "before",
+                "结账甲",
+                "退款乙"
+              ]
+            ]
+          }
+        ]
+      },
+      "response": {
+        "packet": {
+          "version": 1,
+          "id": 1213681127,
+          "kind": "ack",
+          "fields": {
+            "context": 70,
+            "state": "both",
+            "value": {
+              "state": "both",
+              "support": [
+                "obs:0",
+                "obs:1",
+                "order:2abc5d8f96f5ec85d2af:lt"
+              ],
+              "refute": [
+                "obs:1",
+                "obs:2",
+                "order:2abc5d8f96f5ec85d2af:ge"
+              ]
+            }
+          }
+        },
+        "wav_sha256": "65c0621285bd1f97fa88e8d38545340b00ced27e4506e029c313d87a9721c824",
+        "canonical_packet_bytes": 140,
+        "original_speed_seconds": 66.66,
+        "semantic_acts": 1,
+        "model_tokens": null
+      }
+    }
+  }
+}

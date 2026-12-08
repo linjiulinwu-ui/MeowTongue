@@ -1,0 +1,470 @@
+{
+  "ffmpeg": "ffmpeg version 7.1-essentials_build-www.gyan.dev Copyright (c) 2000-2024 the FFmpeg developers",
+  "parameters": {
+    "carrier": "rhythmic-meow",
+    "input_rate": 24000,
+    "codec_pcm_rate": 16000,
+    "leading_samples": 8723,
+    "timing_step_at": 137520,
+    "timing_step_samples": 480,
+    "gain_grid_seconds": 0.25,
+    "gain_cycle": [
+      0.2,
+      1.0,
+      0.45,
+      1.6
+    ],
+    "opus_application": "voip",
+    "opus_vbr": true
+  },
+  "current": {
+    "version": "0.2.0.dev33",
+    "trials": [
+      {
+        "name": "hello",
+        "condition": "padded",
+        "direct": true,
+        "scan": true
+      },
+      {
+        "name": "hello",
+        "condition": "gain",
+        "direct": true,
+        "scan": true
+      },
+      {
+        "name": "hello",
+        "condition": "mute20ms",
+        "direct": true,
+        "scan": true
+      },
+      {
+        "name": "hello",
+        "condition": "drop20ms",
+        "direct": true,
+        "scan": true
+      },
+      {
+        "name": "hello",
+        "condition": "insert20ms",
+        "direct": true,
+        "scan": true,
+        "live": true
+      },
+      {
+        "name": "hello",
+        "condition": "opus-12k",
+        "direct": true,
+        "scan": true
+      },
+      {
+        "name": "hello",
+        "condition": "opus-8k",
+        "direct": true,
+        "scan": true,
+        "live": true
+      },
+      {
+        "name": "ready",
+        "condition": "padded",
+        "direct": true,
+        "scan": true
+      },
+      {
+        "name": "ready",
+        "condition": "gain",
+        "direct": true,
+        "scan": true
+      },
+      {
+        "name": "ready",
+        "condition": "mute20ms",
+        "direct": true,
+        "scan": true
+      },
+      {
+        "name": "ready",
+        "condition": "drop20ms",
+        "direct": true,
+        "scan": true
+      },
+      {
+        "name": "ready",
+        "condition": "insert20ms",
+        "direct": true,
+        "scan": true,
+        "live": true
+      },
+      {
+        "name": "ready",
+        "condition": "opus-12k",
+        "direct": true,
+        "scan": true
+      },
+      {
+        "name": "ready",
+        "condition": "opus-8k",
+        "direct": true,
+        "scan": true,
+        "live": true
+      },
+      {
+        "name": "correction",
+        "condition": "padded",
+        "direct": true,
+        "scan": true
+      },
+      {
+        "name": "correction",
+        "condition": "gain",
+        "direct": true,
+        "scan": true
+      },
+      {
+        "name": "correction",
+        "condition": "mute20ms",
+        "direct": true,
+        "scan": true
+      },
+      {
+        "name": "correction",
+        "condition": "drop20ms",
+        "direct": true,
+        "scan": true
+      },
+      {
+        "name": "correction",
+        "condition": "insert20ms",
+        "direct": true,
+        "scan": true,
+        "live": true
+      },
+      {
+        "name": "correction",
+        "condition": "opus-12k",
+        "direct": true,
+        "scan": true
+      },
+      {
+        "name": "correction",
+        "condition": "opus-8k",
+        "direct": true,
+        "scan": true,
+        "live": true
+      },
+      {
+        "name": "grounded",
+        "condition": "padded",
+        "direct": true,
+        "scan": true
+      },
+      {
+        "name": "grounded",
+        "condition": "gain",
+        "direct": true,
+        "scan": true
+      },
+      {
+        "name": "grounded",
+        "condition": "mute20ms",
+        "direct": true,
+        "scan": true
+      },
+      {
+        "name": "grounded",
+        "condition": "drop20ms",
+        "direct": true,
+        "scan": true
+      },
+      {
+        "name": "grounded",
+        "condition": "insert20ms",
+        "direct": true,
+        "scan": true,
+        "live": true
+      },
+      {
+        "name": "grounded",
+        "condition": "opus-12k",
+        "direct": true,
+        "scan": true
+      },
+      {
+        "name": "grounded",
+        "condition": "opus-8k",
+        "direct": true,
+        "scan": true,
+        "live": true
+      },
+      {
+        "name": "conditional-text",
+        "condition": "padded",
+        "direct": true,
+        "scan": true
+      },
+      {
+        "name": "conditional-text",
+        "condition": "gain",
+        "direct": true,
+        "scan": true
+      },
+      {
+        "name": "conditional-text",
+        "condition": "mute20ms",
+        "direct": true,
+        "scan": true
+      },
+      {
+        "name": "conditional-text",
+        "condition": "drop20ms",
+        "direct": true,
+        "scan": true
+      },
+      {
+        "name": "conditional-text",
+        "condition": "insert20ms",
+        "direct": true,
+        "scan": true,
+        "live": true
+      },
+      {
+        "name": "conditional-text",
+        "condition": "opus-12k",
+        "direct": true,
+        "scan": true
+      },
+      {
+        "name": "conditional-text",
+        "condition": "opus-8k",
+        "direct": true,
+        "scan": true,
+        "live": true
+      }
+    ]
+  },
+  "reference": {
+    "version": "0.2.0.dev32",
+    "trials": [
+      {
+        "name": "hello",
+        "condition": "padded",
+        "direct": true,
+        "scan": true
+      },
+      {
+        "name": "hello",
+        "condition": "gain",
+        "direct": true,
+        "scan": true
+      },
+      {
+        "name": "hello",
+        "condition": "mute20ms",
+        "direct": true,
+        "scan": true
+      },
+      {
+        "name": "hello",
+        "condition": "drop20ms",
+        "direct": false,
+        "scan": true
+      },
+      {
+        "name": "hello",
+        "condition": "insert20ms",
+        "direct": false,
+        "scan": false,
+        "live": false
+      },
+      {
+        "name": "hello",
+        "condition": "opus-12k",
+        "direct": true,
+        "scan": true
+      },
+      {
+        "name": "hello",
+        "condition": "opus-8k",
+        "direct": false,
+        "scan": false,
+        "live": false
+      },
+      {
+        "name": "ready",
+        "condition": "padded",
+        "direct": true,
+        "scan": true
+      },
+      {
+        "name": "ready",
+        "condition": "gain",
+        "direct": true,
+        "scan": true
+      },
+      {
+        "name": "ready",
+        "condition": "mute20ms",
+        "direct": true,
+        "scan": true
+      },
+      {
+        "name": "ready",
+        "condition": "drop20ms",
+        "direct": false,
+        "scan": true
+      },
+      {
+        "name": "ready",
+        "condition": "insert20ms",
+        "direct": false,
+        "scan": false,
+        "live": false
+      },
+      {
+        "name": "ready",
+        "condition": "opus-12k",
+        "direct": true,
+        "scan": true
+      },
+      {
+        "name": "ready",
+        "condition": "opus-8k",
+        "direct": false,
+        "scan": true,
+        "live": true
+      },
+      {
+        "name": "correction",
+        "condition": "padded",
+        "direct": true,
+        "scan": true
+      },
+      {
+        "name": "correction",
+        "condition": "gain",
+        "direct": true,
+        "scan": true
+      },
+      {
+        "name": "correction",
+        "condition": "mute20ms",
+        "direct": true,
+        "scan": true
+      },
+      {
+        "name": "correction",
+        "condition": "drop20ms",
+        "direct": false,
+        "scan": true
+      },
+      {
+        "name": "correction",
+        "condition": "insert20ms",
+        "direct": false,
+        "scan": false,
+        "live": false
+      },
+      {
+        "name": "correction",
+        "condition": "opus-12k",
+        "direct": true,
+        "scan": true
+      },
+      {
+        "name": "correction",
+        "condition": "opus-8k",
+        "direct": false,
+        "scan": false,
+        "live": false
+      },
+      {
+        "name": "grounded",
+        "condition": "padded",
+        "direct": true,
+        "scan": true
+      },
+      {
+        "name": "grounded",
+        "condition": "gain",
+        "direct": true,
+        "scan": true
+      },
+      {
+        "name": "grounded",
+        "condition": "mute20ms",
+        "direct": true,
+        "scan": true
+      },
+      {
+        "name": "grounded",
+        "condition": "drop20ms",
+        "direct": false,
+        "scan": true
+      },
+      {
+        "name": "grounded",
+        "condition": "insert20ms",
+        "direct": false,
+        "scan": false,
+        "live": false
+      },
+      {
+        "name": "grounded",
+        "condition": "opus-12k",
+        "direct": true,
+        "scan": true
+      },
+      {
+        "name": "grounded",
+        "condition": "opus-8k",
+        "direct": true,
+        "scan": true,
+        "live": true
+      },
+      {
+        "name": "conditional-text",
+        "condition": "padded",
+        "direct": true,
+        "scan": true
+      },
+      {
+        "name": "conditional-text",
+        "condition": "gain",
+        "direct": true,
+        "scan": true
+      },
+      {
+        "name": "conditional-text",
+        "condition": "mute20ms",
+        "direct": true,
+        "scan": true
+      },
+      {
+        "name": "conditional-text",
+        "condition": "drop20ms",
+        "direct": false,
+        "scan": true
+      },
+      {
+        "name": "conditional-text",
+        "condition": "insert20ms",
+        "direct": false,
+        "scan": false,
+        "live": false
+      },
+      {
+        "name": "conditional-text",
+        "condition": "opus-12k",
+        "direct": true,
+        "scan": true
+      },
+      {
+        "name": "conditional-text",
+        "condition": "opus-8k",
+        "direct": true,
+        "scan": true,
+        "live": true
+      }
+    ]
+  }
+}

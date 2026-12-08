@@ -1,0 +1,339 @@
+{
+  "version": "0.2.0.dev97",
+  "date": "2026-12-04",
+  "seed": null,
+  "model": "independent local AWLP reference receiver",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "runs/language-dev97/verify_measurements.py"
+  ],
+  "words": {
+    "光通量": "oewn-15312722-n",
+    "取样率": "oewn-15307250-n"
+  },
+  "question": {
+    "decoded": {
+      "version": 1,
+      "id": 9701,
+      "kind": "request",
+      "fields": {
+        "action": "open.language/1",
+        "value": {
+          "act": "ask",
+          "ask": [
+            "and",
+            [
+              "instance_of",
+              "灯具读数",
+              "oewn-15312722-n"
+            ],
+            [
+              "instance_of",
+              "录音读数",
+              "oewn-15307250-n"
+            ],
+            [
+              "measured",
+              "灯具读数",
+              "光量",
+              600,
+              "流明"
+            ],
+            [
+              "measured",
+              "录音读数",
+              "采样频率",
+              48000,
+              "每秒"
+            ]
+          ]
+        },
+        "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+      }
+    },
+    "canonical_packet_bytes": 271,
+    "original_speed_seconds": 203.94,
+    "sha256": "b2c3e4e287fc16441c51b964af0cda25ef1b8dade48863861bfa5de3124a9dde"
+  },
+  "trials": {
+    "matching": {
+      "expected": "true",
+      "receiver_facts": [
+        {
+          "id": "record:1",
+          "literal": [
+            "instance_of",
+            "灯具读数",
+            "oewn-15312722-n"
+          ]
+        },
+        {
+          "id": "record:2",
+          "literal": [
+            "instance_of",
+            "录音读数",
+            "oewn-15307250-n"
+          ]
+        },
+        {
+          "id": "record:3",
+          "literal": [
+            "measured",
+            "灯具读数",
+            "光量",
+            600,
+            "流明"
+          ]
+        },
+        {
+          "id": "record:4",
+          "literal": [
+            "measured",
+            "录音读数",
+            "采样频率",
+            48000,
+            "每秒"
+          ]
+        }
+      ],
+      "reply": {
+        "decoded": {
+          "version": 1,
+          "id": 1593535367,
+          "kind": "ack",
+          "fields": {
+            "context": 9701,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "record:1",
+                "record:2",
+                "record:3",
+                "record:4"
+              ]
+            }
+          }
+        },
+        "canonical_packet_bytes": 86,
+        "original_speed_seconds": 40.26,
+        "sha256": "ff34f9fb1cce84c40df1d812c68b6030c2c7fb0f1720e79c6ab73c115e95dc05"
+      }
+    },
+    "swapped-kinds": {
+      "expected": "unknown",
+      "receiver_facts": [
+        {
+          "id": "record:1",
+          "literal": [
+            "instance_of",
+            "灯具读数",
+            "oewn-15307250-n"
+          ]
+        },
+        {
+          "id": "record:2",
+          "literal": [
+            "instance_of",
+            "录音读数",
+            "oewn-15312722-n"
+          ]
+        },
+        {
+          "id": "record:3",
+          "literal": [
+            "measured",
+            "灯具读数",
+            "光量",
+            600,
+            "流明"
+          ]
+        },
+        {
+          "id": "record:4",
+          "literal": [
+            "measured",
+            "录音读数",
+            "采样频率",
+            48000,
+            "每秒"
+          ]
+        }
+      ],
+      "reply": {
+        "decoded": {
+          "version": 1,
+          "id": 1853973286,
+          "kind": "ack",
+          "fields": {
+            "context": 9701,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "instance_of",
+                  "录音读数",
+                  "oewn-15307250-n"
+                ],
+                [
+                  "instance_of",
+                  "灯具读数",
+                  "oewn-15312722-n"
+                ]
+              ]
+            }
+          }
+        },
+        "canonical_packet_bytes": 137,
+        "original_speed_seconds": 71.94,
+        "sha256": "2d8a52a4a8e45aa65ac1c1297d57d69bca41fb19e9466dd91058d6dadfaab577"
+      }
+    },
+    "refuted-flux": {
+      "expected": "false",
+      "receiver_facts": [
+        {
+          "id": "record:1",
+          "literal": [
+            "instance_of",
+            "灯具读数",
+            "oewn-15312722-n"
+          ]
+        },
+        {
+          "id": "record:2",
+          "literal": [
+            "instance_of",
+            "录音读数",
+            "oewn-15307250-n"
+          ]
+        },
+        {
+          "id": "record:3",
+          "literal": [
+            "not",
+            [
+              "measured",
+              "灯具读数",
+              "光量",
+              600,
+              "流明"
+            ]
+          ]
+        },
+        {
+          "id": "record:4",
+          "literal": [
+            "measured",
+            "录音读数",
+            "采样频率",
+            48000,
+            "每秒"
+          ]
+        }
+      ],
+      "reply": {
+        "decoded": {
+          "version": 1,
+          "id": 496197770,
+          "kind": "ack",
+          "fields": {
+            "context": 9701,
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "record:3"
+              ]
+            }
+          }
+        },
+        "canonical_packet_bytes": 60,
+        "original_speed_seconds": 24.42,
+        "sha256": "ae9acf9c5207b4c2c650bc149840a2dac0343cde4e0f659d6e8ad62817a8ede8"
+      }
+    },
+    "disputed-flux": {
+      "expected": "both",
+      "receiver_facts": [
+        {
+          "id": "record:1",
+          "literal": [
+            "instance_of",
+            "灯具读数",
+            "oewn-15312722-n"
+          ]
+        },
+        {
+          "id": "record:2",
+          "literal": [
+            "instance_of",
+            "录音读数",
+            "oewn-15307250-n"
+          ]
+        },
+        {
+          "id": "record:3",
+          "literal": [
+            "measured",
+            "灯具读数",
+            "光量",
+            600,
+            "流明"
+          ]
+        },
+        {
+          "id": "record:4",
+          "literal": [
+            "measured",
+            "录音读数",
+            "采样频率",
+            48000,
+            "每秒"
+          ]
+        },
+        {
+          "id": "record:5",
+          "literal": [
+            "not",
+            [
+              "measured",
+              "灯具读数",
+              "光量",
+              600,
+              "流明"
+            ]
+          ]
+        }
+      ],
+      "reply": {
+        "decoded": {
+          "version": 1,
+          "id": 1627727621,
+          "kind": "ack",
+          "fields": {
+            "context": 9701,
+            "state": "both",
+            "value": {
+              "state": "both",
+              "support": [
+                "record:1",
+                "record:2",
+                "record:3",
+                "record:4"
+              ],
+              "refute": [
+                "record:5"
+              ]
+            }
+          }
+        },
+        "canonical_packet_bytes": 103,
+        "original_speed_seconds": 42.9,
+        "sha256": "1acb25f76084ac764e4e13716cb9339985cfea68619a83fd45938107048a1f57"
+      }
+    }
+  }
+}

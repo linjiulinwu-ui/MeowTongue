@@ -1,0 +1,73 @@
+{
+  "version": "0.2.0.dev75",
+  "date": "2026-12-02",
+  "seed": null,
+  "model": "installed AWLP dev74 reference engine",
+  "receiver_version": "0.2.0.dev74",
+  "command": "With PYTHONPATH=runs/language-dev74/installed, python runs/language-dev75/verify_legacy.py",
+  "both_qualified_frames_unchanged": true,
+  "new_request_frame_unchanged": true,
+  "qualified_evidence": {
+    "clock": {
+      "clock": {
+        "context": 751,
+        "state": "true",
+        "value": {
+          "state": "true",
+          "support": [
+            "located-on-bench",
+            "observed-clock"
+          ]
+        }
+      },
+      "gauge": {
+        "context": 751,
+        "state": "unknown",
+        "value": {
+          "state": "unknown",
+          "need": [
+            [
+              "instance_of",
+              "零件甲",
+              "oewn-03487606-n"
+            ]
+          ]
+        }
+      }
+    },
+    "gauge": {
+      "clock": {
+        "context": 752,
+        "state": "unknown",
+        "value": {
+          "state": "unknown",
+          "need": [
+            [
+              "instance_of",
+              "零件甲",
+              "oewn-03821934-n"
+            ]
+          ]
+        }
+      },
+      "gauge": {
+        "context": 752,
+        "state": "true",
+        "value": {
+          "state": "true",
+          "support": [
+            "located-on-bench",
+            "observed-gauge"
+          ]
+        }
+      }
+    }
+  },
+  "request_receipt": {
+    "context": 753,
+    "state": "received",
+    "value": {
+      "act": "request"
+    }
+  }
+}

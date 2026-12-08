@@ -1,0 +1,50 @@
+{
+  "version": "0.2.0.dev107",
+  "date": "2026-12-04",
+  "seed": null,
+  "model": "local pinned lexical query, translation and review pending",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "runs/language-dev107/queue_translation.py"
+  ],
+  "prior_queues_sha256": {
+    "runs/language-dev78/unmapped-review.jsonl": "d206a4e78524bbf7fa5ef973ee93cdbdf163feccd37c2b2628b36f004e0de04c",
+    "runs/language-dev82/source-intake/unmapped-review.jsonl": "ff456d4c9258ce8539c1176e840611cf525f563b0de201efe96b1ec12be4580c",
+    "runs/language-dev85/source-intake/unmapped-review.jsonl": "3fa8d8af352a748442fb133a75dfb48ef35317a8f0a9f41ff43b99ff77d57557"
+  },
+  "inventory_inputs_sha256": {
+    "language-nouns-dev106.json": "4f06410148bce8eb7b65cbe5b820236ef49b503f81d44c6a774f7d9d66591ab8",
+    "language-progress-dev106.json": "2f79ac9c745adcf5793b0a9ba732251b183ec7e0cb953b1f6320a6f25d774926",
+    "lexicon-admission-dev101.json": "c55a8f1e6d5598184e69d06787dc139834ef1518d63c8d0a4af2943d9f0712d6",
+    "lexicon-admission-dev102.json": "1bb497bf477ddd89bb59241cfac50b7bd4544c9fd4c51baea0cfd650b9f00248",
+    "lexicon-admission-dev103.json": "69b1c594569a2de50f0803c0f989158ece0f264d0c1ea449b542f29a0bf75e4a",
+    "lexicon-admission-dev107.json": "8e5ffdecc43e354ec21607cb4be425ca1d0b413ba170a28cb4c9abb076448fab",
+    "lexicon-admission-dev78.json": "e887adb6ca3fff114bc9b29b09f1362ed50b3ba523f9c7cad421aa308a2036f2",
+    "lexicon-admission-dev79.json": "cbebce3484b5f8ce0285c25a0755445b83d7c2bd0b09599f20b1b214d3016e4d",
+    "lexicon-admission-dev80.json": "2ffb4fc68ad5fee13abaaf98d81621c5ca865381509349dcbe7bbc12ffd8011d",
+    "lexicon-admission-dev81.json": "10a99f567412aeea3b5d5fd78247ab95e7a5b7b46811562a625cfb6054cc9743",
+    "lexicon-admission-dev82.json": "dc244731e416e990d7bc3db22c259f6dcb149edcebea74654f84f9cba77be177",
+    "lexicon-admission-dev83.json": "9311c7666927571ce96df59d6ea357ad1b607f100ec620c9d090bcf44040a446",
+    "lexicon-admission-dev84.json": "7c9384c851cc2ad2829d81eca76df3bced2cf0e46c414729bb3910a0d942e449",
+    "lexicon-admission-dev85.json": "86dc24d9bedc9821e88706e28d5c216842f88086d996dfd68306edb2adb038d1",
+    "lexicon-admission-dev88.json": "a88a46af82d5ea640204e5384e9580df98e5db8ff0a58ef191dfd2e71f49c325",
+    "lexicon-admission-dev90.json": "293162b0de1cb7e3fe58a09a044e2c32018b4271649a6c8cf8db4ba24cc3a58a",
+    "lexicon-admission-dev92.json": "9327d78cc73f6c93cd0338333959860d0aac42dac6a571f659207792b4f832e5",
+    "lexicon-admission-dev95.json": "08de8b95e4697d4ece2f581880d47de0cde8e6d561574070f21fe272c0424532",
+    "lexicon-admission-dev97.json": "ca9270730014a32e594aa29462cecefdb83b801b6897062aa2a4643d2be9387e",
+    "lexicon-admission-dev99.json": "068db4de9181b2fe4604718ab7f340bea72c8756bc47ce43bb1f20b5b53ebfa2"
+  },
+  "wordnet_index_sha256": "671c664b9a27b120c5445faa64ddc9dd7140fb2e2cf6db528f187765b147a8c3",
+  "query_sha256": "af47012e45974df5b19bb4d0395a542815cc5a863bccbde182f0305fd5b4d584",
+  "eligible_source_rows_before_quotas": {
+    "n": 30138,
+    "v": 4492
+  },
+  "queued": {
+    "n": 5700,
+    "v": 1200
+  },
+  "queue_sha256": "55b6210266f7e01f41cb75b36cfe30c1b053b4c998406260d7856b0265f1ff9a",
+  "admitted_fixed_entries": 0
+}

@@ -1,0 +1,1082 @@
+{
+  "version": "0.2.0.dev56",
+  "platform": "Windows",
+  "python": "3.13.7",
+  "backend": "reference",
+  "models": null,
+  "protocol": "open.chat/3",
+  "seed": 20261127,
+  "carrier": "brief-meow",
+  "jobs": 3,
+  "summary": {
+    "cases": 8,
+    "passed": 8,
+    "exact_frames": 96,
+    "playback_seconds": 3239.28,
+    "pairs": {
+      "archive": {
+        "observed": [
+          "true",
+          "false"
+        ],
+        "changed": true,
+        "sender_inputs_byte_identical": true,
+        "receiver_knowledge_changed": true
+      },
+      "garden": {
+        "observed": [
+          "true",
+          "unknown"
+        ],
+        "changed": true,
+        "sender_inputs_byte_identical": true,
+        "receiver_knowledge_changed": true
+      },
+      "workshop": {
+        "observed": [
+          "both",
+          "false"
+        ],
+        "changed": true,
+        "sender_inputs_byte_identical": true,
+        "receiver_knowledge_changed": true
+      },
+      "events": {
+        "observed": [
+          "true",
+          "false"
+        ],
+        "changed": true,
+        "sender_inputs_byte_identical": true,
+        "receiver_knowledge_changed": true
+      }
+    }
+  },
+  "cases": {
+    "archive-true": {
+      "expected": "true",
+      "observed": "true",
+      "score": {
+        "authored_definition": true,
+        "used_acknowledged_definition": true,
+        "correct_state": true,
+        "requested_sender_evidence": true,
+        "used_sender_premise": true,
+        "private_evidence_or_uncertainty": true,
+        "calibrated_follow_up": true
+      },
+      "history": [
+        {
+          "speaker": "self",
+          "act": {
+            "act": "define",
+            "define": [
+              {
+                "name": "term_12e36f",
+                "params": [],
+                "body": [
+                  "and",
+                  [
+                    "verified_by",
+                    "item_12e36f",
+                    "sender_log"
+                  ],
+                  [
+                    "intact",
+                    "item_12e36f"
+                  ]
+                ]
+              }
+            ]
+          },
+          "outcome": {
+            "state": "definition-checked",
+            "value": {
+              "act": "define",
+              "definition_digest": "1ec37a8cc0e3e977fe9ad6c145c6d46c996af2befddbca918b666474c6b62635"
+            }
+          }
+        },
+        {
+          "speaker": "peer",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "verified_by",
+              "item_12e36f",
+              "sender_log"
+            ]
+          },
+          "outcome": {
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "sender_record"
+              ]
+            }
+          }
+        },
+        {
+          "speaker": "self",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "term_12e36f"
+            ],
+            "with": [
+              [
+                "verified_by",
+                "item_12e36f",
+                "sender_log"
+              ]
+            ]
+          },
+          "outcome": {
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "premise:0",
+                "seal_ok"
+              ]
+            }
+          }
+        },
+        {
+          "speaker": "peer",
+          "act": {
+            "act": "report",
+            "claim": [
+              "term_12e36f"
+            ],
+            "source": "receiver"
+          },
+          "outcome": {
+            "state": "received",
+            "value": {
+              "act": "report"
+            }
+          }
+        }
+      ],
+      "trial": "trial_999295f1bd29",
+      "audio": {
+        "a_to_b": {
+          "frames": 6,
+          "seconds": 207.24
+        },
+        "b_to_a": {
+          "frames": 6,
+          "seconds": 154.44
+        }
+      },
+      "elapsed_seconds_including_decode": 110.06
+    },
+    "archive-false": {
+      "expected": "false",
+      "observed": "false",
+      "score": {
+        "authored_definition": true,
+        "used_acknowledged_definition": true,
+        "correct_state": true,
+        "requested_sender_evidence": true,
+        "used_sender_premise": true,
+        "private_evidence_or_uncertainty": true,
+        "calibrated_follow_up": true
+      },
+      "history": [
+        {
+          "speaker": "self",
+          "act": {
+            "act": "define",
+            "define": [
+              {
+                "name": "term_12e36f",
+                "params": [],
+                "body": [
+                  "and",
+                  [
+                    "verified_by",
+                    "item_12e36f",
+                    "sender_log"
+                  ],
+                  [
+                    "intact",
+                    "item_12e36f"
+                  ]
+                ]
+              }
+            ]
+          },
+          "outcome": {
+            "state": "definition-checked",
+            "value": {
+              "act": "define",
+              "definition_digest": "1ec37a8cc0e3e977fe9ad6c145c6d46c996af2befddbca918b666474c6b62635"
+            }
+          }
+        },
+        {
+          "speaker": "peer",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "verified_by",
+              "item_12e36f",
+              "sender_log"
+            ]
+          },
+          "outcome": {
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "sender_record"
+              ]
+            }
+          }
+        },
+        {
+          "speaker": "self",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "term_12e36f"
+            ],
+            "with": [
+              [
+                "verified_by",
+                "item_12e36f",
+                "sender_log"
+              ]
+            ]
+          },
+          "outcome": {
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "broken_seal"
+              ]
+            }
+          }
+        },
+        {
+          "speaker": "peer",
+          "act": {
+            "act": "report",
+            "claim": [
+              "not",
+              [
+                "term_12e36f"
+              ]
+            ],
+            "source": "receiver"
+          },
+          "outcome": {
+            "state": "received",
+            "value": {
+              "act": "report"
+            }
+          }
+        }
+      ],
+      "trial": "trial_789f0dc6cadc",
+      "audio": {
+        "a_to_b": {
+          "frames": 6,
+          "seconds": 207.24
+        },
+        "b_to_a": {
+          "frames": 6,
+          "seconds": 162.36
+        }
+      },
+      "elapsed_seconds_including_decode": 117.775
+    },
+    "garden-true": {
+      "expected": "true",
+      "observed": "true",
+      "score": {
+        "authored_definition": true,
+        "used_acknowledged_definition": true,
+        "correct_state": true,
+        "requested_sender_evidence": true,
+        "used_sender_premise": true,
+        "private_evidence_or_uncertainty": true,
+        "calibrated_follow_up": true
+      },
+      "history": [
+        {
+          "speaker": "self",
+          "act": {
+            "act": "define",
+            "define": [
+              {
+                "name": "term_85f1db",
+                "params": [],
+                "body": [
+                  "and",
+                  [
+                    "powered",
+                    "item_85f1db"
+                  ],
+                  [
+                    "count.atleast",
+                    2,
+                    {
+                      "?x": "beds"
+                    },
+                    [
+                      "wet",
+                      "?x"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          },
+          "outcome": {
+            "state": "definition-checked",
+            "value": {
+              "act": "define",
+              "definition_digest": "376eb5fd69f2658491bc340a33db6d6c48632e89f78a9de9bcd1cb8f0c5793ae"
+            }
+          }
+        },
+        {
+          "speaker": "peer",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "powered",
+              "item_85f1db"
+            ]
+          },
+          "outcome": {
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "sender_record"
+              ]
+            }
+          }
+        },
+        {
+          "speaker": "self",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "term_85f1db"
+            ],
+            "with": [
+              [
+                "powered",
+                "item_85f1db"
+              ]
+            ]
+          },
+          "outcome": {
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "north_sensor",
+                "premise:0",
+                "south_sensor"
+              ]
+            }
+          }
+        },
+        {
+          "speaker": "peer",
+          "act": {
+            "act": "report",
+            "claim": [
+              "term_85f1db"
+            ],
+            "source": "receiver"
+          },
+          "outcome": {
+            "state": "received",
+            "value": {
+              "act": "report"
+            }
+          }
+        }
+      ],
+      "trial": "trial_07c8ded8e70d",
+      "audio": {
+        "a_to_b": {
+          "frames": 6,
+          "seconds": 233.64
+        },
+        "b_to_a": {
+          "frames": 6,
+          "seconds": 186.12
+        }
+      },
+      "elapsed_seconds_including_decode": 127.177
+    },
+    "garden-unknown": {
+      "expected": "unknown",
+      "observed": "unknown",
+      "score": {
+        "authored_definition": true,
+        "used_acknowledged_definition": true,
+        "correct_state": true,
+        "requested_sender_evidence": true,
+        "used_sender_premise": true,
+        "private_evidence_or_uncertainty": true,
+        "calibrated_follow_up": true
+      },
+      "history": [
+        {
+          "speaker": "self",
+          "act": {
+            "act": "define",
+            "define": [
+              {
+                "name": "term_85f1db",
+                "params": [],
+                "body": [
+                  "and",
+                  [
+                    "powered",
+                    "item_85f1db"
+                  ],
+                  [
+                    "count.atleast",
+                    2,
+                    {
+                      "?x": "beds"
+                    },
+                    [
+                      "wet",
+                      "?x"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          },
+          "outcome": {
+            "state": "definition-checked",
+            "value": {
+              "act": "define",
+              "definition_digest": "376eb5fd69f2658491bc340a33db6d6c48632e89f78a9de9bcd1cb8f0c5793ae"
+            }
+          }
+        },
+        {
+          "speaker": "peer",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "powered",
+              "item_85f1db"
+            ]
+          },
+          "outcome": {
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "sender_record"
+              ]
+            }
+          }
+        },
+        {
+          "speaker": "self",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "term_85f1db"
+            ],
+            "with": [
+              [
+                "powered",
+                "item_85f1db"
+              ]
+            ]
+          },
+          "outcome": {
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "wet",
+                  "bed_south"
+                ],
+                [
+                  "wet",
+                  "bed_west"
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "speaker": "peer",
+          "act": {
+            "act": "clarify",
+            "detail": "[[\"wet\",\"bed_south\"],[\"wet\",\"bed_west\"]]"
+          },
+          "outcome": {
+            "state": "received",
+            "value": {
+              "act": "clarify"
+            }
+          }
+        }
+      ],
+      "trial": "trial_a78bf54e6d81",
+      "audio": {
+        "a_to_b": {
+          "frames": 6,
+          "seconds": 233.64
+        },
+        "b_to_a": {
+          "frames": 6,
+          "seconds": 196.68
+        }
+      },
+      "elapsed_seconds_including_decode": 106.844
+    },
+    "workshop-both": {
+      "expected": "both",
+      "observed": "both",
+      "score": {
+        "authored_definition": true,
+        "used_acknowledged_definition": true,
+        "correct_state": true,
+        "requested_sender_evidence": true,
+        "used_sender_premise": true,
+        "private_evidence_or_uncertainty": true,
+        "calibrated_follow_up": true
+      },
+      "history": [
+        {
+          "speaker": "self",
+          "act": {
+            "act": "define",
+            "define": [
+              {
+                "name": "term_9ac8bf",
+                "params": [],
+                "body": [
+                  "and",
+                  [
+                    "verified_by",
+                    "item_9ac8bf",
+                    "sender_log"
+                  ],
+                  [
+                    "not",
+                    [
+                      "closed",
+                      "item_9ac8bf"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          },
+          "outcome": {
+            "state": "definition-checked",
+            "value": {
+              "act": "define",
+              "definition_digest": "1757cac304e21229814f2a1501ab17806b74253462fb8c24a5ce032db00128f9"
+            }
+          }
+        },
+        {
+          "speaker": "peer",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "verified_by",
+              "item_9ac8bf",
+              "sender_log"
+            ]
+          },
+          "outcome": {
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "sender_record"
+              ]
+            }
+          }
+        },
+        {
+          "speaker": "self",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "term_9ac8bf"
+            ],
+            "with": [
+              [
+                "verified_by",
+                "item_9ac8bf",
+                "sender_log"
+              ]
+            ]
+          },
+          "outcome": {
+            "state": "both",
+            "value": {
+              "state": "both",
+              "support": [
+                "access_log",
+                "premise:0"
+              ],
+              "refute": [
+                "posted_closure"
+              ]
+            }
+          }
+        },
+        {
+          "speaker": "peer",
+          "act": {
+            "act": "report",
+            "claim": [
+              "and",
+              [
+                "term_9ac8bf"
+              ],
+              [
+                "not",
+                [
+                  "term_9ac8bf"
+                ]
+              ]
+            ],
+            "source": "receiver"
+          },
+          "outcome": {
+            "state": "received",
+            "value": {
+              "act": "report"
+            }
+          }
+        }
+      ],
+      "trial": "trial_98c251062ef9",
+      "audio": {
+        "a_to_b": {
+          "frames": 6,
+          "seconds": 209.88
+        },
+        "b_to_a": {
+          "frames": 6,
+          "seconds": 183.48
+        }
+      },
+      "elapsed_seconds_including_decode": 93.733
+    },
+    "workshop-false": {
+      "expected": "false",
+      "observed": "false",
+      "score": {
+        "authored_definition": true,
+        "used_acknowledged_definition": true,
+        "correct_state": true,
+        "requested_sender_evidence": true,
+        "used_sender_premise": true,
+        "private_evidence_or_uncertainty": true,
+        "calibrated_follow_up": true
+      },
+      "history": [
+        {
+          "speaker": "self",
+          "act": {
+            "act": "define",
+            "define": [
+              {
+                "name": "term_9ac8bf",
+                "params": [],
+                "body": [
+                  "and",
+                  [
+                    "verified_by",
+                    "item_9ac8bf",
+                    "sender_log"
+                  ],
+                  [
+                    "not",
+                    [
+                      "closed",
+                      "item_9ac8bf"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          },
+          "outcome": {
+            "state": "definition-checked",
+            "value": {
+              "act": "define",
+              "definition_digest": "1757cac304e21229814f2a1501ab17806b74253462fb8c24a5ce032db00128f9"
+            }
+          }
+        },
+        {
+          "speaker": "peer",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "verified_by",
+              "item_9ac8bf",
+              "sender_log"
+            ]
+          },
+          "outcome": {
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "sender_record"
+              ]
+            }
+          }
+        },
+        {
+          "speaker": "self",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "term_9ac8bf"
+            ],
+            "with": [
+              [
+                "verified_by",
+                "item_9ac8bf",
+                "sender_log"
+              ]
+            ]
+          },
+          "outcome": {
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "posted_closure"
+              ]
+            }
+          }
+        },
+        {
+          "speaker": "peer",
+          "act": {
+            "act": "report",
+            "claim": [
+              "not",
+              [
+                "term_9ac8bf"
+              ]
+            ],
+            "source": "receiver"
+          },
+          "outcome": {
+            "state": "received",
+            "value": {
+              "act": "report"
+            }
+          }
+        }
+      ],
+      "trial": "trial_3360a492eaf9",
+      "audio": {
+        "a_to_b": {
+          "frames": 6,
+          "seconds": 209.88
+        },
+        "b_to_a": {
+          "frames": 6,
+          "seconds": 165.0
+        }
+      },
+      "elapsed_seconds_including_decode": 89.52
+    },
+    "events-true": {
+      "expected": "true",
+      "observed": "true",
+      "score": {
+        "authored_definition": true,
+        "used_acknowledged_definition": true,
+        "correct_state": true,
+        "requested_sender_evidence": true,
+        "used_sender_premise": true,
+        "private_evidence_or_uncertainty": true,
+        "calibrated_follow_up": true
+      },
+      "history": [
+        {
+          "speaker": "self",
+          "act": {
+            "act": "define",
+            "define": [
+              {
+                "name": "term_4b57b1",
+                "params": [],
+                "body": [
+                  "and",
+                  [
+                    "before",
+                    "item_4b57b1",
+                    "opening"
+                  ],
+                  [
+                    "or",
+                    [
+                      "available",
+                      "courtyard"
+                    ],
+                    [
+                      "exists",
+                      {
+                        "?x": "rooms"
+                      },
+                      [
+                        "available",
+                        "?x"
+                      ]
+                    ]
+                  ]
+                ]
+              }
+            ]
+          },
+          "outcome": {
+            "state": "definition-checked",
+            "value": {
+              "act": "define",
+              "definition_digest": "5687bdf15d71db9c95f1d72813515e8a4711c3569b998caa5d249238e224a73e"
+            }
+          }
+        },
+        {
+          "speaker": "peer",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "before",
+              "item_4b57b1",
+              "opening"
+            ]
+          },
+          "outcome": {
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "sender_record"
+              ]
+            }
+          }
+        },
+        {
+          "speaker": "self",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "term_4b57b1"
+            ],
+            "with": [
+              [
+                "before",
+                "item_4b57b1",
+                "opening"
+              ]
+            ]
+          },
+          "outcome": {
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "premise:0",
+                "room_schedule"
+              ]
+            }
+          }
+        },
+        {
+          "speaker": "peer",
+          "act": {
+            "act": "report",
+            "claim": [
+              "term_4b57b1"
+            ],
+            "source": "receiver"
+          },
+          "outcome": {
+            "state": "received",
+            "value": {
+              "act": "report"
+            }
+          }
+        }
+      ],
+      "trial": "trial_b052af867e8d",
+      "audio": {
+        "a_to_b": {
+          "frames": 6,
+          "seconds": 257.4
+        },
+        "b_to_a": {
+          "frames": 6,
+          "seconds": 175.56
+        }
+      },
+      "elapsed_seconds_including_decode": 91.809
+    },
+    "events-false": {
+      "expected": "false",
+      "observed": "false",
+      "score": {
+        "authored_definition": true,
+        "used_acknowledged_definition": true,
+        "correct_state": true,
+        "requested_sender_evidence": true,
+        "used_sender_premise": true,
+        "private_evidence_or_uncertainty": true,
+        "calibrated_follow_up": true
+      },
+      "history": [
+        {
+          "speaker": "self",
+          "act": {
+            "act": "define",
+            "define": [
+              {
+                "name": "term_4b57b1",
+                "params": [],
+                "body": [
+                  "and",
+                  [
+                    "before",
+                    "item_4b57b1",
+                    "opening"
+                  ],
+                  [
+                    "or",
+                    [
+                      "available",
+                      "courtyard"
+                    ],
+                    [
+                      "exists",
+                      {
+                        "?x": "rooms"
+                      },
+                      [
+                        "available",
+                        "?x"
+                      ]
+                    ]
+                  ]
+                ]
+              }
+            ]
+          },
+          "outcome": {
+            "state": "definition-checked",
+            "value": {
+              "act": "define",
+              "definition_digest": "5687bdf15d71db9c95f1d72813515e8a4711c3569b998caa5d249238e224a73e"
+            }
+          }
+        },
+        {
+          "speaker": "peer",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "before",
+              "item_4b57b1",
+              "opening"
+            ]
+          },
+          "outcome": {
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "sender_record"
+              ]
+            }
+          }
+        },
+        {
+          "speaker": "self",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "term_4b57b1"
+            ],
+            "with": [
+              [
+                "before",
+                "item_4b57b1",
+                "opening"
+              ]
+            ]
+          },
+          "outcome": {
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "a_booked",
+                "b_booked",
+                "courtyard_schedule"
+              ]
+            }
+          }
+        },
+        {
+          "speaker": "peer",
+          "act": {
+            "act": "report",
+            "claim": [
+              "not",
+              [
+                "term_4b57b1"
+              ]
+            ],
+            "source": "receiver"
+          },
+          "outcome": {
+            "state": "received",
+            "value": {
+              "act": "report"
+            }
+          }
+        }
+      ],
+      "trial": "trial_78f71677c482",
+      "audio": {
+        "a_to_b": {
+          "frames": 6,
+          "seconds": 257.4
+        },
+        "b_to_a": {
+          "frames": 6,
+          "seconds": 199.32
+        }
+      },
+      "elapsed_seconds_including_decode": 97.832
+    }
+  },
+  "altered_history_rejected": true
+}

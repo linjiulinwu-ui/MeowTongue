@@ -1,0 +1,96 @@
+{
+  "concepts": 107519,
+  "lemmas": 127311,
+  "lemma_concept_pairs": 185129,
+  "hypernym_edges": 88075,
+  "source": {
+    "edition": "2025",
+    "source_sha256": "9ca6d1dcb75f822fdd66617f7d9da48142ace38dd544d6ad5e2feca1674ad3fe"
+  },
+  "demonstration": {
+    "cat_senses_found": 11,
+    "lexicon": "caacca3048ea884dff4054b36fffd64e",
+    "exchanges": [
+      {
+        "example": "domestic-cat",
+        "question": {
+          "version": 1,
+          "id": 23,
+          "kind": "request",
+          "fields": {
+            "action": "logic.lexical/1",
+            "value": {
+              "ask": [
+                "oewn_kind_of",
+                "oewn-02124272-n",
+                "oewn-01864419-n"
+              ]
+            },
+            "x-awlp-lexicon": "caacca3048ea884dff4054b36fffd64e"
+          }
+        },
+        "reply": {
+          "version": 1,
+          "id": 3003800360,
+          "kind": "ack",
+          "fields": {
+            "context": 23,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "oewn2025:oewn-01864419-n",
+                "oewn2025:oewn-01889397-n",
+                "oewn2025:oewn-02077948-n",
+                "oewn2025:oewn-02123649-n",
+                "oewn2025:oewn-02124272-n"
+              ]
+            }
+          }
+        },
+        "question_seconds": 92.92,
+        "reply_seconds": 103.96
+      },
+      {
+        "example": "tracked-vehicle",
+        "question": {
+          "version": 1,
+          "id": 24,
+          "kind": "request",
+          "fields": {
+            "action": "logic.lexical/1",
+            "value": {
+              "ask": [
+                "oewn_kind_of",
+                "oewn-02986962-n",
+                "oewn-01864419-n"
+              ]
+            },
+            "x-awlp-lexicon": "caacca3048ea884dff4054b36fffd64e"
+          }
+        },
+        "reply": {
+          "version": 1,
+          "id": 1518970641,
+          "kind": "ack",
+          "fields": {
+            "context": 24,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "oewn_kind_of",
+                  "oewn-02986962-n",
+                  "oewn-01864419-n"
+                ]
+              ]
+            }
+          }
+        },
+        "question_seconds": 92.92,
+        "reply_seconds": 81.88
+      }
+    ]
+  }
+}

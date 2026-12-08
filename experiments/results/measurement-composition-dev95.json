@@ -1,0 +1,683 @@
+{
+  "version": "0.2.0.dev95",
+  "date": "2026-12-04",
+  "seed": null,
+  "model_tokens": null,
+  "model": "independent local AWLP reference receiver",
+  "command": [
+    "python",
+    "examples/language/measurement_composition_demo.py"
+  ],
+  "words": {
+    "空速": "oewn-15308651-n",
+    "地速": "oewn-15308893-n",
+    "作细幅调整": "oewn-00303544-v"
+  },
+  "question": {
+    "decoded": {
+      "version": 1,
+      "id": 9510,
+      "kind": "request",
+      "fields": {
+        "action": "open.language/1",
+        "value": {
+          "act": "ask",
+          "ask": [
+            "and",
+            [
+              "instance_of",
+              "同一次记录甲",
+              "oewn-15308651-n"
+            ],
+            [
+              "instance_of",
+              "同一次记录乙",
+              "oewn-15308893-n"
+            ],
+            [
+              "measured",
+              "同一次记录甲",
+              "速度",
+              120,
+              "公里每时"
+            ],
+            [
+              "measured",
+              "同一次记录乙",
+              "速度",
+              100,
+              "公里每时"
+            ],
+            [
+              "instance_of",
+              "模拟仪表本次微调",
+              "oewn-00303544-v"
+            ],
+            [
+              "happens",
+              "模拟仪表本次微调"
+            ],
+            [
+              "has_step",
+              "本次模拟校验方案",
+              "模拟仪表本次微调"
+            ],
+            [
+              "derived_from",
+              "本次模拟校验方案",
+              "同一次记录甲"
+            ]
+          ]
+        },
+        "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+      }
+    },
+    "canonical_packet_bytes": 503,
+    "original_speed_seconds": 280.5,
+    "sha256": "b112e58e3200e3ce8676054d1065b569d362aa4d2699370b817b97cd8fcfab9d"
+  },
+  "trials": {
+    "matching-measurements-and-action": {
+      "expected": "true",
+      "receiver_facts": [
+        {
+          "id": "record:1",
+          "literal": [
+            "instance_of",
+            "同一次记录甲",
+            "oewn-15308651-n"
+          ]
+        },
+        {
+          "id": "record:2",
+          "literal": [
+            "instance_of",
+            "同一次记录乙",
+            "oewn-15308893-n"
+          ]
+        },
+        {
+          "id": "record:3",
+          "literal": [
+            "measured",
+            "同一次记录甲",
+            "速度",
+            120,
+            "公里每时"
+          ]
+        },
+        {
+          "id": "record:4",
+          "literal": [
+            "measured",
+            "同一次记录乙",
+            "速度",
+            100,
+            "公里每时"
+          ]
+        },
+        {
+          "id": "record:5",
+          "literal": [
+            "instance_of",
+            "模拟仪表本次微调",
+            "oewn-00303544-v"
+          ]
+        },
+        {
+          "id": "record:6",
+          "literal": [
+            "happens",
+            "模拟仪表本次微调"
+          ]
+        },
+        {
+          "id": "record:7",
+          "literal": [
+            "has_step",
+            "本次模拟校验方案",
+            "模拟仪表本次微调"
+          ]
+        },
+        {
+          "id": "record:8",
+          "literal": [
+            "derived_from",
+            "本次模拟校验方案",
+            "同一次记录甲"
+          ]
+        }
+      ],
+      "reply": {
+        "decoded": {
+          "version": 1,
+          "id": 712782711,
+          "kind": "ack",
+          "fields": {
+            "context": 9510,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "record:1",
+                "record:2",
+                "record:3",
+                "record:4",
+                "record:5",
+                "record:6",
+                "record:7",
+                "record:8"
+              ]
+            }
+          }
+        },
+        "canonical_packet_bytes": 122,
+        "original_speed_seconds": 50.82,
+        "sha256": "e9e0efa862ca1380badf538a5b709d10a751e746d890bdb4c7b7eaa8efe4a6c2"
+      }
+    },
+    "swapped-reference-frames": {
+      "expected": "unknown",
+      "receiver_facts": [
+        {
+          "id": "record:1",
+          "literal": [
+            "instance_of",
+            "同一次记录甲",
+            "oewn-15308893-n"
+          ]
+        },
+        {
+          "id": "record:2",
+          "literal": [
+            "instance_of",
+            "同一次记录乙",
+            "oewn-15308651-n"
+          ]
+        },
+        {
+          "id": "record:3",
+          "literal": [
+            "measured",
+            "同一次记录甲",
+            "速度",
+            120,
+            "公里每时"
+          ]
+        },
+        {
+          "id": "record:4",
+          "literal": [
+            "measured",
+            "同一次记录乙",
+            "速度",
+            100,
+            "公里每时"
+          ]
+        },
+        {
+          "id": "record:5",
+          "literal": [
+            "instance_of",
+            "模拟仪表本次微调",
+            "oewn-00303544-v"
+          ]
+        },
+        {
+          "id": "record:6",
+          "literal": [
+            "happens",
+            "模拟仪表本次微调"
+          ]
+        },
+        {
+          "id": "record:7",
+          "literal": [
+            "has_step",
+            "本次模拟校验方案",
+            "模拟仪表本次微调"
+          ]
+        },
+        {
+          "id": "record:8",
+          "literal": [
+            "derived_from",
+            "本次模拟校验方案",
+            "同一次记录甲"
+          ]
+        }
+      ],
+      "reply": {
+        "decoded": {
+          "version": 1,
+          "id": 915873099,
+          "kind": "ack",
+          "fields": {
+            "context": 9510,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "instance_of",
+                  "同一次记录乙",
+                  "oewn-15308893-n"
+                ],
+                [
+                  "instance_of",
+                  "同一次记录甲",
+                  "oewn-15308651-n"
+                ]
+              ]
+            }
+          }
+        },
+        "canonical_packet_bytes": 149,
+        "original_speed_seconds": 74.58,
+        "sha256": "7ad4768c63253f8ae13a3b4ab7487914f6942ef4d669770088a9f306424701da"
+      }
+    },
+    "only-scheduled": {
+      "expected": "unknown",
+      "receiver_facts": [
+        {
+          "id": "record:1",
+          "literal": [
+            "instance_of",
+            "同一次记录甲",
+            "oewn-15308651-n"
+          ]
+        },
+        {
+          "id": "record:2",
+          "literal": [
+            "instance_of",
+            "同一次记录乙",
+            "oewn-15308893-n"
+          ]
+        },
+        {
+          "id": "record:3",
+          "literal": [
+            "measured",
+            "同一次记录甲",
+            "速度",
+            120,
+            "公里每时"
+          ]
+        },
+        {
+          "id": "record:4",
+          "literal": [
+            "measured",
+            "同一次记录乙",
+            "速度",
+            100,
+            "公里每时"
+          ]
+        },
+        {
+          "id": "record:5",
+          "literal": [
+            "instance_of",
+            "模拟仪表本次微调",
+            "oewn-00303544-v"
+          ]
+        },
+        {
+          "id": "record:6",
+          "literal": [
+            "scheduled_for",
+            "模拟仪表本次微调",
+            100
+          ]
+        },
+        {
+          "id": "record:7",
+          "literal": [
+            "has_step",
+            "本次模拟校验方案",
+            "模拟仪表本次微调"
+          ]
+        },
+        {
+          "id": "record:8",
+          "literal": [
+            "derived_from",
+            "本次模拟校验方案",
+            "同一次记录甲"
+          ]
+        }
+      ],
+      "reply": {
+        "decoded": {
+          "version": 1,
+          "id": 2359475209,
+          "kind": "ack",
+          "fields": {
+            "context": 9510,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "happens",
+                  "模拟仪表本次微调"
+                ]
+              ]
+            }
+          }
+        },
+        "canonical_packet_bytes": 87,
+        "original_speed_seconds": 48.18,
+        "sha256": "7532098c99df5b5500e2e1d601e713179ad30b1a4b7f99a748faa695d1cf5afe"
+      }
+    },
+    "other-reading-supports-adjustment": {
+      "expected": "unknown",
+      "receiver_facts": [
+        {
+          "id": "record:1",
+          "literal": [
+            "instance_of",
+            "同一次记录甲",
+            "oewn-15308651-n"
+          ]
+        },
+        {
+          "id": "record:2",
+          "literal": [
+            "instance_of",
+            "同一次记录乙",
+            "oewn-15308893-n"
+          ]
+        },
+        {
+          "id": "record:3",
+          "literal": [
+            "measured",
+            "同一次记录甲",
+            "速度",
+            120,
+            "公里每时"
+          ]
+        },
+        {
+          "id": "record:4",
+          "literal": [
+            "measured",
+            "同一次记录乙",
+            "速度",
+            100,
+            "公里每时"
+          ]
+        },
+        {
+          "id": "record:5",
+          "literal": [
+            "instance_of",
+            "模拟仪表本次微调",
+            "oewn-00303544-v"
+          ]
+        },
+        {
+          "id": "record:6",
+          "literal": [
+            "happens",
+            "模拟仪表本次微调"
+          ]
+        },
+        {
+          "id": "record:7",
+          "literal": [
+            "has_step",
+            "本次模拟校验方案",
+            "模拟仪表本次微调"
+          ]
+        },
+        {
+          "id": "record:8",
+          "literal": [
+            "derived_from",
+            "本次模拟校验方案",
+            "同一次记录乙"
+          ]
+        }
+      ],
+      "reply": {
+        "decoded": {
+          "version": 1,
+          "id": 2554426671,
+          "kind": "ack",
+          "fields": {
+            "context": 9510,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "derived_from",
+                  "本次模拟校验方案",
+                  "同一次记录甲"
+                ]
+              ]
+            }
+          }
+        },
+        "canonical_packet_bytes": 111,
+        "original_speed_seconds": 69.3,
+        "sha256": "aba6aaedd13d70e2d6dcd31581ae3edef5121810d6c417470eca4668186e4f20"
+      }
+    },
+    "airspeed-measurement-refuted": {
+      "expected": "false",
+      "receiver_facts": [
+        {
+          "id": "record:1",
+          "literal": [
+            "instance_of",
+            "同一次记录甲",
+            "oewn-15308651-n"
+          ]
+        },
+        {
+          "id": "record:2",
+          "literal": [
+            "instance_of",
+            "同一次记录乙",
+            "oewn-15308893-n"
+          ]
+        },
+        {
+          "id": "record:3",
+          "literal": [
+            "not",
+            [
+              "measured",
+              "同一次记录甲",
+              "速度",
+              120,
+              "公里每时"
+            ]
+          ]
+        },
+        {
+          "id": "record:4",
+          "literal": [
+            "measured",
+            "同一次记录乙",
+            "速度",
+            100,
+            "公里每时"
+          ]
+        },
+        {
+          "id": "record:5",
+          "literal": [
+            "instance_of",
+            "模拟仪表本次微调",
+            "oewn-00303544-v"
+          ]
+        },
+        {
+          "id": "record:6",
+          "literal": [
+            "happens",
+            "模拟仪表本次微调"
+          ]
+        },
+        {
+          "id": "record:7",
+          "literal": [
+            "has_step",
+            "本次模拟校验方案",
+            "模拟仪表本次微调"
+          ]
+        },
+        {
+          "id": "record:8",
+          "literal": [
+            "derived_from",
+            "本次模拟校验方案",
+            "同一次记录甲"
+          ]
+        }
+      ],
+      "reply": {
+        "decoded": {
+          "version": 1,
+          "id": 1591418003,
+          "kind": "ack",
+          "fields": {
+            "context": 9510,
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "record:3"
+              ]
+            }
+          }
+        },
+        "canonical_packet_bytes": 60,
+        "original_speed_seconds": 24.42,
+        "sha256": "ddbe7b9f65a99e04aabfb8bf1c2304e5ab34b5dccd68766c9831e23f298c9e5c"
+      }
+    },
+    "airspeed-measurement-disputed": {
+      "expected": "both",
+      "receiver_facts": [
+        {
+          "id": "record:1",
+          "literal": [
+            "instance_of",
+            "同一次记录甲",
+            "oewn-15308651-n"
+          ]
+        },
+        {
+          "id": "record:2",
+          "literal": [
+            "instance_of",
+            "同一次记录乙",
+            "oewn-15308893-n"
+          ]
+        },
+        {
+          "id": "record:3",
+          "literal": [
+            "measured",
+            "同一次记录甲",
+            "速度",
+            120,
+            "公里每时"
+          ]
+        },
+        {
+          "id": "record:4",
+          "literal": [
+            "measured",
+            "同一次记录乙",
+            "速度",
+            100,
+            "公里每时"
+          ]
+        },
+        {
+          "id": "record:5",
+          "literal": [
+            "instance_of",
+            "模拟仪表本次微调",
+            "oewn-00303544-v"
+          ]
+        },
+        {
+          "id": "record:6",
+          "literal": [
+            "happens",
+            "模拟仪表本次微调"
+          ]
+        },
+        {
+          "id": "record:7",
+          "literal": [
+            "has_step",
+            "本次模拟校验方案",
+            "模拟仪表本次微调"
+          ]
+        },
+        {
+          "id": "record:8",
+          "literal": [
+            "derived_from",
+            "本次模拟校验方案",
+            "同一次记录甲"
+          ]
+        },
+        {
+          "id": "record:9",
+          "literal": [
+            "not",
+            [
+              "measured",
+              "同一次记录甲",
+              "速度",
+              120,
+              "公里每时"
+            ]
+          ]
+        }
+      ],
+      "reply": {
+        "decoded": {
+          "version": 1,
+          "id": 3327104575,
+          "kind": "ack",
+          "fields": {
+            "context": 9510,
+            "state": "both",
+            "value": {
+              "state": "both",
+              "support": [
+                "record:1",
+                "record:2",
+                "record:3",
+                "record:4",
+                "record:5",
+                "record:6",
+                "record:7",
+                "record:8"
+              ],
+              "refute": [
+                "record:9"
+              ]
+            }
+          }
+        },
+        "canonical_packet_bytes": 139,
+        "original_speed_seconds": 53.46,
+        "sha256": "a05a70f83405f91cdfa78f38b543b5e2b0d62d92bd056123d5a422a510a50f03"
+      }
+    }
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "version": "0.2.0.dev113",
+  "date": "2026-12-07",
+  "seed": null,
+  "model": "deterministic AWLP reference compiler, recorded cat calls",
+  "model_tokens": null,
+  "command": "python -X utf8 experiments/cat_pinyin.py --all-wav",
+  "environment": {
+    "PYTHONPATH": "src;."
+  },
+  "source_sha256": "3751ebe2e0b26c90bc0f14daee3e838284401ca9fc45cd9f6c110a3df613aac2",
+  "syllables": 16,
+  "characters": 3000,
+  "compounds": 91,
+  "pcm_round_trips": 3091,
+  "dictionary_json_bytes": 1240147,
+  "character_audio_seconds": [
+    1.48,
+    3.94
+  ],
+  "compound_audio_seconds": [
+    3.29,
+    8.015
+  ],
+  "inventory": [
+    {
+      "pinyin": "miau",
+      "file": "audio/sound-00.wav",
+      "seconds": 0.42,
+      "recording": "meow-0.wav",
+      "pcm_sha256": "6e570e2da473aeb7d867b24691586274c01c6d6b72c4a97c0ef8a58905592244"
+    },
+    {
+      "pinyin": "miau~",
+      "file": "audio/sound-01.wav",
+      "seconds": 1.24,
+      "recording": "meow-0.wav",
+      "pcm_sha256": "ba2724bfaca9d278815ef0024882a7b63db2052f3e96d8ae1a8b1cbe893c390f"
+    },
+    {
+      "pinyin": "miao",
+      "file": "audio/sound-02.wav",
+      "seconds": 0.42,
+      "recording": "meow-1.wav",
+      "pcm_sha256": "6f616601ae735b204e3c4da1778ddde3fb3e9e223bc438766429712767e70f20"
+    },
+    {
+      "pinyin": "miao~",
+      "file": "audio/sound-03.wav",
+      "seconds": 1.07,
+      "recording": "meow-1.wav",
+      "pcm_sha256": "cb24c991db48c829297439d430f2de5c1c164d3ffe6af675ad95d68a0248ec24"
+    },
+    {
+      "pinyin": "miou",
+      "file": "audio/sound-04.wav",
+      "seconds": 0.42,
+      "recording": "meow-2.wav",
+      "pcm_sha256": "b307e701850c46c69ff46a75a0aa7ffb4f646c2e1d4faf198a576706ea201e73"
+    },
+    {
+      "pinyin": "miou~",
+      "file": "audio/sound-05.wav",
+      "seconds": 0.89,
+      "recording": "meow-2.wav",
+      "pcm_sha256": "2576fb6a6a923079ef57bdf4fded58251d21927389c19428e3bfdecaeb45cbb6"
+    },
+    {
+      "pinyin": "meou",
+      "file": "audio/sound-06.wav",
+      "seconds": 0.42,
+      "recording": "meow-3.wav",
+      "pcm_sha256": "7b9bf3dd538333e0800d85c4dd29b9547df2877ed652eca430ad770cb28fa58a"
+    },
+    {
+      "pinyin": "meou~",
+      "file": "audio/sound-07.wav",
+      "seconds": 0.75,
+      "recording": "meow-3.wav",
+      "pcm_sha256": "a4a94404f2e78b5eb0b5bdfa763031879342f74fc665b288a7e16519286bd224"
+    },
+    {
+      "pinyin": "mau",
+      "file": "audio/sound-08.wav",
+      "seconds": 0.42,
+      "recording": "meow-4.wav",
+      "pcm_sha256": "fb467661a70aa9e303ae5150474dd4d89a5e54efb368eae24f3a385b3bad8e15"
+    },
+    {
+      "pinyin": "mau~",
+      "file": "audio/sound-09.wav",
+      "seconds": 0.94,
+      "recording": "meow-4.wav",
+      "pcm_sha256": "de010d9258878c3be669e897635a3672080c1464d75d2317fa709588b07f73ff"
+    },
+    {
+      "pinyin": "mao",
+      "file": "audio/sound-10.wav",
+      "seconds": 0.42,
+      "recording": "meow-5.wav",
+      "pcm_sha256": "843af7810bce092f5b41694bf4466ffeeeff38913632fb76d0ea209d2c841193"
+    },
+    {
+      "pinyin": "mao~",
+      "file": "audio/sound-11.wav",
+      "seconds": 1.02,
+      "recording": "meow-5.wav",
+      "pcm_sha256": "940192f5b9538fab034e97d1f6944f8fed8614e9f2c1760eee0340481220a4cd"
+    },
+    {
+      "pinyin": "meao",
+      "file": "audio/sound-12.wav",
+      "seconds": 0.42,
+      "recording": "meow-6.wav",
+      "pcm_sha256": "d76c92e57b453263149d2c2af98085e7ce4e9acb550677310f7784f8b6836d35"
+    },
+    {
+      "pinyin": "meao~",
+      "file": "audio/sound-13.wav",
+      "seconds": 0.993,
+      "recording": "meow-6.wav",
+      "pcm_sha256": "3249a36ab811524439bd1d1368eb69c7b969ac40590b0ffea8f4d6eb958426bc"
+    },
+    {
+      "pinyin": "miu",
+      "file": "audio/sound-14.wav",
+      "seconds": 0.42,
+      "recording": "meow-7.wav",
+      "pcm_sha256": "cac5e886328b9884709af7b463fad78ccbefa8073dddb39f8670da5efee45af1"
+    },
+    {
+      "pinyin": "miu~",
+      "file": "audio/sound-15.wav",
+      "seconds": 0.715,
+      "recording": "meow-7.wav",
+      "pcm_sha256": "505172649c7cced3a14e69359720e4c6d6a9f69dd6efa271ce4b555bac45e70c"
+    }
+  ],
+  "wav_files": 3107,
+  "wav_bytes": 350631652,
+  "browser": {
+    "engine": "Chromium via Playwright",
+    "rows": 3091,
+    "syllable_buttons": 16,
+    "font_loaded": true,
+    "tested": [
+      "001",
+      "猫窝"
+    ],
+    "wav_pcm_hashes_match": true,
+    "audio_duration_matches": true,
+    "screenshot": "runs/cat-pinyin/review.png"
+  },
+  "unittest": {
+    "command": "python -m unittest discover -s tests -v",
+    "tests": 381,
+    "seconds": 258.871,
+    "exit_code": 0,
+    "log": "runs/cat-pinyin-unittest.log",
+    "sha256": "81617aef1004aa7bdb2f918dc74cf5b9a18943cde2ff75626d613159076ea096"
+  },
+  "claude_flavor": {
+    "version": "1.0.0",
+    "command": "& \"$env:USERPROFILE/.codex/plugins/claude-flavor/scripts/verify.ps1\" -ProjectRoot runs/cat-pinyin-acceptance",
+    "result": "PASS 2 commands, 1 protected files"
+  }
+}

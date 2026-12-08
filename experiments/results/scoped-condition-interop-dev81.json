@@ -1,0 +1,2173 @@
+{
+  "version": "0.2.0.dev81",
+  "date": "2026-12-02",
+  "seed": null,
+  "model": "offline AWLP dev77 reference engine",
+  "model_tokens": null,
+  "receiver_version": "0.2.0.dev77",
+  "command": "With PYTHONPATH=runs/language-dev77/installed, python runs/language-dev81/verify_legacy.py",
+  "semantic_acts": {
+    "requests": 2,
+    "evidence_replies": 89
+  },
+  "exchanges": [
+    {
+      "id": "01-04",
+      "packets": {
+        "request": {
+          "version": 1,
+          "id": 8110,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "request",
+              "goal": [
+                "and",
+                [
+                  "happens",
+                  "本次去西门抵达"
+                ],
+                [
+                  "instance_of",
+                  "本次去西门抵达",
+                  "oewn-02009962-v"
+                ],
+                [
+                  "agent_of",
+                  "本次受话者",
+                  "本次去西门抵达"
+                ],
+                [
+                  "changes_state",
+                  "本次去西门抵达",
+                  "本次受话者",
+                  "尚未抵达所指西门",
+                  "抵达所指西门"
+                ],
+                [
+                  "happens",
+                  "抵达后准备的等待"
+                ],
+                [
+                  "instance_of",
+                  "抵达后准备的等待",
+                  "oewn-02647547-v"
+                ],
+                [
+                  "agent_of",
+                  "本次受话者",
+                  "抵达后准备的等待"
+                ],
+                [
+                  "located",
+                  "抵达后准备的等待",
+                  "双方所指西门"
+                ],
+                [
+                  "has_goal",
+                  "抵达后准备的等待",
+                  "与本次说话者在西门会合"
+                ],
+                [
+                  "exists.open",
+                  "?arrival_end",
+                  [
+                    "ends_at",
+                    "本次去西门抵达",
+                    "?arrival_end"
+                  ],
+                  [
+                    "exists.open",
+                    "?wait_start",
+                    [
+                      "starts_at",
+                      "抵达后准备的等待",
+                      "?wait_start"
+                    ],
+                    [
+                      "ge",
+                      "?wait_start",
+                      "?arrival_end"
+                    ]
+                  ]
+                ]
+              ],
+              "when": [
+                "and",
+                [
+                  "happens",
+                  "所指前台停止对外服务"
+                ],
+                [
+                  "changes_state",
+                  "所指前台停止对外服务",
+                  "此次办理的前台服务",
+                  "对外办事",
+                  "停止对外办事"
+                ],
+                [
+                  "result_of",
+                  "由所指前台关停形成的状态",
+                  "所指前台停止对外服务"
+                ],
+                [
+                  "valid_for",
+                  "由所指前台关停形成的状态",
+                  "此次办理时间窗"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "when": {
+          "version": 1,
+          "id": 8111,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "happens",
+                  "所指前台停止对外服务"
+                ],
+                [
+                  "changes_state",
+                  "所指前台停止对外服务",
+                  "此次办理的前台服务",
+                  "对外办事",
+                  "停止对外办事"
+                ],
+                [
+                  "result_of",
+                  "由所指前台关停形成的状态",
+                  "所指前台停止对外服务"
+                ],
+                [
+                  "valid_for",
+                  "由所指前台关停形成的状态",
+                  "此次办理时间窗"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "goal": {
+          "version": 1,
+          "id": 8112,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "happens",
+                  "本次去西门抵达"
+                ],
+                [
+                  "instance_of",
+                  "本次去西门抵达",
+                  "oewn-02009962-v"
+                ],
+                [
+                  "agent_of",
+                  "本次受话者",
+                  "本次去西门抵达"
+                ],
+                [
+                  "changes_state",
+                  "本次去西门抵达",
+                  "本次受话者",
+                  "尚未抵达所指西门",
+                  "抵达所指西门"
+                ],
+                [
+                  "happens",
+                  "抵达后准备的等待"
+                ],
+                [
+                  "instance_of",
+                  "抵达后准备的等待",
+                  "oewn-02647547-v"
+                ],
+                [
+                  "agent_of",
+                  "本次受话者",
+                  "抵达后准备的等待"
+                ],
+                [
+                  "located",
+                  "抵达后准备的等待",
+                  "双方所指西门"
+                ],
+                [
+                  "has_goal",
+                  "抵达后准备的等待",
+                  "与本次说话者在西门会合"
+                ],
+                [
+                  "exists.open",
+                  "?arrival_end",
+                  [
+                    "ends_at",
+                    "本次去西门抵达",
+                    "?arrival_end"
+                  ],
+                  [
+                    "exists.open",
+                    "?wait_start",
+                    [
+                      "starts_at",
+                      "抵达后准备的等待",
+                      "?wait_start"
+                    ],
+                    [
+                      "ge",
+                      "?wait_start",
+                      "?arrival_end"
+                    ]
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "goal_counter": {
+          "version": 1,
+          "id": 8113,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "happens",
+                  "本次去西门抵达"
+                ],
+                [
+                  "happens",
+                  "抵达后准备的等待"
+                ],
+                [
+                  "exists.open",
+                  "?arrival_end",
+                  [
+                    "ends_at",
+                    "本次去西门抵达",
+                    "?arrival_end"
+                  ],
+                  [
+                    "exists.open",
+                    "?wait_start",
+                    [
+                      "starts_at",
+                      "抵达后准备的等待",
+                      "?wait_start"
+                    ],
+                    [
+                      "lt",
+                      "?wait_start",
+                      "?arrival_end"
+                    ]
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        }
+      },
+      "receipt": {
+        "context": 8110,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      },
+      "trials": {
+        "closed-before-window-and-still-current": {
+          "when": {
+            "context": 8111,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "local:0",
+                "local:1",
+                "local:2",
+                "local:3"
+              ]
+            }
+          },
+          "goal": {
+            "context": 8112,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "agent_of",
+                  "本次受话者",
+                  "抵达后准备的等待"
+                ],
+                [
+                  "agent_of",
+                  "本次受话者",
+                  "本次去西门抵达"
+                ],
+                [
+                  "changes_state",
+                  "本次去西门抵达",
+                  "本次受话者",
+                  "尚未抵达所指西门",
+                  "抵达所指西门"
+                ],
+                [
+                  "happens",
+                  "抵达后准备的等待"
+                ],
+                [
+                  "happens",
+                  "本次去西门抵达"
+                ],
+                [
+                  "has_goal",
+                  "抵达后准备的等待",
+                  "与本次说话者在西门会合"
+                ],
+                [
+                  "instance_of",
+                  "抵达后准备的等待",
+                  "oewn-02647547-v"
+                ],
+                [
+                  "instance_of",
+                  "本次去西门抵达",
+                  "oewn-02009962-v"
+                ],
+                [
+                  "located",
+                  "抵达后准备的等待",
+                  "双方所指西门"
+                ]
+              ]
+            }
+          },
+          "goal_counter": {
+            "context": 8113,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "happens",
+                  "抵达后准备的等待"
+                ],
+                [
+                  "happens",
+                  "本次去西门抵达"
+                ]
+              ]
+            }
+          }
+        },
+        "closed-earlier-but-reopened": {
+          "when": {
+            "context": 8111,
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "local:3"
+              ]
+            }
+          },
+          "goal": {
+            "context": 8112,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "agent_of",
+                  "本次受话者",
+                  "抵达后准备的等待"
+                ],
+                [
+                  "agent_of",
+                  "本次受话者",
+                  "本次去西门抵达"
+                ],
+                [
+                  "changes_state",
+                  "本次去西门抵达",
+                  "本次受话者",
+                  "尚未抵达所指西门",
+                  "抵达所指西门"
+                ],
+                [
+                  "happens",
+                  "抵达后准备的等待"
+                ],
+                [
+                  "happens",
+                  "本次去西门抵达"
+                ],
+                [
+                  "has_goal",
+                  "抵达后准备的等待",
+                  "与本次说话者在西门会合"
+                ],
+                [
+                  "instance_of",
+                  "抵达后准备的等待",
+                  "oewn-02647547-v"
+                ],
+                [
+                  "instance_of",
+                  "本次去西门抵达",
+                  "oewn-02009962-v"
+                ],
+                [
+                  "located",
+                  "抵达后准备的等待",
+                  "双方所指西门"
+                ]
+              ]
+            }
+          },
+          "goal_counter": {
+            "context": 8113,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "happens",
+                  "抵达后准备的等待"
+                ],
+                [
+                  "happens",
+                  "本次去西门抵达"
+                ]
+              ]
+            }
+          }
+        },
+        "physical-door-shut": {
+          "when": {
+            "context": 8111,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "changes_state",
+                  "所指前台停止对外服务",
+                  "此次办理的前台服务",
+                  "对外办事",
+                  "停止对外办事"
+                ],
+                [
+                  "happens",
+                  "所指前台停止对外服务"
+                ],
+                [
+                  "result_of",
+                  "由所指前台关停形成的状态",
+                  "所指前台停止对外服务"
+                ],
+                [
+                  "valid_for",
+                  "由所指前台关停形成的状态",
+                  "此次办理时间窗"
+                ]
+              ]
+            }
+          },
+          "goal": {
+            "context": 8112,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "agent_of",
+                  "本次受话者",
+                  "抵达后准备的等待"
+                ],
+                [
+                  "agent_of",
+                  "本次受话者",
+                  "本次去西门抵达"
+                ],
+                [
+                  "changes_state",
+                  "本次去西门抵达",
+                  "本次受话者",
+                  "尚未抵达所指西门",
+                  "抵达所指西门"
+                ],
+                [
+                  "happens",
+                  "抵达后准备的等待"
+                ],
+                [
+                  "happens",
+                  "本次去西门抵达"
+                ],
+                [
+                  "has_goal",
+                  "抵达后准备的等待",
+                  "与本次说话者在西门会合"
+                ],
+                [
+                  "instance_of",
+                  "抵达后准备的等待",
+                  "oewn-02647547-v"
+                ],
+                [
+                  "instance_of",
+                  "本次去西门抵达",
+                  "oewn-02009962-v"
+                ],
+                [
+                  "located",
+                  "抵达后准备的等待",
+                  "双方所指西门"
+                ]
+              ]
+            }
+          },
+          "goal_counter": {
+            "context": 8113,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "happens",
+                  "抵达后准备的等待"
+                ],
+                [
+                  "happens",
+                  "本次去西门抵达"
+                ]
+              ]
+            }
+          }
+        },
+        "only-planned-closure": {
+          "when": {
+            "context": 8111,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "changes_state",
+                  "所指前台停止对外服务",
+                  "此次办理的前台服务",
+                  "对外办事",
+                  "停止对外办事"
+                ],
+                [
+                  "happens",
+                  "所指前台停止对外服务"
+                ]
+              ]
+            }
+          },
+          "goal": {
+            "context": 8112,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "agent_of",
+                  "本次受话者",
+                  "抵达后准备的等待"
+                ],
+                [
+                  "agent_of",
+                  "本次受话者",
+                  "本次去西门抵达"
+                ],
+                [
+                  "changes_state",
+                  "本次去西门抵达",
+                  "本次受话者",
+                  "尚未抵达所指西门",
+                  "抵达所指西门"
+                ],
+                [
+                  "happens",
+                  "抵达后准备的等待"
+                ],
+                [
+                  "happens",
+                  "本次去西门抵达"
+                ],
+                [
+                  "has_goal",
+                  "抵达后准备的等待",
+                  "与本次说话者在西门会合"
+                ],
+                [
+                  "instance_of",
+                  "抵达后准备的等待",
+                  "oewn-02647547-v"
+                ],
+                [
+                  "instance_of",
+                  "本次去西门抵达",
+                  "oewn-02009962-v"
+                ],
+                [
+                  "located",
+                  "抵达后准备的等待",
+                  "双方所指西门"
+                ]
+              ]
+            }
+          },
+          "goal_counter": {
+            "context": 8113,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "happens",
+                  "抵达后准备的等待"
+                ],
+                [
+                  "happens",
+                  "本次去西门抵达"
+                ]
+              ]
+            }
+          }
+        },
+        "closure-status-from-another-desk": {
+          "when": {
+            "context": 8111,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "result_of",
+                  "由所指前台关停形成的状态",
+                  "所指前台停止对外服务"
+                ]
+              ]
+            }
+          },
+          "goal": {
+            "context": 8112,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "agent_of",
+                  "本次受话者",
+                  "抵达后准备的等待"
+                ],
+                [
+                  "agent_of",
+                  "本次受话者",
+                  "本次去西门抵达"
+                ],
+                [
+                  "changes_state",
+                  "本次去西门抵达",
+                  "本次受话者",
+                  "尚未抵达所指西门",
+                  "抵达所指西门"
+                ],
+                [
+                  "happens",
+                  "抵达后准备的等待"
+                ],
+                [
+                  "happens",
+                  "本次去西门抵达"
+                ],
+                [
+                  "has_goal",
+                  "抵达后准备的等待",
+                  "与本次说话者在西门会合"
+                ],
+                [
+                  "instance_of",
+                  "抵达后准备的等待",
+                  "oewn-02647547-v"
+                ],
+                [
+                  "instance_of",
+                  "本次去西门抵达",
+                  "oewn-02009962-v"
+                ],
+                [
+                  "located",
+                  "抵达后准备的等待",
+                  "双方所指西门"
+                ]
+              ]
+            }
+          },
+          "goal_counter": {
+            "context": 8113,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "happens",
+                  "抵达后准备的等待"
+                ],
+                [
+                  "happens",
+                  "本次去西门抵达"
+                ]
+              ]
+            }
+          }
+        },
+        "closure-records-disagree": {
+          "when": {
+            "context": 8111,
+            "state": "both",
+            "value": {
+              "state": "both",
+              "support": [
+                "local:0",
+                "local:1",
+                "local:2",
+                "local:3"
+              ],
+              "refute": [
+                "local:4"
+              ]
+            }
+          },
+          "goal": {
+            "context": 8112,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "agent_of",
+                  "本次受话者",
+                  "抵达后准备的等待"
+                ],
+                [
+                  "agent_of",
+                  "本次受话者",
+                  "本次去西门抵达"
+                ],
+                [
+                  "changes_state",
+                  "本次去西门抵达",
+                  "本次受话者",
+                  "尚未抵达所指西门",
+                  "抵达所指西门"
+                ],
+                [
+                  "happens",
+                  "抵达后准备的等待"
+                ],
+                [
+                  "happens",
+                  "本次去西门抵达"
+                ],
+                [
+                  "has_goal",
+                  "抵达后准备的等待",
+                  "与本次说话者在西门会合"
+                ],
+                [
+                  "instance_of",
+                  "抵达后准备的等待",
+                  "oewn-02647547-v"
+                ],
+                [
+                  "instance_of",
+                  "本次去西门抵达",
+                  "oewn-02009962-v"
+                ],
+                [
+                  "located",
+                  "抵达后准备的等待",
+                  "双方所指西门"
+                ]
+              ]
+            }
+          },
+          "goal_counter": {
+            "context": 8113,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "happens",
+                  "抵达后准备的等待"
+                ],
+                [
+                  "happens",
+                  "本次去西门抵达"
+                ]
+              ]
+            }
+          }
+        },
+        "waits-for-speaker-even-if-speaker-never-arrives": {
+          "when": {
+            "context": 8111,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "local:0",
+                "local:1",
+                "local:2",
+                "local:3"
+              ]
+            }
+          },
+          "goal": {
+            "context": 8112,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "local:10",
+                "local:11",
+                "local:12",
+                "local:13",
+                "local:14",
+                "local:4",
+                "local:5",
+                "local:6",
+                "local:7",
+                "local:8",
+                "local:9"
+              ]
+            }
+          },
+          "goal_counter": {
+            "context": 8113,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          }
+        },
+        "west-gate-is-only-nearby": {
+          "when": {
+            "context": 8111,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "local:0",
+                "local:1",
+                "local:2",
+                "local:3"
+              ]
+            }
+          },
+          "goal": {
+            "context": 8112,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "changes_state",
+                  "本次去西门抵达",
+                  "本次受话者",
+                  "尚未抵达所指西门",
+                  "抵达所指西门"
+                ]
+              ]
+            }
+          },
+          "goal_counter": {
+            "context": 8113,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          }
+        },
+        "awaits-another-person": {
+          "when": {
+            "context": 8111,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "local:0",
+                "local:1",
+                "local:2",
+                "local:3"
+              ]
+            }
+          },
+          "goal": {
+            "context": 8112,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "has_goal",
+                  "抵达后准备的等待",
+                  "与本次说话者在西门会合"
+                ]
+              ]
+            }
+          },
+          "goal_counter": {
+            "context": 8113,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          }
+        },
+        "began-waiting-before-arrival": {
+          "when": {
+            "context": 8111,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "local:0",
+                "local:1",
+                "local:2",
+                "local:3"
+              ]
+            }
+          },
+          "goal": {
+            "context": 8112,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          },
+          "goal_counter": {
+            "context": 8113,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "local:13",
+                "local:14",
+                "local:4",
+                "local:8"
+              ]
+            }
+          }
+        },
+        "two-contradictory-starts": {
+          "when": {
+            "context": 8111,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "local:0",
+                "local:1",
+                "local:2",
+                "local:3"
+              ]
+            }
+          },
+          "goal": {
+            "context": 8112,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "local:10",
+                "local:11",
+                "local:12",
+                "local:13",
+                "local:14",
+                "local:4",
+                "local:5",
+                "local:6",
+                "local:7",
+                "local:8",
+                "local:9"
+              ]
+            }
+          },
+          "goal_counter": {
+            "context": 8113,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "local:13",
+                "local:15",
+                "local:4",
+                "local:8"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "04-04",
+      "packets": {
+        "request": {
+          "version": 1,
+          "id": 8120,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "request",
+              "goal": [
+                "and",
+                [
+                  "happens",
+                  "此次手续费核对"
+                ],
+                [
+                  "instance_of",
+                  "此次手续费核对",
+                  "oewn-00654571-v"
+                ],
+                [
+                  "agent_of",
+                  "本次受话执行者",
+                  "此次手续费核对"
+                ],
+                [
+                  "patient_of",
+                  "该快照的双方手续费明细",
+                  "此次手续费核对"
+                ],
+                [
+                  "has_goal",
+                  "此次手续费核对",
+                  "确认该快照手续费明细是否相符"
+                ],
+                [
+                  "has_step",
+                  "本次差额后的下一轮排查",
+                  "此次手续费核对"
+                ],
+                [
+                  "measured",
+                  "此次手续费核对",
+                  "本次差额后的下一轮排查的实际开始顺位",
+                  1,
+                  "顺位"
+                ]
+              ],
+              "when": [
+                "exists.open",
+                "?book",
+                [
+                  "measured",
+                  "该轮同一对账快照",
+                  "当前应核对的账载额",
+                  "?book",
+                  "人民币分"
+                ],
+                [
+                  "exists.open",
+                  "?voucher",
+                  [
+                    "measured",
+                    "该轮同一对账快照",
+                    "当前应核对的凭证额",
+                    "?voucher",
+                    "人民币分"
+                  ],
+                  [
+                    "not",
+                    [
+                      "eq",
+                      "?book",
+                      "?voucher"
+                    ]
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "when": {
+          "version": 1,
+          "id": 8121,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "exists.open",
+                "?book",
+                [
+                  "measured",
+                  "该轮同一对账快照",
+                  "当前应核对的账载额",
+                  "?book",
+                  "人民币分"
+                ],
+                [
+                  "exists.open",
+                  "?voucher",
+                  [
+                    "measured",
+                    "该轮同一对账快照",
+                    "当前应核对的凭证额",
+                    "?voucher",
+                    "人民币分"
+                  ],
+                  [
+                    "not",
+                    [
+                      "eq",
+                      "?book",
+                      "?voucher"
+                    ]
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "goal": {
+          "version": 1,
+          "id": 8122,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "happens",
+                  "此次手续费核对"
+                ],
+                [
+                  "instance_of",
+                  "此次手续费核对",
+                  "oewn-00654571-v"
+                ],
+                [
+                  "agent_of",
+                  "本次受话执行者",
+                  "此次手续费核对"
+                ],
+                [
+                  "patient_of",
+                  "该快照的双方手续费明细",
+                  "此次手续费核对"
+                ],
+                [
+                  "has_goal",
+                  "此次手续费核对",
+                  "确认该快照手续费明细是否相符"
+                ],
+                [
+                  "has_step",
+                  "本次差额后的下一轮排查",
+                  "此次手续费核对"
+                ],
+                [
+                  "measured",
+                  "此次手续费核对",
+                  "本次差额后的下一轮排查的实际开始顺位",
+                  1,
+                  "顺位"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "counter": {
+          "version": 1,
+          "id": 8123,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "exists.open",
+                "?book",
+                [
+                  "measured",
+                  "该轮同一对账快照",
+                  "当前应核对的账载额",
+                  "?book",
+                  "人民币分"
+                ],
+                [
+                  "exists.open",
+                  "?voucher",
+                  [
+                    "measured",
+                    "该轮同一对账快照",
+                    "当前应核对的凭证额",
+                    "?voucher",
+                    "人民币分"
+                  ],
+                  [
+                    "eq",
+                    "?book",
+                    "?voucher"
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "goal_counter": {
+          "version": 1,
+          "id": 8124,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "or",
+                [
+                  "and",
+                  [
+                    "happens",
+                    "此次手续费核对"
+                  ],
+                  [
+                    "has_step",
+                    "本次差额后的下一轮排查",
+                    "此次手续费核对"
+                  ],
+                  [
+                    "exists.open",
+                    "?position",
+                    [
+                      "measured",
+                      "此次手续费核对",
+                      "本次差额后的下一轮排查的实际开始顺位",
+                      "?position",
+                      "顺位"
+                    ],
+                    [
+                      "gt",
+                      "?position",
+                      1
+                    ]
+                  ]
+                ],
+                [
+                  "exists.open",
+                  "?action",
+                  [
+                    "has_step",
+                    "本次差额后的下一轮排查",
+                    "?action"
+                  ],
+                  [
+                    "and",
+                    [
+                      "not",
+                      [
+                        "eq",
+                        "?action",
+                        "此次手续费核对"
+                      ]
+                    ],
+                    [
+                      "happens",
+                      "?action"
+                    ],
+                    [
+                      "measured",
+                      "?action",
+                      "本次差额后的下一轮排查的实际开始顺位",
+                      1,
+                      "顺位"
+                    ]
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        }
+      },
+      "receipt": {
+        "context": 8120,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      },
+      "trials": {
+        "same-snapshot-fee-first": {
+          "when": {
+            "context": 8121,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "local:0",
+                "local:1"
+              ]
+            }
+          },
+          "goal": {
+            "context": 8122,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "local:2",
+                "local:3",
+                "local:4",
+                "local:5",
+                "local:6",
+                "local:7",
+                "local:8"
+              ]
+            }
+          },
+          "counter": {
+            "context": 8123,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          },
+          "goal_counter": {
+            "context": 8124,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          }
+        },
+        "equal-amounts": {
+          "when": {
+            "context": 8121,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          },
+          "goal": {
+            "context": 8122,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "agent_of",
+                  "本次受话执行者",
+                  "此次手续费核对"
+                ],
+                [
+                  "happens",
+                  "此次手续费核对"
+                ],
+                [
+                  "has_goal",
+                  "此次手续费核对",
+                  "确认该快照手续费明细是否相符"
+                ],
+                [
+                  "has_step",
+                  "本次差额后的下一轮排查",
+                  "此次手续费核对"
+                ],
+                [
+                  "instance_of",
+                  "此次手续费核对",
+                  "oewn-00654571-v"
+                ],
+                [
+                  "measured",
+                  "此次手续费核对",
+                  "本次差额后的下一轮排查的实际开始顺位",
+                  1,
+                  "顺位"
+                ],
+                [
+                  "patient_of",
+                  "该快照的双方手续费明细",
+                  "此次手续费核对"
+                ]
+              ]
+            }
+          },
+          "counter": {
+            "context": 8123,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "local:0",
+                "local:1"
+              ]
+            }
+          },
+          "goal_counter": {
+            "context": 8124,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "happens",
+                  "此次手续费核对"
+                ],
+                [
+                  "has_step",
+                  "本次差额后的下一轮排查",
+                  "此次手续费核对"
+                ]
+              ]
+            }
+          }
+        },
+        "conflicting-voucher-records": {
+          "when": {
+            "context": 8121,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "local:0",
+                "local:2"
+              ]
+            }
+          },
+          "goal": {
+            "context": 8122,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "agent_of",
+                  "本次受话执行者",
+                  "此次手续费核对"
+                ],
+                [
+                  "happens",
+                  "此次手续费核对"
+                ],
+                [
+                  "has_goal",
+                  "此次手续费核对",
+                  "确认该快照手续费明细是否相符"
+                ],
+                [
+                  "has_step",
+                  "本次差额后的下一轮排查",
+                  "此次手续费核对"
+                ],
+                [
+                  "instance_of",
+                  "此次手续费核对",
+                  "oewn-00654571-v"
+                ],
+                [
+                  "measured",
+                  "此次手续费核对",
+                  "本次差额后的下一轮排查的实际开始顺位",
+                  1,
+                  "顺位"
+                ],
+                [
+                  "patient_of",
+                  "该快照的双方手续费明细",
+                  "此次手续费核对"
+                ]
+              ]
+            }
+          },
+          "counter": {
+            "context": 8123,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "local:0",
+                "local:1"
+              ]
+            }
+          },
+          "goal_counter": {
+            "context": 8124,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "happens",
+                  "此次手续费核对"
+                ],
+                [
+                  "has_step",
+                  "本次差额后的下一轮排查",
+                  "此次手续费核对"
+                ]
+              ]
+            }
+          }
+        },
+        "only-one-reading": {
+          "when": {
+            "context": 8121,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          },
+          "goal": {
+            "context": 8122,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "agent_of",
+                  "本次受话执行者",
+                  "此次手续费核对"
+                ],
+                [
+                  "happens",
+                  "此次手续费核对"
+                ],
+                [
+                  "has_goal",
+                  "此次手续费核对",
+                  "确认该快照手续费明细是否相符"
+                ],
+                [
+                  "has_step",
+                  "本次差额后的下一轮排查",
+                  "此次手续费核对"
+                ],
+                [
+                  "instance_of",
+                  "此次手续费核对",
+                  "oewn-00654571-v"
+                ],
+                [
+                  "measured",
+                  "此次手续费核对",
+                  "本次差额后的下一轮排查的实际开始顺位",
+                  1,
+                  "顺位"
+                ],
+                [
+                  "patient_of",
+                  "该快照的双方手续费明细",
+                  "此次手续费核对"
+                ]
+              ]
+            }
+          },
+          "counter": {
+            "context": 8123,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          },
+          "goal_counter": {
+            "context": 8124,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "happens",
+                  "此次手续费核对"
+                ],
+                [
+                  "has_step",
+                  "本次差额后的下一轮排查",
+                  "此次手续费核对"
+                ]
+              ]
+            }
+          }
+        },
+        "different-currency": {
+          "when": {
+            "context": 8121,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          },
+          "goal": {
+            "context": 8122,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "agent_of",
+                  "本次受话执行者",
+                  "此次手续费核对"
+                ],
+                [
+                  "happens",
+                  "此次手续费核对"
+                ],
+                [
+                  "has_goal",
+                  "此次手续费核对",
+                  "确认该快照手续费明细是否相符"
+                ],
+                [
+                  "has_step",
+                  "本次差额后的下一轮排查",
+                  "此次手续费核对"
+                ],
+                [
+                  "instance_of",
+                  "此次手续费核对",
+                  "oewn-00654571-v"
+                ],
+                [
+                  "measured",
+                  "此次手续费核对",
+                  "本次差额后的下一轮排查的实际开始顺位",
+                  1,
+                  "顺位"
+                ],
+                [
+                  "patient_of",
+                  "该快照的双方手续费明细",
+                  "此次手续费核对"
+                ]
+              ]
+            }
+          },
+          "counter": {
+            "context": 8123,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          },
+          "goal_counter": {
+            "context": 8124,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "happens",
+                  "此次手续费核对"
+                ],
+                [
+                  "has_step",
+                  "本次差额后的下一轮排查",
+                  "此次手续费核对"
+                ]
+              ]
+            }
+          }
+        },
+        "different-snapshot": {
+          "when": {
+            "context": 8121,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          },
+          "goal": {
+            "context": 8122,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "agent_of",
+                  "本次受话执行者",
+                  "此次手续费核对"
+                ],
+                [
+                  "happens",
+                  "此次手续费核对"
+                ],
+                [
+                  "has_goal",
+                  "此次手续费核对",
+                  "确认该快照手续费明细是否相符"
+                ],
+                [
+                  "has_step",
+                  "本次差额后的下一轮排查",
+                  "此次手续费核对"
+                ],
+                [
+                  "instance_of",
+                  "此次手续费核对",
+                  "oewn-00654571-v"
+                ],
+                [
+                  "measured",
+                  "此次手续费核对",
+                  "本次差额后的下一轮排查的实际开始顺位",
+                  1,
+                  "顺位"
+                ],
+                [
+                  "patient_of",
+                  "该快照的双方手续费明细",
+                  "此次手续费核对"
+                ]
+              ]
+            }
+          },
+          "counter": {
+            "context": 8123,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          },
+          "goal_counter": {
+            "context": 8124,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "happens",
+                  "此次手续费核对"
+                ],
+                [
+                  "has_step",
+                  "本次差额后的下一轮排查",
+                  "此次手续费核对"
+                ]
+              ]
+            }
+          }
+        },
+        "planned-first-no-observed-action": {
+          "when": {
+            "context": 8121,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "local:0",
+                "local:1"
+              ]
+            }
+          },
+          "goal": {
+            "context": 8122,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "happens",
+                  "此次手续费核对"
+                ],
+                [
+                  "measured",
+                  "此次手续费核对",
+                  "本次差额后的下一轮排查的实际开始顺位",
+                  1,
+                  "顺位"
+                ]
+              ]
+            }
+          },
+          "counter": {
+            "context": 8123,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          },
+          "goal_counter": {
+            "context": 8124,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "happens",
+                  "此次手续费核对"
+                ]
+              ]
+            }
+          }
+        },
+        "actual-fee-check-is-second": {
+          "when": {
+            "context": 8121,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "local:0",
+                "local:1"
+              ]
+            }
+          },
+          "goal": {
+            "context": 8122,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "measured",
+                  "此次手续费核对",
+                  "本次差额后的下一轮排查的实际开始顺位",
+                  1,
+                  "顺位"
+                ]
+              ]
+            }
+          },
+          "counter": {
+            "context": 8123,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          },
+          "goal_counter": {
+            "context": 8124,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "local:2",
+                "local:7",
+                "local:8"
+              ]
+            }
+          }
+        },
+        "same-check-has-both-ranks": {
+          "when": {
+            "context": 8121,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "local:0",
+                "local:1"
+              ]
+            }
+          },
+          "goal": {
+            "context": 8122,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "local:2",
+                "local:3",
+                "local:4",
+                "local:5",
+                "local:6",
+                "local:7",
+                "local:8"
+              ]
+            }
+          },
+          "counter": {
+            "context": 8123,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          },
+          "goal_counter": {
+            "context": 8124,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "local:2",
+                "local:7",
+                "local:9"
+              ]
+            }
+          }
+        },
+        "two-actual-steps-claim-first": {
+          "when": {
+            "context": 8121,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "local:0",
+                "local:1"
+              ]
+            }
+          },
+          "goal": {
+            "context": 8122,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "local:2",
+                "local:3",
+                "local:4",
+                "local:5",
+                "local:6",
+                "local:7",
+                "local:8"
+              ]
+            }
+          },
+          "counter": {
+            "context": 8123,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          },
+          "goal_counter": {
+            "context": 8124,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "local:10",
+                "local:11",
+                "local:9"
+              ]
+            }
+          }
+        },
+        "later-rank-without-current-step-binding": {
+          "when": {
+            "context": 8121,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "local:0",
+                "local:1"
+              ]
+            }
+          },
+          "goal": {
+            "context": 8122,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "has_step",
+                  "本次差额后的下一轮排查",
+                  "此次手续费核对"
+                ],
+                [
+                  "measured",
+                  "此次手续费核对",
+                  "本次差额后的下一轮排查的实际开始顺位",
+                  1,
+                  "顺位"
+                ]
+              ]
+            }
+          },
+          "counter": {
+            "context": 8123,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          },
+          "goal_counter": {
+            "context": 8124,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "has_step",
+                  "本次差额后的下一轮排查",
+                  "此次手续费核对"
+                ]
+              ]
+            }
+          }
+        },
+        "unrelated-phase-has-first-step": {
+          "when": {
+            "context": 8121,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "local:0",
+                "local:1"
+              ]
+            }
+          },
+          "goal": {
+            "context": 8122,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "local:2",
+                "local:3",
+                "local:4",
+                "local:5",
+                "local:6",
+                "local:7",
+                "local:8"
+              ]
+            }
+          },
+          "counter": {
+            "context": 8123,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          },
+          "goal_counter": {
+            "context": 8124,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          }
+        },
+        "same-action-first-only-in-another-phase": {
+          "when": {
+            "context": 8121,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "local:0",
+                "local:1"
+              ]
+            }
+          },
+          "goal": {
+            "context": 8122,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "measured",
+                  "此次手续费核对",
+                  "本次差额后的下一轮排查的实际开始顺位",
+                  1,
+                  "顺位"
+                ]
+              ]
+            }
+          },
+          "counter": {
+            "context": 8123,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          },
+          "goal_counter": {
+            "context": 8124,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          }
+        },
+        "same-action-second-in-another-phase": {
+          "when": {
+            "context": 8121,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "local:0",
+                "local:1"
+              ]
+            }
+          },
+          "goal": {
+            "context": 8122,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "local:2",
+                "local:3",
+                "local:4",
+                "local:5",
+                "local:6",
+                "local:7",
+                "local:8"
+              ]
+            }
+          },
+          "counter": {
+            "context": 8123,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          },
+          "goal_counter": {
+            "context": 8124,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          }
+        }
+      }
+    }
+  ]
+}

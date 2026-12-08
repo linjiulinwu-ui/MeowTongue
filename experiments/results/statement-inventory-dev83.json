@@ -1,0 +1,1687 @@
+{
+  "version": "0.2.0.dev83",
+  "date": "2026-12-03",
+  "seed": null,
+  "model": "local AWLP reference engine and constructed issuer archives",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "experiments/statement_inventory.py"
+  ],
+  "corpus_sha256": "894b49179e04033348b25b33c14fb091b3e8024f365bef9da3eb0a8a3e50909c",
+  "id": "04-03",
+  "text": "账单里有五笔退款。",
+  "issued_version": "银行账单B17/v3",
+  "threshold": 5,
+  "statement": {
+    "act": "assert",
+    "claim": [
+      "count.exactly",
+      5,
+      {
+        "?line": "statement_lines"
+      },
+      [
+        "and",
+        [
+          "listed_in",
+          "?line",
+          "银行账单B17/v3"
+        ],
+        [
+          "instance_of",
+          "?line",
+          "发行账单退款分录"
+        ]
+      ]
+    ]
+  },
+  "trials": {
+    "five-formal-refunds-with-same-original-transaction": {
+      "members": [
+        "B17-v3/第01行",
+        "B17-v3/第02行",
+        "B17-v3/第03行",
+        "B17-v3/第04行",
+        "B17-v3/第05行",
+        "B17-v3/第06行",
+        "B17-v3/第07行",
+        "B17-v3/第08行"
+      ],
+      "candidate": "{\"issued_version\": \"银行账单B17/v3\", \"pages\": [{\"lines\": [{\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第01行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"refund\", \"id\": \"B17-v3/第02行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第03行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"refund\", \"id\": \"B17-v3/第04行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}], \"page\": 1}, {\"lines\": [{\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第05行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"other\", \"id\": \"B17-v3/第06行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": -300, \"category\": \"other\", \"id\": \"B17-v3/第07行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"other\", \"id\": \"B17-v3/第08行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}], \"page\": 2}], \"total_lines\": 8, \"total_pages\": 2}",
+      "local_pins": {
+        "银行账单B17/v3": "38d628fb5909e5665d09e963e5785eb991980ae7a23252f8140d7b233e02f497"
+      },
+      "expected": "true",
+      "result": {
+        "state": "true",
+        "reason": "issued-statement",
+        "facts": [
+          {
+            "id": "issuer-line:1",
+            "literal": [
+              "listed_in",
+              "B17-v3/第01行",
+              "银行账单B17/v3"
+            ]
+          },
+          {
+            "id": "issuer-line:2",
+            "literal": [
+              "instance_of",
+              "B17-v3/第01行",
+              "发行账单退款分录"
+            ]
+          },
+          {
+            "id": "issuer-line:3",
+            "literal": [
+              "listed_in",
+              "B17-v3/第02行",
+              "银行账单B17/v3"
+            ]
+          },
+          {
+            "id": "issuer-line:4",
+            "literal": [
+              "instance_of",
+              "B17-v3/第02行",
+              "发行账单退款分录"
+            ]
+          },
+          {
+            "id": "issuer-line:5",
+            "literal": [
+              "listed_in",
+              "B17-v3/第03行",
+              "银行账单B17/v3"
+            ]
+          },
+          {
+            "id": "issuer-line:6",
+            "literal": [
+              "instance_of",
+              "B17-v3/第03行",
+              "发行账单退款分录"
+            ]
+          },
+          {
+            "id": "issuer-line:7",
+            "literal": [
+              "listed_in",
+              "B17-v3/第04行",
+              "银行账单B17/v3"
+            ]
+          },
+          {
+            "id": "issuer-line:8",
+            "literal": [
+              "instance_of",
+              "B17-v3/第04行",
+              "发行账单退款分录"
+            ]
+          },
+          {
+            "id": "issuer-line:9",
+            "literal": [
+              "listed_in",
+              "B17-v3/第05行",
+              "银行账单B17/v3"
+            ]
+          },
+          {
+            "id": "issuer-line:10",
+            "literal": [
+              "instance_of",
+              "B17-v3/第05行",
+              "发行账单退款分录"
+            ]
+          },
+          {
+            "id": "issuer-line:11",
+            "literal": [
+              "listed_in",
+              "B17-v3/第06行",
+              "银行账单B17/v3"
+            ]
+          },
+          {
+            "id": "issuer-line:12",
+            "literal": [
+              "not",
+              [
+                "instance_of",
+                "B17-v3/第06行",
+                "发行账单退款分录"
+              ]
+            ]
+          },
+          {
+            "id": "issuer-line:13",
+            "literal": [
+              "listed_in",
+              "B17-v3/第07行",
+              "银行账单B17/v3"
+            ]
+          },
+          {
+            "id": "issuer-line:14",
+            "literal": [
+              "not",
+              [
+                "instance_of",
+                "B17-v3/第07行",
+                "发行账单退款分录"
+              ]
+            ]
+          },
+          {
+            "id": "issuer-line:15",
+            "literal": [
+              "listed_in",
+              "B17-v3/第08行",
+              "银行账单B17/v3"
+            ]
+          },
+          {
+            "id": "issuer-line:16",
+            "literal": [
+              "not",
+              [
+                "instance_of",
+                "B17-v3/第08行",
+                "发行账单退款分录"
+              ]
+            ]
+          }
+        ],
+        "receipt": {
+          "context": 41,
+          "state": "received",
+          "value": {
+            "act": "assert"
+          }
+        },
+        "reply": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "issuer-line:1",
+              "issuer-line:10",
+              "issuer-line:12",
+              "issuer-line:14",
+              "issuer-line:16",
+              "issuer-line:2",
+              "issuer-line:3",
+              "issuer-line:4",
+              "issuer-line:5",
+              "issuer-line:6",
+              "issuer-line:7",
+              "issuer-line:8",
+              "issuer-line:9"
+            ]
+          }
+        }
+      }
+    },
+    "six-formal-refunds": {
+      "members": [
+        "B17-v3/第01行",
+        "B17-v3/第02行",
+        "B17-v3/第03行",
+        "B17-v3/第04行",
+        "B17-v3/第05行",
+        "B17-v3/第06行",
+        "B17-v3/第07行",
+        "B17-v3/第08行"
+      ],
+      "candidate": "{\"issued_version\": \"银行账单B17/v3\", \"pages\": [{\"lines\": [{\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第01行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"refund\", \"id\": \"B17-v3/第02行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第03行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"refund\", \"id\": \"B17-v3/第04行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}], \"page\": 1}, {\"lines\": [{\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第05行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"refund\", \"id\": \"B17-v3/第06行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": -300, \"category\": \"other\", \"id\": \"B17-v3/第07行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"other\", \"id\": \"B17-v3/第08行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}], \"page\": 2}], \"total_lines\": 8, \"total_pages\": 2}",
+      "local_pins": {
+        "银行账单B17/v3": "d2e4d1cc92745be1fa4107d10bdc653fa487c43b814c970f791022f0058790dd"
+      },
+      "expected": "false",
+      "result": {
+        "state": "false",
+        "reason": "issued-statement",
+        "facts": [
+          {
+            "id": "issuer-line:1",
+            "literal": [
+              "listed_in",
+              "B17-v3/第01行",
+              "银行账单B17/v3"
+            ]
+          },
+          {
+            "id": "issuer-line:2",
+            "literal": [
+              "instance_of",
+              "B17-v3/第01行",
+              "发行账单退款分录"
+            ]
+          },
+          {
+            "id": "issuer-line:3",
+            "literal": [
+              "listed_in",
+              "B17-v3/第02行",
+              "银行账单B17/v3"
+            ]
+          },
+          {
+            "id": "issuer-line:4",
+            "literal": [
+              "instance_of",
+              "B17-v3/第02行",
+              "发行账单退款分录"
+            ]
+          },
+          {
+            "id": "issuer-line:5",
+            "literal": [
+              "listed_in",
+              "B17-v3/第03行",
+              "银行账单B17/v3"
+            ]
+          },
+          {
+            "id": "issuer-line:6",
+            "literal": [
+              "instance_of",
+              "B17-v3/第03行",
+              "发行账单退款分录"
+            ]
+          },
+          {
+            "id": "issuer-line:7",
+            "literal": [
+              "listed_in",
+              "B17-v3/第04行",
+              "银行账单B17/v3"
+            ]
+          },
+          {
+            "id": "issuer-line:8",
+            "literal": [
+              "instance_of",
+              "B17-v3/第04行",
+              "发行账单退款分录"
+            ]
+          },
+          {
+            "id": "issuer-line:9",
+            "literal": [
+              "listed_in",
+              "B17-v3/第05行",
+              "银行账单B17/v3"
+            ]
+          },
+          {
+            "id": "issuer-line:10",
+            "literal": [
+              "instance_of",
+              "B17-v3/第05行",
+              "发行账单退款分录"
+            ]
+          },
+          {
+            "id": "issuer-line:11",
+            "literal": [
+              "listed_in",
+              "B17-v3/第06行",
+              "银行账单B17/v3"
+            ]
+          },
+          {
+            "id": "issuer-line:12",
+            "literal": [
+              "instance_of",
+              "B17-v3/第06行",
+              "发行账单退款分录"
+            ]
+          },
+          {
+            "id": "issuer-line:13",
+            "literal": [
+              "listed_in",
+              "B17-v3/第07行",
+              "银行账单B17/v3"
+            ]
+          },
+          {
+            "id": "issuer-line:14",
+            "literal": [
+              "not",
+              [
+                "instance_of",
+                "B17-v3/第07行",
+                "发行账单退款分录"
+              ]
+            ]
+          },
+          {
+            "id": "issuer-line:15",
+            "literal": [
+              "listed_in",
+              "B17-v3/第08行",
+              "银行账单B17/v3"
+            ]
+          },
+          {
+            "id": "issuer-line:16",
+            "literal": [
+              "not",
+              [
+                "instance_of",
+                "B17-v3/第08行",
+                "发行账单退款分录"
+              ]
+            ]
+          }
+        ],
+        "receipt": {
+          "context": 41,
+          "state": "received",
+          "value": {
+            "act": "assert"
+          }
+        },
+        "reply": {
+          "context": 41,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "issuer-line:1",
+              "issuer-line:10",
+              "issuer-line:11",
+              "issuer-line:12",
+              "issuer-line:2",
+              "issuer-line:3",
+              "issuer-line:4",
+              "issuer-line:5",
+              "issuer-line:6",
+              "issuer-line:7",
+              "issuer-line:8",
+              "issuer-line:9"
+            ]
+          }
+        }
+      }
+    },
+    "four-formal-refunds": {
+      "members": [
+        "B17-v3/第01行",
+        "B17-v3/第02行",
+        "B17-v3/第03行",
+        "B17-v3/第04行",
+        "B17-v3/第05行",
+        "B17-v3/第06行",
+        "B17-v3/第07行",
+        "B17-v3/第08行"
+      ],
+      "candidate": "{\"issued_version\": \"银行账单B17/v3\", \"pages\": [{\"lines\": [{\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第01行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"refund\", \"id\": \"B17-v3/第02行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第03行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"refund\", \"id\": \"B17-v3/第04行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}], \"page\": 1}, {\"lines\": [{\"amount_cents\": -300, \"category\": \"other\", \"id\": \"B17-v3/第05行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"other\", \"id\": \"B17-v3/第06行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": -300, \"category\": \"other\", \"id\": \"B17-v3/第07行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"other\", \"id\": \"B17-v3/第08行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}], \"page\": 2}], \"total_lines\": 8, \"total_pages\": 2}",
+      "local_pins": {
+        "银行账单B17/v3": "67b2e14443961d81d5cd30009e0174991bcb7216eece9d062c41340d0b6a216e"
+      },
+      "expected": "false",
+      "result": {
+        "state": "false",
+        "reason": "issued-statement",
+        "facts": [
+          {
+            "id": "issuer-line:1",
+            "literal": [
+              "listed_in",
+              "B17-v3/第01行",
+              "银行账单B17/v3"
+            ]
+          },
+          {
+            "id": "issuer-line:2",
+            "literal": [
+              "instance_of",
+              "B17-v3/第01行",
+              "发行账单退款分录"
+            ]
+          },
+          {
+            "id": "issuer-line:3",
+            "literal": [
+              "listed_in",
+              "B17-v3/第02行",
+              "银行账单B17/v3"
+            ]
+          },
+          {
+            "id": "issuer-line:4",
+            "literal": [
+              "instance_of",
+              "B17-v3/第02行",
+              "发行账单退款分录"
+            ]
+          },
+          {
+            "id": "issuer-line:5",
+            "literal": [
+              "listed_in",
+              "B17-v3/第03行",
+              "银行账单B17/v3"
+            ]
+          },
+          {
+            "id": "issuer-line:6",
+            "literal": [
+              "instance_of",
+              "B17-v3/第03行",
+              "发行账单退款分录"
+            ]
+          },
+          {
+            "id": "issuer-line:7",
+            "literal": [
+              "listed_in",
+              "B17-v3/第04行",
+              "银行账单B17/v3"
+            ]
+          },
+          {
+            "id": "issuer-line:8",
+            "literal": [
+              "instance_of",
+              "B17-v3/第04行",
+              "发行账单退款分录"
+            ]
+          },
+          {
+            "id": "issuer-line:9",
+            "literal": [
+              "listed_in",
+              "B17-v3/第05行",
+              "银行账单B17/v3"
+            ]
+          },
+          {
+            "id": "issuer-line:10",
+            "literal": [
+              "not",
+              [
+                "instance_of",
+                "B17-v3/第05行",
+                "发行账单退款分录"
+              ]
+            ]
+          },
+          {
+            "id": "issuer-line:11",
+            "literal": [
+              "listed_in",
+              "B17-v3/第06行",
+              "银行账单B17/v3"
+            ]
+          },
+          {
+            "id": "issuer-line:12",
+            "literal": [
+              "not",
+              [
+                "instance_of",
+                "B17-v3/第06行",
+                "发行账单退款分录"
+              ]
+            ]
+          },
+          {
+            "id": "issuer-line:13",
+            "literal": [
+              "listed_in",
+              "B17-v3/第07行",
+              "银行账单B17/v3"
+            ]
+          },
+          {
+            "id": "issuer-line:14",
+            "literal": [
+              "not",
+              [
+                "instance_of",
+                "B17-v3/第07行",
+                "发行账单退款分录"
+              ]
+            ]
+          },
+          {
+            "id": "issuer-line:15",
+            "literal": [
+              "listed_in",
+              "B17-v3/第08行",
+              "银行账单B17/v3"
+            ]
+          },
+          {
+            "id": "issuer-line:16",
+            "literal": [
+              "not",
+              [
+                "instance_of",
+                "B17-v3/第08行",
+                "发行账单退款分录"
+              ]
+            ]
+          }
+        ],
+        "receipt": {
+          "context": 41,
+          "state": "received",
+          "value": {
+            "act": "assert"
+          }
+        },
+        "reply": {
+          "context": 41,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "issuer-line:10",
+              "issuer-line:12",
+              "issuer-line:14",
+              "issuer-line:16"
+            ]
+          }
+        }
+      }
+    },
+    "one-additional-line-has-no-classification": {
+      "members": [
+        "B17-v3/第01行",
+        "B17-v3/第02行",
+        "B17-v3/第03行",
+        "B17-v3/第04行",
+        "B17-v3/第05行",
+        "B17-v3/第06行",
+        "B17-v3/第07行",
+        "B17-v3/第08行"
+      ],
+      "candidate": "{\"issued_version\": \"银行账单B17/v3\", \"pages\": [{\"lines\": [{\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第01行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"refund\", \"id\": \"B17-v3/第02行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第03行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"refund\", \"id\": \"B17-v3/第04行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}], \"page\": 1}, {\"lines\": [{\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第05行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"unknown\", \"id\": \"B17-v3/第06行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": -300, \"category\": \"other\", \"id\": \"B17-v3/第07行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"other\", \"id\": \"B17-v3/第08行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}], \"page\": 2}], \"total_lines\": 8, \"total_pages\": 2}",
+      "local_pins": {
+        "银行账单B17/v3": "f0b947f23f8c341c92b12914ce6f50969da0c3a1bab604a8bea8a7538ac2d2fd"
+      },
+      "expected": "unknown",
+      "result": {
+        "state": "unknown",
+        "reason": "issued-statement",
+        "facts": [
+          {
+            "id": "issuer-line:1",
+            "literal": [
+              "listed_in",
+              "B17-v3/第01行",
+              "银行账单B17/v3"
+            ]
+          },
+          {
+            "id": "issuer-line:2",
+            "literal": [
+              "instance_of",
+              "B17-v3/第01行",
+              "发行账单退款分录"
+            ]
+          },
+          {
+            "id": "issuer-line:3",
+            "literal": [
+              "listed_in",
+              "B17-v3/第02行",
+              "银行账单B17/v3"
+            ]
+          },
+          {
+            "id": "issuer-line:4",
+            "literal": [
+              "instance_of",
+              "B17-v3/第02行",
+              "发行账单退款分录"
+            ]
+          },
+          {
+            "id": "issuer-line:5",
+            "literal": [
+              "listed_in",
+              "B17-v3/第03行",
+              "银行账单B17/v3"
+            ]
+          },
+          {
+            "id": "issuer-line:6",
+            "literal": [
+              "instance_of",
+              "B17-v3/第03行",
+              "发行账单退款分录"
+            ]
+          },
+          {
+            "id": "issuer-line:7",
+            "literal": [
+              "listed_in",
+              "B17-v3/第04行",
+              "银行账单B17/v3"
+            ]
+          },
+          {
+            "id": "issuer-line:8",
+            "literal": [
+              "instance_of",
+              "B17-v3/第04行",
+              "发行账单退款分录"
+            ]
+          },
+          {
+            "id": "issuer-line:9",
+            "literal": [
+              "listed_in",
+              "B17-v3/第05行",
+              "银行账单B17/v3"
+            ]
+          },
+          {
+            "id": "issuer-line:10",
+            "literal": [
+              "instance_of",
+              "B17-v3/第05行",
+              "发行账单退款分录"
+            ]
+          },
+          {
+            "id": "issuer-line:11",
+            "literal": [
+              "listed_in",
+              "B17-v3/第06行",
+              "银行账单B17/v3"
+            ]
+          },
+          {
+            "id": "issuer-line:12",
+            "literal": [
+              "listed_in",
+              "B17-v3/第07行",
+              "银行账单B17/v3"
+            ]
+          },
+          {
+            "id": "issuer-line:13",
+            "literal": [
+              "not",
+              [
+                "instance_of",
+                "B17-v3/第07行",
+                "发行账单退款分录"
+              ]
+            ]
+          },
+          {
+            "id": "issuer-line:14",
+            "literal": [
+              "listed_in",
+              "B17-v3/第08行",
+              "银行账单B17/v3"
+            ]
+          },
+          {
+            "id": "issuer-line:15",
+            "literal": [
+              "not",
+              [
+                "instance_of",
+                "B17-v3/第08行",
+                "发行账单退款分录"
+              ]
+            ]
+          }
+        ],
+        "receipt": {
+          "context": 41,
+          "state": "received",
+          "value": {
+            "act": "assert"
+          }
+        },
+        "reply": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "instance_of",
+                "B17-v3/第06行",
+                "发行账单退款分录"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "joint-shortlist-of-five-omits-sixth-refund": {
+      "members": [
+        "B17-v3/第01行",
+        "B17-v3/第02行",
+        "B17-v3/第03行",
+        "B17-v3/第04行",
+        "B17-v3/第05行"
+      ],
+      "candidate": "{\"issued_version\": \"银行账单B17/v3\", \"pages\": [{\"lines\": [{\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第01行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"refund\", \"id\": \"B17-v3/第02行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第03行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"refund\", \"id\": \"B17-v3/第04行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}], \"page\": 1}, {\"lines\": [{\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第05行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"refund\", \"id\": \"B17-v3/第06行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": -300, \"category\": \"other\", \"id\": \"B17-v3/第07行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"other\", \"id\": \"B17-v3/第08行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}], \"page\": 2}], \"total_lines\": 8, \"total_pages\": 2}",
+      "local_pins": {
+        "银行账单B17/v3": "d2e4d1cc92745be1fa4107d10bdc653fa487c43b814c970f791022f0058790dd"
+      },
+      "expected": "unknown",
+      "result": {
+        "state": "unknown",
+        "reason": "scope-membership-mismatch"
+      }
+    },
+    "joint-shortlist-of-four-omits-fifth-refund": {
+      "members": [
+        "B17-v3/第01行",
+        "B17-v3/第02行",
+        "B17-v3/第03行",
+        "B17-v3/第04行"
+      ],
+      "candidate": "{\"issued_version\": \"银行账单B17/v3\", \"pages\": [{\"lines\": [{\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第01行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"refund\", \"id\": \"B17-v3/第02行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第03行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"refund\", \"id\": \"B17-v3/第04行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}], \"page\": 1}, {\"lines\": [{\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第05行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"other\", \"id\": \"B17-v3/第06行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": -300, \"category\": \"other\", \"id\": \"B17-v3/第07行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"other\", \"id\": \"B17-v3/第08行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}], \"page\": 2}], \"total_lines\": 8, \"total_pages\": 2}",
+      "local_pins": {
+        "银行账单B17/v3": "38d628fb5909e5665d09e963e5785eb991980ae7a23252f8140d7b233e02f497"
+      },
+      "expected": "unknown",
+      "result": {
+        "state": "unknown",
+        "reason": "scope-membership-mismatch"
+      }
+    },
+    "issued-pdf-missing-page-two": {
+      "members": [
+        "B17-v3/第01行",
+        "B17-v3/第02行",
+        "B17-v3/第03行",
+        "B17-v3/第04行"
+      ],
+      "candidate": "{\"issued_version\": \"银行账单B17/v3\", \"pages\": [{\"lines\": [{\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第01行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"refund\", \"id\": \"B17-v3/第02行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第03行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"refund\", \"id\": \"B17-v3/第04行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}], \"page\": 1}], \"total_lines\": 8, \"total_pages\": 2}",
+      "local_pins": {
+        "银行账单B17/v3": "2f3ab0c72789abb0b95e3f53edd4e31394ab68cecae4fe3e56279894a310b4e1"
+      },
+      "expected": "unknown",
+      "result": {
+        "state": "unknown",
+        "reason": "statement-not-verified"
+      }
+    },
+    "issued-pdf-missing-one-line": {
+      "members": [
+        "B17-v3/第01行",
+        "B17-v3/第02行",
+        "B17-v3/第03行",
+        "B17-v3/第04行",
+        "B17-v3/第06行",
+        "B17-v3/第07行",
+        "B17-v3/第08行"
+      ],
+      "candidate": "{\"issued_version\": \"银行账单B17/v3\", \"pages\": [{\"lines\": [{\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第01行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"refund\", \"id\": \"B17-v3/第02行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第03行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"refund\", \"id\": \"B17-v3/第04行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}], \"page\": 1}, {\"lines\": [{\"amount_cents\": 250, \"category\": \"other\", \"id\": \"B17-v3/第06行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": -300, \"category\": \"other\", \"id\": \"B17-v3/第07行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"other\", \"id\": \"B17-v3/第08行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}], \"page\": 2}], \"total_lines\": 8, \"total_pages\": 2}",
+      "local_pins": {
+        "银行账单B17/v3": "1e0ee13183cf280b5d2a4874db0b0fbd70a2202f14bc25f98b2d868cc6f3e451"
+      },
+      "expected": "unknown",
+      "result": {
+        "state": "unknown",
+        "reason": "statement-not-verified"
+      }
+    },
+    "two-pages-have-the-same-number": {
+      "members": [
+        "B17-v3/第01行",
+        "B17-v3/第02行",
+        "B17-v3/第03行",
+        "B17-v3/第04行",
+        "B17-v3/第05行",
+        "B17-v3/第06行",
+        "B17-v3/第07行",
+        "B17-v3/第08行"
+      ],
+      "candidate": "{\"issued_version\": \"银行账单B17/v3\", \"pages\": [{\"lines\": [{\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第01行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"refund\", \"id\": \"B17-v3/第02行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第03行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"refund\", \"id\": \"B17-v3/第04行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}], \"page\": 1}, {\"lines\": [{\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第05行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"other\", \"id\": \"B17-v3/第06行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": -300, \"category\": \"other\", \"id\": \"B17-v3/第07行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"other\", \"id\": \"B17-v3/第08行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}], \"page\": 1}], \"total_lines\": 8, \"total_pages\": 2}",
+      "local_pins": {
+        "银行账单B17/v3": "ec6ff61a16411a850118d0ff279b12f8a0b744848de7bc594e939d9d2c82db7a"
+      },
+      "expected": "unknown",
+      "result": {
+        "state": "unknown",
+        "reason": "statement-not-verified"
+      }
+    },
+    "same-line-cannot-fill-two-inventory-slots": {
+      "members": [
+        "B17-v3/第01行",
+        "B17-v3/第02行",
+        "B17-v3/第03行",
+        "B17-v3/第04行",
+        "B17-v3/第05行",
+        "B17-v3/第06行",
+        "B17-v3/第07行",
+        "B17-v3/第02行"
+      ],
+      "candidate": "{\"issued_version\": \"银行账单B17/v3\", \"pages\": [{\"lines\": [{\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第01行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"refund\", \"id\": \"B17-v3/第02行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第03行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"refund\", \"id\": \"B17-v3/第04行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}], \"page\": 1}, {\"lines\": [{\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第05行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"other\", \"id\": \"B17-v3/第06行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": -300, \"category\": \"other\", \"id\": \"B17-v3/第07行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"other\", \"id\": \"B17-v3/第02行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}], \"page\": 2}], \"total_lines\": 8, \"total_pages\": 2}",
+      "local_pins": {
+        "银行账单B17/v3": "2e153ee0c1de36c3bac3d7ac04b1a25d89d01e94294138313ef707a2d1edb3a7"
+      },
+      "expected": "unknown",
+      "result": {
+        "state": "unknown",
+        "reason": "statement-not-verified"
+      }
+    },
+    "archived-two-pages-from-another-revision": {
+      "members": [
+        "B17-v3/第01行",
+        "B17-v3/第02行",
+        "B17-v3/第03行",
+        "B17-v3/第04行",
+        "B17-v3/第05行",
+        "B17-v3/第06行",
+        "B17-v3/第07行",
+        "B17-v3/第08行"
+      ],
+      "candidate": "{\"issued_version\": \"银行账单B17/v2\", \"pages\": [{\"lines\": [{\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第01行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"refund\", \"id\": \"B17-v3/第02行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第03行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"refund\", \"id\": \"B17-v3/第04行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}], \"page\": 1}, {\"lines\": [{\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第05行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"other\", \"id\": \"B17-v3/第06行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": -300, \"category\": \"other\", \"id\": \"B17-v3/第07行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"other\", \"id\": \"B17-v3/第08行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}], \"page\": 2}], \"total_lines\": 8, \"total_pages\": 2}",
+      "local_pins": {
+        "银行账单B17/v3": "5cae5484e4e72e5e69fda0b1295a29022c00924b5ce5af81f2b336dce9648621"
+      },
+      "expected": "unknown",
+      "result": {
+        "state": "unknown",
+        "reason": "statement-not-verified"
+      }
+    },
+    "one-line-imported-from-another-revision": {
+      "members": [
+        "B17-v3/第01行",
+        "B17-v3/第02行",
+        "B17-v3/第03行",
+        "B17-v3/第04行",
+        "B17-v3/第05行",
+        "B17-v3/第06行",
+        "B17-v3/第07行",
+        "B17-v3/第08行"
+      ],
+      "candidate": "{\"issued_version\": \"银行账单B17/v3\", \"pages\": [{\"lines\": [{\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第01行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"refund\", \"id\": \"B17-v3/第02行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第03行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"refund\", \"id\": \"B17-v3/第04行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}], \"page\": 1}, {\"lines\": [{\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第05行\", \"issued_version\": \"银行账单B17/v2\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"other\", \"id\": \"B17-v3/第06行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": -300, \"category\": \"other\", \"id\": \"B17-v3/第07行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"other\", \"id\": \"B17-v3/第08行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}], \"page\": 2}], \"total_lines\": 8, \"total_pages\": 2}",
+      "local_pins": {
+        "银行账单B17/v3": "4f56ac27adcfcb3f50b6956862c7addb946aeb7f4efff5a2be16f448e98fc209"
+      },
+      "expected": "unknown",
+      "result": {
+        "state": "unknown",
+        "reason": "statement-not-verified"
+      }
+    },
+    "report-replaced-after-issuer-pin": {
+      "members": [
+        "B17-v3/第01行",
+        "B17-v3/第02行",
+        "B17-v3/第03行",
+        "B17-v3/第04行",
+        "B17-v3/第05行",
+        "B17-v3/第06行",
+        "B17-v3/第07行",
+        "B17-v3/第08行"
+      ],
+      "candidate": "{\"issued_version\": \"银行账单B17/v3\", \"pages\": [{\"lines\": [{\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第01行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"refund\", \"id\": \"B17-v3/第02行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第03行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"refund\", \"id\": \"B17-v3/第04行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}], \"page\": 1}, {\"lines\": [{\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第05行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"other\", \"id\": \"B17-v3/第06行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": -300, \"category\": \"other\", \"id\": \"B17-v3/第07行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"other\", \"id\": \"B17-v3/第08行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}], \"page\": 2}], \"total_lines\": 8, \"total_pages\": 2}",
+      "local_pins": {
+        "银行账单B17/v3": "d2e4d1cc92745be1fa4107d10bdc653fa487c43b814c970f791022f0058790dd"
+      },
+      "expected": "unknown",
+      "result": {
+        "state": "unknown",
+        "reason": "statement-not-verified"
+      }
+    },
+    "untrusted-forwarded-copy": {
+      "members": [
+        "B17-v3/第01行",
+        "B17-v3/第02行",
+        "B17-v3/第03行",
+        "B17-v3/第04行",
+        "B17-v3/第05行",
+        "B17-v3/第06行",
+        "B17-v3/第07行",
+        "B17-v3/第08行"
+      ],
+      "candidate": "{\"issued_version\": \"银行账单B17/v3\", \"pages\": [{\"lines\": [{\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第01行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"refund\", \"id\": \"B17-v3/第02行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第03行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"refund\", \"id\": \"B17-v3/第04行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}], \"page\": 1}, {\"lines\": [{\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第05行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"other\", \"id\": \"B17-v3/第06行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": -300, \"category\": \"other\", \"id\": \"B17-v3/第07行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"other\", \"id\": \"B17-v3/第08行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}], \"page\": 2}], \"total_lines\": 8, \"total_pages\": 2}",
+      "local_pins": {},
+      "expected": "unknown",
+      "result": {
+        "state": "unknown",
+        "reason": "statement-not-verified"
+      }
+    }
+  },
+  "lower_bounds": {
+    "four-distinct-and-two-duplicates": {
+      "candidate": "{\"issued_version\": \"银行账单B17/v3\", \"received_lines\": [{\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第01行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"refund\", \"id\": \"B17-v3/第02行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第03行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"refund\", \"id\": \"B17-v3/第04行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第01行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"refund\", \"id\": \"B17-v3/第02行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}]}",
+      "local_pins": {
+        "银行账单B17/v3": "c59a108e38e6001f05ec68ed6e9fe102667b1c071deba0ef66235d0a18177547"
+      },
+      "expected": [
+        4,
+        "unknown",
+        "unknown"
+      ],
+      "result": {
+        "minimum": 4,
+        "at_least_state": "unknown",
+        "exact_state": "unknown",
+        "disputed_lines": [],
+        "answers": {}
+      }
+    },
+    "five-distinct-do-not-prove-exactly-five": {
+      "candidate": "{\"issued_version\": \"银行账单B17/v3\", \"received_lines\": [{\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第01行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"refund\", \"id\": \"B17-v3/第02行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第03行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"refund\", \"id\": \"B17-v3/第04行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第05行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}]}",
+      "local_pins": {
+        "银行账单B17/v3": "9a0dbf906208905ecc03f806ca6c2afbd29b8810fb7f26e6d443d7411a8f3ce8"
+      },
+      "expected": [
+        5,
+        "true",
+        "unknown"
+      ],
+      "result": {
+        "minimum": 5,
+        "at_least_state": "true",
+        "exact_state": "unknown",
+        "disputed_lines": [],
+        "answers": {
+          "at_least": {
+            "domains": {
+              "statement_lines": [
+                "B17-v3/第01行",
+                "B17-v3/第02行",
+                "B17-v3/第03行",
+                "B17-v3/第04行",
+                "B17-v3/第05行"
+              ]
+            },
+            "facts": [
+              {
+                "id": "issuer-line:1",
+                "literal": [
+                  "listed_in",
+                  "B17-v3/第01行",
+                  "银行账单B17/v3"
+                ]
+              },
+              {
+                "id": "issuer-line:2",
+                "literal": [
+                  "instance_of",
+                  "B17-v3/第01行",
+                  "发行账单退款分录"
+                ]
+              },
+              {
+                "id": "issuer-line:3",
+                "literal": [
+                  "listed_in",
+                  "B17-v3/第02行",
+                  "银行账单B17/v3"
+                ]
+              },
+              {
+                "id": "issuer-line:4",
+                "literal": [
+                  "instance_of",
+                  "B17-v3/第02行",
+                  "发行账单退款分录"
+                ]
+              },
+              {
+                "id": "issuer-line:5",
+                "literal": [
+                  "listed_in",
+                  "B17-v3/第03行",
+                  "银行账单B17/v3"
+                ]
+              },
+              {
+                "id": "issuer-line:6",
+                "literal": [
+                  "instance_of",
+                  "B17-v3/第03行",
+                  "发行账单退款分录"
+                ]
+              },
+              {
+                "id": "issuer-line:7",
+                "literal": [
+                  "listed_in",
+                  "B17-v3/第04行",
+                  "银行账单B17/v3"
+                ]
+              },
+              {
+                "id": "issuer-line:8",
+                "literal": [
+                  "instance_of",
+                  "B17-v3/第04行",
+                  "发行账单退款分录"
+                ]
+              },
+              {
+                "id": "issuer-line:9",
+                "literal": [
+                  "listed_in",
+                  "B17-v3/第05行",
+                  "银行账单B17/v3"
+                ]
+              },
+              {
+                "id": "issuer-line:10",
+                "literal": [
+                  "instance_of",
+                  "B17-v3/第05行",
+                  "发行账单退款分录"
+                ]
+              }
+            ],
+            "reply": {
+              "context": 41,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "issuer-line:1",
+                  "issuer-line:10",
+                  "issuer-line:2",
+                  "issuer-line:3",
+                  "issuer-line:4",
+                  "issuer-line:5",
+                  "issuer-line:6",
+                  "issuer-line:7",
+                  "issuer-line:8",
+                  "issuer-line:9"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "six-distinct-refute-exactly-five": {
+      "candidate": "{\"issued_version\": \"银行账单B17/v3\", \"received_lines\": [{\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第01行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"refund\", \"id\": \"B17-v3/第02行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第03行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"refund\", \"id\": \"B17-v3/第04行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第05行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"refund\", \"id\": \"B17-v3/第06行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}]}",
+      "local_pins": {
+        "银行账单B17/v3": "41c75fa8478c64852fe747a870e1d0044f5617fd0e945a99aa74895f3186ac71"
+      },
+      "expected": [
+        6,
+        "true",
+        "false"
+      ],
+      "result": {
+        "minimum": 6,
+        "at_least_state": "true",
+        "exact_state": "false",
+        "disputed_lines": [],
+        "answers": {
+          "at_least": {
+            "domains": {
+              "statement_lines": [
+                "B17-v3/第01行",
+                "B17-v3/第02行",
+                "B17-v3/第03行",
+                "B17-v3/第04行",
+                "B17-v3/第05行"
+              ]
+            },
+            "facts": [
+              {
+                "id": "issuer-line:1",
+                "literal": [
+                  "listed_in",
+                  "B17-v3/第01行",
+                  "银行账单B17/v3"
+                ]
+              },
+              {
+                "id": "issuer-line:2",
+                "literal": [
+                  "instance_of",
+                  "B17-v3/第01行",
+                  "发行账单退款分录"
+                ]
+              },
+              {
+                "id": "issuer-line:3",
+                "literal": [
+                  "listed_in",
+                  "B17-v3/第02行",
+                  "银行账单B17/v3"
+                ]
+              },
+              {
+                "id": "issuer-line:4",
+                "literal": [
+                  "instance_of",
+                  "B17-v3/第02行",
+                  "发行账单退款分录"
+                ]
+              },
+              {
+                "id": "issuer-line:5",
+                "literal": [
+                  "listed_in",
+                  "B17-v3/第03行",
+                  "银行账单B17/v3"
+                ]
+              },
+              {
+                "id": "issuer-line:6",
+                "literal": [
+                  "instance_of",
+                  "B17-v3/第03行",
+                  "发行账单退款分录"
+                ]
+              },
+              {
+                "id": "issuer-line:7",
+                "literal": [
+                  "listed_in",
+                  "B17-v3/第04行",
+                  "银行账单B17/v3"
+                ]
+              },
+              {
+                "id": "issuer-line:8",
+                "literal": [
+                  "instance_of",
+                  "B17-v3/第04行",
+                  "发行账单退款分录"
+                ]
+              },
+              {
+                "id": "issuer-line:9",
+                "literal": [
+                  "listed_in",
+                  "B17-v3/第05行",
+                  "银行账单B17/v3"
+                ]
+              },
+              {
+                "id": "issuer-line:10",
+                "literal": [
+                  "instance_of",
+                  "B17-v3/第05行",
+                  "发行账单退款分录"
+                ]
+              }
+            ],
+            "reply": {
+              "context": 41,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "issuer-line:1",
+                  "issuer-line:10",
+                  "issuer-line:2",
+                  "issuer-line:3",
+                  "issuer-line:4",
+                  "issuer-line:5",
+                  "issuer-line:6",
+                  "issuer-line:7",
+                  "issuer-line:8",
+                  "issuer-line:9"
+                ]
+              }
+            }
+          },
+          "above_claim": {
+            "domains": {
+              "statement_lines": [
+                "B17-v3/第01行",
+                "B17-v3/第02行",
+                "B17-v3/第03行",
+                "B17-v3/第04行",
+                "B17-v3/第05行",
+                "B17-v3/第06行"
+              ]
+            },
+            "facts": [
+              {
+                "id": "issuer-line:1",
+                "literal": [
+                  "listed_in",
+                  "B17-v3/第01行",
+                  "银行账单B17/v3"
+                ]
+              },
+              {
+                "id": "issuer-line:2",
+                "literal": [
+                  "instance_of",
+                  "B17-v3/第01行",
+                  "发行账单退款分录"
+                ]
+              },
+              {
+                "id": "issuer-line:3",
+                "literal": [
+                  "listed_in",
+                  "B17-v3/第02行",
+                  "银行账单B17/v3"
+                ]
+              },
+              {
+                "id": "issuer-line:4",
+                "literal": [
+                  "instance_of",
+                  "B17-v3/第02行",
+                  "发行账单退款分录"
+                ]
+              },
+              {
+                "id": "issuer-line:5",
+                "literal": [
+                  "listed_in",
+                  "B17-v3/第03行",
+                  "银行账单B17/v3"
+                ]
+              },
+              {
+                "id": "issuer-line:6",
+                "literal": [
+                  "instance_of",
+                  "B17-v3/第03行",
+                  "发行账单退款分录"
+                ]
+              },
+              {
+                "id": "issuer-line:7",
+                "literal": [
+                  "listed_in",
+                  "B17-v3/第04行",
+                  "银行账单B17/v3"
+                ]
+              },
+              {
+                "id": "issuer-line:8",
+                "literal": [
+                  "instance_of",
+                  "B17-v3/第04行",
+                  "发行账单退款分录"
+                ]
+              },
+              {
+                "id": "issuer-line:9",
+                "literal": [
+                  "listed_in",
+                  "B17-v3/第05行",
+                  "银行账单B17/v3"
+                ]
+              },
+              {
+                "id": "issuer-line:10",
+                "literal": [
+                  "instance_of",
+                  "B17-v3/第05行",
+                  "发行账单退款分录"
+                ]
+              },
+              {
+                "id": "issuer-line:11",
+                "literal": [
+                  "listed_in",
+                  "B17-v3/第06行",
+                  "银行账单B17/v3"
+                ]
+              },
+              {
+                "id": "issuer-line:12",
+                "literal": [
+                  "instance_of",
+                  "B17-v3/第06行",
+                  "发行账单退款分录"
+                ]
+              }
+            ],
+            "reply": {
+              "context": 41,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "issuer-line:1",
+                  "issuer-line:10",
+                  "issuer-line:11",
+                  "issuer-line:12",
+                  "issuer-line:2",
+                  "issuer-line:3",
+                  "issuer-line:4",
+                  "issuer-line:5",
+                  "issuer-line:6",
+                  "issuer-line:7",
+                  "issuer-line:8",
+                  "issuer-line:9"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "ordinary-negative-amount-is-no-refund": {
+      "candidate": "{\"issued_version\": \"银行账单B17/v3\", \"received_lines\": [{\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第01行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"refund\", \"id\": \"B17-v3/第02行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第03行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"refund\", \"id\": \"B17-v3/第04行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第05行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"other\", \"id\": \"B17-v3/第06行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": -300, \"category\": \"other\", \"id\": \"B17-v3/第07行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}]}",
+      "local_pins": {
+        "银行账单B17/v3": "33d95d9e34725b44010c103ba20de462fe12a1960a4f0e456ca450b9a22fedd0"
+      },
+      "expected": [
+        5,
+        "true",
+        "unknown"
+      ],
+      "result": {
+        "minimum": 5,
+        "at_least_state": "true",
+        "exact_state": "unknown",
+        "disputed_lines": [],
+        "answers": {
+          "at_least": {
+            "domains": {
+              "statement_lines": [
+                "B17-v3/第01行",
+                "B17-v3/第02行",
+                "B17-v3/第03行",
+                "B17-v3/第04行",
+                "B17-v3/第05行"
+              ]
+            },
+            "facts": [
+              {
+                "id": "issuer-line:1",
+                "literal": [
+                  "listed_in",
+                  "B17-v3/第01行",
+                  "银行账单B17/v3"
+                ]
+              },
+              {
+                "id": "issuer-line:2",
+                "literal": [
+                  "instance_of",
+                  "B17-v3/第01行",
+                  "发行账单退款分录"
+                ]
+              },
+              {
+                "id": "issuer-line:3",
+                "literal": [
+                  "listed_in",
+                  "B17-v3/第02行",
+                  "银行账单B17/v3"
+                ]
+              },
+              {
+                "id": "issuer-line:4",
+                "literal": [
+                  "instance_of",
+                  "B17-v3/第02行",
+                  "发行账单退款分录"
+                ]
+              },
+              {
+                "id": "issuer-line:5",
+                "literal": [
+                  "listed_in",
+                  "B17-v3/第03行",
+                  "银行账单B17/v3"
+                ]
+              },
+              {
+                "id": "issuer-line:6",
+                "literal": [
+                  "instance_of",
+                  "B17-v3/第03行",
+                  "发行账单退款分录"
+                ]
+              },
+              {
+                "id": "issuer-line:7",
+                "literal": [
+                  "listed_in",
+                  "B17-v3/第04行",
+                  "银行账单B17/v3"
+                ]
+              },
+              {
+                "id": "issuer-line:8",
+                "literal": [
+                  "instance_of",
+                  "B17-v3/第04行",
+                  "发行账单退款分录"
+                ]
+              },
+              {
+                "id": "issuer-line:9",
+                "literal": [
+                  "listed_in",
+                  "B17-v3/第05行",
+                  "银行账单B17/v3"
+                ]
+              },
+              {
+                "id": "issuer-line:10",
+                "literal": [
+                  "instance_of",
+                  "B17-v3/第05行",
+                  "发行账单退款分录"
+                ]
+              }
+            ],
+            "reply": {
+              "context": 41,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "issuer-line:1",
+                  "issuer-line:10",
+                  "issuer-line:2",
+                  "issuer-line:3",
+                  "issuer-line:4",
+                  "issuer-line:5",
+                  "issuer-line:6",
+                  "issuer-line:7",
+                  "issuer-line:8",
+                  "issuer-line:9"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "six-rows-from-another-version": {
+      "candidate": "{\"issued_version\": \"银行账单B17/v2\", \"received_lines\": [{\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第01行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"refund\", \"id\": \"B17-v3/第02行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第03行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"refund\", \"id\": \"B17-v3/第04行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第05行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"refund\", \"id\": \"B17-v3/第06行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}]}",
+      "local_pins": {
+        "银行账单B17/v3": "5c1b876b46778a811d93a65cd612cd627816b4398e323222f949b0d0c06ac9f4"
+      },
+      "expected": [
+        null,
+        "unknown",
+        "unknown"
+      ],
+      "result": {
+        "minimum": null,
+        "at_least_state": "unknown",
+        "exact_state": "unknown"
+      }
+    },
+    "sixth-receipt-belongs-to-another-version": {
+      "candidate": "{\"issued_version\": \"银行账单B17/v3\", \"received_lines\": [{\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第01行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"refund\", \"id\": \"B17-v3/第02行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第03行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"refund\", \"id\": \"B17-v3/第04行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第05行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"refund\", \"id\": \"B17-v3/第06行\", \"issued_version\": \"银行账单B17/v2\", \"transaction\": \"同一笔原交易\"}]}",
+      "local_pins": {
+        "银行账单B17/v3": "c12b6ed35f019c048b3afe6f8cbbbbf099f4804047df7016cbcafd0fd49ee4be"
+      },
+      "expected": [
+        null,
+        "unknown",
+        "unknown"
+      ],
+      "result": {
+        "minimum": null,
+        "at_least_state": "unknown",
+        "exact_state": "unknown"
+      }
+    },
+    "conflicting-classifications-withhold-sixth-refund": {
+      "candidate": "{\"issued_version\": \"银行账单B17/v3\", \"received_lines\": [{\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第01行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"refund\", \"id\": \"B17-v3/第02行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第03行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"refund\", \"id\": \"B17-v3/第04行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第05行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"refund\", \"id\": \"B17-v3/第06行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"other\", \"id\": \"B17-v3/第06行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}]}",
+      "local_pins": {
+        "银行账单B17/v3": "6203261a99af57e3f37e33a650bd05f5bf75a3ebbf371861ca2ef6c94cbde252"
+      },
+      "expected": [
+        5,
+        "true",
+        "unknown"
+      ],
+      "result": {
+        "minimum": 5,
+        "at_least_state": "true",
+        "exact_state": "unknown",
+        "disputed_lines": [
+          "B17-v3/第06行"
+        ],
+        "answers": {
+          "at_least": {
+            "domains": {
+              "statement_lines": [
+                "B17-v3/第01行",
+                "B17-v3/第02行",
+                "B17-v3/第03行",
+                "B17-v3/第04行",
+                "B17-v3/第05行"
+              ]
+            },
+            "facts": [
+              {
+                "id": "issuer-line:1",
+                "literal": [
+                  "listed_in",
+                  "B17-v3/第01行",
+                  "银行账单B17/v3"
+                ]
+              },
+              {
+                "id": "issuer-line:2",
+                "literal": [
+                  "instance_of",
+                  "B17-v3/第01行",
+                  "发行账单退款分录"
+                ]
+              },
+              {
+                "id": "issuer-line:3",
+                "literal": [
+                  "listed_in",
+                  "B17-v3/第02行",
+                  "银行账单B17/v3"
+                ]
+              },
+              {
+                "id": "issuer-line:4",
+                "literal": [
+                  "instance_of",
+                  "B17-v3/第02行",
+                  "发行账单退款分录"
+                ]
+              },
+              {
+                "id": "issuer-line:5",
+                "literal": [
+                  "listed_in",
+                  "B17-v3/第03行",
+                  "银行账单B17/v3"
+                ]
+              },
+              {
+                "id": "issuer-line:6",
+                "literal": [
+                  "instance_of",
+                  "B17-v3/第03行",
+                  "发行账单退款分录"
+                ]
+              },
+              {
+                "id": "issuer-line:7",
+                "literal": [
+                  "listed_in",
+                  "B17-v3/第04行",
+                  "银行账单B17/v3"
+                ]
+              },
+              {
+                "id": "issuer-line:8",
+                "literal": [
+                  "instance_of",
+                  "B17-v3/第04行",
+                  "发行账单退款分录"
+                ]
+              },
+              {
+                "id": "issuer-line:9",
+                "literal": [
+                  "listed_in",
+                  "B17-v3/第05行",
+                  "银行账单B17/v3"
+                ]
+              },
+              {
+                "id": "issuer-line:10",
+                "literal": [
+                  "instance_of",
+                  "B17-v3/第05行",
+                  "发行账单退款分录"
+                ]
+              }
+            ],
+            "reply": {
+              "context": 41,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "issuer-line:1",
+                  "issuer-line:10",
+                  "issuer-line:2",
+                  "issuer-line:3",
+                  "issuer-line:4",
+                  "issuer-line:5",
+                  "issuer-line:6",
+                  "issuer-line:7",
+                  "issuer-line:8",
+                  "issuer-line:9"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "six-lines-from-untrusted-copy": {
+      "candidate": "{\"issued_version\": \"银行账单B17/v3\", \"received_lines\": [{\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第01行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"refund\", \"id\": \"B17-v3/第02行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第03行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"refund\", \"id\": \"B17-v3/第04行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": -300, \"category\": \"refund\", \"id\": \"B17-v3/第05行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}, {\"amount_cents\": 250, \"category\": \"refund\", \"id\": \"B17-v3/第06行\", \"issued_version\": \"银行账单B17/v3\", \"transaction\": \"同一笔原交易\"}]}",
+      "local_pins": {},
+      "expected": [
+        null,
+        "unknown",
+        "unknown"
+      ],
+      "result": {
+        "minimum": null,
+        "at_least_state": "unknown",
+        "exact_state": "unknown"
+      }
+    }
+  }
+}

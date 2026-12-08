@@ -1,0 +1,117 @@
+{
+  "environment": {
+    "system": "Windows",
+    "python": "3.13.7",
+    "numpy": "2.2.6"
+  },
+  "carrier": "rhythmic-meow",
+  "negotiated_exchange": {
+    "reply_states": [
+      "ready",
+      "unknown",
+      "true",
+      "unknown",
+      "true",
+      "false",
+      "true",
+      "closed"
+    ],
+    "tracks": {
+      "initiator": {
+        "opening_seconds": 31.33,
+        "total_seconds": 261.48,
+        "frames": 8
+      },
+      "responder": {
+        "opening_seconds": 32.84,
+        "total_seconds": 330.23,
+        "frames": 8
+      }
+    }
+  },
+  "ordinary_exchange": {
+    "reply_states": [
+      "ready",
+      "unknown",
+      "true",
+      "unknown",
+      "true",
+      "false",
+      "true",
+      "closed"
+    ],
+    "tracks": {
+      "initiator": {
+        "opening_seconds": 281.39,
+        "total_seconds": 509.4,
+        "frames": 8
+      },
+      "responder": {
+        "opening_seconds": 36.19,
+        "total_seconds": 332.01,
+        "frames": 8
+      }
+    }
+  },
+  "matched_frames": [
+    {
+      "endpoint": "initiator",
+      "turn": 1,
+      "message": {
+        "version": 1,
+        "id": 1144067788,
+        "kind": "hello",
+        "fields": {
+          "x-awlp-lexicon": "caacca3048ea884dff4054b36fffd64e",
+          "x-awlp-compact-open": 1,
+          "x-awlp-revision": 1,
+          "x-awlp-compact-turns": 1,
+          "x-awlp-domain-names": [
+            "places"
+          ],
+          "x-awlp-domains": "785e2f07b9d7bd812a8768c6a7d39a0f",
+          "sender": "A",
+          "action": "logic.dialogue/2",
+          "versions": [
+            2
+          ]
+        }
+      },
+      "ordinary_seconds": 286.82,
+      "compact_seconds": 31.33
+    },
+    {
+      "endpoint": "responder",
+      "turn": 1,
+      "message": {
+        "version": 1,
+        "id": 1144067789,
+        "kind": "ack",
+        "fields": {
+          "x-awlp-lexicon": "caacca3048ea884dff4054b36fffd64e",
+          "x-awlp-compact-open": 1,
+          "x-awlp-revision": 1,
+          "x-awlp-compact-turns": 1,
+          "x-awlp-domain-names": [
+            "places"
+          ],
+          "x-awlp-domains": "785e2f07b9d7bd812a8768c6a7d39a0f",
+          "state": "ready",
+          "context": 1144067788,
+          "x-awlp-session": 1144067788
+        }
+      },
+      "ordinary_seconds": 279.69,
+      "compact_seconds": 32.84
+    }
+  ],
+  "matched_totals_seconds": {
+    "ordinary": 566.51,
+    "compact": 64.17
+  },
+  "previous_decoder": {
+    "version": "0.2.0.dev31",
+    "default_open_crc_exact": true,
+    "opt_in_compact_open_rejected": true
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "version": "0.2.0.dev84",
+  "date": "2026-12-03",
+  "seed": null,
+  "model": "local AWLP reference engine",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "runs/language-dev85/third-gate/preview.py"
+  ],
+  "corpus_sha256": "894b49179e04033348b25b33c14fb091b3e8024f365bef9da3eb0a8a3e50909c",
+  "currently_covered": 63,
+  "next_gate_count": 72,
+  "gap_to_gate": 9,
+  "tested_normal_forms": {
+    "449332519cf0e49ff065ffc6b90dbeaabfffe157b52803368fe19d9cf5bb3482": [
+      "01-05"
+    ],
+    "5a7451bf3d176a64dcc74d44459ff98392d329affe6d0836af2d0dffbad65e7b": [
+      "01-08"
+    ],
+    "5a8dfb105a72603ecb0dcb7e84aee1e118c3a39c849a27bdd6ad1be5aa87f4a1": [
+      "01-16"
+    ],
+    "b399ca5a02b0209b493632f66162827da13f401886a333ded346b70a2a46d26d": [
+      "01-17"
+    ],
+    "059bb0cc860e1f9c8db8899f4a42a18d1fb3195dea852d088c71269623b5e0a6": [
+      "02-16"
+    ],
+    "f7a05632f1dc0408f6ceffef9370e5cb27896e607313120844496fe2be76c604": [
+      "02-17"
+    ],
+    "1c72c375aa116e81fd2f7d16736455c8b01884606cfbdccd97d371b7dcea2258": [
+      "03-01"
+    ],
+    "ed780f49c035aaee2ec81f68de429d1dc34ed5004df9822827c4c096637838bf": [
+      "03-16"
+    ],
+    "62ce38632093809714598787eeea879acd72375d0ad489a5b06d401843dda049": [
+      "04-01"
+    ],
+    "160486e47965ca92115dd41921cc8c8b3f190024b5a26c280da055673a56106a": [
+      "04-05"
+    ],
+    "e11632426e7fb7554829f32998bba11afedc5c75a8d5c26a2c5c87f78177fd57": [
+      "04-16"
+    ],
+    "6e1842e6bb229c39195d463c5f5e264c11241f5ae6979b59a34832506f2515e7": [
+      "04-17"
+    ],
+    "2710a97f591dd726a846ca2a129b71878242f62cdf481e25cb1331f5dd67b4ff": [
+      "05-01"
+    ],
+    "6dfacc2843e344c9a64fd3b84f259adc4079da79bd0bfacb651dec56b6e6a6f2": [
+      "05-02"
+    ],
+    "5535d49e8f44fe4dc0dc4a30c08de2960cba73bd598bcc0e6f4c5c662500ce06": [
+      "05-05"
+    ],
+    "1c1fb13627bde692ed4e182a7f6becd6ef499e162d3a57408f6025b4c84c15a9": [
+      "05-06"
+    ],
+    "fb2acd48a41d811f0a089387a240db5415521cda0372a4f3c3dfdee6d9078994": [
+      "05-16"
+    ],
+    "45d9c136e36ee3dae7359369fe5d50e540baf0cad5a93aad2fb027ddce6e1437": [
+      "06-01"
+    ],
+    "981fb8a7f529b635ade8690516e3fd4a3d259482d3ef3fefcf98cd789e785713": [
+      "06-16"
+    ],
+    "06d424168a1a5d00f02b3be4543f6175ace8aa810577ba8ac11f99257be01366": [
+      "07-01"
+    ],
+    "b4bc1aec5f48dabaf36375c405be6ee6b6841c1f2ace236b3e735a654c7094cd": [
+      "07-16"
+    ],
+    "7fa38389af059fd8d9c6f70a692bf4af687d45093b34ff439ecdc1a181a91f83": [
+      "07-17"
+    ],
+    "5049b3c058544b68a31fabb4e85edd78460784a2ed49467391f6036ec2994167": [
+      "08-01"
+    ],
+    "9896c3a14b66634942b478148b68ace2220a44bcf07bd3dba96ab25fdc1fe2a7": [
+      "08-10"
+    ],
+    "6e77ad8d91ca8104465d1c111813c90af78c07a678e459d6b9601dc2c253953d": [
+      "08-16"
+    ],
+    "4e2bac25c129f7dda29ab426ed6ed526a86e6154a94954aa582ad5fd892f6c69": [
+      "08-17"
+    ],
+    "f92f3a513695b2af16bcd1da9ff4592bfce2fa44b060c3ba935301a7af39805f": [
+      "09-01"
+    ],
+    "09f03a67484797458b3445aa17d0d2e47277fc62d7c9c405098d9a79d72d5fec": [
+      "09-16"
+    ],
+    "7bd13913076fd18e849463626024861cf9f3124b4fc75abee75bcb62b1aadb95": [
+      "09-17"
+    ],
+    "3bc1ae0b0dcb967cb1c5c5b6ae587b5c702e99e9ca3d4cd76ea6663bcc6c271a": [
+      "10-01"
+    ],
+    "57f15d88abfeabd6a88673b1beea94a91595725abd2af115624beeac1380e61a": [
+      "10-16"
+    ],
+    "bd4b77aade9d9f563cd70ba660faffa72e674f604a001b3e0717e7c6792f37d9": [
+      "11-01"
+    ],
+    "164f4796412c3a6196fb0357aabaf9cabbf9341f15ff410f4c831250fd651ab6": [
+      "11-02"
+    ],
+    "3b69a09f9a939605faba096047897ae5e9f8d0a9aec448a8d7ef40c5fb0a397c": [
+      "11-16"
+    ],
+    "92e89c268743ef1c29bd3fe7f5fdedbc489ba59cfe9ae0f52bc2d139e438b4a1": [
+      "11-17"
+    ],
+    "c41062568fe5e96e11896ebaf293f7e96bd69b0e72cb3fe4e5a4b1f107dbad67": [
+      "12-01"
+    ],
+    "f20879365b3dd11a969324f42f9c231bb1bf4244328558c71be00a6aa477f812": [
+      "12-16"
+    ],
+    "c97a2944033aa96c42d44bab556637a7242c52c42fe51c5840a7ce269a171722": [
+      "12-17"
+    ],
+    "57377bedc079e38d486cae4a03db86a4a01391f1c1e7d20737720d49c5717330": [
+      "07-08"
+    ],
+    "2460ea1603d78828170844476188b7cf973bf9e130c8d01e7bcde215af5d0929": [
+      "06-05"
+    ],
+    "d005e8b675e6bead0ebc6701228d5d5a23667b99c27e012b36b0c1a6a26cbaff": [
+      "06-20"
+    ],
+    "c40dd76c2215c7e6a7e352dd807e73f5d659c46bed1ba563b57c1e6e2c803e0b": [
+      "11-18"
+    ],
+    "81122645d88c8cec8c19cd219e940e3a3f57737eedb92aa5b99e633abda1d7f3": [
+      "04-18"
+    ],
+    "4318a0b205c73d3993d85a3079f15bced6715ff86bdd648f35bc92eea9a49644": [
+      "01-20"
+    ],
+    "f1200df6787d56a877885b28093adb3cd7e28e0903824c9c46e86719de21dda3": [
+      "12-20"
+    ],
+    "d02732f2876683e66f112a0fd7178b494588028db4e253cb1aafc6c05b0348ce": [
+      "06-10"
+    ],
+    "f2daf00920e4b78d9fc9e06be0473a11341b1b782104da154672836c56cb3b57": [
+      "03-17"
+    ],
+    "20474a05e74c4b7e097942316254f66cbad51887cef8c0601c4c4a760b1c19c8": [
+      "10-17"
+    ],
+    "c584ee8b68b7fca234390b41d185a64daaf79a82cba7d0c07d99358566fea41e": [
+      "02-06"
+    ],
+    "b9a7687c54737963fabd29bb5fb9c7f8f664bef263bea58f3f8c37ca8273aae3": [
+      "03-06"
+    ],
+    "245ff28d25b19da3b89e7dd5f313295b67d5b2f483af9f6e792a3cdfb182cbf2": [
+      "06-04"
+    ],
+    "0e3fc3f4a9feef61392975be18ddba67022edc765dbc67cd1aeaf082da6243ed": [
+      "10-04"
+    ],
+    "73a40a35b93f1ad97b35a6f876ea13ca68e2f0104f7b06a1a1accfe4dfd1bad0": [
+      "02-04"
+    ],
+    "47fc61574c523528c021a5d7c90e42cc7b2c1efafcbc5fb20c4dd0feace9edd7": [
+      "01-04"
+    ],
+    "b1c27e834844e85428ace1ea5f4e3c17910ee7c1fe3bce610cb3f782a51279e4": [
+      "04-04"
+    ],
+    "c676271aabf1f70052057ba665efee554ae08b6f819fea8041880d4f346d6b8a": [
+      "05-04"
+    ],
+    "64a32923f49183b123c912242dcf7c878f45806d12207cff123f885cd9abcb90": [
+      "08-04"
+    ],
+    "f1501a1c3ace16fcf1b34e9a645e9b42336074fdc45d2bcbceb64241327e1820": [
+      "11-04"
+    ],
+    "511668cef4ef29e931d27b67a146372cc20c4f25a57b4a67a051e15ced365caa": [
+      "04-03"
+    ],
+    "aa3becbd9f243f897c0df0a3bebe120503a47c8ce40326d8a406b2eabf5ede51": [
+      "09-03"
+    ],
+    "586780bb1a667b08bff2c7016c3cba9a290527c094872733278126ba74f2e113": [
+      "02-03"
+    ],
+    "211eb78c18a5bbcf56cce8a00bf05f152778a5ee6dd5e9da1d8920d7b6a9b2ab": [
+      "07-03"
+    ],
+    "1572cd4a646ed489d769f2cd513dc46bd20d5e436d2dee90d59a89b6b3fcfbf1": [
+      "11-03"
+    ]
+  },
+  "duplicate_text": [],
+  "duplicate_expression": [],
+  "normalization_findings": {},
+  "pending_by_frozen_kind": {
+    "事实陈述": 4,
+    "否定": 10,
+    "数量与计数": 17,
+    "因果": 9,
+    "态度与信念": 12,
+    "请求与承诺": 22,
+    "提问-是非": 10,
+    "提问-谁": 12,
+    "提问-何时": 12,
+    "提问-为什么": 12,
+    "提问-怎么做": 12,
+    "定义新词": 12,
+    "条件规则": 16,
+    "时间关系": 17
+  },
+  "closed_gate": false
+}

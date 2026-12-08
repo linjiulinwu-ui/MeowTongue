@@ -1,0 +1,121 @@
+{
+  "version": "0.2.0.dev79",
+  "date": "2026-12-02",
+  "seed": null,
+  "model": "editorial review and local AWLP reference engine",
+  "command": [
+    "python",
+    "runs/language-dev79/lock_review.py"
+  ],
+  "count_by_shard": {
+    "translated-nature": 118,
+    "translated-tools": 94,
+    "translated-actions": 78,
+    "mapped-nature": 274,
+    "mapped-tools": 148,
+    "mapped-actions": 124
+  },
+  "source_sha256": {
+    "translated-nature": "95730ca562baf6e679e76b8f0af7288b76f6a8c8d010cb53218c35db59f00cc8",
+    "translated-tools": "35965cf91b6b616d3b3f5d5b4480273b6a19aef314224ef7e08229dbf4d56f22",
+    "translated-actions": "1e542f20c83f883799e599ddf5a6934c7bd73bc1210b3c651a6492584ba1159f",
+    "mapped-nature": "d088c0fcc89bf6a203bcbe29ce11696dc127dbe529d3491e0c9244281c61a507",
+    "mapped-tools": "c49bfd049a26844c287006a33258001df50179c5ce3dbdc32e44676c31fc6e54",
+    "mapped-actions": "6d0d371743d79bab80c1b69e3db547280fbd11fe86418e937bd3ed689547a32d"
+  },
+  "accepted_shard_sha256": {
+    "translated-nature": "7c051943dd6f796739622d81a08da1eb81575dc323a92803847d9b7406b649f1",
+    "translated-tools": "0b779b7f2d1c52604f40343240b0219dfd5b93488854bed606189a2af203fad9",
+    "translated-actions": "736a007dd49623c655fef847d50de2344722e6c7c10f81de1ca0d838acfe76de",
+    "mapped-nature": "d088c0fcc89bf6a203bcbe29ce11696dc127dbe529d3491e0c9244281c61a507",
+    "mapped-tools": "32b1cbe8870f94ef8dca9267e9e4ad70ed9b5188eaa4fdcb4509c4a7af98c923",
+    "mapped-actions": "6d0d371743d79bab80c1b69e3db547280fbd11fe86418e937bd3ed689547a32d"
+  },
+  "editorial_decisions": {
+    "held": {
+      "焚风": "原义专指阿尔卑斯山北坡的暖干下坡风，普通焚风包含其他山地，暂保留广义词名。",
+      "说俚语": "原义还包括并非俚语的粗俗用语，拟名只覆盖其中一种用法。",
+      "使羞愧": "简体来源已将这个叫法用于两个不同义项，分别偏向羞耻感强迫与使蒙羞。本批原义需要另行命名。",
+      "冲去皂液": "原义还包括冲去残留污物，拟名遗漏了这一分支。",
+      "拉制成形": "原义也包括不经拉制的辊压摊平，拟名会误缩范围。",
+      "加热至酥脆": "原义同时要求变褐和变脆，拟名也可用于无褐变的加热。",
+      "提出质疑": "原义质疑的是可信或真诚，拟名会覆盖对尺寸、计划等普通提问。",
+      "给菜加酱": "原义包括用可食佐料调味，佐料也可以是固体或腌渍碎料。",
+      "在场上犯规": "原义还含一般违反规则，当前候选将场所限定为运动场。",
+      "网络服务器": "原义限定共享文件和打印资源的主机，当前一般服务器名过宽。",
+      "椭圆顶凸窗": "圆形或椭圆形限定窗本身，拟名容易被读成窗顶或屋顶形状。",
+      "滑冰馆": "原义同样包含轮滑场馆，未验证拟名在这两类场地上都无歧义。",
+      "内膛隔焰窑": "原义要求低温烧制及内腔，未明确限定隔焰结构。"
+    },
+    "revised": {
+      "种子胚": [
+        "植物胚",
+        "种子或颈卵器内尚处发育初始阶段的幼小植物体。",
+        "成熟植株和胚周围为其供养的组织都与幼体分别记录。"
+      ],
+      "撞击坑": [
+        "撞击坑",
+        "因陨石撞击或炸弹爆炸形成的碗形凹地。",
+        "河流长期冲蚀出的凹地没有该成因。"
+      ],
+      "基岩": [
+        "未风化基岩",
+        "土壤或松散沉积物下尚未风化的连续坚实岩体。",
+        "已经风化成松散碎石的表层和该完整岩体分开记录。"
+      ],
+      "眼内压": [
+        "眼内压",
+        "眼球内流体产生的压力，与房水流出所受阻力相关。",
+        "眼睑外部的挤压与球内压力是两项读数。"
+      ],
+      "农作物": [
+        "规模栽培作物",
+        "被人工规模栽培以供商业生产的植物。",
+        "同一种植物也可作为室内单株观赏植物，未按此义栽培。"
+      ],
+      "砂矿床": [
+        "冲积砂矿床",
+        "冲积沉积物中富集有用矿物颗粒的矿床。",
+        "原生硬岩中的连续矿脉属于另一种地质环境。"
+      ],
+      "吸引注意力": [
+        "留住注意力",
+        "使某人的注意力持续集中在一个对象或过程上。",
+        "闪光使人立刻回头，随后他马上转开视线，注意力只有短暂转移。"
+      ],
+      "用铁铲挖": [
+        "用锹挖掘",
+        "用锹挖开材料或把其中的物体掘出。",
+        "只用手刨出土里的物件，工具条件缺失。"
+      ],
+      "用脚轻戳": [
+        "用脚戳碰",
+        "用脚或脚趾戳触所指对象。",
+        "持续把脚压在物体上，与一次戳触动作不同。"
+      ]
+    }
+  },
+  "reconciled_shard_overlaps": [
+    {
+      "kept": {
+        "label": "钙质层",
+        "sense": "oewn-14869748-n",
+        "gloss": "干旱或半干旱地区土层内碳酸钙富集并胶结成的硬质层"
+      },
+      "dropped": {
+        "label": "钙质层",
+        "sense": "oewn-14869748-n",
+        "gloss": "干旱或半干旱环境里含钙物质将靠下土层胶合形成的硬土层"
+      },
+      "reason": "same source sense; the natural shard names the cementing calcium carbonate precisely"
+    }
+  ],
+  "entry_count": 12796,
+  "checks": {
+    "canonical labels": 12796,
+    "source sense IDs": 12586,
+    "reviewed definitions": 12586,
+    "source definitions (n)": 11308,
+    "source definitions (v)": 1278
+  }
+}

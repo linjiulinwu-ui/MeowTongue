@@ -1,0 +1,548 @@
+{
+  "version": "0.2.0.dev39",
+  "python": "3.13.7",
+  "platform": "Windows",
+  "carrier": "rhythmic-meow",
+  "cases": [
+    {
+      "case": "one-per-person",
+      "input": {
+        "zh": "对每个人(@人)：存在物品(@物)：@人拥有@物吗？",
+        "en": "For every person (@owner): there exists item (@thing): does @owner own @thing?"
+      },
+      "drafts_match": true,
+      "received": {
+        "version": 1,
+        "id": 3901,
+        "kind": "request",
+        "fields": {
+          "action": "logic.domain/1",
+          "value": {
+            "ask": [
+              "forall",
+              {
+                "?q_scope": "actors"
+              },
+              [
+                "exists",
+                {
+                  "?q_scope2": "items"
+                },
+                [
+                  "owns",
+                  "?q_scope",
+                  "?q_scope2"
+                ]
+              ]
+            ]
+          },
+          "x-awlp-lexicon": "caacca3048ea884dff4054b36fffd64e",
+          "x-awlp-domains": "63d9a4b5d6b0081b600810b6e1e795f5"
+        }
+      },
+      "reply": {
+        "version": 1,
+        "id": 3252624502,
+        "kind": "ack",
+        "fields": {
+          "context": 3901,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "f1",
+              "f4",
+              "f6"
+            ]
+          }
+        }
+      },
+      "seconds": {
+        "question": 95.22,
+        "answer": 41.14
+      }
+    },
+    {
+      "case": "one-for-everyone",
+      "input": {
+        "zh": "存在物品(@物)：对每个人(@人)：@人拥有@物吗？",
+        "en": "There exists item (@thing): for every person (@owner): does @owner own @thing?"
+      },
+      "drafts_match": true,
+      "received": {
+        "version": 1,
+        "id": 3902,
+        "kind": "request",
+        "fields": {
+          "action": "logic.domain/1",
+          "value": {
+            "ask": [
+              "exists",
+              {
+                "?q_scope": "items"
+              },
+              [
+                "forall",
+                {
+                  "?q_scope2": "actors"
+                },
+                [
+                  "owns",
+                  "?q_scope2",
+                  "?q_scope"
+                ]
+              ]
+            ]
+          },
+          "x-awlp-lexicon": "caacca3048ea884dff4054b36fffd64e",
+          "x-awlp-domains": "63d9a4b5d6b0081b600810b6e1e795f5"
+        }
+      },
+      "reply": {
+        "version": 1,
+        "id": 3099450270,
+        "kind": "ack",
+        "fields": {
+          "context": 3902,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "f2",
+              "f3"
+            ]
+          }
+        }
+      },
+      "seconds": {
+        "question": 95.76,
+        "answer": 37.37
+      }
+    },
+    {
+      "case": "exactly-one-each",
+      "input": {
+        "zh": "对每个人(@人)：恰好一件物品(@物)：@人拥有@物吗？",
+        "en": "For every person (@p): exactly one item (@i): does @p own @i?"
+      },
+      "drafts_match": true,
+      "received": {
+        "version": 1,
+        "id": 3903,
+        "kind": "request",
+        "fields": {
+          "action": "logic.domain/1",
+          "value": {
+            "ask": [
+              "forall",
+              {
+                "?q_scope": "actors"
+              },
+              [
+                "count.exactly",
+                1,
+                {
+                  "?q_scope2": "items"
+                },
+                [
+                  "owns",
+                  "?q_scope",
+                  "?q_scope2"
+                ]
+              ]
+            ]
+          },
+          "x-awlp-lexicon": "caacca3048ea884dff4054b36fffd64e",
+          "x-awlp-domains": "63d9a4b5d6b0081b600810b6e1e795f5"
+        }
+      },
+      "reply": {
+        "version": 1,
+        "id": 713861519,
+        "kind": "ack",
+        "fields": {
+          "context": 3903,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "f1",
+              "f2",
+              "f3",
+              "f4",
+              "f5",
+              "f6"
+            ]
+          }
+        }
+      },
+      "seconds": {
+        "question": 100.27,
+        "answer": 46.33
+      }
+    },
+    {
+      "case": "place-guard",
+      "input": {
+        "zh": "对每个地点(@地)：如果@地关闭了，那么样品在@地吗？",
+        "en": "For every place (@p): if @p is closed, then the sample is in @p?"
+      },
+      "drafts_match": true,
+      "received": {
+        "version": 1,
+        "id": 3904,
+        "kind": "request",
+        "fields": {
+          "action": "logic.domain/1",
+          "value": {
+            "ask": [
+              "forall",
+              {
+                "?q_scope": "places"
+              },
+              [
+                "implies",
+                [
+                  "closed",
+                  "?q_scope"
+                ],
+                [
+                  "located",
+                  "sample",
+                  "?q_scope"
+                ]
+              ]
+            ]
+          },
+          "x-awlp-lexicon": "caacca3048ea884dff4054b36fffd64e",
+          "x-awlp-domains": "785e2f07b9d7bd812a8768c6a7d39a0f"
+        }
+      },
+      "reply": {
+        "version": 1,
+        "id": 1846737401,
+        "kind": "ack",
+        "fields": {
+          "context": 3904,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "f10",
+              "f11",
+              "f8",
+              "f9"
+            ]
+          }
+        }
+      },
+      "seconds": {
+        "question": 84.2,
+        "answer": 38.63
+      }
+    },
+    {
+      "case": "delivery",
+      "input": {
+        "zh": "存在人(@人)：对每个物品(@物)：@人把@物交给小梅了吗？",
+        "en": "There exists person (@p): for every item (@i): did @p deliver @i to Mei?"
+      },
+      "drafts_match": true,
+      "received": {
+        "version": 1,
+        "id": 3905,
+        "kind": "request",
+        "fields": {
+          "action": "logic.domain/1",
+          "value": {
+            "ask": [
+              "exists",
+              {
+                "?q_scope": "actors"
+              },
+              [
+                "forall",
+                {
+                  "?q_scope2": "items"
+                },
+                [
+                  "deliver",
+                  "?q_scope",
+                  "?q_scope2",
+                  "mei"
+                ]
+              ]
+            ]
+          },
+          "x-awlp-lexicon": "caacca3048ea884dff4054b36fffd64e",
+          "x-awlp-domains": "63d9a4b5d6b0081b600810b6e1e795f5"
+        }
+      },
+      "reply": {
+        "version": 1,
+        "id": 2197054323,
+        "kind": "ack",
+        "fields": {
+          "context": 3905,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "f12",
+              "f13"
+            ]
+          }
+        }
+      },
+      "seconds": {
+        "question": 101.6,
+        "answer": 35.61
+      }
+    },
+    {
+      "case": "not-every-person",
+      "input": {
+        "zh": "并非对每个人(@人)：@人拥有样品吗？",
+        "en": "It is not the case that for every person (@p): does @p own the sample?"
+      },
+      "drafts_match": true,
+      "received": {
+        "version": 1,
+        "id": 3906,
+        "kind": "request",
+        "fields": {
+          "action": "logic.domain/1",
+          "value": {
+            "ask": [
+              "not",
+              [
+                "forall",
+                {
+                  "?q_scope": "actors"
+                },
+                [
+                  "owns",
+                  "?q_scope",
+                  "sample"
+                ]
+              ]
+            ]
+          },
+          "x-awlp-lexicon": "caacca3048ea884dff4054b36fffd64e",
+          "x-awlp-domains": "62454b409f1967a68f3fa5563f011519"
+        }
+      },
+      "reply": {
+        "version": 1,
+        "id": 3429550882,
+        "kind": "ack",
+        "fields": {
+          "context": 3906,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "f3"
+            ]
+          }
+        }
+      },
+      "seconds": {
+        "question": 74.08,
+        "answer": 36.36
+      }
+    },
+    {
+      "case": "common-items",
+      "input": {
+        "zh": "对每个人(@人)：@人拥有哪件物品？",
+        "en": "For every person (@p): does @p own which item?"
+      },
+      "drafts_match": true,
+      "received": {
+        "version": 1,
+        "id": 3907,
+        "kind": "request",
+        "fields": {
+          "action": "logic.domain/1",
+          "value": {
+            "ask": [
+              "forall",
+              {
+                "?q_scope": "actors"
+              },
+              [
+                "owns",
+                "?q_scope",
+                "?q_item"
+              ]
+            ],
+            "bind": {
+              "?q_item": "items"
+            }
+          },
+          "x-awlp-lexicon": "caacca3048ea884dff4054b36fffd64e",
+          "x-awlp-domains": "63d9a4b5d6b0081b600810b6e1e795f5"
+        }
+      },
+      "reply": {
+        "version": 1,
+        "id": 1832749850,
+        "kind": "ack",
+        "fields": {
+          "context": 3907,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "false",
+                "refute": [
+                  "f3"
+                ],
+                "bind": {
+                  "?q_item": "sample"
+                }
+              },
+              {
+                "state": "false",
+                "refute": [
+                  "f2"
+                ],
+                "bind": {
+                  "?q_item": "folder"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "seconds": {
+        "question": 92.35,
+        "answer": 68.23
+      }
+    },
+    {
+      "case": "task-guard",
+      "input": {
+        "zh": "对每个任务(@任务)：如果@任务依赖审阅，那么审阅在@任务之前完成吗？",
+        "en": "For every task (@t): if @t depends on the review, then the review finishes before @t starts?"
+      },
+      "drafts_match": true,
+      "received": {
+        "version": 1,
+        "id": 3908,
+        "kind": "request",
+        "fields": {
+          "action": "logic.domain/1",
+          "value": {
+            "ask": [
+              "forall",
+              {
+                "?q_scope": "tasks"
+              },
+              [
+                "implies",
+                [
+                  "depends_on",
+                  "?q_scope",
+                  "review"
+                ],
+                [
+                  "before",
+                  "review",
+                  "?q_scope"
+                ]
+              ]
+            ]
+          },
+          "x-awlp-lexicon": "caacca3048ea884dff4054b36fffd64e",
+          "x-awlp-domains": "ac1fac389c8f445dc9971384d9a50272"
+        }
+      },
+      "reply": {
+        "version": 1,
+        "id": 4161650651,
+        "kind": "ack",
+        "fields": {
+          "context": 3908,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "f15",
+              "f16",
+              "f17"
+            ]
+          }
+        }
+      },
+      "seconds": {
+        "question": 86.73,
+        "answer": 41.05
+      }
+    },
+    {
+      "case": "incomplete-delivery-count",
+      "input": {
+        "zh": "至少两名人员(@人)：@人把文件夹交给小梅了吗？",
+        "en": "At least two people (@p): did @p deliver the folder to Mei?"
+      },
+      "drafts_match": true,
+      "received": {
+        "version": 1,
+        "id": 3909,
+        "kind": "request",
+        "fields": {
+          "action": "logic.domain/1",
+          "value": {
+            "ask": [
+              "count.atleast",
+              2,
+              {
+                "?q_scope": "actors"
+              },
+              [
+                "deliver",
+                "?q_scope",
+                "folder",
+                "mei"
+              ]
+            ]
+          },
+          "x-awlp-lexicon": "caacca3048ea884dff4054b36fffd64e",
+          "x-awlp-domains": "62454b409f1967a68f3fa5563f011519"
+        }
+      },
+      "reply": {
+        "version": 1,
+        "id": 3313703891,
+        "kind": "ack",
+        "fields": {
+          "context": 3909,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "deliver",
+                "maya",
+                "folder",
+                "mei"
+              ],
+              [
+                "deliver",
+                "mei",
+                "folder",
+                "mei"
+              ]
+            ]
+          }
+        }
+      },
+      "seconds": {
+        "question": 83.3,
+        "answer": 67.22
+      }
+    }
+  ]
+}

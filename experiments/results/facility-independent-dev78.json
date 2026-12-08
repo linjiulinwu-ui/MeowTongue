@@ -1,0 +1,1702 @@
+{
+  "version": "0.2.0.dev78",
+  "work_version": "dev78",
+  "generated_at": "2026-12-02T14:54:23.606563+00:00",
+  "seed": null,
+  "model": "local AWLP reference engine",
+  "model_tokens": null,
+  "command": "python runs/language-dev78/logic-next/review_facilities.py",
+  "pythonpath": [
+    "src",
+    "."
+  ],
+  "corpus_sha256": "894b49179e04033348b25b33c14fb091b3e8024f365bef9da3eb0a8a3e50909c",
+  "wordnet_sqlite_sha256": "671c664b9a27b120c5445faa64ddc9dd7140fb2e2cf6db528f187765b147a8c3",
+  "glossary_sha256": "e48c74d5e13cd1c9544729f16de07d0926c3feb865b8de2aca48b6ce051a4209",
+  "dev77_fixed_expressions": 46,
+  "current_scoring_changes": 0,
+  "reviewable_in_reference_context": 2,
+  "lexicon_candidates": {
+    "药房": [
+      {
+        "id": "oewn-03254045-n",
+        "part_of_speech": "n",
+        "definition": "a retail shop where medicine and other articles are sold"
+      }
+    ],
+    "仓库": [
+      {
+        "id": "oewn-02796518-n",
+        "part_of_speech": "n",
+        "definition": "an outlying farm building for storing grain or animal feed and housing farm animals"
+      },
+      {
+        "id": "oewn-03448467-n",
+        "part_of_speech": "n",
+        "definition": "(in India and Malaysia) a warehouse"
+      }
+    ],
+    "pharmacy": [
+      {
+        "id": "oewn-03254045-n",
+        "part_of_speech": "n",
+        "definition": "a retail shop where medicine and other articles are sold"
+      },
+      {
+        "id": "oewn-06064831-n",
+        "part_of_speech": "n",
+        "definition": "the art and science of preparing and dispensing drugs and medicines"
+      }
+    ],
+    "dispensary": [
+      {
+        "id": "oewn-03215273-n",
+        "part_of_speech": "n",
+        "definition": "clinic where medicine and medical supplies are dispensed"
+      }
+    ],
+    "warehouse": [
+      {
+        "id": "oewn-02287210-v",
+        "part_of_speech": "v",
+        "definition": "store in a warehouse"
+      },
+      {
+        "id": "oewn-04558341-n",
+        "part_of_speech": "n",
+        "definition": "a storehouse for goods and merchandise"
+      }
+    ],
+    "storehouse": [
+      {
+        "id": "oewn-04336328-n",
+        "part_of_speech": "n",
+        "definition": "a depository for goods"
+      }
+    ]
+  },
+  "scope_agreement": {
+    "location": "使用共享设施的实际地域边界，within_region 约束同一处见证物。附近、有访问权或由该机构经营的异地处所不能代替这里的物理在内。",
+    "existence": "两句按一般存在句理解。一间引入一个可见证处所，不声明场内只有一间。双端共享类别和围界，不需处所总名册。",
+    "catalog_status": "本文件定义应用可共享的类别，候选不增加固定词表的词项数。"
+  },
+  "cases": {
+    "03-17": {
+      "source": {
+        "id": "03-17",
+        "domain": "医疗预约",
+        "kind": "事实陈述",
+        "text": "医院里有一间药房。",
+        "source": "本次盲建任务场景"
+      },
+      "public_location": "这家医院边界",
+      "public_category": {
+        "label": "药房",
+        "gloss": "专门用于药品调配、发放或供售的独立实体房间或场所。允许专设医院配药室和专设售药处所。仅存放药品的仓储点以及偶尔放有药品的普通房间不在此类。",
+        "facility_forms": [
+          "房间",
+          "独立实体场所"
+        ],
+        "dedicated_functions": [
+          "药品调配",
+          "药品发放",
+          "专设供售药品"
+        ]
+      },
+      "category_id": "pharmacy-premises@80855662b0a1d9976448a832",
+      "statement": {
+        "version": 1,
+        "id": 7801,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "assert",
+            "claim": [
+              "exists.open",
+              "?site",
+              [
+                "within_region",
+                "?site",
+                "这家医院边界"
+              ],
+              [
+                "instance_of",
+                "?site",
+                "pharmacy-premises@80855662b0a1d9976448a832"
+              ]
+            ]
+          },
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "query": {
+        "version": 1,
+        "id": 7802,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "exists.open",
+              "?site",
+              [
+                "within_region",
+                "?site",
+                "这家医院边界"
+              ],
+              [
+                "instance_of",
+                "?site",
+                "pharmacy-premises@80855662b0a1d9976448a832"
+              ]
+            ]
+          },
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "trials": {
+        "one_typed_witness_inside": {
+          "descriptions": [
+            {
+              "object": "符合类别的处所",
+              "form": "房间",
+              "designated_for": [
+                "药品调配"
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "id": "site:0",
+              "literal": [
+                "within_region",
+                "符合类别的处所",
+                "这家医院边界"
+              ]
+            },
+            {
+              "id": "site:1",
+              "literal": [
+                "instance_of",
+                "符合类别的处所",
+                "pharmacy-premises@80855662b0a1d9976448a832"
+              ]
+            }
+          ],
+          "expected": "true",
+          "reply": {
+            "context": 7802,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "site:0",
+                "site:1"
+              ]
+            }
+          },
+          "receipt": {
+            "context": 7801,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "multiple_witnesses_preserve_existence": {
+          "descriptions": [
+            {
+              "object": "符合类别的处所",
+              "form": "房间",
+              "designated_for": [
+                "药品调配"
+              ]
+            },
+            {
+              "object": "另一个符合类别的处所",
+              "form": "房间",
+              "designated_for": [
+                "专设供售药品"
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "id": "site:0",
+              "literal": [
+                "within_region",
+                "符合类别的处所",
+                "这家医院边界"
+              ]
+            },
+            {
+              "id": "site:1",
+              "literal": [
+                "within_region",
+                "另一个符合类别的处所",
+                "这家医院边界"
+              ]
+            },
+            {
+              "id": "site:2",
+              "literal": [
+                "instance_of",
+                "符合类别的处所",
+                "pharmacy-premises@80855662b0a1d9976448a832"
+              ]
+            },
+            {
+              "id": "site:3",
+              "literal": [
+                "instance_of",
+                "另一个符合类别的处所",
+                "pharmacy-premises@80855662b0a1d9976448a832"
+              ]
+            }
+          ],
+          "expected": "true",
+          "reply": {
+            "context": 7802,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "site:0",
+                "site:2"
+              ]
+            }
+          },
+          "receipt": {
+            "context": 7801,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "same_type_outside_region": {
+          "descriptions": [
+            {
+              "object": "符合类别的处所",
+              "form": "房间",
+              "designated_for": [
+                "药品调配"
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "id": "site:0",
+              "literal": [
+                "within_region",
+                "符合类别的处所",
+                "别处边界"
+              ]
+            },
+            {
+              "id": "site:1",
+              "literal": [
+                "near",
+                "符合类别的处所",
+                "这家医院边界"
+              ]
+            },
+            {
+              "id": "site:2",
+              "literal": [
+                "instance_of",
+                "符合类别的处所",
+                "pharmacy-premises@80855662b0a1d9976448a832"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "reply": {
+            "context": 7802,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          },
+          "receipt": {
+            "context": 7801,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "split_identity": {
+          "descriptions": [
+            {
+              "object": "符合类别的处所",
+              "form": "房间",
+              "designated_for": [
+                "药品调配"
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "id": "site:0",
+              "literal": [
+                "within_region",
+                "普通房间",
+                "这家医院边界"
+              ]
+            },
+            {
+              "id": "site:1",
+              "literal": [
+                "within_region",
+                "符合类别的处所",
+                "别处边界"
+              ]
+            },
+            {
+              "id": "site:2",
+              "literal": [
+                "instance_of",
+                "符合类别的处所",
+                "pharmacy-premises@80855662b0a1d9976448a832"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "reply": {
+            "context": 7802,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "instance_of",
+                  "普通房间",
+                  "pharmacy-premises@80855662b0a1d9976448a832"
+                ]
+              ]
+            }
+          },
+          "receipt": {
+            "context": 7801,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "inside_and_incomplete_type_evidence": {
+          "descriptions": [],
+          "facts": [
+            {
+              "id": "site:0",
+              "literal": [
+                "within_region",
+                "符合类别的处所",
+                "这家医院边界"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "reply": {
+            "context": 7802,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "instance_of",
+                  "符合类别的处所",
+                  "pharmacy-premises@80855662b0a1d9976448a832"
+                ]
+              ]
+            }
+          },
+          "receipt": {
+            "context": 7801,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "scoped_label_not_enough_without_function": {
+          "descriptions": [
+            {
+              "object": "符合类别的处所",
+              "form": "房间",
+              "designated_for": [
+                "一般办公"
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "id": "site:0",
+              "literal": [
+                "within_region",
+                "符合类别的处所",
+                "这家医院边界"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "reply": {
+            "context": 7802,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "instance_of",
+                  "符合类别的处所",
+                  "pharmacy-premises@80855662b0a1d9976448a832"
+                ]
+              ]
+            }
+          },
+          "receipt": {
+            "context": 7801,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "related_purpose_but_no_independent_premises": {
+          "descriptions": [
+            {
+              "object": "符合类别的处所",
+              "form": "非独立柜子",
+              "designated_for": [
+                "药品调配"
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "id": "site:0",
+              "literal": [
+                "within_region",
+                "符合类别的处所",
+                "这家医院边界"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "reply": {
+            "context": 7802,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "instance_of",
+                  "符合类别的处所",
+                  "pharmacy-premises@80855662b0a1d9976448a832"
+                ]
+              ]
+            }
+          },
+          "receipt": {
+            "context": 7801,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "different_glossary_fingerprint": {
+          "descriptions": [],
+          "facts": [
+            {
+              "id": "site:0",
+              "literal": [
+                "within_region",
+                "符合类别的处所",
+                "这家医院边界"
+              ]
+            },
+            {
+              "id": "site:1",
+              "literal": [
+                "instance_of",
+                "符合类别的处所",
+                "pharmacy-premises@b10f5c669eb57355498886f6"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "reply": {
+            "context": 7802,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "instance_of",
+                  "符合类别的处所",
+                  "pharmacy-premises@80855662b0a1d9976448a832"
+                ]
+              ]
+            }
+          },
+          "receipt": {
+            "context": 7801,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "deny_current_witness": {
+          "descriptions": [
+            {
+              "object": "符合类别的处所",
+              "form": "房间",
+              "designated_for": [
+                "药品调配"
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "id": "site:0",
+              "literal": [
+                "not",
+                [
+                  "within_region",
+                  "符合类别的处所",
+                  "这家医院边界"
+                ]
+              ]
+            },
+            {
+              "id": "site:1",
+              "literal": [
+                "instance_of",
+                "符合类别的处所",
+                "pharmacy-premises@80855662b0a1d9976448a832"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "reply": {
+            "context": 7802,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          },
+          "receipt": {
+            "context": 7801,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "present_but_conflicting_location": {
+          "descriptions": [
+            {
+              "object": "符合类别的处所",
+              "form": "房间",
+              "designated_for": [
+                "药品调配"
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "id": "site:0",
+              "literal": [
+                "within_region",
+                "符合类别的处所",
+                "这家医院边界"
+              ]
+            },
+            {
+              "id": "site:1",
+              "literal": [
+                "not",
+                [
+                  "within_region",
+                  "符合类别的处所",
+                  "这家医院边界"
+                ]
+              ]
+            },
+            {
+              "id": "site:2",
+              "literal": [
+                "instance_of",
+                "符合类别的处所",
+                "pharmacy-premises@80855662b0a1d9976448a832"
+              ]
+            }
+          ],
+          "expected": "true",
+          "reply": {
+            "context": 7802,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "site:0",
+                "site:2"
+              ]
+            }
+          },
+          "receipt": {
+            "context": 7801,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "hospital_dispensing_workroom": {
+          "descriptions": [
+            {
+              "object": "测试处所",
+              "form": "房间",
+              "designated_for": [
+                "药品发放"
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "id": "site:0",
+              "literal": [
+                "within_region",
+                "测试处所",
+                "这家医院边界"
+              ]
+            },
+            {
+              "id": "site:1",
+              "literal": [
+                "instance_of",
+                "测试处所",
+                "pharmacy-premises@80855662b0a1d9976448a832"
+              ]
+            }
+          ],
+          "expected": "true",
+          "reply": {
+            "context": 7802,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "site:0",
+                "site:1"
+              ]
+            }
+          },
+          "receipt": {
+            "context": 7801,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "retail_and_hospital_both_allowed_if_dedicated": {
+          "descriptions": [
+            {
+              "object": "测试处所",
+              "form": "独立实体场所",
+              "designated_for": [
+                "专设供售药品"
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "id": "site:0",
+              "literal": [
+                "within_region",
+                "测试处所",
+                "这家医院边界"
+              ]
+            },
+            {
+              "id": "site:1",
+              "literal": [
+                "instance_of",
+                "测试处所",
+                "pharmacy-premises@80855662b0a1d9976448a832"
+              ]
+            }
+          ],
+          "expected": "true",
+          "reply": {
+            "context": 7802,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "site:0",
+                "site:1"
+              ]
+            }
+          },
+          "receipt": {
+            "context": 7801,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "only_pharmaceutical_storage": {
+          "descriptions": [
+            {
+              "object": "测试处所",
+              "form": "房间",
+              "designated_for": [
+                "药品仓储"
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "id": "site:0",
+              "literal": [
+                "within_region",
+                "测试处所",
+                "这家医院边界"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "reply": {
+            "context": 7802,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "instance_of",
+                  "测试处所",
+                  "pharmacy-premises@80855662b0a1d9976448a832"
+                ]
+              ]
+            }
+          },
+          "receipt": {
+            "context": 7801,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "clinic_with_no_dispensing": {
+          "descriptions": [
+            {
+              "object": "测试处所",
+              "form": "房间",
+              "designated_for": [
+                "诊疗"
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "id": "site:0",
+              "literal": [
+                "within_region",
+                "测试处所",
+                "这家医院边界"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "reply": {
+            "context": 7802,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "instance_of",
+                  "测试处所",
+                  "pharmacy-premises@80855662b0a1d9976448a832"
+                ]
+              ]
+            }
+          },
+          "receipt": {
+            "context": 7801,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "unqualified_cow_retail_label": {
+          "descriptions": [],
+          "facts": [
+            {
+              "id": "site:0",
+              "literal": [
+                "within_region",
+                "测试处所",
+                "这家医院边界"
+              ]
+            },
+            {
+              "id": "site:1",
+              "literal": [
+                "instance_of",
+                "测试处所",
+                "oewn-03254045-n"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "reply": {
+            "context": 7802,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "instance_of",
+                  "测试处所",
+                  "pharmacy-premises@80855662b0a1d9976448a832"
+                ]
+              ]
+            }
+          },
+          "receipt": {
+            "context": 7801,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        }
+      },
+      "semantic_acts": 1,
+      "canonical_packet_bytes": 223,
+      "original_speed_seconds": 198.66,
+      "wav_sha256": "b0fd0191bd781c59cc3347d2ec1d75c65c7b99a06652c9bf59d346afbee3d59d",
+      "wav": "case-03-17-dev78.wav"
+    },
+    "10-17": {
+      "source": {
+        "id": "10-17",
+        "domain": "天气与农业",
+        "kind": "事实陈述",
+        "text": "农场里有一间仓库。",
+        "source": "本次盲建任务场景"
+      },
+      "public_location": "这个农场边界",
+      "public_category": {
+        "label": "仓库",
+        "gloss": "以储存物资为专门用途的可独立识别房间或建筑。物资包括种子、粮食、饲料或农具。一般容器、偶然放物资的工作间或牲畜棚，以及露天堆场均不在此类。",
+        "facility_forms": [
+          "房间",
+          "建筑"
+        ],
+        "dedicated_functions": [
+          "物资仓储",
+          "粮食饲料仓储",
+          "农具仓储"
+        ]
+      },
+      "category_id": "goods-storehouse@622ced2ad884b12ce9de56b8",
+      "statement": {
+        "version": 1,
+        "id": 7801,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "assert",
+            "claim": [
+              "exists.open",
+              "?site",
+              [
+                "within_region",
+                "?site",
+                "这个农场边界"
+              ],
+              [
+                "instance_of",
+                "?site",
+                "goods-storehouse@622ced2ad884b12ce9de56b8"
+              ]
+            ]
+          },
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "query": {
+        "version": 1,
+        "id": 7802,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "exists.open",
+              "?site",
+              [
+                "within_region",
+                "?site",
+                "这个农场边界"
+              ],
+              [
+                "instance_of",
+                "?site",
+                "goods-storehouse@622ced2ad884b12ce9de56b8"
+              ]
+            ]
+          },
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "trials": {
+        "one_typed_witness_inside": {
+          "descriptions": [
+            {
+              "object": "符合类别的处所",
+              "form": "房间",
+              "designated_for": [
+                "物资仓储"
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "id": "site:0",
+              "literal": [
+                "within_region",
+                "符合类别的处所",
+                "这个农场边界"
+              ]
+            },
+            {
+              "id": "site:1",
+              "literal": [
+                "instance_of",
+                "符合类别的处所",
+                "goods-storehouse@622ced2ad884b12ce9de56b8"
+              ]
+            }
+          ],
+          "expected": "true",
+          "reply": {
+            "context": 7802,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "site:0",
+                "site:1"
+              ]
+            }
+          },
+          "receipt": {
+            "context": 7801,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "multiple_witnesses_preserve_existence": {
+          "descriptions": [
+            {
+              "object": "符合类别的处所",
+              "form": "房间",
+              "designated_for": [
+                "物资仓储"
+              ]
+            },
+            {
+              "object": "另一个符合类别的处所",
+              "form": "房间",
+              "designated_for": [
+                "农具仓储"
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "id": "site:0",
+              "literal": [
+                "within_region",
+                "符合类别的处所",
+                "这个农场边界"
+              ]
+            },
+            {
+              "id": "site:1",
+              "literal": [
+                "within_region",
+                "另一个符合类别的处所",
+                "这个农场边界"
+              ]
+            },
+            {
+              "id": "site:2",
+              "literal": [
+                "instance_of",
+                "符合类别的处所",
+                "goods-storehouse@622ced2ad884b12ce9de56b8"
+              ]
+            },
+            {
+              "id": "site:3",
+              "literal": [
+                "instance_of",
+                "另一个符合类别的处所",
+                "goods-storehouse@622ced2ad884b12ce9de56b8"
+              ]
+            }
+          ],
+          "expected": "true",
+          "reply": {
+            "context": 7802,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "site:0",
+                "site:2"
+              ]
+            }
+          },
+          "receipt": {
+            "context": 7801,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "same_type_outside_region": {
+          "descriptions": [
+            {
+              "object": "符合类别的处所",
+              "form": "房间",
+              "designated_for": [
+                "物资仓储"
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "id": "site:0",
+              "literal": [
+                "within_region",
+                "符合类别的处所",
+                "别处边界"
+              ]
+            },
+            {
+              "id": "site:1",
+              "literal": [
+                "near",
+                "符合类别的处所",
+                "这个农场边界"
+              ]
+            },
+            {
+              "id": "site:2",
+              "literal": [
+                "instance_of",
+                "符合类别的处所",
+                "goods-storehouse@622ced2ad884b12ce9de56b8"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "reply": {
+            "context": 7802,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          },
+          "receipt": {
+            "context": 7801,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "split_identity": {
+          "descriptions": [
+            {
+              "object": "符合类别的处所",
+              "form": "房间",
+              "designated_for": [
+                "物资仓储"
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "id": "site:0",
+              "literal": [
+                "within_region",
+                "普通房间",
+                "这个农场边界"
+              ]
+            },
+            {
+              "id": "site:1",
+              "literal": [
+                "within_region",
+                "符合类别的处所",
+                "别处边界"
+              ]
+            },
+            {
+              "id": "site:2",
+              "literal": [
+                "instance_of",
+                "符合类别的处所",
+                "goods-storehouse@622ced2ad884b12ce9de56b8"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "reply": {
+            "context": 7802,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "instance_of",
+                  "普通房间",
+                  "goods-storehouse@622ced2ad884b12ce9de56b8"
+                ]
+              ]
+            }
+          },
+          "receipt": {
+            "context": 7801,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "inside_and_incomplete_type_evidence": {
+          "descriptions": [],
+          "facts": [
+            {
+              "id": "site:0",
+              "literal": [
+                "within_region",
+                "符合类别的处所",
+                "这个农场边界"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "reply": {
+            "context": 7802,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "instance_of",
+                  "符合类别的处所",
+                  "goods-storehouse@622ced2ad884b12ce9de56b8"
+                ]
+              ]
+            }
+          },
+          "receipt": {
+            "context": 7801,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "scoped_label_not_enough_without_function": {
+          "descriptions": [
+            {
+              "object": "符合类别的处所",
+              "form": "房间",
+              "designated_for": [
+                "一般办公"
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "id": "site:0",
+              "literal": [
+                "within_region",
+                "符合类别的处所",
+                "这个农场边界"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "reply": {
+            "context": 7802,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "instance_of",
+                  "符合类别的处所",
+                  "goods-storehouse@622ced2ad884b12ce9de56b8"
+                ]
+              ]
+            }
+          },
+          "receipt": {
+            "context": 7801,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "related_purpose_but_no_independent_premises": {
+          "descriptions": [
+            {
+              "object": "符合类别的处所",
+              "form": "非独立柜子",
+              "designated_for": [
+                "物资仓储"
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "id": "site:0",
+              "literal": [
+                "within_region",
+                "符合类别的处所",
+                "这个农场边界"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "reply": {
+            "context": 7802,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "instance_of",
+                  "符合类别的处所",
+                  "goods-storehouse@622ced2ad884b12ce9de56b8"
+                ]
+              ]
+            }
+          },
+          "receipt": {
+            "context": 7801,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "different_glossary_fingerprint": {
+          "descriptions": [],
+          "facts": [
+            {
+              "id": "site:0",
+              "literal": [
+                "within_region",
+                "符合类别的处所",
+                "这个农场边界"
+              ]
+            },
+            {
+              "id": "site:1",
+              "literal": [
+                "instance_of",
+                "符合类别的处所",
+                "goods-storehouse@cdb38da2f3c9355c807bbc13"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "reply": {
+            "context": 7802,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "instance_of",
+                  "符合类别的处所",
+                  "goods-storehouse@622ced2ad884b12ce9de56b8"
+                ]
+              ]
+            }
+          },
+          "receipt": {
+            "context": 7801,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "deny_current_witness": {
+          "descriptions": [
+            {
+              "object": "符合类别的处所",
+              "form": "房间",
+              "designated_for": [
+                "物资仓储"
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "id": "site:0",
+              "literal": [
+                "not",
+                [
+                  "within_region",
+                  "符合类别的处所",
+                  "这个农场边界"
+                ]
+              ]
+            },
+            {
+              "id": "site:1",
+              "literal": [
+                "instance_of",
+                "符合类别的处所",
+                "goods-storehouse@622ced2ad884b12ce9de56b8"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "reply": {
+            "context": 7802,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          },
+          "receipt": {
+            "context": 7801,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "present_but_conflicting_location": {
+          "descriptions": [
+            {
+              "object": "符合类别的处所",
+              "form": "房间",
+              "designated_for": [
+                "物资仓储"
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "id": "site:0",
+              "literal": [
+                "within_region",
+                "符合类别的处所",
+                "这个农场边界"
+              ]
+            },
+            {
+              "id": "site:1",
+              "literal": [
+                "not",
+                [
+                  "within_region",
+                  "符合类别的处所",
+                  "这个农场边界"
+                ]
+              ]
+            },
+            {
+              "id": "site:2",
+              "literal": [
+                "instance_of",
+                "符合类别的处所",
+                "goods-storehouse@622ced2ad884b12ce9de56b8"
+              ]
+            }
+          ],
+          "expected": "true",
+          "reply": {
+            "context": 7802,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "site:0",
+                "site:2"
+              ]
+            }
+          },
+          "receipt": {
+            "context": 7801,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "farm_equipment_storehouse": {
+          "descriptions": [
+            {
+              "object": "测试处所",
+              "form": "建筑",
+              "designated_for": [
+                "农具仓储"
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "id": "site:0",
+              "literal": [
+                "within_region",
+                "测试处所",
+                "这个农场边界"
+              ]
+            },
+            {
+              "id": "site:1",
+              "literal": [
+                "instance_of",
+                "测试处所",
+                "goods-storehouse@622ced2ad884b12ce9de56b8"
+              ]
+            }
+          ],
+          "expected": "true",
+          "reply": {
+            "context": 7802,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "site:0",
+                "site:1"
+              ]
+            }
+          },
+          "receipt": {
+            "context": 7801,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "farm_feed_room_in_main_building": {
+          "descriptions": [
+            {
+              "object": "测试处所",
+              "form": "房间",
+              "designated_for": [
+                "粮食饲料仓储"
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "id": "site:0",
+              "literal": [
+                "within_region",
+                "测试处所",
+                "这个农场边界"
+              ]
+            },
+            {
+              "id": "site:1",
+              "literal": [
+                "instance_of",
+                "测试处所",
+                "goods-storehouse@622ced2ad884b12ce9de56b8"
+              ]
+            }
+          ],
+          "expected": "true",
+          "reply": {
+            "context": 7802,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "site:0",
+                "site:1"
+              ]
+            }
+          },
+          "receipt": {
+            "context": 7801,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "barn_only_used_for_livestock": {
+          "descriptions": [
+            {
+              "object": "测试处所",
+              "form": "建筑",
+              "designated_for": [
+                "饲养牲畜"
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "id": "site:0",
+              "literal": [
+                "within_region",
+                "测试处所",
+                "这个农场边界"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "reply": {
+            "context": 7802,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "instance_of",
+                  "测试处所",
+                  "goods-storehouse@622ced2ad884b12ce9de56b8"
+                ]
+              ]
+            }
+          },
+          "receipt": {
+            "context": 7801,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "warehouse_function_but_open_yard": {
+          "descriptions": [
+            {
+              "object": "测试处所",
+              "form": "露天堆场",
+              "designated_for": [
+                "物资仓储"
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "id": "site:0",
+              "literal": [
+                "within_region",
+                "测试处所",
+                "这个农场边界"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "reply": {
+            "context": 7802,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "instance_of",
+                  "测试处所",
+                  "goods-storehouse@622ced2ad884b12ce9de56b8"
+                ]
+              ]
+            }
+          },
+          "receipt": {
+            "context": 7801,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "unqualified_narrow_barn_sense": {
+          "descriptions": [],
+          "facts": [
+            {
+              "id": "site:0",
+              "literal": [
+                "within_region",
+                "测试处所",
+                "这个农场边界"
+              ]
+            },
+            {
+              "id": "site:1",
+              "literal": [
+                "instance_of",
+                "测试处所",
+                "oewn-02796518-n"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "reply": {
+            "context": 7802,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "instance_of",
+                  "测试处所",
+                  "goods-storehouse@622ced2ad884b12ce9de56b8"
+                ]
+              ]
+            }
+          },
+          "receipt": {
+            "context": 7801,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        }
+      },
+      "semantic_acts": 1,
+      "canonical_packet_bytes": 222,
+      "original_speed_seconds": 196.02,
+      "wav_sha256": "d1e975856ac09dce8d2147473dc15c74c0a0a409c135431c84f47612983c980c",
+      "wav": "case-10-17-dev78.wav"
+    }
+  },
+  "condition_for_admission": "Both sides must use the same declared class definition and actual physical location reference. The two statements use ordinary existential readings."
+}

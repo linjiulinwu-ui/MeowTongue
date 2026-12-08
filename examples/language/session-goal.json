@@ -1,0 +1,10 @@
+{
+  "ask": ["干燥锁", "cover_A", "operator_A", "press_A"],
+  "define": [
+    {
+      "name": "干燥锁",
+      "params": ["?cover", "?operator", "?device"],
+      "body": ["and", ["wet", "?cover"], ["not", ["authorized", "?operator", "start", "?device"]]]
+    }
+  ]
+}

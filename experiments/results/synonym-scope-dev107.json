@@ -1,0 +1,382 @@
+{
+  "version": "0.2.0.dev107",
+  "date": "2026-12-04",
+  "seed": null,
+  "model": "independent local AWLP reference receiver",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "runs/language-dev107/verify_synonym.py"
+  ],
+  "word": {
+    "label": "语境同义词",
+    "sense": "oewn-06314672-n",
+    "gloss": "在同一指定语境里互相替换而保持有关意思的词",
+    "source_lemma": "equivalent word",
+    "source_definition": "two words that can be interchanged in a context are said to be synonymous relative to that context",
+    "source_parent": "oewn-06297048-n",
+    "source_parent_definition": "a unit of language that native speakers can identify",
+    "contrast": "在一个语境能替换不保证在另一语境也能替换。"
+  },
+  "agreement": {
+    "parcel": "按店内约定，交快递前把商品打包或包装均指装箱封好。",
+    "software": "该规范的打包是把程序归档；其中的包装一词没有这一义。"
+  },
+  "exchanges": {
+    "parcel": {
+      "query": {
+        "decoded": {
+          "version": 1,
+          "id": 10720,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "instance_of",
+                  "打包和包装",
+                  "oewn-06314672-n"
+                ],
+                [
+                  "valid_for",
+                  "打包和包装",
+                  "本店装箱语句中可互换"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 204,
+        "original_speed_seconds": 174.9,
+        "sha256": "a56bcebc38a3dd1a7f9da8446435a089c57675b3f10766fc38def69993f7a38c"
+      },
+      "replies": {
+        "same-context-supported": {
+          "facts": [
+            {
+              "id": "local:0",
+              "literal": [
+                "instance_of",
+                "打包和包装",
+                "oewn-06314672-n"
+              ]
+            },
+            {
+              "id": "local:1",
+              "literal": [
+                "valid_for",
+                "打包和包装",
+                "本店装箱语句中可互换"
+              ]
+            }
+          ],
+          "expected": "true",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 3364667037,
+              "kind": "ack",
+              "fields": {
+                "context": 10720,
+                "state": "true",
+                "value": {
+                  "state": "true",
+                  "support": [
+                    "local:0",
+                    "local:1"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 66,
+            "original_speed_seconds": 32.34,
+            "sha256": "6acc7b772476d3df65ed5ee705acbbadaae8a44165082024f09faf0495cb775e"
+          }
+        },
+        "software-only-refutation": {
+          "facts": [
+            {
+              "id": "local:0",
+              "literal": [
+                "instance_of",
+                "打包和包装",
+                "oewn-06314672-n"
+              ]
+            },
+            {
+              "id": "local:1",
+              "literal": [
+                "not",
+                [
+                  "valid_for",
+                  "打包和包装",
+                  "程序归档语句中可互换"
+                ]
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 3437264583,
+              "kind": "ack",
+              "fields": {
+                "context": 10720,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "valid_for",
+                      "打包和包装",
+                      "本店装箱语句中可互换"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 111,
+            "original_speed_seconds": 69.3,
+            "sha256": "90420f173c9b5267abf364f03c98ed5465695dce1f644a10ce6eefc6888b25f1"
+          }
+        },
+        "this-context-explicitly-rejected": {
+          "facts": [
+            {
+              "id": "local:0",
+              "literal": [
+                "instance_of",
+                "打包和包装",
+                "oewn-06314672-n"
+              ]
+            },
+            {
+              "id": "local:1",
+              "literal": [
+                "not",
+                [
+                  "valid_for",
+                  "打包和包装",
+                  "本店装箱语句中可互换"
+                ]
+              ]
+            }
+          ],
+          "expected": "false",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 1907345310,
+              "kind": "ack",
+              "fields": {
+                "context": 10720,
+                "state": "false",
+                "value": {
+                  "state": "false",
+                  "refute": [
+                    "local:1"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 59,
+            "original_speed_seconds": 24.42,
+            "sha256": "fd664aac004d149ffd5a25e016615838ace0d1023d82b63fffd4726f31cd6370"
+          }
+        },
+        "same-context-disputed": {
+          "facts": [
+            {
+              "id": "local:0",
+              "literal": [
+                "instance_of",
+                "打包和包装",
+                "oewn-06314672-n"
+              ]
+            },
+            {
+              "id": "local:1",
+              "literal": [
+                "valid_for",
+                "打包和包装",
+                "本店装箱语句中可互换"
+              ]
+            },
+            {
+              "id": "local:2",
+              "literal": [
+                "not",
+                [
+                  "valid_for",
+                  "打包和包装",
+                  "本店装箱语句中可互换"
+                ]
+              ]
+            }
+          ],
+          "expected": "both",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 3128825067,
+              "kind": "ack",
+              "fields": {
+                "context": 10720,
+                "state": "both",
+                "value": {
+                  "state": "both",
+                  "support": [
+                    "local:0",
+                    "local:1"
+                  ],
+                  "refute": [
+                    "local:2"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 82,
+            "original_speed_seconds": 37.62,
+            "sha256": "3331b2cec0178e1b44ac9b8e688910fd61362c0eebdb39b43fdddeda472de509"
+          }
+        }
+      }
+    },
+    "software": {
+      "query": {
+        "decoded": {
+          "version": 1,
+          "id": 10721,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "instance_of",
+                  "打包和包装",
+                  "oewn-06314672-n"
+                ],
+                [
+                  "valid_for",
+                  "打包和包装",
+                  "程序归档语句中可互换"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 204,
+        "original_speed_seconds": 177.54,
+        "sha256": "8de12fb6f64ad852a38ac10ddeaecf5d77c1a2bb3f28f5d46ce2d279d2bd4cfa"
+      },
+      "replies": {
+        "parcel-only-support": {
+          "facts": [
+            {
+              "id": "local:0",
+              "literal": [
+                "instance_of",
+                "打包和包装",
+                "oewn-06314672-n"
+              ]
+            },
+            {
+              "id": "local:1",
+              "literal": [
+                "valid_for",
+                "打包和包装",
+                "本店装箱语句中可互换"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 1225329182,
+              "kind": "ack",
+              "fields": {
+                "context": 10721,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "valid_for",
+                      "打包和包装",
+                      "程序归档语句中可互换"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 111,
+            "original_speed_seconds": 69.3,
+            "sha256": "6a10cb5751e4768ba309452533af036903430d78604b092180f7a6b6d2fc9dc7"
+          }
+        },
+        "separate-context-explicitly-rejected": {
+          "facts": [
+            {
+              "id": "local:0",
+              "literal": [
+                "instance_of",
+                "打包和包装",
+                "oewn-06314672-n"
+              ]
+            },
+            {
+              "id": "local:1",
+              "literal": [
+                "valid_for",
+                "打包和包装",
+                "本店装箱语句中可互换"
+              ]
+            },
+            {
+              "id": "local:2",
+              "literal": [
+                "not",
+                [
+                  "valid_for",
+                  "打包和包装",
+                  "程序归档语句中可互换"
+                ]
+              ]
+            }
+          ],
+          "expected": "false",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 2307244603,
+              "kind": "ack",
+              "fields": {
+                "context": 10721,
+                "state": "false",
+                "value": {
+                  "state": "false",
+                  "refute": [
+                    "local:2"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 59,
+            "original_speed_seconds": 24.42,
+            "sha256": "e5c116e269fd51731553643ea83e34faf324a0a59c36f1a09db03fb7f74712c9"
+          }
+        }
+      }
+    }
+  }
+}

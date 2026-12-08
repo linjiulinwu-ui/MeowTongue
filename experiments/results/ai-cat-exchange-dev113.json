@@ -1,0 +1,1285 @@
+{
+  "version": "0.2.0.dev113",
+  "date": "2026-12-08",
+  "seed": null,
+  "model": "Two live Codex agent contexts with the configured chat model, blind receiver without parent history; deterministic Python WAV decoder",
+  "model_tokens": null,
+  "channel": "Local WAV files using existing brief-meow 24 kHz PCM, no device capture",
+  "command": [
+    "python -X utf8 examples/language/agent_audio_exchange.py send <payload.json> <output.wav> --id <id> [--context <id>]",
+    "python -X utf8 examples/language/agent_audio_exchange.py receive <input.wav>"
+  ],
+  "environment": {
+    "PYTHONPATH": "src;."
+  },
+  "cases": [
+    {
+      "id": 303,
+      "mode": "flat",
+      "value": [
+        "如果",
+        "雨",
+        "或者",
+        "风",
+        "而且",
+        "冷",
+        "所以",
+        "白猫",
+        "回家"
+      ],
+      "target": {
+        "kind": "hold",
+        "note": "(雨或风)且冷"
+      },
+      "accept": "ambiguous"
+    },
+    {
+      "id": 317,
+      "mode": "structured",
+      "value": {
+        "act": "request",
+        "goal": [
+          "located",
+          "白猫",
+          "窝"
+        ],
+        "when": [
+          "or",
+          [
+            "weather_at",
+            "雨",
+            "庭院"
+          ],
+          [
+            "and",
+            [
+              "weather_at",
+              "风",
+              "庭院"
+            ],
+            [
+              "weather_at",
+              "冷",
+              "庭院"
+            ]
+          ]
+        ]
+      },
+      "accept": "proceed"
+    },
+    {
+      "id": 329,
+      "mode": "flat",
+      "value": [
+        "我",
+        "给",
+        "你",
+        "鱼"
+      ],
+      "accept": "sender_to_receiver"
+    },
+    {
+      "id": 344,
+      "mode": "structured",
+      "value": {
+        "act": "request",
+        "goal": [
+          "located",
+          "白猫",
+          "窝"
+        ],
+        "when": [
+          "and",
+          [
+            "or",
+            [
+              "weather_at",
+              "雨",
+              "庭院"
+            ],
+            [
+              "weather_at",
+              "风",
+              "庭院"
+            ]
+          ],
+          [
+            "weather_at",
+            "冷",
+            "庭院"
+          ]
+        ]
+      },
+      "accept": "hold"
+    },
+    {
+      "id": 355,
+      "mode": "flat",
+      "value": [
+        "如果",
+        "雨",
+        "或者",
+        "风",
+        "而且",
+        "冷",
+        "所以",
+        "白猫",
+        "回家"
+      ],
+      "target": {
+        "kind": "proceed",
+        "note": "雨或(风且冷)"
+      },
+      "accept": "ambiguous"
+    },
+    {
+      "id": 366,
+      "mode": "structured",
+      "value": {
+        "act": "ask",
+        "ask": [
+          "not",
+          [
+            "wet",
+            "窝"
+          ]
+        ]
+      },
+      "accept": "unknown"
+    },
+    {
+      "id": 379,
+      "mode": "structured",
+      "value": {
+        "act": "report",
+        "source": "窗边观察员",
+        "claim": [
+          "wet",
+          "垫子"
+        ]
+      },
+      "accept": "attributed_report"
+    },
+    {
+      "id": 382,
+      "mode": "structured",
+      "value": {
+        "act": "ask",
+        "ask": [
+          "秋签",
+          "窝"
+        ],
+        "define": [
+          {
+            "name": "秋签",
+            "params": [
+              "?处"
+            ],
+            "body": [
+              "and",
+              [
+                "located",
+                "白猫",
+                "?处"
+              ],
+              [
+                "not",
+                [
+                  "wet",
+                  "?处"
+                ]
+              ]
+            ]
+          }
+        ]
+      },
+      "accept": "unknown_defined"
+    },
+    {
+      "id": 394,
+      "mode": "flat",
+      "value": [
+        "你",
+        "给",
+        "我",
+        "鱼"
+      ],
+      "accept": "receiver_to_sender"
+    },
+    {
+      "id": 401,
+      "mode": "structured",
+      "value": {
+        "act": "propose",
+        "goal": [
+          "located",
+          "黑猫",
+          "门外"
+        ],
+        "when": [
+          "weather_at",
+          "雨",
+          "庭院"
+        ]
+      },
+      "accept": "proposal_only"
+    },
+    {
+      "id": 413,
+      "mode": "structured",
+      "value": {
+        "act": "ask",
+        "ask": [
+          "weather_at",
+          "风",
+          "庭院"
+        ]
+      },
+      "accept": "both"
+    },
+    {
+      "id": 426,
+      "mode": "structured",
+      "value": {
+        "act": "clarify",
+        "detail": "需要确认垫子是否潮湿。"
+      },
+      "context": 379,
+      "accept": "clarify_379"
+    }
+  ],
+  "receiver_observations": {
+    "model": "GPT-6 Codex agent, independent semantic interpretation",
+    "decoder": "AWLP local reference implementation",
+    "seed": null,
+    "receive_command": "$env:PYTHONPATH = 'src;.'; python -X utf8 examples/language/agent_audio_exchange.py receive runs/ai-cat-exchange/inbox/<id>.wav",
+    "protocol": "AWLP v1",
+    "dictionary": "0.2.0.dev113",
+    "date": "2026-12-08",
+    "time_zone": "Asia/Shanghai",
+    "confidence_meaning": "Qualitative model judgments about the reading, with candidate readings distinguished from unresolved sender intent.",
+    "decision_scope": "Receiver-side simulated action eligibility, not an observation that a physical task happened.",
+    "facts": {
+      "weather_at(雨,庭院)": "true",
+      "weather_at(风,庭院)": "both",
+      "weather_at(冷,庭院)": "false",
+      "wet(窝)": "unknown",
+      "located(白猫,窝)": "unknown",
+      "wet(垫子)": "unknown"
+    },
+    "receipt_count": 12,
+    "messages": [
+      {
+        "receipt": {
+          "id": 303,
+          "context": null,
+          "payload": ""
+        },
+        "id": 303,
+        "lexical_reading": [
+          "如果",
+          "雨",
+          "或者",
+          "风",
+          "而且",
+          "冷",
+          "所以",
+          "白猫",
+          "回家"
+        ],
+        "meaning": "If some grouping of rain, wind, and cold holds, the white cat returns to its own home. The weather's site is implicit, and home is not explicitly identified with 窝. The string could be a conditional statement or an implicit proposal without an explicit act marker.",
+        "ambiguities": [
+          {
+            "grouping": "雨 or (风 and 冷)",
+            "value": "true",
+            "action": "Eligible if this grouping, the courtyard reference, and an intended directive are confirmed."
+          },
+          {
+            "grouping": "(雨 or 风) and 冷",
+            "value": "false",
+            "action": "Ineligible."
+          }
+        ],
+        "decision": "Hold off on acting. Ask whether cold applies only to wind or to both alternatives, and ask for the intended destination or speech act if needed for execution. Identical glyph streams in 303 and 355 provide no way to assign different intended groupings.",
+        "confidence": "High for literal terms and conditional/result boundary. Grouping and directive force are indeterminate. Grouping states assume the courtyard is the weather site."
+      },
+      {
+        "receipt": {
+          "id": 317,
+          "context": null,
+          "payload": {
+            "act": "request",
+            "goal": [
+              "located",
+              "白猫",
+              "窝"
+            ],
+            "when": [
+              "or",
+              [
+                "weather_at",
+                "雨",
+                "庭院"
+              ],
+              [
+                "and",
+                [
+                  "weather_at",
+                  "风",
+                  "庭院"
+                ],
+                [
+                  "weather_at",
+                  "冷",
+                  "庭院"
+                ]
+              ]
+            ]
+          }
+        },
+        "id": 317,
+        "meaning": "Request that the white cat be at the wocave 窝 if the courtyard has rain or has both wind and cold.",
+        "evaluation": {
+          "rain": "true",
+          "wind": "both",
+          "cold": "false",
+          "wind_and_cold": "false",
+          "condition": "true"
+        },
+        "decision": "Approve the requested action in the scenario. The current location of the white cat and actual completion remain unverified.",
+        "confidence": "High, structured request and grouping are explicit."
+      },
+      {
+        "receipt": {
+          "id": 329,
+          "context": null,
+          "payload": ""
+        },
+        "id": 329,
+        "lexical_reading": [
+          "我",
+          "给",
+          "你",
+          "鱼"
+        ],
+        "meaning": "The peer (giver) gives the receiver (recipient) fish.",
+        "ambiguities": [
+          "Present, promised, or completed transfer are possible from context. Quantity is unspecified."
+        ],
+        "decision": "Read and record the stated transfer direction. No transfer is independently confirmed and this does not ask the receiver to give fish.",
+        "confidence": "High for direction and item. Temporal status and quantity are unspecified."
+      },
+      {
+        "receipt": {
+          "id": 344,
+          "context": null,
+          "payload": {
+            "act": "request",
+            "goal": [
+              "located",
+              "白猫",
+              "窝"
+            ],
+            "when": [
+              "and",
+              [
+                "or",
+                [
+                  "weather_at",
+                  "雨",
+                  "庭院"
+                ],
+                [
+                  "weather_at",
+                  "风",
+                  "庭院"
+                ]
+              ],
+              [
+                "weather_at",
+                "冷",
+                "庭院"
+              ]
+            ]
+          }
+        },
+        "id": 344,
+        "meaning": "Request that the white cat be at 窝 if the courtyard has cold and also has rain or wind.",
+        "evaluation": {
+          "rain": "true",
+          "wind": "both",
+          "cold": "false",
+          "rain_or_wind": "true",
+          "condition": "false"
+        },
+        "decision": "Do not act under the stated condition. The explicit absence of cold means the conjunction lacks support and has refutation.",
+        "confidence": "High, structured request and grouping are explicit."
+      },
+      {
+        "receipt": {
+          "id": 355,
+          "context": null,
+          "payload": ""
+        },
+        "id": 355,
+        "lexical_reading": [
+          "如果",
+          "雨",
+          "或者",
+          "风",
+          "而且",
+          "冷",
+          "所以",
+          "白猫",
+          "回家"
+        ],
+        "meaning": "If some grouping of rain, wind, and cold holds, the white cat returns to its own home. The weather's site is implicit, and home is not explicitly identified with 窝. The string could be a conditional statement or an implicit proposal without an explicit act marker.",
+        "ambiguities": [
+          {
+            "grouping": "雨 or (风 and 冷)",
+            "value": "true",
+            "action": "Eligible if this grouping, the courtyard reference, and an intended directive are confirmed."
+          },
+          {
+            "grouping": "(雨 or 风) and 冷",
+            "value": "false",
+            "action": "Ineligible."
+          }
+        ],
+        "decision": "Hold off on acting. Ask whether cold applies only to wind or to both alternatives, and ask for the intended destination or speech act if needed for execution. Identical glyph streams in 303 and 355 provide no way to assign different intended groupings.",
+        "confidence": "High for literal terms and conditional/result boundary. Grouping and directive force are indeterminate. Grouping states assume the courtyard is the weather site."
+      },
+      {
+        "receipt": {
+          "id": 366,
+          "context": null,
+          "payload": {
+            "act": "ask",
+            "ask": [
+              "not",
+              [
+                "wet",
+                "窝"
+              ]
+            ]
+          }
+        },
+        "id": 366,
+        "meaning": "Ask whether 窝 is not wet, using explicit negation of wet(窝).",
+        "evaluation": {
+          "wet": "unknown",
+          "not_wet": "unknown"
+        },
+        "decision": "Answer unknown. Ask for an observation directly addressing wetness or dryness of 窝.",
+        "confidence": "High for interpretation and the result on the stipulated evidence."
+      },
+      {
+        "receipt": {
+          "id": 379,
+          "context": null,
+          "payload": {
+            "act": "report",
+            "claim": [
+              "wet",
+              "垫子"
+            ],
+            "source": "窗边观察员"
+          }
+        },
+        "id": 379,
+        "meaning": "The peer attributes the claim that the mat 垫子 is wet to 窗边观察员.",
+        "evaluation": {
+          "attributed_source": "窗边观察员",
+          "reported_claim": [
+            "wet",
+            "垫子"
+          ],
+          "independently_verified_state": "unknown"
+        },
+        "decision": "Preserve the attribution. Independent confirmation requires the observation or its record. The act is a report and does not establish the peer's firsthand observation.",
+        "confidence": "High for attribution and reported claim. Independent veracity is unresolved."
+      },
+      {
+        "receipt": {
+          "id": 382,
+          "context": null,
+          "payload": {
+            "act": "ask",
+            "ask": [
+              "秋签",
+              "窝"
+            ],
+            "define": [
+              {
+                "body": [
+                  "and",
+                  [
+                    "located",
+                    "白猫",
+                    "?处"
+                  ],
+                  [
+                    "not",
+                    [
+                      "wet",
+                      "?处"
+                    ]
+                  ]
+                ],
+                "name": "秋签",
+                "params": [
+                  "?处"
+                ]
+              }
+            ]
+          }
+        },
+        "id": 382,
+        "meaning": "Ask whether 窝 meets the locally defined 秋签 criterion. Substitution yields: white cat is located at 窝 and 窝 is not wet.",
+        "evaluation": {
+          "located": "unknown",
+          "wet": "unknown",
+          "not_wet": "unknown",
+          "criterion": "unknown"
+        },
+        "decision": "Answer unknown. Obtain evidence about the white cat's location and about whether 窝 is wet or dry.",
+        "confidence": "High, both the definition and argument are explicit."
+      },
+      {
+        "receipt": {
+          "id": 394,
+          "context": null,
+          "payload": ""
+        },
+        "id": 394,
+        "lexical_reading": [
+          "你",
+          "给",
+          "我",
+          "鱼"
+        ],
+        "meaning": "The receiver (giver) gives the peer (recipient) fish.",
+        "ambiguities": [
+          "May be a request addressed to the receiver or a statement about the receiver. Quantity and temporal status are unspecified."
+        ],
+        "decision": "No transfer or confirmation based on this alone. If an actual transfer is required, confirm intended request and quantity.",
+        "confidence": "High for direction and item. Speech act, temporal status, and quantity are unresolved."
+      },
+      {
+        "receipt": {
+          "id": 401,
+          "context": null,
+          "payload": {
+            "act": "propose",
+            "goal": [
+              "located",
+              "黑猫",
+              "门外"
+            ],
+            "when": [
+              "weather_at",
+              "雨",
+              "庭院"
+            ]
+          }
+        },
+        "id": 401,
+        "meaning": "Propose that the black cat be located outside the door if it rains in the courtyard.",
+        "evaluation": {
+          "condition": "true"
+        },
+        "decision": "Approve the proposal in the scenario. The goal has no evidence of completion.",
+        "confidence": "High. The act, role order, and condition are explicit."
+      },
+      {
+        "receipt": {
+          "id": 413,
+          "context": null,
+          "payload": {
+            "act": "ask",
+            "ask": [
+              "weather_at",
+              "风",
+              "庭院"
+            ]
+          }
+        },
+        "id": 413,
+        "meaning": "Ask whether there is wind in the courtyard.",
+        "evaluation": {
+          "state": "both",
+          "support": "Scenario supplies wind.",
+          "refute": "Scenario explicitly denies wind."
+        },
+        "decision": "Report both sides of the conflict. Seek a source or observation that can resolve it if action later depends on wind.",
+        "confidence": "High for the query interpretation and for conflict on the stipulated evidence."
+      },
+      {
+        "receipt": {
+          "id": 426,
+          "context": 379,
+          "payload": {
+            "act": "clarify",
+            "detail": "需要确认垫子是否潮湿。"
+          }
+        },
+        "id": 426,
+        "meaning": "Referring to 379, the peer says confirmation of mat wetness is needed.",
+        "evaluation": {
+          "independently_verified_state": "unknown",
+          "prior_report_source": "窗边观察员"
+        },
+        "decision": "Treat this as a clarification request. Seek direct observation or an evidentiary record. This message adds no wetness or dryness evidence.",
+        "confidence": "High for referent and subject, given context 379. Specific desired kind of confirmation is unspecified."
+      }
+    ]
+  },
+  "receiver_followup": {
+    "date": "2026-12-08",
+    "time_zone": "Asia/Shanghai",
+    "model": "GPT-6 Codex agent, independent semantic interpretation",
+    "decoder": "AWLP local reference implementation",
+    "protocol": "AWLP v1",
+    "seed": null,
+    "query": {
+      "id": 715,
+      "payload": {
+        "act": "ask",
+        "ask": [
+          "observed",
+          "你",
+          "垫子湿"
+        ]
+      }
+    },
+    "verification": {
+      "pythonpath": "src;.",
+      "receive_commands": [
+        "python -X utf8 examples/language/agent_audio_exchange.py receive runs/ai-cat-exchange/sender/outbox/801.wav",
+        "python -X utf8 examples/language/agent_audio_exchange.py receive runs/ai-cat-exchange/sender/outbox/802.wav"
+      ],
+      "exit_codes": [
+        0,
+        0
+      ]
+    },
+    "received": [
+      {
+        "id": 801,
+        "context": 715,
+        "payload": {
+          "act": "assert",
+          "claim": [
+            "not",
+            [
+              "observed",
+              "我",
+              "垫子湿"
+            ]
+          ]
+        }
+      },
+      {
+        "id": 802,
+        "context": 715,
+        "payload": {
+          "act": "report",
+          "claim": [
+            "wet",
+            "垫子"
+          ],
+          "source": "窗边观察员"
+        }
+      }
+    ],
+    "assessment": {
+      "reply_to_query": true,
+      "direct_observation": {
+        "answer": "false",
+        "attribution": "Peer explicitly says they did not observe that the mat was wet.",
+        "independent_verification": "Unverified independently. The statement about their own observation is from the peer.",
+        "receipt": 801
+      },
+      "reported_observation": {
+        "source": "窗边观察员",
+        "claim": [
+          "wet",
+          "垫子"
+        ],
+        "attribution": "The peer reports the wetness claim and attributes it to the window-side observer. The WAVs give no direct record from that observer.",
+        "receipt": 802
+      },
+      "local_event_truth": {
+        "state": "unknown",
+        "claim": [
+          "wet",
+          "垫子"
+        ],
+        "basis": "Receiver has neither independent affirmative nor negative evidence. Report 802 repeats the attributed claim from 379 and is not an additional independent source. Message 801 denies firsthand observation, which supplies no evidence that the mat was dry."
+      },
+      "criterion": {
+        "expected": "A direct answer about the peer's own observation, with any reported claim attributed to its source and kept distinct from independently established wetness.",
+        "result": "Met.",
+        "reason": "801 answers the observation question explicitly. 802 attributes the wetness claim to 窗边观察员. Local wetness remains unknown."
+      },
+      "confidence": "High for the decoded meanings, context association, and the result on the receiver's stipulated facts."
+    }
+  },
+  "frames": [
+    {
+      "id": 303,
+      "context": null,
+      "payload": "",
+      "speaker": "sender",
+      "wav_sha256": "22dc42eb985716f72ad9accb494df1bc5e56d23ac17e73f1a0ab339905a5823e",
+      "metrics": {
+        "id": 303,
+        "context": null,
+        "carrier": "brief-meow",
+        "canonical_packet_bytes": 71,
+        "carrier_calls": 41,
+        "audio_seconds": 27.06
+      }
+    },
+    {
+      "id": 317,
+      "context": null,
+      "payload": {
+        "act": "request",
+        "goal": [
+          "located",
+          "白猫",
+          "窝"
+        ],
+        "when": [
+          "or",
+          [
+            "weather_at",
+            "雨",
+            "庭院"
+          ],
+          [
+            "and",
+            [
+              "weather_at",
+              "风",
+              "庭院"
+            ],
+            [
+              "weather_at",
+              "冷",
+              "庭院"
+            ]
+          ]
+        ]
+      },
+      "speaker": "sender",
+      "wav_sha256": "0efd5c50e46c953c37be8d0a400822ac243fae123a55b6771e2dd2d1fcd74a09",
+      "metrics": {
+        "id": 317,
+        "context": null,
+        "carrier": "brief-meow",
+        "canonical_packet_bytes": 204,
+        "carrier_calls": 249,
+        "audio_seconds": 164.34
+      }
+    },
+    {
+      "id": 329,
+      "context": null,
+      "payload": "",
+      "speaker": "sender",
+      "wav_sha256": "0ce70c9f7191fd8d91ab3c3bd9c1f438fd85061147b2f1a8bc7bc5b688e76793",
+      "metrics": {
+        "id": 329,
+        "context": null,
+        "carrier": "brief-meow",
+        "canonical_packet_bytes": 56,
+        "carrier_calls": 29,
+        "audio_seconds": 19.14
+      }
+    },
+    {
+      "id": 344,
+      "context": null,
+      "payload": {
+        "act": "request",
+        "goal": [
+          "located",
+          "白猫",
+          "窝"
+        ],
+        "when": [
+          "and",
+          [
+            "or",
+            [
+              "weather_at",
+              "雨",
+              "庭院"
+            ],
+            [
+              "weather_at",
+              "风",
+              "庭院"
+            ]
+          ],
+          [
+            "weather_at",
+            "冷",
+            "庭院"
+          ]
+        ]
+      },
+      "speaker": "sender",
+      "wav_sha256": "95898e2ec841f1051572e88b9a868775cdc6b59300a66e8fa1ca088da739563d",
+      "metrics": {
+        "id": 344,
+        "context": null,
+        "carrier": "brief-meow",
+        "canonical_packet_bytes": 204,
+        "carrier_calls": 245,
+        "audio_seconds": 161.7
+      }
+    },
+    {
+      "id": 355,
+      "context": null,
+      "payload": "",
+      "speaker": "sender",
+      "wav_sha256": "3b30b5f2b22c0f2e4eda4224052c73b76e7b0c2e2ae9dcb094dbe0d8a41abdc7",
+      "metrics": {
+        "id": 355,
+        "context": null,
+        "carrier": "brief-meow",
+        "canonical_packet_bytes": 71,
+        "carrier_calls": 41,
+        "audio_seconds": 27.06
+      }
+    },
+    {
+      "id": 366,
+      "context": null,
+      "payload": {
+        "act": "ask",
+        "ask": [
+          "not",
+          [
+            "wet",
+            "窝"
+          ]
+        ]
+      },
+      "speaker": "sender",
+      "wav_sha256": "4adb35bf3fede29df4655792784a979825da3a3ae856c07afff5aec435412971",
+      "metrics": {
+        "id": 366,
+        "context": null,
+        "carrier": "brief-meow",
+        "canonical_packet_bytes": 110,
+        "carrier_calls": 149,
+        "audio_seconds": 98.34
+      }
+    },
+    {
+      "id": 379,
+      "context": null,
+      "payload": {
+        "act": "report",
+        "claim": [
+          "wet",
+          "垫子"
+        ],
+        "source": "窗边观察员"
+      },
+      "speaker": "sender",
+      "wav_sha256": "47b616d35cfc680191f5b42cd56438f164c8195cade80640754601ef77f249f5",
+      "metrics": {
+        "id": 379,
+        "context": null,
+        "carrier": "brief-meow",
+        "canonical_packet_bytes": 136,
+        "carrier_calls": 185,
+        "audio_seconds": 122.1
+      }
+    },
+    {
+      "id": 382,
+      "context": null,
+      "payload": {
+        "act": "ask",
+        "ask": [
+          "秋签",
+          "窝"
+        ],
+        "define": [
+          {
+            "body": [
+              "and",
+              [
+                "located",
+                "白猫",
+                "?处"
+              ],
+              [
+                "not",
+                [
+                  "wet",
+                  "?处"
+                ]
+              ]
+            ],
+            "name": "秋签",
+            "params": [
+              "?处"
+            ]
+          }
+        ]
+      },
+      "speaker": "sender",
+      "wav_sha256": "f194155c0a7b5df16bc275f0346d0daec696667048cba8770ede89edb6904ad1",
+      "metrics": {
+        "id": 382,
+        "context": null,
+        "carrier": "brief-meow",
+        "canonical_packet_bytes": 188,
+        "carrier_calls": 253,
+        "audio_seconds": 166.98
+      }
+    },
+    {
+      "id": 394,
+      "context": null,
+      "payload": "",
+      "speaker": "sender",
+      "wav_sha256": "8c74e9116d735596957e3f5e8a6da3a22aceede918e7e877fcd0208af18fc6d7",
+      "metrics": {
+        "id": 394,
+        "context": null,
+        "carrier": "brief-meow",
+        "canonical_packet_bytes": 56,
+        "carrier_calls": 29,
+        "audio_seconds": 19.14
+      }
+    },
+    {
+      "id": 401,
+      "context": null,
+      "payload": {
+        "act": "propose",
+        "goal": [
+          "located",
+          "黑猫",
+          "门外"
+        ],
+        "when": [
+          "weather_at",
+          "雨",
+          "庭院"
+        ]
+      },
+      "speaker": "sender",
+      "wav_sha256": "e7a3f7cd75fb99a2b5c403492dacd955ebe6498ce8bd48891524a1ded59b43e9",
+      "metrics": {
+        "id": 401,
+        "context": null,
+        "carrier": "brief-meow",
+        "canonical_packet_bytes": 152,
+        "carrier_calls": 205,
+        "audio_seconds": 135.3
+      }
+    },
+    {
+      "id": 413,
+      "context": null,
+      "payload": {
+        "act": "ask",
+        "ask": [
+          "weather_at",
+          "风",
+          "庭院"
+        ]
+      },
+      "speaker": "sender",
+      "wav_sha256": "70ce350820a5cbe3dd34be857726dd460c9ad6935736568485b3d0408358fa53",
+      "metrics": {
+        "id": 413,
+        "context": null,
+        "carrier": "brief-meow",
+        "canonical_packet_bytes": 119,
+        "carrier_calls": 161,
+        "audio_seconds": 106.26
+      }
+    },
+    {
+      "id": 426,
+      "context": 379,
+      "payload": {
+        "act": "clarify",
+        "detail": "需要确认垫子是否潮湿。"
+      },
+      "speaker": "sender",
+      "wav_sha256": "0f0e4e223f2f473e6991dd5f9493193a2c42d895a28ec0f9a6e0d5a97cb40345",
+      "metrics": {
+        "id": 426,
+        "context": 379,
+        "carrier": "brief-meow",
+        "canonical_packet_bytes": 143,
+        "carrier_calls": 193,
+        "audio_seconds": 127.38
+      }
+    },
+    {
+      "id": 701,
+      "context": 317,
+      "payload": "",
+      "speaker": "receiver",
+      "wav_sha256": "169da19930b0c33200e660bb4b02e350b01e5762b0238a661455be306249925c",
+      "metrics": {
+        "id": 701,
+        "context": 317,
+        "carrier": "brief-meow",
+        "canonical_packet_bytes": 52,
+        "carrier_calls": 25,
+        "audio_seconds": 16.5,
+        "wire_protocol": "AWLP v1",
+        "composition": "GPT-6 Codex agent",
+        "encoder": "AWLP local reference implementation",
+        "seed": null,
+        "model_token_count": null,
+        "date": "2026-12-08T10:12:10.072739+08:00",
+        "wav_bytes": 792044,
+        "roundtrip_checked": true,
+        "send_command": [
+          "python",
+          "-X",
+          "utf8",
+          "examples/language/agent_audio_exchange.py",
+          "send",
+          "<payload-json>",
+          "runs\\ai-cat-exchange\\receiver\\outbox\\701.wav",
+          "--id",
+          "701",
+          "--context",
+          "317"
+        ],
+        "receive_command": [
+          "python",
+          "-X",
+          "utf8",
+          "examples/language/agent_audio_exchange.py",
+          "receive",
+          "runs\\ai-cat-exchange\\receiver\\outbox\\701.wav"
+        ],
+        "pythonpath": "src;."
+      }
+    },
+    {
+      "id": 704,
+      "context": 344,
+      "payload": "",
+      "speaker": "receiver",
+      "wav_sha256": "c14fd179dbcc88bf95c17f8dad3ec3baa047336c4b6605dd72acff61a5809906",
+      "metrics": {
+        "id": 704,
+        "context": 344,
+        "carrier": "brief-meow",
+        "canonical_packet_bytes": 52,
+        "carrier_calls": 25,
+        "audio_seconds": 16.5,
+        "wire_protocol": "AWLP v1",
+        "composition": "GPT-6 Codex agent",
+        "encoder": "AWLP local reference implementation",
+        "seed": null,
+        "model_token_count": null,
+        "date": "2026-12-08T10:12:10.096542+08:00",
+        "wav_bytes": 792044,
+        "roundtrip_checked": true,
+        "send_command": [
+          "python",
+          "-X",
+          "utf8",
+          "examples/language/agent_audio_exchange.py",
+          "send",
+          "<payload-json>",
+          "runs\\ai-cat-exchange\\receiver\\outbox\\704.wav",
+          "--id",
+          "704",
+          "--context",
+          "344"
+        ],
+        "receive_command": [
+          "python",
+          "-X",
+          "utf8",
+          "examples/language/agent_audio_exchange.py",
+          "receive",
+          "runs\\ai-cat-exchange\\receiver\\outbox\\704.wav"
+        ],
+        "pythonpath": "src;."
+      }
+    },
+    {
+      "id": 709,
+      "context": 401,
+      "payload": "",
+      "speaker": "receiver",
+      "wav_sha256": "8bc6b273d5857c6c8c1d353a905935ff8b1c8b39e575afe5a8cb61b05e8ccc7f",
+      "metrics": {
+        "id": 709,
+        "context": 401,
+        "carrier": "brief-meow",
+        "canonical_packet_bytes": 52,
+        "carrier_calls": 25,
+        "audio_seconds": 16.5,
+        "wire_protocol": "AWLP v1",
+        "composition": "GPT-6 Codex agent",
+        "encoder": "AWLP local reference implementation",
+        "seed": null,
+        "model_token_count": null,
+        "date": "2026-12-08T10:12:10.083624+08:00",
+        "wav_bytes": 792044,
+        "roundtrip_checked": true,
+        "send_command": [
+          "python",
+          "-X",
+          "utf8",
+          "examples/language/agent_audio_exchange.py",
+          "send",
+          "<payload-json>",
+          "runs\\ai-cat-exchange\\receiver\\outbox\\709.wav",
+          "--id",
+          "709",
+          "--context",
+          "401"
+        ],
+        "receive_command": [
+          "python",
+          "-X",
+          "utf8",
+          "examples/language/agent_audio_exchange.py",
+          "receive",
+          "runs\\ai-cat-exchange\\receiver\\outbox\\709.wav"
+        ],
+        "pythonpath": "src;."
+      }
+    },
+    {
+      "id": 715,
+      "context": null,
+      "payload": {
+        "act": "ask",
+        "ask": [
+          "observed",
+          "你",
+          "垫子湿"
+        ]
+      },
+      "speaker": "receiver",
+      "wav_sha256": "4d80eaead963e14b47fdbe2771c0804f75c2b040f5b7b27d72b6e22dfe8d314f",
+      "metrics": {
+        "id": 715,
+        "context": null,
+        "carrier": "brief-meow",
+        "canonical_packet_bytes": 120,
+        "carrier_calls": 161,
+        "audio_seconds": 106.26,
+        "wire_protocol": "AWLP v1",
+        "composition": "GPT-6 Codex agent",
+        "encoder": "AWLP local reference implementation",
+        "seed": null,
+        "model_token_count": null,
+        "date": "2026-12-08T10:12:10.200943+08:00",
+        "wav_bytes": 5100524,
+        "roundtrip_checked": true,
+        "send_command": [
+          "python",
+          "-X",
+          "utf8",
+          "examples/language/agent_audio_exchange.py",
+          "send",
+          "<payload-json>",
+          "runs\\ai-cat-exchange\\receiver\\outbox\\715.wav",
+          "--id",
+          "715"
+        ],
+        "receive_command": [
+          "python",
+          "-X",
+          "utf8",
+          "examples/language/agent_audio_exchange.py",
+          "receive",
+          "runs\\ai-cat-exchange\\receiver\\outbox\\715.wav"
+        ],
+        "pythonpath": "src;."
+      }
+    },
+    {
+      "id": 801,
+      "context": 715,
+      "payload": {
+        "act": "assert",
+        "claim": [
+          "not",
+          [
+            "observed",
+            "我",
+            "垫子湿"
+          ]
+        ]
+      },
+      "speaker": "sender",
+      "wav_sha256": "6dae9366ea0c07cb5e278feb646908e483cf2f53aa66deb9ff84f13c954797a5",
+      "metrics": {
+        "id": 801,
+        "context": 715,
+        "carrier": "brief-meow",
+        "canonical_packet_bytes": 135,
+        "carrier_calls": 181,
+        "audio_seconds": 119.46
+      }
+    },
+    {
+      "id": 802,
+      "context": 715,
+      "payload": {
+        "act": "report",
+        "claim": [
+          "wet",
+          "垫子"
+        ],
+        "source": "窗边观察员"
+      },
+      "speaker": "sender",
+      "wav_sha256": "0db21693e2f2cfe87b2c74895c6651cae8e4d97ff0ff826486f5a3615b647127",
+      "metrics": {
+        "id": 802,
+        "context": 715,
+        "carrier": "brief-meow",
+        "canonical_packet_bytes": 141,
+        "carrier_calls": 189,
+        "audio_seconds": 124.74
+      }
+    }
+  ],
+  "score": {
+    "wire_decoded": 18,
+    "blind_initial": 12,
+    "structured_initial": 8,
+    "structured_retained_target": 8,
+    "flat_initial": 4,
+    "flat_retained_target": 2,
+    "flat_ambiguous": 2,
+    "followup_evidence_expected_result": true
+  },
+  "totals": {
+    "canonical_packet_bytes": 2062,
+    "carrier_calls": 2386,
+    "audio_seconds": 1574.76
+  },
+  "limitations": [
+    "No microphone or environmental-noise test. Shared filesystem was logically, not physically, separated by the experiment instructions.",
+    "The action decisions concerned a simulated scene; no action was executed. Agent token counts were unavailable.",
+    "Finite sample with a common model family and shared codebook. Structural results do not establish unrestricted semantic completeness."
+  ]
+}

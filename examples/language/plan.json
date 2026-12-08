@@ -1,0 +1,19 @@
+{
+  "define": [
+    {
+      "name": "可出库",
+      "params": ["?parcel"],
+      "body": ["and", ["intact", "?parcel"], ["verified_by", "?parcel", "inspection_A"]]
+    },
+    {
+      "name": "完成复验",
+      "params": ["?parcel"],
+      "body": ["verified_by", "?parcel", "inspection_A"]
+    }
+  ],
+  "questions": [
+    {"id": "release", "ask": ["可出库", "parcel_A"]},
+    {"id": "review", "ask": ["完成复验", "parcel_A"], "when": {"id": "release", "states": ["true"]}},
+    {"id": "replacement", "ask": ["available", "replacement_A"], "when": {"id": "release", "states": ["false"]}}
+  ]
+}

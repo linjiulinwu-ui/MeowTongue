@@ -1,0 +1,22 @@
+{
+  "profile": "single-meow/1",
+  "version": "0.2.0.dev36",
+  "python": "3.13.7",
+  "platform": "Windows",
+  "runs": [
+    {
+      "receiver_ready": true,
+      "receiver_heard": "check-in",
+      "initiator_heard": "acknowledged",
+      "request_seconds": 1.05,
+      "reply_seconds": 1.293
+    },
+    {
+      "receiver_ready": false,
+      "receiver_heard": "check-in",
+      "initiator_heard": "wait",
+      "request_seconds": 1.05,
+      "reply_seconds": 1.24
+    }
+  ]
+}

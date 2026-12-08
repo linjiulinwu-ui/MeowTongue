@@ -1,0 +1,20 @@
+{
+  "domains": {"machines": ["press_A", "press_B"]},
+  "facts": [
+    {"id": "local-power", "literal": ["powered", "press_A"]}
+  ],
+  "rules": [
+    {
+      "id": "private-ready",
+      "vars": {"?machine": "machines"},
+      "if": ["and", ["available", "fixture_A"], ["intact", "cover_A"]],
+      "then": ["ready", "?machine", "polish"]
+    },
+    {
+      "id": "private-fixture",
+      "vars": {},
+      "if": ["verified_by", "fixture_A", "Q1"],
+      "then": ["available", "fixture_A"]
+    }
+  ]
+}

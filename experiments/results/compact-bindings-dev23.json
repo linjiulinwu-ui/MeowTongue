@@ -1,0 +1,243 @@
+{
+  "environment": {
+    "python": "3.13.7",
+    "os": "Windows"
+  },
+  "carrier": "rhythmic-meow",
+  "compact_bindings": true,
+  "phrasing": {
+    "zh": "样品在哪里，并且那里没有关闭吗？",
+    "en": "Which place is the sample in, and that place is not closed?"
+  },
+  "reviewed": {
+    "source": "样品在哪里，并且那里没有关闭吗？",
+    "lexicon": "caacca3048ea884dff4054b36fffd64e",
+    "status": "ready",
+    "draft": {
+      "formula": "(located(entity=\"sample\", place=q_place)) and (not closed(place=q_place))",
+      "given": [],
+      "bind": {
+        "q_place": "places"
+      }
+    },
+    "domain_fingerprint": "785e2f07b9d7bd812a8768c6a7d39a0f"
+  },
+  "decoded_question": {
+    "version": 1,
+    "id": 653,
+    "kind": "request",
+    "fields": {
+      "action": "logic.domain/1",
+      "value": {
+        "ask": [
+          "and",
+          [
+            "located",
+            "sample",
+            "?q_place"
+          ],
+          [
+            "not",
+            [
+              "closed",
+              "?q_place"
+            ]
+          ]
+        ],
+        "bind": {
+          "?q_place": "places"
+        }
+      },
+      "x-awlp-lexicon": "caacca3048ea884dff4054b36fffd64e",
+      "x-awlp-domains": "785e2f07b9d7bd812a8768c6a7d39a0f"
+    }
+  },
+  "request_seconds": 103.56,
+  "replies": [
+    {
+      "receiver": "west",
+      "states": {
+        "hub": "unknown",
+        "lab": "true",
+        "east_lab": "false",
+        "junction": "both"
+      },
+      "decoded_reply": {
+        "version": 1,
+        "id": 1272778410,
+        "kind": "ack",
+        "fields": {
+          "context": 653,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "bind": {
+                  "?q_place": "hub"
+                },
+                "need": [
+                  [
+                    "closed",
+                    "hub"
+                  ],
+                  [
+                    "located",
+                    "sample",
+                    "hub"
+                  ]
+                ]
+              },
+              {
+                "state": "true",
+                "bind": {
+                  "?q_place": "lab"
+                },
+                "support": [
+                  "f1",
+                  "f2"
+                ]
+              },
+              {
+                "state": "false",
+                "bind": {
+                  "?q_place": "east_lab"
+                },
+                "refute": [
+                  "f3"
+                ]
+              },
+              {
+                "state": "both",
+                "bind": {
+                  "?q_place": "junction"
+                },
+                "support": [
+                  "f4",
+                  "f6"
+                ],
+                "refute": [
+                  "f5"
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "audio_seconds": 102.58,
+      "baseline_audio_seconds": 199.49,
+      "baseline_body": {
+        "format": 9,
+        "bytes": 137
+      },
+      "selected_body": {
+        "format": 10,
+        "bytes": 65
+      }
+    },
+    {
+      "receiver": "east",
+      "states": {
+        "hub": "unknown",
+        "lab": "false",
+        "east_lab": "true",
+        "junction": "both"
+      },
+      "decoded_reply": {
+        "version": 1,
+        "id": 11553029,
+        "kind": "ack",
+        "fields": {
+          "context": 653,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "bind": {
+                  "?q_place": "hub"
+                },
+                "need": [
+                  [
+                    "closed",
+                    "hub"
+                  ],
+                  [
+                    "located",
+                    "sample",
+                    "hub"
+                  ]
+                ]
+              },
+              {
+                "state": "false",
+                "bind": {
+                  "?q_place": "lab"
+                },
+                "refute": [
+                  "f3"
+                ]
+              },
+              {
+                "state": "true",
+                "bind": {
+                  "?q_place": "east_lab"
+                },
+                "support": [
+                  "f1",
+                  "f2"
+                ]
+              },
+              {
+                "state": "both",
+                "bind": {
+                  "?q_place": "junction"
+                },
+                "support": [
+                  "f4",
+                  "f6"
+                ],
+                "refute": [
+                  "f5"
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "audio_seconds": 104.25,
+      "baseline_audio_seconds": 204.9,
+      "baseline_body": {
+        "format": 9,
+        "bytes": 137
+      },
+      "selected_body": {
+        "format": 10,
+        "bytes": 65
+      }
+    },
+    {
+      "receiver": "different-domain",
+      "states": null,
+      "decoded_reply": {
+        "version": 1,
+        "id": 788596127,
+        "kind": "error",
+        "fields": {
+          "context": 653,
+          "detail": "domain-mismatch"
+        }
+      },
+      "audio_seconds": 57.46,
+      "baseline_audio_seconds": 57.46,
+      "baseline_body": {
+        "format": 0,
+        "bytes": 35
+      },
+      "selected_body": {
+        "format": 0,
+        "bytes": 35
+      }
+    }
+  ]
+}

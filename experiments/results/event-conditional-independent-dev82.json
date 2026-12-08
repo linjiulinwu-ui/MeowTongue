@@ -1,0 +1,6997 @@
+{
+  "version": "0.2.0.dev82",
+  "revision": "dev82",
+  "date": "2026-12-02",
+  "seed": null,
+  "model": null,
+  "command": "python runs/language-dev82/conditional-final-review/probe.py",
+  "corpus_sha256": "894b49179e04033348b25b33c14fb091b3e8024f365bef9da3eb0a8a3e50909c",
+  "reviewed_code_sha256": "1e2cc0e91b616e2e697a76906c4d76dccf928bf6980878616586188b713c27bc",
+  "formal_case_count": 49,
+  "independent_case_count": 28,
+  "evidence": [
+    {
+      "id": "05-04",
+      "trial": "same-volume-stale-zero-does-not-match-current-validity",
+      "facts": [
+        {
+          "id": "peer:0",
+          "literal": [
+            "describes",
+            "上轮测量",
+            "所指存储卷"
+          ]
+        },
+        {
+          "id": "peer:1",
+          "literal": [
+            "measured",
+            "上轮测量",
+            "该卷实际空余数量",
+            0,
+            "字节"
+          ]
+        },
+        {
+          "id": "peer:2",
+          "literal": [
+            "describes",
+            "此轮所指存储卷监测结果",
+            "所指存储卷"
+          ]
+        },
+        {
+          "id": "peer:3",
+          "literal": [
+            "valid_for",
+            "此轮所指存储卷监测结果",
+            "本轮写入监测时段"
+          ]
+        }
+      ],
+      "receipt": {
+        "context": 41,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      },
+      "answers": {
+        "when": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "measured",
+                "此轮所指存储卷监测结果",
+                "该卷实际空余数量",
+                0,
+                "字节"
+              ],
+              [
+                "valid_for",
+                "上轮测量",
+                "本轮写入监测时段"
+              ]
+            ]
+          }
+        },
+        "goal": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "agent_of",
+                "本次受话执行方",
+                "本次停止向所指日志写入"
+              ],
+              [
+                "changes_state",
+                "本次停止向所指日志写入",
+                "本次运行的该日志写入流程",
+                "正在向所指日志写入",
+                "停止向该日志写入"
+              ],
+              [
+                "happens",
+                "本次停止向所指日志写入"
+              ],
+              [
+                "identifies",
+                "本次满盘停止的判定所采用的读数",
+                "上轮测量"
+              ],
+              [
+                "identifies",
+                "本次满盘停止的判定所采用的读数",
+                "此轮所指存储卷监测结果"
+              ],
+              [
+                "instance_of",
+                "本次停止向所指日志写入",
+                "oewn-00353480-v"
+              ],
+              [
+                "located",
+                "本次所指写入日志",
+                "所指存储卷"
+              ],
+              [
+                "measured",
+                "此轮所指存储卷监测结果",
+                "该卷实际空余数量",
+                0,
+                "字节"
+              ],
+              [
+                "patient_of",
+                "本次运行的该日志写入流程",
+                "本次停止向所指日志写入"
+              ],
+              [
+                "valid_for",
+                "上轮测量",
+                "本轮写入监测时段"
+              ],
+              [
+                "writes_to",
+                "本次运行的该日志写入流程",
+                "本次所指写入日志"
+              ]
+            ]
+          }
+        },
+        "counter": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "valid_for",
+                "上轮测量",
+                "本轮写入监测时段"
+              ]
+            ]
+          }
+        },
+        "goal_counter": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "agent_of",
+                "本次受话执行方",
+                "本次停止向所指日志写入"
+              ],
+              [
+                "changes_state",
+                "本次停止向所指日志写入",
+                "本次运行的该日志写入流程",
+                "正在向所指日志写入",
+                "停止向该日志写入"
+              ],
+              [
+                "happens",
+                "本次停止向所指日志写入"
+              ],
+              [
+                "identifies",
+                "本次满盘停止的判定所采用的读数",
+                "上轮测量"
+              ],
+              [
+                "identifies",
+                "本次满盘停止的判定所采用的读数",
+                "此轮所指存储卷监测结果"
+              ],
+              [
+                "instance_of",
+                "本次停止向所指日志写入",
+                "oewn-00353480-v"
+              ],
+              [
+                "located",
+                "本次所指写入日志",
+                "所指存储卷"
+              ],
+              [
+                "measured",
+                "此轮所指存储卷监测结果",
+                "该卷实际空余数量",
+                0,
+                "字节"
+              ],
+              [
+                "patient_of",
+                "本次运行的该日志写入流程",
+                "本次停止向所指日志写入"
+              ],
+              [
+                "valid_for",
+                "上轮测量",
+                "本轮写入监测时段"
+              ],
+              [
+                "writes_to",
+                "本次运行的该日志写入流程",
+                "本次所指写入日志"
+              ]
+            ]
+          }
+        }
+      },
+      "guard": "unknown",
+      "goal": "unknown"
+    },
+    {
+      "id": "05-04",
+      "trial": "right-actor-in-a-different-stop-does-not-substitute",
+      "facts": [
+        {
+          "id": "peer:0",
+          "literal": [
+            "describes",
+            "此轮所指存储卷监测结果",
+            "所指存储卷"
+          ]
+        },
+        {
+          "id": "peer:1",
+          "literal": [
+            "valid_for",
+            "此轮所指存储卷监测结果",
+            "本轮写入监测时段"
+          ]
+        },
+        {
+          "id": "peer:2",
+          "literal": [
+            "measured",
+            "此轮所指存储卷监测结果",
+            "该卷实际空余数量",
+            0,
+            "字节"
+          ]
+        },
+        {
+          "id": "peer:3",
+          "literal": [
+            "located",
+            "本次所指写入日志",
+            "所指存储卷"
+          ]
+        },
+        {
+          "id": "peer:4",
+          "literal": [
+            "writes_to",
+            "本次运行的该日志写入流程",
+            "本次所指写入日志"
+          ]
+        },
+        {
+          "id": "peer:5",
+          "literal": [
+            "happens",
+            "本次停止向所指日志写入"
+          ]
+        },
+        {
+          "id": "peer:6",
+          "literal": [
+            "instance_of",
+            "本次停止向所指日志写入",
+            "oewn-00353480-v"
+          ]
+        },
+        {
+          "id": "peer:7",
+          "literal": [
+            "patient_of",
+            "本次运行的该日志写入流程",
+            "本次停止向所指日志写入"
+          ]
+        },
+        {
+          "id": "peer:8",
+          "literal": [
+            "changes_state",
+            "本次停止向所指日志写入",
+            "本次运行的该日志写入流程",
+            "正在向所指日志写入",
+            "停止向该日志写入"
+          ]
+        },
+        {
+          "id": "peer:9",
+          "literal": [
+            "identifies",
+            "本次满盘停止的判定所采用的读数",
+            "此轮所指存储卷监测结果"
+          ]
+        },
+        {
+          "id": "peer:10",
+          "literal": [
+            "result_of",
+            "此轮所指存储卷监测结果",
+            "取得此轮空余读数的实际采集"
+          ]
+        },
+        {
+          "id": "peer:11",
+          "literal": [
+            "happens",
+            "取得此轮空余读数的实际采集"
+          ]
+        },
+        {
+          "id": "peer:12",
+          "literal": [
+            "occurs_at",
+            "取得此轮空余读数的实际采集",
+            120
+          ]
+        },
+        {
+          "id": "peer:13",
+          "literal": [
+            "starts_at",
+            "本次停止向所指日志写入",
+            130
+          ]
+        },
+        {
+          "id": "peer:14",
+          "literal": [
+            "agent_of",
+            "另一执行者",
+            "本次停止向所指日志写入"
+          ]
+        },
+        {
+          "id": "peer:15",
+          "literal": [
+            "agent_of",
+            "本次受话执行方",
+            "另一次停止"
+          ]
+        },
+        {
+          "id": "peer:16",
+          "literal": [
+            "happens",
+            "另一次停止"
+          ]
+        }
+      ],
+      "receipt": {
+        "context": 41,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      },
+      "answers": {
+        "when": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:0",
+              "peer:1",
+              "peer:2"
+            ]
+          }
+        },
+        "goal": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "agent_of",
+                "本次受话执行方",
+                "本次停止向所指日志写入"
+              ]
+            ]
+          }
+        },
+        "counter": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        },
+        "goal_counter": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "agent_of",
+                "本次受话执行方",
+                "本次停止向所指日志写入"
+              ]
+            ]
+          }
+        }
+      },
+      "guard": "true",
+      "goal": "unknown"
+    },
+    {
+      "id": "05-04",
+      "trial": "a-different-log-on-the-same-volume-is-not-stopped-target",
+      "facts": [
+        {
+          "id": "peer:0",
+          "literal": [
+            "describes",
+            "此轮所指存储卷监测结果",
+            "所指存储卷"
+          ]
+        },
+        {
+          "id": "peer:1",
+          "literal": [
+            "valid_for",
+            "此轮所指存储卷监测结果",
+            "本轮写入监测时段"
+          ]
+        },
+        {
+          "id": "peer:2",
+          "literal": [
+            "measured",
+            "此轮所指存储卷监测结果",
+            "该卷实际空余数量",
+            0,
+            "字节"
+          ]
+        },
+        {
+          "id": "peer:3",
+          "literal": [
+            "located",
+            "本次所指写入日志",
+            "所指存储卷"
+          ]
+        },
+        {
+          "id": "peer:4",
+          "literal": [
+            "happens",
+            "本次停止向所指日志写入"
+          ]
+        },
+        {
+          "id": "peer:5",
+          "literal": [
+            "instance_of",
+            "本次停止向所指日志写入",
+            "oewn-00353480-v"
+          ]
+        },
+        {
+          "id": "peer:6",
+          "literal": [
+            "agent_of",
+            "本次受话执行方",
+            "本次停止向所指日志写入"
+          ]
+        },
+        {
+          "id": "peer:7",
+          "literal": [
+            "patient_of",
+            "本次运行的该日志写入流程",
+            "本次停止向所指日志写入"
+          ]
+        },
+        {
+          "id": "peer:8",
+          "literal": [
+            "changes_state",
+            "本次停止向所指日志写入",
+            "本次运行的该日志写入流程",
+            "正在向所指日志写入",
+            "停止向该日志写入"
+          ]
+        },
+        {
+          "id": "peer:9",
+          "literal": [
+            "identifies",
+            "本次满盘停止的判定所采用的读数",
+            "此轮所指存储卷监测结果"
+          ]
+        },
+        {
+          "id": "peer:10",
+          "literal": [
+            "result_of",
+            "此轮所指存储卷监测结果",
+            "取得此轮空余读数的实际采集"
+          ]
+        },
+        {
+          "id": "peer:11",
+          "literal": [
+            "happens",
+            "取得此轮空余读数的实际采集"
+          ]
+        },
+        {
+          "id": "peer:12",
+          "literal": [
+            "occurs_at",
+            "取得此轮空余读数的实际采集",
+            120
+          ]
+        },
+        {
+          "id": "peer:13",
+          "literal": [
+            "starts_at",
+            "本次停止向所指日志写入",
+            130
+          ]
+        },
+        {
+          "id": "peer:14",
+          "literal": [
+            "located",
+            "另一日志",
+            "所指存储卷"
+          ]
+        },
+        {
+          "id": "peer:15",
+          "literal": [
+            "writes_to",
+            "本次运行的该日志写入流程",
+            "另一日志"
+          ]
+        }
+      ],
+      "receipt": {
+        "context": 41,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      },
+      "answers": {
+        "when": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:0",
+              "peer:1",
+              "peer:2"
+            ]
+          }
+        },
+        "goal": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "writes_to",
+                "本次运行的该日志写入流程",
+                "本次所指写入日志"
+              ]
+            ]
+          }
+        },
+        "counter": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        },
+        "goal_counter": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "writes_to",
+                "本次运行的该日志写入流程",
+                "本次所指写入日志"
+              ]
+            ]
+          }
+        }
+      },
+      "guard": "true",
+      "goal": "unknown"
+    },
+    {
+      "id": "05-04",
+      "trial": "same-logger-termination-effect-from-another-stop",
+      "facts": [
+        {
+          "id": "peer:0",
+          "literal": [
+            "describes",
+            "此轮所指存储卷监测结果",
+            "所指存储卷"
+          ]
+        },
+        {
+          "id": "peer:1",
+          "literal": [
+            "valid_for",
+            "此轮所指存储卷监测结果",
+            "本轮写入监测时段"
+          ]
+        },
+        {
+          "id": "peer:2",
+          "literal": [
+            "measured",
+            "此轮所指存储卷监测结果",
+            "该卷实际空余数量",
+            0,
+            "字节"
+          ]
+        },
+        {
+          "id": "peer:3",
+          "literal": [
+            "located",
+            "本次所指写入日志",
+            "所指存储卷"
+          ]
+        },
+        {
+          "id": "peer:4",
+          "literal": [
+            "writes_to",
+            "本次运行的该日志写入流程",
+            "本次所指写入日志"
+          ]
+        },
+        {
+          "id": "peer:5",
+          "literal": [
+            "happens",
+            "本次停止向所指日志写入"
+          ]
+        },
+        {
+          "id": "peer:6",
+          "literal": [
+            "instance_of",
+            "本次停止向所指日志写入",
+            "oewn-00353480-v"
+          ]
+        },
+        {
+          "id": "peer:7",
+          "literal": [
+            "agent_of",
+            "本次受话执行方",
+            "本次停止向所指日志写入"
+          ]
+        },
+        {
+          "id": "peer:8",
+          "literal": [
+            "patient_of",
+            "本次运行的该日志写入流程",
+            "本次停止向所指日志写入"
+          ]
+        },
+        {
+          "id": "peer:9",
+          "literal": [
+            "identifies",
+            "本次满盘停止的判定所采用的读数",
+            "此轮所指存储卷监测结果"
+          ]
+        },
+        {
+          "id": "peer:10",
+          "literal": [
+            "result_of",
+            "此轮所指存储卷监测结果",
+            "取得此轮空余读数的实际采集"
+          ]
+        },
+        {
+          "id": "peer:11",
+          "literal": [
+            "happens",
+            "取得此轮空余读数的实际采集"
+          ]
+        },
+        {
+          "id": "peer:12",
+          "literal": [
+            "occurs_at",
+            "取得此轮空余读数的实际采集",
+            120
+          ]
+        },
+        {
+          "id": "peer:13",
+          "literal": [
+            "starts_at",
+            "本次停止向所指日志写入",
+            130
+          ]
+        },
+        {
+          "id": "peer:14",
+          "literal": [
+            "changes_state",
+            "另一次停止",
+            "本次运行的该日志写入流程",
+            "正在向所指日志写入",
+            "停止向该日志写入"
+          ]
+        }
+      ],
+      "receipt": {
+        "context": 41,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      },
+      "answers": {
+        "when": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:0",
+              "peer:1",
+              "peer:2"
+            ]
+          }
+        },
+        "goal": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "changes_state",
+                "本次停止向所指日志写入",
+                "本次运行的该日志写入流程",
+                "正在向所指日志写入",
+                "停止向该日志写入"
+              ]
+            ]
+          }
+        },
+        "counter": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        },
+        "goal_counter": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "changes_state",
+                "本次停止向所指日志写入",
+                "本次运行的该日志写入流程",
+                "正在向所指日志写入",
+                "停止向该日志写入"
+              ]
+            ]
+          }
+        }
+      },
+      "guard": "true",
+      "goal": "unknown"
+    },
+    {
+      "id": "08-04",
+      "trial": "another-actor-in-the-named-return-cannot-use-the-reviewers-later-delivery",
+      "facts": [
+        {
+          "id": "peer:0",
+          "literal": [
+            "version_of",
+            "本次检查使用的同份试卷状态版本",
+            "本次所指原试卷"
+          ]
+        },
+        {
+          "id": "peer:1",
+          "literal": [
+            "valid_for",
+            "本次检查使用的同份试卷状态版本",
+            "此次交卷核对"
+          ]
+        },
+        {
+          "id": "peer:2",
+          "literal": [
+            "not",
+            [
+              "signed_by",
+              "本次检查使用的同份试卷状态版本",
+              "这份试卷的原提交学生"
+            ]
+          ]
+        },
+        {
+          "id": "peer:3",
+          "literal": [
+            "happens",
+            "本次退还原试卷"
+          ]
+        },
+        {
+          "id": "peer:4",
+          "literal": [
+            "instance_of",
+            "本次退还原试卷",
+            "oewn-02315462-v"
+          ]
+        },
+        {
+          "id": "peer:5",
+          "literal": [
+            "patient_of",
+            "本次所指原试卷",
+            "本次退还原试卷"
+          ]
+        },
+        {
+          "id": "peer:6",
+          "literal": [
+            "deliver",
+            "要求交回的受话执行者",
+            "本次所指原试卷",
+            "这份试卷的原提交学生"
+          ]
+        },
+        {
+          "id": "peer:7",
+          "literal": [
+            "received",
+            "这份试卷的原提交学生",
+            "本次所指原试卷"
+          ]
+        },
+        {
+          "id": "peer:8",
+          "literal": [
+            "result_of",
+            "原提交学生重新收到同一份原试卷",
+            "本次退还原试卷"
+          ]
+        },
+        {
+          "id": "peer:9",
+          "literal": [
+            "has_goal",
+            "本次退还原试卷",
+            "由原提交学生在该原试卷补上所缺署名"
+          ]
+        },
+        {
+          "id": "peer:10",
+          "literal": [
+            "instance_of",
+            "由原提交学生在该原试卷补上所缺署名",
+            "oewn-00998530-v"
+          ]
+        },
+        {
+          "id": "peer:11",
+          "literal": [
+            "assigned_to",
+            "由原提交学生在该原试卷补上所缺署名",
+            "这份试卷的原提交学生"
+          ]
+        },
+        {
+          "id": "peer:12",
+          "literal": [
+            "patient_of",
+            "本次所指原试卷",
+            "由原提交学生在该原试卷补上所缺署名"
+          ]
+        },
+        {
+          "id": "peer:13",
+          "literal": [
+            "happens",
+            "实际核对该原试卷签名状态"
+          ]
+        },
+        {
+          "id": "peer:14",
+          "literal": [
+            "result_of",
+            "本次检查使用的同份试卷状态版本",
+            "实际核对该原试卷签名状态"
+          ]
+        },
+        {
+          "id": "peer:15",
+          "literal": [
+            "occurs_at",
+            "实际核对该原试卷签名状态",
+            120
+          ]
+        },
+        {
+          "id": "peer:16",
+          "literal": [
+            "starts_at",
+            "本次退还原试卷",
+            120
+          ]
+        },
+        {
+          "id": "peer:17",
+          "literal": [
+            "agent_of",
+            "另一监考者",
+            "本次退还原试卷"
+          ]
+        },
+        {
+          "id": "peer:18",
+          "literal": [
+            "agent_of",
+            "要求交回的受话执行者",
+            "稍后另一次交还"
+          ]
+        }
+      ],
+      "receipt": {
+        "context": 41,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      },
+      "answers": {
+        "when": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:0",
+              "peer:1",
+              "peer:2"
+            ]
+          }
+        },
+        "goal": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "agent_of",
+                "要求交回的受话执行者",
+                "本次退还原试卷"
+              ]
+            ]
+          }
+        },
+        "goal_counter": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "agent_of",
+                "要求交回的受话执行者",
+                "本次退还原试卷"
+              ]
+            ]
+          }
+        }
+      },
+      "guard": "true",
+      "goal": "unknown"
+    },
+    {
+      "id": "08-04",
+      "trial": "right-receipt-caused-by-later-different-handover",
+      "facts": [
+        {
+          "id": "peer:0",
+          "literal": [
+            "version_of",
+            "本次检查使用的同份试卷状态版本",
+            "本次所指原试卷"
+          ]
+        },
+        {
+          "id": "peer:1",
+          "literal": [
+            "valid_for",
+            "本次检查使用的同份试卷状态版本",
+            "此次交卷核对"
+          ]
+        },
+        {
+          "id": "peer:2",
+          "literal": [
+            "not",
+            [
+              "signed_by",
+              "本次检查使用的同份试卷状态版本",
+              "这份试卷的原提交学生"
+            ]
+          ]
+        },
+        {
+          "id": "peer:3",
+          "literal": [
+            "happens",
+            "本次退还原试卷"
+          ]
+        },
+        {
+          "id": "peer:4",
+          "literal": [
+            "instance_of",
+            "本次退还原试卷",
+            "oewn-02315462-v"
+          ]
+        },
+        {
+          "id": "peer:5",
+          "literal": [
+            "agent_of",
+            "要求交回的受话执行者",
+            "本次退还原试卷"
+          ]
+        },
+        {
+          "id": "peer:6",
+          "literal": [
+            "patient_of",
+            "本次所指原试卷",
+            "本次退还原试卷"
+          ]
+        },
+        {
+          "id": "peer:7",
+          "literal": [
+            "deliver",
+            "要求交回的受话执行者",
+            "本次所指原试卷",
+            "这份试卷的原提交学生"
+          ]
+        },
+        {
+          "id": "peer:8",
+          "literal": [
+            "received",
+            "这份试卷的原提交学生",
+            "本次所指原试卷"
+          ]
+        },
+        {
+          "id": "peer:9",
+          "literal": [
+            "has_goal",
+            "本次退还原试卷",
+            "由原提交学生在该原试卷补上所缺署名"
+          ]
+        },
+        {
+          "id": "peer:10",
+          "literal": [
+            "instance_of",
+            "由原提交学生在该原试卷补上所缺署名",
+            "oewn-00998530-v"
+          ]
+        },
+        {
+          "id": "peer:11",
+          "literal": [
+            "assigned_to",
+            "由原提交学生在该原试卷补上所缺署名",
+            "这份试卷的原提交学生"
+          ]
+        },
+        {
+          "id": "peer:12",
+          "literal": [
+            "patient_of",
+            "本次所指原试卷",
+            "由原提交学生在该原试卷补上所缺署名"
+          ]
+        },
+        {
+          "id": "peer:13",
+          "literal": [
+            "happens",
+            "实际核对该原试卷签名状态"
+          ]
+        },
+        {
+          "id": "peer:14",
+          "literal": [
+            "result_of",
+            "本次检查使用的同份试卷状态版本",
+            "实际核对该原试卷签名状态"
+          ]
+        },
+        {
+          "id": "peer:15",
+          "literal": [
+            "occurs_at",
+            "实际核对该原试卷签名状态",
+            120
+          ]
+        },
+        {
+          "id": "peer:16",
+          "literal": [
+            "starts_at",
+            "本次退还原试卷",
+            120
+          ]
+        },
+        {
+          "id": "peer:17",
+          "literal": [
+            "result_of",
+            "原提交学生重新收到同一份原试卷",
+            "稍后另一次交还"
+          ]
+        }
+      ],
+      "receipt": {
+        "context": 41,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      },
+      "answers": {
+        "when": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:0",
+              "peer:1",
+              "peer:2"
+            ]
+          }
+        },
+        "goal": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "result_of",
+                "原提交学生重新收到同一份原试卷",
+                "本次退还原试卷"
+              ]
+            ]
+          }
+        },
+        "goal_counter": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "result_of",
+                "原提交学生重新收到同一份原试卷",
+                "本次退还原试卷"
+              ]
+            ]
+          }
+        }
+      },
+      "guard": "true",
+      "goal": "unknown"
+    },
+    {
+      "id": "08-04",
+      "trial": "old-version-unsigned-current-version-signed",
+      "facts": [
+        {
+          "id": "peer:0",
+          "literal": [
+            "version_of",
+            "本次检查使用的同份试卷状态版本",
+            "本次所指原试卷"
+          ]
+        },
+        {
+          "id": "peer:1",
+          "literal": [
+            "valid_for",
+            "本次检查使用的同份试卷状态版本",
+            "此次交卷核对"
+          ]
+        },
+        {
+          "id": "peer:2",
+          "literal": [
+            "happens",
+            "本次退还原试卷"
+          ]
+        },
+        {
+          "id": "peer:3",
+          "literal": [
+            "instance_of",
+            "本次退还原试卷",
+            "oewn-02315462-v"
+          ]
+        },
+        {
+          "id": "peer:4",
+          "literal": [
+            "agent_of",
+            "要求交回的受话执行者",
+            "本次退还原试卷"
+          ]
+        },
+        {
+          "id": "peer:5",
+          "literal": [
+            "patient_of",
+            "本次所指原试卷",
+            "本次退还原试卷"
+          ]
+        },
+        {
+          "id": "peer:6",
+          "literal": [
+            "deliver",
+            "要求交回的受话执行者",
+            "本次所指原试卷",
+            "这份试卷的原提交学生"
+          ]
+        },
+        {
+          "id": "peer:7",
+          "literal": [
+            "received",
+            "这份试卷的原提交学生",
+            "本次所指原试卷"
+          ]
+        },
+        {
+          "id": "peer:8",
+          "literal": [
+            "result_of",
+            "原提交学生重新收到同一份原试卷",
+            "本次退还原试卷"
+          ]
+        },
+        {
+          "id": "peer:9",
+          "literal": [
+            "has_goal",
+            "本次退还原试卷",
+            "由原提交学生在该原试卷补上所缺署名"
+          ]
+        },
+        {
+          "id": "peer:10",
+          "literal": [
+            "instance_of",
+            "由原提交学生在该原试卷补上所缺署名",
+            "oewn-00998530-v"
+          ]
+        },
+        {
+          "id": "peer:11",
+          "literal": [
+            "assigned_to",
+            "由原提交学生在该原试卷补上所缺署名",
+            "这份试卷的原提交学生"
+          ]
+        },
+        {
+          "id": "peer:12",
+          "literal": [
+            "patient_of",
+            "本次所指原试卷",
+            "由原提交学生在该原试卷补上所缺署名"
+          ]
+        },
+        {
+          "id": "peer:13",
+          "literal": [
+            "happens",
+            "实际核对该原试卷签名状态"
+          ]
+        },
+        {
+          "id": "peer:14",
+          "literal": [
+            "result_of",
+            "本次检查使用的同份试卷状态版本",
+            "实际核对该原试卷签名状态"
+          ]
+        },
+        {
+          "id": "peer:15",
+          "literal": [
+            "occurs_at",
+            "实际核对该原试卷签名状态",
+            120
+          ]
+        },
+        {
+          "id": "peer:16",
+          "literal": [
+            "starts_at",
+            "本次退还原试卷",
+            120
+          ]
+        },
+        {
+          "id": "peer:17",
+          "literal": [
+            "signed_by",
+            "本次检查使用的同份试卷状态版本",
+            "这份试卷的原提交学生"
+          ]
+        },
+        {
+          "id": "peer:18",
+          "literal": [
+            "version_of",
+            "该试卷较旧版本",
+            "本次所指原试卷"
+          ]
+        },
+        {
+          "id": "peer:19",
+          "literal": [
+            "not",
+            [
+              "signed_by",
+              "该试卷较旧版本",
+              "这份试卷的原提交学生"
+            ]
+          ]
+        }
+      ],
+      "receipt": {
+        "context": 41,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      },
+      "answers": {
+        "when": {
+          "context": 41,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "peer:17"
+            ]
+          }
+        },
+        "goal": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:0",
+              "peer:1",
+              "peer:10",
+              "peer:11",
+              "peer:12",
+              "peer:13",
+              "peer:14",
+              "peer:15",
+              "peer:16",
+              "peer:2",
+              "peer:3",
+              "peer:4",
+              "peer:5",
+              "peer:6",
+              "peer:7",
+              "peer:8",
+              "peer:9"
+            ]
+          }
+        },
+        "goal_counter": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        }
+      },
+      "guard": "false",
+      "goal": "true"
+    },
+    {
+      "id": "08-04",
+      "trial": "student-signs-after-the-return-does-not-invalidate-the-inspected-snapshot",
+      "facts": [
+        {
+          "id": "peer:0",
+          "literal": [
+            "version_of",
+            "本次检查使用的同份试卷状态版本",
+            "本次所指原试卷"
+          ]
+        },
+        {
+          "id": "peer:1",
+          "literal": [
+            "valid_for",
+            "本次检查使用的同份试卷状态版本",
+            "此次交卷核对"
+          ]
+        },
+        {
+          "id": "peer:2",
+          "literal": [
+            "not",
+            [
+              "signed_by",
+              "本次检查使用的同份试卷状态版本",
+              "这份试卷的原提交学生"
+            ]
+          ]
+        },
+        {
+          "id": "peer:3",
+          "literal": [
+            "happens",
+            "本次退还原试卷"
+          ]
+        },
+        {
+          "id": "peer:4",
+          "literal": [
+            "instance_of",
+            "本次退还原试卷",
+            "oewn-02315462-v"
+          ]
+        },
+        {
+          "id": "peer:5",
+          "literal": [
+            "agent_of",
+            "要求交回的受话执行者",
+            "本次退还原试卷"
+          ]
+        },
+        {
+          "id": "peer:6",
+          "literal": [
+            "patient_of",
+            "本次所指原试卷",
+            "本次退还原试卷"
+          ]
+        },
+        {
+          "id": "peer:7",
+          "literal": [
+            "deliver",
+            "要求交回的受话执行者",
+            "本次所指原试卷",
+            "这份试卷的原提交学生"
+          ]
+        },
+        {
+          "id": "peer:8",
+          "literal": [
+            "received",
+            "这份试卷的原提交学生",
+            "本次所指原试卷"
+          ]
+        },
+        {
+          "id": "peer:9",
+          "literal": [
+            "result_of",
+            "原提交学生重新收到同一份原试卷",
+            "本次退还原试卷"
+          ]
+        },
+        {
+          "id": "peer:10",
+          "literal": [
+            "has_goal",
+            "本次退还原试卷",
+            "由原提交学生在该原试卷补上所缺署名"
+          ]
+        },
+        {
+          "id": "peer:11",
+          "literal": [
+            "instance_of",
+            "由原提交学生在该原试卷补上所缺署名",
+            "oewn-00998530-v"
+          ]
+        },
+        {
+          "id": "peer:12",
+          "literal": [
+            "assigned_to",
+            "由原提交学生在该原试卷补上所缺署名",
+            "这份试卷的原提交学生"
+          ]
+        },
+        {
+          "id": "peer:13",
+          "literal": [
+            "patient_of",
+            "本次所指原试卷",
+            "由原提交学生在该原试卷补上所缺署名"
+          ]
+        },
+        {
+          "id": "peer:14",
+          "literal": [
+            "happens",
+            "实际核对该原试卷签名状态"
+          ]
+        },
+        {
+          "id": "peer:15",
+          "literal": [
+            "result_of",
+            "本次检查使用的同份试卷状态版本",
+            "实际核对该原试卷签名状态"
+          ]
+        },
+        {
+          "id": "peer:16",
+          "literal": [
+            "occurs_at",
+            "实际核对该原试卷签名状态",
+            120
+          ]
+        },
+        {
+          "id": "peer:17",
+          "literal": [
+            "starts_at",
+            "本次退还原试卷",
+            120
+          ]
+        },
+        {
+          "id": "peer:18",
+          "literal": [
+            "version_of",
+            "补签后的该卷版本",
+            "本次所指原试卷"
+          ]
+        },
+        {
+          "id": "peer:19",
+          "literal": [
+            "signed_by",
+            "补签后的该卷版本",
+            "这份试卷的原提交学生"
+          ]
+        }
+      ],
+      "receipt": {
+        "context": 41,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      },
+      "answers": {
+        "when": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:0",
+              "peer:1",
+              "peer:2"
+            ]
+          }
+        },
+        "goal": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:0",
+              "peer:1",
+              "peer:10",
+              "peer:11",
+              "peer:12",
+              "peer:13",
+              "peer:14",
+              "peer:15",
+              "peer:16",
+              "peer:17",
+              "peer:3",
+              "peer:4",
+              "peer:5",
+              "peer:6",
+              "peer:7",
+              "peer:8",
+              "peer:9"
+            ]
+          }
+        },
+        "goal_counter": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        }
+      },
+      "guard": "true",
+      "goal": "true"
+    },
+    {
+      "id": "11-04",
+      "trial": "water-movement-in-another-leak-does-not-prove-this-leak",
+      "facts": [
+        {
+          "id": "peer:0",
+          "literal": [
+            "happens",
+            "本次原垃圾袋向外漏水"
+          ]
+        },
+        {
+          "id": "peer:1",
+          "literal": [
+            "instance_of",
+            "本次原垃圾袋向外漏水",
+            "真实漏水事件"
+          ]
+        },
+        {
+          "id": "peer:2",
+          "literal": [
+            "part_of",
+            "该原垃圾袋的失密袋壁或封口",
+            "题中原垃圾袋"
+          ]
+        },
+        {
+          "id": "peer:3",
+          "literal": [
+            "located",
+            "本次原垃圾袋向外漏水",
+            "该原垃圾袋的失密袋壁或封口"
+          ]
+        },
+        {
+          "id": "peer:4",
+          "literal": [
+            "patient_of",
+            "这次漏出的那一部分水",
+            "本次原垃圾袋向外漏水"
+          ]
+        },
+        {
+          "id": "peer:5",
+          "literal": [
+            "happens",
+            "本次给原垃圾袋套外袋"
+          ]
+        },
+        {
+          "id": "peer:6",
+          "literal": [
+            "instance_of",
+            "本次给原垃圾袋套外袋",
+            "对原袋套外袋动作"
+          ]
+        },
+        {
+          "id": "peer:7",
+          "literal": [
+            "agent_of",
+            "所指受话执行方",
+            "本次给原垃圾袋套外袋"
+          ]
+        },
+        {
+          "id": "peer:8",
+          "literal": [
+            "patient_of",
+            "题中原垃圾袋",
+            "本次给原垃圾袋套外袋"
+          ]
+        },
+        {
+          "id": "peer:9",
+          "literal": [
+            "measured",
+            "本次给原垃圾袋套外袋",
+            "此次对原袋增加的外袋数",
+            1,
+            "个"
+          ]
+        },
+        {
+          "id": "peer:10",
+          "literal": [
+            "result_of",
+            "本次原袋与所选外袋实际套叠状态",
+            "本次给原垃圾袋套外袋"
+          ]
+        },
+        {
+          "id": "peer:11",
+          "literal": [
+            "instance_of",
+            "本次原袋与所选外袋实际套叠状态",
+            "原垃圾袋被指定新增外袋套住的状态"
+          ]
+        },
+        {
+          "id": "peer:12",
+          "literal": [
+            "describes",
+            "本次原袋与所选外袋实际套叠状态",
+            "题中原垃圾袋"
+          ]
+        },
+        {
+          "id": "peer:13",
+          "literal": [
+            "instrument_of",
+            "选中的实物外袋",
+            "本次给原垃圾袋套外袋"
+          ]
+        },
+        {
+          "id": "peer:14",
+          "literal": [
+            "instance_of",
+            "选中的实物外袋",
+            "oewn-02776042-n"
+          ]
+        },
+        {
+          "id": "peer:15",
+          "literal": [
+            "describes",
+            "本次原袋与所选外袋实际套叠状态",
+            "选中的实物外袋"
+          ]
+        },
+        {
+          "id": "peer:16",
+          "literal": [
+            "contains",
+            "选中的实物外袋",
+            "题中原垃圾袋"
+          ]
+        },
+        {
+          "id": "peer:17",
+          "literal": [
+            "occurs_at",
+            "本次原垃圾袋向外漏水",
+            120
+          ]
+        },
+        {
+          "id": "peer:18",
+          "literal": [
+            "starts_at",
+            "本次给原垃圾袋套外袋",
+            130
+          ]
+        },
+        {
+          "id": "peer:19",
+          "literal": [
+            "changes_state",
+            "邻袋这次漏水",
+            "这次漏出的那一部分水",
+            "位于该原袋内部",
+            "经此失密处流到该原袋外侧"
+          ]
+        }
+      ],
+      "receipt": {
+        "context": 41,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      },
+      "answers": {
+        "when": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "changes_state",
+                "本次原垃圾袋向外漏水",
+                "这次漏出的那一部分水",
+                "位于该原袋内部",
+                "经此失密处流到该原袋外侧"
+              ]
+            ]
+          }
+        },
+        "goal": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:0",
+              "peer:10",
+              "peer:11",
+              "peer:12",
+              "peer:13",
+              "peer:14",
+              "peer:15",
+              "peer:16",
+              "peer:17",
+              "peer:18",
+              "peer:5",
+              "peer:6",
+              "peer:7",
+              "peer:8",
+              "peer:9"
+            ]
+          }
+        },
+        "goal_counter": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        }
+      },
+      "guard": "unknown",
+      "goal": "true"
+    },
+    {
+      "id": "11-04",
+      "trial": "bag-nesting-produced-by-a-different-action",
+      "facts": [
+        {
+          "id": "peer:0",
+          "literal": [
+            "happens",
+            "本次原垃圾袋向外漏水"
+          ]
+        },
+        {
+          "id": "peer:1",
+          "literal": [
+            "instance_of",
+            "本次原垃圾袋向外漏水",
+            "真实漏水事件"
+          ]
+        },
+        {
+          "id": "peer:2",
+          "literal": [
+            "part_of",
+            "该原垃圾袋的失密袋壁或封口",
+            "题中原垃圾袋"
+          ]
+        },
+        {
+          "id": "peer:3",
+          "literal": [
+            "located",
+            "本次原垃圾袋向外漏水",
+            "该原垃圾袋的失密袋壁或封口"
+          ]
+        },
+        {
+          "id": "peer:4",
+          "literal": [
+            "patient_of",
+            "这次漏出的那一部分水",
+            "本次原垃圾袋向外漏水"
+          ]
+        },
+        {
+          "id": "peer:5",
+          "literal": [
+            "changes_state",
+            "本次原垃圾袋向外漏水",
+            "这次漏出的那一部分水",
+            "位于该原袋内部",
+            "经此失密处流到该原袋外侧"
+          ]
+        },
+        {
+          "id": "peer:6",
+          "literal": [
+            "happens",
+            "本次给原垃圾袋套外袋"
+          ]
+        },
+        {
+          "id": "peer:7",
+          "literal": [
+            "instance_of",
+            "本次给原垃圾袋套外袋",
+            "对原袋套外袋动作"
+          ]
+        },
+        {
+          "id": "peer:8",
+          "literal": [
+            "agent_of",
+            "所指受话执行方",
+            "本次给原垃圾袋套外袋"
+          ]
+        },
+        {
+          "id": "peer:9",
+          "literal": [
+            "patient_of",
+            "题中原垃圾袋",
+            "本次给原垃圾袋套外袋"
+          ]
+        },
+        {
+          "id": "peer:10",
+          "literal": [
+            "measured",
+            "本次给原垃圾袋套外袋",
+            "此次对原袋增加的外袋数",
+            1,
+            "个"
+          ]
+        },
+        {
+          "id": "peer:11",
+          "literal": [
+            "instance_of",
+            "本次原袋与所选外袋实际套叠状态",
+            "原垃圾袋被指定新增外袋套住的状态"
+          ]
+        },
+        {
+          "id": "peer:12",
+          "literal": [
+            "describes",
+            "本次原袋与所选外袋实际套叠状态",
+            "题中原垃圾袋"
+          ]
+        },
+        {
+          "id": "peer:13",
+          "literal": [
+            "instrument_of",
+            "选中的实物外袋",
+            "本次给原垃圾袋套外袋"
+          ]
+        },
+        {
+          "id": "peer:14",
+          "literal": [
+            "instance_of",
+            "选中的实物外袋",
+            "oewn-02776042-n"
+          ]
+        },
+        {
+          "id": "peer:15",
+          "literal": [
+            "describes",
+            "本次原袋与所选外袋实际套叠状态",
+            "选中的实物外袋"
+          ]
+        },
+        {
+          "id": "peer:16",
+          "literal": [
+            "contains",
+            "选中的实物外袋",
+            "题中原垃圾袋"
+          ]
+        },
+        {
+          "id": "peer:17",
+          "literal": [
+            "occurs_at",
+            "本次原垃圾袋向外漏水",
+            120
+          ]
+        },
+        {
+          "id": "peer:18",
+          "literal": [
+            "starts_at",
+            "本次给原垃圾袋套外袋",
+            130
+          ]
+        },
+        {
+          "id": "peer:19",
+          "literal": [
+            "result_of",
+            "本次原袋与所选外袋实际套叠状态",
+            "另一套袋事件"
+          ]
+        }
+      ],
+      "receipt": {
+        "context": 41,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      },
+      "answers": {
+        "when": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:0",
+              "peer:1",
+              "peer:2",
+              "peer:3",
+              "peer:4",
+              "peer:5"
+            ]
+          }
+        },
+        "goal": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        },
+        "goal_counter": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        }
+      },
+      "guard": "true",
+      "goal": "unknown"
+    },
+    {
+      "id": "11-04",
+      "trial": "different-outer-bag-used-in-the-designated-action",
+      "facts": [
+        {
+          "id": "peer:0",
+          "literal": [
+            "happens",
+            "本次原垃圾袋向外漏水"
+          ]
+        },
+        {
+          "id": "peer:1",
+          "literal": [
+            "instance_of",
+            "本次原垃圾袋向外漏水",
+            "真实漏水事件"
+          ]
+        },
+        {
+          "id": "peer:2",
+          "literal": [
+            "part_of",
+            "该原垃圾袋的失密袋壁或封口",
+            "题中原垃圾袋"
+          ]
+        },
+        {
+          "id": "peer:3",
+          "literal": [
+            "located",
+            "本次原垃圾袋向外漏水",
+            "该原垃圾袋的失密袋壁或封口"
+          ]
+        },
+        {
+          "id": "peer:4",
+          "literal": [
+            "patient_of",
+            "这次漏出的那一部分水",
+            "本次原垃圾袋向外漏水"
+          ]
+        },
+        {
+          "id": "peer:5",
+          "literal": [
+            "changes_state",
+            "本次原垃圾袋向外漏水",
+            "这次漏出的那一部分水",
+            "位于该原袋内部",
+            "经此失密处流到该原袋外侧"
+          ]
+        },
+        {
+          "id": "peer:6",
+          "literal": [
+            "happens",
+            "本次给原垃圾袋套外袋"
+          ]
+        },
+        {
+          "id": "peer:7",
+          "literal": [
+            "instance_of",
+            "本次给原垃圾袋套外袋",
+            "对原袋套外袋动作"
+          ]
+        },
+        {
+          "id": "peer:8",
+          "literal": [
+            "agent_of",
+            "所指受话执行方",
+            "本次给原垃圾袋套外袋"
+          ]
+        },
+        {
+          "id": "peer:9",
+          "literal": [
+            "patient_of",
+            "题中原垃圾袋",
+            "本次给原垃圾袋套外袋"
+          ]
+        },
+        {
+          "id": "peer:10",
+          "literal": [
+            "measured",
+            "本次给原垃圾袋套外袋",
+            "此次对原袋增加的外袋数",
+            1,
+            "个"
+          ]
+        },
+        {
+          "id": "peer:11",
+          "literal": [
+            "result_of",
+            "本次原袋与所选外袋实际套叠状态",
+            "本次给原垃圾袋套外袋"
+          ]
+        },
+        {
+          "id": "peer:12",
+          "literal": [
+            "instance_of",
+            "本次原袋与所选外袋实际套叠状态",
+            "原垃圾袋被指定新增外袋套住的状态"
+          ]
+        },
+        {
+          "id": "peer:13",
+          "literal": [
+            "describes",
+            "本次原袋与所选外袋实际套叠状态",
+            "题中原垃圾袋"
+          ]
+        },
+        {
+          "id": "peer:14",
+          "literal": [
+            "instance_of",
+            "选中的实物外袋",
+            "oewn-02776042-n"
+          ]
+        },
+        {
+          "id": "peer:15",
+          "literal": [
+            "describes",
+            "本次原袋与所选外袋实际套叠状态",
+            "选中的实物外袋"
+          ]
+        },
+        {
+          "id": "peer:16",
+          "literal": [
+            "contains",
+            "选中的实物外袋",
+            "题中原垃圾袋"
+          ]
+        },
+        {
+          "id": "peer:17",
+          "literal": [
+            "occurs_at",
+            "本次原垃圾袋向外漏水",
+            120
+          ]
+        },
+        {
+          "id": "peer:18",
+          "literal": [
+            "starts_at",
+            "本次给原垃圾袋套外袋",
+            130
+          ]
+        },
+        {
+          "id": "peer:19",
+          "literal": [
+            "instrument_of",
+            "旁边的备用袋",
+            "本次给原垃圾袋套外袋"
+          ]
+        },
+        {
+          "id": "peer:20",
+          "literal": [
+            "instrument_of",
+            "选中的实物外袋",
+            "另一次套袋"
+          ]
+        }
+      ],
+      "receipt": {
+        "context": 41,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      },
+      "answers": {
+        "when": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:0",
+              "peer:1",
+              "peer:2",
+              "peer:3",
+              "peer:4",
+              "peer:5"
+            ]
+          }
+        },
+        "goal": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "contains",
+                "旁边的备用袋",
+                "题中原垃圾袋"
+              ],
+              [
+                "describes",
+                "本次原袋与所选外袋实际套叠状态",
+                "旁边的备用袋"
+              ],
+              [
+                "instance_of",
+                "旁边的备用袋",
+                "oewn-02776042-n"
+              ]
+            ]
+          }
+        },
+        "goal_counter": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "contains",
+                "旁边的备用袋",
+                "题中原垃圾袋"
+              ],
+              [
+                "describes",
+                "本次原袋与所选外袋实际套叠状态",
+                "旁边的备用袋"
+              ],
+              [
+                "instance_of",
+                "旁边的备用袋",
+                "oewn-02776042-n"
+              ]
+            ]
+          }
+        }
+      },
+      "guard": "true",
+      "goal": "unknown"
+    },
+    {
+      "id": "11-04",
+      "trial": "requested-actor-only-did-another-sleeve-operation",
+      "facts": [
+        {
+          "id": "peer:0",
+          "literal": [
+            "happens",
+            "本次原垃圾袋向外漏水"
+          ]
+        },
+        {
+          "id": "peer:1",
+          "literal": [
+            "instance_of",
+            "本次原垃圾袋向外漏水",
+            "真实漏水事件"
+          ]
+        },
+        {
+          "id": "peer:2",
+          "literal": [
+            "part_of",
+            "该原垃圾袋的失密袋壁或封口",
+            "题中原垃圾袋"
+          ]
+        },
+        {
+          "id": "peer:3",
+          "literal": [
+            "located",
+            "本次原垃圾袋向外漏水",
+            "该原垃圾袋的失密袋壁或封口"
+          ]
+        },
+        {
+          "id": "peer:4",
+          "literal": [
+            "patient_of",
+            "这次漏出的那一部分水",
+            "本次原垃圾袋向外漏水"
+          ]
+        },
+        {
+          "id": "peer:5",
+          "literal": [
+            "changes_state",
+            "本次原垃圾袋向外漏水",
+            "这次漏出的那一部分水",
+            "位于该原袋内部",
+            "经此失密处流到该原袋外侧"
+          ]
+        },
+        {
+          "id": "peer:6",
+          "literal": [
+            "happens",
+            "本次给原垃圾袋套外袋"
+          ]
+        },
+        {
+          "id": "peer:7",
+          "literal": [
+            "instance_of",
+            "本次给原垃圾袋套外袋",
+            "对原袋套外袋动作"
+          ]
+        },
+        {
+          "id": "peer:8",
+          "literal": [
+            "patient_of",
+            "题中原垃圾袋",
+            "本次给原垃圾袋套外袋"
+          ]
+        },
+        {
+          "id": "peer:9",
+          "literal": [
+            "measured",
+            "本次给原垃圾袋套外袋",
+            "此次对原袋增加的外袋数",
+            1,
+            "个"
+          ]
+        },
+        {
+          "id": "peer:10",
+          "literal": [
+            "result_of",
+            "本次原袋与所选外袋实际套叠状态",
+            "本次给原垃圾袋套外袋"
+          ]
+        },
+        {
+          "id": "peer:11",
+          "literal": [
+            "instance_of",
+            "本次原袋与所选外袋实际套叠状态",
+            "原垃圾袋被指定新增外袋套住的状态"
+          ]
+        },
+        {
+          "id": "peer:12",
+          "literal": [
+            "describes",
+            "本次原袋与所选外袋实际套叠状态",
+            "题中原垃圾袋"
+          ]
+        },
+        {
+          "id": "peer:13",
+          "literal": [
+            "instrument_of",
+            "选中的实物外袋",
+            "本次给原垃圾袋套外袋"
+          ]
+        },
+        {
+          "id": "peer:14",
+          "literal": [
+            "instance_of",
+            "选中的实物外袋",
+            "oewn-02776042-n"
+          ]
+        },
+        {
+          "id": "peer:15",
+          "literal": [
+            "describes",
+            "本次原袋与所选外袋实际套叠状态",
+            "选中的实物外袋"
+          ]
+        },
+        {
+          "id": "peer:16",
+          "literal": [
+            "contains",
+            "选中的实物外袋",
+            "题中原垃圾袋"
+          ]
+        },
+        {
+          "id": "peer:17",
+          "literal": [
+            "occurs_at",
+            "本次原垃圾袋向外漏水",
+            120
+          ]
+        },
+        {
+          "id": "peer:18",
+          "literal": [
+            "starts_at",
+            "本次给原垃圾袋套外袋",
+            130
+          ]
+        },
+        {
+          "id": "peer:19",
+          "literal": [
+            "agent_of",
+            "另一人",
+            "本次给原垃圾袋套外袋"
+          ]
+        },
+        {
+          "id": "peer:20",
+          "literal": [
+            "agent_of",
+            "所指受话执行方",
+            "另一次套袋"
+          ]
+        }
+      ],
+      "receipt": {
+        "context": 41,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      },
+      "answers": {
+        "when": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:0",
+              "peer:1",
+              "peer:2",
+              "peer:3",
+              "peer:4",
+              "peer:5"
+            ]
+          }
+        },
+        "goal": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "agent_of",
+                "所指受话执行方",
+                "本次给原垃圾袋套外袋"
+              ]
+            ]
+          }
+        },
+        "goal_counter": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "agent_of",
+                "所指受话执行方",
+                "本次给原垃圾袋套外袋"
+              ]
+            ]
+          }
+        }
+      },
+      "guard": "true",
+      "goal": "unknown"
+    },
+    {
+      "id": "11-04",
+      "trial": "same-outer-bag-nesting-both-reported-and-denied",
+      "facts": [
+        {
+          "id": "peer:0",
+          "literal": [
+            "happens",
+            "本次原垃圾袋向外漏水"
+          ]
+        },
+        {
+          "id": "peer:1",
+          "literal": [
+            "instance_of",
+            "本次原垃圾袋向外漏水",
+            "真实漏水事件"
+          ]
+        },
+        {
+          "id": "peer:2",
+          "literal": [
+            "part_of",
+            "该原垃圾袋的失密袋壁或封口",
+            "题中原垃圾袋"
+          ]
+        },
+        {
+          "id": "peer:3",
+          "literal": [
+            "located",
+            "本次原垃圾袋向外漏水",
+            "该原垃圾袋的失密袋壁或封口"
+          ]
+        },
+        {
+          "id": "peer:4",
+          "literal": [
+            "patient_of",
+            "这次漏出的那一部分水",
+            "本次原垃圾袋向外漏水"
+          ]
+        },
+        {
+          "id": "peer:5",
+          "literal": [
+            "changes_state",
+            "本次原垃圾袋向外漏水",
+            "这次漏出的那一部分水",
+            "位于该原袋内部",
+            "经此失密处流到该原袋外侧"
+          ]
+        },
+        {
+          "id": "peer:6",
+          "literal": [
+            "happens",
+            "本次给原垃圾袋套外袋"
+          ]
+        },
+        {
+          "id": "peer:7",
+          "literal": [
+            "instance_of",
+            "本次给原垃圾袋套外袋",
+            "对原袋套外袋动作"
+          ]
+        },
+        {
+          "id": "peer:8",
+          "literal": [
+            "agent_of",
+            "所指受话执行方",
+            "本次给原垃圾袋套外袋"
+          ]
+        },
+        {
+          "id": "peer:9",
+          "literal": [
+            "patient_of",
+            "题中原垃圾袋",
+            "本次给原垃圾袋套外袋"
+          ]
+        },
+        {
+          "id": "peer:10",
+          "literal": [
+            "measured",
+            "本次给原垃圾袋套外袋",
+            "此次对原袋增加的外袋数",
+            1,
+            "个"
+          ]
+        },
+        {
+          "id": "peer:11",
+          "literal": [
+            "result_of",
+            "本次原袋与所选外袋实际套叠状态",
+            "本次给原垃圾袋套外袋"
+          ]
+        },
+        {
+          "id": "peer:12",
+          "literal": [
+            "instance_of",
+            "本次原袋与所选外袋实际套叠状态",
+            "原垃圾袋被指定新增外袋套住的状态"
+          ]
+        },
+        {
+          "id": "peer:13",
+          "literal": [
+            "describes",
+            "本次原袋与所选外袋实际套叠状态",
+            "题中原垃圾袋"
+          ]
+        },
+        {
+          "id": "peer:14",
+          "literal": [
+            "instrument_of",
+            "选中的实物外袋",
+            "本次给原垃圾袋套外袋"
+          ]
+        },
+        {
+          "id": "peer:15",
+          "literal": [
+            "instance_of",
+            "选中的实物外袋",
+            "oewn-02776042-n"
+          ]
+        },
+        {
+          "id": "peer:16",
+          "literal": [
+            "describes",
+            "本次原袋与所选外袋实际套叠状态",
+            "选中的实物外袋"
+          ]
+        },
+        {
+          "id": "peer:17",
+          "literal": [
+            "contains",
+            "选中的实物外袋",
+            "题中原垃圾袋"
+          ]
+        },
+        {
+          "id": "peer:18",
+          "literal": [
+            "occurs_at",
+            "本次原垃圾袋向外漏水",
+            120
+          ]
+        },
+        {
+          "id": "peer:19",
+          "literal": [
+            "starts_at",
+            "本次给原垃圾袋套外袋",
+            130
+          ]
+        },
+        {
+          "id": "peer:20",
+          "literal": [
+            "not",
+            [
+              "contains",
+              "选中的实物外袋",
+              "题中原垃圾袋"
+            ]
+          ]
+        }
+      ],
+      "receipt": {
+        "context": 41,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      },
+      "answers": {
+        "when": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:0",
+              "peer:1",
+              "peer:2",
+              "peer:3",
+              "peer:4",
+              "peer:5"
+            ]
+          }
+        },
+        "goal": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:0",
+              "peer:10",
+              "peer:11",
+              "peer:12",
+              "peer:13",
+              "peer:14",
+              "peer:15",
+              "peer:16",
+              "peer:17",
+              "peer:18",
+              "peer:19",
+              "peer:6",
+              "peer:7",
+              "peer:8",
+              "peer:9"
+            ]
+          }
+        },
+        "goal_counter": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:10",
+              "peer:11",
+              "peer:12",
+              "peer:13",
+              "peer:14",
+              "peer:15",
+              "peer:16",
+              "peer:20",
+              "peer:6",
+              "peer:7",
+              "peer:8",
+              "peer:9"
+            ]
+          }
+        }
+      },
+      "guard": "true",
+      "goal": "both",
+      "nesting_counter_proposal": {
+        "question": [
+          "and",
+          [
+            "measured",
+            "本次给原垃圾袋套外袋",
+            "此次对原袋增加的外袋数",
+            1,
+            "个"
+          ],
+          [
+            "exists.open",
+            "?result",
+            [
+              "result_of",
+              "?result",
+              "本次给原垃圾袋套外袋"
+            ],
+            [
+              "and",
+              [
+                "instance_of",
+                "?result",
+                "原垃圾袋被指定新增外袋套住的状态"
+              ],
+              [
+                "describes",
+                "?result",
+                "题中原垃圾袋"
+              ],
+              [
+                "exists.open",
+                "?outer",
+                [
+                  "instrument_of",
+                  "?outer",
+                  "本次给原垃圾袋套外袋"
+                ],
+                [
+                  "and",
+                  [
+                    "instance_of",
+                    "?outer",
+                    "oewn-02776042-n"
+                  ],
+                  [
+                    "not",
+                    [
+                      "eq",
+                      "?outer",
+                      "题中原垃圾袋"
+                    ]
+                  ],
+                  [
+                    "describes",
+                    "?result",
+                    "?outer"
+                  ],
+                  [
+                    "not",
+                    [
+                      "contains",
+                      "?outer",
+                      "题中原垃圾袋"
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        "answer": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:10",
+              "peer:11",
+              "peer:12",
+              "peer:13",
+              "peer:14",
+              "peer:15",
+              "peer:16",
+              "peer:20"
+            ]
+          }
+        },
+        "guarded_goal": "both"
+      }
+    },
+    {
+      "id": "11-04",
+      "trial": "mere-denial-for-a-different-outer-bag-cannot-refute-this-fit",
+      "facts": [
+        {
+          "id": "peer:0",
+          "literal": [
+            "happens",
+            "本次原垃圾袋向外漏水"
+          ]
+        },
+        {
+          "id": "peer:1",
+          "literal": [
+            "instance_of",
+            "本次原垃圾袋向外漏水",
+            "真实漏水事件"
+          ]
+        },
+        {
+          "id": "peer:2",
+          "literal": [
+            "part_of",
+            "该原垃圾袋的失密袋壁或封口",
+            "题中原垃圾袋"
+          ]
+        },
+        {
+          "id": "peer:3",
+          "literal": [
+            "located",
+            "本次原垃圾袋向外漏水",
+            "该原垃圾袋的失密袋壁或封口"
+          ]
+        },
+        {
+          "id": "peer:4",
+          "literal": [
+            "patient_of",
+            "这次漏出的那一部分水",
+            "本次原垃圾袋向外漏水"
+          ]
+        },
+        {
+          "id": "peer:5",
+          "literal": [
+            "changes_state",
+            "本次原垃圾袋向外漏水",
+            "这次漏出的那一部分水",
+            "位于该原袋内部",
+            "经此失密处流到该原袋外侧"
+          ]
+        },
+        {
+          "id": "peer:6",
+          "literal": [
+            "happens",
+            "本次给原垃圾袋套外袋"
+          ]
+        },
+        {
+          "id": "peer:7",
+          "literal": [
+            "instance_of",
+            "本次给原垃圾袋套外袋",
+            "对原袋套外袋动作"
+          ]
+        },
+        {
+          "id": "peer:8",
+          "literal": [
+            "agent_of",
+            "所指受话执行方",
+            "本次给原垃圾袋套外袋"
+          ]
+        },
+        {
+          "id": "peer:9",
+          "literal": [
+            "patient_of",
+            "题中原垃圾袋",
+            "本次给原垃圾袋套外袋"
+          ]
+        },
+        {
+          "id": "peer:10",
+          "literal": [
+            "measured",
+            "本次给原垃圾袋套外袋",
+            "此次对原袋增加的外袋数",
+            1,
+            "个"
+          ]
+        },
+        {
+          "id": "peer:11",
+          "literal": [
+            "result_of",
+            "本次原袋与所选外袋实际套叠状态",
+            "本次给原垃圾袋套外袋"
+          ]
+        },
+        {
+          "id": "peer:12",
+          "literal": [
+            "instance_of",
+            "本次原袋与所选外袋实际套叠状态",
+            "原垃圾袋被指定新增外袋套住的状态"
+          ]
+        },
+        {
+          "id": "peer:13",
+          "literal": [
+            "describes",
+            "本次原袋与所选外袋实际套叠状态",
+            "题中原垃圾袋"
+          ]
+        },
+        {
+          "id": "peer:14",
+          "literal": [
+            "instrument_of",
+            "选中的实物外袋",
+            "本次给原垃圾袋套外袋"
+          ]
+        },
+        {
+          "id": "peer:15",
+          "literal": [
+            "instance_of",
+            "选中的实物外袋",
+            "oewn-02776042-n"
+          ]
+        },
+        {
+          "id": "peer:16",
+          "literal": [
+            "describes",
+            "本次原袋与所选外袋实际套叠状态",
+            "选中的实物外袋"
+          ]
+        },
+        {
+          "id": "peer:17",
+          "literal": [
+            "contains",
+            "选中的实物外袋",
+            "题中原垃圾袋"
+          ]
+        },
+        {
+          "id": "peer:18",
+          "literal": [
+            "occurs_at",
+            "本次原垃圾袋向外漏水",
+            120
+          ]
+        },
+        {
+          "id": "peer:19",
+          "literal": [
+            "starts_at",
+            "本次给原垃圾袋套外袋",
+            130
+          ]
+        },
+        {
+          "id": "peer:20",
+          "literal": [
+            "not",
+            [
+              "contains",
+              "别的外袋",
+              "题中原垃圾袋"
+            ]
+          ]
+        }
+      ],
+      "receipt": {
+        "context": 41,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      },
+      "answers": {
+        "when": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:0",
+              "peer:1",
+              "peer:2",
+              "peer:3",
+              "peer:4",
+              "peer:5"
+            ]
+          }
+        },
+        "goal": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:0",
+              "peer:10",
+              "peer:11",
+              "peer:12",
+              "peer:13",
+              "peer:14",
+              "peer:15",
+              "peer:16",
+              "peer:17",
+              "peer:18",
+              "peer:19",
+              "peer:6",
+              "peer:7",
+              "peer:8",
+              "peer:9"
+            ]
+          }
+        },
+        "goal_counter": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        }
+      },
+      "guard": "true",
+      "goal": "true"
+    },
+    {
+      "id": "05-04",
+      "trial": "effect-before-condition",
+      "facts": [
+        {
+          "id": "peer:0",
+          "literal": [
+            "describes",
+            "此轮所指存储卷监测结果",
+            "所指存储卷"
+          ]
+        },
+        {
+          "id": "peer:1",
+          "literal": [
+            "valid_for",
+            "此轮所指存储卷监测结果",
+            "本轮写入监测时段"
+          ]
+        },
+        {
+          "id": "peer:2",
+          "literal": [
+            "measured",
+            "此轮所指存储卷监测结果",
+            "该卷实际空余数量",
+            0,
+            "字节"
+          ]
+        },
+        {
+          "id": "peer:3",
+          "literal": [
+            "located",
+            "本次所指写入日志",
+            "所指存储卷"
+          ]
+        },
+        {
+          "id": "peer:4",
+          "literal": [
+            "writes_to",
+            "本次运行的该日志写入流程",
+            "本次所指写入日志"
+          ]
+        },
+        {
+          "id": "peer:5",
+          "literal": [
+            "happens",
+            "本次停止向所指日志写入"
+          ]
+        },
+        {
+          "id": "peer:6",
+          "literal": [
+            "instance_of",
+            "本次停止向所指日志写入",
+            "oewn-00353480-v"
+          ]
+        },
+        {
+          "id": "peer:7",
+          "literal": [
+            "agent_of",
+            "本次受话执行方",
+            "本次停止向所指日志写入"
+          ]
+        },
+        {
+          "id": "peer:8",
+          "literal": [
+            "patient_of",
+            "本次运行的该日志写入流程",
+            "本次停止向所指日志写入"
+          ]
+        },
+        {
+          "id": "peer:9",
+          "literal": [
+            "changes_state",
+            "本次停止向所指日志写入",
+            "本次运行的该日志写入流程",
+            "正在向所指日志写入",
+            "停止向该日志写入"
+          ]
+        },
+        {
+          "id": "peer:10",
+          "literal": [
+            "identifies",
+            "本次满盘停止的判定所采用的读数",
+            "此轮所指存储卷监测结果"
+          ]
+        },
+        {
+          "id": "peer:11",
+          "literal": [
+            "result_of",
+            "此轮所指存储卷监测结果",
+            "取得此轮空余读数的实际采集"
+          ]
+        },
+        {
+          "id": "peer:12",
+          "literal": [
+            "happens",
+            "取得此轮空余读数的实际采集"
+          ]
+        },
+        {
+          "id": "peer:13",
+          "literal": [
+            "occurs_at",
+            "取得此轮空余读数的实际采集",
+            120
+          ]
+        },
+        {
+          "id": "peer:14",
+          "literal": [
+            "starts_at",
+            "本次停止向所指日志写入",
+            110
+          ]
+        }
+      ],
+      "receipt": {
+        "context": 41,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      },
+      "answers": {
+        "when": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:0",
+              "peer:1",
+              "peer:2"
+            ]
+          }
+        },
+        "goal": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        },
+        "counter": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        },
+        "goal_counter": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:0",
+              "peer:1",
+              "peer:10",
+              "peer:11",
+              "peer:12",
+              "peer:13",
+              "peer:14",
+              "peer:2",
+              "peer:3",
+              "peer:4",
+              "peer:5",
+              "peer:6",
+              "peer:7",
+              "peer:8",
+              "peer:9"
+            ]
+          }
+        }
+      },
+      "guard": "true",
+      "goal": "false"
+    },
+    {
+      "id": "05-04",
+      "trial": "effect-at-condition-tick",
+      "facts": [
+        {
+          "id": "peer:0",
+          "literal": [
+            "describes",
+            "此轮所指存储卷监测结果",
+            "所指存储卷"
+          ]
+        },
+        {
+          "id": "peer:1",
+          "literal": [
+            "valid_for",
+            "此轮所指存储卷监测结果",
+            "本轮写入监测时段"
+          ]
+        },
+        {
+          "id": "peer:2",
+          "literal": [
+            "measured",
+            "此轮所指存储卷监测结果",
+            "该卷实际空余数量",
+            0,
+            "字节"
+          ]
+        },
+        {
+          "id": "peer:3",
+          "literal": [
+            "located",
+            "本次所指写入日志",
+            "所指存储卷"
+          ]
+        },
+        {
+          "id": "peer:4",
+          "literal": [
+            "writes_to",
+            "本次运行的该日志写入流程",
+            "本次所指写入日志"
+          ]
+        },
+        {
+          "id": "peer:5",
+          "literal": [
+            "happens",
+            "本次停止向所指日志写入"
+          ]
+        },
+        {
+          "id": "peer:6",
+          "literal": [
+            "instance_of",
+            "本次停止向所指日志写入",
+            "oewn-00353480-v"
+          ]
+        },
+        {
+          "id": "peer:7",
+          "literal": [
+            "agent_of",
+            "本次受话执行方",
+            "本次停止向所指日志写入"
+          ]
+        },
+        {
+          "id": "peer:8",
+          "literal": [
+            "patient_of",
+            "本次运行的该日志写入流程",
+            "本次停止向所指日志写入"
+          ]
+        },
+        {
+          "id": "peer:9",
+          "literal": [
+            "changes_state",
+            "本次停止向所指日志写入",
+            "本次运行的该日志写入流程",
+            "正在向所指日志写入",
+            "停止向该日志写入"
+          ]
+        },
+        {
+          "id": "peer:10",
+          "literal": [
+            "identifies",
+            "本次满盘停止的判定所采用的读数",
+            "此轮所指存储卷监测结果"
+          ]
+        },
+        {
+          "id": "peer:11",
+          "literal": [
+            "result_of",
+            "此轮所指存储卷监测结果",
+            "取得此轮空余读数的实际采集"
+          ]
+        },
+        {
+          "id": "peer:12",
+          "literal": [
+            "happens",
+            "取得此轮空余读数的实际采集"
+          ]
+        },
+        {
+          "id": "peer:13",
+          "literal": [
+            "occurs_at",
+            "取得此轮空余读数的实际采集",
+            120
+          ]
+        },
+        {
+          "id": "peer:14",
+          "literal": [
+            "starts_at",
+            "本次停止向所指日志写入",
+            120
+          ]
+        }
+      ],
+      "receipt": {
+        "context": 41,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      },
+      "answers": {
+        "when": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:0",
+              "peer:1",
+              "peer:2"
+            ]
+          }
+        },
+        "goal": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:0",
+              "peer:1",
+              "peer:10",
+              "peer:11",
+              "peer:12",
+              "peer:13",
+              "peer:14",
+              "peer:2",
+              "peer:3",
+              "peer:4",
+              "peer:5",
+              "peer:6",
+              "peer:7",
+              "peer:8",
+              "peer:9"
+            ]
+          }
+        },
+        "counter": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        },
+        "goal_counter": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        }
+      },
+      "guard": "true",
+      "goal": "true"
+    },
+    {
+      "id": "05-04",
+      "trial": "effect-two-contradictory-starts",
+      "facts": [
+        {
+          "id": "peer:0",
+          "literal": [
+            "describes",
+            "此轮所指存储卷监测结果",
+            "所指存储卷"
+          ]
+        },
+        {
+          "id": "peer:1",
+          "literal": [
+            "valid_for",
+            "此轮所指存储卷监测结果",
+            "本轮写入监测时段"
+          ]
+        },
+        {
+          "id": "peer:2",
+          "literal": [
+            "measured",
+            "此轮所指存储卷监测结果",
+            "该卷实际空余数量",
+            0,
+            "字节"
+          ]
+        },
+        {
+          "id": "peer:3",
+          "literal": [
+            "located",
+            "本次所指写入日志",
+            "所指存储卷"
+          ]
+        },
+        {
+          "id": "peer:4",
+          "literal": [
+            "writes_to",
+            "本次运行的该日志写入流程",
+            "本次所指写入日志"
+          ]
+        },
+        {
+          "id": "peer:5",
+          "literal": [
+            "happens",
+            "本次停止向所指日志写入"
+          ]
+        },
+        {
+          "id": "peer:6",
+          "literal": [
+            "instance_of",
+            "本次停止向所指日志写入",
+            "oewn-00353480-v"
+          ]
+        },
+        {
+          "id": "peer:7",
+          "literal": [
+            "agent_of",
+            "本次受话执行方",
+            "本次停止向所指日志写入"
+          ]
+        },
+        {
+          "id": "peer:8",
+          "literal": [
+            "patient_of",
+            "本次运行的该日志写入流程",
+            "本次停止向所指日志写入"
+          ]
+        },
+        {
+          "id": "peer:9",
+          "literal": [
+            "changes_state",
+            "本次停止向所指日志写入",
+            "本次运行的该日志写入流程",
+            "正在向所指日志写入",
+            "停止向该日志写入"
+          ]
+        },
+        {
+          "id": "peer:10",
+          "literal": [
+            "identifies",
+            "本次满盘停止的判定所采用的读数",
+            "此轮所指存储卷监测结果"
+          ]
+        },
+        {
+          "id": "peer:11",
+          "literal": [
+            "result_of",
+            "此轮所指存储卷监测结果",
+            "取得此轮空余读数的实际采集"
+          ]
+        },
+        {
+          "id": "peer:12",
+          "literal": [
+            "happens",
+            "取得此轮空余读数的实际采集"
+          ]
+        },
+        {
+          "id": "peer:13",
+          "literal": [
+            "occurs_at",
+            "取得此轮空余读数的实际采集",
+            120
+          ]
+        },
+        {
+          "id": "peer:14",
+          "literal": [
+            "starts_at",
+            "本次停止向所指日志写入",
+            110
+          ]
+        },
+        {
+          "id": "peer:15",
+          "literal": [
+            "starts_at",
+            "本次停止向所指日志写入",
+            130
+          ]
+        }
+      ],
+      "receipt": {
+        "context": 41,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      },
+      "answers": {
+        "when": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:0",
+              "peer:1",
+              "peer:2"
+            ]
+          }
+        },
+        "goal": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:0",
+              "peer:1",
+              "peer:10",
+              "peer:11",
+              "peer:12",
+              "peer:13",
+              "peer:15",
+              "peer:2",
+              "peer:3",
+              "peer:4",
+              "peer:5",
+              "peer:6",
+              "peer:7",
+              "peer:8",
+              "peer:9"
+            ]
+          }
+        },
+        "counter": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        },
+        "goal_counter": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:0",
+              "peer:1",
+              "peer:10",
+              "peer:11",
+              "peer:12",
+              "peer:13",
+              "peer:14",
+              "peer:2",
+              "peer:3",
+              "peer:4",
+              "peer:5",
+              "peer:6",
+              "peer:7",
+              "peer:8",
+              "peer:9"
+            ]
+          }
+        }
+      },
+      "guard": "true",
+      "goal": "both"
+    },
+    {
+      "id": "05-04",
+      "trial": "actual-time-from-a-different-observation-does-not-qualify",
+      "facts": [
+        {
+          "id": "peer:0",
+          "literal": [
+            "describes",
+            "此轮所指存储卷监测结果",
+            "所指存储卷"
+          ]
+        },
+        {
+          "id": "peer:1",
+          "literal": [
+            "valid_for",
+            "此轮所指存储卷监测结果",
+            "本轮写入监测时段"
+          ]
+        },
+        {
+          "id": "peer:2",
+          "literal": [
+            "measured",
+            "此轮所指存储卷监测结果",
+            "该卷实际空余数量",
+            0,
+            "字节"
+          ]
+        },
+        {
+          "id": "peer:3",
+          "literal": [
+            "located",
+            "本次所指写入日志",
+            "所指存储卷"
+          ]
+        },
+        {
+          "id": "peer:4",
+          "literal": [
+            "writes_to",
+            "本次运行的该日志写入流程",
+            "本次所指写入日志"
+          ]
+        },
+        {
+          "id": "peer:5",
+          "literal": [
+            "happens",
+            "本次停止向所指日志写入"
+          ]
+        },
+        {
+          "id": "peer:6",
+          "literal": [
+            "instance_of",
+            "本次停止向所指日志写入",
+            "oewn-00353480-v"
+          ]
+        },
+        {
+          "id": "peer:7",
+          "literal": [
+            "agent_of",
+            "本次受话执行方",
+            "本次停止向所指日志写入"
+          ]
+        },
+        {
+          "id": "peer:8",
+          "literal": [
+            "patient_of",
+            "本次运行的该日志写入流程",
+            "本次停止向所指日志写入"
+          ]
+        },
+        {
+          "id": "peer:9",
+          "literal": [
+            "changes_state",
+            "本次停止向所指日志写入",
+            "本次运行的该日志写入流程",
+            "正在向所指日志写入",
+            "停止向该日志写入"
+          ]
+        },
+        {
+          "id": "peer:10",
+          "literal": [
+            "identifies",
+            "本次满盘停止的判定所采用的读数",
+            "此轮所指存储卷监测结果"
+          ]
+        },
+        {
+          "id": "peer:11",
+          "literal": [
+            "result_of",
+            "此轮所指存储卷监测结果",
+            "取得此轮空余读数的实际采集"
+          ]
+        },
+        {
+          "id": "peer:12",
+          "literal": [
+            "happens",
+            "取得此轮空余读数的实际采集"
+          ]
+        },
+        {
+          "id": "peer:13",
+          "literal": [
+            "starts_at",
+            "本次停止向所指日志写入",
+            130
+          ]
+        },
+        {
+          "id": "peer:14",
+          "literal": [
+            "happens",
+            "属于另一次读数的采集"
+          ]
+        },
+        {
+          "id": "peer:15",
+          "literal": [
+            "occurs_at",
+            "属于另一次读数的采集",
+            120
+          ]
+        }
+      ],
+      "receipt": {
+        "context": 41,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      },
+      "answers": {
+        "when": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:0",
+              "peer:1",
+              "peer:2"
+            ]
+          }
+        },
+        "goal": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        },
+        "counter": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        },
+        "goal_counter": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        }
+      },
+      "guard": "true",
+      "goal": "unknown"
+    },
+    {
+      "id": "05-04",
+      "trial": "adopted-120-later-140-unadopted-stop-130",
+      "facts": [
+        {
+          "id": "peer:0",
+          "literal": [
+            "describes",
+            "此轮所指存储卷监测结果",
+            "所指存储卷"
+          ]
+        },
+        {
+          "id": "peer:1",
+          "literal": [
+            "valid_for",
+            "此轮所指存储卷监测结果",
+            "本轮写入监测时段"
+          ]
+        },
+        {
+          "id": "peer:2",
+          "literal": [
+            "measured",
+            "此轮所指存储卷监测结果",
+            "该卷实际空余数量",
+            0,
+            "字节"
+          ]
+        },
+        {
+          "id": "peer:3",
+          "literal": [
+            "located",
+            "本次所指写入日志",
+            "所指存储卷"
+          ]
+        },
+        {
+          "id": "peer:4",
+          "literal": [
+            "writes_to",
+            "本次运行的该日志写入流程",
+            "本次所指写入日志"
+          ]
+        },
+        {
+          "id": "peer:5",
+          "literal": [
+            "happens",
+            "本次停止向所指日志写入"
+          ]
+        },
+        {
+          "id": "peer:6",
+          "literal": [
+            "instance_of",
+            "本次停止向所指日志写入",
+            "oewn-00353480-v"
+          ]
+        },
+        {
+          "id": "peer:7",
+          "literal": [
+            "agent_of",
+            "本次受话执行方",
+            "本次停止向所指日志写入"
+          ]
+        },
+        {
+          "id": "peer:8",
+          "literal": [
+            "patient_of",
+            "本次运行的该日志写入流程",
+            "本次停止向所指日志写入"
+          ]
+        },
+        {
+          "id": "peer:9",
+          "literal": [
+            "changes_state",
+            "本次停止向所指日志写入",
+            "本次运行的该日志写入流程",
+            "正在向所指日志写入",
+            "停止向该日志写入"
+          ]
+        },
+        {
+          "id": "peer:10",
+          "literal": [
+            "identifies",
+            "本次满盘停止的判定所采用的读数",
+            "此轮所指存储卷监测结果"
+          ]
+        },
+        {
+          "id": "peer:11",
+          "literal": [
+            "result_of",
+            "此轮所指存储卷监测结果",
+            "取得此轮空余读数的实际采集"
+          ]
+        },
+        {
+          "id": "peer:12",
+          "literal": [
+            "happens",
+            "取得此轮空余读数的实际采集"
+          ]
+        },
+        {
+          "id": "peer:13",
+          "literal": [
+            "occurs_at",
+            "取得此轮空余读数的实际采集",
+            120
+          ]
+        },
+        {
+          "id": "peer:14",
+          "literal": [
+            "starts_at",
+            "本次停止向所指日志写入",
+            130
+          ]
+        },
+        {
+          "id": "peer:15",
+          "literal": [
+            "describes",
+            "稍后的独立复验仍是零字节",
+            "所指存储卷"
+          ]
+        },
+        {
+          "id": "peer:16",
+          "literal": [
+            "valid_for",
+            "稍后的独立复验仍是零字节",
+            "本轮写入监测时段"
+          ]
+        },
+        {
+          "id": "peer:17",
+          "literal": [
+            "measured",
+            "稍后的独立复验仍是零字节",
+            "该卷实际空余数量",
+            0,
+            "字节"
+          ]
+        },
+        {
+          "id": "peer:18",
+          "literal": [
+            "result_of",
+            "稍后的独立复验仍是零字节",
+            "对稍后零字节复验的实际采集"
+          ]
+        },
+        {
+          "id": "peer:19",
+          "literal": [
+            "happens",
+            "对稍后零字节复验的实际采集"
+          ]
+        },
+        {
+          "id": "peer:20",
+          "literal": [
+            "occurs_at",
+            "对稍后零字节复验的实际采集",
+            140
+          ]
+        }
+      ],
+      "receipt": {
+        "context": 41,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      },
+      "answers": {
+        "when": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:0",
+              "peer:1",
+              "peer:2"
+            ]
+          }
+        },
+        "goal": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:0",
+              "peer:1",
+              "peer:10",
+              "peer:11",
+              "peer:12",
+              "peer:13",
+              "peer:14",
+              "peer:2",
+              "peer:3",
+              "peer:4",
+              "peer:5",
+              "peer:6",
+              "peer:7",
+              "peer:8",
+              "peer:9"
+            ]
+          }
+        },
+        "counter": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        },
+        "goal_counter": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "identifies",
+                "本次满盘停止的判定所采用的读数",
+                "稍后的独立复验仍是零字节"
+              ]
+            ]
+          }
+        }
+      },
+      "guard": "true",
+      "goal": "true",
+      "before_adoption_binding": {
+        "goal": [
+          "and",
+          [
+            "located",
+            "本次所指写入日志",
+            "所指存储卷"
+          ],
+          [
+            "writes_to",
+            "本次运行的该日志写入流程",
+            "本次所指写入日志"
+          ],
+          [
+            "happens",
+            "本次停止向所指日志写入"
+          ],
+          [
+            "instance_of",
+            "本次停止向所指日志写入",
+            "oewn-00353480-v"
+          ],
+          [
+            "agent_of",
+            "本次受话执行方",
+            "本次停止向所指日志写入"
+          ],
+          [
+            "patient_of",
+            "本次运行的该日志写入流程",
+            "本次停止向所指日志写入"
+          ],
+          [
+            "changes_state",
+            "本次停止向所指日志写入",
+            "本次运行的该日志写入流程",
+            "正在向所指日志写入",
+            "停止向该日志写入"
+          ],
+          [
+            "exists.open",
+            "?reading",
+            [
+              "describes",
+              "?reading",
+              "所指存储卷"
+            ],
+            [
+              "and",
+              [
+                "valid_for",
+                "?reading",
+                "本轮写入监测时段"
+              ],
+              [
+                "and",
+                [
+                  "measured",
+                  "?reading",
+                  "该卷实际空余数量",
+                  0,
+                  "字节"
+                ],
+                [
+                  "exists.open",
+                  "?sample",
+                  [
+                    "result_of",
+                    "?reading",
+                    "?sample"
+                  ],
+                  [
+                    "and",
+                    [
+                      "happens",
+                      "?sample"
+                    ],
+                    [
+                      "exists.open",
+                      "?trigger_time",
+                      [
+                        "occurs_at",
+                        "?sample",
+                        "?trigger_time"
+                      ],
+                      [
+                        "exists.open",
+                        "?begin",
+                        [
+                          "starts_at",
+                          "本次停止向所指日志写入",
+                          "?begin"
+                        ],
+                        [
+                          "ge",
+                          "?begin",
+                          "?trigger_time"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        "goal_counter": [
+          "and",
+          [
+            "located",
+            "本次所指写入日志",
+            "所指存储卷"
+          ],
+          [
+            "writes_to",
+            "本次运行的该日志写入流程",
+            "本次所指写入日志"
+          ],
+          [
+            "happens",
+            "本次停止向所指日志写入"
+          ],
+          [
+            "instance_of",
+            "本次停止向所指日志写入",
+            "oewn-00353480-v"
+          ],
+          [
+            "agent_of",
+            "本次受话执行方",
+            "本次停止向所指日志写入"
+          ],
+          [
+            "patient_of",
+            "本次运行的该日志写入流程",
+            "本次停止向所指日志写入"
+          ],
+          [
+            "changes_state",
+            "本次停止向所指日志写入",
+            "本次运行的该日志写入流程",
+            "正在向所指日志写入",
+            "停止向该日志写入"
+          ],
+          [
+            "exists.open",
+            "?reading",
+            [
+              "describes",
+              "?reading",
+              "所指存储卷"
+            ],
+            [
+              "and",
+              [
+                "valid_for",
+                "?reading",
+                "本轮写入监测时段"
+              ],
+              [
+                "and",
+                [
+                  "measured",
+                  "?reading",
+                  "该卷实际空余数量",
+                  0,
+                  "字节"
+                ],
+                [
+                  "exists.open",
+                  "?sample",
+                  [
+                    "result_of",
+                    "?reading",
+                    "?sample"
+                  ],
+                  [
+                    "and",
+                    [
+                      "happens",
+                      "?sample"
+                    ],
+                    [
+                      "exists.open",
+                      "?trigger_time",
+                      [
+                        "occurs_at",
+                        "?sample",
+                        "?trigger_time"
+                      ],
+                      [
+                        "exists.open",
+                        "?begin",
+                        [
+                          "starts_at",
+                          "本次停止向所指日志写入",
+                          "?begin"
+                        ],
+                        [
+                          "lt",
+                          "?begin",
+                          "?trigger_time"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        "answers": [
+          {
+            "context": 41,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "peer:0",
+                "peer:1",
+                "peer:11",
+                "peer:12",
+                "peer:13",
+                "peer:14",
+                "peer:2",
+                "peer:3",
+                "peer:4",
+                "peer:5",
+                "peer:6",
+                "peer:7",
+                "peer:8",
+                "peer:9"
+              ]
+            }
+          },
+          {
+            "context": 41,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "peer:14",
+                "peer:15",
+                "peer:16",
+                "peer:17",
+                "peer:18",
+                "peer:19",
+                "peer:20",
+                "peer:3",
+                "peer:4",
+                "peer:5",
+                "peer:6",
+                "peer:7",
+                "peer:8",
+                "peer:9"
+              ]
+            }
+          }
+        ],
+        "goal_state": "both"
+      }
+    },
+    {
+      "id": "05-04",
+      "trial": "two-valid-zero-readings-with-no-adopted-id",
+      "facts": [
+        {
+          "id": "peer:0",
+          "literal": [
+            "describes",
+            "此轮所指存储卷监测结果",
+            "所指存储卷"
+          ]
+        },
+        {
+          "id": "peer:1",
+          "literal": [
+            "valid_for",
+            "此轮所指存储卷监测结果",
+            "本轮写入监测时段"
+          ]
+        },
+        {
+          "id": "peer:2",
+          "literal": [
+            "measured",
+            "此轮所指存储卷监测结果",
+            "该卷实际空余数量",
+            0,
+            "字节"
+          ]
+        },
+        {
+          "id": "peer:3",
+          "literal": [
+            "located",
+            "本次所指写入日志",
+            "所指存储卷"
+          ]
+        },
+        {
+          "id": "peer:4",
+          "literal": [
+            "writes_to",
+            "本次运行的该日志写入流程",
+            "本次所指写入日志"
+          ]
+        },
+        {
+          "id": "peer:5",
+          "literal": [
+            "happens",
+            "本次停止向所指日志写入"
+          ]
+        },
+        {
+          "id": "peer:6",
+          "literal": [
+            "instance_of",
+            "本次停止向所指日志写入",
+            "oewn-00353480-v"
+          ]
+        },
+        {
+          "id": "peer:7",
+          "literal": [
+            "agent_of",
+            "本次受话执行方",
+            "本次停止向所指日志写入"
+          ]
+        },
+        {
+          "id": "peer:8",
+          "literal": [
+            "patient_of",
+            "本次运行的该日志写入流程",
+            "本次停止向所指日志写入"
+          ]
+        },
+        {
+          "id": "peer:9",
+          "literal": [
+            "changes_state",
+            "本次停止向所指日志写入",
+            "本次运行的该日志写入流程",
+            "正在向所指日志写入",
+            "停止向该日志写入"
+          ]
+        },
+        {
+          "id": "peer:10",
+          "literal": [
+            "result_of",
+            "此轮所指存储卷监测结果",
+            "取得此轮空余读数的实际采集"
+          ]
+        },
+        {
+          "id": "peer:11",
+          "literal": [
+            "happens",
+            "取得此轮空余读数的实际采集"
+          ]
+        },
+        {
+          "id": "peer:12",
+          "literal": [
+            "occurs_at",
+            "取得此轮空余读数的实际采集",
+            120
+          ]
+        },
+        {
+          "id": "peer:13",
+          "literal": [
+            "starts_at",
+            "本次停止向所指日志写入",
+            130
+          ]
+        },
+        {
+          "id": "peer:14",
+          "literal": [
+            "describes",
+            "稍后的独立复验仍是零字节",
+            "所指存储卷"
+          ]
+        },
+        {
+          "id": "peer:15",
+          "literal": [
+            "valid_for",
+            "稍后的独立复验仍是零字节",
+            "本轮写入监测时段"
+          ]
+        },
+        {
+          "id": "peer:16",
+          "literal": [
+            "measured",
+            "稍后的独立复验仍是零字节",
+            "该卷实际空余数量",
+            0,
+            "字节"
+          ]
+        },
+        {
+          "id": "peer:17",
+          "literal": [
+            "result_of",
+            "稍后的独立复验仍是零字节",
+            "对稍后零字节复验的实际采集"
+          ]
+        },
+        {
+          "id": "peer:18",
+          "literal": [
+            "happens",
+            "对稍后零字节复验的实际采集"
+          ]
+        },
+        {
+          "id": "peer:19",
+          "literal": [
+            "occurs_at",
+            "对稍后零字节复验的实际采集",
+            140
+          ]
+        }
+      ],
+      "receipt": {
+        "context": 41,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      },
+      "answers": {
+        "when": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:0",
+              "peer:1",
+              "peer:2"
+            ]
+          }
+        },
+        "goal": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "identifies",
+                "本次满盘停止的判定所采用的读数",
+                "此轮所指存储卷监测结果"
+              ],
+              [
+                "identifies",
+                "本次满盘停止的判定所采用的读数",
+                "稍后的独立复验仍是零字节"
+              ]
+            ]
+          }
+        },
+        "counter": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        },
+        "goal_counter": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "identifies",
+                "本次满盘停止的判定所采用的读数",
+                "此轮所指存储卷监测结果"
+              ],
+              [
+                "identifies",
+                "本次满盘停止的判定所采用的读数",
+                "稍后的独立复验仍是零字节"
+              ]
+            ]
+          }
+        }
+      },
+      "guard": "true",
+      "goal": "unknown",
+      "before_adoption_binding": {
+        "goal": [
+          "and",
+          [
+            "located",
+            "本次所指写入日志",
+            "所指存储卷"
+          ],
+          [
+            "writes_to",
+            "本次运行的该日志写入流程",
+            "本次所指写入日志"
+          ],
+          [
+            "happens",
+            "本次停止向所指日志写入"
+          ],
+          [
+            "instance_of",
+            "本次停止向所指日志写入",
+            "oewn-00353480-v"
+          ],
+          [
+            "agent_of",
+            "本次受话执行方",
+            "本次停止向所指日志写入"
+          ],
+          [
+            "patient_of",
+            "本次运行的该日志写入流程",
+            "本次停止向所指日志写入"
+          ],
+          [
+            "changes_state",
+            "本次停止向所指日志写入",
+            "本次运行的该日志写入流程",
+            "正在向所指日志写入",
+            "停止向该日志写入"
+          ],
+          [
+            "exists.open",
+            "?reading",
+            [
+              "describes",
+              "?reading",
+              "所指存储卷"
+            ],
+            [
+              "and",
+              [
+                "valid_for",
+                "?reading",
+                "本轮写入监测时段"
+              ],
+              [
+                "and",
+                [
+                  "measured",
+                  "?reading",
+                  "该卷实际空余数量",
+                  0,
+                  "字节"
+                ],
+                [
+                  "exists.open",
+                  "?sample",
+                  [
+                    "result_of",
+                    "?reading",
+                    "?sample"
+                  ],
+                  [
+                    "and",
+                    [
+                      "happens",
+                      "?sample"
+                    ],
+                    [
+                      "exists.open",
+                      "?trigger_time",
+                      [
+                        "occurs_at",
+                        "?sample",
+                        "?trigger_time"
+                      ],
+                      [
+                        "exists.open",
+                        "?begin",
+                        [
+                          "starts_at",
+                          "本次停止向所指日志写入",
+                          "?begin"
+                        ],
+                        [
+                          "ge",
+                          "?begin",
+                          "?trigger_time"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        "goal_counter": [
+          "and",
+          [
+            "located",
+            "本次所指写入日志",
+            "所指存储卷"
+          ],
+          [
+            "writes_to",
+            "本次运行的该日志写入流程",
+            "本次所指写入日志"
+          ],
+          [
+            "happens",
+            "本次停止向所指日志写入"
+          ],
+          [
+            "instance_of",
+            "本次停止向所指日志写入",
+            "oewn-00353480-v"
+          ],
+          [
+            "agent_of",
+            "本次受话执行方",
+            "本次停止向所指日志写入"
+          ],
+          [
+            "patient_of",
+            "本次运行的该日志写入流程",
+            "本次停止向所指日志写入"
+          ],
+          [
+            "changes_state",
+            "本次停止向所指日志写入",
+            "本次运行的该日志写入流程",
+            "正在向所指日志写入",
+            "停止向该日志写入"
+          ],
+          [
+            "exists.open",
+            "?reading",
+            [
+              "describes",
+              "?reading",
+              "所指存储卷"
+            ],
+            [
+              "and",
+              [
+                "valid_for",
+                "?reading",
+                "本轮写入监测时段"
+              ],
+              [
+                "and",
+                [
+                  "measured",
+                  "?reading",
+                  "该卷实际空余数量",
+                  0,
+                  "字节"
+                ],
+                [
+                  "exists.open",
+                  "?sample",
+                  [
+                    "result_of",
+                    "?reading",
+                    "?sample"
+                  ],
+                  [
+                    "and",
+                    [
+                      "happens",
+                      "?sample"
+                    ],
+                    [
+                      "exists.open",
+                      "?trigger_time",
+                      [
+                        "occurs_at",
+                        "?sample",
+                        "?trigger_time"
+                      ],
+                      [
+                        "exists.open",
+                        "?begin",
+                        [
+                          "starts_at",
+                          "本次停止向所指日志写入",
+                          "?begin"
+                        ],
+                        [
+                          "lt",
+                          "?begin",
+                          "?trigger_time"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        "answers": [
+          {
+            "context": 41,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "peer:0",
+                "peer:1",
+                "peer:10",
+                "peer:11",
+                "peer:12",
+                "peer:13",
+                "peer:2",
+                "peer:3",
+                "peer:4",
+                "peer:5",
+                "peer:6",
+                "peer:7",
+                "peer:8",
+                "peer:9"
+              ]
+            }
+          },
+          {
+            "context": 41,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "peer:13",
+                "peer:14",
+                "peer:15",
+                "peer:16",
+                "peer:17",
+                "peer:18",
+                "peer:19",
+                "peer:3",
+                "peer:4",
+                "peer:5",
+                "peer:6",
+                "peer:7",
+                "peer:8",
+                "peer:9"
+              ]
+            }
+          }
+        ],
+        "goal_state": "both"
+      }
+    },
+    {
+      "id": "05-04",
+      "trial": "adopted-140-earlier-120-unadopted-stop-130",
+      "facts": [
+        {
+          "id": "peer:0",
+          "literal": [
+            "describes",
+            "此轮所指存储卷监测结果",
+            "所指存储卷"
+          ]
+        },
+        {
+          "id": "peer:1",
+          "literal": [
+            "valid_for",
+            "此轮所指存储卷监测结果",
+            "本轮写入监测时段"
+          ]
+        },
+        {
+          "id": "peer:2",
+          "literal": [
+            "measured",
+            "此轮所指存储卷监测结果",
+            "该卷实际空余数量",
+            0,
+            "字节"
+          ]
+        },
+        {
+          "id": "peer:3",
+          "literal": [
+            "located",
+            "本次所指写入日志",
+            "所指存储卷"
+          ]
+        },
+        {
+          "id": "peer:4",
+          "literal": [
+            "writes_to",
+            "本次运行的该日志写入流程",
+            "本次所指写入日志"
+          ]
+        },
+        {
+          "id": "peer:5",
+          "literal": [
+            "happens",
+            "本次停止向所指日志写入"
+          ]
+        },
+        {
+          "id": "peer:6",
+          "literal": [
+            "instance_of",
+            "本次停止向所指日志写入",
+            "oewn-00353480-v"
+          ]
+        },
+        {
+          "id": "peer:7",
+          "literal": [
+            "agent_of",
+            "本次受话执行方",
+            "本次停止向所指日志写入"
+          ]
+        },
+        {
+          "id": "peer:8",
+          "literal": [
+            "patient_of",
+            "本次运行的该日志写入流程",
+            "本次停止向所指日志写入"
+          ]
+        },
+        {
+          "id": "peer:9",
+          "literal": [
+            "changes_state",
+            "本次停止向所指日志写入",
+            "本次运行的该日志写入流程",
+            "正在向所指日志写入",
+            "停止向该日志写入"
+          ]
+        },
+        {
+          "id": "peer:10",
+          "literal": [
+            "result_of",
+            "此轮所指存储卷监测结果",
+            "取得此轮空余读数的实际采集"
+          ]
+        },
+        {
+          "id": "peer:11",
+          "literal": [
+            "happens",
+            "取得此轮空余读数的实际采集"
+          ]
+        },
+        {
+          "id": "peer:12",
+          "literal": [
+            "occurs_at",
+            "取得此轮空余读数的实际采集",
+            120
+          ]
+        },
+        {
+          "id": "peer:13",
+          "literal": [
+            "starts_at",
+            "本次停止向所指日志写入",
+            130
+          ]
+        },
+        {
+          "id": "peer:14",
+          "literal": [
+            "describes",
+            "稍后的独立复验仍是零字节",
+            "所指存储卷"
+          ]
+        },
+        {
+          "id": "peer:15",
+          "literal": [
+            "valid_for",
+            "稍后的独立复验仍是零字节",
+            "本轮写入监测时段"
+          ]
+        },
+        {
+          "id": "peer:16",
+          "literal": [
+            "measured",
+            "稍后的独立复验仍是零字节",
+            "该卷实际空余数量",
+            0,
+            "字节"
+          ]
+        },
+        {
+          "id": "peer:17",
+          "literal": [
+            "result_of",
+            "稍后的独立复验仍是零字节",
+            "对稍后零字节复验的实际采集"
+          ]
+        },
+        {
+          "id": "peer:18",
+          "literal": [
+            "happens",
+            "对稍后零字节复验的实际采集"
+          ]
+        },
+        {
+          "id": "peer:19",
+          "literal": [
+            "occurs_at",
+            "对稍后零字节复验的实际采集",
+            140
+          ]
+        },
+        {
+          "id": "peer:20",
+          "literal": [
+            "identifies",
+            "本次满盘停止的判定所采用的读数",
+            "稍后的独立复验仍是零字节"
+          ]
+        }
+      ],
+      "receipt": {
+        "context": 41,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      },
+      "answers": {
+        "when": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:0",
+              "peer:1",
+              "peer:2"
+            ]
+          }
+        },
+        "goal": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "identifies",
+                "本次满盘停止的判定所采用的读数",
+                "此轮所指存储卷监测结果"
+              ]
+            ]
+          }
+        },
+        "counter": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        },
+        "goal_counter": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:13",
+              "peer:14",
+              "peer:15",
+              "peer:16",
+              "peer:17",
+              "peer:18",
+              "peer:19",
+              "peer:20",
+              "peer:3",
+              "peer:4",
+              "peer:5",
+              "peer:6",
+              "peer:7",
+              "peer:8",
+              "peer:9"
+            ]
+          }
+        }
+      },
+      "guard": "true",
+      "goal": "false",
+      "before_adoption_binding": {
+        "goal": [
+          "and",
+          [
+            "located",
+            "本次所指写入日志",
+            "所指存储卷"
+          ],
+          [
+            "writes_to",
+            "本次运行的该日志写入流程",
+            "本次所指写入日志"
+          ],
+          [
+            "happens",
+            "本次停止向所指日志写入"
+          ],
+          [
+            "instance_of",
+            "本次停止向所指日志写入",
+            "oewn-00353480-v"
+          ],
+          [
+            "agent_of",
+            "本次受话执行方",
+            "本次停止向所指日志写入"
+          ],
+          [
+            "patient_of",
+            "本次运行的该日志写入流程",
+            "本次停止向所指日志写入"
+          ],
+          [
+            "changes_state",
+            "本次停止向所指日志写入",
+            "本次运行的该日志写入流程",
+            "正在向所指日志写入",
+            "停止向该日志写入"
+          ],
+          [
+            "exists.open",
+            "?reading",
+            [
+              "describes",
+              "?reading",
+              "所指存储卷"
+            ],
+            [
+              "and",
+              [
+                "valid_for",
+                "?reading",
+                "本轮写入监测时段"
+              ],
+              [
+                "and",
+                [
+                  "measured",
+                  "?reading",
+                  "该卷实际空余数量",
+                  0,
+                  "字节"
+                ],
+                [
+                  "exists.open",
+                  "?sample",
+                  [
+                    "result_of",
+                    "?reading",
+                    "?sample"
+                  ],
+                  [
+                    "and",
+                    [
+                      "happens",
+                      "?sample"
+                    ],
+                    [
+                      "exists.open",
+                      "?trigger_time",
+                      [
+                        "occurs_at",
+                        "?sample",
+                        "?trigger_time"
+                      ],
+                      [
+                        "exists.open",
+                        "?begin",
+                        [
+                          "starts_at",
+                          "本次停止向所指日志写入",
+                          "?begin"
+                        ],
+                        [
+                          "ge",
+                          "?begin",
+                          "?trigger_time"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        "goal_counter": [
+          "and",
+          [
+            "located",
+            "本次所指写入日志",
+            "所指存储卷"
+          ],
+          [
+            "writes_to",
+            "本次运行的该日志写入流程",
+            "本次所指写入日志"
+          ],
+          [
+            "happens",
+            "本次停止向所指日志写入"
+          ],
+          [
+            "instance_of",
+            "本次停止向所指日志写入",
+            "oewn-00353480-v"
+          ],
+          [
+            "agent_of",
+            "本次受话执行方",
+            "本次停止向所指日志写入"
+          ],
+          [
+            "patient_of",
+            "本次运行的该日志写入流程",
+            "本次停止向所指日志写入"
+          ],
+          [
+            "changes_state",
+            "本次停止向所指日志写入",
+            "本次运行的该日志写入流程",
+            "正在向所指日志写入",
+            "停止向该日志写入"
+          ],
+          [
+            "exists.open",
+            "?reading",
+            [
+              "describes",
+              "?reading",
+              "所指存储卷"
+            ],
+            [
+              "and",
+              [
+                "valid_for",
+                "?reading",
+                "本轮写入监测时段"
+              ],
+              [
+                "and",
+                [
+                  "measured",
+                  "?reading",
+                  "该卷实际空余数量",
+                  0,
+                  "字节"
+                ],
+                [
+                  "exists.open",
+                  "?sample",
+                  [
+                    "result_of",
+                    "?reading",
+                    "?sample"
+                  ],
+                  [
+                    "and",
+                    [
+                      "happens",
+                      "?sample"
+                    ],
+                    [
+                      "exists.open",
+                      "?trigger_time",
+                      [
+                        "occurs_at",
+                        "?sample",
+                        "?trigger_time"
+                      ],
+                      [
+                        "exists.open",
+                        "?begin",
+                        [
+                          "starts_at",
+                          "本次停止向所指日志写入",
+                          "?begin"
+                        ],
+                        [
+                          "lt",
+                          "?begin",
+                          "?trigger_time"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        "answers": [
+          {
+            "context": 41,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "peer:0",
+                "peer:1",
+                "peer:10",
+                "peer:11",
+                "peer:12",
+                "peer:13",
+                "peer:2",
+                "peer:3",
+                "peer:4",
+                "peer:5",
+                "peer:6",
+                "peer:7",
+                "peer:8",
+                "peer:9"
+              ]
+            }
+          },
+          {
+            "context": 41,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "peer:13",
+                "peer:14",
+                "peer:15",
+                "peer:16",
+                "peer:17",
+                "peer:18",
+                "peer:19",
+                "peer:3",
+                "peer:4",
+                "peer:5",
+                "peer:6",
+                "peer:7",
+                "peer:8",
+                "peer:9"
+              ]
+            }
+          }
+        ],
+        "goal_state": "both"
+      }
+    },
+    {
+      "id": "08-04",
+      "trial": "effect-before-condition",
+      "facts": [
+        {
+          "id": "peer:0",
+          "literal": [
+            "version_of",
+            "本次检查使用的同份试卷状态版本",
+            "本次所指原试卷"
+          ]
+        },
+        {
+          "id": "peer:1",
+          "literal": [
+            "valid_for",
+            "本次检查使用的同份试卷状态版本",
+            "此次交卷核对"
+          ]
+        },
+        {
+          "id": "peer:2",
+          "literal": [
+            "not",
+            [
+              "signed_by",
+              "本次检查使用的同份试卷状态版本",
+              "这份试卷的原提交学生"
+            ]
+          ]
+        },
+        {
+          "id": "peer:3",
+          "literal": [
+            "happens",
+            "本次退还原试卷"
+          ]
+        },
+        {
+          "id": "peer:4",
+          "literal": [
+            "instance_of",
+            "本次退还原试卷",
+            "oewn-02315462-v"
+          ]
+        },
+        {
+          "id": "peer:5",
+          "literal": [
+            "agent_of",
+            "要求交回的受话执行者",
+            "本次退还原试卷"
+          ]
+        },
+        {
+          "id": "peer:6",
+          "literal": [
+            "patient_of",
+            "本次所指原试卷",
+            "本次退还原试卷"
+          ]
+        },
+        {
+          "id": "peer:7",
+          "literal": [
+            "deliver",
+            "要求交回的受话执行者",
+            "本次所指原试卷",
+            "这份试卷的原提交学生"
+          ]
+        },
+        {
+          "id": "peer:8",
+          "literal": [
+            "received",
+            "这份试卷的原提交学生",
+            "本次所指原试卷"
+          ]
+        },
+        {
+          "id": "peer:9",
+          "literal": [
+            "result_of",
+            "原提交学生重新收到同一份原试卷",
+            "本次退还原试卷"
+          ]
+        },
+        {
+          "id": "peer:10",
+          "literal": [
+            "has_goal",
+            "本次退还原试卷",
+            "由原提交学生在该原试卷补上所缺署名"
+          ]
+        },
+        {
+          "id": "peer:11",
+          "literal": [
+            "instance_of",
+            "由原提交学生在该原试卷补上所缺署名",
+            "oewn-00998530-v"
+          ]
+        },
+        {
+          "id": "peer:12",
+          "literal": [
+            "assigned_to",
+            "由原提交学生在该原试卷补上所缺署名",
+            "这份试卷的原提交学生"
+          ]
+        },
+        {
+          "id": "peer:13",
+          "literal": [
+            "patient_of",
+            "本次所指原试卷",
+            "由原提交学生在该原试卷补上所缺署名"
+          ]
+        },
+        {
+          "id": "peer:14",
+          "literal": [
+            "happens",
+            "实际核对该原试卷签名状态"
+          ]
+        },
+        {
+          "id": "peer:15",
+          "literal": [
+            "result_of",
+            "本次检查使用的同份试卷状态版本",
+            "实际核对该原试卷签名状态"
+          ]
+        },
+        {
+          "id": "peer:16",
+          "literal": [
+            "occurs_at",
+            "实际核对该原试卷签名状态",
+            120
+          ]
+        },
+        {
+          "id": "peer:17",
+          "literal": [
+            "starts_at",
+            "本次退还原试卷",
+            110
+          ]
+        }
+      ],
+      "receipt": {
+        "context": 41,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      },
+      "answers": {
+        "when": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:0",
+              "peer:1",
+              "peer:2"
+            ]
+          }
+        },
+        "goal": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        },
+        "goal_counter": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:0",
+              "peer:1",
+              "peer:10",
+              "peer:11",
+              "peer:12",
+              "peer:13",
+              "peer:14",
+              "peer:15",
+              "peer:16",
+              "peer:17",
+              "peer:3",
+              "peer:4",
+              "peer:5",
+              "peer:6",
+              "peer:7",
+              "peer:8",
+              "peer:9"
+            ]
+          }
+        }
+      },
+      "guard": "true",
+      "goal": "false"
+    },
+    {
+      "id": "08-04",
+      "trial": "effect-at-condition-tick",
+      "facts": [
+        {
+          "id": "peer:0",
+          "literal": [
+            "version_of",
+            "本次检查使用的同份试卷状态版本",
+            "本次所指原试卷"
+          ]
+        },
+        {
+          "id": "peer:1",
+          "literal": [
+            "valid_for",
+            "本次检查使用的同份试卷状态版本",
+            "此次交卷核对"
+          ]
+        },
+        {
+          "id": "peer:2",
+          "literal": [
+            "not",
+            [
+              "signed_by",
+              "本次检查使用的同份试卷状态版本",
+              "这份试卷的原提交学生"
+            ]
+          ]
+        },
+        {
+          "id": "peer:3",
+          "literal": [
+            "happens",
+            "本次退还原试卷"
+          ]
+        },
+        {
+          "id": "peer:4",
+          "literal": [
+            "instance_of",
+            "本次退还原试卷",
+            "oewn-02315462-v"
+          ]
+        },
+        {
+          "id": "peer:5",
+          "literal": [
+            "agent_of",
+            "要求交回的受话执行者",
+            "本次退还原试卷"
+          ]
+        },
+        {
+          "id": "peer:6",
+          "literal": [
+            "patient_of",
+            "本次所指原试卷",
+            "本次退还原试卷"
+          ]
+        },
+        {
+          "id": "peer:7",
+          "literal": [
+            "deliver",
+            "要求交回的受话执行者",
+            "本次所指原试卷",
+            "这份试卷的原提交学生"
+          ]
+        },
+        {
+          "id": "peer:8",
+          "literal": [
+            "received",
+            "这份试卷的原提交学生",
+            "本次所指原试卷"
+          ]
+        },
+        {
+          "id": "peer:9",
+          "literal": [
+            "result_of",
+            "原提交学生重新收到同一份原试卷",
+            "本次退还原试卷"
+          ]
+        },
+        {
+          "id": "peer:10",
+          "literal": [
+            "has_goal",
+            "本次退还原试卷",
+            "由原提交学生在该原试卷补上所缺署名"
+          ]
+        },
+        {
+          "id": "peer:11",
+          "literal": [
+            "instance_of",
+            "由原提交学生在该原试卷补上所缺署名",
+            "oewn-00998530-v"
+          ]
+        },
+        {
+          "id": "peer:12",
+          "literal": [
+            "assigned_to",
+            "由原提交学生在该原试卷补上所缺署名",
+            "这份试卷的原提交学生"
+          ]
+        },
+        {
+          "id": "peer:13",
+          "literal": [
+            "patient_of",
+            "本次所指原试卷",
+            "由原提交学生在该原试卷补上所缺署名"
+          ]
+        },
+        {
+          "id": "peer:14",
+          "literal": [
+            "happens",
+            "实际核对该原试卷签名状态"
+          ]
+        },
+        {
+          "id": "peer:15",
+          "literal": [
+            "result_of",
+            "本次检查使用的同份试卷状态版本",
+            "实际核对该原试卷签名状态"
+          ]
+        },
+        {
+          "id": "peer:16",
+          "literal": [
+            "occurs_at",
+            "实际核对该原试卷签名状态",
+            120
+          ]
+        },
+        {
+          "id": "peer:17",
+          "literal": [
+            "starts_at",
+            "本次退还原试卷",
+            120
+          ]
+        }
+      ],
+      "receipt": {
+        "context": 41,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      },
+      "answers": {
+        "when": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:0",
+              "peer:1",
+              "peer:2"
+            ]
+          }
+        },
+        "goal": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:0",
+              "peer:1",
+              "peer:10",
+              "peer:11",
+              "peer:12",
+              "peer:13",
+              "peer:14",
+              "peer:15",
+              "peer:16",
+              "peer:17",
+              "peer:3",
+              "peer:4",
+              "peer:5",
+              "peer:6",
+              "peer:7",
+              "peer:8",
+              "peer:9"
+            ]
+          }
+        },
+        "goal_counter": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        }
+      },
+      "guard": "true",
+      "goal": "true"
+    },
+    {
+      "id": "08-04",
+      "trial": "effect-two-contradictory-starts",
+      "facts": [
+        {
+          "id": "peer:0",
+          "literal": [
+            "version_of",
+            "本次检查使用的同份试卷状态版本",
+            "本次所指原试卷"
+          ]
+        },
+        {
+          "id": "peer:1",
+          "literal": [
+            "valid_for",
+            "本次检查使用的同份试卷状态版本",
+            "此次交卷核对"
+          ]
+        },
+        {
+          "id": "peer:2",
+          "literal": [
+            "not",
+            [
+              "signed_by",
+              "本次检查使用的同份试卷状态版本",
+              "这份试卷的原提交学生"
+            ]
+          ]
+        },
+        {
+          "id": "peer:3",
+          "literal": [
+            "happens",
+            "本次退还原试卷"
+          ]
+        },
+        {
+          "id": "peer:4",
+          "literal": [
+            "instance_of",
+            "本次退还原试卷",
+            "oewn-02315462-v"
+          ]
+        },
+        {
+          "id": "peer:5",
+          "literal": [
+            "agent_of",
+            "要求交回的受话执行者",
+            "本次退还原试卷"
+          ]
+        },
+        {
+          "id": "peer:6",
+          "literal": [
+            "patient_of",
+            "本次所指原试卷",
+            "本次退还原试卷"
+          ]
+        },
+        {
+          "id": "peer:7",
+          "literal": [
+            "deliver",
+            "要求交回的受话执行者",
+            "本次所指原试卷",
+            "这份试卷的原提交学生"
+          ]
+        },
+        {
+          "id": "peer:8",
+          "literal": [
+            "received",
+            "这份试卷的原提交学生",
+            "本次所指原试卷"
+          ]
+        },
+        {
+          "id": "peer:9",
+          "literal": [
+            "result_of",
+            "原提交学生重新收到同一份原试卷",
+            "本次退还原试卷"
+          ]
+        },
+        {
+          "id": "peer:10",
+          "literal": [
+            "has_goal",
+            "本次退还原试卷",
+            "由原提交学生在该原试卷补上所缺署名"
+          ]
+        },
+        {
+          "id": "peer:11",
+          "literal": [
+            "instance_of",
+            "由原提交学生在该原试卷补上所缺署名",
+            "oewn-00998530-v"
+          ]
+        },
+        {
+          "id": "peer:12",
+          "literal": [
+            "assigned_to",
+            "由原提交学生在该原试卷补上所缺署名",
+            "这份试卷的原提交学生"
+          ]
+        },
+        {
+          "id": "peer:13",
+          "literal": [
+            "patient_of",
+            "本次所指原试卷",
+            "由原提交学生在该原试卷补上所缺署名"
+          ]
+        },
+        {
+          "id": "peer:14",
+          "literal": [
+            "happens",
+            "实际核对该原试卷签名状态"
+          ]
+        },
+        {
+          "id": "peer:15",
+          "literal": [
+            "result_of",
+            "本次检查使用的同份试卷状态版本",
+            "实际核对该原试卷签名状态"
+          ]
+        },
+        {
+          "id": "peer:16",
+          "literal": [
+            "occurs_at",
+            "实际核对该原试卷签名状态",
+            120
+          ]
+        },
+        {
+          "id": "peer:17",
+          "literal": [
+            "starts_at",
+            "本次退还原试卷",
+            110
+          ]
+        },
+        {
+          "id": "peer:18",
+          "literal": [
+            "starts_at",
+            "本次退还原试卷",
+            130
+          ]
+        }
+      ],
+      "receipt": {
+        "context": 41,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      },
+      "answers": {
+        "when": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:0",
+              "peer:1",
+              "peer:2"
+            ]
+          }
+        },
+        "goal": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:0",
+              "peer:1",
+              "peer:10",
+              "peer:11",
+              "peer:12",
+              "peer:13",
+              "peer:14",
+              "peer:15",
+              "peer:16",
+              "peer:18",
+              "peer:3",
+              "peer:4",
+              "peer:5",
+              "peer:6",
+              "peer:7",
+              "peer:8",
+              "peer:9"
+            ]
+          }
+        },
+        "goal_counter": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:0",
+              "peer:1",
+              "peer:10",
+              "peer:11",
+              "peer:12",
+              "peer:13",
+              "peer:14",
+              "peer:15",
+              "peer:16",
+              "peer:17",
+              "peer:3",
+              "peer:4",
+              "peer:5",
+              "peer:6",
+              "peer:7",
+              "peer:8",
+              "peer:9"
+            ]
+          }
+        }
+      },
+      "guard": "true",
+      "goal": "both"
+    },
+    {
+      "id": "08-04",
+      "trial": "time-from-different-inspection-is-not-attached-to-this-version",
+      "facts": [
+        {
+          "id": "peer:0",
+          "literal": [
+            "version_of",
+            "本次检查使用的同份试卷状态版本",
+            "本次所指原试卷"
+          ]
+        },
+        {
+          "id": "peer:1",
+          "literal": [
+            "valid_for",
+            "本次检查使用的同份试卷状态版本",
+            "此次交卷核对"
+          ]
+        },
+        {
+          "id": "peer:2",
+          "literal": [
+            "not",
+            [
+              "signed_by",
+              "本次检查使用的同份试卷状态版本",
+              "这份试卷的原提交学生"
+            ]
+          ]
+        },
+        {
+          "id": "peer:3",
+          "literal": [
+            "happens",
+            "本次退还原试卷"
+          ]
+        },
+        {
+          "id": "peer:4",
+          "literal": [
+            "instance_of",
+            "本次退还原试卷",
+            "oewn-02315462-v"
+          ]
+        },
+        {
+          "id": "peer:5",
+          "literal": [
+            "agent_of",
+            "要求交回的受话执行者",
+            "本次退还原试卷"
+          ]
+        },
+        {
+          "id": "peer:6",
+          "literal": [
+            "patient_of",
+            "本次所指原试卷",
+            "本次退还原试卷"
+          ]
+        },
+        {
+          "id": "peer:7",
+          "literal": [
+            "deliver",
+            "要求交回的受话执行者",
+            "本次所指原试卷",
+            "这份试卷的原提交学生"
+          ]
+        },
+        {
+          "id": "peer:8",
+          "literal": [
+            "received",
+            "这份试卷的原提交学生",
+            "本次所指原试卷"
+          ]
+        },
+        {
+          "id": "peer:9",
+          "literal": [
+            "result_of",
+            "原提交学生重新收到同一份原试卷",
+            "本次退还原试卷"
+          ]
+        },
+        {
+          "id": "peer:10",
+          "literal": [
+            "has_goal",
+            "本次退还原试卷",
+            "由原提交学生在该原试卷补上所缺署名"
+          ]
+        },
+        {
+          "id": "peer:11",
+          "literal": [
+            "instance_of",
+            "由原提交学生在该原试卷补上所缺署名",
+            "oewn-00998530-v"
+          ]
+        },
+        {
+          "id": "peer:12",
+          "literal": [
+            "assigned_to",
+            "由原提交学生在该原试卷补上所缺署名",
+            "这份试卷的原提交学生"
+          ]
+        },
+        {
+          "id": "peer:13",
+          "literal": [
+            "patient_of",
+            "本次所指原试卷",
+            "由原提交学生在该原试卷补上所缺署名"
+          ]
+        },
+        {
+          "id": "peer:14",
+          "literal": [
+            "happens",
+            "实际核对该原试卷签名状态"
+          ]
+        },
+        {
+          "id": "peer:15",
+          "literal": [
+            "result_of",
+            "本次检查使用的同份试卷状态版本",
+            "实际核对该原试卷签名状态"
+          ]
+        },
+        {
+          "id": "peer:16",
+          "literal": [
+            "starts_at",
+            "本次退还原试卷",
+            120
+          ]
+        },
+        {
+          "id": "peer:17",
+          "literal": [
+            "happens",
+            "另卷的实际检查"
+          ]
+        },
+        {
+          "id": "peer:18",
+          "literal": [
+            "occurs_at",
+            "另卷的实际检查",
+            120
+          ]
+        }
+      ],
+      "receipt": {
+        "context": 41,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      },
+      "answers": {
+        "when": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:0",
+              "peer:1",
+              "peer:2"
+            ]
+          }
+        },
+        "goal": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        },
+        "goal_counter": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        }
+      },
+      "guard": "true",
+      "goal": "unknown"
+    },
+    {
+      "id": "11-04",
+      "trial": "effect-before-condition",
+      "facts": [
+        {
+          "id": "peer:0",
+          "literal": [
+            "happens",
+            "本次原垃圾袋向外漏水"
+          ]
+        },
+        {
+          "id": "peer:1",
+          "literal": [
+            "instance_of",
+            "本次原垃圾袋向外漏水",
+            "真实漏水事件"
+          ]
+        },
+        {
+          "id": "peer:2",
+          "literal": [
+            "part_of",
+            "该原垃圾袋的失密袋壁或封口",
+            "题中原垃圾袋"
+          ]
+        },
+        {
+          "id": "peer:3",
+          "literal": [
+            "located",
+            "本次原垃圾袋向外漏水",
+            "该原垃圾袋的失密袋壁或封口"
+          ]
+        },
+        {
+          "id": "peer:4",
+          "literal": [
+            "patient_of",
+            "这次漏出的那一部分水",
+            "本次原垃圾袋向外漏水"
+          ]
+        },
+        {
+          "id": "peer:5",
+          "literal": [
+            "changes_state",
+            "本次原垃圾袋向外漏水",
+            "这次漏出的那一部分水",
+            "位于该原袋内部",
+            "经此失密处流到该原袋外侧"
+          ]
+        },
+        {
+          "id": "peer:6",
+          "literal": [
+            "happens",
+            "本次给原垃圾袋套外袋"
+          ]
+        },
+        {
+          "id": "peer:7",
+          "literal": [
+            "instance_of",
+            "本次给原垃圾袋套外袋",
+            "对原袋套外袋动作"
+          ]
+        },
+        {
+          "id": "peer:8",
+          "literal": [
+            "agent_of",
+            "所指受话执行方",
+            "本次给原垃圾袋套外袋"
+          ]
+        },
+        {
+          "id": "peer:9",
+          "literal": [
+            "patient_of",
+            "题中原垃圾袋",
+            "本次给原垃圾袋套外袋"
+          ]
+        },
+        {
+          "id": "peer:10",
+          "literal": [
+            "measured",
+            "本次给原垃圾袋套外袋",
+            "此次对原袋增加的外袋数",
+            1,
+            "个"
+          ]
+        },
+        {
+          "id": "peer:11",
+          "literal": [
+            "result_of",
+            "本次原袋与所选外袋实际套叠状态",
+            "本次给原垃圾袋套外袋"
+          ]
+        },
+        {
+          "id": "peer:12",
+          "literal": [
+            "instance_of",
+            "本次原袋与所选外袋实际套叠状态",
+            "原垃圾袋被指定新增外袋套住的状态"
+          ]
+        },
+        {
+          "id": "peer:13",
+          "literal": [
+            "describes",
+            "本次原袋与所选外袋实际套叠状态",
+            "题中原垃圾袋"
+          ]
+        },
+        {
+          "id": "peer:14",
+          "literal": [
+            "instrument_of",
+            "选中的实物外袋",
+            "本次给原垃圾袋套外袋"
+          ]
+        },
+        {
+          "id": "peer:15",
+          "literal": [
+            "instance_of",
+            "选中的实物外袋",
+            "oewn-02776042-n"
+          ]
+        },
+        {
+          "id": "peer:16",
+          "literal": [
+            "describes",
+            "本次原袋与所选外袋实际套叠状态",
+            "选中的实物外袋"
+          ]
+        },
+        {
+          "id": "peer:17",
+          "literal": [
+            "contains",
+            "选中的实物外袋",
+            "题中原垃圾袋"
+          ]
+        },
+        {
+          "id": "peer:18",
+          "literal": [
+            "occurs_at",
+            "本次原垃圾袋向外漏水",
+            120
+          ]
+        },
+        {
+          "id": "peer:19",
+          "literal": [
+            "starts_at",
+            "本次给原垃圾袋套外袋",
+            110
+          ]
+        }
+      ],
+      "receipt": {
+        "context": 41,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      },
+      "answers": {
+        "when": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:0",
+              "peer:1",
+              "peer:2",
+              "peer:3",
+              "peer:4",
+              "peer:5"
+            ]
+          }
+        },
+        "goal": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        },
+        "goal_counter": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:0",
+              "peer:10",
+              "peer:11",
+              "peer:12",
+              "peer:13",
+              "peer:14",
+              "peer:15",
+              "peer:16",
+              "peer:17",
+              "peer:18",
+              "peer:19",
+              "peer:6",
+              "peer:7",
+              "peer:8",
+              "peer:9"
+            ]
+          }
+        }
+      },
+      "guard": "true",
+      "goal": "false"
+    },
+    {
+      "id": "11-04",
+      "trial": "effect-at-condition-tick",
+      "facts": [
+        {
+          "id": "peer:0",
+          "literal": [
+            "happens",
+            "本次原垃圾袋向外漏水"
+          ]
+        },
+        {
+          "id": "peer:1",
+          "literal": [
+            "instance_of",
+            "本次原垃圾袋向外漏水",
+            "真实漏水事件"
+          ]
+        },
+        {
+          "id": "peer:2",
+          "literal": [
+            "part_of",
+            "该原垃圾袋的失密袋壁或封口",
+            "题中原垃圾袋"
+          ]
+        },
+        {
+          "id": "peer:3",
+          "literal": [
+            "located",
+            "本次原垃圾袋向外漏水",
+            "该原垃圾袋的失密袋壁或封口"
+          ]
+        },
+        {
+          "id": "peer:4",
+          "literal": [
+            "patient_of",
+            "这次漏出的那一部分水",
+            "本次原垃圾袋向外漏水"
+          ]
+        },
+        {
+          "id": "peer:5",
+          "literal": [
+            "changes_state",
+            "本次原垃圾袋向外漏水",
+            "这次漏出的那一部分水",
+            "位于该原袋内部",
+            "经此失密处流到该原袋外侧"
+          ]
+        },
+        {
+          "id": "peer:6",
+          "literal": [
+            "happens",
+            "本次给原垃圾袋套外袋"
+          ]
+        },
+        {
+          "id": "peer:7",
+          "literal": [
+            "instance_of",
+            "本次给原垃圾袋套外袋",
+            "对原袋套外袋动作"
+          ]
+        },
+        {
+          "id": "peer:8",
+          "literal": [
+            "agent_of",
+            "所指受话执行方",
+            "本次给原垃圾袋套外袋"
+          ]
+        },
+        {
+          "id": "peer:9",
+          "literal": [
+            "patient_of",
+            "题中原垃圾袋",
+            "本次给原垃圾袋套外袋"
+          ]
+        },
+        {
+          "id": "peer:10",
+          "literal": [
+            "measured",
+            "本次给原垃圾袋套外袋",
+            "此次对原袋增加的外袋数",
+            1,
+            "个"
+          ]
+        },
+        {
+          "id": "peer:11",
+          "literal": [
+            "result_of",
+            "本次原袋与所选外袋实际套叠状态",
+            "本次给原垃圾袋套外袋"
+          ]
+        },
+        {
+          "id": "peer:12",
+          "literal": [
+            "instance_of",
+            "本次原袋与所选外袋实际套叠状态",
+            "原垃圾袋被指定新增外袋套住的状态"
+          ]
+        },
+        {
+          "id": "peer:13",
+          "literal": [
+            "describes",
+            "本次原袋与所选外袋实际套叠状态",
+            "题中原垃圾袋"
+          ]
+        },
+        {
+          "id": "peer:14",
+          "literal": [
+            "instrument_of",
+            "选中的实物外袋",
+            "本次给原垃圾袋套外袋"
+          ]
+        },
+        {
+          "id": "peer:15",
+          "literal": [
+            "instance_of",
+            "选中的实物外袋",
+            "oewn-02776042-n"
+          ]
+        },
+        {
+          "id": "peer:16",
+          "literal": [
+            "describes",
+            "本次原袋与所选外袋实际套叠状态",
+            "选中的实物外袋"
+          ]
+        },
+        {
+          "id": "peer:17",
+          "literal": [
+            "contains",
+            "选中的实物外袋",
+            "题中原垃圾袋"
+          ]
+        },
+        {
+          "id": "peer:18",
+          "literal": [
+            "occurs_at",
+            "本次原垃圾袋向外漏水",
+            120
+          ]
+        },
+        {
+          "id": "peer:19",
+          "literal": [
+            "starts_at",
+            "本次给原垃圾袋套外袋",
+            120
+          ]
+        }
+      ],
+      "receipt": {
+        "context": 41,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      },
+      "answers": {
+        "when": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:0",
+              "peer:1",
+              "peer:2",
+              "peer:3",
+              "peer:4",
+              "peer:5"
+            ]
+          }
+        },
+        "goal": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:0",
+              "peer:10",
+              "peer:11",
+              "peer:12",
+              "peer:13",
+              "peer:14",
+              "peer:15",
+              "peer:16",
+              "peer:17",
+              "peer:18",
+              "peer:19",
+              "peer:6",
+              "peer:7",
+              "peer:8",
+              "peer:9"
+            ]
+          }
+        },
+        "goal_counter": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        }
+      },
+      "guard": "true",
+      "goal": "true"
+    },
+    {
+      "id": "11-04",
+      "trial": "effect-two-contradictory-starts",
+      "facts": [
+        {
+          "id": "peer:0",
+          "literal": [
+            "happens",
+            "本次原垃圾袋向外漏水"
+          ]
+        },
+        {
+          "id": "peer:1",
+          "literal": [
+            "instance_of",
+            "本次原垃圾袋向外漏水",
+            "真实漏水事件"
+          ]
+        },
+        {
+          "id": "peer:2",
+          "literal": [
+            "part_of",
+            "该原垃圾袋的失密袋壁或封口",
+            "题中原垃圾袋"
+          ]
+        },
+        {
+          "id": "peer:3",
+          "literal": [
+            "located",
+            "本次原垃圾袋向外漏水",
+            "该原垃圾袋的失密袋壁或封口"
+          ]
+        },
+        {
+          "id": "peer:4",
+          "literal": [
+            "patient_of",
+            "这次漏出的那一部分水",
+            "本次原垃圾袋向外漏水"
+          ]
+        },
+        {
+          "id": "peer:5",
+          "literal": [
+            "changes_state",
+            "本次原垃圾袋向外漏水",
+            "这次漏出的那一部分水",
+            "位于该原袋内部",
+            "经此失密处流到该原袋外侧"
+          ]
+        },
+        {
+          "id": "peer:6",
+          "literal": [
+            "happens",
+            "本次给原垃圾袋套外袋"
+          ]
+        },
+        {
+          "id": "peer:7",
+          "literal": [
+            "instance_of",
+            "本次给原垃圾袋套外袋",
+            "对原袋套外袋动作"
+          ]
+        },
+        {
+          "id": "peer:8",
+          "literal": [
+            "agent_of",
+            "所指受话执行方",
+            "本次给原垃圾袋套外袋"
+          ]
+        },
+        {
+          "id": "peer:9",
+          "literal": [
+            "patient_of",
+            "题中原垃圾袋",
+            "本次给原垃圾袋套外袋"
+          ]
+        },
+        {
+          "id": "peer:10",
+          "literal": [
+            "measured",
+            "本次给原垃圾袋套外袋",
+            "此次对原袋增加的外袋数",
+            1,
+            "个"
+          ]
+        },
+        {
+          "id": "peer:11",
+          "literal": [
+            "result_of",
+            "本次原袋与所选外袋实际套叠状态",
+            "本次给原垃圾袋套外袋"
+          ]
+        },
+        {
+          "id": "peer:12",
+          "literal": [
+            "instance_of",
+            "本次原袋与所选外袋实际套叠状态",
+            "原垃圾袋被指定新增外袋套住的状态"
+          ]
+        },
+        {
+          "id": "peer:13",
+          "literal": [
+            "describes",
+            "本次原袋与所选外袋实际套叠状态",
+            "题中原垃圾袋"
+          ]
+        },
+        {
+          "id": "peer:14",
+          "literal": [
+            "instrument_of",
+            "选中的实物外袋",
+            "本次给原垃圾袋套外袋"
+          ]
+        },
+        {
+          "id": "peer:15",
+          "literal": [
+            "instance_of",
+            "选中的实物外袋",
+            "oewn-02776042-n"
+          ]
+        },
+        {
+          "id": "peer:16",
+          "literal": [
+            "describes",
+            "本次原袋与所选外袋实际套叠状态",
+            "选中的实物外袋"
+          ]
+        },
+        {
+          "id": "peer:17",
+          "literal": [
+            "contains",
+            "选中的实物外袋",
+            "题中原垃圾袋"
+          ]
+        },
+        {
+          "id": "peer:18",
+          "literal": [
+            "occurs_at",
+            "本次原垃圾袋向外漏水",
+            120
+          ]
+        },
+        {
+          "id": "peer:19",
+          "literal": [
+            "starts_at",
+            "本次给原垃圾袋套外袋",
+            110
+          ]
+        },
+        {
+          "id": "peer:20",
+          "literal": [
+            "starts_at",
+            "本次给原垃圾袋套外袋",
+            130
+          ]
+        }
+      ],
+      "receipt": {
+        "context": 41,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      },
+      "answers": {
+        "when": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:0",
+              "peer:1",
+              "peer:2",
+              "peer:3",
+              "peer:4",
+              "peer:5"
+            ]
+          }
+        },
+        "goal": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:0",
+              "peer:10",
+              "peer:11",
+              "peer:12",
+              "peer:13",
+              "peer:14",
+              "peer:15",
+              "peer:16",
+              "peer:17",
+              "peer:18",
+              "peer:20",
+              "peer:6",
+              "peer:7",
+              "peer:8",
+              "peer:9"
+            ]
+          }
+        },
+        "goal_counter": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:0",
+              "peer:10",
+              "peer:11",
+              "peer:12",
+              "peer:13",
+              "peer:14",
+              "peer:15",
+              "peer:16",
+              "peer:17",
+              "peer:18",
+              "peer:19",
+              "peer:6",
+              "peer:7",
+              "peer:8",
+              "peer:9"
+            ]
+          }
+        }
+      },
+      "guard": "true",
+      "goal": "both"
+    }
+  ]
+}

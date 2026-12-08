@@ -1,0 +1,1664 @@
+{
+  "version": "0.2.0.dev84",
+  "date": "2026-12-03",
+  "seed": null,
+  "model": "local AWLP reference engine",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "runs/language-dev85/definition-preview/probe.py"
+  ],
+  "corpus_sha256": "894b49179e04033348b25b33c14fb091b3e8024f365bef9da3eb0a8a3e50909c",
+  "included_in_cover_count": false,
+  "cases": [
+    {
+      "id": "01-15",
+      "text": "我们把临时借用工位的人叫作游席。",
+      "statement": {
+        "act": "define",
+        "define": [
+          {
+            "name": "游席",
+            "params": [
+              "?item"
+            ],
+            "body": [
+              "and",
+              [
+                "instance_of",
+                "?item",
+                "人员"
+              ],
+              [
+                "exists.open",
+                "?loan",
+                [
+                  "agent_of",
+                  "?item",
+                  "?loan"
+                ],
+                [
+                  "and",
+                  [
+                    "happens",
+                    "?loan"
+                  ],
+                  [
+                    "instance_of",
+                    "?loan",
+                    "oewn-02329022-v"
+                  ],
+                  [
+                    "exists.open",
+                    "?desk",
+                    [
+                      "patient_of",
+                      "?desk",
+                      "?loan"
+                    ],
+                    [
+                      "instance_of",
+                      "?desk",
+                      "提供办公席位的工位"
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          }
+        ],
+        "gloss": {
+          "游席": "有实际临时借用工位的人"
+        }
+      },
+      "receipt": {
+        "context": 41,
+        "state": "definition-checked",
+        "value": {
+          "act": "define",
+          "definition_digest": "01a932e46c3b9f170d51892f79a4fec04f1d20a3ab44ce4e4dcea68010a5cc83"
+        }
+      },
+      "question": {
+        "act": "ask",
+        "ask": [
+          "游席",
+          "访客甲"
+        ],
+        "define": [
+          {
+            "name": "游席",
+            "params": [
+              "?item"
+            ],
+            "body": [
+              "and",
+              [
+                "instance_of",
+                "?item",
+                "人员"
+              ],
+              [
+                "exists.open",
+                "?loan",
+                [
+                  "agent_of",
+                  "?item",
+                  "?loan"
+                ],
+                [
+                  "and",
+                  [
+                    "happens",
+                    "?loan"
+                  ],
+                  [
+                    "instance_of",
+                    "?loan",
+                    "oewn-02329022-v"
+                  ],
+                  [
+                    "exists.open",
+                    "?desk",
+                    [
+                      "patient_of",
+                      "?desk",
+                      "?loan"
+                    ],
+                    [
+                      "instance_of",
+                      "?desk",
+                      "提供办公席位的工位"
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          }
+        ]
+      },
+      "trials": {
+        "qualifying-loan": {
+          "facts": [
+            {
+              "id": "loc:0",
+              "literal": [
+                "instance_of",
+                "访客甲",
+                "人员"
+              ]
+            },
+            {
+              "id": "loc:1",
+              "literal": [
+                "agent_of",
+                "访客甲",
+                "这一次借用事件"
+              ]
+            },
+            {
+              "id": "loc:2",
+              "literal": [
+                "happens",
+                "这一次借用事件"
+              ]
+            },
+            {
+              "id": "loc:3",
+              "literal": [
+                "instance_of",
+                "这一次借用事件",
+                "oewn-02329022-v"
+              ]
+            },
+            {
+              "id": "loc:4",
+              "literal": [
+                "patient_of",
+                "B-6工位",
+                "这一次借用事件"
+              ]
+            },
+            {
+              "id": "loc:5",
+              "literal": [
+                "instance_of",
+                "B-6工位",
+                "提供办公席位的工位"
+              ]
+            }
+          ],
+          "expected": "true",
+          "reply": {
+            "context": 41,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "loc:0",
+                "loc:1",
+                "loc:2",
+                "loc:3",
+                "loc:4",
+                "loc:5"
+              ]
+            }
+          }
+        },
+        "workspace-owner": {
+          "facts": [
+            {
+              "id": "loc:0",
+              "literal": [
+                "instance_of",
+                "访客甲",
+                "人员"
+              ]
+            },
+            {
+              "id": "loc:1",
+              "literal": [
+                "owns",
+                "访客甲",
+                "B-6工位"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "reply": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          }
+        },
+        "booking-only": {
+          "facts": [
+            {
+              "id": "loc:0",
+              "literal": [
+                "instance_of",
+                "访客甲",
+                "人员"
+              ]
+            },
+            {
+              "id": "loc:1",
+              "literal": [
+                "agent_of",
+                "访客甲",
+                "这一次借用事件"
+              ]
+            },
+            {
+              "id": "loc:2",
+              "literal": [
+                "scheduled_for",
+                "这一次借用事件",
+                10
+              ]
+            },
+            {
+              "id": "loc:3",
+              "literal": [
+                "instance_of",
+                "这一次借用事件",
+                "oewn-02329022-v"
+              ]
+            },
+            {
+              "id": "loc:4",
+              "literal": [
+                "patient_of",
+                "B-6工位",
+                "这一次借用事件"
+              ]
+            },
+            {
+              "id": "loc:5",
+              "literal": [
+                "instance_of",
+                "B-6工位",
+                "提供办公席位的工位"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "reply": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "happens",
+                  "这一次借用事件"
+                ]
+              ]
+            }
+          }
+        },
+        "lent-instead-of-borrowed": {
+          "facts": [
+            {
+              "id": "loc:0",
+              "literal": [
+                "instance_of",
+                "访客甲",
+                "人员"
+              ]
+            },
+            {
+              "id": "loc:1",
+              "literal": [
+                "agent_of",
+                "访客甲",
+                "这一次借用事件"
+              ]
+            },
+            {
+              "id": "loc:2",
+              "literal": [
+                "happens",
+                "这一次借用事件"
+              ]
+            },
+            {
+              "id": "loc:3",
+              "literal": [
+                "instance_of",
+                "这一次借用事件",
+                "oewn-02329178-v"
+              ]
+            },
+            {
+              "id": "loc:4",
+              "literal": [
+                "patient_of",
+                "B-6工位",
+                "这一次借用事件"
+              ]
+            },
+            {
+              "id": "loc:5",
+              "literal": [
+                "instance_of",
+                "B-6工位",
+                "提供办公席位的工位"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "reply": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "instance_of",
+                  "这一次借用事件",
+                  "oewn-02329022-v"
+                ]
+              ]
+            }
+          }
+        },
+        "borrowed-a-laptop": {
+          "facts": [
+            {
+              "id": "loc:0",
+              "literal": [
+                "instance_of",
+                "访客甲",
+                "人员"
+              ]
+            },
+            {
+              "id": "loc:1",
+              "literal": [
+                "agent_of",
+                "访客甲",
+                "这一次借用事件"
+              ]
+            },
+            {
+              "id": "loc:2",
+              "literal": [
+                "happens",
+                "这一次借用事件"
+              ]
+            },
+            {
+              "id": "loc:3",
+              "literal": [
+                "instance_of",
+                "这一次借用事件",
+                "oewn-02329022-v"
+              ]
+            },
+            {
+              "id": "loc:4",
+              "literal": [
+                "patient_of",
+                "笔记本电脑",
+                "这一次借用事件"
+              ]
+            },
+            {
+              "id": "loc:5",
+              "literal": [
+                "instance_of",
+                "B-6工位",
+                "提供办公席位的工位"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "reply": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "instance_of",
+                  "笔记本电脑",
+                  "提供办公席位的工位"
+                ]
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "07-15",
+      "text": "把第一遍滤出来的油叫作头滤油。",
+      "statement": {
+        "act": "define",
+        "define": [
+          {
+            "name": "头滤油",
+            "params": [
+              "?item"
+            ],
+            "body": [
+              "and",
+              [
+                "instance_of",
+                "?item",
+                "食用油"
+              ],
+              [
+                "exists.open",
+                "?pass",
+                [
+                  "result_of",
+                  "?item",
+                  "?pass"
+                ],
+                [
+                  "and",
+                  [
+                    "happens",
+                    "?pass"
+                  ],
+                  [
+                    "instance_of",
+                    "?pass",
+                    "实际滤油工序"
+                  ],
+                  [
+                    "has_step",
+                    "本次约定的油批",
+                    "?pass"
+                  ],
+                  [
+                    "measured",
+                    "?pass",
+                    "本批实际滤油遍次",
+                    1,
+                    "遍"
+                  ]
+                ]
+              ]
+            ]
+          }
+        ],
+        "gloss": {
+          "头滤油": "同一约定油批第一遍实际过滤所得的食用油"
+        }
+      },
+      "receipt": {
+        "context": 41,
+        "state": "definition-checked",
+        "value": {
+          "act": "define",
+          "definition_digest": "30e7088107aa7ff4e2d6f1b231abc5e979ea24a15387895ad359469b16c85873"
+        }
+      },
+      "question": {
+        "act": "ask",
+        "ask": [
+          "头滤油",
+          "这一盘滤后油"
+        ],
+        "define": [
+          {
+            "name": "头滤油",
+            "params": [
+              "?item"
+            ],
+            "body": [
+              "and",
+              [
+                "instance_of",
+                "?item",
+                "食用油"
+              ],
+              [
+                "exists.open",
+                "?pass",
+                [
+                  "result_of",
+                  "?item",
+                  "?pass"
+                ],
+                [
+                  "and",
+                  [
+                    "happens",
+                    "?pass"
+                  ],
+                  [
+                    "instance_of",
+                    "?pass",
+                    "实际滤油工序"
+                  ],
+                  [
+                    "has_step",
+                    "本次约定的油批",
+                    "?pass"
+                  ],
+                  [
+                    "measured",
+                    "?pass",
+                    "本批实际滤油遍次",
+                    1,
+                    "遍"
+                  ]
+                ]
+              ]
+            ]
+          }
+        ]
+      },
+      "trials": {
+        "first-pass-produced-this-oil": {
+          "facts": [
+            {
+              "id": "loc:0",
+              "literal": [
+                "instance_of",
+                "这一盘滤后油",
+                "食用油"
+              ]
+            },
+            {
+              "id": "loc:1",
+              "literal": [
+                "result_of",
+                "这一盘滤后油",
+                "此滤油工序"
+              ]
+            },
+            {
+              "id": "loc:2",
+              "literal": [
+                "happens",
+                "此滤油工序"
+              ]
+            },
+            {
+              "id": "loc:3",
+              "literal": [
+                "instance_of",
+                "此滤油工序",
+                "实际滤油工序"
+              ]
+            },
+            {
+              "id": "loc:4",
+              "literal": [
+                "has_step",
+                "本次约定的油批",
+                "此滤油工序"
+              ]
+            },
+            {
+              "id": "loc:5",
+              "literal": [
+                "measured",
+                "此滤油工序",
+                "本批实际滤油遍次",
+                1,
+                "遍"
+              ]
+            }
+          ],
+          "expected": "true",
+          "reply": {
+            "context": 41,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "loc:0",
+                "loc:1",
+                "loc:2",
+                "loc:3",
+                "loc:4",
+                "loc:5"
+              ]
+            }
+          }
+        },
+        "second-pass": {
+          "facts": [
+            {
+              "id": "loc:0",
+              "literal": [
+                "instance_of",
+                "这一盘滤后油",
+                "食用油"
+              ]
+            },
+            {
+              "id": "loc:1",
+              "literal": [
+                "result_of",
+                "这一盘滤后油",
+                "此滤油工序"
+              ]
+            },
+            {
+              "id": "loc:2",
+              "literal": [
+                "happens",
+                "此滤油工序"
+              ]
+            },
+            {
+              "id": "loc:3",
+              "literal": [
+                "instance_of",
+                "此滤油工序",
+                "实际滤油工序"
+              ]
+            },
+            {
+              "id": "loc:4",
+              "literal": [
+                "has_step",
+                "本次约定的油批",
+                "此滤油工序"
+              ]
+            },
+            {
+              "id": "loc:5",
+              "literal": [
+                "measured",
+                "此滤油工序",
+                "本批实际滤油遍次",
+                2,
+                "遍"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "reply": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "measured",
+                  "此滤油工序",
+                  "本批实际滤油遍次",
+                  1,
+                  "遍"
+                ]
+              ]
+            }
+          }
+        },
+        "first-pass-rank-from-another-oil-batch": {
+          "facts": [
+            {
+              "id": "loc:0",
+              "literal": [
+                "instance_of",
+                "这一盘滤后油",
+                "食用油"
+              ]
+            },
+            {
+              "id": "loc:1",
+              "literal": [
+                "result_of",
+                "这一盘滤后油",
+                "此滤油工序"
+              ]
+            },
+            {
+              "id": "loc:2",
+              "literal": [
+                "happens",
+                "此滤油工序"
+              ]
+            },
+            {
+              "id": "loc:3",
+              "literal": [
+                "instance_of",
+                "此滤油工序",
+                "实际滤油工序"
+              ]
+            },
+            {
+              "id": "loc:4",
+              "literal": [
+                "has_step",
+                "本次约定的油批",
+                "此滤油工序"
+              ]
+            },
+            {
+              "id": "loc:5",
+              "literal": [
+                "measured",
+                "此滤油工序",
+                "另一油批实际滤油遍次",
+                1,
+                "遍"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "reply": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "measured",
+                  "此滤油工序",
+                  "本批实际滤油遍次",
+                  1,
+                  "遍"
+                ]
+              ]
+            }
+          }
+        },
+        "oil-produced-by-another-action": {
+          "facts": [
+            {
+              "id": "loc:0",
+              "literal": [
+                "instance_of",
+                "这一盘滤后油",
+                "食用油"
+              ]
+            },
+            {
+              "id": "loc:1",
+              "literal": [
+                "result_of",
+                "这一盘滤后油",
+                "另一工序"
+              ]
+            },
+            {
+              "id": "loc:2",
+              "literal": [
+                "happens",
+                "此滤油工序"
+              ]
+            },
+            {
+              "id": "loc:3",
+              "literal": [
+                "instance_of",
+                "此滤油工序",
+                "实际滤油工序"
+              ]
+            },
+            {
+              "id": "loc:4",
+              "literal": [
+                "has_step",
+                "本次约定的油批",
+                "此滤油工序"
+              ]
+            },
+            {
+              "id": "loc:5",
+              "literal": [
+                "measured",
+                "此滤油工序",
+                "本批实际滤油遍次",
+                1,
+                "遍"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "reply": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "happens",
+                  "另一工序"
+                ],
+                [
+                  "has_step",
+                  "本次约定的油批",
+                  "另一工序"
+                ],
+                [
+                  "instance_of",
+                  "另一工序",
+                  "实际滤油工序"
+                ],
+                [
+                  "measured",
+                  "另一工序",
+                  "本批实际滤油遍次",
+                  1,
+                  "遍"
+                ]
+              ]
+            }
+          }
+        },
+        "planned-first-pass": {
+          "facts": [
+            {
+              "id": "loc:0",
+              "literal": [
+                "instance_of",
+                "这一盘滤后油",
+                "食用油"
+              ]
+            },
+            {
+              "id": "loc:1",
+              "literal": [
+                "result_of",
+                "这一盘滤后油",
+                "此滤油工序"
+              ]
+            },
+            {
+              "id": "loc:2",
+              "literal": [
+                "scheduled_for",
+                "此滤油工序",
+                20
+              ]
+            },
+            {
+              "id": "loc:3",
+              "literal": [
+                "instance_of",
+                "此滤油工序",
+                "实际滤油工序"
+              ]
+            },
+            {
+              "id": "loc:4",
+              "literal": [
+                "has_step",
+                "本次约定的油批",
+                "此滤油工序"
+              ]
+            },
+            {
+              "id": "loc:5",
+              "literal": [
+                "measured",
+                "此滤油工序",
+                "本批实际滤油遍次",
+                1,
+                "遍"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "reply": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "happens",
+                  "此滤油工序"
+                ]
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "08-15",
+      "text": "我们把每节课最后三分钟的测验叫作离堂测。",
+      "statement": {
+        "act": "define",
+        "define": [
+          {
+            "name": "离堂测",
+            "params": [
+              "?item"
+            ],
+            "body": [
+              "and",
+              [
+                "instance_of",
+                "?item",
+                "实际测验"
+              ],
+              [
+                "happens",
+                "?item"
+              ],
+              [
+                "exists.open",
+                "?lesson",
+                [
+                  "part_of",
+                  "?item",
+                  "?lesson"
+                ],
+                [
+                  "and",
+                  [
+                    "instance_of",
+                    "?lesson",
+                    "实际课次"
+                  ],
+                  [
+                    "happens",
+                    "?lesson"
+                  ],
+                  [
+                    "exists.open",
+                    "?lesson_start",
+                    [
+                      "starts_at",
+                      "?lesson",
+                      "?lesson_start"
+                    ],
+                    [
+                      "exists.open",
+                      "?end",
+                      [
+                        "ends_at",
+                        "?lesson",
+                        "?end"
+                      ],
+                      [
+                        "exists.open",
+                        "?start",
+                        [
+                          "starts_at",
+                          "?item",
+                          "?start"
+                        ],
+                        [
+                          "exists.open",
+                          "?stop",
+                          [
+                            "ends_at",
+                            "?item",
+                            "?stop"
+                          ],
+                          [
+                            "and",
+                            [
+                              "ge",
+                              "?start",
+                              "?lesson_start"
+                            ],
+                            [
+                              "ge",
+                              "?start",
+                              [
+                                "sub",
+                                "?end",
+                                180
+                              ]
+                            ],
+                            [
+                              "le",
+                              "?stop",
+                              "?end"
+                            ],
+                            [
+                              "le",
+                              "?start",
+                              "?stop"
+                            ]
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          }
+        ],
+        "gloss": {
+          "离堂测": "全程位于同一课次结束前最后三分钟的实际测验"
+        }
+      },
+      "receipt": {
+        "context": 41,
+        "state": "definition-checked",
+        "value": {
+          "act": "define",
+          "definition_digest": "b1e2596cf06b855cfaddc244be01ad96a00c76c4ce575deea78a5b49030f029e"
+        }
+      },
+      "question": {
+        "act": "ask",
+        "ask": [
+          "离堂测",
+          "这场测验"
+        ],
+        "define": [
+          {
+            "name": "离堂测",
+            "params": [
+              "?item"
+            ],
+            "body": [
+              "and",
+              [
+                "instance_of",
+                "?item",
+                "实际测验"
+              ],
+              [
+                "happens",
+                "?item"
+              ],
+              [
+                "exists.open",
+                "?lesson",
+                [
+                  "part_of",
+                  "?item",
+                  "?lesson"
+                ],
+                [
+                  "and",
+                  [
+                    "instance_of",
+                    "?lesson",
+                    "实际课次"
+                  ],
+                  [
+                    "happens",
+                    "?lesson"
+                  ],
+                  [
+                    "exists.open",
+                    "?lesson_start",
+                    [
+                      "starts_at",
+                      "?lesson",
+                      "?lesson_start"
+                    ],
+                    [
+                      "exists.open",
+                      "?end",
+                      [
+                        "ends_at",
+                        "?lesson",
+                        "?end"
+                      ],
+                      [
+                        "exists.open",
+                        "?start",
+                        [
+                          "starts_at",
+                          "?item",
+                          "?start"
+                        ],
+                        [
+                          "exists.open",
+                          "?stop",
+                          [
+                            "ends_at",
+                            "?item",
+                            "?stop"
+                          ],
+                          [
+                            "and",
+                            [
+                              "ge",
+                              "?start",
+                              "?lesson_start"
+                            ],
+                            [
+                              "ge",
+                              "?start",
+                              [
+                                "sub",
+                                "?end",
+                                180
+                              ]
+                            ],
+                            [
+                              "le",
+                              "?stop",
+                              "?end"
+                            ],
+                            [
+                              "le",
+                              "?start",
+                              "?stop"
+                            ]
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          }
+        ]
+      },
+      "trials": {
+        "exact-opening-boundary": {
+          "facts": [
+            {
+              "id": "loc:0",
+              "literal": [
+                "instance_of",
+                "这场测验",
+                "实际测验"
+              ]
+            },
+            {
+              "id": "loc:1",
+              "literal": [
+                "happens",
+                "这场测验"
+              ]
+            },
+            {
+              "id": "loc:2",
+              "literal": [
+                "part_of",
+                "这场测验",
+                "本节课"
+              ]
+            },
+            {
+              "id": "loc:3",
+              "literal": [
+                "instance_of",
+                "本节课",
+                "实际课次"
+              ]
+            },
+            {
+              "id": "loc:4",
+              "literal": [
+                "happens",
+                "本节课"
+              ]
+            },
+            {
+              "id": "loc:5",
+              "literal": [
+                "ends_at",
+                "本节课",
+                600
+              ]
+            },
+            {
+              "id": "loc:6",
+              "literal": [
+                "starts_at",
+                "本节课",
+                300
+              ]
+            },
+            {
+              "id": "loc:7",
+              "literal": [
+                "starts_at",
+                "这场测验",
+                420
+              ]
+            },
+            {
+              "id": "loc:8",
+              "literal": [
+                "ends_at",
+                "这场测验",
+                600
+              ]
+            }
+          ],
+          "expected": "true",
+          "reply": {
+            "context": 41,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "loc:0",
+                "loc:1",
+                "loc:2",
+                "loc:3",
+                "loc:4",
+                "loc:5",
+                "loc:6",
+                "loc:7",
+                "loc:8"
+              ]
+            }
+          }
+        },
+        "starts-before-window": {
+          "facts": [
+            {
+              "id": "loc:0",
+              "literal": [
+                "instance_of",
+                "这场测验",
+                "实际测验"
+              ]
+            },
+            {
+              "id": "loc:1",
+              "literal": [
+                "happens",
+                "这场测验"
+              ]
+            },
+            {
+              "id": "loc:2",
+              "literal": [
+                "part_of",
+                "这场测验",
+                "本节课"
+              ]
+            },
+            {
+              "id": "loc:3",
+              "literal": [
+                "instance_of",
+                "本节课",
+                "实际课次"
+              ]
+            },
+            {
+              "id": "loc:4",
+              "literal": [
+                "happens",
+                "本节课"
+              ]
+            },
+            {
+              "id": "loc:5",
+              "literal": [
+                "ends_at",
+                "本节课",
+                600
+              ]
+            },
+            {
+              "id": "loc:6",
+              "literal": [
+                "starts_at",
+                "本节课",
+                300
+              ]
+            },
+            {
+              "id": "loc:7",
+              "literal": [
+                "starts_at",
+                "这场测验",
+                419
+              ]
+            },
+            {
+              "id": "loc:8",
+              "literal": [
+                "ends_at",
+                "这场测验",
+                600
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "reply": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          }
+        },
+        "runs-past-end-of-lesson": {
+          "facts": [
+            {
+              "id": "loc:0",
+              "literal": [
+                "instance_of",
+                "这场测验",
+                "实际测验"
+              ]
+            },
+            {
+              "id": "loc:1",
+              "literal": [
+                "happens",
+                "这场测验"
+              ]
+            },
+            {
+              "id": "loc:2",
+              "literal": [
+                "part_of",
+                "这场测验",
+                "本节课"
+              ]
+            },
+            {
+              "id": "loc:3",
+              "literal": [
+                "instance_of",
+                "本节课",
+                "实际课次"
+              ]
+            },
+            {
+              "id": "loc:4",
+              "literal": [
+                "happens",
+                "本节课"
+              ]
+            },
+            {
+              "id": "loc:5",
+              "literal": [
+                "ends_at",
+                "本节课",
+                600
+              ]
+            },
+            {
+              "id": "loc:6",
+              "literal": [
+                "starts_at",
+                "本节课",
+                300
+              ]
+            },
+            {
+              "id": "loc:7",
+              "literal": [
+                "starts_at",
+                "这场测验",
+                590
+              ]
+            },
+            {
+              "id": "loc:8",
+              "literal": [
+                "ends_at",
+                "这场测验",
+                601
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "reply": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          }
+        },
+        "starts-before-a-short-lesson": {
+          "facts": [
+            {
+              "id": "loc:0",
+              "literal": [
+                "instance_of",
+                "这场测验",
+                "实际测验"
+              ]
+            },
+            {
+              "id": "loc:1",
+              "literal": [
+                "happens",
+                "这场测验"
+              ]
+            },
+            {
+              "id": "loc:2",
+              "literal": [
+                "part_of",
+                "这场测验",
+                "本节课"
+              ]
+            },
+            {
+              "id": "loc:3",
+              "literal": [
+                "instance_of",
+                "本节课",
+                "实际课次"
+              ]
+            },
+            {
+              "id": "loc:4",
+              "literal": [
+                "happens",
+                "本节课"
+              ]
+            },
+            {
+              "id": "loc:5",
+              "literal": [
+                "ends_at",
+                "本节课",
+                600
+              ]
+            },
+            {
+              "id": "loc:6",
+              "literal": [
+                "starts_at",
+                "本节课",
+                500
+              ]
+            },
+            {
+              "id": "loc:7",
+              "literal": [
+                "starts_at",
+                "这场测验",
+                420
+              ]
+            },
+            {
+              "id": "loc:8",
+              "literal": [
+                "ends_at",
+                "这场测验",
+                600
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "reply": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          }
+        },
+        "belongs-to-a-different-lesson": {
+          "facts": [
+            {
+              "id": "loc:0",
+              "literal": [
+                "instance_of",
+                "这场测验",
+                "实际测验"
+              ]
+            },
+            {
+              "id": "loc:1",
+              "literal": [
+                "happens",
+                "这场测验"
+              ]
+            },
+            {
+              "id": "loc:2",
+              "literal": [
+                "part_of",
+                "这场测验",
+                "另一课次"
+              ]
+            },
+            {
+              "id": "loc:3",
+              "literal": [
+                "instance_of",
+                "本节课",
+                "实际课次"
+              ]
+            },
+            {
+              "id": "loc:4",
+              "literal": [
+                "happens",
+                "本节课"
+              ]
+            },
+            {
+              "id": "loc:5",
+              "literal": [
+                "ends_at",
+                "本节课",
+                600
+              ]
+            },
+            {
+              "id": "loc:6",
+              "literal": [
+                "starts_at",
+                "本节课",
+                300
+              ]
+            },
+            {
+              "id": "loc:7",
+              "literal": [
+                "starts_at",
+                "这场测验",
+                420
+              ]
+            },
+            {
+              "id": "loc:8",
+              "literal": [
+                "ends_at",
+                "这场测验",
+                600
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "reply": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "happens",
+                  "另一课次"
+                ],
+                [
+                  "instance_of",
+                  "另一课次",
+                  "实际课次"
+                ]
+              ]
+            }
+          }
+        },
+        "time-is-only-in-the-plan": {
+          "facts": [
+            {
+              "id": "loc:0",
+              "literal": [
+                "instance_of",
+                "这场测验",
+                "实际测验"
+              ]
+            },
+            {
+              "id": "loc:1",
+              "literal": [
+                "happens",
+                "这场测验"
+              ]
+            },
+            {
+              "id": "loc:2",
+              "literal": [
+                "part_of",
+                "这场测验",
+                "本节课"
+              ]
+            },
+            {
+              "id": "loc:3",
+              "literal": [
+                "instance_of",
+                "本节课",
+                "实际课次"
+              ]
+            },
+            {
+              "id": "loc:4",
+              "literal": [
+                "happens",
+                "本节课"
+              ]
+            },
+            {
+              "id": "loc:5",
+              "literal": [
+                "ends_at",
+                "本节课",
+                600
+              ]
+            },
+            {
+              "id": "loc:6",
+              "literal": [
+                "starts_at",
+                "本节课",
+                300
+              ]
+            },
+            {
+              "id": "loc:7",
+              "literal": [
+                "scheduled_for",
+                "这场测验",
+                "最后三分钟"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "reply": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          }
+        }
+      }
+    }
+  ]
+}

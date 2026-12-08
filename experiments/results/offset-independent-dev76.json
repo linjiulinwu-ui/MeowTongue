@@ -1,0 +1,770 @@
+{
+  "snapshot": "dev76 independent review",
+  "version": "0.2.0.dev75",
+  "date": "2026-12-02T14:24:25.298150+00:00",
+  "seed": null,
+  "model": "local reference engine",
+  "command": "python runs/language-dev76/offset-review/review_offset.py",
+  "pythonpath": [
+    "src",
+    "."
+  ],
+  "source": {
+    "id": "06-05",
+    "domain": "科研记录",
+    "kind": "时间关系",
+    "text": "读数在加热结束三分钟后取得。",
+    "source": "本次盲建任务场景"
+  },
+  "corpus_sha256": "894b49179e04033348b25b33c14fb091b3e8024f365bef9da3eb0a8a3e50909c",
+  "baseline_classification": "有损",
+  "agreement": {
+    "referents": [
+      "对应加热",
+      "该读数实际取得"
+    ],
+    "unit": "shared integer UTC seconds",
+    "conversion": "awlp.time_language.instant"
+  },
+  "statement": {
+    "version": 1,
+    "id": 76051,
+    "kind": "request",
+    "fields": {
+      "action": "open.language/1",
+      "value": {
+        "act": "assert",
+        "claim": [
+          "exists.open",
+          "?heat_end",
+          [
+            "ends_at",
+            "对应加热",
+            "?heat_end"
+          ],
+          [
+            "exists.open",
+            "?read_time",
+            [
+              "occurs_at",
+              "该读数实际取得",
+              "?read_time"
+            ],
+            [
+              "eq",
+              [
+                "add",
+                "?heat_end",
+                180
+              ],
+              "?read_time"
+            ]
+          ]
+        ]
+      },
+      "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+    }
+  },
+  "query_paraphrase": {
+    "act": "ask",
+    "ask": [
+      "exists.open",
+      "?heat_end",
+      [
+        "ends_at",
+        "对应加热",
+        "?heat_end"
+      ],
+      [
+        "exists.open",
+        "?read_time",
+        [
+          "occurs_at",
+          "该读数实际取得",
+          "?read_time"
+        ],
+        [
+          "eq",
+          [
+            "add",
+            "?heat_end",
+            180
+          ],
+          "?read_time"
+        ]
+      ]
+    ]
+  },
+  "cases": {
+    "same-events-3-minutes": {
+      "facts": [
+        {
+          "id": "sample:0",
+          "literal": [
+            "ends_at",
+            "对应加热",
+            1796219669
+          ]
+        },
+        {
+          "id": "sample:1",
+          "literal": [
+            "occurs_at",
+            "该读数实际取得",
+            1796219849
+          ]
+        }
+      ],
+      "expected_query": "true",
+      "query": {
+        "context": 76052,
+        "state": "true",
+        "value": {
+          "state": "true",
+          "support": [
+            "sample:0",
+            "sample:1"
+          ]
+        }
+      },
+      "assert_receipt": {
+        "context": 76051,
+        "state": "received",
+        "value": {
+          "act": "assert"
+        }
+      }
+    },
+    "early-1-second": {
+      "facts": [
+        {
+          "id": "sample:0",
+          "literal": [
+            "ends_at",
+            "对应加热",
+            1796219669
+          ]
+        },
+        {
+          "id": "sample:1",
+          "literal": [
+            "occurs_at",
+            "该读数实际取得",
+            1796219848
+          ]
+        }
+      ],
+      "expected_query": "unknown",
+      "query": {
+        "context": 76052,
+        "state": "unknown",
+        "value": {
+          "state": "unknown"
+        }
+      },
+      "assert_receipt": {
+        "context": 76051,
+        "state": "received",
+        "value": {
+          "act": "assert"
+        }
+      }
+    },
+    "late-1-second": {
+      "facts": [
+        {
+          "id": "sample:0",
+          "literal": [
+            "ends_at",
+            "对应加热",
+            1796219669
+          ]
+        },
+        {
+          "id": "sample:1",
+          "literal": [
+            "occurs_at",
+            "该读数实际取得",
+            1796219850
+          ]
+        }
+      ],
+      "expected_query": "unknown",
+      "query": {
+        "context": 76052,
+        "state": "unknown",
+        "value": {
+          "state": "unknown"
+        }
+      },
+      "assert_receipt": {
+        "context": 76051,
+        "state": "received",
+        "value": {
+          "act": "assert"
+        }
+      }
+    },
+    "wrong-unit-3-seconds": {
+      "facts": [
+        {
+          "id": "sample:0",
+          "literal": [
+            "ends_at",
+            "对应加热",
+            1796219669
+          ]
+        },
+        {
+          "id": "sample:1",
+          "literal": [
+            "occurs_at",
+            "该读数实际取得",
+            1796219672
+          ]
+        }
+      ],
+      "expected_query": "unknown",
+      "query": {
+        "context": 76052,
+        "state": "unknown",
+        "value": {
+          "state": "unknown"
+        }
+      },
+      "assert_receipt": {
+        "context": 76051,
+        "state": "received",
+        "value": {
+          "act": "assert"
+        }
+      }
+    },
+    "other-epoch-or-unconverted-units": {
+      "facts": [
+        {
+          "id": "sample:0",
+          "literal": [
+            "ends_at",
+            "对应加热",
+            1796219669
+          ]
+        },
+        {
+          "id": "sample:1",
+          "literal": [
+            "occurs_at",
+            "该读数实际取得",
+            1796219849000
+          ]
+        }
+      ],
+      "expected_query": "unknown",
+      "query": {
+        "context": 76052,
+        "state": "unknown",
+        "value": {
+          "state": "unknown"
+        }
+      },
+      "assert_receipt": {
+        "context": 76051,
+        "state": "received",
+        "value": {
+          "act": "assert"
+        }
+      }
+    },
+    "untyped-wrong-unit-cannot-be-detected": {
+      "facts": [
+        {
+          "id": "sample:0",
+          "literal": [
+            "ends_at",
+            "对应加热",
+            1000000
+          ]
+        },
+        {
+          "id": "sample:1",
+          "literal": [
+            "occurs_at",
+            "该读数实际取得",
+            1000180
+          ]
+        }
+      ],
+      "expected_query": "true",
+      "query": {
+        "context": 76052,
+        "state": "true",
+        "value": {
+          "state": "true",
+          "support": [
+            "sample:0",
+            "sample:1"
+          ]
+        }
+      },
+      "assert_receipt": {
+        "context": 76051,
+        "state": "received",
+        "value": {
+          "act": "assert"
+        }
+      }
+    },
+    "text-timestamps-not-normalized": {
+      "facts": [
+        {
+          "id": "sample:0",
+          "literal": [
+            "ends_at",
+            "对应加热",
+            "1000ms"
+          ]
+        },
+        {
+          "id": "sample:1",
+          "literal": [
+            "occurs_at",
+            "该读数实际取得",
+            "1180ms"
+          ]
+        }
+      ],
+      "expected_query": "error",
+      "query": {
+        "context": 76052,
+        "detail": "arithmetic requires integers"
+      },
+      "assert_receipt": {
+        "context": 76051,
+        "state": "received",
+        "value": {
+          "act": "assert"
+        }
+      }
+    },
+    "reversed-offset": {
+      "facts": [
+        {
+          "id": "sample:0",
+          "literal": [
+            "ends_at",
+            "对应加热",
+            1796219669
+          ]
+        },
+        {
+          "id": "sample:1",
+          "literal": [
+            "occurs_at",
+            "该读数实际取得",
+            1796219489
+          ]
+        }
+      ],
+      "expected_query": "unknown",
+      "query": {
+        "context": 76052,
+        "state": "unknown",
+        "value": {
+          "state": "unknown"
+        }
+      },
+      "assert_receipt": {
+        "context": 76051,
+        "state": "received",
+        "value": {
+          "act": "assert"
+        }
+      }
+    },
+    "around-heating-start": {
+      "facts": [
+        {
+          "id": "sample:0",
+          "literal": [
+            "starts_at",
+            "对应加热",
+            1796219669
+          ]
+        },
+        {
+          "id": "sample:1",
+          "literal": [
+            "ends_at",
+            "对应加热",
+            1796219729
+          ]
+        },
+        {
+          "id": "sample:2",
+          "literal": [
+            "occurs_at",
+            "该读数实际取得",
+            1796219849
+          ]
+        }
+      ],
+      "expected_query": "unknown",
+      "query": {
+        "context": 76052,
+        "state": "unknown",
+        "value": {
+          "state": "unknown"
+        }
+      },
+      "assert_receipt": {
+        "context": 76051,
+        "state": "received",
+        "value": {
+          "act": "assert"
+        }
+      }
+    },
+    "different-heating": {
+      "facts": [
+        {
+          "id": "sample:0",
+          "literal": [
+            "ends_at",
+            "另一轮加热",
+            1796219669
+          ]
+        },
+        {
+          "id": "sample:1",
+          "literal": [
+            "occurs_at",
+            "该读数实际取得",
+            1796219849
+          ]
+        }
+      ],
+      "expected_query": "unknown",
+      "query": {
+        "context": 76052,
+        "state": "unknown",
+        "value": {
+          "state": "unknown"
+        }
+      },
+      "assert_receipt": {
+        "context": 76051,
+        "state": "received",
+        "value": {
+          "act": "assert"
+        }
+      }
+    },
+    "different-reading": {
+      "facts": [
+        {
+          "id": "sample:0",
+          "literal": [
+            "ends_at",
+            "对应加热",
+            1796219669
+          ]
+        },
+        {
+          "id": "sample:1",
+          "literal": [
+            "occurs_at",
+            "另一条读数",
+            1796219849
+          ]
+        }
+      ],
+      "expected_query": "unknown",
+      "query": {
+        "context": 76052,
+        "state": "unknown",
+        "value": {
+          "state": "unknown"
+        }
+      },
+      "assert_receipt": {
+        "context": 76051,
+        "state": "received",
+        "value": {
+          "act": "assert"
+        }
+      }
+    },
+    "planned-reading": {
+      "facts": [
+        {
+          "id": "sample:0",
+          "literal": [
+            "ends_at",
+            "对应加热",
+            1796219669
+          ]
+        },
+        {
+          "id": "sample:1",
+          "literal": [
+            "scheduled_for",
+            "该读数实际取得",
+            1796219849
+          ]
+        }
+      ],
+      "expected_query": "unknown",
+      "query": {
+        "context": 76052,
+        "state": "unknown",
+        "value": {
+          "state": "unknown"
+        }
+      },
+      "assert_receipt": {
+        "context": 76051,
+        "state": "received",
+        "value": {
+          "act": "assert"
+        }
+      }
+    },
+    "planned-heating": {
+      "facts": [
+        {
+          "id": "sample:0",
+          "literal": [
+            "scheduled_for",
+            "对应加热",
+            1796219669
+          ]
+        },
+        {
+          "id": "sample:1",
+          "literal": [
+            "occurs_at",
+            "该读数实际取得",
+            1796219849
+          ]
+        }
+      ],
+      "expected_query": "unknown",
+      "query": {
+        "context": 76052,
+        "state": "unknown",
+        "value": {
+          "state": "unknown"
+        }
+      },
+      "assert_receipt": {
+        "context": 76051,
+        "state": "received",
+        "value": {
+          "act": "assert"
+        }
+      }
+    },
+    "no-evidence": {
+      "facts": [],
+      "expected_query": "unknown",
+      "query": {
+        "context": 76052,
+        "state": "unknown",
+        "value": {
+          "state": "unknown"
+        }
+      },
+      "assert_receipt": {
+        "context": 76051,
+        "state": "received",
+        "value": {
+          "act": "assert"
+        }
+      }
+    },
+    "only-negative-at-exact-instant": {
+      "facts": [
+        {
+          "id": "sample:0",
+          "literal": [
+            "ends_at",
+            "对应加热",
+            1796219669
+          ]
+        },
+        {
+          "id": "sample:1",
+          "literal": [
+            "not",
+            [
+              "occurs_at",
+              "该读数实际取得",
+              1796219849
+            ]
+          ]
+        }
+      ],
+      "expected_query": "unknown",
+      "query": {
+        "context": 76052,
+        "state": "unknown",
+        "value": {
+          "state": "unknown"
+        }
+      },
+      "assert_receipt": {
+        "context": 76051,
+        "state": "received",
+        "value": {
+          "act": "assert"
+        }
+      }
+    },
+    "conflicting-record-for-reading": {
+      "facts": [
+        {
+          "id": "sample:0",
+          "literal": [
+            "ends_at",
+            "对应加热",
+            1796219669
+          ]
+        },
+        {
+          "id": "sample:1",
+          "literal": [
+            "occurs_at",
+            "该读数实际取得",
+            1796219849
+          ]
+        },
+        {
+          "id": "sample:2",
+          "literal": [
+            "not",
+            [
+              "occurs_at",
+              "该读数实际取得",
+              1796219849
+            ]
+          ]
+        },
+        {
+          "id": "sample:3",
+          "literal": [
+            "occurs_at",
+            "该读数实际取得",
+            1796219850
+          ]
+        }
+      ],
+      "expected_query": "true",
+      "query": {
+        "context": 76052,
+        "state": "true",
+        "value": {
+          "state": "true",
+          "support": [
+            "sample:0",
+            "sample:1"
+          ]
+        }
+      },
+      "assert_receipt": {
+        "context": 76051,
+        "state": "received",
+        "value": {
+          "act": "assert"
+        }
+      },
+      "atomic_conflict": {
+        "context": 76053,
+        "state": "both",
+        "value": {
+          "state": "both",
+          "support": [
+            "sample:1"
+          ],
+          "refute": [
+            "sample:2"
+          ]
+        }
+      }
+    },
+    "conflicting-record-for-heating": {
+      "facts": [
+        {
+          "id": "sample:0",
+          "literal": [
+            "ends_at",
+            "对应加热",
+            1796219669
+          ]
+        },
+        {
+          "id": "sample:1",
+          "literal": [
+            "not",
+            [
+              "ends_at",
+              "对应加热",
+              1796219669
+            ]
+          ]
+        },
+        {
+          "id": "sample:2",
+          "literal": [
+            "occurs_at",
+            "该读数实际取得",
+            1796219849
+          ]
+        }
+      ],
+      "expected_query": "true",
+      "query": {
+        "context": 76052,
+        "state": "true",
+        "value": {
+          "state": "true",
+          "support": [
+            "sample:0",
+            "sample:2"
+          ]
+        }
+      },
+      "assert_receipt": {
+        "context": 76051,
+        "state": "received",
+        "value": {
+          "act": "assert"
+        }
+      },
+      "atomic_conflict": {
+        "context": 76053,
+        "state": "both",
+        "value": {
+          "state": "both",
+          "support": [
+            "sample:0"
+          ],
+          "refute": [
+            "sample:1"
+          ]
+        }
+      }
+    }
+  },
+  "semantic_acts": 1,
+  "canonical_packet_bytes": 258,
+  "original_speed_seconds": 196.02,
+  "model_tokens": null,
+  "wav_sha256": "1366dfbae18b0a505fdc96812c50d540e8f85f7caa0f5519c2365fb4205bfb25",
+  "admission": "eligible as exact expression with pre-shared referents and integer-second convention",
+  "evidence_limits": [
+    "Open existence reports an available positive witness. One-second differences and same-event denials do not locally close the time domain.",
+    "An atomic query reports conflicting evidence as both even when the open existence query returns true.",
+    "An unlabelled integer is interpreted under the shared time unit. The current packet cannot detect a sender violating that agreement.",
+    "An assertion receipt acknowledges the recovered speech act; belief revision and verification require separate evidence handling."
+  ]
+}

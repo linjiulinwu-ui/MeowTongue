@@ -1,0 +1,7 @@
+{
+  "predicates": {"quiet": 1, "occupied": 1, "bookable": 1},
+  "facts": [
+    {"id": "door-counter", "literal": ["not", ["occupied", "studio"]]},
+    {"id": "booking-policy", "literal": ["bookable", "studio"]}
+  ]
+}

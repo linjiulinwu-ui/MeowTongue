@@ -1,0 +1,632 @@
+{
+  "version": "0.2.0.dev80",
+  "date": "2026-12-02",
+  "seed": null,
+  "model": "local AWLP reference engine",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "runs/language-dev80/verify_replay.py"
+  ],
+  "volume": {
+    "numerator": 13800,
+    "denominator": 69000,
+    "percent": 20.0,
+    "reached_gates": [
+      10,
+      20
+    ],
+    "audited_gates": [
+      10,
+      20
+    ],
+    "pending_gates": []
+  },
+  "logic_quality_gate": {
+    "numerator": 53,
+    "denominator": 240,
+    "percent": 22.083333,
+    "reached_gates": [
+      10,
+      20
+    ],
+    "audited_gates": [
+      10,
+      20
+    ],
+    "pending_gates": []
+  },
+  "previous_sizes_preserved": {
+    "nouns": 11308,
+    "actions": 1278
+  },
+  "reproduced_evidence_evaluations": 67950,
+  "reproduced_sampled_wav_hashes": 40,
+  "conditional_acts": {
+    "requests": 3,
+    "evidence_replies": 52
+  },
+  "verified_volume_checkpoint": {
+    "catalog_hashes": {
+      "actions": "8962dbbc71995e47cd07c22ffbf01ba7abc51943593882987efaeac35d46bfe4",
+      "nouns": "90efcce798ba78ea5cf255224d342e50722615682196aa90ad55d12b56ebde6f"
+    },
+    "deduplication": {
+      "canonical labels": 13800,
+      "reviewed definitions": 13590,
+      "source definitions (n)": 12124,
+      "source definitions (v)": 1466,
+      "source sense IDs": 13590
+    },
+    "entry_count": 13800,
+    "format": "awlp.volume-checkpoint/1",
+    "logic_cases": [
+      {
+        "canonical_packet_bytes": 212,
+        "expected": "unknown",
+        "input": {
+          "domains": {
+            "items": [
+              "甲",
+              "乙"
+            ]
+          },
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "available",
+                "甲"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "not",
+                [
+                  "ready",
+                  "乙",
+                  "出库"
+                ]
+              ]
+            }
+          ]
+        },
+        "model_tokens": null,
+        "name": "same-item required",
+        "query": {
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "exists",
+                {
+                  "?item": "items"
+                },
+                [
+                  "and",
+                  [
+                    "available",
+                    "?item"
+                  ],
+                  [
+                    "not",
+                    [
+                      "ready",
+                      "?item",
+                      "出库"
+                    ]
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-domains": "673ac28943bf8bb04b39d2fedb07490d",
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          },
+          "id": 72,
+          "kind": "request",
+          "version": 1
+        },
+        "received": {
+          "need": [
+            [
+              "available",
+              "乙"
+            ],
+            [
+              "ready",
+              "甲",
+              "出库"
+            ]
+          ],
+          "state": "unknown"
+        },
+        "semantic_acts": 1
+      },
+      {
+        "canonical_packet_bytes": 212,
+        "expected": "unknown",
+        "input": {
+          "domains": {
+            "items": [
+              "甲",
+              "乙"
+            ]
+          },
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "available",
+                "甲"
+              ]
+            }
+          ]
+        },
+        "model_tokens": null,
+        "name": "missing outcome",
+        "query": {
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "exists",
+                {
+                  "?item": "items"
+                },
+                [
+                  "and",
+                  [
+                    "available",
+                    "?item"
+                  ],
+                  [
+                    "not",
+                    [
+                      "ready",
+                      "?item",
+                      "出库"
+                    ]
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-domains": "673ac28943bf8bb04b39d2fedb07490d",
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          },
+          "id": 73,
+          "kind": "request",
+          "version": 1
+        },
+        "received": {
+          "need": [
+            [
+              "available",
+              "乙"
+            ],
+            [
+              "ready",
+              "乙",
+              "出库"
+            ],
+            [
+              "ready",
+              "甲",
+              "出库"
+            ]
+          ],
+          "state": "unknown"
+        },
+        "semantic_acts": 1
+      },
+      {
+        "canonical_packet_bytes": 212,
+        "expected": "true",
+        "input": {
+          "domains": {
+            "items": [
+              "甲",
+              "乙"
+            ]
+          },
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "available",
+                "甲"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "not",
+                [
+                  "ready",
+                  "甲",
+                  "出库"
+                ]
+              ]
+            }
+          ]
+        },
+        "model_tokens": null,
+        "name": "explicit counterexample",
+        "query": {
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "exists",
+                {
+                  "?item": "items"
+                },
+                [
+                  "and",
+                  [
+                    "available",
+                    "?item"
+                  ],
+                  [
+                    "not",
+                    [
+                      "ready",
+                      "?item",
+                      "出库"
+                    ]
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-domains": "673ac28943bf8bb04b39d2fedb07490d",
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          },
+          "id": 74,
+          "kind": "request",
+          "version": 1
+        },
+        "received": {
+          "state": "true",
+          "support": [
+            "fact:0",
+            "fact:1"
+          ]
+        },
+        "semantic_acts": 1
+      },
+      {
+        "canonical_packet_bytes": 212,
+        "expected": "both",
+        "input": {
+          "domains": {
+            "items": [
+              "甲",
+              "乙"
+            ]
+          },
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "available",
+                "甲"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "ready",
+                "甲",
+                "出库"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "not",
+                [
+                  "ready",
+                  "甲",
+                  "出库"
+                ]
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "not",
+                [
+                  "available",
+                  "乙"
+                ]
+              ]
+            }
+          ]
+        },
+        "model_tokens": null,
+        "name": "conflicting outcome",
+        "query": {
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "exists",
+                {
+                  "?item": "items"
+                },
+                [
+                  "and",
+                  [
+                    "available",
+                    "?item"
+                  ],
+                  [
+                    "not",
+                    [
+                      "ready",
+                      "?item",
+                      "出库"
+                    ]
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-domains": "673ac28943bf8bb04b39d2fedb07490d",
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          },
+          "id": 75,
+          "kind": "request",
+          "version": 1
+        },
+        "received": {
+          "refute": [
+            "fact:1",
+            "fact:3"
+          ],
+          "state": "both",
+          "support": [
+            "fact:0",
+            "fact:2"
+          ]
+        },
+        "semantic_acts": 1
+      },
+      {
+        "canonical_packet_bytes": 212,
+        "expected": "false",
+        "input": {
+          "domains": {
+            "items": [
+              "甲",
+              "乙"
+            ]
+          },
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "available",
+                "甲"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "ready",
+                "甲",
+                "出库"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "not",
+                [
+                  "available",
+                  "乙"
+                ]
+              ]
+            }
+          ]
+        },
+        "model_tokens": null,
+        "name": "complete negative check",
+        "query": {
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "exists",
+                {
+                  "?item": "items"
+                },
+                [
+                  "and",
+                  [
+                    "available",
+                    "?item"
+                  ],
+                  [
+                    "not",
+                    [
+                      "ready",
+                      "?item",
+                      "出库"
+                    ]
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-domains": "673ac28943bf8bb04b39d2fedb07490d",
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          },
+          "id": 76,
+          "kind": "request",
+          "version": 1
+        },
+        "received": {
+          "refute": [
+            "fact:1",
+            "fact:2"
+          ],
+          "state": "false"
+        },
+        "semantic_acts": 1
+      },
+      {
+        "canonical_packet_bytes": 190,
+        "expected": "unknown",
+        "input": {
+          "domains": {
+            "items": [
+              "甲",
+              "乙"
+            ]
+          },
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "available",
+                "甲"
+              ]
+            }
+          ]
+        },
+        "model_tokens": null,
+        "name": "missing count member",
+        "query": {
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "count.exactly",
+                1,
+                {
+                  "?item": "items"
+                },
+                [
+                  "available",
+                  "?item"
+                ]
+              ]
+            },
+            "x-awlp-domains": "673ac28943bf8bb04b39d2fedb07490d",
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          },
+          "id": 77,
+          "kind": "request",
+          "version": 1
+        },
+        "received": {
+          "need": [
+            [
+              "available",
+              "乙"
+            ]
+          ],
+          "state": "unknown"
+        },
+        "semantic_acts": 1
+      },
+      {
+        "canonical_packet_bytes": 190,
+        "expected": "true",
+        "input": {
+          "domains": {
+            "items": [
+              "甲",
+              "乙"
+            ]
+          },
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "available",
+                "甲"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "not",
+                [
+                  "available",
+                  "乙"
+                ]
+              ]
+            }
+          ]
+        },
+        "model_tokens": null,
+        "name": "explicit nonmember",
+        "query": {
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "count.exactly",
+                1,
+                {
+                  "?item": "items"
+                },
+                [
+                  "available",
+                  "?item"
+                ]
+              ]
+            },
+            "x-awlp-domains": "673ac28943bf8bb04b39d2fedb07490d",
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          },
+          "id": 78,
+          "kind": "request",
+          "version": 1
+        },
+        "received": {
+          "state": "true",
+          "support": [
+            "fact:0",
+            "fact:1"
+          ]
+        },
+        "semantic_acts": 1
+      }
+    ],
+    "percent": 20,
+    "scope_counts": {
+      "actions": 1466,
+      "core": 210,
+      "nouns": 12124
+    },
+    "voice": {
+      "canonical_packet_bytes": 212,
+      "case": "conflicting outcome",
+      "file": "checkpoint-20.wav",
+      "model_tokens": null,
+      "original_speed_seconds": 174.9,
+      "received": {
+        "refute": [
+          "fact:1",
+          "fact:3"
+        ],
+        "state": "both",
+        "support": [
+          "fact:0",
+          "fact:2"
+        ]
+      },
+      "semantic_acts": 1,
+      "wav_sha256": "03f67d2842a36b2dc42c1f42aac8c5b5505ab6117fca41a1fdeeb9a70a6af68c"
+    }
+  },
+  "editorial_evidence_sha256": "61272d4d96c9cc1e04f00bc4bf4a7284dcd9c25f533f58aee0f06ccbaac1a9c4"
+}

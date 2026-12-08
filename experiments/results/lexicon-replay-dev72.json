@@ -1,0 +1,66 @@
+{
+  "version": "0.2.0.dev72",
+  "date": "2026-12-02",
+  "seed": null,
+  "model": "local AWLP reference engine",
+  "command": [
+    "python",
+    "runs/language-dev72/verify-replay.py"
+  ],
+  "scope": {
+    "numerator": 6569,
+    "denominator": 69000,
+    "percent": 9.52029,
+    "reached_gates": [],
+    "audited_gates": [],
+    "pending_gates": []
+  },
+  "catalog_hashes": {
+    "nouns": "5ab9c72cc5c2be4eb647283bc137c8120a40bc56ec4911a5bbbcb0ae8b087b11",
+    "actions": "144347fff531f75229e42fcb8c5c5ea8aad97ba59280bfdbe6ab7ff5b70d02b6"
+  },
+  "reproduced_fields": {
+    "nouns": [
+      "catalog_sha256",
+      "review_sha256",
+      "reviewed_senses",
+      "logic_quality_gate",
+      "noun_audit",
+      "typed_witness"
+    ],
+    "actions": [
+      "catalog_sha256",
+      "review_sha256",
+      "reviewed_senses",
+      "logic_quality_gate",
+      "action_audit",
+      "volume",
+      "checkpoint_audits"
+    ]
+  },
+  "preserved_nouns": 4151,
+  "preserved_actions": 490,
+  "reproduced_evidence_evaluations": 31795,
+  "reproduced_sampled_wav_hashes": 40,
+  "reproduced_preview_questions": 7,
+  "preview_voice": {
+    "file": "checkpoint-preview.wav",
+    "wav_sha256": "03f67d2842a36b2dc42c1f42aac8c5b5505ab6117fca41a1fdeeb9a70a6af68c",
+    "case": "conflicting outcome",
+    "received": {
+      "state": "both",
+      "support": [
+        "fact:0",
+        "fact:2"
+      ],
+      "refute": [
+        "fact:1",
+        "fact:3"
+      ]
+    },
+    "canonical_packet_bytes": 212,
+    "semantic_acts": 1,
+    "model_tokens": null,
+    "original_speed_seconds": 174.9
+  }
+}

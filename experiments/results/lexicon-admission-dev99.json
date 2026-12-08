@@ -1,0 +1,3562 @@
+{
+  "version": "0.2.0.dev99",
+  "date": "2026-12-04",
+  "seed": null,
+  "model": "pinned reference index",
+  "command": [
+    "python",
+    "experiments/admit_lexical_batch.py",
+    "runs/language-dev99/batch.json",
+    "--accept"
+  ],
+  "previous": 18631,
+  "next_gate": 20700,
+  "entry_count": 18916,
+  "checks": {
+    "canonical labels": 18916,
+    "source sense IDs": 18706,
+    "reviewed definitions": 18706,
+    "source definitions (n)": 15713,
+    "source definitions (v)": 2993
+  },
+  "counts_by_shard": {
+    "mapped-everyday": 214,
+    "translated-actions": 71
+  },
+  "source_sha256": {
+    "mapped-everyday": "4f8b6f5f94c1bf481ddbf441404373890a91194f82b5ce6c7a12a68627a9dd00",
+    "translated-actions": "e1dc67484b39656633a8577c3dd6b4c0e5f5a11d324137a18f87e262ac25828f"
+  },
+  "selected": [
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "外斜视",
+        "sense": "oewn-14581165-n",
+        "gloss": "两眼中至少一眼的视轴向外偏斜的斜视"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "多体性",
+        "sense": "oewn-14491430-n",
+        "gloss": "体细胞某种染色体比通常多出一条或数条的先天状态"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "多倍性",
+        "sense": "oewn-14594520-n",
+        "gloss": "细胞或生物具有超过两套完整染色体组的状态"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "多囊肾",
+        "sense": "oewn-14137668-n",
+        "gloss": "肾内形成众多囊肿并可出现肾脏增大的病变"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "多处理",
+        "sense": "oewn-13539343-n",
+        "gloss": "由两个或更多处理单元同时执行处理的方式"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "多布拉",
+        "sense": "oewn-13697696-n",
+        "gloss": "圣多美和普林西比采用的基本货币单位多布拉"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "多肌炎",
+        "sense": "oewn-14233117-n",
+        "gloss": "可出现肢体和颈部肌无力及肌肉症状的炎性肌病"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "多配偶",
+        "sense": "oewn-13990322-n",
+        "gloss": "在同一时期拥有一位以上配偶的状态或做法"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "大发作",
+        "sense": "oewn-14106850-n",
+        "gloss": "伴随失去意识和全身抽搐的一种发作"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "大夜班",
+        "sense": "oewn-15318203-n",
+        "gloss": "工作时间主要安排在深夜到清晨的轮班班次"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "大天使",
+        "sense": "oewn-09562294-n",
+        "gloss": "传说和宗教体系中地位高于通常天使的级别"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "大头盔",
+        "sense": "oewn-03515528-n",
+        "gloss": "盔体较大且重量由肩部支撑的旧式头盔"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "天师栗",
+        "sense": "oewn-12789129-n",
+        "gloss": "叶呈掌状、花序由白至红并结有光亮棕色大种子的一类树"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "太阳日",
+        "sense": "oewn-15180180-n",
+        "gloss": "地球相对太阳方向完成一周日常视运动所对应的时段"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "太阳月",
+        "sense": "oewn-15234112-n",
+        "gloss": "以回归年十二等份定义的一个太阳历月单位"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "失语症",
+        "sense": "oewn-14121056-n",
+        "gloss": "脑损伤所致的理解或使用口语及书面语言的障碍"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "失读症",
+        "sense": "oewn-14123125-n",
+        "gloss": "学习阅读或解读文字能力的障碍"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "头指数",
+        "sense": "oewn-13843038-n",
+        "gloss": "用颅骨最大宽度与最大长度之比表示的百分数"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "头虱病",
+        "sense": "oewn-14478127-n",
+        "gloss": "头皮和头发有头虱寄生的状态"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "头血肿",
+        "sense": "oewn-14341979-n",
+        "gloss": "新生儿出生期间受压相关的头皮下局限积血"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "奔马律",
+        "sense": "oewn-14135022-n",
+        "gloss": "因心动周期内出现额外声音而构成的心音节律"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "女性化",
+        "sense": "oewn-13500808-n",
+        "gloss": "出现或发展出所指女性型身体特征的过程"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "妄想症",
+        "sense": "oewn-14410754-n",
+        "gloss": "以妄想占重要位置的一类精神异常情况"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "妊娠期",
+        "sense": "oewn-15251010-n",
+        "gloss": "从胚胎形成到分娩之间的孕育时段"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "妨碍球",
+        "sense": "oewn-13950264-n",
+        "gloss": "高尔夫中对手球挡在己方球与球洞之间的局面"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "始祖马",
+        "sense": "oewn-02378514-n",
+        "gloss": "始新世一种已灭绝的早期马类动物，体型小且脚有多趾"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "委尔病",
+        "sense": "oewn-14297255-n",
+        "gloss": "人类钩端螺旋体病中的一种严重类型"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "子部件",
+        "sense": "oewn-13833552-n",
+        "gloss": "由一个更大的部件再分出的下一级构成件"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "字处理",
+        "sense": "oewn-13596131-n",
+        "gloss": "为撰写和编辑而处理、储存及输出文字内容的作业"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "孤立体",
+        "sense": "oewn-03592487-n",
+        "gloss": "因边界同周围隔开的岛状区域"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "安息日",
+        "sense": "oewn-15189797-n",
+        "gloss": "在所指宗教传统中指定用于休息和礼拜的周期性日子"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "宗主权",
+        "sense": "oewn-14467252-n",
+        "gloss": "宗主对附属政治实体所享有的地位或统辖权"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "室壁瘤",
+        "sense": "oewn-14131331-n",
+        "gloss": "心室壁出现局部异常扩张或向外隆起的病变"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "家禽病",
+        "sense": "oewn-14298407-n",
+        "gloss": "会发生在作为家禽饲养的鸟类身上的疾病"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "宽高比",
+        "sense": "oewn-13842756-n",
+        "gloss": "电视画面横向尺寸与纵向尺寸之比"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "富啡酸",
+        "sense": "oewn-14900029-n",
+        "gloss": "在各酸碱条件下均能溶于水的黄至黄棕色腐殖质组分"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "对抗剂",
+        "sense": "oewn-02717794-n",
+        "gloss": "能够抵销或弱化另一种药物作用的药剂"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "小古玩",
+        "sense": "oewn-02900975-n",
+        "gloss": "零散收藏且有小型珍玩性质的杂物"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "小型化",
+        "sense": "oewn-00361427-n",
+        "gloss": "把器件或物体按所指用途大幅缩小规模的过程"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "小帆桅",
+        "sense": "oewn-03225104-n",
+        "gloss": "位于帆船艏斜桅下方的一根撑杆"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "小帆船",
+        "sense": "oewn-03701779-n",
+        "gloss": "使用一面或多面斜桁帆的小型渔船"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "小水果",
+        "sense": "oewn-13156451-n",
+        "gloss": "尺寸较小的果实，尤其是集合果或聚合果中的单个小果"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "小灰蝶",
+        "sense": "oewn-02285555-n",
+        "gloss": "翅下有条纹的小型灰蝶中的几种"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "小烦恼",
+        "sense": "oewn-14430615-n",
+        "gloss": "影响程度较轻、引起些许不快的事情"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "小熊猫",
+        "sense": "oewn-02512446-n",
+        "gloss": "有红褐色毛、外观近似浣熊的小型亚洲哺乳动物"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "小竖琴",
+        "sense": "oewn-03704614-n",
+        "gloss": "古希腊曾用于伴奏的一类竖琴"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "小绢猴",
+        "sense": "oewn-02493738-n",
+        "gloss": "南美洲的一类小型绢毛猴，毛柔、长尾不用于抓握"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "小脓疮",
+        "sense": "oewn-14357527-n",
+        "gloss": "皮肤上体积较小且内含脓的发炎隆起"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "尺烛光",
+        "sense": "oewn-13661850-n",
+        "gloss": "一烛光强的点光源在一英尺距离上垂直照射所产生的照度单位"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "尿少症",
+        "sense": "oewn-14530750-n",
+        "gloss": "尿液生成量比正常范围明显偏低的一种状态"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "尿路病",
+        "sense": "oewn-14596741-n",
+        "gloss": "发生在排出尿液的通路上的病理状态"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "尿道炎",
+        "sense": "oewn-14591002-n",
+        "gloss": "发生在尿道组织的炎症"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "展示地",
+        "sense": "oewn-14539684-n",
+        "gloss": "适合把事物展示出来并能充分表现其特点的场所"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "左外野",
+        "sense": "oewn-03659700-n",
+        "gloss": "棒球场从捕手看位于左侧的外场区域"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "巨大症",
+        "sense": "oewn-14391693-n",
+        "gloss": "身体生长呈异常过度巨大的一种状态"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "巴波亚",
+        "sense": "oewn-13686258-n",
+        "gloss": "巴拿马货币基本计价单位巴波亚"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "市盈率",
+        "sense": "oewn-13846552-n",
+        "gloss": "股票每股价格与对应口径每股收益之比"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "布氏数",
+        "sense": "oewn-13631191-n",
+        "gloss": "以布氏硬度测量方法得到的材料硬度数值"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "常衡制",
+        "sense": "oewn-13738026-n",
+        "gloss": "以十六盎司为一磅的常用英美重量体系"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "干燥剂",
+        "sense": "oewn-14803955-n",
+        "gloss": "以促进干燥或移去水分为作用的物质"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "干衡制",
+        "sense": "oewn-13636317-n",
+        "gloss": "用于按容量计量谷物或类似干货的量制"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "平方码",
+        "sense": "oewn-13634420-n",
+        "gloss": "面积恰为边长一码的正方形面积的单位"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "平方米",
+        "sense": "oewn-13634537-n",
+        "gloss": "面积等于边长一米的正方形面积的计量单位"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "并发症",
+        "sense": "oewn-14097523-n",
+        "gloss": "在另一病症过程中伴随发生或由其引起的疾病或异常"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "幻觉症",
+        "sense": "oewn-14398646-n",
+        "gloss": "持续出现幻觉的一种心理状态"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "床踏板",
+        "sense": "oewn-03384307-n",
+        "gloss": "组成床架并立于脚端的板状构件"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "应急物",
+        "sense": "oewn-03649562-n",
+        "gloss": "临时拼成、用于解决眼前使用需要的安排或物件"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "延期费",
+        "sense": "oewn-13345449-n",
+        "gloss": "因船舶、货车或货运延迟超过既定安排而收取的补偿费用"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "开发区",
+        "sense": "oewn-08566645-n",
+        "gloss": "经过开发并用来承担某项规划用途的地段"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "异域性",
+        "sense": "oewn-13982575-n",
+        "gloss": "亲缘相近的生物群分布在互不重叠的地理区域的情形"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "弓鳍鱼",
+        "sense": "oewn-02641717-n",
+        "gloss": "有细长身体及很长背鳍的一类原始食肉淡水鱼"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "引火物",
+        "sense": "oewn-14892922-n",
+        "gloss": "取一小份即可较容易点燃，以帮助使煤等主燃料着火的材料"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "微弧度",
+        "sense": "oewn-13632983-n",
+        "gloss": "一弧度的百万分之一所对应的角度单位"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "微高斯",
+        "sense": "oewn-13660185-n",
+        "gloss": "一高斯的百万分之一所对应的磁通密度单位"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "心压塞",
+        "sense": "oewn-14532180-n",
+        "gloss": "液体大量积在心包内导致心脏受到机械压迫的状态"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "心肌病",
+        "sense": "oewn-14134448-n",
+        "gloss": "发生在心肌组织本身的疾病"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "心腐病",
+        "sense": "oewn-14304141-n",
+        "gloss": "植物中部组织出现腐败的一类病变，在树体尤其可见"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "心身症",
+        "sense": "oewn-14409880-n",
+        "gloss": "心理异常伴随实际身体症状的一类情况"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "急弯处",
+        "sense": "oewn-03273381-n",
+        "gloss": "道路或河流转向幅度较突出的狭小路段或河段"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "恐慌症",
+        "sense": "oewn-14404654-n",
+        "gloss": "以没有可预知规律的反复惊恐发作为特征的一类焦虑障碍"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "恐犬症",
+        "sense": "oewn-14408487-n",
+        "gloss": "对狗产生显著异常恐惧的一种情况"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "恒星年",
+        "sense": "oewn-15233694-n",
+        "gloss": "以远处恒星作参照，地球绕太阳运行一周的时间"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "恒星月",
+        "sense": "oewn-15233970-n",
+        "gloss": "月球相对恒星连续达到同一方向所间隔的时间"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "恙螨病",
+        "sense": "oewn-14478454-n",
+        "gloss": "螨类幼体在所指宿主上寄生的一种状态"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "憩室病",
+        "sense": "oewn-14055962-n",
+        "gloss": "结肠壁出现多个向外膨出的憩室的状态"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "截肢术",
+        "sense": "oewn-00667593-n",
+        "gloss": "在外科操作中去除四肢全部或一段的手术"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "手球场",
+        "sense": "oewn-03488071-n",
+        "gloss": "按照所指手球比赛的运动规则使用的球场"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "扎伊尔",
+        "sense": "oewn-13732548-n",
+        "gloss": "扎伊尔时期采用的主货币单位扎伊尔"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "批处理",
+        "sense": "oewn-13459075-n",
+        "gloss": "把多项计算机程序或任务集中后依批次执行的方式"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "抑制物",
+        "sense": "oewn-14748597-n",
+        "gloss": "能够使所指活动减慢或停止的一类物质"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "抗炎药",
+        "sense": "oewn-02724463-n",
+        "gloss": "以减少炎症表现为作用目标的一类药品"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "抛物面",
+        "sense": "oewn-13919695-n",
+        "gloss": "在一组平行方向的截面呈抛物线的一类二次曲面"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "拆车场",
+        "sense": "oewn-03029324-n",
+        "gloss": "把盗来的车拆成零件的一类场所"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "拇囊炎",
+        "sense": "oewn-14339779-n",
+        "gloss": "大脚趾第一个关节附近的滑囊发生的疼痛性肿胀"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "拟人论",
+        "sense": "oewn-05775383-n",
+        "gloss": "把人类外形或人类特征赋予事物或神祇的一种表现方式"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "捐助物",
+        "sense": "oewn-13291283-n",
+        "gloss": "以捐助方式交付的资金、物件或帮助"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "捐赠人",
+        "sense": "oewn-10045783-n",
+        "gloss": "献出本人血液、组织或器官供另一人医疗使用的一方"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "捕获量",
+        "sense": "oewn-13777962-n",
+        "gloss": "在指定捕获行动中实际捕获对象的数量"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "损耗率",
+        "sense": "oewn-15301293-n",
+        "gloss": "尺寸或数量经过一段变化后缩减的速率"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "接近球",
+        "sense": "oewn-00574305-n",
+        "gloss": "高尔夫中为把球打上果岭而打出的短距离球"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "控诉者",
+        "sense": "oewn-09781808-n",
+        "gloss": "提出使另一方承担罪责或过失指控的人"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "支配权",
+        "sense": "oewn-14466399-n",
+        "gloss": "银行为可开支票的账户配发、装有相应支票的簿册"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "收割量",
+        "sense": "oewn-13781698-n",
+        "gloss": "在所指收割期实际收取的作物数量"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "收获月",
+        "sense": "oewn-15202443-n",
+        "gloss": "法国革命历中季节与收割相关的第十个月"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "收藏品",
+        "sense": "oewn-03073217-n",
+        "gloss": "被认为值得纳入个人或机构收藏的物件"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "改正量",
+        "sense": "oewn-13778097-n",
+        "gloss": "为提高科学测算准确度而在读数中加上或减去的量"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "放大率",
+        "sense": "oewn-13845207-n",
+        "gloss": "同一尺度下成像大小与实际对象大小的比值"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "敏感化",
+        "sense": "oewn-13575546-n",
+        "gloss": "对特定事件或情形发展出明显更敏感反应的过程"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "数据率",
+        "sense": "oewn-15301945-n",
+        "gloss": "数字装置实际处理数字信息时，每单位时间处理的数据量"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "新月形",
+        "sense": "oewn-13918910-n",
+        "gloss": "类似初弦或末弦之月的细弯形轮廓"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "方位角",
+        "sense": "oewn-13916195-n",
+        "gloss": "在约定水平坐标中从基准方向量到目标垂直面方向的角"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "旋转轴",
+        "sense": "oewn-02767619-n",
+        "gloss": "转动物体围绕其发生旋转的轴线"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "无反射",
+        "sense": "oewn-14429869-n",
+        "gloss": "可检验的一种或多种反射动作未能出现的状态"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "日记账",
+        "sense": "oewn-13426339-n",
+        "gloss": "按经济交易发生顺序登记入账的簿册"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "星球日",
+        "sense": "oewn-15233336-n",
+        "gloss": "以一颗给定行星绕自身轴转一周定义的时段"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "智能卡",
+        "sense": "oewn-13398176-n",
+        "gloss": "内部含微处理器并可用卡片发起所需操作的卡"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "最大量",
+        "sense": "oewn-13798337-n",
+        "gloss": "在给定条件下可达到的数量上界"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "有机体",
+        "sense": "oewn-00004475-n",
+        "gloss": "拥有或能够发展出独立生命活动能力的生物单位"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "服务费",
+        "sense": "oewn-13346869-n",
+        "gloss": "商家按账单的一定比例附加收取的服务报酬"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "木醋酸",
+        "sense": "oewn-14887477-n",
+        "gloss": "木材干馏后形成并含醋酸等成分的红棕色液体"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "未成熟",
+        "sense": "oewn-14449378-n",
+        "gloss": "没有达到适用成熟阶段的状态"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "机会期",
+        "sense": "oewn-15325026-n",
+        "gloss": "按目标事物的起讫条件评估为适合开始或结束的时段"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "杂合性",
+        "sense": "oewn-14593089-n",
+        "gloss": "同一基因座上两个等位基因形式不相同的状态"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "杠铃片",
+        "sense": "oewn-04578578-n",
+        "gloss": "在体能训练时用作增重但可与杠杆分离的片状器材"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "杯子形",
+        "sense": "oewn-13916387-n",
+        "gloss": "上端敞开、内部朝底部凹入的杯状外形"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "极大化",
+        "sense": "oewn-00367892-n",
+        "gloss": "把目标数量或条件提高到所允许最高程度的过程"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "极性化",
+        "sense": "oewn-14025594-n",
+        "gloss": "所指对象具有极性或获得极性的状态"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "枯叶病",
+        "sense": "oewn-14305760-n",
+        "gloss": "使植物叶面呈现灼焦样病变的一类植物病"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "标准化",
+        "sense": "oewn-13961473-n",
+        "gloss": "适用范围内相关规范已经建立并趋于统一的状态"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "核子数",
+        "sense": "oewn-13737719-n",
+        "gloss": "原子核内的质子数与中子数之和"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "根腐病",
+        "sense": "oewn-14305494-n",
+        "gloss": "由多种真菌等因素引起植物根部衰败腐烂的一类病害"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "格式化",
+        "sense": "oewn-06649331-n",
+        "gloss": "按预先指定的规格编排信息或数据的过程"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "格氏病",
+        "sense": "oewn-14144540-n",
+        "gloss": "可表现甲状腺功能异常及眼球突出的一类病症"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "桥接物",
+        "sense": "oewn-13815542-n",
+        "gloss": "形状或功能类似桥、可在两部分之间形成联系的物件"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "桥本病",
+        "sense": "oewn-14244480-n",
+        "gloss": "由自身免疫作用累及甲状腺的一类疾病"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "植物病",
+        "sense": "oewn-14300438-n",
+        "gloss": "影响植物正常功能的一类病害"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "止吐剂",
+        "sense": "oewn-02722661-n",
+        "gloss": "用于预防或缓解恶心及呕吐的药剂"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "止咳剂",
+        "sense": "oewn-02728167-n",
+        "gloss": "用于压制或缓解咳嗽症状的药剂"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "止泻药",
+        "sense": "oewn-02722205-n",
+        "gloss": "用于控制或止住腹泻的药剂"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "止痒剂",
+        "sense": "oewn-02726416-n",
+        "gloss": "用于预防或缓解瘙痒的物质"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "止痛药",
+        "sense": "oewn-02710542-n",
+        "gloss": "以减轻疼痛为用途的药物"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "正常眼",
+        "sense": "oewn-14120439-n",
+        "gloss": "按眼科屈光标准能把图像清晰聚焦的正常眼"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "死亡率",
+        "sense": "oewn-15302104-n",
+        "gloss": "区域人群在给定时间内的死亡人数与该地区人口之比"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "残余物",
+        "sense": "oewn-13833396-n",
+        "gloss": "主要部分不再存在后剩下的小段或小份"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "比塞塔",
+        "sense": "oewn-13712863-n",
+        "gloss": "西班牙在使用欧元以前曾用的基本货币单位比塞塔"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "毫居里",
+        "sense": "oewn-13666944-n",
+        "gloss": "一居里的千分之一所对应的放射性活度单位"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "毫弧度",
+        "sense": "oewn-13633127-n",
+        "gloss": "一弧度的千分之一所对应的角距离单位"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "气元素",
+        "sense": "oewn-14866873-n",
+        "gloss": "古希腊四元素理论中的空气元素概念"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "氟中毒",
+        "sense": "oewn-14092010-n",
+        "gloss": "摄入氟相关物质过量后出现的一种中毒状态"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "氢原子",
+        "sense": "oewn-14664934-n",
+        "gloss": "化学元素氢的一个原子"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "氮平衡",
+        "sense": "oewn-14041342-n",
+        "gloss": "给定体系摄入的氮量与排出的氮量之间的平衡"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "水平物",
+        "sense": "oewn-13850894-n",
+        "gloss": "平行于所取水平基准面放置或延展的物件"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "水手领",
+        "sense": "oewn-03136082-n",
+        "gloss": "在肩部高度沿两肩间较直伸开的领口形式"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "水污染",
+        "sense": "oewn-14542422-n",
+        "gloss": "江河、湖泊等水体因污染而导致水质受损的状况"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "水脑症",
+        "sense": "oewn-14489352-n",
+        "gloss": "脑室等部位脑脊液异常聚集的一种状态"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "水蒸汽",
+        "sense": "oewn-15080009-n",
+        "gloss": "在较低温度下仍能以气相分散到空气中的水"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "汽油税",
+        "sense": "oewn-13337927-n",
+        "gloss": "按售出汽油的计量体积征收的一种税"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "沉淀剂",
+        "sense": "oewn-15021960-n",
+        "gloss": "使溶液中目标物质形成析出沉淀的试剂"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "没收物",
+        "sense": "oewn-13322197-n",
+        "gloss": "因处罚而丧失所有或控制的物件"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "治疗法",
+        "sense": "oewn-04081594-n",
+        "gloss": "以医治疾病或缓解疼痛为目的的手段"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "注册簿",
+        "sense": "oewn-13433494-n",
+        "gloss": "用于依规定登入名称或事务记录的簿册"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "注射剂",
+        "sense": "oewn-14873385-n",
+        "gloss": "其适用给法为注射入组织等部位的溶液制剂"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "洗眼药",
+        "sense": "oewn-03314159-n",
+        "gloss": "用于清洁或冲洗眼部的液体制品"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "流通数",
+        "sense": "oewn-13613801-n",
+        "gloss": "图书馆在指定统计期内发生的图书借出数量"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "流通股",
+        "sense": "oewn-13357383-n",
+        "gloss": "已发行且公众能够在市场买卖的股份"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "测听术",
+        "sense": "oewn-06070282-n",
+        "gloss": "通过指定方法正式测量听觉能力的操作"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "海盗旗",
+        "sense": "oewn-02850247-n",
+        "gloss": "用于标示海盗船身份、常以头骨图案示意的旗帜"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "淀粉质",
+        "sense": "oewn-15079429-n",
+        "gloss": "主要由淀粉组成的无氮类食物成分或类似淀粉的物质"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "淋巴瘤",
+        "sense": "oewn-14265450-n",
+        "gloss": "从淋巴组织产生、通常具有恶性的一类肿瘤"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "渐速音",
+        "sense": "oewn-15289537-n",
+        "gloss": "音乐速度在一段演奏中逐渐加快的变化"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "游乐园",
+        "sense": "oewn-08511241-n",
+        "gloss": "配置游戏摊位或节目供人消遣游玩的商业公园"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "游艺会",
+        "sense": "oewn-00520389-n",
+        "gloss": "带小表演、游戏或游乐设施并巡回举办的娱乐活动"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "溅出量",
+        "sense": "oewn-13785946-n",
+        "gloss": "所指物料因飞溅或溢洒实际离开原处的数量"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "瓦特时",
+        "sense": "oewn-13749443-n",
+        "gloss": "一瓦功率持续一小时对应的能量，相当于三千六百焦耳"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "立方码",
+        "sense": "oewn-13639357-n",
+        "gloss": "体积等于边长一码的立方体体积的单位"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "刚特测链",
+        "sense": "oewn-13674772-n",
+        "gloss": "等于二十二码的旧式测量用长度单位"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "工程测链",
+        "sense": "oewn-13674879-n",
+        "gloss": "等于一百英尺的工程测量长度单位"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "平方英尺",
+        "sense": "oewn-13634303-n",
+        "gloss": "面积等于边长一英尺的正方形面积的单位"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "电子伏特",
+        "sense": "oewn-13748012-n",
+        "gloss": "一个元电荷经过一伏电势差所对应的能量单位"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "宽扎",
+        "sense": "oewn-13706037-n",
+        "gloss": "安哥拉使用过的基本货币单位宽扎"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "埃及磅",
+        "sense": "oewn-13716122-n",
+        "gloss": "埃及使用过的基本货币单位埃及磅"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "斐济元",
+        "sense": "oewn-13695283-n",
+        "gloss": "斐济使用过的基本货币单位斐济元"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "苏丹磅",
+        "sense": "oewn-13717525-n",
+        "gloss": "苏丹使用过的基本货币单位苏丹磅"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "达拉西",
+        "sense": "oewn-13690266-n",
+        "gloss": "冈比亚使用过的基本货币单位达拉西"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "雷亚尔",
+        "sense": "oewn-13690013-n",
+        "gloss": "巴西使用过的基本货币单位雷亚尔"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "冰岛克朗",
+        "sense": "oewn-13704098-n",
+        "gloss": "冰岛使用过的基本货币单位冰岛克朗"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "印尼卢比",
+        "sense": "oewn-13727779-n",
+        "gloss": "印度尼西亚使用过的基本货币单位印尼卢比"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "印度卢比",
+        "sense": "oewn-13725909-n",
+        "gloss": "印度使用过的基本货币单位印度卢比"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "圭亚那元",
+        "sense": "oewn-13695467-n",
+        "gloss": "圭亚那使用过的基本货币单位圭亚那元"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "巴哈马元",
+        "sense": "oewn-13694182-n",
+        "gloss": "巴哈马使用过的基本货币单位巴哈马元"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "挪威克朗",
+        "sense": "oewn-13705076-n",
+        "gloss": "挪威使用过的基本货币单位挪威克朗"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "新西兰元",
+        "sense": "oewn-13695948-n",
+        "gloss": "新西兰使用过的基本货币单位新西兰元"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "格里夫那",
+        "sense": "oewn-13725256-n",
+        "gloss": "乌克兰使用过的基本货币单位格里夫那"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "梅迪卡尔",
+        "sense": "oewn-13710916-n",
+        "gloss": "莫桑比克使用过的基本货币单位梅迪卡尔"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "牙买加元",
+        "sense": "oewn-13695659-n",
+        "gloss": "牙买加使用过的基本货币单位牙买加元"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "瑞典克朗",
+        "sense": "oewn-13704435-n",
+        "gloss": "瑞典使用过的基本货币单位瑞典克朗"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "瑞士法郎",
+        "sense": "oewn-13700921-n",
+        "gloss": "瑞士使用过的基本货币单位瑞士法郎"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "里兰基尼",
+        "sense": "oewn-13708242-n",
+        "gloss": "斯威士兰（今称埃斯瓦蒂尼）使用过的基本货币单位里兰基尼"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "阿富汗尼",
+        "sense": "oewn-13685334-n",
+        "gloss": "阿富汗使用过的基本货币单位阿富汗尼"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "黎巴嫩磅",
+        "sense": "oewn-13717041-n",
+        "gloss": "黎巴嫩使用过的基本货币单位黎巴嫩磅"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "乌干达先令",
+        "sense": "oewn-13729451-n",
+        "gloss": "乌干达使用过的基本货币单位乌干达先令"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "也门里亚尔",
+        "sense": "oewn-13719610-n",
+        "gloss": "也门使用过的基本货币单位也门里亚尔"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "利比里亚元",
+        "sense": "oewn-13695852-n",
+        "gloss": "利比里亚使用过的基本货币单位利比里亚元"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "卢旺达法郎",
+        "sense": "oewn-13700694-n",
+        "gloss": "卢旺达使用过的基本货币单位卢旺达法郎"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "吉布提法郎",
+        "sense": "oewn-13699797-n",
+        "gloss": "吉布提使用过的基本货币单位吉布提法郎"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "塞舌尔卢比",
+        "sense": "oewn-13727258-n",
+        "gloss": "塞舌尔使用过的基本货币单位塞舌尔卢比"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "奥斯特拉尔",
+        "sense": "oewn-13685667-n",
+        "gloss": "历史时期的阿根廷使用过的基本货币单位奥斯特拉尔"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "尼泊尔卢比",
+        "sense": "oewn-13727002-n",
+        "gloss": "尼泊尔使用过的基本货币单位尼泊尔卢比"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "布隆迪法郎",
+        "sense": "oewn-13699214-n",
+        "gloss": "布隆迪使用过的基本货币单位布隆迪法郎"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "开曼群岛元",
+        "sense": "oewn-13695072-n",
+        "gloss": "开曼群岛使用过的基本货币单位开曼群岛元"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "索马里先令",
+        "sense": "oewn-13728969-n",
+        "gloss": "索马里使用过的基本货币单位索马里先令"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "阿曼里亚尔",
+        "sense": "oewn-13719239-n",
+        "gloss": "阿曼使用过的基本货币单位阿曼里亚尔"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "卡塔尔里亚尔",
+        "sense": "oewn-13720432-n",
+        "gloss": "卡塔尔使用过的基本货币单位卡塔尔里亚尔"
+      }
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "坦桑尼亚先令",
+        "sense": "oewn-13729211-n",
+        "gloss": "坦桑尼亚使用过的基本货币单位坦桑尼亚先令"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "付诸实行",
+        "sense": "oewn-01644397-v",
+        "roles": "agent,patient",
+        "gloss": "把已提出的安排、设想或目标实际投入实施",
+        "source_lemma": "accomplish",
+        "source_definition": "put in effect",
+        "source_parent": "oewn-00485097-v",
+        "source_parent_definition": "come or bring to a finish or an end",
+        "contrast": "只答应做而没有任何行动不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "汇聚增多",
+        "sense": "oewn-00158612-v",
+        "roles": "agent",
+        "gloss": "由于持续汇集外部成分而使原有储量增长",
+        "source_lemma": "accumulate",
+        "source_definition": "increase in amount by collecting or gathering",
+        "source_parent": "oewn-00156409-v",
+        "source_parent_definition": "become bigger or greater in amount",
+        "contrast": "单件体积膨胀但没有新材料加入不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "裁定终结",
+        "sense": "oewn-00700621-v",
+        "roles": "agent,patient",
+        "gloss": "作出有决定性的裁断，使所处理的争议有明确结论",
+        "source_lemma": "adjudicate",
+        "source_definition": "bring to an end; settle conclusively",
+        "source_parent": "oewn-00353480-v",
+        "source_parent_definition": "bring to an end or halt",
+        "contrast": "举行听证但保留裁断不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "添补细节",
+        "sense": "oewn-00958437-v",
+        "roles": "agent,patient",
+        "gloss": "往原有叙述、设计或方案中加入原来没有的细节",
+        "source_lemma": "aggrandise",
+        "source_definition": "add details to",
+        "source_parent": "oewn-00841513-v",
+        "source_parent_definition": "to enlarge beyond bounds or the truth",
+        "contrast": "只加大字体没有补进内容"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "成为先兆",
+        "sense": "oewn-00343295-v",
+        "roles": "agent,patient",
+        "gloss": "先于后续现象出现并可被视为其预示",
+        "source_lemma": "anticipate",
+        "source_definition": "be a forerunner of or occur earlier than",
+        "source_parent": "oewn-00340744-v",
+        "source_parent_definition": "come to pass",
+        "contrast": "后续现象出现后才做的记录没有先导关系"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "逐渐同化",
+        "sense": "oewn-00159450-v",
+        "roles": "agent",
+        "gloss": "随时间变得更接近所处环境的样貌或方式",
+        "source_lemma": "assimilate",
+        "source_definition": "become similar to one's environment",
+        "source_parent": "oewn-00150107-v",
+        "source_parent_definition": "adapt or conform oneself to new or different conditions",
+        "contrast": "搬到新环境即刻保持原样不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "乘汽车出行",
+        "sense": "oewn-01934709-v",
+        "roles": "agent",
+        "gloss": "通过坐汽车从一处移动到另一处",
+        "source_lemma": "automobile",
+        "source_definition": "travel in an automobile",
+        "source_parent": "oewn-01839438-v",
+        "source_parent_definition": "change location; move, travel, or proceed, also metaphorically",
+        "contrast": "留在停着的车里并未完成交通移动"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "做无益工",
+        "sense": "oewn-02452112-v",
+        "roles": "agent",
+        "gloss": "做琐碎或浪费投入而没有有价值产出的一类工作",
+        "source_lemma": "boondoggle",
+        "source_definition": "do useless, wasteful, or trivial work",
+        "source_parent": "oewn-02418610-v",
+        "source_parent_definition": "exert oneself by doing mental or physical work for a purpose or out of necessity; work",
+        "contrast": "投入虽大但推进主要目标的工作不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "以奶瓶喂养",
+        "sense": "oewn-01189804-v",
+        "roles": "agent,patient",
+        "gloss": "用奶瓶把液体食物喂给婴幼儿",
+        "source_lemma": "bottlefeed",
+        "source_definition": "feed (infants) with a bottle",
+        "source_parent": "oewn-01180862-v",
+        "source_parent_definition": "give food to",
+        "contrast": "用小匙把食物送入口中所用器具不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "下触地面",
+        "sense": "oewn-01241064-v",
+        "roles": "agent",
+        "gloss": "由下落或下降而实际接触地面",
+        "source_lemma": "bottom out",
+        "source_definition": "hit the ground",
+        "source_parent": "oewn-01238728-v",
+        "source_parent_definition": "hit against; come into sudden contact with",
+        "contrast": "靠近地表但仍悬空不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "删改不雅处",
+        "sense": "oewn-00201398-v",
+        "roles": "agent,patient",
+        "gloss": "因为认为作品中部分内容不雅而删除或改写它",
+        "source_lemma": "bowdlerise",
+        "source_definition": "edit by omitting or modifying parts considered indelicate",
+        "source_parent": "oewn-00244786-v",
+        "source_parent_definition": "reduce in scope while retaining essential elements",
+        "contrast": "仅统一用字和标点没有这一动机"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "集中构思",
+        "sense": "oewn-00631885-v",
+        "roles": "agent,patient",
+        "gloss": "集中思考一个问题以寻求解决办法",
+        "source_lemma": "brainstorm",
+        "source_definition": "try to solve a problem by thinking intensely about it",
+        "source_parent": "oewn-00630153-v",
+        "source_parent_definition": "use or exercise the mind or one's power of reason in order to make inferences, decisions, or arrive at a solution or judgments",
+        "contrast": "未经思考只随机挑出一条回答不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "情绪失控",
+        "sense": "oewn-01788114-v",
+        "roles": "agent",
+        "gloss": "原先能够控制的强烈情绪失去自我控制",
+        "source_lemma": "break down",
+        "source_definition": "lose control of one's emotions",
+        "source_parent": "oewn-00010428-v",
+        "source_parent_definition": "behave in a certain manner; show a certain behavior; conduct or comport oneself",
+        "contrast": "平静地陈述不愉快经历没有失控"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "突然说出",
+        "sense": "oewn-00988449-v",
+        "roles": "agent,patient",
+        "gloss": "没有预先铺开而自然地脱口表达一段话",
+        "source_lemma": "break into",
+        "source_definition": "express or utter spontaneously",
+        "source_parent": "oewn-00985856-v",
+        "source_parent_definition": "express audibly; utter sounds (not necessarily words)",
+        "contrast": "照准备好的稿子逐字念出不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "放声大笑",
+        "sense": "oewn-00032407-v",
+        "roles": "agent",
+        "gloss": "不加克制地发出响亮的笑声",
+        "source_lemma": "cachinnate",
+        "source_definition": "laugh loudly and in an unrestrained way",
+        "source_parent": "oewn-00031813-v",
+        "source_parent_definition": "produce laughter",
+        "contrast": "闭口缓和地微笑不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "抑扬吟诵",
+        "sense": "oewn-01051609-v",
+        "roles": "agent,patient",
+        "gloss": "用带曲调或节奏起伏的方式诵读所指文字",
+        "source_lemma": "cantillate",
+        "source_definition": "recite with musical intonation; recite as a chant or a psalm",
+        "source_parent": "oewn-01733312-v",
+        "source_parent_definition": "produce tones with the voice",
+        "contrast": "平直读稿而没有吟唱音调不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "咔哒开启",
+        "sense": "oewn-01349230-v",
+        "roles": "agent,patient",
+        "gloss": "使开合构件在发出咔哒声时打开",
+        "source_lemma": "click open",
+        "source_definition": "open with a clicking sound",
+        "source_parent": "oewn-01348685-v",
+        "source_parent_definition": "cause to open or to become open",
+        "contrast": "只发出声响仍处于关闭不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "合班施教",
+        "sense": "oewn-02392934-v",
+        "roles": "agent,patient",
+        "gloss": "让不同性别的受教者在同一教学安排中学习",
+        "source_lemma": "co-educate",
+        "source_definition": "educate persons of both sexes together",
+        "source_parent": "oewn-02392628-v",
+        "source_parent_definition": "give an education to",
+        "contrast": "同时授课但各自按性别分班不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "未达标准",
+        "sense": "oewn-01803495-v",
+        "roles": "agent,patient",
+        "gloss": "在规定尺度上没有达到所指标准或期待",
+        "source_lemma": "come short",
+        "source_definition": "fail to meet (expectations or standards)",
+        "source_parent": "oewn-01802947-v",
+        "source_parent_definition": "fail to meet the hopes or expectations of",
+        "contrast": "恰达到最低线即与未达不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "居高相待",
+        "sense": "oewn-00910930-v",
+        "roles": "agent,patient",
+        "gloss": "以自居较高地位的方式对待对方",
+        "source_lemma": "condescend",
+        "source_definition": "treat condescendingly",
+        "source_parent": "oewn-02382049-v",
+        "source_parent_definition": "act together or towards others or with others",
+        "contrast": "有专业资历但仍以平等方式相处不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "依从规范",
+        "sense": "oewn-00150596-v",
+        "roles": "agent,patient",
+        "gloss": "使自己的行为符合一项具体要求或约定",
+        "source_lemma": "conform to",
+        "source_definition": "behave in accordance or in agreement with",
+        "source_parent": "oewn-01746767-v",
+        "source_parent_definition": "reproduce someone's behavior or looks",
+        "contrast": "同意规范但实际行为偏离不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "证成其误",
+        "sense": "oewn-00668804-v",
+        "roles": "agent,patient",
+        "gloss": "拿出依据，证明所指说法不成立",
+        "source_lemma": "contradict",
+        "source_definition": "prove negative; show to be false",
+        "source_parent": "oewn-00666706-v",
+        "source_parent_definition": "establish the validity of something, as by an example, explanation or experiment",
+        "contrast": "单纯表态反对，没有给出证明"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "否认其真",
+        "sense": "oewn-00825097-v",
+        "roles": "agent,patient",
+        "gloss": "声明不认可一项说法为真",
+        "source_lemma": "contradict",
+        "source_definition": "deny the truth of",
+        "source_parent": "oewn-00806464-v",
+        "source_parent_definition": "be of different opinions",
+        "contrast": "询问说法是否准确但没有否认不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "蜡纸滚印",
+        "sense": "oewn-01752386-v",
+        "roles": "agent,patient",
+        "gloss": "使用带细齿的滚轮打出小孔的模板进行印刷",
+        "source_lemma": "cyclostyle",
+        "source_definition": "print with an implement with small toothed wheels that cuts small holes in a stencil",
+        "source_parent": "oewn-01751753-v",
+        "source_parent_definition": "reproduce by printing",
+        "contrast": "手写每个印刷副本而不用模板不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "解除激活",
+        "sense": "oewn-00191849-v",
+        "roles": "agent,patient",
+        "gloss": "使原来被激活的功能或设备进入非激活状态",
+        "source_lemma": "deactivate",
+        "source_definition": "make inactive",
+        "source_parent": "oewn-00126072-v",
+        "source_parent_definition": "cause to change; make different; cause a transformation",
+        "contrast": "开关界面暂不显示而功能仍启用不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "解除压缩",
+        "sense": "oewn-01392261-v",
+        "roles": "agent,patient",
+        "gloss": "把已压缩的内容恢复到未压缩的形式",
+        "source_lemma": "decompress",
+        "source_definition": "restore to its uncompressed form",
+        "source_parent": "oewn-02558146-v",
+        "source_parent_definition": "return to its original or usable and functioning condition",
+        "contrast": "只移动压缩文件而不展开内容不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "移离常位",
+        "sense": "oewn-02369964-v",
+        "roles": "agent,patient",
+        "gloss": "把对象移出其正常所在的位置或区域",
+        "source_lemma": "delocalize",
+        "source_definition": "remove from the proper or usual locality",
+        "source_parent": "oewn-02228837-v",
+        "source_parent_definition": "dispose of",
+        "contrast": "同一位置改变方向但不移位不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "解调取信",
+        "sense": "oewn-01354304-v",
+        "roles": "agent,patient",
+        "gloss": "从被调制的载波中恢复携带的信息",
+        "source_lemma": "demodulate",
+        "source_definition": "extract information from a modulated carrier wave",
+        "source_parent": "oewn-01353852-v",
+        "source_parent_definition": "remove, usually with some force or effort; also used in an abstract sense",
+        "contrast": "用已知信息改变载波本身是调制"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "消除极化",
+        "sense": "oewn-00575418-v",
+        "roles": "agent,patient",
+        "gloss": "去除所指物体或介质已有的极化状态",
+        "source_lemma": "depolarise",
+        "source_definition": "eliminate the polarization of",
+        "source_parent": "oewn-00126072-v",
+        "source_parent_definition": "cause to change; make different; cause a transformation",
+        "contrast": "只改变极化方向而仍保持极化不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "价值下降",
+        "sense": "oewn-00315821-v",
+        "roles": "agent",
+        "gloss": "事物丧失部分原有价值而低于先前水平",
+        "source_lemma": "depreciate",
+        "source_definition": "lose in value",
+        "source_parent": "oewn-00151509-v",
+        "source_parent_definition": "decrease in size, extent, or range",
+        "contrast": "数量减少但整个对象记载价值保持不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "取消管制",
+        "sense": "oewn-02517671-v",
+        "roles": "agent,patient",
+        "gloss": "去掉原先由有效规则施加的管理限制",
+        "source_lemma": "deregulate",
+        "source_definition": "lift the regulations on",
+        "source_parent": "oewn-02570061-v",
+        "source_parent_definition": "grant relief or an exemption from a rule or requirement to",
+        "contrast": "短时不检查但保持法规有效不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "使失格",
+        "sense": "oewn-00302119-v",
+        "roles": "agent,patient",
+        "gloss": "使所指对象不再符合所需资格或适用条件",
+        "source_lemma": "disqualify",
+        "source_definition": "make unfit or unsuitable",
+        "source_parent": "oewn-00126072-v",
+        "source_parent_definition": "cause to change; make different; cause a transformation",
+        "contrast": "暂时没有被选中但仍具备资格不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "充分呈现",
+        "sense": "oewn-02142926-v",
+        "roles": "agent,patient",
+        "gloss": "把对象的优点或表现力更充分地呈现出来",
+        "source_lemma": "do justice",
+        "source_definition": "bring out fully or to advantage",
+        "source_parent": "oewn-02141597-v",
+        "source_parent_definition": "make visible or noticeable",
+        "contrast": "分类列出对象名称却没展示特点不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "亲历感受",
+        "sense": "oewn-00598039-v",
+        "roles": "agent,patient",
+        "gloss": "靠自己经历而获得对某种状态或感受的直接认识",
+        "source_lemma": "experience",
+        "source_definition": "have firsthand knowledge of states, situations, emotions, or sensations",
+        "source_parent": "oewn-02114674-v",
+        "source_parent_definition": "undergo or live through a difficult experience",
+        "contrast": "只阅读别人所述的感受不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "纳入联邦管理",
+        "sense": "oewn-00505545-v",
+        "roles": "agent,patient",
+        "gloss": "使对象进入联邦政府的直接权力和控制范围",
+        "source_lemma": "federalise",
+        "source_definition": "put under the control and authority of a federal government",
+        "source_parent": "oewn-00406465-v",
+        "source_parent_definition": "make less central",
+        "contrast": "保留原地方管理权只作协调不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "泛光照明",
+        "sense": "oewn-00293009-v",
+        "roles": "agent,patient",
+        "gloss": "用照射范围较宽的泛光灯照亮所指对象或区域",
+        "source_lemma": "floodlight",
+        "source_definition": "illuminate with floodlights",
+        "source_parent": "oewn-00292635-v",
+        "source_parent_definition": "introduce light into",
+        "contrast": "用集中窄光束突出舞台一角不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "跳民间舞",
+        "sense": "oewn-01902762-v",
+        "roles": "agent",
+        "gloss": "实际表演所指民间舞蹈的动作",
+        "source_lemma": "folk dance",
+        "source_definition": "perform a folk-dance",
+        "source_parent": "oewn-01712535-v",
+        "source_parent_definition": "move in a pattern; usually to musical accompaniment; do or perform a dance",
+        "contrast": "只播放舞蹈伴奏而无舞者动作不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "冷冻干燥",
+        "sense": "oewn-00212278-v",
+        "roles": "agent,patient",
+        "gloss": "对所指材料先冻结，再在减压条件下使其干燥以保存",
+        "source_lemma": "freeze-dry",
+        "source_definition": "preserve by rapid freezing and subsequently drying in a vacuum",
+        "source_parent": "oewn-00212840-v",
+        "source_parent_definition": "prevent (food) from rotting",
+        "contrast": "仅冷冻并未移除冻结状态中的水分"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "仅视为朋友",
+        "sense": "oewn-90012511-v",
+        "roles": "agent,patient",
+        "gloss": "在对方有恋爱意向时仍只把对方作为朋友相处",
+        "source_lemma": "friendzone",
+        "source_definition": "To treat as a friend although the other party has romantic feelings",
+        "source_parent": "oewn-02519853-v",
+        "source_parent_definition": "interact in a certain way",
+        "contrast": "彼此都只期待友情不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "使成凝胶",
+        "sense": "oewn-00566158-v",
+        "roles": "agent,patient",
+        "gloss": "把原物转变成具有胶状结构的材料",
+        "source_lemma": "gelatinise",
+        "source_definition": "convert into gelatinous form or jelly",
+        "source_parent": "oewn-00126072-v",
+        "source_parent_definition": "cause to change; make different; cause a transformation",
+        "contrast": "溶液仍同水一样自由流动时没有到达该状态"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "彻底推演",
+        "sense": "oewn-01164263-v",
+        "roles": "agent,patient",
+        "gloss": "把所指问题或步骤逐一彻底思考和推到末尾",
+        "source_lemma": "go through",
+        "source_definition": "apply thoroughly; think through",
+        "source_parent": "oewn-02418610-v",
+        "source_parent_definition": "exert oneself by doing mental or physical work for a purpose or out of necessity; work",
+        "contrast": "只提一个初步设想便停下不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "炫示求掌声",
+        "sense": "oewn-01718664-v",
+        "roles": "agent",
+        "gloss": "故意夸张地展示自己的表现，以引起观众赞赏",
+        "source_lemma": "grandstand",
+        "source_definition": "perform ostentatiously in order to impress the audience and with an eye to the applause",
+        "source_parent": "oewn-01718067-v",
+        "source_parent_definition": "give a performance (of something)",
+        "contrast": "做同一工作但无求关注或表演动机不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "批准启动项目",
+        "sense": "oewn-91001711-v",
+        "roles": "agent,patient",
+        "gloss": "授予项目实际开始的许可",
+        "source_lemma": "greenlight",
+        "source_definition": "to allow a project (especially a TV show) to go ahead",
+        "source_parent": "oewn-00808164-v",
+        "source_parent_definition": "give sanction to",
+        "contrast": "称赞构想而尚未授权开始不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "混合均质",
+        "sense": "oewn-00458055-v",
+        "roles": "agent,patient",
+        "gloss": "通过混合等方法使原先不均匀的物料形成较均匀的构成",
+        "source_lemma": "homogenise",
+        "source_definition": "cause to become equal or homogeneous as by mixing",
+        "source_parent": "oewn-00417926-v",
+        "source_parent_definition": "make equal, uniform, corresponding, or matching",
+        "contrast": "充分搅动但各区成分仍分层不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "使固定不动",
+        "sense": "oewn-01209769-v",
+        "roles": "agent,patient",
+        "gloss": "把人或物稳固住而阻止原来可能发生的移动",
+        "source_lemma": "immobilise",
+        "source_definition": "to hold fast or prevent from moving",
+        "source_parent": "oewn-02446762-v",
+        "source_parent_definition": "take and maintain control over, often by violent means",
+        "contrast": "主体自行停顿且保有随时活动能力不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "浸透填满",
+        "sense": "oewn-00498786-v",
+        "roles": "agent,patient",
+        "gloss": "把液体或其他成分充分注入而使所指物整体浸透或填满",
+        "source_lemma": "impregnate",
+        "source_definition": "infuse or fill completely",
+        "source_parent": "oewn-00453467-v",
+        "source_parent_definition": "make full, also in a metaphorical sense",
+        "contrast": "只在物体外表附少量液体不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "使白热发光",
+        "sense": "oewn-00573263-v",
+        "roles": "agent,patient",
+        "gloss": "使物体达到能够因高温而发光的状态",
+        "source_lemma": "incandesce",
+        "source_definition": "cause to become incandescent or glow",
+        "source_parent": "oewn-00126072-v",
+        "source_parent_definition": "cause to change; make different; cause a transformation",
+        "contrast": "表面只反射其他照明没有自身热发光"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "彼此交织",
+        "sense": "oewn-01521557-v",
+        "roles": "agent,patient",
+        "gloss": "把多股材料或内容像织物那样相互交插连在一起",
+        "source_lemma": "interweave",
+        "source_definition": "interlace by or as if by weaving",
+        "source_parent": "oewn-01225746-v",
+        "source_parent_definition": "form into a spiral shape",
+        "contrast": "把各股材料平行堆放而不穿插不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "反思内心",
+        "sense": "oewn-00633253-v",
+        "roles": "agent",
+        "gloss": "回顾并思考自己经历的观念、情绪和心理活动",
+        "source_lemma": "introspect",
+        "source_definition": "reflect on one's own thoughts and feelings",
+        "source_parent": "oewn-00632042-v",
+        "source_parent_definition": "reflect deeply on a subject",
+        "contrast": "只观察别人的外在举止不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "使不具效力",
+        "sense": "oewn-00449395-v",
+        "roles": "agent,patient",
+        "gloss": "采取能令原来的法律效力或执行效用消失的行动",
+        "source_lemma": "invalidate",
+        "source_definition": "take away the legal force of or render ineffective",
+        "source_parent": "oewn-00126072-v",
+        "source_parent_definition": "cause to change; make different; cause a transformation",
+        "contrast": "仅表达不赞成而没有解除效力不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "持续光顾",
+        "sense": "oewn-00910574-v",
+        "roles": "agent,patient",
+        "gloss": "经常作为顾客或服务对象回到同一供给方",
+        "source_lemma": "keep going",
+        "source_definition": "be a regular customer or client of",
+        "source_parent": "oewn-00910304-v",
+        "source_parent_definition": "help develop, help grow",
+        "contrast": "仅初次询价而没有再次来往不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "纳为固定词",
+        "sense": "oewn-00964222-v",
+        "roles": "agent,patient",
+        "gloss": "创制一个词或把已有表达正式接纳为词汇项",
+        "source_lemma": "lexicalise",
+        "source_definition": "make or coin into a word or accept a new word into the lexicon of a language",
+        "source_parent": "oewn-00982485-v",
+        "source_parent_definition": "put into words or an expression",
+        "contrast": "在一次对话中临时用一段描述而未固定词项不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "结束敌对",
+        "sense": "oewn-01095998-v",
+        "roles": "agent,patient",
+        "gloss": "使双方持续的敌对状态得到终止",
+        "source_lemma": "make peace",
+        "source_definition": "end hostilities",
+        "source_parent": "oewn-00766947-v",
+        "source_parent_definition": "come to terms",
+        "contrast": "短时间休息后继续敌对不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "给予不足营养",
+        "sense": "oewn-01181573-v",
+        "roles": "agent,patient",
+        "gloss": "向所指食用者提供的食物质量或数量不足以供其正常营养所需",
+        "source_lemma": "malnourish",
+        "source_definition": "provide with insufficient quality or quantity of nourishment",
+        "source_parent": "oewn-01180862-v",
+        "source_parent_definition": "give food to",
+        "contrast": "食物份量少却仍满足适用营养要求不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "错写地址",
+        "sense": "oewn-00993057-v",
+        "roles": "agent,patient",
+        "gloss": "在所指信件或物件上写出错误地址",
+        "source_lemma": "misaddress",
+        "source_definition": "put a wrong address on",
+        "source_parent": "oewn-00992844-v",
+        "source_parent_definition": "put an address on (an envelope)",
+        "contrast": "地址写对而配送方送错地点不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "送错地址",
+        "sense": "oewn-01441222-v",
+        "roles": "agent,patient",
+        "gloss": "把待递物件配送至不同于应送地址的地方",
+        "source_lemma": "misdeliver",
+        "source_definition": "deliver to the wrong address",
+        "source_parent": "oewn-01440941-v",
+        "source_parent_definition": "bring to a destination, make a delivery",
+        "contrast": "错写地址后及早修正且并未误投不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "神情萎靡",
+        "sense": "oewn-01809214-v",
+        "roles": "agent",
+        "gloss": "在一段时间表现无精打采或迷惘的状态",
+        "source_lemma": "moon about",
+        "source_definition": "be apathetic, gloomy, or dazed",
+        "source_parent": "oewn-01775456-v",
+        "source_parent_definition": "undergo an emotional sensation or be in a particular state of mind",
+        "contrast": "注意力充足、只选择安静休息不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "堆成覆丘",
+        "sense": "oewn-01610775-v",
+        "roles": "agent,patient",
+        "gloss": "在原对象上方堆放材料并形成丘状覆盖",
+        "source_lemma": "mound over",
+        "source_definition": "form mounds over",
+        "source_parent": "oewn-01335412-v",
+        "source_parent_definition": "provide with a covering or cause to be covered",
+        "contrast": "只沿旁边画一个标记未形成覆盖不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "用自然解释",
+        "sense": "oewn-00941788-v",
+        "roles": "agent,patient",
+        "gloss": "依据自然过程或条件说明某个现象",
+        "source_lemma": "naturalize",
+        "source_definition": "explain with reference to nature",
+        "source_parent": "oewn-00941308-v",
+        "source_parent_definition": "make plain and comprehensible",
+        "contrast": "直接诉诸超自然缘由属于另一解释"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "化学中和",
+        "sense": "oewn-00470835-v",
+        "roles": "agent,patient",
+        "gloss": "使所指物质经化学过程达到所需中性状态",
+        "source_lemma": "neutralise",
+        "source_definition": "make chemically neutral",
+        "source_parent": "oewn-00126072-v",
+        "source_parent_definition": "cause to change; make different; cause a transformation",
+        "contrast": "只是把溶液名称改为中性而反应未发生不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "消去至无痕",
+        "sense": "oewn-00473161-v",
+        "roles": "agent,patient",
+        "gloss": "消除对象，直到原来可见或可识别的痕迹也不再留存",
+        "source_lemma": "obliterate",
+        "source_definition": "do away with completely, without leaving a trace",
+        "source_parent": "oewn-00472642-v",
+        "source_parent_definition": "terminate, end, or take out",
+        "contrast": "移走对象但仍留明显印痕不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "过度称赞",
+        "sense": "oewn-00859089-v",
+        "roles": "agent,patient",
+        "gloss": "赞美的强度超过所认定的实际根据或适当程度",
+        "source_lemma": "overpraise",
+        "source_definition": "praise excessively",
+        "source_parent": "oewn-02574914-v",
+        "source_parent_definition": "do something to an excessive degree",
+        "contrast": "根据实际完成情况给予相称表扬不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "放入小格",
+        "sense": "oewn-01500273-v",
+        "roles": "agent,patient",
+        "gloss": "把对象放进具有明确分隔的小格间",
+        "source_lemma": "pigeonhole",
+        "source_definition": "place into a small compartment",
+        "source_parent": "oewn-01496967-v",
+        "source_parent_definition": "put into a certain place or abstract location",
+        "contrast": "平放在无隔挡的大桌面上不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "展开论争",
+        "sense": "oewn-00776977-v",
+        "roles": "agent,patient",
+        "gloss": "主动参加围绕争议事项的论辩",
+        "source_lemma": "polemicise",
+        "source_definition": "engage in a controversy",
+        "source_parent": "oewn-00777201-v",
+        "source_parent_definition": "have a disagreement over something",
+        "contrast": "在旁听讲但没有参与争论不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "先留好印象",
+        "sense": "oewn-01774017-v",
+        "roles": "agent,patient",
+        "gloss": "在正式接触或详情揭晓之前让对方已有正面印象",
+        "source_lemma": "prepossess",
+        "source_definition": "make a positive impression (on someone) beforehand",
+        "source_parent": "oewn-01773823-v",
+        "source_parent_definition": "impress positively",
+        "contrast": "事后才形成正面评价不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "预作假定",
+        "sense": "oewn-00718436-v",
+        "roles": "agent,patient",
+        "gloss": "先把一项命题当作后续推理或决定的给定前提",
+        "source_lemma": "presuppose",
+        "source_definition": "take for granted or as a given; suppose beforehand",
+        "source_parent": "oewn-00633898-v",
+        "source_parent_definition": "take to be the case or to be true; accept without verification or proof",
+        "contrast": "根据推理得到的后续结论不是原先假定"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "设定优先级",
+        "sense": "oewn-00662052-v",
+        "roles": "agent,patient",
+        "gloss": "为一个或多个对象明确赋予先处理的优先程度",
+        "source_lemma": "prioritise",
+        "source_definition": "assign a priority to",
+        "source_parent": "oewn-00659723-v",
+        "source_parent_definition": "assign a rank or rating to",
+        "contrast": "依入场日期罗列但不决定处理次序不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "正式颁行规则",
+        "sense": "oewn-00863224-v",
+        "roles": "agent,patient",
+        "gloss": "用具有施行效力的正式宣告使规则生效",
+        "source_lemma": "promulgate",
+        "source_definition": "put a law into effect by formal declaration",
+        "source_parent": "oewn-00967903-v",
+        "source_parent_definition": "announce publicly or officially",
+        "contrast": "只公开征求意见草案没有施行效果"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "按比例调整",
+        "sense": "oewn-00151099-v",
+        "roles": "agent,patient",
+        "gloss": "依照与他物的尺度比例来调整对象大小",
+        "source_lemma": "proportion",
+        "source_definition": "adjust in size relative to other things",
+        "source_parent": "oewn-00296959-v",
+        "source_parent_definition": "alter or regulate so as to achieve accuracy or conform to a standard",
+        "contrast": "任意缩放而无相对尺度要求不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "改写收信地址",
+        "sense": "oewn-00993296-v",
+        "roles": "agent,patient",
+        "gloss": "在原有收信物件上另写新的目的地址",
+        "source_lemma": "re-address",
+        "source_definition": "put a new address on (an envelope), as for forwarding",
+        "source_parent": "oewn-00992844-v",
+        "source_parent_definition": "put an address on (an envelope)",
+        "contrast": "第一次在空白信封填地址不属于更改"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "再作直接询问",
+        "sense": "oewn-00790633-v",
+        "roles": "agent,patient",
+        "gloss": "在对方已经完成交叉询问后，再向证人提问",
+        "source_lemma": "re-examine",
+        "source_definition": "question after cross-examination by opposing counsel",
+        "source_parent": "oewn-00790226-v",
+        "source_parent_definition": "question or examine thoroughly and closely",
+        "contrast": "尚未经对方交叉询问的首次提问不同"
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "大看台",
+        "sense": "oewn-03457897-n",
+        "gloss": "体育场或赛马场有遮盖屋顶的阶梯式座位区"
+      },
+      "reason": "普通大看台并不保证有顶盖，来源含该构造条件。"
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "太阴日",
+        "sense": "oewn-15233536-n",
+        "gloss": "以月球自身绕轴转动一周定义的时段"
+      },
+      "reason": "太阴日常见指周期不同的月日量值，来源是恒星参照自转周期。"
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "奥斯忒",
+        "sense": "oewn-13659723-n",
+        "gloss": "用厘米克秒制表示磁场强度的单位奥斯忒"
+      },
+      "reason": "规范名通常用奥斯特，当前音译拼写保留待核。"
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "存余者",
+        "sense": "oewn-13833030-n",
+        "gloss": "其他部分分离或移去后仍留在原体系中的部分"
+      },
+      "reason": "与同批残余物及既有剩余成分用法重合，存在将物误读成主体的风险。"
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "定泊费",
+        "sense": "oewn-13343889-n",
+        "gloss": "船只停泊时因使用系泊位置或设施交纳的费用"
+      },
+      "reason": "原义航船系泊费用与既有泊船费范围重合。"
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "小优势",
+        "sense": "oewn-05166240-n",
+        "gloss": "在竞争比较中小幅领先的优势"
+      },
+      "reason": "只是优势程度较小，可由已有优势加程度表达。"
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "小海鸟",
+        "sense": "oewn-02048825-n",
+        "gloss": "北极地区较多见的一类小体型短喙海雀"
+      },
+      "reason": "中文泛称多种海鸟，来源为北极一类短喙海雀。"
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "居住率",
+        "sense": "oewn-13840763-n",
+        "gloss": "在给定时点全部可出租单元中已入住或租用的百分比"
+      },
+      "reason": "当前中文容易理解为人口居住率；源义特指可出租单元占用率。"
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "幂级数",
+        "sense": "oewn-13812216-n",
+        "gloss": "按变量的非负整数幂逐项排列并配有系数的级数"
+      },
+      "reason": "源头对指数表达式展开的笼统描述未稳定区分指数级数与通用幂级数。"
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "异倍体",
+        "sense": "oewn-14594427-n",
+        "gloss": "细胞或生物染色体数偏离通常组数的状态或个体"
+      },
+      "reason": "来源为异倍性上位概念，当前标签可能被误读为非整倍体，本批已有多倍性。"
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "引诱物",
+        "sense": "oewn-02779210-n",
+        "gloss": "以吸引鱼或动物进入捕捉范围为用途的诱饵物件"
+      },
+      "reason": "与既有诱饵类定义重合，待核独立使用边界。"
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "微微米",
+        "sense": "oewn-13679505-n",
+        "gloss": "长度上等于一米万亿分之一的单位"
+      },
+      "reason": "旧单位名待与规范的皮米统一，避免同一量值多计。"
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "心脏病",
+        "sense": "oewn-14126770-n",
+        "gloss": "以心脏相关组织为主要病变对象的疾病"
+      },
+      "reason": "未从其他已收心脏疾病总类分出新的有边界类别。"
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "持续力",
+        "sense": "oewn-14073625-n",
+        "gloss": "保持需要较充沛体力活动的能力"
+      },
+      "reason": "词面泛指持续而来源侧重身心活动能力，可能与耐力重合。"
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "损坏量",
+        "sense": "oewn-13786028-n",
+        "gloss": "因变质而失去可用性的对象数量"
+      },
+      "reason": "中文可以含机械损伤，来源仅指已变质数量。"
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "接连处",
+        "sense": "oewn-13934166-n",
+        "gloss": "所指事物相接处呈现的接合位置或方式"
+      },
+      "reason": "用途与既有接合边界接近，当前未能辨清是位置还是接合方式。"
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "敌托邦",
+        "sense": "oewn-13955246-n",
+        "gloss": "设想中因匮乏或压迫而生活条件恶劣的社会状态"
+      },
+      "reason": "词形容易和反乌托邦相混，已有概念范围待核对。"
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "新生地",
+        "sense": "oewn-13450473-n",
+        "gloss": "海退或沉积逐步形成新的陆地的过程或所成土地"
+      },
+      "reason": "中文宽泛指新开辟土地，来源是自然退水或沉积的过程。"
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "无汗症",
+        "sense": "oewn-14047275-n",
+        "gloss": "汗腺功能失常而使身体完全不能正常出汗的状态"
+      },
+      "reason": "常用分类需要区分少汗与无汗，来源只称汗腺失效。"
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "杏子酱",
+        "sense": "oewn-07848283-n",
+        "gloss": "由杏子制成用于调味或佐食的果酱或果味调味品"
+      },
+      "reason": "来源包括调味酱，现代中文常用杏子酱范围可能更窄，留待复审。"
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "毫微伏",
+        "sense": "oewn-13664335-n",
+        "gloss": "一伏特十亿分之一的电势差单位"
+      },
+      "reason": "旧写法毫微伏需要与现用纳伏的规范名决议。"
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "毫微克",
+        "sense": "oewn-13745299-n",
+        "gloss": "一克的十亿分之一所对应的质量单位"
+      },
+      "reason": "旧写法毫微克与纳克应核为一项，避免顺着前缀重复计数。"
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "水压泵",
+        "sense": "oewn-03556762-n",
+        "gloss": "用流动水的部分动能把另一部分水压送出去的泵"
+      },
+      "reason": "来源指利用水流动能的特定泵，水压泵可能指更广泛的装置。"
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "流动率",
+        "sense": "oewn-15303118-n",
+        "gloss": "能量或粒子流经指定表面的量相对于时间的速率"
+      },
+      "reason": "需要明确是总通量还是单位面积通量，中文也会指人或资金流动。"
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "消除剂",
+        "sense": "oewn-15028536-n",
+        "gloss": "能让所指物质从原有表面或部位去除的溶剂"
+      },
+      "reason": "描述非常宽，与既有去除用溶剂、清洗剂的边界不够清楚。"
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "混合料",
+        "sense": "oewn-14612672-n",
+        "gloss": "把不止一种原有配料混合后得到的料"
+      },
+      "reason": "与已有混合物概念重复，原义未指定配方或行业以便区分。"
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "文莱美元",
+        "sense": "oewn-13694567-n",
+        "gloss": "文莱使用过的基本货币单位文莱美元"
+      },
+      "reason": "币值词形通常称文莱元或文莱币，旧词形易混，先复核规范名。"
+    },
+    {
+      "shard": "mapped-everyday",
+      "kind": "n",
+      "row": {
+        "label": "伯利兹美元",
+        "sense": "oewn-13694379-n",
+        "gloss": "伯利兹使用过的基本货币单位伯利兹美元"
+      },
+      "reason": "来源只标伯利兹的基本货币单位，中文词面可被误解为美元。"
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "断绝关系",
+        "sense": "oewn-02436681-v",
+        "roles": "agent,patient",
+        "gloss": "使与另一方原来存在的关系终止",
+        "source_lemma": "break with",
+        "source_definition": "end a relationship",
+        "source_parent": "oewn-02436167-v",
+        "source_parent_definition": "discontinue an association or relation; go different ways",
+        "contrast": "暂时分别但继续维持原关系不同"
+      },
+      "reason": "与既有与断绝关系的终止关系义重合。"
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "说明透彻",
+        "sense": "oewn-00544241-v",
+        "roles": "agent,patient",
+        "gloss": "讲清原先难以理解的事情，使其容易懂",
+        "source_lemma": "bring home",
+        "source_definition": "make understandable and clear",
+        "source_parent": "oewn-02153218-v",
+        "source_parent_definition": "give an exhibition of to an interested audience",
+        "contrast": "原封不动复述一遍可能仍然难理解"
+      },
+      "reason": "与既有解释清楚的用法缺乏稳定区别。"
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "抵销效应",
+        "sense": "oewn-00472127-v",
+        "roles": "agent,patient",
+        "gloss": "使某事物原有的影响由于另一个作用而消失",
+        "source_lemma": "cancel out",
+        "source_definition": "wipe out the effect of something",
+        "source_parent": "oewn-00472642-v",
+        "source_parent_definition": "terminate, end, or take out",
+        "contrast": "单独忽略结果但影响仍留存不同"
+      },
+      "reason": "同现有抵销在通常用法中重合，完整消除可作独立程度条件。"
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "悬臂伸出",
+        "sense": "oewn-02720740-v",
+        "roles": "agent",
+        "gloss": "由一端支承，另一端向外悬伸",
+        "source_lemma": "cantilever",
+        "source_definition": "project as a cantilever",
+        "source_parent": "oewn-02719247-v",
+        "source_parent_definition": "extend out or project in space",
+        "contrast": "两端同受支架支承的构件不同"
+      },
+      "reason": "与现有向外悬伸语义接近，实际支承结构可作为证据字段。"
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "规避回应",
+        "sense": "oewn-00811316-v",
+        "roles": "agent,patient",
+        "gloss": "设法避开所面对的答复、履责或执行要求",
+        "source_lemma": "circumvent",
+        "source_definition": "avoid or try to avoid fulfilling, answering, or performing (duties, questions, or issues)",
+        "source_parent": "oewn-00813037-v",
+        "source_parent_definition": "stay clear from; keep away from; keep out of the way of someone or something",
+        "contrast": "已经清楚答复并据此争取修改义务不同"
+      },
+      "reason": "来源对象包括义务和执行及答复，标签只显式覆盖答复。"
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "使形态明确",
+        "sense": "oewn-00143524-v",
+        "roles": "agent,patient",
+        "gloss": "使模糊的内容获得清楚、确定的样貌",
+        "source_lemma": "crystalise",
+        "source_definition": "cause to take on a definite and clear shape",
+        "source_parent": "oewn-00142011-v",
+        "source_parent_definition": "give shape or form to",
+        "contrast": "继续保留若干未决定的版本不同"
+      },
+      "reason": "可能重复既有明确化及成形概念；缺稳定附加条件。"
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "配唱高声部",
+        "sense": "oewn-01707988-v",
+        "roles": "agent,patient",
+        "gloss": "在主旋律上搭配另一条较高声部旋律歌唱",
+        "source_lemma": "descant on",
+        "source_definition": "sing a descant on a main tune or melody",
+        "source_parent": "oewn-01733312-v",
+        "source_parent_definition": "produce tones with the voice",
+        "contrast": "全体齐唱同一主旋律不同"
+      },
+      "reason": "与现有唱高声部的唱奏用途重合，待区分特定加花声部。"
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "反复点明",
+        "sense": "oewn-01016371-v",
+        "roles": "agent,patient",
+        "gloss": "以特别强调的方式把信息说清楚并试图使对方信服",
+        "source_lemma": "drive home",
+        "source_definition": "make clear by special emphasis and try to convince somebody of something",
+        "source_parent": "oewn-01015376-v",
+        "source_parent_definition": "to stress, single out as important",
+        "contrast": "平淡提到一次且无强调不同"
+      },
+      "reason": "原义侧重强调和说服，中文按字面会附上重复次数条件。"
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "惹得暴怒",
+        "sense": "oewn-01790725-v",
+        "roles": "agent,patient",
+        "gloss": "使对方由原先状态转为非常愤怒",
+        "source_lemma": "exasperate",
+        "source_definition": "make furious",
+        "source_parent": "oewn-01789790-v",
+        "source_parent_definition": "make angry",
+        "contrast": "令对方轻度意外但未愤怒不同"
+      },
+      "reason": "使对方极其生气与既有激得暴怒重合。"
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "在场目击",
+        "sense": "oewn-02132979-v",
+        "roles": "agent,patient",
+        "gloss": "在事件真实发生时在场，亲眼看到它",
+        "source_lemma": "eyewitness",
+        "source_definition": "be present at an event and see it with one's own eyes",
+        "source_parent": "oewn-02132751-v",
+        "source_parent_definition": "be a witness to",
+        "contrast": "事后仅听传述或读转述不同"
+      },
+      "reason": "亲眼看到事件发生与已有目击重合。"
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "恢复活力",
+        "sense": "oewn-00023466-v",
+        "roles": "agent",
+        "gloss": "获得或重新获得能够活动的精力",
+        "source_lemma": "gain vigor",
+        "source_definition": "gain or regain energy",
+        "source_parent": "oewn-00092442-v",
+        "source_parent_definition": "get over an illness or shock",
+        "contrast": "外部任务数量减少但主体仍无精力不同"
+      },
+      "reason": "恢复活力: the translated entry already has an existing Chinese mapping or label"
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "用复印机复制",
+        "sense": "oewn-01698745-v",
+        "roles": "agent,patient",
+        "gloss": "通过复制器材再制一份原件的副本",
+        "source_lemma": "hectograph",
+        "source_definition": "copy on a duplicator",
+        "source_parent": "oewn-01697776-v",
+        "source_parent_definition": "make a replica of",
+        "contrast": "自行凭记忆重写内容不同"
+      },
+      "reason": "来源为胶版复写等复制器，中文复印机通常指另一种设备。"
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "把种子播入地里",
+        "sense": "oewn-01503986-v",
+        "roles": "agent,patient",
+        "gloss": "把用于种植的种子放入土中或撒在地面",
+        "source_lemma": "inseminate",
+        "source_definition": "place seeds in or on (the ground)",
+        "source_parent": "oewn-01503512-v",
+        "source_parent_definition": "place (seeds) in or on the ground for future growth",
+        "contrast": "把装袋种子留在库房未播下"
+      },
+      "reason": "与已有播种词义未给出可检验区别。"
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "为器乐编谱",
+        "sense": "oewn-01711784-v",
+        "roles": "agent,patient",
+        "gloss": "写出用于乐器演奏的曲谱或编配谱",
+        "source_lemma": "instrument",
+        "source_definition": "write an instrumental score for",
+        "source_parent": "oewn-01709353-v",
+        "source_parent_definition": "write music",
+        "contrast": "仅记录歌曲歌词而未记演奏安排不同"
+      },
+      "reason": "已有为作品写谱；限制作品用于器乐可用其演奏类型说明。"
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "在书中夹空白页",
+        "sense": "oewn-02340258-v",
+        "roles": "agent,patient",
+        "gloss": "把空白纸页穿插在书上已有的页面之间",
+        "source_lemma": "interleave",
+        "source_definition": "provide (books) with blank leaves",
+        "source_parent": "oewn-02332196-v",
+        "source_parent_definition": "give something useful or necessary to",
+        "contrast": "另附一本空白笔记本并没有插页"
+      },
+      "reason": "expected a canonical Chinese action word of two to six characters"
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "失去跟进",
+        "sense": "oewn-00596701-v",
+        "roles": "agent,patient",
+        "gloss": "未能继续掌握原先追踪的状态或消息",
+        "source_lemma": "lose track",
+        "source_definition": "fail to keep informed or aware",
+        "source_parent": "oewn-02534950-v",
+        "source_parent_definition": "fail to do something; leave something undone",
+        "contrast": "继续追踪而选择暂不公开所得信息不同"
+      },
+      "reason": "范围与既有失去追踪、不了解状态重叠，暂缓。"
+    }
+  ],
+  "deferred_at_boundary": []
+}

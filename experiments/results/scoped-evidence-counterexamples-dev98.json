@@ -1,0 +1,3473 @@
+{
+  "version": "0.2.0.dev98",
+  "date": "2026-12-04",
+  "seed": null,
+  "model": "local AWLP reference engine",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "runs/language-dev98/verify_scoped_evidence.py",
+    "--counterexamples"
+  ],
+  "frozen_summary_sha256": "756c1dc22315879f1b3f1d58f449898e5b806abab35c07a93a4e95b444a6154d",
+  "checked": 691,
+  "single_required_fact_withdrawals": 139,
+  "other_case_fact_store_substitutions": 552,
+  "tested": [
+    {
+      "case": "01-03",
+      "removed_fact": "evidence:1",
+      "state": "unknown"
+    },
+    {
+      "case": "01-03",
+      "removed_fact": "evidence:2",
+      "state": "unknown"
+    },
+    {
+      "case": "01-03",
+      "removed_fact": "evidence:3",
+      "state": "unknown"
+    },
+    {
+      "case": "01-03",
+      "removed_fact": "evidence:4",
+      "state": "unknown"
+    },
+    {
+      "case": "01-03",
+      "removed_fact": "evidence:5",
+      "state": "unknown"
+    },
+    {
+      "case": "01-03",
+      "donor_case": "01-06",
+      "state": "unknown"
+    },
+    {
+      "case": "01-03",
+      "donor_case": "01-18",
+      "state": "unknown"
+    },
+    {
+      "case": "01-03",
+      "donor_case": "02-18",
+      "state": "unknown"
+    },
+    {
+      "case": "01-03",
+      "donor_case": "03-03",
+      "state": "unknown"
+    },
+    {
+      "case": "01-03",
+      "donor_case": "03-18",
+      "state": "unknown"
+    },
+    {
+      "case": "01-03",
+      "donor_case": "04-06",
+      "state": "unknown"
+    },
+    {
+      "case": "01-03",
+      "donor_case": "05-03",
+      "state": "unknown"
+    },
+    {
+      "case": "01-03",
+      "donor_case": "05-18",
+      "state": "unknown"
+    },
+    {
+      "case": "01-03",
+      "donor_case": "06-03",
+      "state": "unknown"
+    },
+    {
+      "case": "01-03",
+      "donor_case": "06-06",
+      "state": "unknown"
+    },
+    {
+      "case": "01-03",
+      "donor_case": "06-18",
+      "state": "unknown"
+    },
+    {
+      "case": "01-03",
+      "donor_case": "07-06",
+      "state": "unknown"
+    },
+    {
+      "case": "01-03",
+      "donor_case": "07-18",
+      "state": "unknown"
+    },
+    {
+      "case": "01-03",
+      "donor_case": "08-03",
+      "state": "unknown"
+    },
+    {
+      "case": "01-03",
+      "donor_case": "08-06",
+      "state": "unknown"
+    },
+    {
+      "case": "01-03",
+      "donor_case": "08-18",
+      "state": "unknown"
+    },
+    {
+      "case": "01-03",
+      "donor_case": "09-06",
+      "state": "unknown"
+    },
+    {
+      "case": "01-03",
+      "donor_case": "10-03",
+      "state": "unknown"
+    },
+    {
+      "case": "01-03",
+      "donor_case": "10-06",
+      "state": "unknown"
+    },
+    {
+      "case": "01-03",
+      "donor_case": "10-18",
+      "state": "unknown"
+    },
+    {
+      "case": "01-03",
+      "donor_case": "11-06",
+      "state": "unknown"
+    },
+    {
+      "case": "01-03",
+      "donor_case": "12-03",
+      "state": "unknown"
+    },
+    {
+      "case": "01-03",
+      "donor_case": "12-06",
+      "state": "unknown"
+    },
+    {
+      "case": "01-06",
+      "removed_fact": "evidence:1",
+      "state": "unknown"
+    },
+    {
+      "case": "01-06",
+      "removed_fact": "evidence:2",
+      "state": "unknown"
+    },
+    {
+      "case": "01-06",
+      "removed_fact": "evidence:3",
+      "state": "unknown"
+    },
+    {
+      "case": "01-06",
+      "removed_fact": "evidence:4",
+      "state": "unknown"
+    },
+    {
+      "case": "01-06",
+      "removed_fact": "evidence:5",
+      "state": "unknown"
+    },
+    {
+      "case": "01-06",
+      "donor_case": "01-03",
+      "state": "unknown"
+    },
+    {
+      "case": "01-06",
+      "donor_case": "01-18",
+      "state": "unknown"
+    },
+    {
+      "case": "01-06",
+      "donor_case": "02-18",
+      "state": "unknown"
+    },
+    {
+      "case": "01-06",
+      "donor_case": "03-03",
+      "state": "unknown"
+    },
+    {
+      "case": "01-06",
+      "donor_case": "03-18",
+      "state": "unknown"
+    },
+    {
+      "case": "01-06",
+      "donor_case": "04-06",
+      "state": "unknown"
+    },
+    {
+      "case": "01-06",
+      "donor_case": "05-03",
+      "state": "unknown"
+    },
+    {
+      "case": "01-06",
+      "donor_case": "05-18",
+      "state": "unknown"
+    },
+    {
+      "case": "01-06",
+      "donor_case": "06-03",
+      "state": "unknown"
+    },
+    {
+      "case": "01-06",
+      "donor_case": "06-06",
+      "state": "unknown"
+    },
+    {
+      "case": "01-06",
+      "donor_case": "06-18",
+      "state": "unknown"
+    },
+    {
+      "case": "01-06",
+      "donor_case": "07-06",
+      "state": "unknown"
+    },
+    {
+      "case": "01-06",
+      "donor_case": "07-18",
+      "state": "unknown"
+    },
+    {
+      "case": "01-06",
+      "donor_case": "08-03",
+      "state": "unknown"
+    },
+    {
+      "case": "01-06",
+      "donor_case": "08-06",
+      "state": "unknown"
+    },
+    {
+      "case": "01-06",
+      "donor_case": "08-18",
+      "state": "unknown"
+    },
+    {
+      "case": "01-06",
+      "donor_case": "09-06",
+      "state": "unknown"
+    },
+    {
+      "case": "01-06",
+      "donor_case": "10-03",
+      "state": "unknown"
+    },
+    {
+      "case": "01-06",
+      "donor_case": "10-06",
+      "state": "unknown"
+    },
+    {
+      "case": "01-06",
+      "donor_case": "10-18",
+      "state": "unknown"
+    },
+    {
+      "case": "01-06",
+      "donor_case": "11-06",
+      "state": "unknown"
+    },
+    {
+      "case": "01-06",
+      "donor_case": "12-03",
+      "state": "unknown"
+    },
+    {
+      "case": "01-06",
+      "donor_case": "12-06",
+      "state": "unknown"
+    },
+    {
+      "case": "01-18",
+      "removed_fact": "evidence:1",
+      "state": "unknown"
+    },
+    {
+      "case": "01-18",
+      "removed_fact": "evidence:2",
+      "state": "unknown"
+    },
+    {
+      "case": "01-18",
+      "removed_fact": "evidence:3",
+      "state": "unknown"
+    },
+    {
+      "case": "01-18",
+      "donor_case": "01-03",
+      "state": "unknown"
+    },
+    {
+      "case": "01-18",
+      "donor_case": "01-06",
+      "state": "unknown"
+    },
+    {
+      "case": "01-18",
+      "donor_case": "02-18",
+      "state": "unknown"
+    },
+    {
+      "case": "01-18",
+      "donor_case": "03-03",
+      "state": "unknown"
+    },
+    {
+      "case": "01-18",
+      "donor_case": "03-18",
+      "state": "unknown"
+    },
+    {
+      "case": "01-18",
+      "donor_case": "04-06",
+      "state": "unknown"
+    },
+    {
+      "case": "01-18",
+      "donor_case": "05-03",
+      "state": "unknown"
+    },
+    {
+      "case": "01-18",
+      "donor_case": "05-18",
+      "state": "unknown"
+    },
+    {
+      "case": "01-18",
+      "donor_case": "06-03",
+      "state": "unknown"
+    },
+    {
+      "case": "01-18",
+      "donor_case": "06-06",
+      "state": "unknown"
+    },
+    {
+      "case": "01-18",
+      "donor_case": "06-18",
+      "state": "unknown"
+    },
+    {
+      "case": "01-18",
+      "donor_case": "07-06",
+      "state": "unknown"
+    },
+    {
+      "case": "01-18",
+      "donor_case": "07-18",
+      "state": "unknown"
+    },
+    {
+      "case": "01-18",
+      "donor_case": "08-03",
+      "state": "unknown"
+    },
+    {
+      "case": "01-18",
+      "donor_case": "08-06",
+      "state": "unknown"
+    },
+    {
+      "case": "01-18",
+      "donor_case": "08-18",
+      "state": "unknown"
+    },
+    {
+      "case": "01-18",
+      "donor_case": "09-06",
+      "state": "unknown"
+    },
+    {
+      "case": "01-18",
+      "donor_case": "10-03",
+      "state": "unknown"
+    },
+    {
+      "case": "01-18",
+      "donor_case": "10-06",
+      "state": "unknown"
+    },
+    {
+      "case": "01-18",
+      "donor_case": "10-18",
+      "state": "unknown"
+    },
+    {
+      "case": "01-18",
+      "donor_case": "11-06",
+      "state": "unknown"
+    },
+    {
+      "case": "01-18",
+      "donor_case": "12-03",
+      "state": "unknown"
+    },
+    {
+      "case": "01-18",
+      "donor_case": "12-06",
+      "state": "unknown"
+    },
+    {
+      "case": "02-18",
+      "removed_fact": "evidence:1",
+      "state": "unknown"
+    },
+    {
+      "case": "02-18",
+      "removed_fact": "evidence:2",
+      "state": "unknown"
+    },
+    {
+      "case": "02-18",
+      "removed_fact": "evidence:3",
+      "state": "unknown"
+    },
+    {
+      "case": "02-18",
+      "donor_case": "01-03",
+      "state": "unknown"
+    },
+    {
+      "case": "02-18",
+      "donor_case": "01-06",
+      "state": "unknown"
+    },
+    {
+      "case": "02-18",
+      "donor_case": "01-18",
+      "state": "unknown"
+    },
+    {
+      "case": "02-18",
+      "donor_case": "03-03",
+      "state": "unknown"
+    },
+    {
+      "case": "02-18",
+      "donor_case": "03-18",
+      "state": "unknown"
+    },
+    {
+      "case": "02-18",
+      "donor_case": "04-06",
+      "state": "unknown"
+    },
+    {
+      "case": "02-18",
+      "donor_case": "05-03",
+      "state": "unknown"
+    },
+    {
+      "case": "02-18",
+      "donor_case": "05-18",
+      "state": "unknown"
+    },
+    {
+      "case": "02-18",
+      "donor_case": "06-03",
+      "state": "unknown"
+    },
+    {
+      "case": "02-18",
+      "donor_case": "06-06",
+      "state": "unknown"
+    },
+    {
+      "case": "02-18",
+      "donor_case": "06-18",
+      "state": "unknown"
+    },
+    {
+      "case": "02-18",
+      "donor_case": "07-06",
+      "state": "unknown"
+    },
+    {
+      "case": "02-18",
+      "donor_case": "07-18",
+      "state": "unknown"
+    },
+    {
+      "case": "02-18",
+      "donor_case": "08-03",
+      "state": "unknown"
+    },
+    {
+      "case": "02-18",
+      "donor_case": "08-06",
+      "state": "unknown"
+    },
+    {
+      "case": "02-18",
+      "donor_case": "08-18",
+      "state": "unknown"
+    },
+    {
+      "case": "02-18",
+      "donor_case": "09-06",
+      "state": "unknown"
+    },
+    {
+      "case": "02-18",
+      "donor_case": "10-03",
+      "state": "unknown"
+    },
+    {
+      "case": "02-18",
+      "donor_case": "10-06",
+      "state": "unknown"
+    },
+    {
+      "case": "02-18",
+      "donor_case": "10-18",
+      "state": "unknown"
+    },
+    {
+      "case": "02-18",
+      "donor_case": "11-06",
+      "state": "unknown"
+    },
+    {
+      "case": "02-18",
+      "donor_case": "12-03",
+      "state": "unknown"
+    },
+    {
+      "case": "02-18",
+      "donor_case": "12-06",
+      "state": "unknown"
+    },
+    {
+      "case": "03-03",
+      "removed_fact": "evidence:1",
+      "state": "unknown"
+    },
+    {
+      "case": "03-03",
+      "removed_fact": "evidence:2",
+      "state": "unknown"
+    },
+    {
+      "case": "03-03",
+      "removed_fact": "evidence:3",
+      "state": "unknown"
+    },
+    {
+      "case": "03-03",
+      "removed_fact": "evidence:4",
+      "state": "unknown"
+    },
+    {
+      "case": "03-03",
+      "removed_fact": "evidence:5",
+      "state": "unknown"
+    },
+    {
+      "case": "03-03",
+      "removed_fact": "evidence:6",
+      "state": "unknown"
+    },
+    {
+      "case": "03-03",
+      "donor_case": "01-03",
+      "state": "unknown"
+    },
+    {
+      "case": "03-03",
+      "donor_case": "01-06",
+      "state": "unknown"
+    },
+    {
+      "case": "03-03",
+      "donor_case": "01-18",
+      "state": "unknown"
+    },
+    {
+      "case": "03-03",
+      "donor_case": "02-18",
+      "state": "unknown"
+    },
+    {
+      "case": "03-03",
+      "donor_case": "03-18",
+      "state": "unknown"
+    },
+    {
+      "case": "03-03",
+      "donor_case": "04-06",
+      "state": "unknown"
+    },
+    {
+      "case": "03-03",
+      "donor_case": "05-03",
+      "state": "unknown"
+    },
+    {
+      "case": "03-03",
+      "donor_case": "05-18",
+      "state": "unknown"
+    },
+    {
+      "case": "03-03",
+      "donor_case": "06-03",
+      "state": "unknown"
+    },
+    {
+      "case": "03-03",
+      "donor_case": "06-06",
+      "state": "unknown"
+    },
+    {
+      "case": "03-03",
+      "donor_case": "06-18",
+      "state": "unknown"
+    },
+    {
+      "case": "03-03",
+      "donor_case": "07-06",
+      "state": "unknown"
+    },
+    {
+      "case": "03-03",
+      "donor_case": "07-18",
+      "state": "unknown"
+    },
+    {
+      "case": "03-03",
+      "donor_case": "08-03",
+      "state": "unknown"
+    },
+    {
+      "case": "03-03",
+      "donor_case": "08-06",
+      "state": "unknown"
+    },
+    {
+      "case": "03-03",
+      "donor_case": "08-18",
+      "state": "unknown"
+    },
+    {
+      "case": "03-03",
+      "donor_case": "09-06",
+      "state": "unknown"
+    },
+    {
+      "case": "03-03",
+      "donor_case": "10-03",
+      "state": "unknown"
+    },
+    {
+      "case": "03-03",
+      "donor_case": "10-06",
+      "state": "unknown"
+    },
+    {
+      "case": "03-03",
+      "donor_case": "10-18",
+      "state": "unknown"
+    },
+    {
+      "case": "03-03",
+      "donor_case": "11-06",
+      "state": "unknown"
+    },
+    {
+      "case": "03-03",
+      "donor_case": "12-03",
+      "state": "unknown"
+    },
+    {
+      "case": "03-03",
+      "donor_case": "12-06",
+      "state": "unknown"
+    },
+    {
+      "case": "03-18",
+      "removed_fact": "evidence:1",
+      "state": "unknown"
+    },
+    {
+      "case": "03-18",
+      "removed_fact": "evidence:2",
+      "state": "unknown"
+    },
+    {
+      "case": "03-18",
+      "removed_fact": "evidence:3",
+      "state": "unknown"
+    },
+    {
+      "case": "03-18",
+      "donor_case": "01-03",
+      "state": "unknown"
+    },
+    {
+      "case": "03-18",
+      "donor_case": "01-06",
+      "state": "unknown"
+    },
+    {
+      "case": "03-18",
+      "donor_case": "01-18",
+      "state": "unknown"
+    },
+    {
+      "case": "03-18",
+      "donor_case": "02-18",
+      "state": "unknown"
+    },
+    {
+      "case": "03-18",
+      "donor_case": "03-03",
+      "state": "unknown"
+    },
+    {
+      "case": "03-18",
+      "donor_case": "04-06",
+      "state": "unknown"
+    },
+    {
+      "case": "03-18",
+      "donor_case": "05-03",
+      "state": "unknown"
+    },
+    {
+      "case": "03-18",
+      "donor_case": "05-18",
+      "state": "unknown"
+    },
+    {
+      "case": "03-18",
+      "donor_case": "06-03",
+      "state": "unknown"
+    },
+    {
+      "case": "03-18",
+      "donor_case": "06-06",
+      "state": "unknown"
+    },
+    {
+      "case": "03-18",
+      "donor_case": "06-18",
+      "state": "unknown"
+    },
+    {
+      "case": "03-18",
+      "donor_case": "07-06",
+      "state": "unknown"
+    },
+    {
+      "case": "03-18",
+      "donor_case": "07-18",
+      "state": "unknown"
+    },
+    {
+      "case": "03-18",
+      "donor_case": "08-03",
+      "state": "unknown"
+    },
+    {
+      "case": "03-18",
+      "donor_case": "08-06",
+      "state": "unknown"
+    },
+    {
+      "case": "03-18",
+      "donor_case": "08-18",
+      "state": "unknown"
+    },
+    {
+      "case": "03-18",
+      "donor_case": "09-06",
+      "state": "unknown"
+    },
+    {
+      "case": "03-18",
+      "donor_case": "10-03",
+      "state": "unknown"
+    },
+    {
+      "case": "03-18",
+      "donor_case": "10-06",
+      "state": "unknown"
+    },
+    {
+      "case": "03-18",
+      "donor_case": "10-18",
+      "state": "unknown"
+    },
+    {
+      "case": "03-18",
+      "donor_case": "11-06",
+      "state": "unknown"
+    },
+    {
+      "case": "03-18",
+      "donor_case": "12-03",
+      "state": "unknown"
+    },
+    {
+      "case": "03-18",
+      "donor_case": "12-06",
+      "state": "unknown"
+    },
+    {
+      "case": "04-06",
+      "removed_fact": "evidence:1",
+      "state": "unknown"
+    },
+    {
+      "case": "04-06",
+      "removed_fact": "evidence:2",
+      "state": "unknown"
+    },
+    {
+      "case": "04-06",
+      "removed_fact": "evidence:3",
+      "state": "unknown"
+    },
+    {
+      "case": "04-06",
+      "removed_fact": "evidence:4",
+      "state": "unknown"
+    },
+    {
+      "case": "04-06",
+      "removed_fact": "evidence:5",
+      "state": "unknown"
+    },
+    {
+      "case": "04-06",
+      "donor_case": "01-03",
+      "state": "unknown"
+    },
+    {
+      "case": "04-06",
+      "donor_case": "01-06",
+      "state": "unknown"
+    },
+    {
+      "case": "04-06",
+      "donor_case": "01-18",
+      "state": "unknown"
+    },
+    {
+      "case": "04-06",
+      "donor_case": "02-18",
+      "state": "unknown"
+    },
+    {
+      "case": "04-06",
+      "donor_case": "03-03",
+      "state": "unknown"
+    },
+    {
+      "case": "04-06",
+      "donor_case": "03-18",
+      "state": "unknown"
+    },
+    {
+      "case": "04-06",
+      "donor_case": "05-03",
+      "state": "unknown"
+    },
+    {
+      "case": "04-06",
+      "donor_case": "05-18",
+      "state": "unknown"
+    },
+    {
+      "case": "04-06",
+      "donor_case": "06-03",
+      "state": "unknown"
+    },
+    {
+      "case": "04-06",
+      "donor_case": "06-06",
+      "state": "unknown"
+    },
+    {
+      "case": "04-06",
+      "donor_case": "06-18",
+      "state": "unknown"
+    },
+    {
+      "case": "04-06",
+      "donor_case": "07-06",
+      "state": "unknown"
+    },
+    {
+      "case": "04-06",
+      "donor_case": "07-18",
+      "state": "unknown"
+    },
+    {
+      "case": "04-06",
+      "donor_case": "08-03",
+      "state": "unknown"
+    },
+    {
+      "case": "04-06",
+      "donor_case": "08-06",
+      "state": "unknown"
+    },
+    {
+      "case": "04-06",
+      "donor_case": "08-18",
+      "state": "unknown"
+    },
+    {
+      "case": "04-06",
+      "donor_case": "09-06",
+      "state": "unknown"
+    },
+    {
+      "case": "04-06",
+      "donor_case": "10-03",
+      "state": "unknown"
+    },
+    {
+      "case": "04-06",
+      "donor_case": "10-06",
+      "state": "unknown"
+    },
+    {
+      "case": "04-06",
+      "donor_case": "10-18",
+      "state": "unknown"
+    },
+    {
+      "case": "04-06",
+      "donor_case": "11-06",
+      "state": "unknown"
+    },
+    {
+      "case": "04-06",
+      "donor_case": "12-03",
+      "state": "unknown"
+    },
+    {
+      "case": "04-06",
+      "donor_case": "12-06",
+      "state": "unknown"
+    },
+    {
+      "case": "05-03",
+      "removed_fact": "evidence:1",
+      "state": "unknown"
+    },
+    {
+      "case": "05-03",
+      "removed_fact": "evidence:2",
+      "state": "unknown"
+    },
+    {
+      "case": "05-03",
+      "removed_fact": "evidence:3",
+      "state": "unknown"
+    },
+    {
+      "case": "05-03",
+      "removed_fact": "evidence:4",
+      "state": "unknown"
+    },
+    {
+      "case": "05-03",
+      "removed_fact": "evidence:5",
+      "state": "unknown"
+    },
+    {
+      "case": "05-03",
+      "removed_fact": "evidence:6",
+      "state": "unknown"
+    },
+    {
+      "case": "05-03",
+      "removed_fact": "evidence:7",
+      "state": "unknown"
+    },
+    {
+      "case": "05-03",
+      "removed_fact": "evidence:8",
+      "state": "unknown"
+    },
+    {
+      "case": "05-03",
+      "donor_case": "01-03",
+      "state": "unknown"
+    },
+    {
+      "case": "05-03",
+      "donor_case": "01-06",
+      "state": "unknown"
+    },
+    {
+      "case": "05-03",
+      "donor_case": "01-18",
+      "state": "unknown"
+    },
+    {
+      "case": "05-03",
+      "donor_case": "02-18",
+      "state": "unknown"
+    },
+    {
+      "case": "05-03",
+      "donor_case": "03-03",
+      "state": "unknown"
+    },
+    {
+      "case": "05-03",
+      "donor_case": "03-18",
+      "state": "unknown"
+    },
+    {
+      "case": "05-03",
+      "donor_case": "04-06",
+      "state": "unknown"
+    },
+    {
+      "case": "05-03",
+      "donor_case": "05-18",
+      "state": "unknown"
+    },
+    {
+      "case": "05-03",
+      "donor_case": "06-03",
+      "state": "unknown"
+    },
+    {
+      "case": "05-03",
+      "donor_case": "06-06",
+      "state": "unknown"
+    },
+    {
+      "case": "05-03",
+      "donor_case": "06-18",
+      "state": "unknown"
+    },
+    {
+      "case": "05-03",
+      "donor_case": "07-06",
+      "state": "unknown"
+    },
+    {
+      "case": "05-03",
+      "donor_case": "07-18",
+      "state": "unknown"
+    },
+    {
+      "case": "05-03",
+      "donor_case": "08-03",
+      "state": "unknown"
+    },
+    {
+      "case": "05-03",
+      "donor_case": "08-06",
+      "state": "unknown"
+    },
+    {
+      "case": "05-03",
+      "donor_case": "08-18",
+      "state": "unknown"
+    },
+    {
+      "case": "05-03",
+      "donor_case": "09-06",
+      "state": "unknown"
+    },
+    {
+      "case": "05-03",
+      "donor_case": "10-03",
+      "state": "unknown"
+    },
+    {
+      "case": "05-03",
+      "donor_case": "10-06",
+      "state": "unknown"
+    },
+    {
+      "case": "05-03",
+      "donor_case": "10-18",
+      "state": "unknown"
+    },
+    {
+      "case": "05-03",
+      "donor_case": "11-06",
+      "state": "unknown"
+    },
+    {
+      "case": "05-03",
+      "donor_case": "12-03",
+      "state": "unknown"
+    },
+    {
+      "case": "05-03",
+      "donor_case": "12-06",
+      "state": "unknown"
+    },
+    {
+      "case": "05-18",
+      "removed_fact": "evidence:1",
+      "state": "unknown"
+    },
+    {
+      "case": "05-18",
+      "removed_fact": "evidence:2",
+      "state": "unknown"
+    },
+    {
+      "case": "05-18",
+      "removed_fact": "evidence:3",
+      "state": "unknown"
+    },
+    {
+      "case": "05-18",
+      "donor_case": "01-03",
+      "state": "unknown"
+    },
+    {
+      "case": "05-18",
+      "donor_case": "01-06",
+      "state": "unknown"
+    },
+    {
+      "case": "05-18",
+      "donor_case": "01-18",
+      "state": "unknown"
+    },
+    {
+      "case": "05-18",
+      "donor_case": "02-18",
+      "state": "unknown"
+    },
+    {
+      "case": "05-18",
+      "donor_case": "03-03",
+      "state": "unknown"
+    },
+    {
+      "case": "05-18",
+      "donor_case": "03-18",
+      "state": "unknown"
+    },
+    {
+      "case": "05-18",
+      "donor_case": "04-06",
+      "state": "unknown"
+    },
+    {
+      "case": "05-18",
+      "donor_case": "05-03",
+      "state": "unknown"
+    },
+    {
+      "case": "05-18",
+      "donor_case": "06-03",
+      "state": "unknown"
+    },
+    {
+      "case": "05-18",
+      "donor_case": "06-06",
+      "state": "unknown"
+    },
+    {
+      "case": "05-18",
+      "donor_case": "06-18",
+      "state": "unknown"
+    },
+    {
+      "case": "05-18",
+      "donor_case": "07-06",
+      "state": "unknown"
+    },
+    {
+      "case": "05-18",
+      "donor_case": "07-18",
+      "state": "unknown"
+    },
+    {
+      "case": "05-18",
+      "donor_case": "08-03",
+      "state": "unknown"
+    },
+    {
+      "case": "05-18",
+      "donor_case": "08-06",
+      "state": "unknown"
+    },
+    {
+      "case": "05-18",
+      "donor_case": "08-18",
+      "state": "unknown"
+    },
+    {
+      "case": "05-18",
+      "donor_case": "09-06",
+      "state": "unknown"
+    },
+    {
+      "case": "05-18",
+      "donor_case": "10-03",
+      "state": "unknown"
+    },
+    {
+      "case": "05-18",
+      "donor_case": "10-06",
+      "state": "unknown"
+    },
+    {
+      "case": "05-18",
+      "donor_case": "10-18",
+      "state": "unknown"
+    },
+    {
+      "case": "05-18",
+      "donor_case": "11-06",
+      "state": "unknown"
+    },
+    {
+      "case": "05-18",
+      "donor_case": "12-03",
+      "state": "unknown"
+    },
+    {
+      "case": "05-18",
+      "donor_case": "12-06",
+      "state": "unknown"
+    },
+    {
+      "case": "06-03",
+      "removed_fact": "evidence:1",
+      "state": "unknown"
+    },
+    {
+      "case": "06-03",
+      "removed_fact": "evidence:2",
+      "state": "unknown"
+    },
+    {
+      "case": "06-03",
+      "removed_fact": "evidence:3",
+      "state": "unknown"
+    },
+    {
+      "case": "06-03",
+      "removed_fact": "evidence:4",
+      "state": "unknown"
+    },
+    {
+      "case": "06-03",
+      "removed_fact": "evidence:5",
+      "state": "unknown"
+    },
+    {
+      "case": "06-03",
+      "removed_fact": "evidence:6",
+      "state": "unknown"
+    },
+    {
+      "case": "06-03",
+      "removed_fact": "evidence:7",
+      "state": "unknown"
+    },
+    {
+      "case": "06-03",
+      "removed_fact": "evidence:8",
+      "state": "unknown"
+    },
+    {
+      "case": "06-03",
+      "removed_fact": "evidence:9",
+      "state": "unknown"
+    },
+    {
+      "case": "06-03",
+      "donor_case": "01-03",
+      "state": "unknown"
+    },
+    {
+      "case": "06-03",
+      "donor_case": "01-06",
+      "state": "unknown"
+    },
+    {
+      "case": "06-03",
+      "donor_case": "01-18",
+      "state": "unknown"
+    },
+    {
+      "case": "06-03",
+      "donor_case": "02-18",
+      "state": "unknown"
+    },
+    {
+      "case": "06-03",
+      "donor_case": "03-03",
+      "state": "unknown"
+    },
+    {
+      "case": "06-03",
+      "donor_case": "03-18",
+      "state": "unknown"
+    },
+    {
+      "case": "06-03",
+      "donor_case": "04-06",
+      "state": "unknown"
+    },
+    {
+      "case": "06-03",
+      "donor_case": "05-03",
+      "state": "unknown"
+    },
+    {
+      "case": "06-03",
+      "donor_case": "05-18",
+      "state": "unknown"
+    },
+    {
+      "case": "06-03",
+      "donor_case": "06-06",
+      "state": "unknown"
+    },
+    {
+      "case": "06-03",
+      "donor_case": "06-18",
+      "state": "unknown"
+    },
+    {
+      "case": "06-03",
+      "donor_case": "07-06",
+      "state": "unknown"
+    },
+    {
+      "case": "06-03",
+      "donor_case": "07-18",
+      "state": "unknown"
+    },
+    {
+      "case": "06-03",
+      "donor_case": "08-03",
+      "state": "unknown"
+    },
+    {
+      "case": "06-03",
+      "donor_case": "08-06",
+      "state": "unknown"
+    },
+    {
+      "case": "06-03",
+      "donor_case": "08-18",
+      "state": "unknown"
+    },
+    {
+      "case": "06-03",
+      "donor_case": "09-06",
+      "state": "unknown"
+    },
+    {
+      "case": "06-03",
+      "donor_case": "10-03",
+      "state": "unknown"
+    },
+    {
+      "case": "06-03",
+      "donor_case": "10-06",
+      "state": "unknown"
+    },
+    {
+      "case": "06-03",
+      "donor_case": "10-18",
+      "state": "unknown"
+    },
+    {
+      "case": "06-03",
+      "donor_case": "11-06",
+      "state": "unknown"
+    },
+    {
+      "case": "06-03",
+      "donor_case": "12-03",
+      "state": "unknown"
+    },
+    {
+      "case": "06-03",
+      "donor_case": "12-06",
+      "state": "unknown"
+    },
+    {
+      "case": "06-06",
+      "removed_fact": "evidence:1",
+      "state": "unknown"
+    },
+    {
+      "case": "06-06",
+      "removed_fact": "evidence:2",
+      "state": "unknown"
+    },
+    {
+      "case": "06-06",
+      "removed_fact": "evidence:3",
+      "state": "unknown"
+    },
+    {
+      "case": "06-06",
+      "removed_fact": "evidence:4",
+      "state": "unknown"
+    },
+    {
+      "case": "06-06",
+      "removed_fact": "evidence:5",
+      "state": "unknown"
+    },
+    {
+      "case": "06-06",
+      "donor_case": "01-03",
+      "state": "unknown"
+    },
+    {
+      "case": "06-06",
+      "donor_case": "01-06",
+      "state": "unknown"
+    },
+    {
+      "case": "06-06",
+      "donor_case": "01-18",
+      "state": "unknown"
+    },
+    {
+      "case": "06-06",
+      "donor_case": "02-18",
+      "state": "unknown"
+    },
+    {
+      "case": "06-06",
+      "donor_case": "03-03",
+      "state": "unknown"
+    },
+    {
+      "case": "06-06",
+      "donor_case": "03-18",
+      "state": "unknown"
+    },
+    {
+      "case": "06-06",
+      "donor_case": "04-06",
+      "state": "unknown"
+    },
+    {
+      "case": "06-06",
+      "donor_case": "05-03",
+      "state": "unknown"
+    },
+    {
+      "case": "06-06",
+      "donor_case": "05-18",
+      "state": "unknown"
+    },
+    {
+      "case": "06-06",
+      "donor_case": "06-03",
+      "state": "unknown"
+    },
+    {
+      "case": "06-06",
+      "donor_case": "06-18",
+      "state": "unknown"
+    },
+    {
+      "case": "06-06",
+      "donor_case": "07-06",
+      "state": "unknown"
+    },
+    {
+      "case": "06-06",
+      "donor_case": "07-18",
+      "state": "unknown"
+    },
+    {
+      "case": "06-06",
+      "donor_case": "08-03",
+      "state": "unknown"
+    },
+    {
+      "case": "06-06",
+      "donor_case": "08-06",
+      "state": "unknown"
+    },
+    {
+      "case": "06-06",
+      "donor_case": "08-18",
+      "state": "unknown"
+    },
+    {
+      "case": "06-06",
+      "donor_case": "09-06",
+      "state": "unknown"
+    },
+    {
+      "case": "06-06",
+      "donor_case": "10-03",
+      "state": "unknown"
+    },
+    {
+      "case": "06-06",
+      "donor_case": "10-06",
+      "state": "unknown"
+    },
+    {
+      "case": "06-06",
+      "donor_case": "10-18",
+      "state": "unknown"
+    },
+    {
+      "case": "06-06",
+      "donor_case": "11-06",
+      "state": "unknown"
+    },
+    {
+      "case": "06-06",
+      "donor_case": "12-03",
+      "state": "unknown"
+    },
+    {
+      "case": "06-06",
+      "donor_case": "12-06",
+      "state": "unknown"
+    },
+    {
+      "case": "06-18",
+      "removed_fact": "evidence:1",
+      "state": "unknown"
+    },
+    {
+      "case": "06-18",
+      "removed_fact": "evidence:2",
+      "state": "unknown"
+    },
+    {
+      "case": "06-18",
+      "removed_fact": "evidence:3",
+      "state": "unknown"
+    },
+    {
+      "case": "06-18",
+      "donor_case": "01-03",
+      "state": "unknown"
+    },
+    {
+      "case": "06-18",
+      "donor_case": "01-06",
+      "state": "unknown"
+    },
+    {
+      "case": "06-18",
+      "donor_case": "01-18",
+      "state": "unknown"
+    },
+    {
+      "case": "06-18",
+      "donor_case": "02-18",
+      "state": "unknown"
+    },
+    {
+      "case": "06-18",
+      "donor_case": "03-03",
+      "state": "unknown"
+    },
+    {
+      "case": "06-18",
+      "donor_case": "03-18",
+      "state": "unknown"
+    },
+    {
+      "case": "06-18",
+      "donor_case": "04-06",
+      "state": "unknown"
+    },
+    {
+      "case": "06-18",
+      "donor_case": "05-03",
+      "state": "unknown"
+    },
+    {
+      "case": "06-18",
+      "donor_case": "05-18",
+      "state": "unknown"
+    },
+    {
+      "case": "06-18",
+      "donor_case": "06-03",
+      "state": "unknown"
+    },
+    {
+      "case": "06-18",
+      "donor_case": "06-06",
+      "state": "unknown"
+    },
+    {
+      "case": "06-18",
+      "donor_case": "07-06",
+      "state": "unknown"
+    },
+    {
+      "case": "06-18",
+      "donor_case": "07-18",
+      "state": "unknown"
+    },
+    {
+      "case": "06-18",
+      "donor_case": "08-03",
+      "state": "unknown"
+    },
+    {
+      "case": "06-18",
+      "donor_case": "08-06",
+      "state": "unknown"
+    },
+    {
+      "case": "06-18",
+      "donor_case": "08-18",
+      "state": "unknown"
+    },
+    {
+      "case": "06-18",
+      "donor_case": "09-06",
+      "state": "unknown"
+    },
+    {
+      "case": "06-18",
+      "donor_case": "10-03",
+      "state": "unknown"
+    },
+    {
+      "case": "06-18",
+      "donor_case": "10-06",
+      "state": "unknown"
+    },
+    {
+      "case": "06-18",
+      "donor_case": "10-18",
+      "state": "unknown"
+    },
+    {
+      "case": "06-18",
+      "donor_case": "11-06",
+      "state": "unknown"
+    },
+    {
+      "case": "06-18",
+      "donor_case": "12-03",
+      "state": "unknown"
+    },
+    {
+      "case": "06-18",
+      "donor_case": "12-06",
+      "state": "unknown"
+    },
+    {
+      "case": "07-06",
+      "removed_fact": "evidence:1",
+      "state": "unknown"
+    },
+    {
+      "case": "07-06",
+      "removed_fact": "evidence:2",
+      "state": "unknown"
+    },
+    {
+      "case": "07-06",
+      "removed_fact": "evidence:3",
+      "state": "unknown"
+    },
+    {
+      "case": "07-06",
+      "removed_fact": "evidence:4",
+      "state": "unknown"
+    },
+    {
+      "case": "07-06",
+      "removed_fact": "evidence:5",
+      "state": "unknown"
+    },
+    {
+      "case": "07-06",
+      "removed_fact": "evidence:6",
+      "state": "unknown"
+    },
+    {
+      "case": "07-06",
+      "donor_case": "01-03",
+      "state": "unknown"
+    },
+    {
+      "case": "07-06",
+      "donor_case": "01-06",
+      "state": "unknown"
+    },
+    {
+      "case": "07-06",
+      "donor_case": "01-18",
+      "state": "unknown"
+    },
+    {
+      "case": "07-06",
+      "donor_case": "02-18",
+      "state": "unknown"
+    },
+    {
+      "case": "07-06",
+      "donor_case": "03-03",
+      "state": "unknown"
+    },
+    {
+      "case": "07-06",
+      "donor_case": "03-18",
+      "state": "unknown"
+    },
+    {
+      "case": "07-06",
+      "donor_case": "04-06",
+      "state": "unknown"
+    },
+    {
+      "case": "07-06",
+      "donor_case": "05-03",
+      "state": "unknown"
+    },
+    {
+      "case": "07-06",
+      "donor_case": "05-18",
+      "state": "unknown"
+    },
+    {
+      "case": "07-06",
+      "donor_case": "06-03",
+      "state": "unknown"
+    },
+    {
+      "case": "07-06",
+      "donor_case": "06-06",
+      "state": "unknown"
+    },
+    {
+      "case": "07-06",
+      "donor_case": "06-18",
+      "state": "unknown"
+    },
+    {
+      "case": "07-06",
+      "donor_case": "07-18",
+      "state": "unknown"
+    },
+    {
+      "case": "07-06",
+      "donor_case": "08-03",
+      "state": "unknown"
+    },
+    {
+      "case": "07-06",
+      "donor_case": "08-06",
+      "state": "unknown"
+    },
+    {
+      "case": "07-06",
+      "donor_case": "08-18",
+      "state": "unknown"
+    },
+    {
+      "case": "07-06",
+      "donor_case": "09-06",
+      "state": "unknown"
+    },
+    {
+      "case": "07-06",
+      "donor_case": "10-03",
+      "state": "unknown"
+    },
+    {
+      "case": "07-06",
+      "donor_case": "10-06",
+      "state": "unknown"
+    },
+    {
+      "case": "07-06",
+      "donor_case": "10-18",
+      "state": "unknown"
+    },
+    {
+      "case": "07-06",
+      "donor_case": "11-06",
+      "state": "unknown"
+    },
+    {
+      "case": "07-06",
+      "donor_case": "12-03",
+      "state": "unknown"
+    },
+    {
+      "case": "07-06",
+      "donor_case": "12-06",
+      "state": "unknown"
+    },
+    {
+      "case": "07-18",
+      "removed_fact": "evidence:1",
+      "state": "unknown"
+    },
+    {
+      "case": "07-18",
+      "removed_fact": "evidence:2",
+      "state": "unknown"
+    },
+    {
+      "case": "07-18",
+      "removed_fact": "evidence:3",
+      "state": "unknown"
+    },
+    {
+      "case": "07-18",
+      "donor_case": "01-03",
+      "state": "unknown"
+    },
+    {
+      "case": "07-18",
+      "donor_case": "01-06",
+      "state": "unknown"
+    },
+    {
+      "case": "07-18",
+      "donor_case": "01-18",
+      "state": "unknown"
+    },
+    {
+      "case": "07-18",
+      "donor_case": "02-18",
+      "state": "unknown"
+    },
+    {
+      "case": "07-18",
+      "donor_case": "03-03",
+      "state": "unknown"
+    },
+    {
+      "case": "07-18",
+      "donor_case": "03-18",
+      "state": "unknown"
+    },
+    {
+      "case": "07-18",
+      "donor_case": "04-06",
+      "state": "unknown"
+    },
+    {
+      "case": "07-18",
+      "donor_case": "05-03",
+      "state": "unknown"
+    },
+    {
+      "case": "07-18",
+      "donor_case": "05-18",
+      "state": "unknown"
+    },
+    {
+      "case": "07-18",
+      "donor_case": "06-03",
+      "state": "unknown"
+    },
+    {
+      "case": "07-18",
+      "donor_case": "06-06",
+      "state": "unknown"
+    },
+    {
+      "case": "07-18",
+      "donor_case": "06-18",
+      "state": "unknown"
+    },
+    {
+      "case": "07-18",
+      "donor_case": "07-06",
+      "state": "unknown"
+    },
+    {
+      "case": "07-18",
+      "donor_case": "08-03",
+      "state": "unknown"
+    },
+    {
+      "case": "07-18",
+      "donor_case": "08-06",
+      "state": "unknown"
+    },
+    {
+      "case": "07-18",
+      "donor_case": "08-18",
+      "state": "unknown"
+    },
+    {
+      "case": "07-18",
+      "donor_case": "09-06",
+      "state": "unknown"
+    },
+    {
+      "case": "07-18",
+      "donor_case": "10-03",
+      "state": "unknown"
+    },
+    {
+      "case": "07-18",
+      "donor_case": "10-06",
+      "state": "unknown"
+    },
+    {
+      "case": "07-18",
+      "donor_case": "10-18",
+      "state": "unknown"
+    },
+    {
+      "case": "07-18",
+      "donor_case": "11-06",
+      "state": "unknown"
+    },
+    {
+      "case": "07-18",
+      "donor_case": "12-03",
+      "state": "unknown"
+    },
+    {
+      "case": "07-18",
+      "donor_case": "12-06",
+      "state": "unknown"
+    },
+    {
+      "case": "08-03",
+      "removed_fact": "evidence:1",
+      "state": "unknown"
+    },
+    {
+      "case": "08-03",
+      "removed_fact": "evidence:2",
+      "state": "unknown"
+    },
+    {
+      "case": "08-03",
+      "removed_fact": "evidence:3",
+      "state": "unknown"
+    },
+    {
+      "case": "08-03",
+      "removed_fact": "evidence:4",
+      "state": "unknown"
+    },
+    {
+      "case": "08-03",
+      "removed_fact": "evidence:5",
+      "state": "unknown"
+    },
+    {
+      "case": "08-03",
+      "removed_fact": "evidence:6",
+      "state": "unknown"
+    },
+    {
+      "case": "08-03",
+      "removed_fact": "evidence:7",
+      "state": "unknown"
+    },
+    {
+      "case": "08-03",
+      "removed_fact": "evidence:8",
+      "state": "unknown"
+    },
+    {
+      "case": "08-03",
+      "removed_fact": "evidence:9",
+      "state": "unknown"
+    },
+    {
+      "case": "08-03",
+      "removed_fact": "evidence:10",
+      "state": "unknown"
+    },
+    {
+      "case": "08-03",
+      "removed_fact": "evidence:11",
+      "state": "unknown"
+    },
+    {
+      "case": "08-03",
+      "donor_case": "01-03",
+      "state": "unknown"
+    },
+    {
+      "case": "08-03",
+      "donor_case": "01-06",
+      "state": "unknown"
+    },
+    {
+      "case": "08-03",
+      "donor_case": "01-18",
+      "state": "unknown"
+    },
+    {
+      "case": "08-03",
+      "donor_case": "02-18",
+      "state": "unknown"
+    },
+    {
+      "case": "08-03",
+      "donor_case": "03-03",
+      "state": "unknown"
+    },
+    {
+      "case": "08-03",
+      "donor_case": "03-18",
+      "state": "unknown"
+    },
+    {
+      "case": "08-03",
+      "donor_case": "04-06",
+      "state": "unknown"
+    },
+    {
+      "case": "08-03",
+      "donor_case": "05-03",
+      "state": "unknown"
+    },
+    {
+      "case": "08-03",
+      "donor_case": "05-18",
+      "state": "unknown"
+    },
+    {
+      "case": "08-03",
+      "donor_case": "06-03",
+      "state": "unknown"
+    },
+    {
+      "case": "08-03",
+      "donor_case": "06-06",
+      "state": "unknown"
+    },
+    {
+      "case": "08-03",
+      "donor_case": "06-18",
+      "state": "unknown"
+    },
+    {
+      "case": "08-03",
+      "donor_case": "07-06",
+      "state": "unknown"
+    },
+    {
+      "case": "08-03",
+      "donor_case": "07-18",
+      "state": "unknown"
+    },
+    {
+      "case": "08-03",
+      "donor_case": "08-06",
+      "state": "unknown"
+    },
+    {
+      "case": "08-03",
+      "donor_case": "08-18",
+      "state": "unknown"
+    },
+    {
+      "case": "08-03",
+      "donor_case": "09-06",
+      "state": "unknown"
+    },
+    {
+      "case": "08-03",
+      "donor_case": "10-03",
+      "state": "unknown"
+    },
+    {
+      "case": "08-03",
+      "donor_case": "10-06",
+      "state": "unknown"
+    },
+    {
+      "case": "08-03",
+      "donor_case": "10-18",
+      "state": "unknown"
+    },
+    {
+      "case": "08-03",
+      "donor_case": "11-06",
+      "state": "unknown"
+    },
+    {
+      "case": "08-03",
+      "donor_case": "12-03",
+      "state": "unknown"
+    },
+    {
+      "case": "08-03",
+      "donor_case": "12-06",
+      "state": "unknown"
+    },
+    {
+      "case": "08-06",
+      "removed_fact": "evidence:1",
+      "state": "unknown"
+    },
+    {
+      "case": "08-06",
+      "removed_fact": "evidence:2",
+      "state": "unknown"
+    },
+    {
+      "case": "08-06",
+      "removed_fact": "evidence:3",
+      "state": "unknown"
+    },
+    {
+      "case": "08-06",
+      "removed_fact": "evidence:4",
+      "state": "unknown"
+    },
+    {
+      "case": "08-06",
+      "removed_fact": "evidence:5",
+      "state": "unknown"
+    },
+    {
+      "case": "08-06",
+      "donor_case": "01-03",
+      "state": "unknown"
+    },
+    {
+      "case": "08-06",
+      "donor_case": "01-06",
+      "state": "unknown"
+    },
+    {
+      "case": "08-06",
+      "donor_case": "01-18",
+      "state": "unknown"
+    },
+    {
+      "case": "08-06",
+      "donor_case": "02-18",
+      "state": "unknown"
+    },
+    {
+      "case": "08-06",
+      "donor_case": "03-03",
+      "state": "unknown"
+    },
+    {
+      "case": "08-06",
+      "donor_case": "03-18",
+      "state": "unknown"
+    },
+    {
+      "case": "08-06",
+      "donor_case": "04-06",
+      "state": "unknown"
+    },
+    {
+      "case": "08-06",
+      "donor_case": "05-03",
+      "state": "unknown"
+    },
+    {
+      "case": "08-06",
+      "donor_case": "05-18",
+      "state": "unknown"
+    },
+    {
+      "case": "08-06",
+      "donor_case": "06-03",
+      "state": "unknown"
+    },
+    {
+      "case": "08-06",
+      "donor_case": "06-06",
+      "state": "unknown"
+    },
+    {
+      "case": "08-06",
+      "donor_case": "06-18",
+      "state": "unknown"
+    },
+    {
+      "case": "08-06",
+      "donor_case": "07-06",
+      "state": "unknown"
+    },
+    {
+      "case": "08-06",
+      "donor_case": "07-18",
+      "state": "unknown"
+    },
+    {
+      "case": "08-06",
+      "donor_case": "08-03",
+      "state": "unknown"
+    },
+    {
+      "case": "08-06",
+      "donor_case": "08-18",
+      "state": "unknown"
+    },
+    {
+      "case": "08-06",
+      "donor_case": "09-06",
+      "state": "unknown"
+    },
+    {
+      "case": "08-06",
+      "donor_case": "10-03",
+      "state": "unknown"
+    },
+    {
+      "case": "08-06",
+      "donor_case": "10-06",
+      "state": "unknown"
+    },
+    {
+      "case": "08-06",
+      "donor_case": "10-18",
+      "state": "unknown"
+    },
+    {
+      "case": "08-06",
+      "donor_case": "11-06",
+      "state": "unknown"
+    },
+    {
+      "case": "08-06",
+      "donor_case": "12-03",
+      "state": "unknown"
+    },
+    {
+      "case": "08-06",
+      "donor_case": "12-06",
+      "state": "unknown"
+    },
+    {
+      "case": "08-18",
+      "removed_fact": "evidence:1",
+      "state": "unknown"
+    },
+    {
+      "case": "08-18",
+      "removed_fact": "evidence:2",
+      "state": "unknown"
+    },
+    {
+      "case": "08-18",
+      "removed_fact": "evidence:3",
+      "state": "unknown"
+    },
+    {
+      "case": "08-18",
+      "donor_case": "01-03",
+      "state": "unknown"
+    },
+    {
+      "case": "08-18",
+      "donor_case": "01-06",
+      "state": "unknown"
+    },
+    {
+      "case": "08-18",
+      "donor_case": "01-18",
+      "state": "unknown"
+    },
+    {
+      "case": "08-18",
+      "donor_case": "02-18",
+      "state": "unknown"
+    },
+    {
+      "case": "08-18",
+      "donor_case": "03-03",
+      "state": "unknown"
+    },
+    {
+      "case": "08-18",
+      "donor_case": "03-18",
+      "state": "unknown"
+    },
+    {
+      "case": "08-18",
+      "donor_case": "04-06",
+      "state": "unknown"
+    },
+    {
+      "case": "08-18",
+      "donor_case": "05-03",
+      "state": "unknown"
+    },
+    {
+      "case": "08-18",
+      "donor_case": "05-18",
+      "state": "unknown"
+    },
+    {
+      "case": "08-18",
+      "donor_case": "06-03",
+      "state": "unknown"
+    },
+    {
+      "case": "08-18",
+      "donor_case": "06-06",
+      "state": "unknown"
+    },
+    {
+      "case": "08-18",
+      "donor_case": "06-18",
+      "state": "unknown"
+    },
+    {
+      "case": "08-18",
+      "donor_case": "07-06",
+      "state": "unknown"
+    },
+    {
+      "case": "08-18",
+      "donor_case": "07-18",
+      "state": "unknown"
+    },
+    {
+      "case": "08-18",
+      "donor_case": "08-03",
+      "state": "unknown"
+    },
+    {
+      "case": "08-18",
+      "donor_case": "08-06",
+      "state": "unknown"
+    },
+    {
+      "case": "08-18",
+      "donor_case": "09-06",
+      "state": "unknown"
+    },
+    {
+      "case": "08-18",
+      "donor_case": "10-03",
+      "state": "unknown"
+    },
+    {
+      "case": "08-18",
+      "donor_case": "10-06",
+      "state": "unknown"
+    },
+    {
+      "case": "08-18",
+      "donor_case": "10-18",
+      "state": "unknown"
+    },
+    {
+      "case": "08-18",
+      "donor_case": "11-06",
+      "state": "unknown"
+    },
+    {
+      "case": "08-18",
+      "donor_case": "12-03",
+      "state": "unknown"
+    },
+    {
+      "case": "08-18",
+      "donor_case": "12-06",
+      "state": "unknown"
+    },
+    {
+      "case": "09-06",
+      "removed_fact": "evidence:1",
+      "state": "unknown"
+    },
+    {
+      "case": "09-06",
+      "removed_fact": "evidence:2",
+      "state": "unknown"
+    },
+    {
+      "case": "09-06",
+      "removed_fact": "evidence:3",
+      "state": "unknown"
+    },
+    {
+      "case": "09-06",
+      "removed_fact": "evidence:4",
+      "state": "unknown"
+    },
+    {
+      "case": "09-06",
+      "removed_fact": "evidence:5",
+      "state": "unknown"
+    },
+    {
+      "case": "09-06",
+      "removed_fact": "evidence:6",
+      "state": "unknown"
+    },
+    {
+      "case": "09-06",
+      "donor_case": "01-03",
+      "state": "unknown"
+    },
+    {
+      "case": "09-06",
+      "donor_case": "01-06",
+      "state": "unknown"
+    },
+    {
+      "case": "09-06",
+      "donor_case": "01-18",
+      "state": "unknown"
+    },
+    {
+      "case": "09-06",
+      "donor_case": "02-18",
+      "state": "unknown"
+    },
+    {
+      "case": "09-06",
+      "donor_case": "03-03",
+      "state": "unknown"
+    },
+    {
+      "case": "09-06",
+      "donor_case": "03-18",
+      "state": "unknown"
+    },
+    {
+      "case": "09-06",
+      "donor_case": "04-06",
+      "state": "unknown"
+    },
+    {
+      "case": "09-06",
+      "donor_case": "05-03",
+      "state": "unknown"
+    },
+    {
+      "case": "09-06",
+      "donor_case": "05-18",
+      "state": "unknown"
+    },
+    {
+      "case": "09-06",
+      "donor_case": "06-03",
+      "state": "unknown"
+    },
+    {
+      "case": "09-06",
+      "donor_case": "06-06",
+      "state": "unknown"
+    },
+    {
+      "case": "09-06",
+      "donor_case": "06-18",
+      "state": "unknown"
+    },
+    {
+      "case": "09-06",
+      "donor_case": "07-06",
+      "state": "unknown"
+    },
+    {
+      "case": "09-06",
+      "donor_case": "07-18",
+      "state": "unknown"
+    },
+    {
+      "case": "09-06",
+      "donor_case": "08-03",
+      "state": "unknown"
+    },
+    {
+      "case": "09-06",
+      "donor_case": "08-06",
+      "state": "unknown"
+    },
+    {
+      "case": "09-06",
+      "donor_case": "08-18",
+      "state": "unknown"
+    },
+    {
+      "case": "09-06",
+      "donor_case": "10-03",
+      "state": "unknown"
+    },
+    {
+      "case": "09-06",
+      "donor_case": "10-06",
+      "state": "unknown"
+    },
+    {
+      "case": "09-06",
+      "donor_case": "10-18",
+      "state": "unknown"
+    },
+    {
+      "case": "09-06",
+      "donor_case": "11-06",
+      "state": "unknown"
+    },
+    {
+      "case": "09-06",
+      "donor_case": "12-03",
+      "state": "unknown"
+    },
+    {
+      "case": "09-06",
+      "donor_case": "12-06",
+      "state": "unknown"
+    },
+    {
+      "case": "10-03",
+      "removed_fact": "evidence:1",
+      "state": "unknown"
+    },
+    {
+      "case": "10-03",
+      "removed_fact": "evidence:2",
+      "state": "unknown"
+    },
+    {
+      "case": "10-03",
+      "removed_fact": "evidence:3",
+      "state": "unknown"
+    },
+    {
+      "case": "10-03",
+      "removed_fact": "evidence:4",
+      "state": "unknown"
+    },
+    {
+      "case": "10-03",
+      "removed_fact": "evidence:5",
+      "state": "unknown"
+    },
+    {
+      "case": "10-03",
+      "removed_fact": "evidence:6",
+      "state": "unknown"
+    },
+    {
+      "case": "10-03",
+      "removed_fact": "evidence:7",
+      "state": "unknown"
+    },
+    {
+      "case": "10-03",
+      "removed_fact": "evidence:8",
+      "state": "unknown"
+    },
+    {
+      "case": "10-03",
+      "removed_fact": "evidence:9",
+      "state": "unknown"
+    },
+    {
+      "case": "10-03",
+      "removed_fact": "evidence:10",
+      "state": "unknown"
+    },
+    {
+      "case": "10-03",
+      "removed_fact": "evidence:11",
+      "state": "unknown"
+    },
+    {
+      "case": "10-03",
+      "removed_fact": "evidence:12",
+      "state": "unknown"
+    },
+    {
+      "case": "10-03",
+      "removed_fact": "evidence:13",
+      "state": "unknown"
+    },
+    {
+      "case": "10-03",
+      "donor_case": "01-03",
+      "state": "unknown"
+    },
+    {
+      "case": "10-03",
+      "donor_case": "01-06",
+      "state": "unknown"
+    },
+    {
+      "case": "10-03",
+      "donor_case": "01-18",
+      "state": "unknown"
+    },
+    {
+      "case": "10-03",
+      "donor_case": "02-18",
+      "state": "unknown"
+    },
+    {
+      "case": "10-03",
+      "donor_case": "03-03",
+      "state": "unknown"
+    },
+    {
+      "case": "10-03",
+      "donor_case": "03-18",
+      "state": "unknown"
+    },
+    {
+      "case": "10-03",
+      "donor_case": "04-06",
+      "state": "unknown"
+    },
+    {
+      "case": "10-03",
+      "donor_case": "05-03",
+      "state": "unknown"
+    },
+    {
+      "case": "10-03",
+      "donor_case": "05-18",
+      "state": "unknown"
+    },
+    {
+      "case": "10-03",
+      "donor_case": "06-03",
+      "state": "unknown"
+    },
+    {
+      "case": "10-03",
+      "donor_case": "06-06",
+      "state": "unknown"
+    },
+    {
+      "case": "10-03",
+      "donor_case": "06-18",
+      "state": "unknown"
+    },
+    {
+      "case": "10-03",
+      "donor_case": "07-06",
+      "state": "unknown"
+    },
+    {
+      "case": "10-03",
+      "donor_case": "07-18",
+      "state": "unknown"
+    },
+    {
+      "case": "10-03",
+      "donor_case": "08-03",
+      "state": "unknown"
+    },
+    {
+      "case": "10-03",
+      "donor_case": "08-06",
+      "state": "unknown"
+    },
+    {
+      "case": "10-03",
+      "donor_case": "08-18",
+      "state": "unknown"
+    },
+    {
+      "case": "10-03",
+      "donor_case": "09-06",
+      "state": "unknown"
+    },
+    {
+      "case": "10-03",
+      "donor_case": "10-06",
+      "state": "unknown"
+    },
+    {
+      "case": "10-03",
+      "donor_case": "10-18",
+      "state": "unknown"
+    },
+    {
+      "case": "10-03",
+      "donor_case": "11-06",
+      "state": "unknown"
+    },
+    {
+      "case": "10-03",
+      "donor_case": "12-03",
+      "state": "unknown"
+    },
+    {
+      "case": "10-03",
+      "donor_case": "12-06",
+      "state": "unknown"
+    },
+    {
+      "case": "10-06",
+      "removed_fact": "evidence:1",
+      "state": "unknown"
+    },
+    {
+      "case": "10-06",
+      "removed_fact": "evidence:2",
+      "state": "unknown"
+    },
+    {
+      "case": "10-06",
+      "removed_fact": "evidence:3",
+      "state": "unknown"
+    },
+    {
+      "case": "10-06",
+      "removed_fact": "evidence:4",
+      "state": "unknown"
+    },
+    {
+      "case": "10-06",
+      "removed_fact": "evidence:5",
+      "state": "unknown"
+    },
+    {
+      "case": "10-06",
+      "removed_fact": "evidence:6",
+      "state": "unknown"
+    },
+    {
+      "case": "10-06",
+      "donor_case": "01-03",
+      "state": "unknown"
+    },
+    {
+      "case": "10-06",
+      "donor_case": "01-06",
+      "state": "unknown"
+    },
+    {
+      "case": "10-06",
+      "donor_case": "01-18",
+      "state": "unknown"
+    },
+    {
+      "case": "10-06",
+      "donor_case": "02-18",
+      "state": "unknown"
+    },
+    {
+      "case": "10-06",
+      "donor_case": "03-03",
+      "state": "unknown"
+    },
+    {
+      "case": "10-06",
+      "donor_case": "03-18",
+      "state": "unknown"
+    },
+    {
+      "case": "10-06",
+      "donor_case": "04-06",
+      "state": "unknown"
+    },
+    {
+      "case": "10-06",
+      "donor_case": "05-03",
+      "state": "unknown"
+    },
+    {
+      "case": "10-06",
+      "donor_case": "05-18",
+      "state": "unknown"
+    },
+    {
+      "case": "10-06",
+      "donor_case": "06-03",
+      "state": "unknown"
+    },
+    {
+      "case": "10-06",
+      "donor_case": "06-06",
+      "state": "unknown"
+    },
+    {
+      "case": "10-06",
+      "donor_case": "06-18",
+      "state": "unknown"
+    },
+    {
+      "case": "10-06",
+      "donor_case": "07-06",
+      "state": "unknown"
+    },
+    {
+      "case": "10-06",
+      "donor_case": "07-18",
+      "state": "unknown"
+    },
+    {
+      "case": "10-06",
+      "donor_case": "08-03",
+      "state": "unknown"
+    },
+    {
+      "case": "10-06",
+      "donor_case": "08-06",
+      "state": "unknown"
+    },
+    {
+      "case": "10-06",
+      "donor_case": "08-18",
+      "state": "unknown"
+    },
+    {
+      "case": "10-06",
+      "donor_case": "09-06",
+      "state": "unknown"
+    },
+    {
+      "case": "10-06",
+      "donor_case": "10-03",
+      "state": "unknown"
+    },
+    {
+      "case": "10-06",
+      "donor_case": "10-18",
+      "state": "unknown"
+    },
+    {
+      "case": "10-06",
+      "donor_case": "11-06",
+      "state": "unknown"
+    },
+    {
+      "case": "10-06",
+      "donor_case": "12-03",
+      "state": "unknown"
+    },
+    {
+      "case": "10-06",
+      "donor_case": "12-06",
+      "state": "unknown"
+    },
+    {
+      "case": "10-18",
+      "removed_fact": "evidence:1",
+      "state": "unknown"
+    },
+    {
+      "case": "10-18",
+      "removed_fact": "evidence:2",
+      "state": "unknown"
+    },
+    {
+      "case": "10-18",
+      "removed_fact": "evidence:3",
+      "state": "unknown"
+    },
+    {
+      "case": "10-18",
+      "donor_case": "01-03",
+      "state": "unknown"
+    },
+    {
+      "case": "10-18",
+      "donor_case": "01-06",
+      "state": "unknown"
+    },
+    {
+      "case": "10-18",
+      "donor_case": "01-18",
+      "state": "unknown"
+    },
+    {
+      "case": "10-18",
+      "donor_case": "02-18",
+      "state": "unknown"
+    },
+    {
+      "case": "10-18",
+      "donor_case": "03-03",
+      "state": "unknown"
+    },
+    {
+      "case": "10-18",
+      "donor_case": "03-18",
+      "state": "unknown"
+    },
+    {
+      "case": "10-18",
+      "donor_case": "04-06",
+      "state": "unknown"
+    },
+    {
+      "case": "10-18",
+      "donor_case": "05-03",
+      "state": "unknown"
+    },
+    {
+      "case": "10-18",
+      "donor_case": "05-18",
+      "state": "unknown"
+    },
+    {
+      "case": "10-18",
+      "donor_case": "06-03",
+      "state": "unknown"
+    },
+    {
+      "case": "10-18",
+      "donor_case": "06-06",
+      "state": "unknown"
+    },
+    {
+      "case": "10-18",
+      "donor_case": "06-18",
+      "state": "unknown"
+    },
+    {
+      "case": "10-18",
+      "donor_case": "07-06",
+      "state": "unknown"
+    },
+    {
+      "case": "10-18",
+      "donor_case": "07-18",
+      "state": "unknown"
+    },
+    {
+      "case": "10-18",
+      "donor_case": "08-03",
+      "state": "unknown"
+    },
+    {
+      "case": "10-18",
+      "donor_case": "08-06",
+      "state": "unknown"
+    },
+    {
+      "case": "10-18",
+      "donor_case": "08-18",
+      "state": "unknown"
+    },
+    {
+      "case": "10-18",
+      "donor_case": "09-06",
+      "state": "unknown"
+    },
+    {
+      "case": "10-18",
+      "donor_case": "10-03",
+      "state": "unknown"
+    },
+    {
+      "case": "10-18",
+      "donor_case": "10-06",
+      "state": "unknown"
+    },
+    {
+      "case": "10-18",
+      "donor_case": "11-06",
+      "state": "unknown"
+    },
+    {
+      "case": "10-18",
+      "donor_case": "12-03",
+      "state": "unknown"
+    },
+    {
+      "case": "10-18",
+      "donor_case": "12-06",
+      "state": "unknown"
+    },
+    {
+      "case": "11-06",
+      "removed_fact": "evidence:1",
+      "state": "unknown"
+    },
+    {
+      "case": "11-06",
+      "removed_fact": "evidence:2",
+      "state": "unknown"
+    },
+    {
+      "case": "11-06",
+      "removed_fact": "evidence:3",
+      "state": "unknown"
+    },
+    {
+      "case": "11-06",
+      "removed_fact": "evidence:4",
+      "state": "unknown"
+    },
+    {
+      "case": "11-06",
+      "removed_fact": "evidence:5",
+      "state": "unknown"
+    },
+    {
+      "case": "11-06",
+      "donor_case": "01-03",
+      "state": "unknown"
+    },
+    {
+      "case": "11-06",
+      "donor_case": "01-06",
+      "state": "unknown"
+    },
+    {
+      "case": "11-06",
+      "donor_case": "01-18",
+      "state": "unknown"
+    },
+    {
+      "case": "11-06",
+      "donor_case": "02-18",
+      "state": "unknown"
+    },
+    {
+      "case": "11-06",
+      "donor_case": "03-03",
+      "state": "unknown"
+    },
+    {
+      "case": "11-06",
+      "donor_case": "03-18",
+      "state": "unknown"
+    },
+    {
+      "case": "11-06",
+      "donor_case": "04-06",
+      "state": "unknown"
+    },
+    {
+      "case": "11-06",
+      "donor_case": "05-03",
+      "state": "unknown"
+    },
+    {
+      "case": "11-06",
+      "donor_case": "05-18",
+      "state": "unknown"
+    },
+    {
+      "case": "11-06",
+      "donor_case": "06-03",
+      "state": "unknown"
+    },
+    {
+      "case": "11-06",
+      "donor_case": "06-06",
+      "state": "unknown"
+    },
+    {
+      "case": "11-06",
+      "donor_case": "06-18",
+      "state": "unknown"
+    },
+    {
+      "case": "11-06",
+      "donor_case": "07-06",
+      "state": "unknown"
+    },
+    {
+      "case": "11-06",
+      "donor_case": "07-18",
+      "state": "unknown"
+    },
+    {
+      "case": "11-06",
+      "donor_case": "08-03",
+      "state": "unknown"
+    },
+    {
+      "case": "11-06",
+      "donor_case": "08-06",
+      "state": "unknown"
+    },
+    {
+      "case": "11-06",
+      "donor_case": "08-18",
+      "state": "unknown"
+    },
+    {
+      "case": "11-06",
+      "donor_case": "09-06",
+      "state": "unknown"
+    },
+    {
+      "case": "11-06",
+      "donor_case": "10-03",
+      "state": "unknown"
+    },
+    {
+      "case": "11-06",
+      "donor_case": "10-06",
+      "state": "unknown"
+    },
+    {
+      "case": "11-06",
+      "donor_case": "10-18",
+      "state": "unknown"
+    },
+    {
+      "case": "11-06",
+      "donor_case": "12-03",
+      "state": "unknown"
+    },
+    {
+      "case": "11-06",
+      "donor_case": "12-06",
+      "state": "unknown"
+    },
+    {
+      "case": "12-03",
+      "removed_fact": "evidence:1",
+      "state": "unknown"
+    },
+    {
+      "case": "12-03",
+      "removed_fact": "evidence:2",
+      "state": "unknown"
+    },
+    {
+      "case": "12-03",
+      "removed_fact": "evidence:3",
+      "state": "unknown"
+    },
+    {
+      "case": "12-03",
+      "removed_fact": "evidence:4",
+      "state": "unknown"
+    },
+    {
+      "case": "12-03",
+      "removed_fact": "evidence:5",
+      "state": "unknown"
+    },
+    {
+      "case": "12-03",
+      "removed_fact": "evidence:6",
+      "state": "unknown"
+    },
+    {
+      "case": "12-03",
+      "removed_fact": "evidence:7",
+      "state": "unknown"
+    },
+    {
+      "case": "12-03",
+      "removed_fact": "evidence:8",
+      "state": "unknown"
+    },
+    {
+      "case": "12-03",
+      "removed_fact": "evidence:9",
+      "state": "unknown"
+    },
+    {
+      "case": "12-03",
+      "removed_fact": "evidence:10",
+      "state": "unknown"
+    },
+    {
+      "case": "12-03",
+      "removed_fact": "evidence:11",
+      "state": "unknown"
+    },
+    {
+      "case": "12-03",
+      "removed_fact": "evidence:12",
+      "state": "unknown"
+    },
+    {
+      "case": "12-03",
+      "removed_fact": "evidence:13",
+      "state": "unknown"
+    },
+    {
+      "case": "12-03",
+      "removed_fact": "evidence:14",
+      "state": "unknown"
+    },
+    {
+      "case": "12-03",
+      "removed_fact": "evidence:15",
+      "state": "unknown"
+    },
+    {
+      "case": "12-03",
+      "donor_case": "01-03",
+      "state": "unknown"
+    },
+    {
+      "case": "12-03",
+      "donor_case": "01-06",
+      "state": "unknown"
+    },
+    {
+      "case": "12-03",
+      "donor_case": "01-18",
+      "state": "unknown"
+    },
+    {
+      "case": "12-03",
+      "donor_case": "02-18",
+      "state": "unknown"
+    },
+    {
+      "case": "12-03",
+      "donor_case": "03-03",
+      "state": "unknown"
+    },
+    {
+      "case": "12-03",
+      "donor_case": "03-18",
+      "state": "unknown"
+    },
+    {
+      "case": "12-03",
+      "donor_case": "04-06",
+      "state": "unknown"
+    },
+    {
+      "case": "12-03",
+      "donor_case": "05-03",
+      "state": "unknown"
+    },
+    {
+      "case": "12-03",
+      "donor_case": "05-18",
+      "state": "unknown"
+    },
+    {
+      "case": "12-03",
+      "donor_case": "06-03",
+      "state": "unknown"
+    },
+    {
+      "case": "12-03",
+      "donor_case": "06-06",
+      "state": "unknown"
+    },
+    {
+      "case": "12-03",
+      "donor_case": "06-18",
+      "state": "unknown"
+    },
+    {
+      "case": "12-03",
+      "donor_case": "07-06",
+      "state": "unknown"
+    },
+    {
+      "case": "12-03",
+      "donor_case": "07-18",
+      "state": "unknown"
+    },
+    {
+      "case": "12-03",
+      "donor_case": "08-03",
+      "state": "unknown"
+    },
+    {
+      "case": "12-03",
+      "donor_case": "08-06",
+      "state": "unknown"
+    },
+    {
+      "case": "12-03",
+      "donor_case": "08-18",
+      "state": "unknown"
+    },
+    {
+      "case": "12-03",
+      "donor_case": "09-06",
+      "state": "unknown"
+    },
+    {
+      "case": "12-03",
+      "donor_case": "10-03",
+      "state": "unknown"
+    },
+    {
+      "case": "12-03",
+      "donor_case": "10-06",
+      "state": "unknown"
+    },
+    {
+      "case": "12-03",
+      "donor_case": "10-18",
+      "state": "unknown"
+    },
+    {
+      "case": "12-03",
+      "donor_case": "11-06",
+      "state": "unknown"
+    },
+    {
+      "case": "12-03",
+      "donor_case": "12-06",
+      "state": "unknown"
+    },
+    {
+      "case": "12-06",
+      "removed_fact": "evidence:1",
+      "state": "unknown"
+    },
+    {
+      "case": "12-06",
+      "removed_fact": "evidence:2",
+      "state": "unknown"
+    },
+    {
+      "case": "12-06",
+      "removed_fact": "evidence:3",
+      "state": "unknown"
+    },
+    {
+      "case": "12-06",
+      "removed_fact": "evidence:4",
+      "state": "unknown"
+    },
+    {
+      "case": "12-06",
+      "removed_fact": "evidence:5",
+      "state": "unknown"
+    },
+    {
+      "case": "12-06",
+      "donor_case": "01-03",
+      "state": "unknown"
+    },
+    {
+      "case": "12-06",
+      "donor_case": "01-06",
+      "state": "unknown"
+    },
+    {
+      "case": "12-06",
+      "donor_case": "01-18",
+      "state": "unknown"
+    },
+    {
+      "case": "12-06",
+      "donor_case": "02-18",
+      "state": "unknown"
+    },
+    {
+      "case": "12-06",
+      "donor_case": "03-03",
+      "state": "unknown"
+    },
+    {
+      "case": "12-06",
+      "donor_case": "03-18",
+      "state": "unknown"
+    },
+    {
+      "case": "12-06",
+      "donor_case": "04-06",
+      "state": "unknown"
+    },
+    {
+      "case": "12-06",
+      "donor_case": "05-03",
+      "state": "unknown"
+    },
+    {
+      "case": "12-06",
+      "donor_case": "05-18",
+      "state": "unknown"
+    },
+    {
+      "case": "12-06",
+      "donor_case": "06-03",
+      "state": "unknown"
+    },
+    {
+      "case": "12-06",
+      "donor_case": "06-06",
+      "state": "unknown"
+    },
+    {
+      "case": "12-06",
+      "donor_case": "06-18",
+      "state": "unknown"
+    },
+    {
+      "case": "12-06",
+      "donor_case": "07-06",
+      "state": "unknown"
+    },
+    {
+      "case": "12-06",
+      "donor_case": "07-18",
+      "state": "unknown"
+    },
+    {
+      "case": "12-06",
+      "donor_case": "08-03",
+      "state": "unknown"
+    },
+    {
+      "case": "12-06",
+      "donor_case": "08-06",
+      "state": "unknown"
+    },
+    {
+      "case": "12-06",
+      "donor_case": "08-18",
+      "state": "unknown"
+    },
+    {
+      "case": "12-06",
+      "donor_case": "09-06",
+      "state": "unknown"
+    },
+    {
+      "case": "12-06",
+      "donor_case": "10-03",
+      "state": "unknown"
+    },
+    {
+      "case": "12-06",
+      "donor_case": "10-06",
+      "state": "unknown"
+    },
+    {
+      "case": "12-06",
+      "donor_case": "10-18",
+      "state": "unknown"
+    },
+    {
+      "case": "12-06",
+      "donor_case": "11-06",
+      "state": "unknown"
+    },
+    {
+      "case": "12-06",
+      "donor_case": "12-03",
+      "state": "unknown"
+    }
+  ]
+}

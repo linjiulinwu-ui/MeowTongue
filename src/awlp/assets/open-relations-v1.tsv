@@ -1,0 +1,134 @@
+group	predicate	label	roles	meaning
+reference	instance_of	属于类型	entity category	该实体在当前语境中是该类型的实例。
+reference	subclass_of	子类型	narrow broad	窄类型的所有实例都落在宽类型中。传递性由具体知识规则声明。
+reference	oewn_kind_of	词义上位	term category	开放英语 WordNet 2025 中两个词义相同，或前一词义沿上位关系可到达后一词义。
+reference	identifies	指代符号	sign referent	当前约定用该标记指代该对象。
+reference	aliases	别名映射	name referent	该名称在当前目录中是该对象的别名。
+reference	version_of	属于版本	revision artifact	该修订是该制品的一个版本。
+reference	differs_from	明确不同	left right	证据确认两对象有不同身份。
+reference	same_as	明确同一	left right	证据确认两标识指同一对象。应用可声明何处允许替换。
+reference	corresponds_to	对应	registry_item external_item	本地条目与该外部条目存在已登记的映射。
+reference	describes	描述对象	description target	该描述针对该对象或事件。
+composition	part_of	部件归属	part whole	该部件是整体的一部分。
+composition	contains	容纳	container item	实体位于容器内部。
+composition	member_of	成员归属	member collection	该成员属于指定集合。
+composition	material_of	材料构成	material object	该材料构成对象的至少一部分。
+composition	ingredient_of	配料归属	ingredient recipe	配料是该配方的一项成分。
+composition	grain_of	组成单元	unit aggregate	整体按当前约定由这类单元划分。
+composition	excluded_from	明确排除	item collection	记录明确把该项排除在集合外。
+composition	replaces	替换用途	replacement original use	在指定用途上，替代项可以代替原项。
+space	located	位于	entity place	当前情境中实体位于指定地点。
+space	near	邻近	entity landmark	按当前应用的距离标准，实体邻近参照物。
+space	above	上方	entity landmark	沿当前约定的竖直方向，实体在参照物上方。
+space	left_of	左侧	entity landmark frame	在指定参照系内，实体位于参照物左侧。
+space	touches	接触	entity surface	实体与所指表面存在物理接触。
+space	reachable	可到达	start destination	在接收方的路线模型中，起点可到达终点。
+space	connects	两处相连	link start destination	连线提供从起点到终点的有向连接。
+space	obstructed	通路受阻	route obstacle	通路被所指障碍挡住。
+space	within_region	区域内	entity region	按约定的空间边界，实体位于区域内。
+time	before	早于	earlier later	前一事件结束后，后一事件才开始。
+time	overlaps	时间重叠	first second	两个事件的发生区间有共同时间。
+time	occurs_at	发生时点	event time	事件发生在指定时点。
+time	starts_at	开始时点	event time	事件在指定时点开始。
+time	ends_at	结束时点	event time	事件在指定时点结束。
+time	during	全程位于	event interval	事件的全程包含在指定时间区间内。
+time	expires_at	到期时点	record time	记录的有效性截止到指定时点。
+time	scheduled_for	排定时段	event interval	事件计划在指定时段进行。
+time	recorded_at	记录时点	evidence time	该证据在指定时点记录。
+quantity	measured	测量结果	thing property amount unit	证据记录了对象属性的数值和单位。
+quantity	estimated	估计结果	thing property amount unit	对象属性的估计为该量值和单位。
+quantity	uses_unit	使用单位	property unit	属性的数值使用指定单位。
+quantity	threshold	设定阈值	condition amount unit	规则用该值及单位作为判断边界。
+quantity	has_capacity	可用容量	resource amount unit	资源可容纳或提供给定容量。
+quantity	consumes	消耗用量	process resource amount unit	该过程消耗指定量的资源。
+quantity	costs	成本金额	option amount currency	该选项在当前报价下需要支付给定金额。
+quantity	requires_quantity	所需用量	task item amount unit	任务需要指定量的项目。
+state	available	可用状态	item	当前有证据表明该项能用于约定目的。
+state	ready	就绪状态	entity task	该实体已经具备开始指定任务的条件。
+state	closed	关闭状态	place	该地点目前不开放进入。
+state	wet	潮湿状态	object	按当前约定标准，该对象表面潮湿。
+state	powered	通电状态	device	该设备当前有电源供应。
+state	faulted	故障状态	device fault	设备当前表现出指定故障。
+state	calibrated	已校准	device standard	设备按所指标准完成校准。
+state	valid_for	有效用途	record use	记录对指定用途有效。
+state	intact	完整状态	item	对象满足该应用定义的完整性检查。
+event	happens	事件发生	event	指定事件确实发生。
+event	participant_in	参与事件	participant event	实体参与了该事件。
+event	agent_of	事件实施者	agent event	该参与者是事件中的实施者。
+event	patient_of	事件受体	patient event	该实体是事件所作用的对象。
+event	instrument_of	事件工具	tool event	事件使用了指定工具。
+event	result_of	事件结果	result event	该实体或状态由该事件产生。
+event	causes	导致事件	cause effect	在当前模型中，前一事件导致了后一事件。
+event	prevents	阻止事件	factor event	在当前条件下，该因素阻止事件发生。
+event	changes_state	改变状态	event object old new	事件把对象从旧状态变为新状态。
+evidence	observed	观察记录	observer referent	观察者记录了所指对象或事件。
+evidence	supports	支持论断	evidence claim	证据为该论断提供正向支持。
+evidence	refutes	反驳论断	evidence claim	证据为该论断提供反向支持。
+evidence	source_of	证据来源	source evidence	该证据来自指定来源。
+evidence	derived_from	推得依据	conclusion premise	记录把该前提列为结论的推导依据之一。
+evidence	verified_by	核验来源	claim verifier	指定核验者已按约定步骤核验该论断。
+evidence	conflicts_with	记录冲突	first second	两份记录对同一相关事项给出不相容的结论。
+evidence	missing_for	尚缺条件	evidence question	按当前解释，回答指定问题还缺该证据。
+evidence	supersedes	替代旧记录	new old	新记录取代旧记录的适用地位，旧记录仍可审计。
+communication	reports	报告论断	source claim	报告方曾报告该论断。这条关系记录报告这一事件。
+communication	believes	持有信念	holder claim	所指主体持有该信念。
+communication	uncertain_about	不确定事项	agent claim	主体对所指论断尚不确定。
+communication	informed	收到通知	recipient claim	接收者已收到关于该论断的通知。
+communication	asks_about	提出问询	agent topic	主体提出关于指定话题的问询。
+communication	clarifies	澄清内容	answer question	该答复解释了指定问题中的疑点。
+communication	quotes	引用内容	message passage	消息引用了指定片段。
+communication	responds_to	答复指向	reply message	答复对应此前指定的消息。
+communication	promises	作出承诺	agent recipient commitment	主体向接收者承诺指定事项。
+communication	agrees_on	约定内容	party agreement	所指一方确认了该约定。
+plans	depends_on	前置依赖	task prerequisite	完成任务需要先满足指定前提。
+plans	has_goal	任务目标	task goal	该结果是任务的预期目标。
+plans	has_step	包含步骤	plan step	指定步骤属于该计划。
+plans	assigned_to	任务分派	task assignee	任务已经分配给所指执行方。
+plans	completed	任务完成	task	任务满足既定完成标准。
+plans	delayed	任务延后	task	任务发生相对于计划的延后。
+plans	requires_resource	依赖资源	task resource	任务执行需要使用所指资源。
+plans	alternative_to	备选方案	option original	该选项是原方案的备选方案。
+plans	prefers	优先偏好	agent preferred alternative	主体在当前选择中更偏好前一选项。
+plans	satisfies	满足约束	option constraint	该选项满足指定约束。
+access	owns	拥有对象	owner item	主体拥有指定对象的所有权。
+access	holds	持有对象	holder item	主体在当前情境中实际持有该对象。
+access	authorized	获准操作	agent operation target	主体获准对目标执行指定操作。
+access	forbidden	明令禁止	agent operation target	主体受到不得执行指定操作的明确约束。
+access	deliver	交付对象	courier item recipient	交付者已将指定物品交给收方。
+access	reserved_for	预留给	resource recipient	资源按当前记录为该接收者预留。
+access	public_to	可向范围公开	item audience	项目允许向指定受众公开。
+access	responsible_for	负责事项	agent duty	主体承担指定职责。
+trade	ordered	订购物品	buyer item order	买方通过所指订单订购该物品。
+trade	paid	已付款项	payer transaction amount currency	付款方已为所指交易支付该金额。
+trade	refunded	已退款项	transaction amount currency	交易已退还指定金额。
+trade	in_stock	库存存在	item location	指定地点有该物品的库存。
+trade	received	已收到物品	recipient item	接收者实际收到了指定物品。
+trade	owed	欠付金额	debtor creditor amount currency	按当前账目，前者欠后者指定金额。
+trade	due_by	支付期限	obligation time	所指义务须在给定时点之前完成。
+trade	listed_in	列于清单	item record	项目出现在指定清单或记录中。
+computing	reads_from	读取来源	process resource	过程从指定资源读取数据。
+computing	writes_to	写入目标	process resource	过程向指定资源写入数据。
+computing	returns	返回结果	process result	过程返回指定结果。
+computing	has_format	数据格式	artifact format	制品按指定数据格式表示。
+computing	compatible_with	版本兼容	artifact interface	制品兼容指定接口或版本。
+computing	implements	实现规范	component specification	组件实现所指规范的约定。
+computing	test_passed	检查通过	target test	指定目标通过了所指检查。
+computing	failed_with	失败原因	process error	过程失败并给出所指错误。
+computing	signed_by	签署方	artifact signer	制品的签署者为所指主体。
+computing	encoded_as	编码形式	message representation	指定表示是消息的编码形式。
+environment	weather_at	地点天气	condition place	指定地点出现了所指天气状况。
+environment	grows_in	生长环境	organism environment	在约定条件下，该生物能在所指环境中生长。
+environment	flows_to	流向	source destination	介质从所指来源流向目的地。
+environment	covered_by	表面覆盖	object material	对象的有关表面被指定材料覆盖。
+environment	absorbs	吸收介质	object substance	对象能够吸收所指物质或介质。
+environment	contaminated_by	污染来源	object substance	对象受到所指物质的污染。
+environment	protects	提供防护	object hazard	对象可防护所指危险或作用。
+environment	detects	检测对象	detector condition	检测设备能感知指定条件。
+social	works_with	共同工作	agent partner	主体与所指伙伴在当前活动中合作。
+social	represents	代表身份	agent group	主体在当前事项里代表该群体。
+social	agreed_to	同意事项	agent proposal	主体接受了所指提案。
+social	declined	拒绝事项	agent proposal	主体明确拒绝了所指提案。
+social	requires_consent	需要同意	activity party	该活动要取得所指一方的同意。
+social	reviewed_by	经过审阅	artifact reviewer	指定审阅者已经审阅制品。
+social	learned	已经习得	learner topic	学习者已达到对该主题的约定掌握标准。
+social	experienced	经历事件	actor event	主体亲身经历了指定事件。

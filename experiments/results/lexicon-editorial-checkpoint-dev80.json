@@ -1,0 +1,1038 @@
+{
+  "version": "0.2.0.dev80",
+  "date": "2026-12-02",
+  "seed": null,
+  "model": "reviewed source meanings and contrasts",
+  "model_tokens": null,
+  "commands": [
+    "python runs/language-dev80/lock_review.py",
+    "python runs/language-dev80/near_screen.py",
+    "python runs/language-dev80/lock_review.py --accept",
+    "python runs/language-dev80/verify_editorial.py"
+  ],
+  "entry_count": 13800,
+  "prefix_sha256": "3199cf95cdfa0be61dd199a18f3b17be4400f52838bbab6f7e53aa46ffa0b136",
+  "scored_pairs": 53,
+  "reviewed_pairs": [
+    {
+      "pair": [
+        "oewn-08009721-n",
+        "oewn-08009551-n"
+      ],
+      "label_overlap": 0.75,
+      "definition_overlap": 0.7143,
+      "rank_score": 0.7232,
+      "entries": [
+        {
+          "label": "动物区系",
+          "gloss": "某个地区或时代全部动物类群构成的集合",
+          "source_definition": "all the animal life in a particular region or period",
+          "shard": "translated-nature"
+        },
+        {
+          "label": "生物区系",
+          "gloss": "一个地区或某类环境中自然存在的动植物等生命类群的总体",
+          "source_definition": "all the plant and animal life of a particular region",
+          "shard": "mapped-nature"
+        }
+      ],
+      "disposition": "meaningful contrast",
+      "editorial_basis": "前者限定动物，后者同时覆盖地区的植物与动物。单有植物记录不能当作动物区系记录。"
+    },
+    {
+      "pair": [
+        "oewn-02460766-n",
+        "oewn-02460039-n"
+      ],
+      "label_overlap": 0.75,
+      "definition_overlap": 0.7,
+      "rank_score": 0.7125,
+      "entries": [
+        {
+          "label": "二趾树懒",
+          "gloss": "新热带森林生活的一类树懒，每只前足两长爪而后足通常三长爪",
+          "source_definition": "a sloth of Central America that has two long claws on each forefoot and three long claws on each hindfoot",
+          "shard": "mapped-nature"
+        },
+        {
+          "label": "三趾树懒",
+          "gloss": "热带美洲生活、每只前足和后足各可见三根长爪的一类树懒",
+          "source_definition": "a sloth that has three long claws on each forefoot and each hindfoot",
+          "shard": "mapped-nature"
+        }
+      ],
+      "disposition": "meaningful contrast",
+      "editorial_basis": "前足两爪与前足三爪是两种源义的区别。比较时需核对同一前足，后足三爪两者都可能有。"
+    },
+    {
+      "pair": [
+        "oewn-02001544-v",
+        "oewn-02001151-v"
+      ],
+      "label_overlap": 0.8,
+      "definition_overlap": 0.6667,
+      "rank_score": 0.7,
+      "entries": [
+        {
+          "label": "使倒退",
+          "gloss": "使所指对象向后移动。",
+          "source_definition": "cause to travel backward",
+          "shard": "mapped-actions"
+        },
+        {
+          "label": "倒退",
+          "gloss": "向后方移动。",
+          "source_definition": "travel backward",
+          "shard": "mapped-actions"
+        }
+      ],
+      "disposition": "meaningful contrast",
+      "editorial_basis": "前者需引发倒退的施事及被作用对象。某物自行倒退只说明第二义。"
+    },
+    {
+      "pair": [
+        "oewn-01524397-n",
+        "oewn-01524040-n"
+      ],
+      "label_overlap": 0.8889,
+      "definition_overlap": 0.6316,
+      "rank_score": 0.6959,
+      "entries": [
+        {
+          "label": "小美洲鸵鸟",
+          "gloss": "源义所指体型相对较小、南美安第斯及巴塔哥尼亚等地生活的一种三趾大型非飞行鸟",
+          "source_definition": "smaller of two tall fast-running flightless birds similar to ostriches but three-toed; found from Peru to Strait of Magellan",
+          "shard": "translated-nature"
+        },
+        {
+          "label": "美洲鸵鸟",
+          "gloss": "源义所指从巴西等地到巴塔哥尼亚北部生活、足三趾同时善奔跑的一种大型非飞行鸟",
+          "source_definition": "larger of two tall fast-running flightless birds similar to ostriches but three-toed; found from Brazil to Patagonia",
+          "shard": "translated-nature"
+        }
+      ],
+      "disposition": "meaningful contrast",
+      "editorial_basis": "固定源在美洲鸵类中分别选择较小与较大的两个义项。不能用同一只成员同时给两个种类记类型证据。"
+    },
+    {
+      "pair": [
+        "oewn-07055769-n",
+        "oewn-07055883-n"
+      ],
+      "label_overlap": 0.75,
+      "definition_overlap": 0.6667,
+      "rank_score": 0.6875,
+      "entries": [
+        {
+          "label": "七重奏曲",
+          "gloss": "为七位表演者创作的音乐作品。",
+          "source_definition": "a musical composition written for seven performers",
+          "shard": "translated-society"
+        },
+        {
+          "label": "八重奏曲",
+          "gloss": "为八位表演者创作的音乐作品。",
+          "source_definition": "a musical composition written for eight performers",
+          "shard": "translated-society"
+        }
+      ],
+      "disposition": "meaningful contrast",
+      "editorial_basis": "由七位与八位表演者所写的作品编制不同。临时观众的数量无关。"
+    },
+    {
+      "pair": [
+        "oewn-07055648-n",
+        "oewn-07055883-n"
+      ],
+      "label_overlap": 0.75,
+      "definition_overlap": 0.6667,
+      "rank_score": 0.6875,
+      "entries": [
+        {
+          "label": "六重奏曲",
+          "gloss": "为六位表演者创作的音乐作品。",
+          "source_definition": "a musical composition written for six performers",
+          "shard": "translated-society"
+        },
+        {
+          "label": "八重奏曲",
+          "gloss": "为八位表演者创作的音乐作品。",
+          "source_definition": "a musical composition written for eight performers",
+          "shard": "translated-society"
+        }
+      ],
+      "disposition": "meaningful contrast",
+      "editorial_basis": "六位演奏者原编制与八位编制分别记录。"
+    },
+    {
+      "pair": [
+        "oewn-02647295-n",
+        "oewn-02599634-n"
+      ],
+      "label_overlap": 0.2,
+      "definition_overlap": 0.8333,
+      "rank_score": 0.675,
+      "entries": [
+        {
+          "label": "红色石鱼",
+          "gloss": "北美太平洋沿岸生活、体色偏红且个体可较大的一种岩鱼",
+          "source_definition": "a large fish of the Pacific coast of North America",
+          "shard": "mapped-nature"
+        },
+        {
+          "label": "黄鳍短须黄鱼",
+          "gloss": "北美太平洋岸浅海分布、部分鳍可偏黄的一种石首鱼",
+          "source_definition": "a fish of the Pacific coast of North America",
+          "shard": "dev79"
+        }
+      ],
+      "disposition": "meaningful contrast",
+      "editorial_basis": "北美太平洋的分布信息重合，固定源并列学名 Sebastes ruberrimus 和 Umbrina roncador 区分所指。"
+    },
+    {
+      "pair": [
+        "oewn-02479960-n",
+        "oewn-02479659-n"
+      ],
+      "label_overlap": 0.6667,
+      "definition_overlap": 0.6364,
+      "rank_score": 0.6439,
+      "entries": [
+        {
+          "label": "粗壮南方古猿",
+          "gloss": "南非发现、牙与颌较强壮的一种灭绝灵长动物，亦作粗壮傍人",
+          "source_definition": "large-toothed hominid of southern Africa; from 1.5 to 2 million years ago; formerly Paranthropus",
+          "shard": "mapped-nature"
+        },
+        {
+          "label": "鲍氏南方古猿",
+          "gloss": "东非发现、臼齿很大的一种灭绝古人类近缘灵长动物，亦作鲍氏傍人",
+          "source_definition": "large-toothed hominid of eastern Africa; from 1 to 2 million years ago",
+          "shard": "mapped-nature"
+        }
+      ],
+      "disposition": "meaningful contrast",
+      "editorial_basis": "来源英文固定名称 Australopithecus robustus 与 Australopithecus boisei、南非和东非发现范围各异。"
+    },
+    {
+      "pair": [
+        "oewn-07055341-n",
+        "oewn-07055197-n"
+      ],
+      "label_overlap": 0.75,
+      "definition_overlap": 0.6,
+      "rank_score": 0.6375,
+      "entries": [
+        {
+          "label": "三重奏曲",
+          "gloss": "为三位表演者创作的音乐作品。",
+          "source_definition": "a musical composition for three performers",
+          "shard": "translated-society"
+        },
+        {
+          "label": "二重奏曲",
+          "gloss": "为两位表演者创作的一首音乐作品。",
+          "source_definition": "a musical composition for two performers",
+          "shard": "translated-society"
+        }
+      ],
+      "disposition": "meaningful contrast",
+      "editorial_basis": "作品原编制三人与两人，机构或舞台位置无法替代人数证据。"
+    },
+    {
+      "pair": [
+        "oewn-07055434-n",
+        "oewn-07055197-n"
+      ],
+      "label_overlap": 0.75,
+      "definition_overlap": 0.6,
+      "rank_score": 0.6375,
+      "entries": [
+        {
+          "label": "四重奏曲",
+          "gloss": "为四位表演者创作的音乐作品。",
+          "source_definition": "a musical composition for four performers",
+          "shard": "translated-society"
+        },
+        {
+          "label": "二重奏曲",
+          "gloss": "为两位表演者创作的一首音乐作品。",
+          "source_definition": "a musical composition for two performers",
+          "shard": "translated-society"
+        }
+      ],
+      "disposition": "meaningful contrast",
+      "editorial_basis": "作品原编制四人与两人，均可用固定类型标记。"
+    },
+    {
+      "pair": [
+        "oewn-07055541-n",
+        "oewn-07055197-n"
+      ],
+      "label_overlap": 0.75,
+      "definition_overlap": 0.6,
+      "rank_score": 0.6375,
+      "entries": [
+        {
+          "label": "五重奏曲",
+          "gloss": "为五位表演者创作的音乐作品。",
+          "source_definition": "a musical composition for five performers",
+          "shard": "translated-society"
+        },
+        {
+          "label": "二重奏曲",
+          "gloss": "为两位表演者创作的一首音乐作品。",
+          "source_definition": "a musical composition for two performers",
+          "shard": "translated-society"
+        }
+      ],
+      "disposition": "meaningful contrast",
+      "editorial_basis": "作品原编制五人与两人，不能以演出人数临时增减断定原编制。"
+    },
+    {
+      "pair": [
+        "oewn-12903539-n",
+        "oewn-12855558-n"
+      ],
+      "label_overlap": 0.5455,
+      "definition_overlap": 0.6667,
+      "rank_score": 0.6364,
+      "entries": [
+        {
+          "label": "毛地黄属植物",
+          "gloss": "许多成员开管状钟形花且花朵沿花茎排成串的一群草本",
+          "source_definition": "any of several plants of the genus Digitalis",
+          "shard": "mapped-nature"
+        },
+        {
+          "label": "水叶属植物",
+          "gloss": "美洲水叶属草本植物",
+          "source_definition": "any of several plants of the genus Hydrophyllum",
+          "shard": "dev79"
+        }
+      ],
+      "disposition": "meaningful contrast",
+      "editorial_basis": "Digitalis 与 Hydrophyllum 为两个源词指明的不同属，不能因都为属级标签合并。"
+    },
+    {
+      "pair": [
+        "oewn-06092831-n",
+        "oewn-06076105-n"
+      ],
+      "label_overlap": 0.6667,
+      "definition_overlap": 0.6,
+      "rank_score": 0.6167,
+      "entries": [
+        {
+          "label": "动物学",
+          "gloss": "研究各类动物与其生命活动、形态、行为和分类的学科",
+          "source_definition": "the branch of biology that studies animals",
+          "shard": "translated-nature"
+        },
+        {
+          "label": "植物学",
+          "gloss": "研究植物的结构、生命活动、分类和分布等的生物科学分支",
+          "source_definition": "the branch of biology that studies plants",
+          "shard": "translated-nature"
+        }
+      ],
+      "disposition": "meaningful contrast",
+      "editorial_basis": "核心研究对象分别是动物和植物，两个学科在上位层面同属生物学。"
+    },
+    {
+      "pair": [
+        "oewn-02651255-n",
+        "oewn-02535082-n"
+      ],
+      "label_overlap": 0.0,
+      "definition_overlap": 0.8,
+      "rank_score": 0.6,
+      "entries": [
+        {
+          "label": "六线鱼",
+          "gloss": "北太平洋寒冷海域生活的一群可食海鱼，部分种体侧有多条侧线",
+          "source_definition": "food fish of the northern Pacific",
+          "shard": "mapped-nature"
+        },
+        {
+          "label": "太平洋鲱",
+          "gloss": "北太平洋常见并具有食用价值的一种鲱鱼",
+          "source_definition": "important food fish of the northern Pacific",
+          "shard": "dev79"
+        }
+      ],
+      "disposition": "meaningful contrast",
+      "editorial_basis": "来源前者固定为 greenling，后者固定为 Pacific herring。同在北太平洋且可食不足以互换。"
+    },
+    {
+      "pair": [
+        "oewn-04452174-n",
+        "oewn-03885729-n"
+      ],
+      "label_overlap": 0.2,
+      "definition_overlap": 0.7143,
+      "rank_score": 0.5857,
+      "entries": [
+        {
+          "label": "托加披衣",
+          "gloss": "古罗马男子传统上穿用、以一整片布披绕成形的外披衣。",
+          "source_definition": "a one-piece cloak worn by men in ancient Rome",
+          "shard": "translated-tools"
+        },
+        {
+          "label": "古罗马男披风",
+          "gloss": "古罗马男子外穿的一类披风",
+          "source_definition": "cloak or mantle worn by men in ancient Rome",
+          "shard": "translated-tools"
+        }
+      ],
+      "disposition": "meaningful contrast",
+      "editorial_basis": "toga 与 pallium 为不同词根。前者的定义固定整片披绕结构，只记录作为古罗马男披风并不足以确认。"
+    },
+    {
+      "pair": [
+        "oewn-07055883-n",
+        "oewn-07055197-n"
+      ],
+      "label_overlap": 0.75,
+      "definition_overlap": 0.5,
+      "rank_score": 0.5625,
+      "entries": [
+        {
+          "label": "八重奏曲",
+          "gloss": "为八位表演者创作的音乐作品。",
+          "source_definition": "a musical composition written for eight performers",
+          "shard": "translated-society"
+        },
+        {
+          "label": "二重奏曲",
+          "gloss": "为两位表演者创作的一首音乐作品。",
+          "source_definition": "a musical composition for two performers",
+          "shard": "translated-society"
+        }
+      ],
+      "disposition": "meaningful contrast",
+      "editorial_basis": "音乐作品的两种原编制名称有八人与两人的限制。"
+    },
+    {
+      "pair": [
+        "oewn-12885305-n",
+        "oewn-12813775-n"
+      ],
+      "label_overlap": 0.6667,
+      "definition_overlap": 0.5,
+      "rank_score": 0.5417,
+      "entries": [
+        {
+          "label": "鼠尾草属植物",
+          "gloss": "分布很广、花常呈二唇形并有特殊雄蕊结构的一群植物",
+          "source_definition": "any of various plants of the genus Salvia; a cosmopolitan herb",
+          "shard": "mapped-nature"
+        },
+        {
+          "label": "虎耳草属植物",
+          "gloss": "虎耳草属的草本植物类群",
+          "source_definition": "any of various plants of the genus Saxifraga",
+          "shard": "dev79"
+        }
+      ],
+      "disposition": "meaningful contrast",
+      "editorial_basis": "固定源分别指定 Salvia 与 Saxifraga。仅标野生草本不足以换用。"
+    },
+    {
+      "pair": [
+        "oewn-12886468-n",
+        "oewn-12885662-n"
+      ],
+      "label_overlap": 0.6667,
+      "definition_overlap": 0.5,
+      "rank_score": 0.5417,
+      "entries": [
+        {
+          "label": "弦叶鼠尾草",
+          "gloss": "美国东部的一种鼠尾草，近基部叶有弦状裂片",
+          "source_definition": "sage of eastern United States",
+          "shard": "mapped-nature"
+        },
+        {
+          "label": "蓝鼠尾草",
+          "gloss": "在北美部分干草原分布、开蓝花的一种鼠尾草",
+          "source_definition": "blue-flowered sage of dry prairies of the eastern United States",
+          "shard": "mapped-nature"
+        }
+      ],
+      "disposition": "meaningful contrast",
+      "editorial_basis": "来源分别提供两个不同鼠尾草英文词形。后一义需要蓝花与干燥草原语境，东部地理记录单独不足。"
+    },
+    {
+      "pair": [
+        "oewn-08009551-n",
+        "oewn-08453769-n"
+      ],
+      "label_overlap": 0.0,
+      "definition_overlap": 0.7143,
+      "rank_score": 0.5357,
+      "entries": [
+        {
+          "label": "生物区系",
+          "gloss": "一个地区或某类环境中自然存在的动植物等生命类群的总体",
+          "source_definition": "all the plant and animal life of a particular region",
+          "shard": "mapped-nature"
+        },
+        {
+          "label": "植被",
+          "gloss": "某个地区一定时期生长的植物总体",
+          "source_definition": "all the plant life in a particular region or period",
+          "shard": "dev79"
+        }
+      ],
+      "disposition": "meaningful contrast",
+      "editorial_basis": "生物区系为地区的植物动物整体，植被只述植物生命。因此可分别报告植物覆盖和生物区系。"
+    },
+    {
+      "pair": [
+        "oewn-13560199-n",
+        "oewn-08196797-n"
+      ],
+      "label_overlap": 0.0,
+      "definition_overlap": 0.7143,
+      "rank_score": 0.5357,
+      "entries": [
+        {
+          "label": "人口增长",
+          "gloss": "一个地区或国家内人口数量的增加",
+          "source_definition": "increase in the number of people who inhabit a territory or state",
+          "shard": "mapped-society"
+        },
+        {
+          "label": "全体居民",
+          "gloss": "居住在同一个地区或国家的人口整体",
+          "source_definition": "the people who inhabit a territory or state",
+          "shard": "dev79"
+        }
+      ],
+      "disposition": "meaningful contrast",
+      "editorial_basis": "增量与居民集合是不同类型的数据。人口总数大不等于期内增长。"
+    },
+    {
+      "pair": [
+        "oewn-02479659-n",
+        "oewn-02479501-n"
+      ],
+      "label_overlap": 0.6667,
+      "definition_overlap": 0.4545,
+      "rank_score": 0.5076,
+      "entries": [
+        {
+          "label": "鲍氏南方古猿",
+          "gloss": "东非发现、臼齿很大的一种灭绝古人类近缘灵长动物，亦作鲍氏傍人",
+          "source_definition": "large-toothed hominid of eastern Africa; from 1 to 2 million years ago",
+          "shard": "mapped-nature"
+        },
+        {
+          "label": "非洲南方古猿",
+          "gloss": "南非及附近地区发现、体型相对轻巧的一种南方古猿",
+          "source_definition": "gracile hominid of southern Africa; from about 3 million years ago",
+          "shard": "mapped-nature"
+        }
+      ],
+      "disposition": "meaningful contrast",
+      "editorial_basis": "固定源定义的地域及形态岁序不同，一个限定东非大型牙齿，一个为南非较纤细类型。"
+    },
+    {
+      "pair": [
+        "oewn-12844477-n",
+        "oewn-12704168-n"
+      ],
+      "label_overlap": 0.7273,
+      "definition_overlap": 0.4286,
+      "rank_score": 0.5032,
+      "entries": [
+        {
+          "label": "旋花属植物",
+          "gloss": "旋花属中许多具漏斗状花的草本或攀缘植物",
+          "source_definition": "any of numerous plants of the genus Convolvulus",
+          "shard": "mapped-nature"
+        },
+        {
+          "label": "蓝盆花属植物",
+          "gloss": "蓝盆花属的一类草本或亚灌木",
+          "source_definition": "any of various plants of the genus Scabiosa",
+          "shard": "dev79"
+        }
+      ],
+      "disposition": "meaningful contrast",
+      "editorial_basis": "固定源指定 Convolvulus 与 Scabiosa，属级身份不同，称作花不能替代属证据。"
+    },
+    {
+      "pair": [
+        "oewn-02485105-n",
+        "oewn-02484691-n"
+      ],
+      "label_overlap": 0.8,
+      "definition_overlap": 0.4,
+      "rank_score": 0.5,
+      "entries": [
+        {
+          "label": "黑脸黑猩猩",
+          "gloss": "中非部分地区出产、脸部通常较黑的一种黑猩猩地方型",
+          "source_definition": "black-faced chimpanzees of central Africa; closely related to eastern chimpanzees",
+          "shard": "mapped-nature"
+        },
+        {
+          "label": "白脸黑猩猩",
+          "gloss": "西非生活、脸部早期多较浅的一种黑猩猩地方型",
+          "source_definition": "masked or pale-faced chimpanzees of western Africa; distantly related to the eastern and central chimpanzees; possibly a distinct species",
+          "shard": "mapped-nature"
+        }
+      ],
+      "disposition": "meaningful contrast",
+      "editorial_basis": "源义用脸部外观和非洲不同区域限定亚群，单写黑猩猩未提供这些区分。"
+    },
+    {
+      "pair": [
+        "oewn-10186954-n",
+        "oewn-10668135-n"
+      ],
+      "label_overlap": 0.6667,
+      "definition_overlap": 0.4286,
+      "rank_score": 0.4881,
+      "entries": [
+        {
+          "label": "反派角色演员",
+          "gloss": "经常在舞台或影视作品里扮演反派角色的演员。",
+          "source_definition": "an actor who plays villainous roles",
+          "shard": "translated-society"
+        },
+        {
+          "label": "主要角色演员",
+          "gloss": "在一场戏剧演出里扮演主要角色的演员。",
+          "source_definition": "an actor who plays a principal role",
+          "shard": "translated-society"
+        }
+      ],
+      "disposition": "meaningful contrast",
+      "editorial_basis": "反派是人物在剧中的立场，主要是戏份与作用。演员既可能演主角也可能演反派，但两条件可分开。"
+    },
+    {
+      "pair": [
+        "oewn-12471345-n",
+        "oewn-12471112-n"
+      ],
+      "label_overlap": 0.6667,
+      "definition_overlap": 0.3889,
+      "rank_score": 0.4583,
+      "entries": [
+        {
+          "label": "黄花猪牙花",
+          "gloss": "北美东部的一种猪牙花，独生黄花内侧有深色斑",
+          "source_definition": "eastern North American dogtooth having solitary yellow flowers marked with brown or purple and spotted interiors",
+          "shard": "mapped-nature"
+        },
+        {
+          "label": "白猪牙花",
+          "gloss": "北美产、花朵单生且多为白色的一种猪牙花",
+          "source_definition": "North American dogtooth having solitary white flowers with yellow centers and blue or pink exteriors",
+          "shard": "dev79"
+        }
+      ],
+      "disposition": "meaningful contrast",
+      "editorial_basis": "原义区分花瓣黄与白为主。白花黄中心不等同黄色花瓣。"
+    },
+    {
+      "pair": [
+        "oewn-13256664-n",
+        "oewn-13255417-n"
+      ],
+      "label_overlap": 0.6667,
+      "definition_overlap": 0.3846,
+      "rank_score": 0.4551,
+      "entries": [
+        {
+          "label": "轮叶马利筋",
+          "gloss": "美国东部有分布、叶细狭呈轮生及花偏绿白的一种马利筋",
+          "source_definition": "milkweed of the eastern United States with narrow leaves in whorls and greenish-white flowers",
+          "shard": "mapped-nature"
+        },
+        {
+          "label": "高马利筋",
+          "gloss": "北美东部常见、具较宽叶的一种马利筋",
+          "source_definition": "milkweed of the eastern United States with leaves resembling those of pokeweed",
+          "shard": "dev79"
+        }
+      ],
+      "disposition": "meaningful contrast",
+      "editorial_basis": "细叶轮生与叶似商陆是不同源形态线索，不以都生在美国东部作同一物。"
+    },
+    {
+      "pair": [
+        "oewn-04527775-n",
+        "oewn-03398748-n"
+      ],
+      "label_overlap": 0.8,
+      "definition_overlap": 0.3333,
+      "rank_score": 0.45,
+      "entries": [
+        {
+          "label": "封闭铁路货车",
+          "gloss": "英式语境中指载行李或货物的封闭式有轨车厢",
+          "source_definition": "(Great Britain) a closed railroad car that carries baggage or freight",
+          "shard": "translated-tools"
+        },
+        {
+          "label": "铁路货车",
+          "gloss": "在铁路上运行、用于载运货物的车厢",
+          "source_definition": "a railway car that carries freight",
+          "shard": "dev79"
+        }
+      ],
+      "disposition": "meaningful contrast",
+      "editorial_basis": "封闭车厢并可用于装行李或货物，普通铁路货车定义不要求封闭。"
+    },
+    {
+      "pair": [
+        "oewn-13214934-n",
+        "oewn-13214364-n"
+      ],
+      "label_overlap": 0.6667,
+      "definition_overlap": 0.375,
+      "rank_score": 0.4479,
+      "entries": [
+        {
+          "label": "边缘鳞毛蕨",
+          "gloss": "北美东部可见、叶常保持绿色且孢子囊群接近裂片边缘的一种蕨",
+          "source_definition": "North American fern with evergreen fronds",
+          "shard": "mapped-nature"
+        },
+        {
+          "label": "硕鳞毛蕨",
+          "gloss": "北美产、叶柄带暗色光泽的一种大型鳞毛蕨",
+          "source_definition": "North American fern with a blackish lustrous stipe",
+          "shard": "dev79"
+        }
+      ],
+      "disposition": "meaningful contrast",
+      "editorial_basis": "一者原义提供常绿叶，另一者提供深色有光叶柄。具体物种须按固定名称选择。"
+    },
+    {
+      "pair": [
+        "oewn-02028562-v",
+        "oewn-00347191-v"
+      ],
+      "label_overlap": 0.75,
+      "definition_overlap": 0.3333,
+      "rank_score": 0.4375,
+      "entries": [
+        {
+          "label": "重新开会",
+          "gloss": "结束一次休会后再次会合开会。",
+          "source_definition": "meet again",
+          "shard": "mapped-actions"
+        },
+        {
+          "label": "重新开始",
+          "gloss": "在停止或中断后再次启动原来的过程",
+          "source_definition": "begin again",
+          "shard": "dev79"
+        }
+      ],
+      "disposition": "meaningful contrast",
+      "editorial_basis": "再次集合开会有会议事件条件。重新开始阅读可符合后者且与会议无关。"
+    },
+    {
+      "pair": [
+        "oewn-13180456-n",
+        "oewn-13174327-n"
+      ],
+      "label_overlap": 0.6667,
+      "definition_overlap": 0.3333,
+      "rank_score": 0.4167,
+      "entries": [
+        {
+          "label": "穿茎叶",
+          "gloss": "叶基部在茎四周合拢、外形像茎从叶片中间穿过的一类叶",
+          "source_definition": "a leaf with the base united around — and apparently pierced by — the stem",
+          "shard": "mapped-nature"
+        },
+        {
+          "label": "抱茎叶",
+          "gloss": "叶片基部伸展并环抱茎的一种叶形",
+          "source_definition": "a leaf with its base clasping the stem",
+          "shard": "dev79"
+        }
+      ],
+      "disposition": "meaningful contrast",
+      "editorial_basis": "前者叶基连接成看似茎穿过的结构，后者只要求叶基抱茎。"
+    },
+    {
+      "pair": [
+        "oewn-04101702-n",
+        "oewn-03493271-n"
+      ],
+      "label_overlap": 0.6667,
+      "definition_overlap": 0.3333,
+      "rank_score": 0.4167,
+      "entries": [
+        {
+          "label": "顺纹手锯",
+          "gloss": "沿木纹方向切锯木材的一种手锯。",
+          "source_definition": "a handsaw for cutting with the grain of the wood",
+          "shard": "translated-tools"
+        },
+        {
+          "label": "手锯",
+          "gloss": "用手持握来切开木材的有齿锯具",
+          "source_definition": "a saw used with one hand for cutting wood",
+          "shard": "dev79"
+        }
+      ],
+      "disposition": "meaningful contrast",
+      "editorial_basis": "上位名称指手持木锯。顺纹锯固定沿木纹切割，未给切割方向的手锯记录不能当作此义。"
+    },
+    {
+      "pair": [
+        "oewn-02020072-v",
+        "oewn-01983638-v"
+      ],
+      "label_overlap": 0.6667,
+      "definition_overlap": 0.3333,
+      "rank_score": 0.4167,
+      "entries": [
+        {
+          "label": "下火车",
+          "gloss": "从搭乘的火车下来。",
+          "source_definition": "leave a train",
+          "shard": "mapped-actions"
+        },
+        {
+          "label": "乘火车",
+          "gloss": "登上一列火车。",
+          "source_definition": "board a train",
+          "shard": "mapped-actions"
+        }
+      ],
+      "disposition": "meaningful contrast",
+      "editorial_basis": "前者离开该列车，所对照的源义是登上列车。方向相反，不能用一次离开事件支持登车。"
+    }
+  ],
+  "not_admitted": [
+    {
+      "row": {
+        "label": "石化作用",
+        "sense": "oewn-13556786-n",
+        "gloss": "矿质进入生物遗存结构使其变硬成石、常仍保持原来轮廓的一类成化石过程"
+      },
+      "shard": "mapped-nature",
+      "reason": "现拟释义扩大为全部生物遗存，固定源只涉及植物的石化。保留源编号，等待有明确范围的中文表达。"
+    },
+    {
+      "row": {
+        "label": "岩石基质",
+        "sense": "oewn-14973365-n",
+        "gloss": "包围并嵌持化石、晶体或宝石的细粒岩石部分",
+        "source_lemma": "matrix",
+        "source_definition": "(geology) a mass of fine-grained rock in which fossils, crystals, or gems are embedded",
+        "source_parent": "oewn-14720954-n",
+        "source_parent_definition": "material consisting of the aggregate of minerals like those making up the Earth's crust",
+        "contrast": "已从岩体取出的单独晶体不是周围的岩石基质"
+      },
+      "shard": "translated-nature",
+      "reason": "现有「石基」已覆盖晶体周围细粒材料。拟名「岩石基质」通常也可表达同一意思，当前释义不足以稳定要求不同证据。"
+    },
+    {
+      "row": {
+        "label": "桅杆暸望台",
+        "sense": "oewn-03144649-n",
+        "gloss": "在帆船桅上或近桅顶处供人员值守瞭望的平台"
+      },
+      "shard": "mapped-tools",
+      "reason": "原映射「桅杆暸望台」的字形与释义中的「瞭望」不一致。该义项须先锁定规范用字。"
+    },
+    {
+      "row": {
+        "label": "乾电池",
+        "sense": "oewn-03255983-n",
+        "gloss": "电解质为糊状、无游离液体并以锌负极充当容器的干式勒克朗谢电池"
+      },
+      "shard": "mapped-tools",
+      "reason": "原映射采用「乾电池」混合用字，且源义仅指特定的干式勒克朗谢电池。需审定现代规范名和区分通用干电池的释义。"
+    },
+    {
+      "row": {
+        "label": "鸣响警报器",
+        "sense": "oewn-04231457-n",
+        "gloss": "发出很响、常带高低变化的声响以起提醒或警示作用的装置。",
+        "source_lemma": "siren",
+        "source_definition": "an acoustic device producing a loud often wailing sound as a signal or warning",
+        "source_parent": "oewn-02679115-n",
+        "source_parent_definition": "a device for amplifying or transmitting sound",
+        "contrast": "显示红色信息的静音告警面板同样报告异常，却不依靠发声。"
+      },
+      "shard": "translated-tools",
+      "reason": "现有「警报器」包含发声报警，拟名仅加「鸣响」没有固定出新的类别。提升到具体声响机制的证据后再审。"
+    },
+    {
+      "row": {
+        "label": "幕前台区",
+        "sense": "oewn-04019738-n",
+        "gloss": "剧院舞台中幕布前、乐队所在区域之后的部分。",
+        "source_lemma": "apron",
+        "source_definition": "the part of a modern theater stage between the curtain and the orchestra (i.e., in front of the curtain)",
+        "source_parent": "oewn-04303700-n",
+        "source_parent_definition": "a large platform on which people can stand and can be seen by an audience",
+        "contrast": "舞台两侧帷幕后遮住的区域有不同空间位置。"
+      },
+      "shard": "translated-society",
+      "reason": "repeats source sense",
+      "earlier": {
+        "label": "舞台幕前沿",
+        "sense": "oewn-04019738-n"
+      }
+    },
+    {
+      "row": {
+        "label": "立体机关书",
+        "sense": "oewn-06424903-n",
+        "gloss": "翻开某一页时有立体结构随页面升起的书。",
+        "source_lemma": "pop-up",
+        "source_definition": "a book (usually for children) that contains one or more pages such that a three-dimensional structure rises up when a page is opened",
+        "source_parent": "oewn-06422547-n",
+        "source_parent_definition": "a written work or composition that has been published (printed on pages bound together)",
+        "contrast": "普通翻页机关只能显露遮住的平面图案。"
+      },
+      "shard": "translated-society",
+      "reason": "repeats source sense",
+      "earlier": {
+        "label": "翻页立体书",
+        "sense": "oewn-06424903-n"
+      }
+    },
+    {
+      "row": {
+        "label": "立体照片对",
+        "sense": "oewn-04323413-n",
+        "gloss": "从稍有差异的两个角度拍摄、合看能够呈现立体效果的一对照片。",
+        "source_lemma": "stereo",
+        "source_definition": "two photographs taken from slightly different angles that appear three-dimensional when viewed together",
+        "source_parent": "oewn-03931348-n",
+        "source_parent_definition": "a representation of a person or scene in the form of a print or transparent slide or in digital format",
+        "contrast": "同一相机位置连续拍摄两张不能提供两角度视差。"
+      },
+      "shard": "translated-society",
+      "reason": "repeats source sense",
+      "earlier": {
+        "label": "双视角立体照",
+        "sense": "oewn-04323413-n"
+      }
+    },
+    {
+      "row": {
+        "label": "有声对白片",
+        "sense": "oewn-06631329-n",
+        "gloss": "对白与歌唱同画面保持同步的电影。",
+        "source_lemma": "talkie",
+        "source_definition": "a movie with synchronized speech and singing",
+        "source_parent": "oewn-06626039-n",
+        "source_parent_definition": "a form of entertainment that enacts a story by sound and a sequence of images giving the illusion of continuous movement",
+        "contrast": "影院为无声画面现场配琴仍未提供同步对白。"
+      },
+      "shard": "translated-society",
+      "reason": "repeats source sense",
+      "earlier": {
+        "label": "同步声画影片",
+        "sense": "oewn-06631329-n"
+      }
+    },
+    {
+      "row": {
+        "label": "双联画板作品",
+        "sense": "oewn-03209494-n",
+        "gloss": "在两块常可对折的板上绘制或雕刻而成的作品。",
+        "source_lemma": "diptych",
+        "source_definition": "a painting or carving (especially an altarpiece) on two panels (usually hinged like a book)",
+        "source_parent": "oewn-02746552-n",
+        "source_parent_definition": "the products of human creativity; works of art collectively",
+        "contrast": "三块板组成的祭坛画具有不同的联数。"
+      },
+      "shard": "translated-society",
+      "reason": "repeats source sense",
+      "earlier": {
+        "label": "双联折合画",
+        "sense": "oewn-03209494-n"
+      }
+    },
+    {
+      "row": {
+        "label": "电影情节片段",
+        "sense": "oewn-04180233-n",
+        "gloss": "影片中由连续相关镜头组成、推进指定主题的一段素材。",
+        "source_lemma": "episode",
+        "source_definition": "film consisting of a succession of related shots that develop a given subject in a movie",
+        "source_parent": "oewn-03343766-n",
+        "source_parent_definition": "photographic material consisting of a base of celluloid covered with a photographic emulsion; used to make negatives or transparencies",
+        "contrast": "单幅宣传照片没有这种连续镜头结构。"
+      },
+      "shard": "translated-society",
+      "reason": "repeats source sense",
+      "earlier": {
+        "label": "连贯电影镜段",
+        "sense": "oewn-04180233-n"
+      }
+    },
+    {
+      "row": {
+        "label": "折叠大幅书页",
+        "sense": "oewn-06269194-n",
+        "gloss": "尺寸超出正常书页并折叠收进书刊的页张。",
+        "source_lemma": "foldout",
+        "source_definition": "an oversize page that is folded in to a book or magazine",
+        "source_parent": "oewn-06267274-n",
+        "source_parent_definition": "one side of one leaf (of a book or magazine or newspaper or letter etc.) or the written or pictorial matter it contains",
+        "contrast": "全书所有页面都较大且无需折叠时不属这种设计。"
+      },
+      "shard": "translated-society",
+      "reason": "repeats source sense",
+      "earlier": {
+        "label": "折入式大书页",
+        "sense": "oewn-06269194-n"
+      }
+    },
+    {
+      "row": {
+        "label": "未用拍摄镜头",
+        "sense": "oewn-06627254-n",
+        "gloss": "拍摄过但在影片最后剪辑中没有采用的一段素材。",
+        "source_lemma": "outtake",
+        "source_definition": "a scene that is filmed but is not used in the final editing of the film",
+        "source_parent": "oewn-06627082-n",
+        "source_parent_definition": "a consecutive series of pictures that constitutes a unit of action in a film",
+        "contrast": "成片里的任一已保留镜头属于另一集合。"
+      },
+      "shard": "translated-society",
+      "reason": "repeats source sense",
+      "earlier": {
+        "label": "剪余影片镜头",
+        "sense": "oewn-06627254-n"
+      }
+    },
+    {
+      "row": {
+        "label": "原样重印本",
+        "sense": "oewn-06280961-n",
+        "gloss": "原文本未改版而重新印刷出售的一版出版物。",
+        "source_lemma": "reissue",
+        "source_definition": "a publication (such as a book) that is reprinted without changes or editing and offered again for sale",
+        "source_parent": "oewn-06601855-n",
+        "source_parent_definition": "a copy of a printed work offered for distribution",
+        "contrast": "修订章节并重新编辑后出版的版本不属原样重印。"
+      },
+      "shard": "translated-society",
+      "reason": "repeats canonical spelling",
+      "earlier": {
+        "label": "原样重印本",
+        "sense": "oewn-06280961-n"
+      }
+    }
+  ],
+  "held_for_next_batch": 60
+}

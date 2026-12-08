@@ -1,0 +1,81 @@
+{
+  "version": "0.2.0.dev108",
+  "date": "2026-12-04",
+  "seed": null,
+  "model": "local replay on alternate pinned reference indexes",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "runs/language-dev108/verify_inventory.py"
+  ],
+  "volume": {
+    "numerator": 22584,
+    "denominator": 69000,
+    "percent": 32.730435,
+    "reached_gates": [
+      10,
+      20,
+      30
+    ],
+    "audited_gates": [
+      10,
+      20,
+      30
+    ],
+    "pending_gates": []
+  },
+  "logic_quality_gate": {
+    "numerator": 240,
+    "denominator": 240,
+    "percent": 100.0,
+    "reached_gates": [
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100
+    ],
+    "audited_gates": [
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100
+    ],
+    "pending_gates": []
+  },
+  "retained_volume_gates": [
+    10,
+    20,
+    30
+  ],
+  "wordnet_index_sha256": {
+    "nouns": [
+      "671c664b9a27b120c5445faa64ddc9dd7140fb2e2cf6db528f187765b147a8c3",
+      "390f25cea687c62fb7dc347d53b4c475c1664807570610dba02e480425477b9a"
+    ],
+    "actions": [
+      "671c664b9a27b120c5445faa64ddc9dd7140fb2e2cf6db528f187765b147a8c3",
+      "390f25cea687c62fb7dc347d53b4c475c1664807570610dba02e480425477b9a"
+    ]
+  },
+  "source_packet_sha256": "27dad207c0644566384b1c184fd355259633c292d793aef801d6070fe2850304",
+  "reproduced_evidence_evaluations": 111870,
+  "reproduced_sampled_wav_hashes": 40,
+  "checked_spellings": 22584,
+  "simplified_spelling_collisions": [],
+  "selected_by_kind": {
+    "n": 697
+  },
+  "rejected": 3
+}

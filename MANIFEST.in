@@ -1,0 +1,9 @@
+include README.md LICENSE
+graft .github
+graft docs
+graft examples
+graft data
+graft experiments
+graft sdk
+graft tests
+global-exclude *.py[cod]

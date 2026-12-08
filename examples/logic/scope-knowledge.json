@@ -1,0 +1,27 @@
+{
+  "domains": {
+    "actors": ["maya", "mei", "courier"],
+    "items": ["sample", "folder"],
+    "places": ["hub", "lab", "east_lab", "junction"],
+    "tasks": ["review", "delivery", "release"]
+  },
+  "facts": [
+    {"id": "f1", "literal": ["owns", "maya", "sample"]},
+    {"id": "f2", "literal": ["not", ["owns", "maya", "folder"]]},
+    {"id": "f3", "literal": ["not", ["owns", "mei", "sample"]]},
+    {"id": "f4", "literal": ["owns", "mei", "folder"]},
+    {"id": "f5", "literal": ["not", ["owns", "courier", "sample"]]},
+    {"id": "f6", "literal": ["owns", "courier", "folder"]},
+    {"id": "f7", "literal": ["closed", "lab"]},
+    {"id": "f8", "literal": ["not", ["closed", "hub"]]},
+    {"id": "f9", "literal": ["not", ["closed", "east_lab"]]},
+    {"id": "f10", "literal": ["not", ["closed", "junction"]]},
+    {"id": "f11", "literal": ["located", "sample", "lab"]},
+    {"id": "f12", "literal": ["deliver", "courier", "sample", "mei"]},
+    {"id": "f13", "literal": ["deliver", "courier", "folder", "mei"]},
+    {"id": "f14", "literal": ["depends_on", "release", "review"]},
+    {"id": "f15", "literal": ["not", ["depends_on", "review", "review"]]},
+    {"id": "f16", "literal": ["not", ["depends_on", "delivery", "review"]]},
+    {"id": "f17", "literal": ["before", "review", "release"]}
+  ]
+}

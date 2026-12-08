@@ -1,0 +1,106 @@
+{
+  "profile": "single-meow/1",
+  "version": "0.2.0.dev44",
+  "python": "3.13.7",
+  "platform": "Windows",
+  "ffmpeg": "ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+  "channel": "Opus VOIP decoded as 16 kHz PCM",
+  "trials": [
+    {
+      "source": "check-in",
+      "bitrate": 8000,
+      "expected": "check-in",
+      "heard": "check-in"
+    },
+    {
+      "source": "check-in",
+      "bitrate": 12000,
+      "expected": "check-in",
+      "heard": "check-in"
+    },
+    {
+      "source": "acknowledged",
+      "bitrate": 8000,
+      "expected": "acknowledged",
+      "heard": "acknowledged"
+    },
+    {
+      "source": "acknowledged",
+      "bitrate": 12000,
+      "expected": "acknowledged",
+      "heard": "acknowledged"
+    },
+    {
+      "source": "repeat",
+      "bitrate": 8000,
+      "expected": "repeat",
+      "heard": "repeat"
+    },
+    {
+      "source": "repeat",
+      "bitrate": 12000,
+      "expected": "repeat",
+      "heard": "repeat"
+    },
+    {
+      "source": "wait",
+      "bitrate": 8000,
+      "expected": "wait",
+      "heard": "wait"
+    },
+    {
+      "source": "wait",
+      "bitrate": 12000,
+      "expected": "wait",
+      "heard": "wait"
+    },
+    {
+      "source": "unregistered-recording-0",
+      "bitrate": 8000,
+      "expected": null,
+      "heard": null
+    },
+    {
+      "source": "unregistered-recording-0",
+      "bitrate": 12000,
+      "expected": null,
+      "heard": null
+    },
+    {
+      "source": "unregistered-recording-1",
+      "bitrate": 8000,
+      "expected": null,
+      "heard": null
+    },
+    {
+      "source": "unregistered-recording-1",
+      "bitrate": 12000,
+      "expected": null,
+      "heard": null
+    },
+    {
+      "source": "unregistered-recording-2",
+      "bitrate": 8000,
+      "expected": null,
+      "heard": null
+    },
+    {
+      "source": "unregistered-recording-2",
+      "bitrate": 12000,
+      "expected": null,
+      "heard": null
+    },
+    {
+      "source": "unregistered-recording-5",
+      "bitrate": 8000,
+      "expected": null,
+      "heard": null
+    },
+    {
+      "source": "unregistered-recording-5",
+      "bitrate": 12000,
+      "expected": null,
+      "heard": null
+    }
+  ]
+}

@@ -1,0 +1,947 @@
+{
+  "version": "0.2.0.dev77",
+  "work_version": "dev77",
+  "generated_at": "2026-12-02T14:40:43.129799+00:00",
+  "seed": null,
+  "model": "local reference engine",
+  "command": "python runs/language-dev77/admission-review/review_refund_revision.py",
+  "pythonpath": [
+    "src",
+    "."
+  ],
+  "corpus_sha256": "894b49179e04033348b25b33c14fb091b3e8024f365bef9da3eb0a8a3e50909c",
+  "source_sha256": "1a6ebbd1616d57e0727ce9efde2594f8842aeaeebe6d0eb1e239bb4c5d377893",
+  "coverage": {
+    "counted": 46,
+    "denominator": 240
+  },
+  "case": {
+    "id": "04-18",
+    "text": "退款金额少于原付款的一半。",
+    "statement": {
+      "act": "assert",
+      "claim": [
+        "exists.open",
+        "?paid",
+        [
+          "measured",
+          "这笔交易",
+          "原付款总额",
+          "?paid",
+          "人民币分"
+        ],
+        [
+          "exists.open",
+          "?back",
+          [
+            "measured",
+            "这笔交易",
+            "实际退款总额",
+            "?back",
+            "人民币分"
+          ],
+          [
+            "and",
+            [
+              "ge",
+              "?paid",
+              0
+            ],
+            [
+              "ge",
+              "?back",
+              0
+            ],
+            [
+              "lt",
+              "?back",
+              [
+                "sub",
+                "?paid",
+                "?back"
+              ]
+            ]
+          ]
+        ]
+      ]
+    },
+    "question": {
+      "act": "ask",
+      "ask": [
+        "exists.open",
+        "?paid",
+        [
+          "measured",
+          "这笔交易",
+          "原付款总额",
+          "?paid",
+          "人民币分"
+        ],
+        [
+          "exists.open",
+          "?back",
+          [
+            "measured",
+            "这笔交易",
+            "实际退款总额",
+            "?back",
+            "人民币分"
+          ],
+          [
+            "and",
+            [
+              "ge",
+              "?paid",
+              0
+            ],
+            [
+              "ge",
+              "?back",
+              0
+            ],
+            [
+              "lt",
+              "?back",
+              [
+                "sub",
+                "?paid",
+                "?back"
+              ]
+            ]
+          ]
+        ]
+      ]
+    },
+    "domains": {},
+    "agreement": {
+      "transaction": "这笔交易",
+      "unit": "人民币分",
+      "amount_basis": "nonnegative original payment and actual refund totals, using separate ledger properties"
+    },
+    "trials": {
+      "odd-total-below-half": {
+        "facts": [
+          {
+            "id": "fact:0",
+            "literal": [
+              "measured",
+              "这笔交易",
+              "原付款总额",
+              99,
+              "人民币分"
+            ]
+          },
+          {
+            "id": "fact:1",
+            "literal": [
+              "measured",
+              "这笔交易",
+              "实际退款总额",
+              49,
+              "人民币分"
+            ]
+          }
+        ],
+        "expected": "true",
+        "received": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "fact:0",
+              "fact:1"
+            ]
+          }
+        },
+        "decision": "true",
+        "receipt": {
+          "context": 41,
+          "state": "received",
+          "value": {
+            "act": "assert"
+          }
+        }
+      },
+      "exact-half": {
+        "facts": [
+          {
+            "id": "fact:0",
+            "literal": [
+              "measured",
+              "这笔交易",
+              "原付款总额",
+              98,
+              "人民币分"
+            ]
+          },
+          {
+            "id": "fact:1",
+            "literal": [
+              "measured",
+              "这笔交易",
+              "实际退款总额",
+              49,
+              "人民币分"
+            ]
+          }
+        ],
+        "expected": "unknown",
+        "received": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        },
+        "decision": "unknown",
+        "receipt": {
+          "context": 41,
+          "state": "received",
+          "value": {
+            "act": "assert"
+          }
+        }
+      },
+      "above-half": {
+        "facts": [
+          {
+            "id": "fact:0",
+            "literal": [
+              "measured",
+              "这笔交易",
+              "原付款总额",
+              97,
+              "人民币分"
+            ]
+          },
+          {
+            "id": "fact:1",
+            "literal": [
+              "measured",
+              "这笔交易",
+              "实际退款总额",
+              49,
+              "人民币分"
+            ]
+          }
+        ],
+        "expected": "unknown",
+        "received": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        },
+        "decision": "unknown",
+        "receipt": {
+          "context": 41,
+          "state": "received",
+          "value": {
+            "act": "assert"
+          }
+        }
+      },
+      "different-transaction": {
+        "facts": [
+          {
+            "id": "fact:0",
+            "literal": [
+              "measured",
+              "其他交易",
+              "原付款总额",
+              99,
+              "人民币分"
+            ]
+          },
+          {
+            "id": "fact:1",
+            "literal": [
+              "measured",
+              "这笔交易",
+              "实际退款总额",
+              49,
+              "人民币分"
+            ]
+          }
+        ],
+        "expected": "unknown",
+        "received": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        },
+        "decision": "unknown",
+        "receipt": {
+          "context": 41,
+          "state": "received",
+          "value": {
+            "act": "assert"
+          }
+        }
+      },
+      "different-currency": {
+        "facts": [
+          {
+            "id": "fact:0",
+            "literal": [
+              "measured",
+              "这笔交易",
+              "原付款总额",
+              99,
+              "美元分"
+            ]
+          },
+          {
+            "id": "fact:1",
+            "literal": [
+              "measured",
+              "这笔交易",
+              "实际退款总额",
+              49,
+              "人民币分"
+            ]
+          }
+        ],
+        "expected": "unknown",
+        "received": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        },
+        "decision": "unknown",
+        "receipt": {
+          "context": 41,
+          "state": "received",
+          "value": {
+            "act": "assert"
+          }
+        }
+      },
+      "integer-limit": {
+        "facts": [
+          {
+            "id": "fact:0",
+            "literal": [
+              "measured",
+              "这笔交易",
+              "原付款总额",
+              9223372036854775807,
+              "人民币分"
+            ]
+          },
+          {
+            "id": "fact:1",
+            "literal": [
+              "measured",
+              "这笔交易",
+              "实际退款总额",
+              4611686018427387904,
+              "人民币分"
+            ]
+          }
+        ],
+        "expected": "unknown",
+        "received": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        },
+        "decision": "unknown",
+        "receipt": {
+          "context": 41,
+          "state": "received",
+          "value": {
+            "act": "assert"
+          }
+        }
+      },
+      "invalid-negative-refund": {
+        "facts": [
+          {
+            "id": "fact:0",
+            "literal": [
+              "measured",
+              "这笔交易",
+              "原付款总额",
+              99,
+              "人民币分"
+            ]
+          },
+          {
+            "id": "fact:1",
+            "literal": [
+              "measured",
+              "这笔交易",
+              "实际退款总额",
+              -1,
+              "人民币分"
+            ]
+          }
+        ],
+        "expected": "unknown",
+        "received": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        },
+        "decision": "unknown",
+        "receipt": {
+          "context": 41,
+          "state": "received",
+          "value": {
+            "act": "assert"
+          }
+        }
+      },
+      "installment-is-not-the-total": {
+        "facts": [
+          {
+            "id": "fact:0",
+            "literal": [
+              "measured",
+              "这笔交易",
+              "原付款总额",
+              100,
+              "人民币分"
+            ]
+          },
+          {
+            "id": "fact:1",
+            "literal": [
+              "measured",
+              "这笔交易",
+              "实际退款总额",
+              60,
+              "人民币分"
+            ]
+          },
+          {
+            "id": "fact:2",
+            "literal": [
+              "refunded",
+              "这笔交易",
+              20,
+              "人民币分"
+            ]
+          }
+        ],
+        "expected": "unknown",
+        "received": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        },
+        "decision": "unknown",
+        "receipt": {
+          "context": 41,
+          "state": "received",
+          "value": {
+            "act": "assert"
+          }
+        }
+      }
+    }
+  },
+  "independent_trials": {
+    "partial_refund_cannot_replace_total": {
+      "expected": "unknown",
+      "records": [
+        {
+          "id": "independent:0",
+          "literal": [
+            "measured",
+            "这笔交易",
+            "原付款总额",
+            100,
+            "人民币分"
+          ]
+        },
+        {
+          "id": "independent:1",
+          "literal": [
+            "measured",
+            "这笔交易",
+            "实际退款总额",
+            60,
+            "人民币分"
+          ]
+        },
+        {
+          "id": "independent:2",
+          "literal": [
+            "refunded",
+            "这笔交易",
+            20,
+            "人民币分"
+          ]
+        }
+      ],
+      "reply": {
+        "context": 770721,
+        "state": "unknown",
+        "value": {
+          "state": "unknown"
+        }
+      },
+      "state": "unknown"
+    },
+    "partial_refunds_do_not_prove_missing_total": {
+      "expected": "unknown",
+      "records": [
+        {
+          "id": "independent:0",
+          "literal": [
+            "measured",
+            "这笔交易",
+            "原付款总额",
+            100,
+            "人民币分"
+          ]
+        },
+        {
+          "id": "independent:1",
+          "literal": [
+            "refunded",
+            "这笔交易",
+            20,
+            "人民币分"
+          ]
+        },
+        {
+          "id": "independent:2",
+          "literal": [
+            "refunded",
+            "这笔交易",
+            20,
+            "人民币分"
+          ]
+        }
+      ],
+      "reply": {
+        "context": 770721,
+        "state": "unknown",
+        "value": {
+          "state": "unknown"
+        }
+      },
+      "state": "unknown"
+    },
+    "raw_payment_cannot_replace_original_total": {
+      "expected": "unknown",
+      "records": [
+        {
+          "id": "independent:0",
+          "literal": [
+            "paid",
+            "原付款者",
+            "这笔交易",
+            200,
+            "人民币分"
+          ]
+        },
+        {
+          "id": "independent:1",
+          "literal": [
+            "measured",
+            "这笔交易",
+            "实际退款总额",
+            60,
+            "人民币分"
+          ]
+        }
+      ],
+      "reply": {
+        "context": 770721,
+        "state": "unknown",
+        "value": {
+          "state": "unknown"
+        }
+      },
+      "state": "unknown"
+    },
+    "total_is_positive_even_when_a_raw_booking_disagrees": {
+      "expected": "true",
+      "records": [
+        {
+          "id": "independent:0",
+          "literal": [
+            "measured",
+            "这笔交易",
+            "原付款总额",
+            100,
+            "人民币分"
+          ]
+        },
+        {
+          "id": "independent:1",
+          "literal": [
+            "measured",
+            "这笔交易",
+            "实际退款总额",
+            49,
+            "人民币分"
+          ]
+        },
+        {
+          "id": "independent:2",
+          "literal": [
+            "refunded",
+            "这笔交易",
+            99,
+            "人民币分"
+          ]
+        }
+      ],
+      "reply": {
+        "context": 770721,
+        "state": "true",
+        "value": {
+          "state": "true",
+          "support": [
+            "independent:0",
+            "independent:1"
+          ]
+        }
+      },
+      "state": "true"
+    },
+    "total_on_half_boundary": {
+      "expected": "unknown",
+      "records": [
+        {
+          "id": "independent:0",
+          "literal": [
+            "measured",
+            "这笔交易",
+            "原付款总额",
+            100,
+            "人民币分"
+          ]
+        },
+        {
+          "id": "independent:1",
+          "literal": [
+            "measured",
+            "这笔交易",
+            "实际退款总额",
+            50,
+            "人民币分"
+          ]
+        },
+        {
+          "id": "independent:2",
+          "literal": [
+            "refunded",
+            "这笔交易",
+            20,
+            "人民币分"
+          ]
+        }
+      ],
+      "reply": {
+        "context": 770721,
+        "state": "unknown",
+        "value": {
+          "state": "unknown"
+        }
+      },
+      "state": "unknown"
+    },
+    "same_customer_wrong_transaction": {
+      "expected": "unknown",
+      "records": [
+        {
+          "id": "independent:0",
+          "literal": [
+            "measured",
+            "这笔交易",
+            "原付款总额",
+            100,
+            "人民币分"
+          ]
+        },
+        {
+          "id": "independent:1",
+          "literal": [
+            "measured",
+            "这笔交易",
+            "实际退款总额",
+            60,
+            "人民币分"
+          ]
+        },
+        {
+          "id": "independent:2",
+          "literal": [
+            "measured",
+            "客户另一交易",
+            "实际退款总额",
+            15,
+            "人民币分"
+          ]
+        }
+      ],
+      "reply": {
+        "context": 770721,
+        "state": "unknown",
+        "value": {
+          "state": "unknown"
+        }
+      },
+      "state": "unknown"
+    },
+    "same_transaction_wrong_currency": {
+      "expected": "unknown",
+      "records": [
+        {
+          "id": "independent:0",
+          "literal": [
+            "measured",
+            "这笔交易",
+            "原付款总额",
+            100,
+            "人民币分"
+          ]
+        },
+        {
+          "id": "independent:1",
+          "literal": [
+            "measured",
+            "这笔交易",
+            "实际退款总额",
+            60,
+            "人民币分"
+          ]
+        },
+        {
+          "id": "independent:2",
+          "literal": [
+            "measured",
+            "这笔交易",
+            "实际退款总额",
+            15,
+            "美元分"
+          ]
+        }
+      ],
+      "reply": {
+        "context": 770721,
+        "state": "unknown",
+        "value": {
+          "state": "unknown"
+        }
+      },
+      "state": "unknown"
+    },
+    "estimated_refund_is_not_ledger_total": {
+      "expected": "unknown",
+      "records": [
+        {
+          "id": "independent:0",
+          "literal": [
+            "measured",
+            "这笔交易",
+            "原付款总额",
+            100,
+            "人民币分"
+          ]
+        },
+        {
+          "id": "independent:1",
+          "literal": [
+            "estimated",
+            "这笔交易",
+            "实际退款总额",
+            30,
+            "人民币分"
+          ]
+        }
+      ],
+      "reply": {
+        "context": 770721,
+        "state": "unknown",
+        "value": {
+          "state": "unknown"
+        }
+      },
+      "state": "unknown"
+    },
+    "explicit_nonauthoritative_attribute": {
+      "expected": "unknown",
+      "records": [
+        {
+          "id": "independent:0",
+          "literal": [
+            "measured",
+            "这笔交易",
+            "原付款总额",
+            100,
+            "人民币分"
+          ]
+        },
+        {
+          "id": "independent:1",
+          "literal": [
+            "measured",
+            "这笔交易",
+            "实际退款总额",
+            60,
+            "人民币分"
+          ]
+        },
+        {
+          "id": "independent:2",
+          "literal": [
+            "measured",
+            "这笔交易",
+            "分笔退款金额",
+            20,
+            "人民币分"
+          ]
+        }
+      ],
+      "reply": {
+        "context": 770721,
+        "state": "unknown",
+        "value": {
+          "state": "unknown"
+        }
+      },
+      "state": "unknown"
+    },
+    "max_legal_nonnegative_values": {
+      "expected": "true",
+      "records": [
+        {
+          "id": "independent:0",
+          "literal": [
+            "measured",
+            "这笔交易",
+            "原付款总额",
+            9223372036854775807,
+            "人民币分"
+          ]
+        },
+        {
+          "id": "independent:1",
+          "literal": [
+            "measured",
+            "这笔交易",
+            "实际退款总额",
+            4611686018427387903,
+            "人民币分"
+          ]
+        }
+      ],
+      "reply": {
+        "context": 770721,
+        "state": "true",
+        "value": {
+          "state": "true",
+          "support": [
+            "independent:0",
+            "independent:1"
+          ]
+        }
+      },
+      "state": "true"
+    },
+    "explicit_total_mislabel_remains_outside_profile": {
+      "expected": "true",
+      "records": [
+        {
+          "id": "independent:0",
+          "literal": [
+            "measured",
+            "这笔交易",
+            "原付款总额",
+            100,
+            "人民币分"
+          ]
+        },
+        {
+          "id": "independent:1",
+          "literal": [
+            "measured",
+            "这笔交易",
+            "实际退款总额",
+            60,
+            "人民币分"
+          ]
+        },
+        {
+          "id": "independent:2",
+          "literal": [
+            "measured",
+            "这笔交易",
+            "实际退款总额",
+            20,
+            "人民币分"
+          ]
+        }
+      ],
+      "reply": {
+        "context": 770721,
+        "state": "true",
+        "value": {
+          "state": "true",
+          "support": [
+            "independent:0",
+            "independent:2"
+          ]
+        }
+      },
+      "state": "true"
+    },
+    "extreme_invalid_negative_cannot_be_used_as_support": {
+      "expected": "error",
+      "records": [
+        {
+          "id": "independent:0",
+          "literal": [
+            "measured",
+            "这笔交易",
+            "原付款总额",
+            100,
+            "人民币分"
+          ]
+        },
+        {
+          "id": "independent:1",
+          "literal": [
+            "measured",
+            "这笔交易",
+            "实际退款总额",
+            -9223372036854775808,
+            "人民币分"
+          ]
+        }
+      ],
+      "reply": {
+        "context": 770721,
+        "detail": "integer overflow"
+      },
+      "state": "error"
+    }
+  },
+  "semantic_acts": 1,
+  "audio_trials": 0,
+  "model_tokens": null,
+  "interpretation": "Same transaction, nonnegative exact totals, shared currency and distinct original/refund attributes.",
+  "outside_contract": {
+    "negative_amount": "An invalid extreme signed amount attempts subtraction and returns the recorded error.",
+    "mislabel": "If the importer marks a split refund as the authoritative aggregate itself, the positive existence query accepts the supplied record."
+  }
+}

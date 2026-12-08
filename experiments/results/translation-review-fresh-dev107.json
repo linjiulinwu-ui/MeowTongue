@@ -1,0 +1,55 @@
+{
+  "version": "0.2.0.dev107",
+  "date": "2026-12-04",
+  "seed": null,
+  "model": "local editorial review and admission preview",
+  "model_tokens": null,
+  "commands": [
+    [
+      "python",
+      "experiments/translation_review.py",
+      "prepare",
+      "runs/language-dev107/next-translations.jsonl",
+      "--baseline",
+      "dev107",
+      "--out",
+      "runs/translation-review-dev107/first-fresh",
+      "--report",
+      "runs/translation-review-dev107/first-fresh/budget.json",
+      "--start",
+      "1200",
+      "--limit",
+      "24",
+      "--packet-size",
+      "24"
+    ],
+    [
+      "python",
+      "experiments/translation_review.py",
+      "stage",
+      "runs/language-dev107/next-translations.jsonl",
+      "--plan",
+      "runs/translation-review-dev107/first-fresh/plan.json",
+      "--responses",
+      "runs/translation-review-dev107/first-fresh/replies.jsonl",
+      "--out",
+      "runs/translation-review-dev107/first-fresh/staged"
+    ],
+    [
+      "python",
+      "experiments/admit_lexical_batch.py",
+      "runs/translation-review-dev107/first-fresh/staged/batch.json"
+    ]
+  ],
+  "reviewed_rows": 24,
+  "editorial_holds": 5,
+  "preview_selected": 19,
+  "admitted_fixed_entries": 0,
+  "current_fixed_entries": 21887,
+  "artifact_sha256": {
+    "runs/translation-review-dev107/first-fresh/plan.json": "0fe7a1fd738405beb94a5046f2c9501cfe1c6d6d0f5b1dc6efbe841f6dcc1871",
+    "runs/translation-review-dev107/first-fresh/replies.jsonl": "9c229a6453725a864de64884d9e8251c77fa8568203b3b4e3101b1475af989fc",
+    "runs/translation-review-dev107/first-fresh/staged/review-summary.json": "0a7173537670c28b94c969c87f8212cdb2e90616db2647d83967f5ca5723617f",
+    "runs/translation-review-dev107/first-fresh/staged/admission-preview.json": "bb387d33ba49b91cd30d33433fe7662767d8511e1de2c2e4ece344f2a13cac5f"
+  }
+}

@@ -1,0 +1,329 @@
+{
+  "version": "0.2.0.dev54",
+  "python": "3.13.7",
+  "platform": "Windows",
+  "model": "evidence-driven HTTP transport substitute",
+  "carrier": "brief-meow",
+  "seed": 20261127,
+  "route": "walk_0618935",
+  "protocol": "open.chat/2",
+  "cases": {
+    "dry": {
+      "history": [
+        {
+          "speaker": "self",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "rain_passage",
+              "walk_0618935"
+            ],
+            "define": [
+              {
+                "name": "rain_passage",
+                "params": [
+                  "?path"
+                ],
+                "body": [
+                  "and",
+                  [
+                    "intact",
+                    "?path"
+                  ],
+                  [
+                    "not",
+                    [
+                      "wet",
+                      "?path"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          },
+          "outcome": {
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "wet",
+                  "walk_0618935"
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "speaker": "peer",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "wet",
+              "walk_0618935"
+            ]
+          },
+          "outcome": {
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "route-wetness"
+              ]
+            }
+          }
+        },
+        {
+          "speaker": "self",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "rain_passage",
+              "walk_0618935"
+            ],
+            "define": [
+              {
+                "body": [
+                  "and",
+                  [
+                    "intact",
+                    "?path"
+                  ],
+                  [
+                    "not",
+                    [
+                      "wet",
+                      "?path"
+                    ]
+                  ]
+                ],
+                "name": "rain_passage",
+                "params": [
+                  "?path"
+                ]
+              }
+            ],
+            "with": [
+              [
+                "not",
+                [
+                  "wet",
+                  "walk_0618935"
+                ]
+              ]
+            ]
+          },
+          "outcome": {
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "premise:0",
+                "route-survey"
+              ]
+            }
+          }
+        },
+        {
+          "speaker": "peer",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "verified_by",
+              "walk_0618935",
+              "survey"
+            ]
+          },
+          "outcome": {
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "independent-check"
+              ]
+            }
+          }
+        }
+      ],
+      "audio": {
+        "a_to_b": {
+          "frames": 6,
+          "seconds": 217.8
+        },
+        "b_to_a": {
+          "frames": 6,
+          "seconds": 151.8
+        }
+      },
+      "negotiated_max_turns": 5
+    },
+    "wet": {
+      "history": [
+        {
+          "speaker": "self",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "rain_passage",
+              "walk_0618935"
+            ],
+            "define": [
+              {
+                "name": "rain_passage",
+                "params": [
+                  "?path"
+                ],
+                "body": [
+                  "and",
+                  [
+                    "intact",
+                    "?path"
+                  ],
+                  [
+                    "not",
+                    [
+                      "wet",
+                      "?path"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          },
+          "outcome": {
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "wet",
+                  "walk_0618935"
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "speaker": "peer",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "wet",
+              "walk_0618935"
+            ]
+          },
+          "outcome": {
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "route-wetness"
+              ]
+            }
+          }
+        },
+        {
+          "speaker": "self",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "rain_passage",
+              "walk_0618935"
+            ],
+            "define": [
+              {
+                "body": [
+                  "and",
+                  [
+                    "intact",
+                    "?path"
+                  ],
+                  [
+                    "not",
+                    [
+                      "wet",
+                      "?path"
+                    ]
+                  ]
+                ],
+                "name": "rain_passage",
+                "params": [
+                  "?path"
+                ]
+              }
+            ],
+            "with": [
+              [
+                "wet",
+                "walk_0618935"
+              ]
+            ]
+          },
+          "outcome": {
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "premise:0"
+              ]
+            }
+          }
+        },
+        {
+          "speaker": "peer",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "obstructed",
+              "walk_0618935",
+              "rain"
+            ]
+          },
+          "outcome": {
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "rain-log"
+              ]
+            }
+          }
+        }
+      ],
+      "audio": {
+        "a_to_b": {
+          "frames": 6,
+          "seconds": 204.6
+        },
+        "b_to_a": {
+          "frames": 6,
+          "seconds": 138.6
+        }
+      },
+      "negotiated_max_turns": 5
+    }
+  },
+  "comparison": {
+    "baseline_artifact": "live-chat-dev53.json",
+    "baseline_protocol": "open.chat/1",
+    "baseline_version": "0.2.0.dev53",
+    "cases": {
+      "dry": {
+        "baseline_audio_seconds": 926.64,
+        "compact_audio_seconds": 369.6,
+        "exact_decoded_frames": 12,
+        "audio_reduction_percent": 60.11
+      },
+      "wet": {
+        "baseline_audio_seconds": 900.24,
+        "compact_audio_seconds": 343.2,
+        "exact_decoded_frames": 12,
+        "audio_reduction_percent": 61.88
+      }
+    },
+    "baseline_audio_seconds": 1826.88,
+    "compact_audio_seconds": 712.8,
+    "total_audio_reduction_percent": 60.98,
+    "semantics_match": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "entities": {
+    "studio": ["录音室", "the studio"],
+    "lounge": ["休息室", "the lounge"],
+    "workshop": ["工作间", "the workshop"],
+    "tablet": ["平板", "the tablet"],
+    "speaker": ["音箱", "the speaker"]
+  },
+  "domains": {"rooms": ["studio", "lounge", "workshop"], "devices": ["tablet", "speaker"]},
+  "forms": [
+    {"verb": "quiet", "roles": {"room": "rooms"}, "wording": ["{room}安静", "{room} is quiet"]},
+    {"verb": "occupied", "roles": {"room": "rooms"}, "wording": ["{room}被占用", "{room} is occupied"]},
+    {"verb": "ready", "roles": {"device": "devices"}, "wording": ["{device}就绪", "{device} is ready"]}
+  ],
+  "count_forms": [
+    {
+      "variable": "room", "domain": "rooms", "body": "quiet(room) and not occupied(room)",
+      "wording": ["{count}间房安静且空闲", "{count}间房间安静并且空闲", "{count} rooms are quiet and free", "{count} room is quiet and free"]
+    },
+    {
+      "variable": "device", "domain": "devices", "body": "ready(device)",
+      "wording": ["{count}台设备就绪", "{count} devices are ready", "{count} device is ready"]
+    }
+  ]
+}

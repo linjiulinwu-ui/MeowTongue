@@ -1,0 +1,1029 @@
+{
+  "version": "0.2.0.dev91",
+  "date": "2026-12-04",
+  "seed": null,
+  "model_tokens": null,
+  "model": "local AWLP reference engines",
+  "command": [
+    "python",
+    "runs/language-dev91/verify_reason.py"
+  ],
+  "audited_gate": 40,
+  "examined_count": 96,
+  "duplicate_expressions": 0,
+  "duplicate_texts": 0,
+  "evidence_trials": 676,
+  "reason_questions": 12,
+  "audio_evidence_trials": 116,
+  "audio_scope_refusals": 12,
+  "frozen_corpus_sha256": "894b49179e04033348b25b33c14fb091b3e8024f365bef9da3eb0a8a3e50909c",
+  "review_sha256": "8aed3f0d953728bb772bebd371c9cc4640b119b19681ca9e0dfd40a6d723f2af",
+  "audio_report_sha256": "8989c35a825c0f797feb6f306916592c4dd24c8f5383f6e617967e360b93dc5a",
+  "examined": [
+    {
+      "id": "01-04",
+      "text": "如果前台关门，就到西门等我。",
+      "scope": {
+        "reading": "a service closure with an applicable state during the agreed window",
+        "scope": "此次办理时间窗",
+        "listener": "本次受话者",
+        "speaker": "本次说话者",
+        "meeting_goal": "与本次说话者在西门会合",
+        "gate": "双方所指西门",
+        "timing": "integer seconds on the agreed time base"
+      },
+      "signature_sha256": "be66a085f3d304054ffa8724931aa183db51f89efae90646aa406be87722799d",
+      "trials": 11
+    },
+    {
+      "id": "01-05",
+      "text": "先签到，再领钥匙。",
+      "scope": null,
+      "signature_sha256": "035600c50dd9964db900c02402217e2329adb4ba061c8cbd677f6aeae2c8bd8c",
+      "trials": 2
+    },
+    {
+      "id": "01-07",
+      "text": "我以为小林已经回家了。",
+      "scope": {
+        "scope": "回家已发生在当时的判断之前。",
+        "holder": "本句说话者",
+        "stance": "prior-belief",
+        "content": [
+          "and",
+          [
+            "happens",
+            "所指回家事件"
+          ],
+          [
+            "agent_of",
+            "小林",
+            "所指回家事件"
+          ],
+          [
+            "instance_of",
+            "所指回家事件",
+            "回家"
+          ],
+          [
+            "before",
+            "所指回家事件",
+            "当时的回家判断"
+          ]
+        ],
+        "record": "当时的回家判断",
+        "utterance": "本次发话"
+      },
+      "signature_sha256": "ff5c3dcf5f6625a83ae0559d3914998545c7d5bd8ebb7852b555173ddf9badf2",
+      "trials": 10
+    },
+    {
+      "id": "01-08",
+      "text": "请把钥匙交给前台。",
+      "scope": null,
+      "signature_sha256": "6539b285889e06533451134d0dac3147675fb82defd2b14c31de2355bc3cf4a0",
+      "trials": 2
+    },
+    {
+      "id": "01-11",
+      "text": "谁拿走了备用钥匙？",
+      "scope": null,
+      "signature_sha256": "f931752c1b182f0ffb79ef63d898bb5b5ea013497fded1fa9ac239a1c6a73141",
+      "trials": 11
+    },
+    {
+      "id": "01-12",
+      "text": "明天几点集合？",
+      "scope": null,
+      "signature_sha256": "ca3af6d7e26d9ad75a13cbe5d88e82fbe0474604fc4ee9f9851fe8bf887102a6",
+      "trials": 9
+    },
+    {
+      "id": "01-13",
+      "text": "为什么改到西门集合？",
+      "scope": {
+        "mode": "basis",
+        "target": "这次更改集合点的决定",
+        "scope": "问已作出的决定及其所用理由，集合地点与决议版本由会话指认。"
+      },
+      "signature_sha256": "a34f801a6de2b76dab04fb984549c2415b0fb8a3736a871702a49d324adeac93",
+      "trials": 9
+    },
+    {
+      "id": "01-15",
+      "text": "我们把临时借用工位的人叫作游席。",
+      "scope": null,
+      "signature_sha256": "6c5b82a790c217a5ce12c7626489a5898fdc9ce9300ef5895376e4ef5c67715f",
+      "trials": 8
+    },
+    {
+      "id": "01-16",
+      "text": "小林是访客。",
+      "scope": null,
+      "signature_sha256": "7f792c6e1c76be3be5dd20989e77fc0c908129b4736d84c9785c653467720bff",
+      "trials": 2
+    },
+    {
+      "id": "01-17",
+      "text": "备用钥匙在抽屉里。",
+      "scope": null,
+      "signature_sha256": "b7e41318ad1f72eb72c6c23302a870ab10447eae9c51e004a0976d8e380ef31e",
+      "trials": 2
+    },
+    {
+      "id": "01-20",
+      "text": "他把那张表交给她了。",
+      "scope": {
+        "courier": "上述交付者",
+        "item": "那张表",
+        "recipient": "上述接收者"
+      },
+      "signature_sha256": "4e5ff0a402bb2c9315ad4ca7ed6a4664326c22c8c9e4537564e1786247558cbd",
+      "trials": 7
+    },
+    {
+      "id": "02-03",
+      "text": "车厢里还有两个空座。",
+      "scope": null,
+      "signature_sha256": "7bb1b05649403d80b306d0af44257886394d86e942a51e5b2a6e0c86e6c04dc4",
+      "trials": 21
+    },
+    {
+      "id": "02-04",
+      "text": "如果末班车停运，就改乘出租车。",
+      "scope": {
+        "bus": "此次末班班次",
+        "plan": "双方所指行程",
+        "passenger": "所指乘客",
+        "reading": "conditional directive to replace the bus in the same trip and ride the taxi"
+      },
+      "signature_sha256": "140eb5283c911bac52ea9d9c08f064543054fca2cf30b3b8f13b4890efc1d06d",
+      "trials": 6
+    },
+    {
+      "id": "02-06",
+      "text": "因为道路结冰，公交改道了。",
+      "scope": {
+        "text": "因为道路结冰，公交改道了。",
+        "cause": "此次道路结冰",
+        "effect": "此次公交改道",
+        "cause_class": "道路结冰过程",
+        "effect_class": "实际改道事件",
+        "cause_role": [
+          "patient_of",
+          "所指道路"
+        ],
+        "effect_role": [
+          "patient_of",
+          "所指公交线路"
+        ],
+        "scope": "所指道路的路面实际结冰。仅记录附近路段的位置，不足以确定路面对象。公交按实际运行线路理解。"
+      },
+      "signature_sha256": "e0400af13b0245ca7104e9ec3a4aeb3c8e04f3094ecd94177d3b605f9de914ce",
+      "trials": 10
+    },
+    {
+      "id": "02-12",
+      "text": "轮渡什么时候开？",
+      "scope": null,
+      "signature_sha256": "8a414a228b46f8224ef4b063f28d9622796cbd84cd7f41dffbe6118916b153a2",
+      "trials": 9
+    },
+    {
+      "id": "02-13",
+      "text": "为什么这一段要换车？",
+      "scope": {
+        "mode": "basis",
+        "target": "该段需要换车的判断",
+        "scope": "按所指路线当前行车方案问换车依据，实际已经换车是另一项证据。"
+      },
+      "signature_sha256": "997e98c8e989f2574dd8ade9dcad44dcccfc2b6ff1ad02f02d993c792ca8595a",
+      "trials": 9
+    },
+    {
+      "id": "02-16",
+      "text": "南京是一个城市。",
+      "scope": null,
+      "signature_sha256": "b043bd9e01f1760cd57760b803c0f1746862fc1f570866bdddd95c7e97d4073f",
+      "trials": 2
+    },
+    {
+      "id": "02-17",
+      "text": "护照在背包里。",
+      "scope": null,
+      "signature_sha256": "ec0f467949c1f9947372da1426d7321317723f1f34e9b29a697ab088fe8c108d",
+      "trials": 2
+    },
+    {
+      "id": "03-01",
+      "text": "预约单在护士站。",
+      "scope": null,
+      "signature_sha256": "a09bd735f7c60a1935f4d65564420dfb444822c4ada1c8486bcc3eb04a9185aa",
+      "trials": 2
+    },
+    {
+      "id": "03-06",
+      "text": "门诊停诊了，因为医生临时出差。",
+      "scope": {
+        "text": "门诊停诊了，因为医生临时出差。",
+        "cause": "该医生本次临时出差",
+        "effect": "本次门诊停诊",
+        "cause_class": "临时安排的公务出差",
+        "effect_class": "停诊事件",
+        "cause_role": [
+          "agent_of",
+          "所指医生"
+        ],
+        "effect_role": [
+          "patient_of",
+          "所指门诊"
+        ],
+        "scope": "医生和门诊由上下文指认。临时修饰安排，出差依实际发生读法。私假、惯常旅行与未成行计划另行核对。"
+      },
+      "signature_sha256": "5c2a65e74632676c21987f4bda5aa4834025db64e2e6d96e23af382ef704ff1f",
+      "trials": 10
+    },
+    {
+      "id": "03-13",
+      "text": "为什么要先挂全科？",
+      "scope": {
+        "mode": "basis",
+        "target": "本次先挂全科的流程判断",
+        "scope": "问本次登记流程的先后依据，依当前已指认的就诊方案。"
+      },
+      "signature_sha256": "38f6072fa5729f9369b375f0585e82e295d50ded970faf577be87d44969f1da6",
+      "trials": 9
+    },
+    {
+      "id": "03-16",
+      "text": "陈医生是儿科医生。",
+      "scope": null,
+      "signature_sha256": "eebf2d1bd67a71bcb9d951e7e80e08fb49d08233810b8c9bb862e9ea90bb8650",
+      "trials": 2
+    },
+    {
+      "id": "03-17",
+      "text": "医院里有一间药房。",
+      "scope": {
+        "location": "所指医院围界",
+        "category": {
+          "label": "药房",
+          "definition": "专门调配、发放或供应药品的可识别实体处所。包括医院配药室与专设售药处所。单纯库存点、临时存药的普通房间和只做诊疗的房间不属于本类。"
+        },
+        "category_id": "pharmacy-premises@61f148d47aaafe961c1862a9",
+        "containment": "真实处所必须处于两端已指认的实际地点围界内。附近、有访问权、同一所有者或异地经营不能代替物理在内。",
+        "quantity": "一间引入一个实体处所见证。至少有一间就能支持，现场可以有更多处所，双方无需完整名册。"
+      },
+      "signature_sha256": "71359a711c9e0c3f9fac1b6cee0d90b09c065cb5d83ff90ef232ca85178cb935",
+      "trials": 10
+    },
+    {
+      "id": "04-01",
+      "text": "发票在文件夹里。",
+      "scope": null,
+      "signature_sha256": "f15a3af6c560f67de8d9c9ed97a8a84ac3bc0e3caf04de2b4c8359e997758614",
+      "trials": 2
+    },
+    {
+      "id": "04-03",
+      "text": "账单里有五笔退款。",
+      "scope": null,
+      "signature_sha256": "f59223f3e1a6d519f8e805047070e942c38df8aaa0b50592be5b825c49975685",
+      "trials": 14
+    },
+    {
+      "id": "04-04",
+      "text": "如果金额对不上，就先核对手续费。",
+      "scope": {
+        "snapshot": "该轮同一对账快照",
+        "currency": "人民币分",
+        "phase": "本次差额后的下一轮排查",
+        "check": "此次手续费核对",
+        "order": "the one actual first position in the specified investigation, not planning rank",
+        "rank_property": "本次差额后的下一轮排查的实际开始顺位"
+      },
+      "signature_sha256": "fd42367d0b3a4aee26dd37f8c2deac826ebaee6aa41f64cdd7ee97cb8e820b2b",
+      "trials": 14
+    },
+    {
+      "id": "04-05",
+      "text": "退款发生在结账之后。",
+      "scope": null,
+      "signature_sha256": "061d5d8025a3c7e377eda8479cd690b15f55f3fbbe0796073a28af3be5609fef",
+      "trials": 2
+    },
+    {
+      "id": "04-07",
+      "text": "我怀疑这笔报销提交了两次。",
+      "scope": {
+        "scope": "已提交的总次数恰为二，谈的是同一笔报销。",
+        "holder": "本句说话者",
+        "stance": "suspicion",
+        "content": [
+          "measured",
+          "这笔报销",
+          "截至发话的提交总次数",
+          2,
+          "次"
+        ],
+        "record": "这笔报销的怀疑记录",
+        "utterance": null
+      },
+      "signature_sha256": "a7cb3808167c28741e888212a24294e1910f4225c261cca7089b2e8593f6e438",
+      "trials": 10
+    },
+    {
+      "id": "04-12",
+      "text": "手续费什么时候入账？",
+      "scope": null,
+      "signature_sha256": "bea47145a7a905f51fa8fa9c825aefccfb4ce9f621bbc69458b08f6a5daec282",
+      "trials": 10
+    },
+    {
+      "id": "04-13",
+      "text": "为什么两份对账单差了一分钱？",
+      "scope": {
+        "mode": "cause",
+        "target": "这两份对账单的一分钱差额",
+        "scope": "按同一币种和最小币值核对已指认的两份正式账单的实际差额。"
+      },
+      "signature_sha256": "dd79b49905430cf1631c8c9113ea703d6cf8ec0d8baeec27ab0c7b8f018f3569",
+      "trials": 10
+    },
+    {
+      "id": "04-16",
+      "text": "这是一张发票。",
+      "scope": null,
+      "signature_sha256": "130fbd26a31dc91916047c3ae0d53af09269972a1d0f5d598e48aec9c26fb82d",
+      "trials": 2
+    },
+    {
+      "id": "04-17",
+      "text": "张敏拥有这张银行卡。",
+      "scope": null,
+      "signature_sha256": "247e32763cee083cd8fc11934f225e150b73753d0cc4f917e4ed09876cfd8ab5",
+      "trials": 2
+    },
+    {
+      "id": "04-18",
+      "text": "退款金额少于原付款的一半。",
+      "scope": {
+        "transaction": "这笔交易",
+        "unit": "人民币分",
+        "amount_basis": "nonnegative original payment and actual refund totals, using separate ledger properties"
+      },
+      "signature_sha256": "b0a7570a1d8a57fdbeddd033e9f19cb233f68595d2277cfa04a2f8dd8cf4164c",
+      "trials": 8
+    },
+    {
+      "id": "05-01",
+      "text": "日志文件在服务器上。",
+      "scope": null,
+      "signature_sha256": "ffe2a39a9d43b192959d44a12c24f2fd7033796a4e0a39578561c487710173f8",
+      "trials": 2
+    },
+    {
+      "id": "05-02",
+      "text": "备份任务没有运行。",
+      "scope": null,
+      "signature_sha256": "bb021d670ff578c07c75659914610ebf29cdc790705bffc6c8586476b2949faa",
+      "trials": 2
+    },
+    {
+      "id": "05-04",
+      "text": "如果磁盘占满，就停止写入日志。",
+      "scope": {
+        "scope": "指定日志在所指存储卷中，同一当前观察和同一写入工作",
+        "threshold": "当前实际可用存储空间为零字节，非估算或租户配额；当个别写入大小失败仍有空间时，此读法未触发",
+        "goal": "检测到所指卷写满后开始终止对同一日志的写入，并产生实际停止状态",
+        "ordering": "按此次停写实际采纳的读数核对采样时间，同轮后续复测或读数入库时间不能替代它",
+        "operand": "若部署把可写分区或特定命名卷当作磁盘，由共享存储定义指定"
+      },
+      "signature_sha256": "1295a10b0ec7b9943c47d3c49089a0e79d45cfa25f1493d272a8751e015d4a9a",
+      "trials": 17
+    },
+    {
+      "id": "05-05",
+      "text": "重启发生在更新之前。",
+      "scope": null,
+      "signature_sha256": "d025bbda4993834d3cfd04d67d2acc53f5e05ca16a4199e497e63d5cd5bed25a",
+      "trials": 2
+    },
+    {
+      "id": "05-06",
+      "text": "网关超时是因为数据库连接池耗尽了。",
+      "scope": null,
+      "signature_sha256": "2a5553a2811f3bca7a57c67d74b033b221e07977e52ebbe74ccba46e494472e2",
+      "trials": 2
+    },
+    {
+      "id": "05-07",
+      "text": "我怀疑昨晚的告警是误报。",
+      "scope": {
+        "scope": "昨晚依双方发话时区确定。",
+        "holder": "本句说话者",
+        "stance": "suspicion",
+        "content": [
+          "and",
+          [
+            "instance_of",
+            "昨晚的这次告警",
+            "误报"
+          ],
+          [
+            "during",
+            "昨晚的这次告警",
+            "相对于本次发话的昨晚"
+          ]
+        ],
+        "record": "昨晚告警的怀疑记录",
+        "utterance": null
+      },
+      "signature_sha256": "814f32e4e225103d9f466c437a667716d49b20e79639028357e326f35b8c79a8",
+      "trials": 10
+    },
+    {
+      "id": "05-12",
+      "text": "证书什么时候过期？",
+      "scope": null,
+      "signature_sha256": "ddde8512d3d717a63b52db84f2156af388846066279bc95faaa8bc3c82d8f1aa",
+      "trials": 9
+    },
+    {
+      "id": "05-13",
+      "text": "为什么日志里出现重复请求？",
+      "scope": {
+        "mode": "cause",
+        "target": "这份日志中的重复请求记录",
+        "scope": "重复按稳定请求身份识别，监测到重复记录未必表示实际执行两次。"
+      },
+      "signature_sha256": "c772f729e7b87c1f1a35adf78c3992587310f8bf7790f5d5415199f8e3d075b5",
+      "trials": 10
+    },
+    {
+      "id": "05-16",
+      "text": "日志文件是文件。",
+      "scope": null,
+      "signature_sha256": "cf80422bc459fbef6621d19cb9d5d23553a62db14b0a5c2670a50912d733e6cf",
+      "trials": 2
+    },
+    {
+      "id": "06-01",
+      "text": "样本在冰箱里。",
+      "scope": null,
+      "signature_sha256": "2ed6bf3a5474d945d3ec207756ff2276d326a14f0b17bd8af24b632eaef374c6",
+      "trials": 2
+    },
+    {
+      "id": "06-04",
+      "text": "如果温度超过四度，就弃用该样本。",
+      "scope": {
+        "sample": "所指样本",
+        "experiment": "此次试验",
+        "observation": "该样本本次贮存测温",
+        "scale": "百分之一摄氏度",
+        "threshold": 400,
+        "recipient": "the recipient who can exclude the sample from this experiment"
+      },
+      "signature_sha256": "a82c1f0363fbb5f4502a4da28948667a8a433c20bba6705fc80da17182734cec",
+      "trials": 8
+    },
+    {
+      "id": "06-05",
+      "text": "读数在加热结束三分钟后取得。",
+      "scope": {
+        "earlier": "同次加热",
+        "later": "本次取得读数",
+        "unit": "second",
+        "offset": 180
+      },
+      "signature_sha256": "b7f1f5ce34a58a0f6669dac90296a2bfab13355c98a4d43ff99f53bd5d6eec93",
+      "trials": 8
+    },
+    {
+      "id": "06-07",
+      "text": "我认为这两个峰来自同一种物质。",
+      "scope": {
+        "scope": "两峰指这次采样中指定的两条峰记录。",
+        "holder": "本句说话者",
+        "stance": "belief",
+        "content": [
+          "exists.open",
+          "?substance",
+          [
+            "instance_of",
+            "?substance",
+            "物质类别"
+          ],
+          [
+            "and",
+            [
+              "source_of",
+              "?substance",
+              "所指峰甲"
+            ],
+            [
+              "source_of",
+              "?substance",
+              "所指峰乙"
+            ]
+          ]
+        ],
+        "record": null,
+        "utterance": null
+      },
+      "signature_sha256": "403483ebb488901a72565abda72132456ab1a5ffb36bf8592fecd2d5a90ca843",
+      "trials": 8
+    },
+    {
+      "id": "06-10",
+      "text": "测量误差低于百分之一吗？",
+      "scope": {
+        "measurement": "所指测量",
+        "attribute": "相对测量误差幅值",
+        "unit": "ppm",
+        "bound": 10000,
+        "minimum": 0,
+        "representation": "error magnitude expressed exactly on a shared integer ppm scale"
+      },
+      "signature_sha256": "16a03641ae7b4145a25ad47b7b31de07c207c36496ef0d549459ed8f40b47820",
+      "trials": 11
+    },
+    {
+      "id": "06-12",
+      "text": "样本什么时候采集的？",
+      "scope": null,
+      "signature_sha256": "93017865d5f684baaa5c9dcb9f5ca7d26dd69a35da0f554510f3a2becd42aeaf",
+      "trials": 9
+    },
+    {
+      "id": "06-13",
+      "text": "为什么第三组排除了两个数据点？",
+      "scope": {
+        "mode": "basis",
+        "target": "第三组剔除两点的复核结论",
+        "scope": "按锁定的第三组数据和筛选记录查询所给理由，数据点按编号排重。"
+      },
+      "signature_sha256": "4c527d43761d5d498e7a4e3832b4733af415dfcb50e45859a491c291468f54c0",
+      "trials": 10
+    },
+    {
+      "id": "06-16",
+      "text": "冰箱是设备。",
+      "scope": null,
+      "signature_sha256": "4baa456816d3b0acb9be01489d7ce944c7db39c92d4d694e518a37c7be364db4",
+      "trials": 2
+    },
+    {
+      "id": "06-20",
+      "text": "剩下那份样本和昨天取的是同一批。",
+      "scope": {
+        "references": [
+          "剩余样本",
+          "昨取样本"
+        ],
+        "batch_type": "采样批次",
+        "selection": "the second reference was collected on the previous local calendar day"
+      },
+      "signature_sha256": "3400db09ac0f1dd04efd0aabff4c379d28cefc6514fb942cca2e544cd2c9e0e7",
+      "trials": 5
+    },
+    {
+      "id": "07-01",
+      "text": "鸡蛋在冰箱里。",
+      "scope": null,
+      "signature_sha256": "e74badd32a13fec447728dedaf6ffba31f97f38097ca8fe073608870e46e1645",
+      "trials": 2
+    },
+    {
+      "id": "07-03",
+      "text": "篮子里有八个土豆。",
+      "scope": null,
+      "signature_sha256": "73395b3d7c15a4c3360644e0544b2e0e76384586d097a15b5988233ff80b0aac",
+      "trials": 19
+    },
+    {
+      "id": "07-08",
+      "text": "请把葱切碎。",
+      "scope": null,
+      "signature_sha256": "c6cba0f81651db0d84375a4f624bf8d7fafac0baddc5adb0152107436dccb3dc",
+      "trials": 7
+    },
+    {
+      "id": "07-13",
+      "text": "为什么要先把锅烧热？",
+      "scope": {
+        "mode": "basis",
+        "target": "这份做法先预热锅的要求",
+        "scope": "问所指菜谱的先后要求与所列依据，避免把它应用到所有烹饪方法。"
+      },
+      "signature_sha256": "5240e7f2b6d6ce436e73ab3a71ecce7ed8ca2a8c4d62c2cfa505c3d457f6a09d",
+      "trials": 9
+    },
+    {
+      "id": "07-15",
+      "text": "把第一遍滤出来的油叫作头滤油。",
+      "scope": null,
+      "signature_sha256": "ac0c38ddc9904a050fd0536ab1162c9234da293510039966630a2226ddb4dd58",
+      "trials": 7
+    },
+    {
+      "id": "07-16",
+      "text": "土豆是蔬菜。",
+      "scope": {
+        "narrow_class": "食用土豆类",
+        "broad_class": "蔬菜类"
+      },
+      "signature_sha256": "f91e54641cb7d03a5058c4a03011e946be09716da2edb685dbc83b89f336d9ca",
+      "trials": 3
+    },
+    {
+      "id": "07-17",
+      "text": "盐在罐子里。",
+      "scope": null,
+      "signature_sha256": "a6ceae96defe3257ee409121aa295a58ceec3f35c1d24c1ab0a81ef5c3b98cc3",
+      "trials": 2
+    },
+    {
+      "id": "08-01",
+      "text": "作业本在讲台上。",
+      "scope": {
+        "object": "作业本",
+        "whole": "讲台",
+        "upper_surface": "讲台上表面"
+      },
+      "signature_sha256": "55603a77ab8b9870c1077bd661b19a9f2f286979311d44f7983e9a4d9ec2fa6e",
+      "trials": 3
+    },
+    {
+      "id": "08-04",
+      "text": "如果试卷未签名，就交回学生补签。",
+      "scope": {
+        "scope": "按核对要求，以同一试卷的当前签名快照观察原提交学生签名是否缺少",
+        "purpose": "把同一原试卷实际交回其原提交学生，以请其在该试卷上补签为行动目的",
+        "completion": "学生已实际补签不构成退还动作的完成前提；若还要追踪实际补签，另问目标签署事件",
+        "ordering": "交回不得早于取得当前签名快照的检查，时间证据须从同一份快照追到采集事件",
+        "not_signed": "要求明确反证；案例选定为原学生的应签项。老师或另一名学生所签不能替换该项"
+      },
+      "signature_sha256": "510729d24c6752396db80db2b1051ddf9db5b0b8fefe6ed24487d027a3fc759c",
+      "trials": 15
+    },
+    {
+      "id": "08-07",
+      "text": "我以为大家都理解了分数约分。",
+      "scope": {
+        "scope": "双方已确认大家是甲、乙两人，理解按约定的约分掌握标准判断。",
+        "holder": "本句说话者",
+        "stance": "prior-belief",
+        "content": [
+          "and",
+          [
+            "learned",
+            "参与者甲",
+            "分数约分的理解与操作"
+          ],
+          [
+            "learned",
+            "参与者乙",
+            "分数约分的理解与操作"
+          ]
+        ],
+        "record": "当时的约分判断",
+        "utterance": "本次发话"
+      },
+      "signature_sha256": "ec9dac6a916768b293820ba3076e5c0a82c6d49c93e7fbd2870b3b82562d0c8e",
+      "trials": 10
+    },
+    {
+      "id": "08-10",
+      "text": "这道题允许用计算器吗？",
+      "scope": null,
+      "signature_sha256": "b1326166afef2af320b0bc1a56129b4c7224ffef102380e59dd194a47c3a0c11",
+      "trials": 2
+    },
+    {
+      "id": "08-12",
+      "text": "补课什么时候开始？",
+      "scope": null,
+      "signature_sha256": "6087f97793308a5c3ec26c1837f0dabea937f5bd1b02b177862878c9cc99dcf2",
+      "trials": 9
+    },
+    {
+      "id": "08-13",
+      "text": "为什么这个答案只得一半分？",
+      "scope": {
+        "mode": "basis",
+        "target": "这份答案的半分评分结论",
+        "scope": "问当前答案和评分表的实际评分依据，一半以本题满分为基准。"
+      },
+      "signature_sha256": "2b4ab3d9dd41debd645f18cd4da6bf45e94d6c0f984e26497d87d1401ecfff2d",
+      "trials": 9
+    },
+    {
+      "id": "08-15",
+      "text": "我们把每节课最后三分钟的测验叫作离堂测。",
+      "scope": null,
+      "signature_sha256": "c757be6ce18656516b6c5f011c2e17635da3b54fb1aaca643881ffb571bb9a04",
+      "trials": 9
+    },
+    {
+      "id": "08-16",
+      "text": "讲台是家具。",
+      "scope": null,
+      "signature_sha256": "e145c8d5d10756c1070c0da0b3a79797d5aac905e93bb0ccf4616bf4207a1b25",
+      "trials": 2
+    },
+    {
+      "id": "08-17",
+      "text": "小王是学生。",
+      "scope": null,
+      "signature_sha256": "f6b82b2871e8258ddf2a0a7c3c3ea91de9eafbbfad0101b7bcbe4f2bfed83b2e",
+      "trials": 2
+    },
+    {
+      "id": "09-01",
+      "text": "合同在档案柜里。",
+      "scope": null,
+      "signature_sha256": "baeb3d76fb2c405bf6edd15d2c58b3822d929e6d4acb86f5e16d4cab802983ac",
+      "trials": 2
+    },
+    {
+      "id": "09-03",
+      "text": "本协议包含十份附件。",
+      "scope": null,
+      "signature_sha256": "8ccec5ebc5f665c719b3b2c4bc76f8c283158313505d78d22da3d585d2336404",
+      "trials": 11
+    },
+    {
+      "id": "09-07",
+      "text": "我认为这条规定也适用于实习生。",
+      "scope": {
+        "scope": "前文已有适用群体，这句把实习生加入所认为适用的范围。",
+        "holder": "本句说话者",
+        "stance": "belief",
+        "content": [
+          "valid_for",
+          "这条规定",
+          "在当前事项中适用于实习生"
+        ],
+        "record": null,
+        "utterance": null
+      },
+      "signature_sha256": "ad5661550c075eaee0f28150792058b74b5e48a07131508498ddb5f6c780a379",
+      "trials": 8
+    },
+    {
+      "id": "09-13",
+      "text": "为什么这项责任不能免除？",
+      "scope": {
+        "mode": "basis",
+        "target": "这项责任不得免除的适用结论",
+        "scope": "问针对所指责任和事项生效的规定依据，暂未作出豁免不是禁止豁免。"
+      },
+      "signature_sha256": "1f3f8d812d57fd743b1d014db5dd42cdcd93b1870457b4a313000611564b9415",
+      "trials": 9
+    },
+    {
+      "id": "09-16",
+      "text": "合同是文件。",
+      "scope": null,
+      "signature_sha256": "525666ae6e834191e23efe0718fa35e67966344c00275864a81d30b5d6058192",
+      "trials": 2
+    },
+    {
+      "id": "09-17",
+      "text": "租赁物在仓库里。",
+      "scope": {
+        "inside": "仓库",
+        "object": "租赁物"
+      },
+      "signature_sha256": "cbbebb5ba3195843c65daf25b26b808f431ee2c43887c61b8b22640f72f470c9",
+      "trials": 3
+    },
+    {
+      "id": "10-01",
+      "text": "种子在仓库里。",
+      "scope": {
+        "inside": "仓库",
+        "object": "种子"
+      },
+      "signature_sha256": "056a2ce18de4ea4dabd80e7f92ae8c6051d68d4cc7a7e5c92c8e2bff41627d88",
+      "trials": 3
+    },
+    {
+      "id": "10-04",
+      "text": "如果明早降霜，就给幼苗盖膜。",
+      "scope": {
+        "utterance_time": "2026-12-02T22:15:00+08:00",
+        "shared_morning_utc": [
+          1796248800,
+          1796270400
+        ],
+        "upper": "exclusive",
+        "bed": "所指苗床",
+        "plants": "所指幼苗",
+        "film": "所指薄膜",
+        "effect": "所指幼苗由所指薄膜覆盖的状态"
+      },
+      "signature_sha256": "729739d42e314f24ac3dd4d8db03de1fd68087debf39de89684a77387de489fe",
+      "trials": 8
+    },
+    {
+      "id": "10-12",
+      "text": "这场雨什么时候停？",
+      "scope": null,
+      "signature_sha256": "a239bb00fa939c182b5db3aabfc7331cead250946f2be256bf082ea7e3b2fad3",
+      "trials": 9
+    },
+    {
+      "id": "10-13",
+      "text": "为什么幼苗只在低洼处倒伏？",
+      "scope": {
+        "mode": "cause",
+        "target": "本次观察中的低洼幼苗倒伏",
+        "scope": "只在已确认的这一组观察地块内比较。非低洼地需要有明确未倒伏记录。"
+      },
+      "signature_sha256": "672d44c14791fe126651ea179b0dd669494d3d0ad8d3b9ea8ba3a8ade767839f",
+      "trials": 11
+    },
+    {
+      "id": "10-16",
+      "text": "梨树是植物。",
+      "scope": {
+        "narrow_class": "梨树类",
+        "broad_class": "植物类"
+      },
+      "signature_sha256": "5c66f7d16c3050465c7350b5316ee19c413929cbc687d3ab49a94a62cfb4b6f7",
+      "trials": 3
+    },
+    {
+      "id": "10-17",
+      "text": "农场里有一间仓库。",
+      "scope": {
+        "location": "所指农场围界",
+        "category": {
+          "label": "仓库",
+          "definition": "以储存物资为专门用途的可识别房间或建筑。包括专门存放种子、粮食、饲料或农具的处所。普通容器、偶尔放物资的工作间、仅用来饲养牲畜的棚和露天堆场不属于本类。"
+        },
+        "category_id": "goods-storehouse@0462166f94aa47d82035443f",
+        "containment": "真实处所必须处于两端已指认的实际地点围界内。附近、有访问权、同一所有者或异地经营不能代替物理在内。",
+        "quantity": "一间引入一个实体处所见证。至少有一间就能支持，现场可以有更多处所，双方无需完整名册。"
+      },
+      "signature_sha256": "450fc6c35bf7e553aeefc20295c0356b8602b3c1b0601303bfcf95b97c63ff33",
+      "trials": 10
+    },
+    {
+      "id": "11-01",
+      "text": "扫帚在阳台上。",
+      "scope": null,
+      "signature_sha256": "d73fbf515606533d9f14ff8c3f8f10163a5cf7428b147b2b9f0924ec55a615f4",
+      "trials": 2
+    },
+    {
+      "id": "11-02",
+      "text": "洗衣机没有通电。",
+      "scope": null,
+      "signature_sha256": "e97348efec7c6d437c3033a20aaa760dc5e3a99d4ea2d95a23ac81f265a52a8c",
+      "trials": 2
+    },
+    {
+      "id": "11-03",
+      "text": "柜子里有十二个碗。",
+      "scope": null,
+      "signature_sha256": "71fb7048ea3c2c1ec6eed339d54a33c4e7ebf887a3a5d05a1f0aa6b4f757568e",
+      "trials": 19
+    },
+    {
+      "id": "11-04",
+      "text": "如果垃圾袋漏水，就再套一个袋子。",
+      "scope": {
+        "scope": "原袋的袋壁或封口向外失密，水须为原袋内装水；其它袋漏水、外表湿、主动倒出不是这条规则的条件",
+        "goal": "保留原垃圾袋作为里层，给它新增恰好一个外袋；新增外袋不是预指，按本次实际套袋事件找见证",
+        "count": "数量按本次新增外袋计，来源要给实际新增层数。只看到一个外袋见证不足以排除同时新增两层",
+        "ordering": "同一套袋动作的实际开始不能早于所指漏水事件，预先存在的外袋不证明履约"
+      },
+      "signature_sha256": "c010e5334b3178c7a6423133b9826e65f42b95b87e9b597e1b1c63df9b8a74b8",
+      "trials": 17
+    },
+    {
+      "id": "11-11",
+      "text": "谁把地毯搬到了客厅？",
+      "scope": null,
+      "signature_sha256": "36954fd81c6bc40aad2de397fb4687bc6051ac144e52ea62df6772d944907e82",
+      "trials": 11
+    },
+    {
+      "id": "11-12",
+      "text": "冰箱什么时候除霜？",
+      "scope": null,
+      "signature_sha256": "deb1e77c5c502adac9e47954b85554cdcb76fb76f4edb6e4eb123a6dd62f22f7",
+      "trials": 9
+    },
+    {
+      "id": "11-13",
+      "text": "为什么洗过的杯子还有油？",
+      "scope": {
+        "mode": "cause",
+        "target": "该杯洗后仍然有油的现象",
+        "scope": "按同一只杯子及已发生的清洗批次核查，区别未清除和洗后再沾油。"
+      },
+      "signature_sha256": "d4e4b6a267260643e2ab6dd7313dd860f43b69d1fd0cdbb98ef853d8adcb1196",
+      "trials": 10
+    },
+    {
+      "id": "11-16",
+      "text": "扫帚是清洁工具。",
+      "scope": null,
+      "signature_sha256": "32c25c687fabec698955c0cf546e36104f032a15b0470c637be316a8c379af79",
+      "trials": 2
+    },
+    {
+      "id": "11-17",
+      "text": "杯子在桌子上。",
+      "scope": {
+        "object": "杯子",
+        "whole": "桌子",
+        "upper_surface": "桌面"
+      },
+      "signature_sha256": "33dd91e799036a2a30bc09996aee4160c24afdd6b951f9a418106b7800d48efd",
+      "trials": 3
+    },
+    {
+      "id": "11-18",
+      "text": "大浴巾比小浴巾重。",
+      "scope": {
+        "larger_towel": "大浴巾",
+        "smaller_towel": "小浴巾",
+        "unit": "毫克",
+        "attribute": "质量",
+        "condition": "comparable observations in the same context"
+      },
+      "signature_sha256": "f77364647aacc7c8e228c00dda0673f334c73e69de3e58db43e31c39b5980bb3",
+      "trials": 7
+    },
+    {
+      "id": "12-01",
+      "text": "那只猫在沙发上。",
+      "scope": {
+        "object": "猫1",
+        "whole": "沙发",
+        "upper_surface": "沙发上表面"
+      },
+      "signature_sha256": "c3a705c05e2abf52d439116719ae91212cbc4869b78b553198b3159b98b0143e",
+      "trials": 3
+    },
+    {
+      "id": "12-11",
+      "text": "谁画了这张画？",
+      "scope": null,
+      "signature_sha256": "8349988af2a7abce3ebc5df41d3bd766fe753911a4428a1f57c6553731facc34",
+      "trials": 9
+    },
+    {
+      "id": "12-12",
+      "text": "你什么时候开始养猫的？",
+      "scope": null,
+      "signature_sha256": "d6c1a589d78db10331305f8954e9de204374c3db81726724b6c57580aa143c7d",
+      "trials": 10
+    },
+    {
+      "id": "12-13",
+      "text": "为什么你家的猫只在夜里叫？",
+      "scope": {
+        "mode": "cause",
+        "target": "受话人家猫的夜间叫声",
+        "scope": "猫的身份、夜间时段和白天观察窗来自会话约定，只对此范围询问。"
+      },
+      "signature_sha256": "7f094616ca2a9965d322a728f63617e00a6d6e997fa58ab53ec5ee1016c4faa3",
+      "trials": 11
+    },
+    {
+      "id": "12-16",
+      "text": "鲸是哺乳动物。",
+      "scope": {
+        "narrow_class": "鲸类",
+        "broad_class": "哺乳动物类"
+      },
+      "signature_sha256": "d7afc86d7ca6db9b407049f536060c213cda428728561df128a5d1c878dd9dd1",
+      "trials": 3
+    },
+    {
+      "id": "12-17",
+      "text": "小周有一辆自行车。",
+      "scope": null,
+      "signature_sha256": "b4784bee86436df052caea06fedef09e06f76aef0567e2dfb75c94207cb381a6",
+      "trials": 5
+    },
+    {
+      "id": "12-20",
+      "text": "他在她离开后也走了。",
+      "scope": {
+        "earlier": "她先前离开",
+        "later": "他实际离开",
+        "action_sense": "oewn-02013448-v"
+      },
+      "signature_sha256": "762ab61bbe4731739b2fb527f29145e123ac80a6f7b5b3b8732667a72968edc1",
+      "trials": 6
+    }
+  ]
+}

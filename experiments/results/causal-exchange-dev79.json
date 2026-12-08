@@ -1,0 +1,2003 @@
+{
+  "version": "0.2.0.dev79",
+  "date": "2026-12-02",
+  "seed": null,
+  "model": "local AWLP reference engine",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "examples/language/causal_exchange_demo.py"
+  ],
+  "semantic_acts": {
+    "statements": 2,
+    "evidence_replies": 20
+  },
+  "exchanges": [
+    {
+      "id": "02-06",
+      "text": "因为道路结冰，公交改道了。",
+      "agreement": {
+        "text": "因为道路结冰，公交改道了。",
+        "cause": "此次道路结冰",
+        "effect": "此次公交改道",
+        "cause_class": "道路结冰过程",
+        "effect_class": "实际改道事件",
+        "cause_role": [
+          "patient_of",
+          "所指道路"
+        ],
+        "effect_role": [
+          "patient_of",
+          "所指公交线路"
+        ],
+        "scope": "所指道路的路面实际结冰。仅记录附近路段的位置，不足以确定路面对象。公交按实际运行线路理解。"
+      },
+      "primary": {
+        "decoded": {
+          "version": 1,
+          "id": 7902,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "assert",
+              "claim": [
+                "and",
+                [
+                  "happens",
+                  "此次道路结冰"
+                ],
+                [
+                  "instance_of",
+                  "此次道路结冰",
+                  "道路结冰过程"
+                ],
+                [
+                  "patient_of",
+                  "所指道路",
+                  "此次道路结冰"
+                ],
+                [
+                  "happens",
+                  "此次公交改道"
+                ],
+                [
+                  "instance_of",
+                  "此次公交改道",
+                  "实际改道事件"
+                ],
+                [
+                  "patient_of",
+                  "所指公交线路",
+                  "此次公交改道"
+                ],
+                [
+                  "causes",
+                  "此次道路结冰",
+                  "此次公交改道"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 404,
+        "original_speed_seconds": 225.06,
+        "sha256": "3f676dd3a6c7ca4a3915ce05af1999cb7c6c232e4bd1c5eeebdfa2596d6bc567"
+      },
+      "domains": {},
+      "assertion_receipt": {
+        "decoded": {
+          "version": 1,
+          "id": 67826362,
+          "kind": "ack",
+          "fields": {
+            "context": 7902,
+            "value": {
+              "act": "assert"
+            },
+            "state": "received"
+          }
+        },
+        "canonical_packet_bytes": 45,
+        "original_speed_seconds": 40.26,
+        "sha256": "51135d9be6b1e18826d4dbc449584e6745acc89107d4ca9881f860983f0d6184"
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 7903,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "happens",
+                  "此次道路结冰"
+                ],
+                [
+                  "instance_of",
+                  "此次道路结冰",
+                  "道路结冰过程"
+                ],
+                [
+                  "patient_of",
+                  "所指道路",
+                  "此次道路结冰"
+                ],
+                [
+                  "happens",
+                  "此次公交改道"
+                ],
+                [
+                  "instance_of",
+                  "此次公交改道",
+                  "实际改道事件"
+                ],
+                [
+                  "patient_of",
+                  "所指公交线路",
+                  "此次公交改道"
+                ],
+                [
+                  "causes",
+                  "此次道路结冰",
+                  "此次公交改道"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 399,
+        "original_speed_seconds": 217.14,
+        "sha256": "c1643eb1e93d66df9130c729b6d751ae6c0dda001bd2fa549a6a0c39d927ec56"
+      },
+      "trials": {
+        "both-actual-with-causal-evidence": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "happens",
+                "此次道路结冰"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "此次道路结冰",
+                "道路结冰过程"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "patient_of",
+                "所指道路",
+                "此次道路结冰"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "happens",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "instance_of",
+                "此次公交改道",
+                "实际改道事件"
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "patient_of",
+                "所指公交线路",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "fact:6",
+              "literal": [
+                "causes",
+                "此次道路结冰",
+                "此次公交改道"
+              ]
+            }
+          ],
+          "decision": "true",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 3124930558,
+              "kind": "ack",
+              "fields": {
+                "context": 7903,
+                "state": "true",
+                "value": {
+                  "state": "true",
+                  "support": [
+                    "fact:0",
+                    "fact:1",
+                    "fact:2",
+                    "fact:3",
+                    "fact:4",
+                    "fact:5",
+                    "fact:6"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 99,
+            "original_speed_seconds": 45.54,
+            "sha256": "74f4b3d639102bf940408e64f54249f86c99b033a148102a71949d2f13313fcb"
+          }
+        },
+        "sequence-alone": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "happens",
+                "此次道路结冰"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "此次道路结冰",
+                "道路结冰过程"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "patient_of",
+                "所指道路",
+                "此次道路结冰"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "happens",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "instance_of",
+                "此次公交改道",
+                "实际改道事件"
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "patient_of",
+                "所指公交线路",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "fact:6",
+              "literal": [
+                "before",
+                "此次道路结冰",
+                "此次公交改道"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 229164046,
+              "kind": "ack",
+              "fields": {
+                "context": 7903,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "causes",
+                      "此次道路结冰",
+                      "此次公交改道"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 99,
+            "original_speed_seconds": 58.74,
+            "sha256": "8951fe188b88e6d248baa1ec2eaa324729c154e8a85cb0ef9b2396075d46f95c"
+          }
+        },
+        "different-cause": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "happens",
+                "此次道路结冰"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "此次道路结冰",
+                "道路结冰过程"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "patient_of",
+                "所指道路",
+                "此次道路结冰"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "happens",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "instance_of",
+                "此次公交改道",
+                "实际改道事件"
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "patient_of",
+                "所指公交线路",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "fact:6",
+              "literal": [
+                "causes",
+                "另一实际事件",
+                "此次公交改道"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 2857106738,
+              "kind": "ack",
+              "fields": {
+                "context": 7903,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "causes",
+                      "此次道路结冰",
+                      "此次公交改道"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 99,
+            "original_speed_seconds": 58.74,
+            "sha256": "c4278c5cd062d8fd10e0b86a0596ee3b89e74ee37557eec999832c7926610df7"
+          }
+        },
+        "reversed-link": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "happens",
+                "此次道路结冰"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "此次道路结冰",
+                "道路结冰过程"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "patient_of",
+                "所指道路",
+                "此次道路结冰"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "happens",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "instance_of",
+                "此次公交改道",
+                "实际改道事件"
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "patient_of",
+                "所指公交线路",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "fact:6",
+              "literal": [
+                "causes",
+                "此次公交改道",
+                "此次道路结冰"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 1443370204,
+              "kind": "ack",
+              "fields": {
+                "context": 7903,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "causes",
+                      "此次道路结冰",
+                      "此次公交改道"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 99,
+            "original_speed_seconds": 58.74,
+            "sha256": "b46eb4875fa5deb7e232ba8334b4f5fbd7b448ac9c6c5eb532d07c1aefb4d0bb"
+          }
+        },
+        "cause-planned-only": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "instance_of",
+                "此次道路结冰",
+                "道路结冰过程"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "patient_of",
+                "所指道路",
+                "此次道路结冰"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "happens",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "instance_of",
+                "此次公交改道",
+                "实际改道事件"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "patient_of",
+                "所指公交线路",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "scheduled_for",
+                "此次道路结冰",
+                60
+              ]
+            },
+            {
+              "id": "fact:6",
+              "literal": [
+                "causes",
+                "此次道路结冰",
+                "此次公交改道"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 646768419,
+              "kind": "ack",
+              "fields": {
+                "context": 7903,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "happens",
+                      "此次道路结冰"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 81,
+            "original_speed_seconds": 42.9,
+            "sha256": "ec45dbefe2248bf0628ccce47355881946a51345443c169631b63e93786ffdb9"
+          }
+        },
+        "wrong-cause-participant": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "happens",
+                "此次道路结冰"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "此次道路结冰",
+                "道路结冰过程"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "patient_of",
+                "另一条道路",
+                "此次道路结冰"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "happens",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "instance_of",
+                "此次公交改道",
+                "实际改道事件"
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "patient_of",
+                "所指公交线路",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "fact:6",
+              "literal": [
+                "causes",
+                "此次道路结冰",
+                "此次公交改道"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 1739817691,
+              "kind": "ack",
+              "fields": {
+                "context": 7903,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "patient_of",
+                      "所指道路",
+                      "此次道路结冰"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 97,
+            "original_speed_seconds": 56.1,
+            "sha256": "9cbb40a44c24362073b7def6527cc5f571ccc05fca6aec5e1e06d87c69d5a635"
+          }
+        },
+        "only-nearby-ice-or-short-private-trip": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "happens",
+                "此次道路结冰"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "此次道路结冰",
+                "道路结冰过程"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "located",
+                "此次道路结冰",
+                "所指道路"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "happens",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "instance_of",
+                "此次公交改道",
+                "实际改道事件"
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "patient_of",
+                "所指公交线路",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "fact:6",
+              "literal": [
+                "causes",
+                "此次道路结冰",
+                "此次公交改道"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 298207207,
+              "kind": "ack",
+              "fields": {
+                "context": 7903,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "patient_of",
+                      "所指道路",
+                      "此次道路结冰"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 97,
+            "original_speed_seconds": 56.1,
+            "sha256": "f76933f195f41605489e1628a0dac55cb07f77a8cc2ef4ac18aa7ed6909f4b37"
+          }
+        },
+        "effect-applies-to-something-else": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "happens",
+                "此次道路结冰"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "此次道路结冰",
+                "道路结冰过程"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "patient_of",
+                "所指道路",
+                "此次道路结冰"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "happens",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "instance_of",
+                "此次公交改道",
+                "实际改道事件"
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "patient_of",
+                "另一个受影响对象",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "fact:6",
+              "literal": [
+                "causes",
+                "此次道路结冰",
+                "此次公交改道"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 3554724727,
+              "kind": "ack",
+              "fields": {
+                "context": 7903,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "patient_of",
+                      "所指公交线路",
+                      "此次公交改道"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 103,
+            "original_speed_seconds": 61.38,
+            "sha256": "70da09ca1cf83db58f9be19100bdb34d7484cf8daf4a881adf4c013313135731"
+          }
+        },
+        "denied-causality": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "happens",
+                "此次道路结冰"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "此次道路结冰",
+                "道路结冰过程"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "patient_of",
+                "所指道路",
+                "此次道路结冰"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "happens",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "instance_of",
+                "此次公交改道",
+                "实际改道事件"
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "patient_of",
+                "所指公交线路",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "fact:6",
+              "literal": [
+                "not",
+                [
+                  "causes",
+                  "此次道路结冰",
+                  "此次公交改道"
+                ]
+              ]
+            }
+          ],
+          "decision": "false",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 3668646551,
+              "kind": "ack",
+              "fields": {
+                "context": 7903,
+                "state": "false",
+                "value": {
+                  "state": "false",
+                  "refute": [
+                    "fact:6"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 58,
+            "original_speed_seconds": 24.42,
+            "sha256": "e0993f44dbe05b157ff090e5448d693b7f8487d0c4b0cf4a20205911bbe8573a"
+          }
+        },
+        "two-sources-disagree": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "happens",
+                "此次道路结冰"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "此次道路结冰",
+                "道路结冰过程"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "patient_of",
+                "所指道路",
+                "此次道路结冰"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "happens",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "instance_of",
+                "此次公交改道",
+                "实际改道事件"
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "patient_of",
+                "所指公交线路",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "fact:6",
+              "literal": [
+                "causes",
+                "此次道路结冰",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "fact:7",
+              "literal": [
+                "not",
+                [
+                  "causes",
+                  "此次道路结冰",
+                  "此次公交改道"
+                ]
+              ]
+            }
+          ],
+          "decision": "both",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 1848190292,
+              "kind": "ack",
+              "fields": {
+                "context": 7903,
+                "state": "both",
+                "value": {
+                  "state": "both",
+                  "support": [
+                    "fact:0",
+                    "fact:1",
+                    "fact:2",
+                    "fact:3",
+                    "fact:4",
+                    "fact:5",
+                    "fact:6"
+                  ],
+                  "refute": [
+                    "fact:7"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 114,
+            "original_speed_seconds": 48.18,
+            "sha256": "6d874cf14305f655dd51cc2b51e6afef7e2b05b87853b7aa3f44b1510e4878c7"
+          }
+        }
+      }
+    },
+    {
+      "id": "03-06",
+      "text": "门诊停诊了，因为医生临时出差。",
+      "agreement": {
+        "text": "门诊停诊了，因为医生临时出差。",
+        "cause": "该医生本次临时出差",
+        "effect": "本次门诊停诊",
+        "cause_class": "临时安排的公务出差",
+        "effect_class": "停诊事件",
+        "cause_role": [
+          "agent_of",
+          "所指医生"
+        ],
+        "effect_role": [
+          "patient_of",
+          "所指门诊"
+        ],
+        "scope": "医生和门诊由上下文指认。临时修饰安排，出差依实际发生读法。私假、惯常旅行与未成行计划另行核对。"
+      },
+      "primary": {
+        "decoded": {
+          "version": 1,
+          "id": 7904,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "assert",
+              "claim": [
+                "and",
+                [
+                  "happens",
+                  "该医生本次临时出差"
+                ],
+                [
+                  "instance_of",
+                  "该医生本次临时出差",
+                  "临时安排的公务出差"
+                ],
+                [
+                  "agent_of",
+                  "所指医生",
+                  "该医生本次临时出差"
+                ],
+                [
+                  "happens",
+                  "本次门诊停诊"
+                ],
+                [
+                  "instance_of",
+                  "本次门诊停诊",
+                  "停诊事件"
+                ],
+                [
+                  "patient_of",
+                  "所指门诊",
+                  "本次门诊停诊"
+                ],
+                [
+                  "causes",
+                  "该医生本次临时出差",
+                  "本次门诊停诊"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 435,
+        "original_speed_seconds": 235.62,
+        "sha256": "c3b31376abaaa42ebb112a0c67b3ff9f3a6c5ca9f1cc41d0461d3dc18c0c162c"
+      },
+      "domains": {},
+      "assertion_receipt": {
+        "decoded": {
+          "version": 1,
+          "id": 3867252948,
+          "kind": "ack",
+          "fields": {
+            "context": 7904,
+            "value": {
+              "act": "assert"
+            },
+            "state": "received"
+          }
+        },
+        "canonical_packet_bytes": 45,
+        "original_speed_seconds": 40.26,
+        "sha256": "930b24431779590558b393e5e40a9d79951659cb70774688d1eecd37fe54eac2"
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 7905,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "happens",
+                  "该医生本次临时出差"
+                ],
+                [
+                  "instance_of",
+                  "该医生本次临时出差",
+                  "临时安排的公务出差"
+                ],
+                [
+                  "agent_of",
+                  "所指医生",
+                  "该医生本次临时出差"
+                ],
+                [
+                  "happens",
+                  "本次门诊停诊"
+                ],
+                [
+                  "instance_of",
+                  "本次门诊停诊",
+                  "停诊事件"
+                ],
+                [
+                  "patient_of",
+                  "所指门诊",
+                  "本次门诊停诊"
+                ],
+                [
+                  "causes",
+                  "该医生本次临时出差",
+                  "本次门诊停诊"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 430,
+        "original_speed_seconds": 227.7,
+        "sha256": "5f3b5f2b00033d7900e7370b13bcf97918001adac15a7a13b184a8a76b005cf6"
+      },
+      "trials": {
+        "both-actual-with-causal-evidence": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "happens",
+                "该医生本次临时出差"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "该医生本次临时出差",
+                "临时安排的公务出差"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "agent_of",
+                "所指医生",
+                "该医生本次临时出差"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "happens",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "instance_of",
+                "本次门诊停诊",
+                "停诊事件"
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "patient_of",
+                "所指门诊",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "fact:6",
+              "literal": [
+                "causes",
+                "该医生本次临时出差",
+                "本次门诊停诊"
+              ]
+            }
+          ],
+          "decision": "true",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 4101100750,
+              "kind": "ack",
+              "fields": {
+                "context": 7905,
+                "state": "true",
+                "value": {
+                  "state": "true",
+                  "support": [
+                    "fact:0",
+                    "fact:1",
+                    "fact:2",
+                    "fact:3",
+                    "fact:4",
+                    "fact:5",
+                    "fact:6"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 99,
+            "original_speed_seconds": 45.54,
+            "sha256": "53e0431afacb2e9a0e06a02bbc14f0516e6d2f75a053f4de861b378b5e46f095"
+          }
+        },
+        "sequence-alone": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "happens",
+                "该医生本次临时出差"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "该医生本次临时出差",
+                "临时安排的公务出差"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "agent_of",
+                "所指医生",
+                "该医生本次临时出差"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "happens",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "instance_of",
+                "本次门诊停诊",
+                "停诊事件"
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "patient_of",
+                "所指门诊",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "fact:6",
+              "literal": [
+                "before",
+                "该医生本次临时出差",
+                "本次门诊停诊"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 14417793,
+              "kind": "ack",
+              "fields": {
+                "context": 7905,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "causes",
+                      "该医生本次临时出差",
+                      "本次门诊停诊"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 108,
+            "original_speed_seconds": 66.66,
+            "sha256": "7cf5501653b93b35710de5658696a039174cd42b945f51653f30a9ef5c1170ef"
+          }
+        },
+        "different-cause": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "happens",
+                "该医生本次临时出差"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "该医生本次临时出差",
+                "临时安排的公务出差"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "agent_of",
+                "所指医生",
+                "该医生本次临时出差"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "happens",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "instance_of",
+                "本次门诊停诊",
+                "停诊事件"
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "patient_of",
+                "所指门诊",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "fact:6",
+              "literal": [
+                "causes",
+                "另一实际事件",
+                "本次门诊停诊"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 3623121043,
+              "kind": "ack",
+              "fields": {
+                "context": 7905,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "causes",
+                      "该医生本次临时出差",
+                      "本次门诊停诊"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 108,
+            "original_speed_seconds": 66.66,
+            "sha256": "507acf0e39ef7bd33a5c5f17356e5f45474fbfcff1de9bb930a7659b99db2db5"
+          }
+        },
+        "reversed-link": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "happens",
+                "该医生本次临时出差"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "该医生本次临时出差",
+                "临时安排的公务出差"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "agent_of",
+                "所指医生",
+                "该医生本次临时出差"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "happens",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "instance_of",
+                "本次门诊停诊",
+                "停诊事件"
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "patient_of",
+                "所指门诊",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "fact:6",
+              "literal": [
+                "causes",
+                "本次门诊停诊",
+                "该医生本次临时出差"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 3587268337,
+              "kind": "ack",
+              "fields": {
+                "context": 7905,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "causes",
+                      "该医生本次临时出差",
+                      "本次门诊停诊"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 108,
+            "original_speed_seconds": 66.66,
+            "sha256": "46f787e50ba7f853d3700f82677374e94750fc8f03ad836323a77e4e3c067f55"
+          }
+        },
+        "cause-planned-only": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "instance_of",
+                "该医生本次临时出差",
+                "临时安排的公务出差"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "agent_of",
+                "所指医生",
+                "该医生本次临时出差"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "happens",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "instance_of",
+                "本次门诊停诊",
+                "停诊事件"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "patient_of",
+                "所指门诊",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "scheduled_for",
+                "该医生本次临时出差",
+                60
+              ]
+            },
+            {
+              "id": "fact:6",
+              "literal": [
+                "causes",
+                "该医生本次临时出差",
+                "本次门诊停诊"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 4255817239,
+              "kind": "ack",
+              "fields": {
+                "context": 7905,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "happens",
+                      "该医生本次临时出差"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 90,
+            "original_speed_seconds": 50.82,
+            "sha256": "2448648dd77d53950410f4d7b303b0e8e2502ddb3857382733b5c4070c7b4100"
+          }
+        },
+        "wrong-cause-participant": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "happens",
+                "该医生本次临时出差"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "该医生本次临时出差",
+                "临时安排的公务出差"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "agent_of",
+                "另一名医生",
+                "该医生本次临时出差"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "happens",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "instance_of",
+                "本次门诊停诊",
+                "停诊事件"
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "patient_of",
+                "所指门诊",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "fact:6",
+              "literal": [
+                "causes",
+                "该医生本次临时出差",
+                "本次门诊停诊"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 2885002445,
+              "kind": "ack",
+              "fields": {
+                "context": 7905,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "所指医生",
+                      "该医生本次临时出差"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 104,
+            "original_speed_seconds": 64.02,
+            "sha256": "b922251812ac799142944b40e8f91ff7b1d4bff9b30ed3f362fe8579211014e1"
+          }
+        },
+        "only-nearby-ice-or-short-private-trip": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "happens",
+                "该医生本次临时出差"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "该医生本次临时出差",
+                "短暂私人出行"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "agent_of",
+                "所指医生",
+                "该医生本次临时出差"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "happens",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "instance_of",
+                "本次门诊停诊",
+                "停诊事件"
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "patient_of",
+                "所指门诊",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "fact:6",
+              "literal": [
+                "causes",
+                "该医生本次临时出差",
+                "本次门诊停诊"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 1563901248,
+              "kind": "ack",
+              "fields": {
+                "context": 7905,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "instance_of",
+                      "该医生本次临时出差",
+                      "临时安排的公务出差"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 122,
+            "original_speed_seconds": 79.86,
+            "sha256": "1abd584cc29812253ac1ea4bad0c3b9cd9bf47a0faf800f8699e8b2abaf234d4"
+          }
+        },
+        "effect-applies-to-something-else": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "happens",
+                "该医生本次临时出差"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "该医生本次临时出差",
+                "临时安排的公务出差"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "agent_of",
+                "所指医生",
+                "该医生本次临时出差"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "happens",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "instance_of",
+                "本次门诊停诊",
+                "停诊事件"
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "patient_of",
+                "另一个受影响对象",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "fact:6",
+              "literal": [
+                "causes",
+                "该医生本次临时出差",
+                "本次门诊停诊"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 3777131945,
+              "kind": "ack",
+              "fields": {
+                "context": 7905,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "patient_of",
+                      "所指门诊",
+                      "本次门诊停诊"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 97,
+            "original_speed_seconds": 56.1,
+            "sha256": "09d41831eae1907aacc0ae1a925a7cca4354cebaff9b29d8c785ea3cb064746b"
+          }
+        },
+        "denied-causality": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "happens",
+                "该医生本次临时出差"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "该医生本次临时出差",
+                "临时安排的公务出差"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "agent_of",
+                "所指医生",
+                "该医生本次临时出差"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "happens",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "instance_of",
+                "本次门诊停诊",
+                "停诊事件"
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "patient_of",
+                "所指门诊",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "fact:6",
+              "literal": [
+                "not",
+                [
+                  "causes",
+                  "该医生本次临时出差",
+                  "本次门诊停诊"
+                ]
+              ]
+            }
+          ],
+          "decision": "false",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 1879449452,
+              "kind": "ack",
+              "fields": {
+                "context": 7905,
+                "state": "false",
+                "value": {
+                  "state": "false",
+                  "refute": [
+                    "fact:6"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 58,
+            "original_speed_seconds": 24.42,
+            "sha256": "c7077e20ff89f0c827f18ba7e32a6ea4267eb198ad9b49fe8ed81bbbd34e4970"
+          }
+        },
+        "two-sources-disagree": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "happens",
+                "该医生本次临时出差"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "该医生本次临时出差",
+                "临时安排的公务出差"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "agent_of",
+                "所指医生",
+                "该医生本次临时出差"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "happens",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "instance_of",
+                "本次门诊停诊",
+                "停诊事件"
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "patient_of",
+                "所指门诊",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "fact:6",
+              "literal": [
+                "causes",
+                "该医生本次临时出差",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "fact:7",
+              "literal": [
+                "not",
+                [
+                  "causes",
+                  "该医生本次临时出差",
+                  "本次门诊停诊"
+                ]
+              ]
+            }
+          ],
+          "decision": "both",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 2033028458,
+              "kind": "ack",
+              "fields": {
+                "context": 7905,
+                "state": "both",
+                "value": {
+                  "state": "both",
+                  "support": [
+                    "fact:0",
+                    "fact:1",
+                    "fact:2",
+                    "fact:3",
+                    "fact:4",
+                    "fact:5",
+                    "fact:6"
+                  ],
+                  "refute": [
+                    "fact:7"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 114,
+            "original_speed_seconds": 48.18,
+            "sha256": "211da74ed17d461c8b19bee9323c85d448df89e898d19f5459d861ea282aedd7"
+          }
+        }
+      }
+    }
+  ]
+}

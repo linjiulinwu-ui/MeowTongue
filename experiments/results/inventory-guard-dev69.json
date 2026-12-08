@@ -1,0 +1,207 @@
+{
+  "version": "0.2.0.dev69",
+  "date": "2026-12-02",
+  "seed": null,
+  "model": "local AWLP reference tooling",
+  "command": [
+    "python",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-p",
+    "test_noun_lexicon.py",
+    "-v"
+  ],
+  "fixture": "Copy the verified dev68 summary as the output path. Point the chosen inputs to absent files.",
+  "trials": [
+    {
+      "missing": [
+        "noun-catalog"
+      ],
+      "command": [
+        "python",
+        "experiments/language_progress.py",
+        "--out",
+        "runs\\language-dev69\\guard-demo\\verified-before.json",
+        "--work",
+        "runs\\language-dev69\\guard-demo\\generated",
+        "--noun-catalog",
+        "runs\\language-dev69\\guard-demo\\absent-noun-catalog.json",
+        "--noun-report",
+        "experiments/results/language-nouns-dev68.json",
+        "--action-catalog",
+        "runs/language-dev68/cat-actions.json",
+        "--action-report",
+        "experiments/results/language-progress-dev68.json"
+      ],
+      "returncode": 2,
+      "stdout": "",
+      "stderr": "Failed to find real location of <local-python>\nusage: language_progress.py [-h] [--work WORK] [--out OUT]\n                            [--noun-report NOUN_REPORT]\n                            [--noun-catalog NOUN_CATALOG]\n                            [--action-report ACTION_REPORT]\n                            [--action-catalog ACTION_CATALOG]\nlanguage_progress.py: error: complete noun and action audits are required. Missing: runs\\language-dev69\\guard-demo\\absent-noun-catalog.json\n",
+      "summary_before_sha256": "60a5d541725cfc722ee2ac8f71c57b5a0e0f14081f20a8e886aa183ab2f83e50",
+      "summary_after_sha256": "60a5d541725cfc722ee2ac8f71c57b5a0e0f14081f20a8e886aa183ab2f83e50"
+    },
+    {
+      "missing": [
+        "noun-report"
+      ],
+      "command": [
+        "python",
+        "experiments/language_progress.py",
+        "--out",
+        "runs\\language-dev69\\guard-demo\\verified-before.json",
+        "--work",
+        "runs\\language-dev69\\guard-demo\\generated",
+        "--noun-catalog",
+        "runs/language-dev68/cat-nouns.json",
+        "--noun-report",
+        "runs\\language-dev69\\guard-demo\\absent-noun-report.json",
+        "--action-catalog",
+        "runs/language-dev68/cat-actions.json",
+        "--action-report",
+        "experiments/results/language-progress-dev68.json"
+      ],
+      "returncode": 2,
+      "stdout": "",
+      "stderr": "Failed to find real location of <local-python>\nusage: language_progress.py [-h] [--work WORK] [--out OUT]\n                            [--noun-report NOUN_REPORT]\n                            [--noun-catalog NOUN_CATALOG]\n                            [--action-report ACTION_REPORT]\n                            [--action-catalog ACTION_CATALOG]\nlanguage_progress.py: error: complete noun and action audits are required. Missing: runs\\language-dev69\\guard-demo\\absent-noun-report.json\n",
+      "summary_before_sha256": "60a5d541725cfc722ee2ac8f71c57b5a0e0f14081f20a8e886aa183ab2f83e50",
+      "summary_after_sha256": "60a5d541725cfc722ee2ac8f71c57b5a0e0f14081f20a8e886aa183ab2f83e50"
+    },
+    {
+      "missing": [
+        "action-catalog"
+      ],
+      "command": [
+        "python",
+        "experiments/language_progress.py",
+        "--out",
+        "runs\\language-dev69\\guard-demo\\verified-before.json",
+        "--work",
+        "runs\\language-dev69\\guard-demo\\generated",
+        "--noun-catalog",
+        "runs/language-dev68/cat-nouns.json",
+        "--noun-report",
+        "experiments/results/language-nouns-dev68.json",
+        "--action-catalog",
+        "runs\\language-dev69\\guard-demo\\absent-action-catalog.json",
+        "--action-report",
+        "experiments/results/language-progress-dev68.json"
+      ],
+      "returncode": 2,
+      "stdout": "",
+      "stderr": "Failed to find real location of <local-python>\nusage: language_progress.py [-h] [--work WORK] [--out OUT]\n                            [--noun-report NOUN_REPORT]\n                            [--noun-catalog NOUN_CATALOG]\n                            [--action-report ACTION_REPORT]\n                            [--action-catalog ACTION_CATALOG]\nlanguage_progress.py: error: complete noun and action audits are required. Missing: runs\\language-dev69\\guard-demo\\absent-action-catalog.json\n",
+      "summary_before_sha256": "60a5d541725cfc722ee2ac8f71c57b5a0e0f14081f20a8e886aa183ab2f83e50",
+      "summary_after_sha256": "60a5d541725cfc722ee2ac8f71c57b5a0e0f14081f20a8e886aa183ab2f83e50"
+    },
+    {
+      "missing": [
+        "action-report"
+      ],
+      "command": [
+        "python",
+        "experiments/language_progress.py",
+        "--out",
+        "runs\\language-dev69\\guard-demo\\verified-before.json",
+        "--work",
+        "runs\\language-dev69\\guard-demo\\generated",
+        "--noun-catalog",
+        "runs/language-dev68/cat-nouns.json",
+        "--noun-report",
+        "experiments/results/language-nouns-dev68.json",
+        "--action-catalog",
+        "runs/language-dev68/cat-actions.json",
+        "--action-report",
+        "runs\\language-dev69\\guard-demo\\absent-action-report.json"
+      ],
+      "returncode": 2,
+      "stdout": "",
+      "stderr": "Failed to find real location of <local-python>\nusage: language_progress.py [-h] [--work WORK] [--out OUT]\n                            [--noun-report NOUN_REPORT]\n                            [--noun-catalog NOUN_CATALOG]\n                            [--action-report ACTION_REPORT]\n                            [--action-catalog ACTION_CATALOG]\nlanguage_progress.py: error: complete noun and action audits are required. Missing: runs\\language-dev69\\guard-demo\\absent-action-report.json\n",
+      "summary_before_sha256": "60a5d541725cfc722ee2ac8f71c57b5a0e0f14081f20a8e886aa183ab2f83e50",
+      "summary_after_sha256": "60a5d541725cfc722ee2ac8f71c57b5a0e0f14081f20a8e886aa183ab2f83e50"
+    },
+    {
+      "missing": [
+        "noun-catalog",
+        "noun-report"
+      ],
+      "command": [
+        "python",
+        "experiments/language_progress.py",
+        "--out",
+        "runs\\language-dev69\\guard-demo\\verified-before.json",
+        "--work",
+        "runs\\language-dev69\\guard-demo\\generated",
+        "--noun-catalog",
+        "runs\\language-dev69\\guard-demo\\absent-noun-catalog.json",
+        "--noun-report",
+        "runs\\language-dev69\\guard-demo\\absent-noun-report.json",
+        "--action-catalog",
+        "runs/language-dev68/cat-actions.json",
+        "--action-report",
+        "experiments/results/language-progress-dev68.json"
+      ],
+      "returncode": 2,
+      "stdout": "",
+      "stderr": "Failed to find real location of <local-python>\nusage: language_progress.py [-h] [--work WORK] [--out OUT]\n                            [--noun-report NOUN_REPORT]\n                            [--noun-catalog NOUN_CATALOG]\n                            [--action-report ACTION_REPORT]\n                            [--action-catalog ACTION_CATALOG]\nlanguage_progress.py: error: complete noun and action audits are required. Missing: runs\\language-dev69\\guard-demo\\absent-noun-catalog.json, runs\\language-dev69\\guard-demo\\absent-noun-report.json\n",
+      "summary_before_sha256": "60a5d541725cfc722ee2ac8f71c57b5a0e0f14081f20a8e886aa183ab2f83e50",
+      "summary_after_sha256": "60a5d541725cfc722ee2ac8f71c57b5a0e0f14081f20a8e886aa183ab2f83e50"
+    },
+    {
+      "missing": [
+        "action-catalog",
+        "action-report"
+      ],
+      "command": [
+        "python",
+        "experiments/language_progress.py",
+        "--out",
+        "runs\\language-dev69\\guard-demo\\verified-before.json",
+        "--work",
+        "runs\\language-dev69\\guard-demo\\generated",
+        "--noun-catalog",
+        "runs/language-dev68/cat-nouns.json",
+        "--noun-report",
+        "experiments/results/language-nouns-dev68.json",
+        "--action-catalog",
+        "runs\\language-dev69\\guard-demo\\absent-action-catalog.json",
+        "--action-report",
+        "runs\\language-dev69\\guard-demo\\absent-action-report.json"
+      ],
+      "returncode": 2,
+      "stdout": "",
+      "stderr": "Failed to find real location of <local-python>\nusage: language_progress.py [-h] [--work WORK] [--out OUT]\n                            [--noun-report NOUN_REPORT]\n                            [--noun-catalog NOUN_CATALOG]\n                            [--action-report ACTION_REPORT]\n                            [--action-catalog ACTION_CATALOG]\nlanguage_progress.py: error: complete noun and action audits are required. Missing: runs\\language-dev69\\guard-demo\\absent-action-catalog.json, runs\\language-dev69\\guard-demo\\absent-action-report.json\n",
+      "summary_before_sha256": "60a5d541725cfc722ee2ac8f71c57b5a0e0f14081f20a8e886aa183ab2f83e50",
+      "summary_after_sha256": "60a5d541725cfc722ee2ac8f71c57b5a0e0f14081f20a8e886aa183ab2f83e50"
+    },
+    {
+      "missing": [
+        "noun-catalog",
+        "noun-report",
+        "action-catalog",
+        "action-report"
+      ],
+      "command": [
+        "python",
+        "experiments/language_progress.py",
+        "--out",
+        "runs\\language-dev69\\guard-demo\\verified-before.json",
+        "--work",
+        "runs\\language-dev69\\guard-demo\\generated",
+        "--noun-catalog",
+        "runs\\language-dev69\\guard-demo\\absent-noun-catalog.json",
+        "--noun-report",
+        "runs\\language-dev69\\guard-demo\\absent-noun-report.json",
+        "--action-catalog",
+        "runs\\language-dev69\\guard-demo\\absent-action-catalog.json",
+        "--action-report",
+        "runs\\language-dev69\\guard-demo\\absent-action-report.json"
+      ],
+      "returncode": 2,
+      "stdout": "",
+      "stderr": "Failed to find real location of <local-python>\nusage: language_progress.py [-h] [--work WORK] [--out OUT]\n                            [--noun-report NOUN_REPORT]\n                            [--noun-catalog NOUN_CATALOG]\n                            [--action-report ACTION_REPORT]\n                            [--action-catalog ACTION_CATALOG]\nlanguage_progress.py: error: complete noun and action audits are required. Missing: runs\\language-dev69\\guard-demo\\absent-noun-catalog.json, runs\\language-dev69\\guard-demo\\absent-noun-report.json, runs\\language-dev69\\guard-demo\\absent-action-catalog.json, runs\\language-dev69\\guard-demo\\absent-action-report.json\n",
+      "summary_before_sha256": "60a5d541725cfc722ee2ac8f71c57b5a0e0f14081f20a8e886aa183ab2f83e50",
+      "summary_after_sha256": "60a5d541725cfc722ee2ac8f71c57b5a0e0f14081f20a8e886aa183ab2f83e50"
+    }
+  ]
+}

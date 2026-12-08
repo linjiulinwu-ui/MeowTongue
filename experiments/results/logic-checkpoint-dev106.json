@@ -1,0 +1,1516 @@
+{
+  "version": "0.2.0.dev106",
+  "date": "2026-12-04",
+  "seed": null,
+  "model": "local AWLP reference engine",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "runs/language-dev106/verify_final_logic.py"
+  ],
+  "volume": {
+    "numerator": 20913,
+    "denominator": 69000,
+    "percent": 30.308696,
+    "reached_gates": [
+      10,
+      20,
+      30
+    ],
+    "audited_gates": [
+      10,
+      20,
+      30
+    ],
+    "pending_gates": []
+  },
+  "logic_quality_gate": {
+    "numerator": 240,
+    "denominator": 240,
+    "percent": 100.0,
+    "reached_gates": [
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100
+    ],
+    "audited_gates": [
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100
+    ],
+    "pending_gates": []
+  },
+  "preserved_readings": 221,
+  "recordings": 224,
+  "canonical_packet_bytes": 46011,
+  "original_speed_seconds": 25623.84,
+  "audited_gate": 100,
+  "examined_count": 240,
+  "duplicate_expressions": 0,
+  "duplicate_texts": 0,
+  "evidence_trials": 1737,
+  "new_acoustic_replies": 123,
+  "speech_act_receipts": 19,
+  "scope_refusals": 7,
+  "policy_applicability_checks": 25,
+  "quoted_consequence_checks": 4,
+  "frozen_corpus_sha256": "894b49179e04033348b25b33c14fb091b3e8024f365bef9da3eb0a8a3e50909c",
+  "review_sha256": "0d75e429f0297debe35e8c580bab35708f9beea038c466c7ca52f6e40500852b",
+  "recording_report_sha256": "fde43e769a1a1ba3bb2d0301752657f83d593a50ea3609d299c6f9c041ca799f",
+  "examined": [
+    {
+      "id": "01-01",
+      "text": "小林已经到了会议室。",
+      "trials": 5,
+      "signature_sha256": "2c992eab4f297b8782ba86d55a6d6498b8ad44a95821faa1c99ce4fcc2f89f6c"
+    },
+    {
+      "id": "01-02",
+      "text": "访客没有门禁卡。",
+      "trials": 7,
+      "signature_sha256": "e13fbd4ecaf32fc91b1113f20500d2884cf9e92705c2d91252961e885bb2058f"
+    },
+    {
+      "id": "01-03",
+      "text": "今天有三个人值班。",
+      "trials": 7,
+      "signature_sha256": "f3a37e60bf5e8e2123bb8f31a410f44e9bee3f026d881d7ccddf59138ea989f0"
+    },
+    {
+      "id": "01-04",
+      "text": "如果前台关门，就到西门等我。",
+      "trials": 11,
+      "signature_sha256": "be66a085f3d304054ffa8724931aa183db51f89efae90646aa406be87722799d"
+    },
+    {
+      "id": "01-05",
+      "text": "先签到，再领钥匙。",
+      "trials": 2,
+      "signature_sha256": "035600c50dd9964db900c02402217e2329adb4ba061c8cbd677f6aeae2c8bd8c"
+    },
+    {
+      "id": "01-06",
+      "text": "会议取消了，因为主持人发烧了。",
+      "trials": 7,
+      "signature_sha256": "57ea8bb38ce15eda494926ef96808a9faad9d870c1ad888159e4aaf993a869a8"
+    },
+    {
+      "id": "01-07",
+      "text": "我以为小林已经回家了。",
+      "trials": 10,
+      "signature_sha256": "ff5c3dcf5f6625a83ae0559d3914998545c7d5bd8ebb7852b555173ddf9badf2"
+    },
+    {
+      "id": "01-08",
+      "text": "请把钥匙交给前台。",
+      "trials": 2,
+      "signature_sha256": "6539b285889e06533451134d0dac3147675fb82defd2b14c31de2355bc3cf4a0"
+    },
+    {
+      "id": "01-09",
+      "text": "我保证今晚把钥匙还给小林。",
+      "trials": 10,
+      "signature_sha256": "1f8a81ea4cb8b7d9b933e8758bd820ef3ae5d1cf77b75d040045ba66a70a2176"
+    },
+    {
+      "id": "01-10",
+      "text": "门锁了吗？",
+      "trials": 7,
+      "signature_sha256": "fffd2d231295facf3c6b5ae0131956b834400f47f651b6d6f78f7c4081b52f3d"
+    },
+    {
+      "id": "01-11",
+      "text": "谁拿走了备用钥匙？",
+      "trials": 11,
+      "signature_sha256": "f931752c1b182f0ffb79ef63d898bb5b5ea013497fded1fa9ac239a1c6a73141"
+    },
+    {
+      "id": "01-12",
+      "text": "明天几点集合？",
+      "trials": 9,
+      "signature_sha256": "ca3af6d7e26d9ad75a13cbe5d88e82fbe0474604fc4ee9f9851fe8bf887102a6"
+    },
+    {
+      "id": "01-13",
+      "text": "为什么改到西门集合？",
+      "trials": 9,
+      "signature_sha256": "a34f801a6de2b76dab04fb984549c2415b0fb8a3736a871702a49d324adeac93"
+    },
+    {
+      "id": "01-14",
+      "text": "怎么预约会议室？",
+      "trials": 9,
+      "signature_sha256": "10ffedd22f341c47186f7aee2fab1c7fed02677d24c43308053f0b2fbf7937d5"
+    },
+    {
+      "id": "01-15",
+      "text": "我们把临时借用工位的人叫作游席。",
+      "trials": 8,
+      "signature_sha256": "6c5b82a790c217a5ce12c7626489a5898fdc9ce9300ef5895376e4ef5c67715f"
+    },
+    {
+      "id": "01-16",
+      "text": "小林是访客。",
+      "trials": 2,
+      "signature_sha256": "7f792c6e1c76be3be5dd20989e77fc0c908129b4736d84c9785c653467720bff"
+    },
+    {
+      "id": "01-17",
+      "text": "备用钥匙在抽屉里。",
+      "trials": 2,
+      "signature_sha256": "b7e41318ad1f72eb72c6c23302a870ab10447eae9c51e004a0976d8e380ef31e"
+    },
+    {
+      "id": "01-18",
+      "text": "昨天到场的人比今天多。",
+      "trials": 7,
+      "signature_sha256": "7575bc197d4d7d00f5cea56fa5da99e99adb6193a4fa870384329aaf9087f22c"
+    },
+    {
+      "id": "01-19",
+      "text": "要是我昨天带了伞，就不会淋湿。",
+      "trials": 8,
+      "signature_sha256": "5eba664c88e711d6834ba086dd22df401fc4a4f675f2d1f4bbba31a3b8918456"
+    },
+    {
+      "id": "01-20",
+      "text": "他把那张表交给她了。",
+      "trials": 7,
+      "signature_sha256": "4e5ff0a402bb2c9315ad4ca7ed6a4664326c22c8c9e4537564e1786247558cbd"
+    },
+    {
+      "id": "02-01",
+      "text": "列车停在三号站台。",
+      "trials": 7,
+      "signature_sha256": "5b5a1772d65b79aff6efb821f06c198daab0e2ca65badd42a18a1812e4bd515c"
+    },
+    {
+      "id": "02-02",
+      "text": "这趟车不停南站。",
+      "trials": 7,
+      "signature_sha256": "08aedada1fbc72faac21a21c1e13969e74c487fa58333a24c98612e7046d654c"
+    },
+    {
+      "id": "02-03",
+      "text": "车厢里还有两个空座。",
+      "trials": 21,
+      "signature_sha256": "7bb1b05649403d80b306d0af44257886394d86e942a51e5b2a6e0c86e6c04dc4"
+    },
+    {
+      "id": "02-04",
+      "text": "如果末班车停运，就改乘出租车。",
+      "trials": 6,
+      "signature_sha256": "140eb5283c911bac52ea9d9c08f064543054fca2cf30b3b8f13b4890efc1d06d"
+    },
+    {
+      "id": "02-05",
+      "text": "我在列车开走后才到车站。",
+      "trials": 7,
+      "signature_sha256": "b7f5ee33225269b236b8204f14ad995b00a56a17b1363bf27e2d215746a242f1"
+    },
+    {
+      "id": "02-06",
+      "text": "因为道路结冰，公交改道了。",
+      "trials": 10,
+      "signature_sha256": "e0400af13b0245ca7104e9ec3a4aeb3c8e04f3094ecd94177d3b605f9de914ce"
+    },
+    {
+      "id": "02-07",
+      "text": "我觉得换乘时间太短。",
+      "trials": 7,
+      "signature_sha256": "4c7a28fb213deab9052abc7296b643a778b14f7ecb9c5b96e85db32a550cc5ea"
+    },
+    {
+      "id": "02-08",
+      "text": "请在下一站下车。",
+      "trials": 6,
+      "signature_sha256": "18198ecc85f03af1d37ed1af08782da478bab6e6cbafbc57adc9bc65bac77c60"
+    },
+    {
+      "id": "02-09",
+      "text": "我答应到酒店就打电话。",
+      "trials": 13,
+      "signature_sha256": "89de5fa29a5926cb918edc95b5c43532e9992da7fad6d362c940a71bbaa39f74"
+    },
+    {
+      "id": "02-10",
+      "text": "这班车直达机场吗？",
+      "trials": 7,
+      "signature_sha256": "943c2134fb863ace5442e3c7ff81332dbfe19b333419f37c136b7f4b05225be2"
+    },
+    {
+      "id": "02-11",
+      "text": "谁订了返程机票？",
+      "trials": 8,
+      "signature_sha256": "2245f2c0626b9f575b6d68925f6627f794587aeeccac200fef2c2aa5735cedb1"
+    },
+    {
+      "id": "02-12",
+      "text": "轮渡什么时候开？",
+      "trials": 9,
+      "signature_sha256": "8a414a228b46f8224ef4b063f28d9622796cbd84cd7f41dffbe6118916b153a2"
+    },
+    {
+      "id": "02-13",
+      "text": "为什么这一段要换车？",
+      "trials": 9,
+      "signature_sha256": "997e98c8e989f2574dd8ade9dcad44dcccfc2b6ff1ad02f02d993c792ca8595a"
+    },
+    {
+      "id": "02-14",
+      "text": "怎么从车站走到码头？",
+      "trials": 9,
+      "signature_sha256": "aa9aa8d58a827f8d8fcfb6a47c6cfe32ec4908954c2794b7e669b244f2417a80"
+    },
+    {
+      "id": "02-15",
+      "text": "我们把当天来回的行程叫作折返游。",
+      "trials": 7,
+      "signature_sha256": "aae0257a316624039cd4923838f3ca68de86a407ad5f8d9b2da1673311b1aecd"
+    },
+    {
+      "id": "02-16",
+      "text": "南京是一个城市。",
+      "trials": 2,
+      "signature_sha256": "b043bd9e01f1760cd57760b803c0f1746862fc1f570866bdddd95c7e97d4073f"
+    },
+    {
+      "id": "02-17",
+      "text": "护照在背包里。",
+      "trials": 2,
+      "signature_sha256": "ec0f467949c1f9947372da1426d7321317723f1f34e9b29a697ab088fe8c108d"
+    },
+    {
+      "id": "02-18",
+      "text": "高铁比大巴快半小时。",
+      "trials": 7,
+      "signature_sha256": "4684057de8b87bde1ff53f8d2a3c99cd907350f5bf53e807f1ba4cc707af6bc6"
+    },
+    {
+      "id": "02-19",
+      "text": "只要有一条路能到目的地就行。",
+      "trials": 6,
+      "signature_sha256": "bd206918574af35d27b2f1caeafd693db2d84c3138f921621bc7b09f1ff03e04"
+    },
+    {
+      "id": "02-20",
+      "text": "这班车也停那一站。",
+      "trials": 6,
+      "signature_sha256": "d75387540b4efc4a3340bf99212babbce84a71a59ecb4dfe5fa32f709731ca39"
+    },
+    {
+      "id": "03-01",
+      "text": "预约单在护士站。",
+      "trials": 2,
+      "signature_sha256": "a09bd735f7c60a1935f4d65564420dfb444822c4ada1c8486bcc3eb04a9185aa"
+    },
+    {
+      "id": "03-02",
+      "text": "我没有药物过敏史。",
+      "trials": 7,
+      "signature_sha256": "5f33931a5de290d3c0215dbcca3ed7f150734aa97d2e09605ad8cb5b3a382280"
+    },
+    {
+      "id": "03-03",
+      "text": "下午还剩四个号。",
+      "trials": 7,
+      "signature_sha256": "f06ad66b8b131bba777688909a73d6ec5a9f2ad90638198066587ab4b147f15c"
+    },
+    {
+      "id": "03-04",
+      "text": "如果发烧，就改约线上问诊。",
+      "trials": 7,
+      "signature_sha256": "dcf48891809467d3ef3a7f40c547d6b1fa261fdb0e1abfcd367a12787b685e50"
+    },
+    {
+      "id": "03-05",
+      "text": "抽血前八小时开始禁食。",
+      "trials": 6,
+      "signature_sha256": "128236306cc11361a83c15510a07c3f1f0d4e74cf22856d6936185ae3ad55498"
+    },
+    {
+      "id": "03-06",
+      "text": "门诊停诊了，因为医生临时出差。",
+      "trials": 10,
+      "signature_sha256": "5c2a65e74632676c21987f4bda5aa4834025db64e2e6d96e23af382ef704ff1f"
+    },
+    {
+      "id": "03-07",
+      "text": "我担心赶不上复诊。",
+      "trials": 7,
+      "signature_sha256": "5dfa8546b02826ab9958b1ee181f376b4647cbdf42e4265d62dd25ea0fbc0c46"
+    },
+    {
+      "id": "03-08",
+      "text": "请把预约改到周五。",
+      "trials": 6,
+      "signature_sha256": "bc2b0d53397d572bb03539fd40ef37079d0f1ff15715a96ce3c9050045dd3fce"
+    },
+    {
+      "id": "03-09",
+      "text": "我保证提前十分钟到诊室。",
+      "trials": 10,
+      "signature_sha256": "86bd547cb38e21ff4135566d62b5fdf704dbbaba43b7b445ef65543667f41f7d"
+    },
+    {
+      "id": "03-10",
+      "text": "这次需要空腹吗？",
+      "trials": 7,
+      "signature_sha256": "6403105eaa6e4ab8b342fb65422bcceb6863ddd6ff68d6cbbe97889567412ab1"
+    },
+    {
+      "id": "03-11",
+      "text": "谁是今天的值班医生？",
+      "trials": 8,
+      "signature_sha256": "91e23b0060cc3d610080b256394699064c9a5ad81a9d28a1be5066fedb95c4ef"
+    },
+    {
+      "id": "03-12",
+      "text": "最早什么时候能复诊？",
+      "trials": 6,
+      "signature_sha256": "4ce0bc9abcaaf601198193dbf1cbc8bb2af67a56d85ca7aae80b80158695484b"
+    },
+    {
+      "id": "03-13",
+      "text": "为什么要先挂全科？",
+      "trials": 9,
+      "signature_sha256": "38f6072fa5729f9369b375f0585e82e295d50ded970faf577be87d44969f1da6"
+    },
+    {
+      "id": "03-14",
+      "text": "怎么取消已经缴费的预约？",
+      "trials": 9,
+      "signature_sha256": "4d7bb35c0051401cfaccec19391540e31b60cf4d9e08d5efcef6b2917146515c"
+    },
+    {
+      "id": "03-15",
+      "text": "把初诊后七天内的回访叫作短访。",
+      "trials": 7,
+      "signature_sha256": "8852105ab5070975c4ba2614ea3bc21c30bddeb77c4e7584080a0c592e84722f"
+    },
+    {
+      "id": "03-16",
+      "text": "陈医生是儿科医生。",
+      "trials": 2,
+      "signature_sha256": "eebf2d1bd67a71bcb9d951e7e80e08fb49d08233810b8c9bb862e9ea90bb8650"
+    },
+    {
+      "id": "03-17",
+      "text": "医院里有一间药房。",
+      "trials": 10,
+      "signature_sha256": "71359a711c9e0c3f9fac1b6cee0d90b09c065cb5d83ff90ef232ca85178cb935"
+    },
+    {
+      "id": "03-18",
+      "text": "我昨天的体温比今天高。",
+      "trials": 7,
+      "signature_sha256": "71ec1731e8a2bafccac06262cb265117fc762daa4a611c4d976d0af3f064c1ba"
+    },
+    {
+      "id": "03-19",
+      "text": "即使退烧了也应按约复查。",
+      "trials": 6,
+      "signature_sha256": "bc43c324bd8871e653d2a23651490ecde850ef31b41e9021691dd4dbe4b1f30b"
+    },
+    {
+      "id": "03-20",
+      "text": "她说那项检查可以免做。",
+      "trials": 6,
+      "signature_sha256": "44ae53894790b23846f6db7e847d20906c20a1fe2c88bd808f66da8b501ea325"
+    },
+    {
+      "id": "04-01",
+      "text": "发票在文件夹里。",
+      "trials": 2,
+      "signature_sha256": "f15a3af6c560f67de8d9c9ed97a8a84ac3bc0e3caf04de2b4c8359e997758614"
+    },
+    {
+      "id": "04-02",
+      "text": "这笔款没有到账。",
+      "trials": 7,
+      "signature_sha256": "82cee56f701583f5ccdb18523f1c459ed38a5e794ab0c012fe0865478c7ab38a"
+    },
+    {
+      "id": "04-03",
+      "text": "账单里有五笔退款。",
+      "trials": 14,
+      "signature_sha256": "f59223f3e1a6d519f8e805047070e942c38df8aaa0b50592be5b825c49975685"
+    },
+    {
+      "id": "04-04",
+      "text": "如果金额对不上，就先核对手续费。",
+      "trials": 14,
+      "signature_sha256": "fd42367d0b3a4aee26dd37f8c2deac826ebaee6aa41f64cdd7ee97cb8e820b2b"
+    },
+    {
+      "id": "04-05",
+      "text": "退款发生在结账之后。",
+      "trials": 2,
+      "signature_sha256": "061d5d8025a3c7e377eda8479cd690b15f55f3fbbe0796073a28af3be5609fef"
+    },
+    {
+      "id": "04-06",
+      "text": "余额少了十元，因为扣了服务费。",
+      "trials": 7,
+      "signature_sha256": "77872a53bef2046ae0c48606bbd43bb41d949674f8ede451ff3ea4e1b38c39d1"
+    },
+    {
+      "id": "04-07",
+      "text": "我怀疑这笔报销提交了两次。",
+      "trials": 10,
+      "signature_sha256": "a7cb3808167c28741e888212a24294e1910f4225c261cca7089b2e8593f6e438"
+    },
+    {
+      "id": "04-08",
+      "text": "请把电子回单发给会计。",
+      "trials": 6,
+      "signature_sha256": "5cbc10648bcf839668516f7f4287001204e6ee7d8852957ab570613ef9e1a477"
+    },
+    {
+      "id": "04-09",
+      "text": "我承诺月底前结清欠款。",
+      "trials": 10,
+      "signature_sha256": "aff835e8344b35abdd4fa68d086a4f299aa39289a9b4db26cc1298b011ce55e9"
+    },
+    {
+      "id": "04-10",
+      "text": "这笔付款含税吗？",
+      "trials": 7,
+      "signature_sha256": "4a34af5003d1d2ee56ea4edc36ecc2ea901dd959cccdaaf8e2d73d908f2c0723"
+    },
+    {
+      "id": "04-11",
+      "text": "谁批准了这笔支出？",
+      "trials": 8,
+      "signature_sha256": "327b76522746289e2e5dc3e970c50fa0d247f1cd1a8ca7bb0bb4ef8065142957"
+    },
+    {
+      "id": "04-12",
+      "text": "手续费什么时候入账？",
+      "trials": 10,
+      "signature_sha256": "bea47145a7a905f51fa8fa9c825aefccfb4ce9f621bbc69458b08f6a5daec282"
+    },
+    {
+      "id": "04-13",
+      "text": "为什么两份对账单差了一分钱？",
+      "trials": 10,
+      "signature_sha256": "dd79b49905430cf1631c8c9113ea703d6cf8ec0d8baeec27ab0c7b8f018f3569"
+    },
+    {
+      "id": "04-14",
+      "text": "怎么查上个月的退款记录？",
+      "trials": 9,
+      "signature_sha256": "ae4dbc9115d1310882415b1d97531f9684c92ada9eb6d106b6583a5b6f92e26a"
+    },
+    {
+      "id": "04-15",
+      "text": "把跨月到账的预付款叫作迟入款。",
+      "trials": 7,
+      "signature_sha256": "87aa73483f1e2db106d3a73ee3bfc43651c32eb1b301321915f26d7887a05b00"
+    },
+    {
+      "id": "04-16",
+      "text": "这是一张发票。",
+      "trials": 2,
+      "signature_sha256": "130fbd26a31dc91916047c3ae0d53af09269972a1d0f5d598e48aec9c26fb82d"
+    },
+    {
+      "id": "04-17",
+      "text": "张敏拥有这张银行卡。",
+      "trials": 2,
+      "signature_sha256": "247e32763cee083cd8fc11934f225e150b73753d0cc4f917e4ed09876cfd8ab5"
+    },
+    {
+      "id": "04-18",
+      "text": "退款金额少于原付款的一半。",
+      "trials": 8,
+      "signature_sha256": "b0a7570a1d8a57fdbeddd033e9f19cb233f68595d2277cfa04a2f8dd8cf4164c"
+    },
+    {
+      "id": "04-19",
+      "text": "所有没有凭证的付款都需要复核。",
+      "trials": 6,
+      "signature_sha256": "58a5a966829250a792707118a1a4126f6f76c708785e8b208e63ba47de8727a7"
+    },
+    {
+      "id": "04-20",
+      "text": "这两份里只有后者是真的。",
+      "trials": 9,
+      "signature_sha256": "6175e8df51b73d2e322fb6c6db296065b6910c81bad0a311d5a621624ecf8c31"
+    },
+    {
+      "id": "05-01",
+      "text": "日志文件在服务器上。",
+      "trials": 2,
+      "signature_sha256": "ffe2a39a9d43b192959d44a12c24f2fd7033796a4e0a39578561c487710173f8"
+    },
+    {
+      "id": "05-02",
+      "text": "备份任务没有运行。",
+      "trials": 2,
+      "signature_sha256": "bb021d670ff578c07c75659914610ebf29cdc790705bffc6c8586476b2949faa"
+    },
+    {
+      "id": "05-03",
+      "text": "队列里有六条失败消息。",
+      "trials": 7,
+      "signature_sha256": "1085a2f23a5a349921e2b7205e3c8fc268f0ce0caa7c6c8b3f083e16d911ffa7"
+    },
+    {
+      "id": "05-04",
+      "text": "如果磁盘占满，就停止写入日志。",
+      "trials": 17,
+      "signature_sha256": "1295a10b0ec7b9943c47d3c49089a0e79d45cfa25f1493d272a8751e015d4a9a"
+    },
+    {
+      "id": "05-05",
+      "text": "重启发生在更新之前。",
+      "trials": 2,
+      "signature_sha256": "d025bbda4993834d3cfd04d67d2acc53f5e05ca16a4199e497e63d5cd5bed25a"
+    },
+    {
+      "id": "05-06",
+      "text": "网关超时是因为数据库连接池耗尽了。",
+      "trials": 2,
+      "signature_sha256": "2a5553a2811f3bca7a57c67d74b033b221e07977e52ebbe74ccba46e494472e2"
+    },
+    {
+      "id": "05-07",
+      "text": "我怀疑昨晚的告警是误报。",
+      "trials": 10,
+      "signature_sha256": "814f32e4e225103d9f466c437a667716d49b20e79639028357e326f35b8c79a8"
+    },
+    {
+      "id": "05-08",
+      "text": "请恢复昨天的备份。",
+      "trials": 6,
+      "signature_sha256": "0074a23553805655d878ecc4a56b9886a9055ba45b4cf03e828e1a270fb2eef1"
+    },
+    {
+      "id": "05-09",
+      "text": "我保证修完后通知值班同事。",
+      "trials": 13,
+      "signature_sha256": "7831148191d6a4da42d8119d5aa3a60a41dc21f4dd1d53bdce2ca9b490420a4b"
+    },
+    {
+      "id": "05-10",
+      "text": "缓存服务在线吗？",
+      "trials": 7,
+      "signature_sha256": "29fb8b128ce469b09b1349ca07e1ea3567221c6e0b9411e43ba2b883240ebb48"
+    },
+    {
+      "id": "05-11",
+      "text": "谁触发了发布任务？",
+      "trials": 8,
+      "signature_sha256": "9cd4dffd09b1df48cd7e3f5ac46f7ede3a090c773618c46d771cbd524923cc3d"
+    },
+    {
+      "id": "05-12",
+      "text": "证书什么时候过期？",
+      "trials": 9,
+      "signature_sha256": "ddde8512d3d717a63b52db84f2156af388846066279bc95faaa8bc3c82d8f1aa"
+    },
+    {
+      "id": "05-13",
+      "text": "为什么日志里出现重复请求？",
+      "trials": 10,
+      "signature_sha256": "c772f729e7b87c1f1a35adf78c3992587310f8bf7790f5d5415199f8e3d075b5"
+    },
+    {
+      "id": "05-14",
+      "text": "怎么回滚到上一版？",
+      "trials": 9,
+      "signature_sha256": "4c69d0d3ce53b2bd27b838ced205320cefa5386294c168ef72ef7f13284bc617"
+    },
+    {
+      "id": "05-15",
+      "text": "把自动恢复的短时告警叫作瞬警。",
+      "trials": 7,
+      "signature_sha256": "537d9a560cd98ccee9f5c16ae5faceb6f464fe72e48e9024f7fd5977c3c8a82e"
+    },
+    {
+      "id": "05-16",
+      "text": "日志文件是文件。",
+      "trials": 2,
+      "signature_sha256": "cf80422bc459fbef6621d19cb9d5d23553a62db14b0a5c2670a50912d733e6cf"
+    },
+    {
+      "id": "05-17",
+      "text": "外部服务可能拒绝这次请求。",
+      "trials": 8,
+      "signature_sha256": "73a3210de97cc4d4196a62b3b4f6767da020acf978271f11a4d7062ff8983300"
+    },
+    {
+      "id": "05-18",
+      "text": "新版本比上一版多占两百兆内存。",
+      "trials": 7,
+      "signature_sha256": "528b3986f0769c997e5c64d8d6c4c7d57f005bd896a902660a24b0e16bb4f8f7"
+    },
+    {
+      "id": "05-19",
+      "text": "任何能读到凭据的进程都必须审计。",
+      "trials": 7,
+      "signature_sha256": "89906dc6181b548c7f689a034dcd9a8357338403145dee0435b5aafe12351c04"
+    },
+    {
+      "id": "05-20",
+      "text": "第二次重试也失败了。",
+      "trials": 5,
+      "signature_sha256": "f3347711786be1eee2fa34c52ae11e5f643a65e2a4d7d16529315cd948cf2bbd"
+    },
+    {
+      "id": "06-01",
+      "text": "样本在冰箱里。",
+      "trials": 2,
+      "signature_sha256": "2ed6bf3a5474d945d3ec207756ff2276d326a14f0b17bd8af24b632eaef374c6"
+    },
+    {
+      "id": "06-02",
+      "text": "空白对照没有变色。",
+      "trials": 7,
+      "signature_sha256": "e5263be7812f1624db8e312b4b3a41aa2a4e454a6bc1320a1bcaeac0b9ee87b2"
+    },
+    {
+      "id": "06-03",
+      "text": "本批次有七份合格样本。",
+      "trials": 7,
+      "signature_sha256": "e1f500411ac34dfe66c551602aac47346b13b359a20ec3fa4e1e557ca44d4cc4"
+    },
+    {
+      "id": "06-04",
+      "text": "如果温度超过四度，就弃用该样本。",
+      "trials": 8,
+      "signature_sha256": "a82c1f0363fbb5f4502a4da28948667a8a433c20bba6705fc80da17182734cec"
+    },
+    {
+      "id": "06-05",
+      "text": "读数在加热结束三分钟后取得。",
+      "trials": 8,
+      "signature_sha256": "b7f1f5ce34a58a0f6669dac90296a2bfab13355c98a4d43ff99f53bd5d6eec93"
+    },
+    {
+      "id": "06-06",
+      "text": "记录缺了一段，因为仪器断电了。",
+      "trials": 7,
+      "signature_sha256": "9fd89c51463990a7ee2cda4108390c90c5af1c97bfc0c1af484620c945adfc16"
+    },
+    {
+      "id": "06-07",
+      "text": "我认为这两个峰来自同一种物质。",
+      "trials": 8,
+      "signature_sha256": "403483ebb488901a72565abda72132456ab1a5ffb36bf8592fecd2d5a90ca843"
+    },
+    {
+      "id": "06-08",
+      "text": "请把原始读数标成只读。",
+      "trials": 6,
+      "signature_sha256": "b03792bcb68c232522a9d5245ef4ba68650b633ce7f99462a812b75b700b5067"
+    },
+    {
+      "id": "06-09",
+      "text": "我承诺公开此次实验的原始记录。",
+      "trials": 10,
+      "signature_sha256": "6e07ba064239881bc31f18e7b1841b1e917feb587498df42342fbeeada614288"
+    },
+    {
+      "id": "06-10",
+      "text": "测量误差低于百分之一吗？",
+      "trials": 11,
+      "signature_sha256": "16a03641ae7b4145a25ad47b7b31de07c207c36496ef0d549459ed8f40b47820"
+    },
+    {
+      "id": "06-11",
+      "text": "谁校准了天平？",
+      "trials": 8,
+      "signature_sha256": "8f9bee65716e2cbb881264df9d156aaaa5f2a05fbe987900e1ad7403744029f0"
+    },
+    {
+      "id": "06-12",
+      "text": "样本什么时候采集的？",
+      "trials": 9,
+      "signature_sha256": "93017865d5f684baaa5c9dcb9f5ca7d26dd69a35da0f554510f3a2becd42aeaf"
+    },
+    {
+      "id": "06-13",
+      "text": "为什么第三组排除了两个数据点？",
+      "trials": 10,
+      "signature_sha256": "4c527d43761d5d498e7a4e3832b4733af415dfcb50e45859a491c291468f54c0"
+    },
+    {
+      "id": "06-14",
+      "text": "怎么计算重复测量的平均值？",
+      "trials": 9,
+      "signature_sha256": "218547c4a6bb5dbf43e21b5a381353fb144e6c7687930147eb392e111e8792ba"
+    },
+    {
+      "id": "06-15",
+      "text": "把混合前的第一次读数叫作起始读数。",
+      "trials": 7,
+      "signature_sha256": "8e7c41e26c9957ab00ed3267ddbb393aa76049a908c31c4a6cea233e32f3bfb6"
+    },
+    {
+      "id": "06-16",
+      "text": "冰箱是设备。",
+      "trials": 2,
+      "signature_sha256": "4baa456816d3b0acb9be01489d7ce944c7db39c92d4d694e518a37c7be364db4"
+    },
+    {
+      "id": "06-17",
+      "text": "每一种新发现的峰都必须解释。",
+      "trials": 6,
+      "signature_sha256": "f1d7d1c6cd41c55938fc639fa197649f464394eb8c2490266d3becacae6005b2"
+    },
+    {
+      "id": "06-18",
+      "text": "第二组均值比第一组高两倍。",
+      "trials": 7,
+      "signature_sha256": "178cc830ccb3123ed2ddc5c3fd8463bd9e641ac60a6ef7358765c4cfd18f36bb"
+    },
+    {
+      "id": "06-19",
+      "text": "要是没有断电，实验本可以提前完成。",
+      "trials": 8,
+      "signature_sha256": "cb129c5bd4776a38c2c292ae65030d7408bdeb3976c04aefe6c42b6e48ff4fc3"
+    },
+    {
+      "id": "06-20",
+      "text": "剩下那份样本和昨天取的是同一批。",
+      "trials": 5,
+      "signature_sha256": "3400db09ac0f1dd04efd0aabff4c379d28cefc6514fb942cca2e544cd2c9e0e7"
+    },
+    {
+      "id": "07-01",
+      "text": "鸡蛋在冰箱里。",
+      "trials": 2,
+      "signature_sha256": "e74badd32a13fec447728dedaf6ffba31f97f38097ca8fe073608870e46e1645"
+    },
+    {
+      "id": "07-02",
+      "text": "锅里没有水。",
+      "trials": 7,
+      "signature_sha256": "938c4b82d195093a74527d22b477315df3a5df477d7088cb64addfcd61b63917"
+    },
+    {
+      "id": "07-03",
+      "text": "篮子里有八个土豆。",
+      "trials": 19,
+      "signature_sha256": "73395b3d7c15a4c3360644e0544b2e0e76384586d097a15b5988233ff80b0aac"
+    },
+    {
+      "id": "07-04",
+      "text": "如果酱汁太稠，就加一点热水。",
+      "trials": 7,
+      "signature_sha256": "264484a16c8284bfde7bbb772e10ee6e6dabcbeb446ce7f6b3063a2af351340d"
+    },
+    {
+      "id": "07-05",
+      "text": "水开以后再放面条。",
+      "trials": 7,
+      "signature_sha256": "c17a79eb9e3ee4c7a6b6d277077132e4cbd04ea879a5d009f25bf1014a1f8b17"
+    },
+    {
+      "id": "07-06",
+      "text": "面包塌了，因为我提前打开了烤箱。",
+      "trials": 7,
+      "signature_sha256": "a769012c82de02f744bbb22f85e66eaa96896f528976667dee30092d14f59f6f"
+    },
+    {
+      "id": "07-07",
+      "text": "我觉得这锅汤有点咸。",
+      "trials": 7,
+      "signature_sha256": "0603bd84acd07c91cbeee1d4bd52008817bdd9e8dc7ad7dce989582624f8b9b7"
+    },
+    {
+      "id": "07-08",
+      "text": "请把葱切碎。",
+      "trials": 7,
+      "signature_sha256": "c6cba0f81651db0d84375a4f624bf8d7fafac0baddc5adb0152107436dccb3dc"
+    },
+    {
+      "id": "07-09",
+      "text": "我答应晚饭前烤好面包。",
+      "trials": 10,
+      "signature_sha256": "a8fc9edfb3aa26ba3f77b20c228e24cb918bc09650e088663c4d3f22c54709dc"
+    },
+    {
+      "id": "07-10",
+      "text": "米饭煮熟了吗？",
+      "trials": 7,
+      "signature_sha256": "6cd1c5b30f712448c23f74687cbe68d18a56ab7354683b8dc7164c0b517def5d"
+    },
+    {
+      "id": "07-11",
+      "text": "谁把盐放进了糖罐？",
+      "trials": 8,
+      "signature_sha256": "316da32982a14903f9121040e5ef35bb002151e032458a96f5d2568658c46677"
+    },
+    {
+      "id": "07-12",
+      "text": "汤还要煮多久？",
+      "trials": 7,
+      "signature_sha256": "d9180d3c1694b185e44973879d93c8f9e7e2268a8a84a86f9e0dc2dfff90bff2"
+    },
+    {
+      "id": "07-13",
+      "text": "为什么要先把锅烧热？",
+      "trials": 9,
+      "signature_sha256": "5240e7f2b6d6ce436e73ab3a71ecce7ed8ca2a8c4d62c2cfa505c3d457f6a09d"
+    },
+    {
+      "id": "07-14",
+      "text": "怎么判断蛋糕熟了？",
+      "trials": 9,
+      "signature_sha256": "3faa11feea0898c320ce2f14a1c8be02782b8b1bde281a35ae7ed5e86e284b12"
+    },
+    {
+      "id": "07-15",
+      "text": "把第一遍滤出来的油叫作头滤油。",
+      "trials": 7,
+      "signature_sha256": "ac0c38ddc9904a050fd0536ab1162c9234da293510039966630a2226ddb4dd58"
+    },
+    {
+      "id": "07-16",
+      "text": "土豆是蔬菜。",
+      "trials": 3,
+      "signature_sha256": "f91e54641cb7d03a5058c4a03011e946be09716da2edb685dbc83b89f336d9ca"
+    },
+    {
+      "id": "07-17",
+      "text": "盐在罐子里。",
+      "trials": 2,
+      "signature_sha256": "a6ceae96defe3257ee409121aa295a58ceec3f35c1d24c1ab0a81ef5c3b98cc3"
+    },
+    {
+      "id": "07-18",
+      "text": "今天的面团比昨天软。",
+      "trials": 7,
+      "signature_sha256": "9fa654bdbf03b0735e710bf0aedea0736969cfbecb57d931b1ca851ecde2a1dc"
+    },
+    {
+      "id": "07-19",
+      "text": "只要有能代替牛奶的食材就可以。",
+      "trials": 6,
+      "signature_sha256": "8a3c56eecf5c3c635cd0ffce4531626c0713a0b85d415c3eb109589398640261"
+    },
+    {
+      "id": "07-20",
+      "text": "那一份也要少放盐。",
+      "trials": 6,
+      "signature_sha256": "0c58545417ef58b745354254a17a008ca3b44039b524279986842c3561715650"
+    },
+    {
+      "id": "08-01",
+      "text": "作业本在讲台上。",
+      "trials": 3,
+      "signature_sha256": "55603a77ab8b9870c1077bd661b19a9f2f286979311d44f7983e9a4d9ec2fa6e"
+    },
+    {
+      "id": "08-02",
+      "text": "今天没有布置作业。",
+      "trials": 7,
+      "signature_sha256": "d4d1905e70d47c7f1bbb11bd2835c6ab0a74999653348ca3a583be038d357910"
+    },
+    {
+      "id": "08-03",
+      "text": "班上有九个人缺席。",
+      "trials": 7,
+      "signature_sha256": "1f39bbf3679ab79fe3f637beacce2a84cb09f35f18d422677be768f1ead72d78"
+    },
+    {
+      "id": "08-04",
+      "text": "如果试卷未签名，就交回学生补签。",
+      "trials": 15,
+      "signature_sha256": "510729d24c6752396db80db2b1051ddf9db5b0b8fefe6ed24487d027a3fc759c"
+    },
+    {
+      "id": "08-05",
+      "text": "下课之前交作业。",
+      "trials": 7,
+      "signature_sha256": "2942069d17b2f2cd17f77a210f2e05ec82aca5564b346881bd0d60f9dc505cb5"
+    },
+    {
+      "id": "08-06",
+      "text": "考试延期了，因为考场被临时征用。",
+      "trials": 7,
+      "signature_sha256": "62f96b3cf700acdedcf29030ee5cadfe375010f8ca74e54b4ddbdb3da1ece81f"
+    },
+    {
+      "id": "08-07",
+      "text": "我以为大家都理解了分数约分。",
+      "trials": 10,
+      "signature_sha256": "ec9dac6a916768b293820ba3076e5c0a82c6d49c93e7fbd2870b3b82562d0c8e"
+    },
+    {
+      "id": "08-08",
+      "text": "请把答案写在第二页。",
+      "trials": 6,
+      "signature_sha256": "c604b756b5b01727bea7f8167a01a9f2f9560b1932836709e37486a12120e064"
+    },
+    {
+      "id": "08-09",
+      "text": "我承诺周五前批完试卷。",
+      "trials": 10,
+      "signature_sha256": "ca6f38d19c12fb5ba99ddb29c78010bca8825571720f045b589b5f8352283790"
+    },
+    {
+      "id": "08-10",
+      "text": "这道题允许用计算器吗？",
+      "trials": 2,
+      "signature_sha256": "b1326166afef2af320b0bc1a56129b4c7224ffef102380e59dd194a47c3a0c11"
+    },
+    {
+      "id": "08-11",
+      "text": "谁还没交学费？",
+      "trials": 8,
+      "signature_sha256": "11fc542b2770bebd379a24c3875daa104283c1f761e2e338f03fb6296ce24123"
+    },
+    {
+      "id": "08-12",
+      "text": "补课什么时候开始？",
+      "trials": 9,
+      "signature_sha256": "6087f97793308a5c3ec26c1837f0dabea937f5bd1b02b177862878c9cc99dcf2"
+    },
+    {
+      "id": "08-13",
+      "text": "为什么这个答案只得一半分？",
+      "trials": 9,
+      "signature_sha256": "2b4ab3d9dd41debd645f18cd4da6bf45e94d6c0f984e26497d87d1401ecfff2d"
+    },
+    {
+      "id": "08-14",
+      "text": "怎么验证一个数是质数？",
+      "trials": 9,
+      "signature_sha256": "e1da0663ef25fd67e105c16624b2b19497ce01a685df280d44fcca3711d0212f"
+    },
+    {
+      "id": "08-15",
+      "text": "我们把每节课最后三分钟的测验叫作离堂测。",
+      "trials": 9,
+      "signature_sha256": "c757be6ce18656516b6c5f011c2e17635da3b54fb1aaca643881ffb571bb9a04"
+    },
+    {
+      "id": "08-16",
+      "text": "讲台是家具。",
+      "trials": 2,
+      "signature_sha256": "e145c8d5d10756c1070c0da0b3a79797d5aac905e93bb0ccf4616bf4207a1b25"
+    },
+    {
+      "id": "08-17",
+      "text": "小王是学生。",
+      "trials": 2,
+      "signature_sha256": "f6b82b2871e8258ddf2a0a7c3c3ea91de9eafbbfad0101b7bcbe4f2bfed83b2e"
+    },
+    {
+      "id": "08-18",
+      "text": "这题比上一题简单得多。",
+      "trials": 7,
+      "signature_sha256": "717bf4277e5be16fe3efe83a55366a86ae2d3ed6f40e6e488d85c30dd8b2080c"
+    },
+    {
+      "id": "08-19",
+      "text": "能给出另一种合理解法的学生都可加分。",
+      "trials": 6,
+      "signature_sha256": "628759686d5b2e4bdb085ee9cba390eb43ac005bec27bb14c45b841510217a22"
+    },
+    {
+      "id": "08-20",
+      "text": "她把前面那一步省掉了。",
+      "trials": 7,
+      "signature_sha256": "803816053eb0f99b6a520698010c5fa7dd910d1ba15afe8bd1645df9500aabf4"
+    },
+    {
+      "id": "09-01",
+      "text": "合同在档案柜里。",
+      "trials": 2,
+      "signature_sha256": "baeb3d76fb2c405bf6edd15d2c58b3822d929e6d4acb86f5e16d4cab802983ac"
+    },
+    {
+      "id": "09-02",
+      "text": "本合同没有自动续期条款。",
+      "trials": 7,
+      "signature_sha256": "fee2a7da34d008403dfe8489e9964d79c904c9648dccf82dad0f5c55255096e8"
+    },
+    {
+      "id": "09-03",
+      "text": "本协议包含十份附件。",
+      "trials": 11,
+      "signature_sha256": "8ccec5ebc5f665c719b3b2c4bc76f8c283158313505d78d22da3d585d2336404"
+    },
+    {
+      "id": "09-04",
+      "text": "如果买方逾期付款，卖方可以解除合同。",
+      "trials": 6,
+      "signature_sha256": "9ea32a60465f696adbbbadc1ebb76bfaae766a466ebaa82bf15489a8148638b4"
+    },
+    {
+      "id": "09-05",
+      "text": "通知送达后三日内可以提出异议。",
+      "trials": 6,
+      "signature_sha256": "90194acc4845dc3a86f40b39fd6459b1d7ee9e58c70acde7ae2c5acf836ddf91"
+    },
+    {
+      "id": "09-06",
+      "text": "协议失效了，因为双方未按时签署。",
+      "trials": 7,
+      "signature_sha256": "cf428a7fca9e2f5803f02f75e052d71d75537cb6d0da4453c2578569e013a7e0"
+    },
+    {
+      "id": "09-07",
+      "text": "我认为这条规定也适用于实习生。",
+      "trials": 8,
+      "signature_sha256": "ad5661550c075eaee0f28150792058b74b5e48a07131508498ddb5f6c780a379"
+    },
+    {
+      "id": "09-08",
+      "text": "请在本页签字并注明日期。",
+      "trials": 6,
+      "signature_sha256": "301bf1420a020f3885a9c4bc4e508a2d9ab7ce1c01450aafca67dafe010bcedf"
+    },
+    {
+      "id": "09-09",
+      "text": "我承诺不向第三方披露报价。",
+      "trials": 10,
+      "signature_sha256": "ffa59e7db0c061252f250da202741ca68ab73556fee68e7e810763f868bd3757"
+    },
+    {
+      "id": "09-10",
+      "text": "这项授权可以转让吗？",
+      "trials": 7,
+      "signature_sha256": "ac34c0ba24030316426d6a5110f6642b7fb6bd7c36207bed06ecf13b5e7f38fe"
+    },
+    {
+      "id": "09-11",
+      "text": "谁有权代表出租方签约？",
+      "trials": 8,
+      "signature_sha256": "5c290e515ea3bd2eec92f0eb193579eec51db6d6e2ad2e9d6b0f10abfbe34f12"
+    },
+    {
+      "id": "09-12",
+      "text": "租期什么时候届满？",
+      "trials": 8,
+      "signature_sha256": "56f436e168281664658f65ecb60c62ebabc388c81180930a34d5230500e35282"
+    },
+    {
+      "id": "09-13",
+      "text": "为什么这项责任不能免除？",
+      "trials": 9,
+      "signature_sha256": "1f3f8d812d57fd743b1d014db5dd42cdcd93b1870457b4a313000611564b9415"
+    },
+    {
+      "id": "09-14",
+      "text": "怎么按约送达书面通知？",
+      "trials": 9,
+      "signature_sha256": "f5b1eea132398f3b27db04738ec2477f6c488bc19671a380abcd5ca017c69535"
+    },
+    {
+      "id": "09-15",
+      "text": "把未经事先批准的分包称为擅自分包。",
+      "trials": 7,
+      "signature_sha256": "8a0104e7dafaee8270b18ed48bba14ffaf98b1d9f65bf6fb60d48225e765a5c5"
+    },
+    {
+      "id": "09-16",
+      "text": "合同是文件。",
+      "trials": 2,
+      "signature_sha256": "525666ae6e834191e23efe0718fa35e67966344c00275864a81d30b5d6058192"
+    },
+    {
+      "id": "09-17",
+      "text": "租赁物在仓库里。",
+      "trials": 3,
+      "signature_sha256": "cbbebb5ba3195843c65daf25b26b808f431ee2c43887c61b8b22640f72f470c9"
+    },
+    {
+      "id": "09-18",
+      "text": "违约金不得高于未付金额的百分之五。",
+      "trials": 6,
+      "signature_sha256": "910fec74cd11b0c2c08831cd56b8da16a12b909b742f27e8df6631cc76553523"
+    },
+    {
+      "id": "09-19",
+      "text": "任何实际控制数据处理方式的人均受此条约束。",
+      "trials": 7,
+      "signature_sha256": "368a2c8b20118510285e9540cbd7a2f9992b0e8dfe0575658e3344426255a5b5"
+    },
+    {
+      "id": "09-20",
+      "text": "本条同样适用于上述情形。",
+      "trials": 7,
+      "signature_sha256": "61881244bfd59c8fe2cb50c488271ae27a1a2cd22cca25d14f7889e1e7f7b7d5"
+    },
+    {
+      "id": "10-01",
+      "text": "种子在仓库里。",
+      "trials": 3,
+      "signature_sha256": "056a2ce18de4ea4dabd80e7f92ae8c6051d68d4cc7a7e5c92c8e2bff41627d88"
+    },
+    {
+      "id": "10-02",
+      "text": "昨天没有下雨。",
+      "trials": 7,
+      "signature_sha256": "87cb6f9fe371eaf21dda77d4329afc5734406b44c9f87478179b7f59d857ef95"
+    },
+    {
+      "id": "10-03",
+      "text": "地里种了十一棵梨树。",
+      "trials": 7,
+      "signature_sha256": "902722bc523fe3b0e56d2c92adc70c9e25a960f3b9ef071f2cf4ef1223072ac5"
+    },
+    {
+      "id": "10-04",
+      "text": "如果明早降霜，就给幼苗盖膜。",
+      "trials": 8,
+      "signature_sha256": "729739d42e314f24ac3dd4d8db03de1fd68087debf39de89684a77387de489fe"
+    },
+    {
+      "id": "10-05",
+      "text": "施肥两天后再浇水。",
+      "trials": 6,
+      "signature_sha256": "100913c6475270609ef82841dc7a7aa07da3234a87bbc8cb875ebb60caca712e"
+    },
+    {
+      "id": "10-06",
+      "text": "两块地积了水，因为排水沟被堵住了。",
+      "trials": 7,
+      "signature_sha256": "f791061c91028b147b862fe08d13685fe2bef13ffb00514e70f51066ee4bbaa4"
+    },
+    {
+      "id": "10-07",
+      "text": "我觉得今年的风比去年强。",
+      "trials": 7,
+      "signature_sha256": "9b4fa55efb44dcd0b9c3358a6b0851aca9ff4259ab62cc0b473370432b5abe93"
+    },
+    {
+      "id": "10-08",
+      "text": "请在降雨前收好晒着的谷物。",
+      "trials": 6,
+      "signature_sha256": "326f7cb202c94ea0302b6802bfe35de5b95975530b40b62f8c39322471620f84"
+    },
+    {
+      "id": "10-09",
+      "text": "我保证霜冻过后检查苗床。",
+      "trials": 13,
+      "signature_sha256": "9f92eec0ebf603c9ca72c3fd0def261d7f4f7d3c730881d6d0e75fb2037251b7"
+    },
+    {
+      "id": "10-10",
+      "text": "今天夜里会下雨吗？",
+      "trials": 7,
+      "signature_sha256": "98264f8d095c339a83aafe77225041d3c2ec430245fd8da09abab39e08c7d187"
+    },
+    {
+      "id": "10-11",
+      "text": "谁负责修排水沟？",
+      "trials": 8,
+      "signature_sha256": "37eb37f5e468adf71abd46e8782363cc705902d6619d8cb9bac222d3aa5c7186"
+    },
+    {
+      "id": "10-12",
+      "text": "这场雨什么时候停？",
+      "trials": 9,
+      "signature_sha256": "a239bb00fa939c182b5db3aabfc7331cead250946f2be256bf082ea7e3b2fad3"
+    },
+    {
+      "id": "10-13",
+      "text": "为什么幼苗只在低洼处倒伏？",
+      "trials": 11,
+      "signature_sha256": "672d44c14791fe126651ea179b0dd669494d3d0ad8d3b9ea8ba3a8ade767839f"
+    },
+    {
+      "id": "10-14",
+      "text": "怎么防止果实晒伤？",
+      "trials": 9,
+      "signature_sha256": "93a6ec8083509e5a1bbcd6bacb9910593ffaac9f61ed4876e3374efad5657057"
+    },
+    {
+      "id": "10-15",
+      "text": "把雨后次日清晨采的茶叫作雨后头采。",
+      "trials": 7,
+      "signature_sha256": "0b0351b5ce13782b4d1205711b872d7db287b5151d8e2ae4cc17ba844295ecf9"
+    },
+    {
+      "id": "10-16",
+      "text": "梨树是植物。",
+      "trials": 3,
+      "signature_sha256": "5c66f7d16c3050465c7350b5316ee19c413929cbc687d3ab49a94a62cfb4b6f7"
+    },
+    {
+      "id": "10-17",
+      "text": "农场里有一间仓库。",
+      "trials": 10,
+      "signature_sha256": "450fc6c35bf7e553aeefc20295c0356b8602b3c1b0601303bfcf95b97c63ff33"
+    },
+    {
+      "id": "10-18",
+      "text": "今年亩产比去年低一成。",
+      "trials": 7,
+      "signature_sha256": "8fc6c4f5a2aeb8e1cb43438465b56946663da18b9ee924641d28f0f950568ac8"
+    },
+    {
+      "id": "10-19",
+      "text": "哪怕今天不下雨，沟里也可能有积水。",
+      "trials": 8,
+      "signature_sha256": "70c47c11f2279886a72d389e4958529869d6c5f8a423120610afd69d90a43369"
+    },
+    {
+      "id": "10-20",
+      "text": "把同样的措施用在那块地上。",
+      "trials": 6,
+      "signature_sha256": "0333611cc333d58ccb70306b1390926224583f54f9adcf33590633457dbe923e"
+    },
+    {
+      "id": "11-01",
+      "text": "扫帚在阳台上。",
+      "trials": 2,
+      "signature_sha256": "d73fbf515606533d9f14ff8c3f8f10163a5cf7428b147b2b9f0924ec55a615f4"
+    },
+    {
+      "id": "11-02",
+      "text": "洗衣机没有通电。",
+      "trials": 2,
+      "signature_sha256": "e97348efec7c6d437c3033a20aaa760dc5e3a99d4ea2d95a23ac81f265a52a8c"
+    },
+    {
+      "id": "11-03",
+      "text": "柜子里有十二个碗。",
+      "trials": 19,
+      "signature_sha256": "71fb7048ea3c2c1ec6eed339d54a33c4e7ebf887a3a5d05a1f0aa6b4f757568e"
+    },
+    {
+      "id": "11-04",
+      "text": "如果垃圾袋漏水，就再套一个袋子。",
+      "trials": 17,
+      "signature_sha256": "c010e5334b3178c7a6423133b9826e65f42b95b87e9b597e1b1c63df9b8a74b8"
+    },
+    {
+      "id": "11-05",
+      "text": "晾衣服前先擦干晾衣杆。",
+      "trials": 6,
+      "signature_sha256": "da290d26f92f2ad5ad77c6c71d0046dd41cdba4cedaf3ac364c36998479e5667"
+    },
+    {
+      "id": "11-06",
+      "text": "地板发霉了，因为水管漏了一个星期。",
+      "trials": 7,
+      "signature_sha256": "ee4a32efd7d6cb718306d3254e075ab58ca8919bb6105f0924453ddae0e9d82b"
+    },
+    {
+      "id": "11-07",
+      "text": "我觉得洗衣液的味道太浓。",
+      "trials": 7,
+      "signature_sha256": "f4d61ba7eb0dfb226846ca39c6907129cf6a00692675703e6bb7a6fe3aca118d"
+    },
+    {
+      "id": "11-08",
+      "text": "请把湿毛巾挂起来。",
+      "trials": 6,
+      "signature_sha256": "241052379f800a8911e7f8009cde2e3f56fbe726205ca680094075535bb03214"
+    },
+    {
+      "id": "11-09",
+      "text": "我保证今晚洗完碗。",
+      "trials": 10,
+      "signature_sha256": "38803093d6443b5adb4656ad0b36ffbbaf6eb5ad516a1dcbb954f824f728b138"
+    },
+    {
+      "id": "11-10",
+      "text": "窗户关好了吗？",
+      "trials": 7,
+      "signature_sha256": "577649894516addb6ffc12e1f7b712cef81eca343ccabdd5d524787e981c7627"
+    },
+    {
+      "id": "11-11",
+      "text": "谁把地毯搬到了客厅？",
+      "trials": 11,
+      "signature_sha256": "36954fd81c6bc40aad2de397fb4687bc6051ac144e52ea62df6772d944907e82"
+    },
+    {
+      "id": "11-12",
+      "text": "冰箱什么时候除霜？",
+      "trials": 9,
+      "signature_sha256": "deb1e77c5c502adac9e47954b85554cdcb76fb76f4edb6e4eb123a6dd62f22f7"
+    },
+    {
+      "id": "11-13",
+      "text": "为什么洗过的杯子还有油？",
+      "trials": 10,
+      "signature_sha256": "d4e4b6a267260643e2ab6dd7313dd860f43b69d1fd0cdbb98ef853d8adcb1196"
+    },
+    {
+      "id": "11-14",
+      "text": "怎么把灯罩拆下来？",
+      "trials": 9,
+      "signature_sha256": "c11f4f8f2f11b2045cda881906cf3e3a18db6d355204fa8472c79657be59b7b8"
+    },
+    {
+      "id": "11-15",
+      "text": "我们把每周一次的集中整理叫作周清。",
+      "trials": 7,
+      "signature_sha256": "2909bfbc6eba7432a0e095659f49b5422ae586e4eb54beebc4551b71a349a7cf"
+    },
+    {
+      "id": "11-16",
+      "text": "扫帚是清洁工具。",
+      "trials": 2,
+      "signature_sha256": "32c25c687fabec698955c0cf546e36104f032a15b0470c637be316a8c379af79"
+    },
+    {
+      "id": "11-17",
+      "text": "杯子在桌子上。",
+      "trials": 3,
+      "signature_sha256": "33dd91e799036a2a30bc09996aee4160c24afdd6b951f9a418106b7800d48efd"
+    },
+    {
+      "id": "11-18",
+      "text": "大浴巾比小浴巾重。",
+      "trials": 7,
+      "signature_sha256": "f77364647aacc7c8e228c00dda0673f334c73e69de3e58db43e31c39b5980bb3"
+    },
+    {
+      "id": "11-19",
+      "text": "能回收的东西都放进蓝桶。",
+      "trials": 6,
+      "signature_sha256": "8b2afb048ec369f09f70d5c9e2238f71a695f640992da8a7a2fc1e9bf2628f77"
+    },
+    {
+      "id": "11-20",
+      "text": "她把这些和那些分开了。",
+      "trials": 6,
+      "signature_sha256": "33d8c8bf4e3af62342105e47980b8900d115c68e85b7f7bf82fb4cfcc9de193d"
+    },
+    {
+      "id": "12-01",
+      "text": "那只猫在沙发上。",
+      "trials": 3,
+      "signature_sha256": "c3a705c05e2abf52d439116719ae91212cbc4869b78b553198b3159b98b0143e"
+    },
+    {
+      "id": "12-02",
+      "text": "阿明没有养狗。",
+      "trials": 7,
+      "signature_sha256": "486c9eb45ae31fd695db1c3e90e0927ae1ec00130bb0e2f48705aace896cee44"
+    },
+    {
+      "id": "12-03",
+      "text": "小周读完了十三本书。",
+      "trials": 7,
+      "signature_sha256": "2d187ffe8e098d029604fbe32c758bc28f6dd9cf3ac0af01888d01562e904884"
+    },
+    {
+      "id": "12-04",
+      "text": "如果下雨，楼下那家店就早点关门。",
+      "trials": 7,
+      "signature_sha256": "d12da45208a9950ad77acc86ef353f414dfd6ff0b0a56ebe51d4e0d7420bf265"
+    },
+    {
+      "id": "12-05",
+      "text": "去年搬家后，我才认识阿明。",
+      "trials": 7,
+      "signature_sha256": "d204998d35f266d8f4943212324d250954ddb637ae888919d038f1b90805bd10"
+    },
+    {
+      "id": "12-06",
+      "text": "猫躲起来了，因为外面有人放鞭炮。",
+      "trials": 7,
+      "signature_sha256": "d945461c04c31414003874bade6d512a4ff50ffa9e04098cf911884e3ce17e4b"
+    },
+    {
+      "id": "12-07",
+      "text": "我一直以为鲸是鱼。",
+      "trials": 7,
+      "signature_sha256": "8d5d2f452a846393255cb1f16c896295fabc4e3cd7ed0f7aa6f550ea534b8a83"
+    },
+    {
+      "id": "12-08",
+      "text": "请替我向小周问好。",
+      "trials": 6,
+      "signature_sha256": "f205fb939cbaec1bffdcded72b3e089e887ef5a3a550badc123e061f2942b14e"
+    },
+    {
+      "id": "12-09",
+      "text": "我答应借给你那本书。",
+      "trials": 10,
+      "signature_sha256": "a16c4b827f232fb5cfee1a03bf5ba897f1bb46629fd544d84a0a8dc7c86bea0f"
+    },
+    {
+      "id": "12-10",
+      "text": "那家咖啡店换老板了吗？",
+      "trials": 7,
+      "signature_sha256": "68c74cac07890fc48e1487e127f944c2bffed1b90d13adf5f821cf6fdd63a5ae"
+    },
+    {
+      "id": "12-11",
+      "text": "谁画了这张画？",
+      "trials": 9,
+      "signature_sha256": "8349988af2a7abce3ebc5df41d3bd766fe753911a4428a1f57c6553731facc34"
+    },
+    {
+      "id": "12-12",
+      "text": "你什么时候开始养猫的？",
+      "trials": 10,
+      "signature_sha256": "d6c1a589d78db10331305f8954e9de204374c3db81726724b6c57580aa143c7d"
+    },
+    {
+      "id": "12-13",
+      "text": "为什么你家的猫只在夜里叫？",
+      "trials": 11,
+      "signature_sha256": "7f094616ca2a9965d322a728f63617e00a6d6e997fa58ab53ec5ee1016c4faa3"
+    },
+    {
+      "id": "12-14",
+      "text": "怎么认出那只刚搬来的猫？",
+      "trials": 9,
+      "signature_sha256": "b5f754440896e84aa458891ad1870d1cdd24d936c913a304f84f1ae27c73c9b9"
+    },
+    {
+      "id": "12-15",
+      "text": "我们把只在晚上出现的猫叫作夜猫邻居。",
+      "trials": 7,
+      "signature_sha256": "073faabcc41b7985b068aff01516f22091794ca8d1ff4671cabaa8ef09bae28d"
+    },
+    {
+      "id": "12-16",
+      "text": "鲸是哺乳动物。",
+      "trials": 3,
+      "signature_sha256": "d7afc86d7ca6db9b407049f536060c213cda428728561df128a5d1c878dd9dd1"
+    },
+    {
+      "id": "12-17",
+      "text": "小周有一辆自行车。",
+      "trials": 5,
+      "signature_sha256": "b4784bee86436df052caea06fedef09e06f76aef0567e2dfb75c94207cb381a6"
+    },
+    {
+      "id": "12-18",
+      "text": "这只猫比那只亲人得多。",
+      "trials": 7,
+      "signature_sha256": "7b6b45a0f1e6b9300a2869f2217a181794837c5b63bd3a0190cc8e50170f78b5"
+    },
+    {
+      "id": "12-19",
+      "text": "要是我早一点认识她，我们可能会成为同事。",
+      "trials": 8,
+      "signature_sha256": "74e30839a6f396619701a74a82be9b9d8d026421a0918806efff62ac56eab0c9"
+    },
+    {
+      "id": "12-20",
+      "text": "他在她离开后也走了。",
+      "trials": 6,
+      "signature_sha256": "762ab61bbe4731739b2fb527f29145e123ac80a6f7b5b3b8732667a72968edc1"
+    }
+  ]
+}

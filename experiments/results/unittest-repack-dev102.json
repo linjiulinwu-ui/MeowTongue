@@ -1,0 +1,21 @@
+{
+  "version": "0.2.0.dev102",
+  "date": "2026-12-04",
+  "seed": null,
+  "model": "local unit-test runner",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-v"
+  ],
+  "final_status": "OK",
+  "test_count": 365,
+  "elapsed_seconds": 229.27,
+  "log_file": "runs/language-dev102/unittest-repack.log",
+  "log_sha256": "a721106fd93f5deb06f5142ce567ccfef462b20f431fc1ef44f449efb2530773"
+}

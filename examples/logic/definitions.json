@@ -1,0 +1,12 @@
+[
+  {
+    "name": "可进入",
+    "params": ["?place"],
+    "body": ["and", ["authorized", "?place"], ["not", ["closed", "?place"]]]
+  },
+  {
+    "name": "可交接",
+    "params": ["?place"],
+    "body": ["and", ["可进入", "?place"], ["exists", {"?item": "items"}, ["located", "?item", "?place"]]]
+  }
+]

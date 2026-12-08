@@ -1,0 +1,2756 @@
+{
+  "report": "awlp-open-existential-review",
+  "work_version": "dev73",
+  "runtime_version": "0.2.0.dev73",
+  "generated_at": "2026-12-02T13:49:57.287093+00:00",
+  "seed": null,
+  "engine": "local AWLP reference engine over constructed evidence fixtures",
+  "model": null,
+  "command": "python runs/language-dev73/logic-review/review_existentials.py",
+  "corpus_sha256": "894b49179e04033348b25b33c14fb091b3e8024f365bef9da3eb0a8a3e50909c",
+  "dev60_canonical_archive_sha256": "3bac203f6c249c75e1b22b27c8adc5893c8d5643ce8e0f79eac1b51a96896d25",
+  "local_source_lookups": {
+    "药房": [
+      {
+        "id": "oewn-03254045-n",
+        "definition": "a retail shop where medicine and other articles are sold"
+      }
+    ],
+    "仓库": [
+      {
+        "id": "oewn-02796518-n",
+        "definition": "an outlying farm building for storing grain or animal feed and housing farm animals"
+      },
+      {
+        "id": "oewn-03448467-n",
+        "definition": "(in India and Malaysia) a warehouse"
+      }
+    ],
+    "自行车": [
+      {
+        "id": "oewn-02837983-n",
+        "definition": "a wheeled vehicle that has two wheels and is moved by foot pedals"
+      }
+    ]
+  },
+  "reviewed_cases": [
+    {
+      "id": "03-17",
+      "text": "医院里有一间药房。",
+      "legacy_assertion": {
+        "act": "assert",
+        "claim": [
+          "contains",
+          "医院",
+          "药房"
+        ]
+      },
+      "chosen_relation": "contains",
+      "category": "医院配药点",
+      "category_note": "contextual fixture category",
+      "bounded_candidate_assertion": {
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "assert",
+            "claim": [
+              "exists",
+              {
+                "?x": "candidates"
+              },
+              [
+                "and",
+                [
+                  "contains",
+                  "医院",
+                  "?x"
+                ],
+                [
+                  "instance_of",
+                  "?x",
+                  "医院配药点"
+                ]
+              ]
+            ]
+          },
+          "x-awlp-domains": "039739bb0749e0580372f2175fd77e14",
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        },
+        "id": 73,
+        "kind": "request",
+        "version": 1
+      },
+      "bounded_candidate_question": {
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "exists",
+              {
+                "?x": "candidates"
+              },
+              [
+                "and",
+                [
+                  "contains",
+                  "医院",
+                  "?x"
+                ],
+                [
+                  "instance_of",
+                  "?x",
+                  "医院配药点"
+                ]
+              ]
+            ]
+          },
+          "x-awlp-domains": "039739bb0749e0580372f2175fd77e14",
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        },
+        "id": 73,
+        "kind": "request",
+        "version": 1
+      },
+      "worlds": {
+        "support": {
+          "atoms": [
+            [
+              "contains",
+              "医院",
+              "候选甲"
+            ],
+            [
+              "instance_of",
+              "候选甲",
+              "医院配药点"
+            ],
+            [
+              "not",
+              [
+                "contains",
+                "医院",
+                "候选乙"
+              ]
+            ]
+          ],
+          "assert": {
+            "kind": "ack",
+            "context": 73,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          },
+          "ask": {
+            "kind": "ack",
+            "context": 73,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "local_0",
+                "local_1"
+              ]
+            }
+          },
+          "expected": "true"
+        },
+        "explicit_refutation": {
+          "atoms": [
+            [
+              "contains",
+              "医院",
+              "候选甲"
+            ],
+            [
+              "not",
+              [
+                "instance_of",
+                "候选甲",
+                "医院配药点"
+              ]
+            ],
+            [
+              "not",
+              [
+                "contains",
+                "医院",
+                "候选乙"
+              ]
+            ]
+          ],
+          "assert": {
+            "kind": "ack",
+            "context": 73,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          },
+          "ask": {
+            "kind": "ack",
+            "context": 73,
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "local_1",
+                "local_2"
+              ]
+            }
+          },
+          "expected": "false"
+        },
+        "missing_category_evidence": {
+          "atoms": [
+            [
+              "contains",
+              "医院",
+              "候选甲"
+            ],
+            [
+              "not",
+              [
+                "contains",
+                "医院",
+                "候选乙"
+              ]
+            ]
+          ],
+          "assert": {
+            "kind": "ack",
+            "context": 73,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          },
+          "ask": {
+            "kind": "ack",
+            "context": 73,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "instance_of",
+                  "候选甲",
+                  "医院配药点"
+                ]
+              ]
+            }
+          },
+          "expected": "unknown"
+        },
+        "conflicting_category_evidence": {
+          "atoms": [
+            [
+              "contains",
+              "医院",
+              "候选甲"
+            ],
+            [
+              "instance_of",
+              "候选甲",
+              "医院配药点"
+            ],
+            [
+              "not",
+              [
+                "instance_of",
+                "候选甲",
+                "医院配药点"
+              ]
+            ],
+            [
+              "not",
+              [
+                "contains",
+                "医院",
+                "候选乙"
+              ]
+            ]
+          ],
+          "assert": {
+            "kind": "ack",
+            "context": 73,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          },
+          "ask": {
+            "kind": "ack",
+            "context": 73,
+            "state": "both",
+            "value": {
+              "state": "both",
+              "support": [
+                "local_0",
+                "local_1"
+              ],
+              "refute": [
+                "local_2",
+                "local_3"
+              ]
+            }
+          },
+          "expected": "both"
+        },
+        "split_across_objects": {
+          "atoms": [
+            [
+              "contains",
+              "医院",
+              "候选甲"
+            ],
+            [
+              "not",
+              [
+                "instance_of",
+                "候选甲",
+                "医院配药点"
+              ]
+            ],
+            [
+              "not",
+              [
+                "contains",
+                "医院",
+                "候选乙"
+              ]
+            ],
+            [
+              "instance_of",
+              "候选乙",
+              "医院配药点"
+            ]
+          ],
+          "assert": {
+            "kind": "ack",
+            "context": 73,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          },
+          "ask": {
+            "kind": "ack",
+            "context": 73,
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "local_1",
+                "local_2"
+              ]
+            }
+          },
+          "expected": "false"
+        },
+        "no_witness_evidence": {
+          "atoms": [],
+          "assert": {
+            "kind": "ack",
+            "context": 73,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          },
+          "ask": {
+            "kind": "ack",
+            "context": 73,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "contains",
+                  "医院",
+                  "候选乙"
+                ],
+                [
+                  "contains",
+                  "医院",
+                  "候选甲"
+                ],
+                [
+                  "instance_of",
+                  "候选乙",
+                  "医院配药点"
+                ],
+                [
+                  "instance_of",
+                  "候选甲",
+                  "医院配药点"
+                ]
+              ]
+            }
+          },
+          "expected": "unknown"
+        },
+        "outside_witness": {
+          "atoms": [
+            [
+              "not",
+              [
+                "contains",
+                "医院",
+                "候选甲"
+              ]
+            ],
+            [
+              "not",
+              [
+                "contains",
+                "医院",
+                "候选乙"
+              ]
+            ],
+            [
+              "contains",
+              "医院",
+              "已知但未列入丙"
+            ],
+            [
+              "instance_of",
+              "已知但未列入丙",
+              "医院配药点"
+            ]
+          ],
+          "assert": {
+            "kind": "ack",
+            "context": 73,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          },
+          "ask": {
+            "kind": "ack",
+            "context": 73,
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "local_0",
+                "local_1"
+              ]
+            }
+          },
+          "expected": "false"
+        },
+        "two_witnesses": {
+          "atoms": [
+            [
+              "contains",
+              "医院",
+              "候选甲"
+            ],
+            [
+              "instance_of",
+              "候选甲",
+              "医院配药点"
+            ],
+            [
+              "contains",
+              "医院",
+              "候选乙"
+            ],
+            [
+              "instance_of",
+              "候选乙",
+              "医院配药点"
+            ]
+          ],
+          "assert": {
+            "kind": "ack",
+            "context": 73,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          },
+          "ask": {
+            "kind": "ack",
+            "context": 73,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "local_0",
+                "local_1"
+              ]
+            }
+          },
+          "expected": "true"
+        }
+      },
+      "legacy_wrong_kind": {
+        "atoms": [
+          [
+            "contains",
+            "医院",
+            "药房"
+          ],
+          [
+            "not",
+            [
+              "instance_of",
+              "药房",
+              "医院配药点"
+            ]
+          ],
+          [
+            "not",
+            [
+              "contains",
+              "医院",
+              "候选乙"
+            ]
+          ]
+        ],
+        "domains": {
+          "candidates": [
+            "药房",
+            "候选乙"
+          ]
+        },
+        "legacy": {
+          "kind": "ack",
+          "context": 73,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "local_0"
+            ]
+          }
+        },
+        "typed": {
+          "kind": "ack",
+          "context": 73,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "local_1",
+              "local_2"
+            ]
+          }
+        }
+      },
+      "outside_domain": {
+        "atoms": [
+          [
+            "not",
+            [
+              "contains",
+              "医院",
+              "候选甲"
+            ]
+          ],
+          [
+            "not",
+            [
+              "contains",
+              "医院",
+              "候选乙"
+            ]
+          ],
+          [
+            "contains",
+            "医院",
+            "已知但未列入丙"
+          ],
+          [
+            "instance_of",
+            "已知但未列入丙",
+            "医院配药点"
+          ]
+        ],
+        "scoped_answer": {
+          "kind": "ack",
+          "context": 73,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "local_0",
+              "local_1"
+            ]
+          }
+        },
+        "expanded_domains": {
+          "candidates": [
+            "候选甲",
+            "候选乙",
+            "已知但未列入丙"
+          ]
+        },
+        "old_claim_receipt_at_new_scope": {
+          "kind": "error",
+          "context": 73,
+          "detail": "domain-mismatch"
+        },
+        "new_query_for_expanded_scope": {
+          "kind": "ack",
+          "context": 73,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "local_2",
+              "local_3"
+            ]
+          }
+        }
+      },
+      "assertion_does_not_adopt_facts": {
+        "fresh_ground_claim": {
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "assert",
+              "claim": [
+                "and",
+                [
+                  "contains",
+                  "医院",
+                  "匿名新名"
+                ],
+                [
+                  "instance_of",
+                  "匿名新名",
+                  "医院配药点"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          },
+          "id": 73,
+          "kind": "request",
+          "version": 1
+        },
+        "fresh_claim_receipt": {
+          "kind": "ack",
+          "context": 73,
+          "state": "received",
+          "value": {
+            "act": "assert"
+          }
+        },
+        "subsequent_same_ground_question": {
+          "kind": "ack",
+          "context": 73,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "contains",
+                "医院",
+                "匿名新名"
+              ],
+              [
+                "instance_of",
+                "匿名新名",
+                "医院配药点"
+              ]
+            ]
+          }
+        },
+        "subsequent_bounded_question": {
+          "kind": "ack",
+          "context": 73,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "contains",
+                "医院",
+                "候选乙"
+              ],
+              [
+                "contains",
+                "医院",
+                "候选甲"
+              ],
+              [
+                "instance_of",
+                "候选乙",
+                "医院配药点"
+              ],
+              [
+                "instance_of",
+                "候选甲",
+                "医院配药点"
+              ]
+            ]
+          }
+        },
+        "wrong_fixed_name_atoms": [
+          [
+            "not",
+            [
+              "contains",
+              "医院",
+              "候选甲"
+            ]
+          ],
+          [
+            "not",
+            [
+              "contains",
+              "医院",
+              "候选乙"
+            ]
+          ],
+          [
+            "contains",
+            "医院",
+            "已知但未列入丙"
+          ],
+          [
+            "instance_of",
+            "已知但未列入丙",
+            "医院配药点"
+          ],
+          [
+            "not",
+            [
+              "contains",
+              "医院",
+              "匿名新名"
+            ]
+          ]
+        ],
+        "named_witness_refuted": {
+          "kind": "ack",
+          "context": 73,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "local_4"
+            ]
+          }
+        },
+        "some_witness_supported": {
+          "kind": "ack",
+          "context": 73,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "local_2",
+              "local_3"
+            ]
+          }
+        }
+      },
+      "indefinite_article_and_identity": {
+        "exactly_one_with_two_witnesses": {
+          "kind": "ack",
+          "context": 73,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "local_0",
+              "local_1",
+              "local_2",
+              "local_3"
+            ]
+          }
+        },
+        "exactly_one_with_two_labels_and_a_same_as_fact": {
+          "kind": "ack",
+          "context": 73,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "local_0",
+              "local_1",
+              "local_2",
+              "local_3"
+            ]
+          }
+        },
+        "same_as_fixture": [
+          [
+            "contains",
+            "医院",
+            "候选甲"
+          ],
+          [
+            "instance_of",
+            "候选甲",
+            "医院配药点"
+          ],
+          [
+            "contains",
+            "医院",
+            "候选乙"
+          ],
+          [
+            "instance_of",
+            "候选乙",
+            "医院配药点"
+          ],
+          [
+            "same_as",
+            "候选甲",
+            "候选乙"
+          ]
+        ]
+      },
+      "subtype_control": {
+        "taxonomy_only": [
+          [
+            "contains",
+            "医院",
+            "候选甲"
+          ],
+          [
+            "oewn_kind_of",
+            "住院区配药点",
+            "医院配药点"
+          ],
+          [
+            "not",
+            [
+              "contains",
+              "医院",
+              "候选乙"
+            ]
+          ]
+        ],
+        "taxonomy_and_instance": [
+          [
+            "contains",
+            "医院",
+            "候选甲"
+          ],
+          [
+            "oewn_kind_of",
+            "住院区配药点",
+            "医院配药点"
+          ],
+          [
+            "not",
+            [
+              "contains",
+              "医院",
+              "候选乙"
+            ]
+          ],
+          [
+            "instance_of",
+            "候选甲",
+            "住院区配药点"
+          ]
+        ],
+        "taxonomy_only_without_membership": {
+          "kind": "ack",
+          "context": 73,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "instance_of",
+                "候选甲",
+                "住院区配药点"
+              ],
+              [
+                "instance_of",
+                "候选甲",
+                "医院配药点"
+              ]
+            ]
+          }
+        },
+        "direct_type_query_on_subtype_instance": {
+          "kind": "ack",
+          "context": 73,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "instance_of",
+                "候选甲",
+                "医院配药点"
+              ]
+            ]
+          }
+        },
+        "explicit_subtype_bridge": [
+          "and",
+          [
+            "contains",
+            "医院",
+            "?x"
+          ],
+          [
+            "or",
+            [
+              "instance_of",
+              "?x",
+              "医院配药点"
+            ],
+            [
+              "and",
+              [
+                "instance_of",
+                "?x",
+                "住院区配药点"
+              ],
+              [
+                "oewn_kind_of",
+                "住院区配药点",
+                "医院配药点"
+              ]
+            ]
+          ]
+        ],
+        "explicit_subtype_bridge_result": {
+          "kind": "ack",
+          "context": 73,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "local_0",
+              "local_1",
+              "local_3"
+            ]
+          }
+        }
+      },
+      "undeclared_domain_error": "variables must bind to declared finite domains",
+      "admit_unqualified": false
+    },
+    {
+      "id": "10-17",
+      "text": "农场里有一间仓库。",
+      "legacy_assertion": {
+        "act": "assert",
+        "claim": [
+          "contains",
+          "农场",
+          "仓库"
+        ]
+      },
+      "chosen_relation": "contains",
+      "category": "农场仓储房",
+      "category_note": "contextual fixture category",
+      "bounded_candidate_assertion": {
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "assert",
+            "claim": [
+              "exists",
+              {
+                "?x": "candidates"
+              },
+              [
+                "and",
+                [
+                  "contains",
+                  "农场",
+                  "?x"
+                ],
+                [
+                  "instance_of",
+                  "?x",
+                  "农场仓储房"
+                ]
+              ]
+            ]
+          },
+          "x-awlp-domains": "039739bb0749e0580372f2175fd77e14",
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        },
+        "id": 73,
+        "kind": "request",
+        "version": 1
+      },
+      "bounded_candidate_question": {
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "exists",
+              {
+                "?x": "candidates"
+              },
+              [
+                "and",
+                [
+                  "contains",
+                  "农场",
+                  "?x"
+                ],
+                [
+                  "instance_of",
+                  "?x",
+                  "农场仓储房"
+                ]
+              ]
+            ]
+          },
+          "x-awlp-domains": "039739bb0749e0580372f2175fd77e14",
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        },
+        "id": 73,
+        "kind": "request",
+        "version": 1
+      },
+      "worlds": {
+        "support": {
+          "atoms": [
+            [
+              "contains",
+              "农场",
+              "候选甲"
+            ],
+            [
+              "instance_of",
+              "候选甲",
+              "农场仓储房"
+            ],
+            [
+              "not",
+              [
+                "contains",
+                "农场",
+                "候选乙"
+              ]
+            ]
+          ],
+          "assert": {
+            "kind": "ack",
+            "context": 73,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          },
+          "ask": {
+            "kind": "ack",
+            "context": 73,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "local_0",
+                "local_1"
+              ]
+            }
+          },
+          "expected": "true"
+        },
+        "explicit_refutation": {
+          "atoms": [
+            [
+              "contains",
+              "农场",
+              "候选甲"
+            ],
+            [
+              "not",
+              [
+                "instance_of",
+                "候选甲",
+                "农场仓储房"
+              ]
+            ],
+            [
+              "not",
+              [
+                "contains",
+                "农场",
+                "候选乙"
+              ]
+            ]
+          ],
+          "assert": {
+            "kind": "ack",
+            "context": 73,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          },
+          "ask": {
+            "kind": "ack",
+            "context": 73,
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "local_1",
+                "local_2"
+              ]
+            }
+          },
+          "expected": "false"
+        },
+        "missing_category_evidence": {
+          "atoms": [
+            [
+              "contains",
+              "农场",
+              "候选甲"
+            ],
+            [
+              "not",
+              [
+                "contains",
+                "农场",
+                "候选乙"
+              ]
+            ]
+          ],
+          "assert": {
+            "kind": "ack",
+            "context": 73,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          },
+          "ask": {
+            "kind": "ack",
+            "context": 73,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "instance_of",
+                  "候选甲",
+                  "农场仓储房"
+                ]
+              ]
+            }
+          },
+          "expected": "unknown"
+        },
+        "conflicting_category_evidence": {
+          "atoms": [
+            [
+              "contains",
+              "农场",
+              "候选甲"
+            ],
+            [
+              "instance_of",
+              "候选甲",
+              "农场仓储房"
+            ],
+            [
+              "not",
+              [
+                "instance_of",
+                "候选甲",
+                "农场仓储房"
+              ]
+            ],
+            [
+              "not",
+              [
+                "contains",
+                "农场",
+                "候选乙"
+              ]
+            ]
+          ],
+          "assert": {
+            "kind": "ack",
+            "context": 73,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          },
+          "ask": {
+            "kind": "ack",
+            "context": 73,
+            "state": "both",
+            "value": {
+              "state": "both",
+              "support": [
+                "local_0",
+                "local_1"
+              ],
+              "refute": [
+                "local_2",
+                "local_3"
+              ]
+            }
+          },
+          "expected": "both"
+        },
+        "split_across_objects": {
+          "atoms": [
+            [
+              "contains",
+              "农场",
+              "候选甲"
+            ],
+            [
+              "not",
+              [
+                "instance_of",
+                "候选甲",
+                "农场仓储房"
+              ]
+            ],
+            [
+              "not",
+              [
+                "contains",
+                "农场",
+                "候选乙"
+              ]
+            ],
+            [
+              "instance_of",
+              "候选乙",
+              "农场仓储房"
+            ]
+          ],
+          "assert": {
+            "kind": "ack",
+            "context": 73,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          },
+          "ask": {
+            "kind": "ack",
+            "context": 73,
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "local_1",
+                "local_2"
+              ]
+            }
+          },
+          "expected": "false"
+        },
+        "no_witness_evidence": {
+          "atoms": [],
+          "assert": {
+            "kind": "ack",
+            "context": 73,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          },
+          "ask": {
+            "kind": "ack",
+            "context": 73,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "contains",
+                  "农场",
+                  "候选乙"
+                ],
+                [
+                  "contains",
+                  "农场",
+                  "候选甲"
+                ],
+                [
+                  "instance_of",
+                  "候选乙",
+                  "农场仓储房"
+                ],
+                [
+                  "instance_of",
+                  "候选甲",
+                  "农场仓储房"
+                ]
+              ]
+            }
+          },
+          "expected": "unknown"
+        },
+        "outside_witness": {
+          "atoms": [
+            [
+              "not",
+              [
+                "contains",
+                "农场",
+                "候选甲"
+              ]
+            ],
+            [
+              "not",
+              [
+                "contains",
+                "农场",
+                "候选乙"
+              ]
+            ],
+            [
+              "contains",
+              "农场",
+              "已知但未列入丙"
+            ],
+            [
+              "instance_of",
+              "已知但未列入丙",
+              "农场仓储房"
+            ]
+          ],
+          "assert": {
+            "kind": "ack",
+            "context": 73,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          },
+          "ask": {
+            "kind": "ack",
+            "context": 73,
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "local_0",
+                "local_1"
+              ]
+            }
+          },
+          "expected": "false"
+        },
+        "two_witnesses": {
+          "atoms": [
+            [
+              "contains",
+              "农场",
+              "候选甲"
+            ],
+            [
+              "instance_of",
+              "候选甲",
+              "农场仓储房"
+            ],
+            [
+              "contains",
+              "农场",
+              "候选乙"
+            ],
+            [
+              "instance_of",
+              "候选乙",
+              "农场仓储房"
+            ]
+          ],
+          "assert": {
+            "kind": "ack",
+            "context": 73,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          },
+          "ask": {
+            "kind": "ack",
+            "context": 73,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "local_0",
+                "local_1"
+              ]
+            }
+          },
+          "expected": "true"
+        }
+      },
+      "legacy_wrong_kind": {
+        "atoms": [
+          [
+            "contains",
+            "农场",
+            "仓库"
+          ],
+          [
+            "not",
+            [
+              "instance_of",
+              "仓库",
+              "农场仓储房"
+            ]
+          ],
+          [
+            "not",
+            [
+              "contains",
+              "农场",
+              "候选乙"
+            ]
+          ]
+        ],
+        "domains": {
+          "candidates": [
+            "仓库",
+            "候选乙"
+          ]
+        },
+        "legacy": {
+          "kind": "ack",
+          "context": 73,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "local_0"
+            ]
+          }
+        },
+        "typed": {
+          "kind": "ack",
+          "context": 73,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "local_1",
+              "local_2"
+            ]
+          }
+        }
+      },
+      "outside_domain": {
+        "atoms": [
+          [
+            "not",
+            [
+              "contains",
+              "农场",
+              "候选甲"
+            ]
+          ],
+          [
+            "not",
+            [
+              "contains",
+              "农场",
+              "候选乙"
+            ]
+          ],
+          [
+            "contains",
+            "农场",
+            "已知但未列入丙"
+          ],
+          [
+            "instance_of",
+            "已知但未列入丙",
+            "农场仓储房"
+          ]
+        ],
+        "scoped_answer": {
+          "kind": "ack",
+          "context": 73,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "local_0",
+              "local_1"
+            ]
+          }
+        },
+        "expanded_domains": {
+          "candidates": [
+            "候选甲",
+            "候选乙",
+            "已知但未列入丙"
+          ]
+        },
+        "old_claim_receipt_at_new_scope": {
+          "kind": "error",
+          "context": 73,
+          "detail": "domain-mismatch"
+        },
+        "new_query_for_expanded_scope": {
+          "kind": "ack",
+          "context": 73,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "local_2",
+              "local_3"
+            ]
+          }
+        }
+      },
+      "assertion_does_not_adopt_facts": {
+        "fresh_ground_claim": {
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "assert",
+              "claim": [
+                "and",
+                [
+                  "contains",
+                  "农场",
+                  "匿名新名"
+                ],
+                [
+                  "instance_of",
+                  "匿名新名",
+                  "农场仓储房"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          },
+          "id": 73,
+          "kind": "request",
+          "version": 1
+        },
+        "fresh_claim_receipt": {
+          "kind": "ack",
+          "context": 73,
+          "state": "received",
+          "value": {
+            "act": "assert"
+          }
+        },
+        "subsequent_same_ground_question": {
+          "kind": "ack",
+          "context": 73,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "contains",
+                "农场",
+                "匿名新名"
+              ],
+              [
+                "instance_of",
+                "匿名新名",
+                "农场仓储房"
+              ]
+            ]
+          }
+        },
+        "subsequent_bounded_question": {
+          "kind": "ack",
+          "context": 73,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "contains",
+                "农场",
+                "候选乙"
+              ],
+              [
+                "contains",
+                "农场",
+                "候选甲"
+              ],
+              [
+                "instance_of",
+                "候选乙",
+                "农场仓储房"
+              ],
+              [
+                "instance_of",
+                "候选甲",
+                "农场仓储房"
+              ]
+            ]
+          }
+        },
+        "wrong_fixed_name_atoms": [
+          [
+            "not",
+            [
+              "contains",
+              "农场",
+              "候选甲"
+            ]
+          ],
+          [
+            "not",
+            [
+              "contains",
+              "农场",
+              "候选乙"
+            ]
+          ],
+          [
+            "contains",
+            "农场",
+            "已知但未列入丙"
+          ],
+          [
+            "instance_of",
+            "已知但未列入丙",
+            "农场仓储房"
+          ],
+          [
+            "not",
+            [
+              "contains",
+              "农场",
+              "匿名新名"
+            ]
+          ]
+        ],
+        "named_witness_refuted": {
+          "kind": "ack",
+          "context": 73,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "local_4"
+            ]
+          }
+        },
+        "some_witness_supported": {
+          "kind": "ack",
+          "context": 73,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "local_2",
+              "local_3"
+            ]
+          }
+        }
+      },
+      "indefinite_article_and_identity": {
+        "exactly_one_with_two_witnesses": {
+          "kind": "ack",
+          "context": 73,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "local_0",
+              "local_1",
+              "local_2",
+              "local_3"
+            ]
+          }
+        },
+        "exactly_one_with_two_labels_and_a_same_as_fact": {
+          "kind": "ack",
+          "context": 73,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "local_0",
+              "local_1",
+              "local_2",
+              "local_3"
+            ]
+          }
+        },
+        "same_as_fixture": [
+          [
+            "contains",
+            "农场",
+            "候选甲"
+          ],
+          [
+            "instance_of",
+            "候选甲",
+            "农场仓储房"
+          ],
+          [
+            "contains",
+            "农场",
+            "候选乙"
+          ],
+          [
+            "instance_of",
+            "候选乙",
+            "农场仓储房"
+          ],
+          [
+            "same_as",
+            "候选甲",
+            "候选乙"
+          ]
+        ]
+      },
+      "subtype_control": {
+        "taxonomy_only": [
+          [
+            "contains",
+            "农场",
+            "候选甲"
+          ],
+          [
+            "oewn_kind_of",
+            "农具仓储房",
+            "农场仓储房"
+          ],
+          [
+            "not",
+            [
+              "contains",
+              "农场",
+              "候选乙"
+            ]
+          ]
+        ],
+        "taxonomy_and_instance": [
+          [
+            "contains",
+            "农场",
+            "候选甲"
+          ],
+          [
+            "oewn_kind_of",
+            "农具仓储房",
+            "农场仓储房"
+          ],
+          [
+            "not",
+            [
+              "contains",
+              "农场",
+              "候选乙"
+            ]
+          ],
+          [
+            "instance_of",
+            "候选甲",
+            "农具仓储房"
+          ]
+        ],
+        "taxonomy_only_without_membership": {
+          "kind": "ack",
+          "context": 73,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "instance_of",
+                "候选甲",
+                "农具仓储房"
+              ],
+              [
+                "instance_of",
+                "候选甲",
+                "农场仓储房"
+              ]
+            ]
+          }
+        },
+        "direct_type_query_on_subtype_instance": {
+          "kind": "ack",
+          "context": 73,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "instance_of",
+                "候选甲",
+                "农场仓储房"
+              ]
+            ]
+          }
+        },
+        "explicit_subtype_bridge": [
+          "and",
+          [
+            "contains",
+            "农场",
+            "?x"
+          ],
+          [
+            "or",
+            [
+              "instance_of",
+              "?x",
+              "农场仓储房"
+            ],
+            [
+              "and",
+              [
+                "instance_of",
+                "?x",
+                "农具仓储房"
+              ],
+              [
+                "oewn_kind_of",
+                "农具仓储房",
+                "农场仓储房"
+              ]
+            ]
+          ]
+        ],
+        "explicit_subtype_bridge_result": {
+          "kind": "ack",
+          "context": 73,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "local_0",
+              "local_1",
+              "local_3"
+            ]
+          }
+        }
+      },
+      "undeclared_domain_error": "variables must bind to declared finite domains",
+      "admit_unqualified": false
+    },
+    {
+      "id": "12-17",
+      "text": "小周有一辆自行车。",
+      "legacy_assertion": {
+        "act": "assert",
+        "claim": [
+          "owns",
+          "小周",
+          "自行车1"
+        ]
+      },
+      "chosen_relation": "owns",
+      "category": "oewn-02837983-n",
+      "category_note": "fixed bicycle sense",
+      "bounded_candidate_assertion": {
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "assert",
+            "claim": [
+              "exists",
+              {
+                "?x": "candidates"
+              },
+              [
+                "and",
+                [
+                  "owns",
+                  "小周",
+                  "?x"
+                ],
+                [
+                  "instance_of",
+                  "?x",
+                  "oewn-02837983-n"
+                ]
+              ]
+            ]
+          },
+          "x-awlp-domains": "039739bb0749e0580372f2175fd77e14",
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        },
+        "id": 73,
+        "kind": "request",
+        "version": 1
+      },
+      "bounded_candidate_question": {
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "exists",
+              {
+                "?x": "candidates"
+              },
+              [
+                "and",
+                [
+                  "owns",
+                  "小周",
+                  "?x"
+                ],
+                [
+                  "instance_of",
+                  "?x",
+                  "oewn-02837983-n"
+                ]
+              ]
+            ]
+          },
+          "x-awlp-domains": "039739bb0749e0580372f2175fd77e14",
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        },
+        "id": 73,
+        "kind": "request",
+        "version": 1
+      },
+      "worlds": {
+        "support": {
+          "atoms": [
+            [
+              "owns",
+              "小周",
+              "候选甲"
+            ],
+            [
+              "instance_of",
+              "候选甲",
+              "oewn-02837983-n"
+            ],
+            [
+              "not",
+              [
+                "owns",
+                "小周",
+                "候选乙"
+              ]
+            ]
+          ],
+          "assert": {
+            "kind": "ack",
+            "context": 73,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          },
+          "ask": {
+            "kind": "ack",
+            "context": 73,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "local_0",
+                "local_1"
+              ]
+            }
+          },
+          "expected": "true"
+        },
+        "explicit_refutation": {
+          "atoms": [
+            [
+              "owns",
+              "小周",
+              "候选甲"
+            ],
+            [
+              "not",
+              [
+                "instance_of",
+                "候选甲",
+                "oewn-02837983-n"
+              ]
+            ],
+            [
+              "not",
+              [
+                "owns",
+                "小周",
+                "候选乙"
+              ]
+            ]
+          ],
+          "assert": {
+            "kind": "ack",
+            "context": 73,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          },
+          "ask": {
+            "kind": "ack",
+            "context": 73,
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "local_1",
+                "local_2"
+              ]
+            }
+          },
+          "expected": "false"
+        },
+        "missing_category_evidence": {
+          "atoms": [
+            [
+              "owns",
+              "小周",
+              "候选甲"
+            ],
+            [
+              "not",
+              [
+                "owns",
+                "小周",
+                "候选乙"
+              ]
+            ]
+          ],
+          "assert": {
+            "kind": "ack",
+            "context": 73,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          },
+          "ask": {
+            "kind": "ack",
+            "context": 73,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "instance_of",
+                  "候选甲",
+                  "oewn-02837983-n"
+                ]
+              ]
+            }
+          },
+          "expected": "unknown"
+        },
+        "conflicting_category_evidence": {
+          "atoms": [
+            [
+              "owns",
+              "小周",
+              "候选甲"
+            ],
+            [
+              "instance_of",
+              "候选甲",
+              "oewn-02837983-n"
+            ],
+            [
+              "not",
+              [
+                "instance_of",
+                "候选甲",
+                "oewn-02837983-n"
+              ]
+            ],
+            [
+              "not",
+              [
+                "owns",
+                "小周",
+                "候选乙"
+              ]
+            ]
+          ],
+          "assert": {
+            "kind": "ack",
+            "context": 73,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          },
+          "ask": {
+            "kind": "ack",
+            "context": 73,
+            "state": "both",
+            "value": {
+              "state": "both",
+              "support": [
+                "local_0",
+                "local_1"
+              ],
+              "refute": [
+                "local_2",
+                "local_3"
+              ]
+            }
+          },
+          "expected": "both"
+        },
+        "split_across_objects": {
+          "atoms": [
+            [
+              "owns",
+              "小周",
+              "候选甲"
+            ],
+            [
+              "not",
+              [
+                "instance_of",
+                "候选甲",
+                "oewn-02837983-n"
+              ]
+            ],
+            [
+              "not",
+              [
+                "owns",
+                "小周",
+                "候选乙"
+              ]
+            ],
+            [
+              "instance_of",
+              "候选乙",
+              "oewn-02837983-n"
+            ]
+          ],
+          "assert": {
+            "kind": "ack",
+            "context": 73,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          },
+          "ask": {
+            "kind": "ack",
+            "context": 73,
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "local_1",
+                "local_2"
+              ]
+            }
+          },
+          "expected": "false"
+        },
+        "no_witness_evidence": {
+          "atoms": [],
+          "assert": {
+            "kind": "ack",
+            "context": 73,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          },
+          "ask": {
+            "kind": "ack",
+            "context": 73,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "instance_of",
+                  "候选乙",
+                  "oewn-02837983-n"
+                ],
+                [
+                  "instance_of",
+                  "候选甲",
+                  "oewn-02837983-n"
+                ],
+                [
+                  "owns",
+                  "小周",
+                  "候选乙"
+                ],
+                [
+                  "owns",
+                  "小周",
+                  "候选甲"
+                ]
+              ]
+            }
+          },
+          "expected": "unknown"
+        },
+        "outside_witness": {
+          "atoms": [
+            [
+              "not",
+              [
+                "owns",
+                "小周",
+                "候选甲"
+              ]
+            ],
+            [
+              "not",
+              [
+                "owns",
+                "小周",
+                "候选乙"
+              ]
+            ],
+            [
+              "owns",
+              "小周",
+              "已知但未列入丙"
+            ],
+            [
+              "instance_of",
+              "已知但未列入丙",
+              "oewn-02837983-n"
+            ]
+          ],
+          "assert": {
+            "kind": "ack",
+            "context": 73,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          },
+          "ask": {
+            "kind": "ack",
+            "context": 73,
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "local_0",
+                "local_1"
+              ]
+            }
+          },
+          "expected": "false"
+        },
+        "two_witnesses": {
+          "atoms": [
+            [
+              "owns",
+              "小周",
+              "候选甲"
+            ],
+            [
+              "instance_of",
+              "候选甲",
+              "oewn-02837983-n"
+            ],
+            [
+              "owns",
+              "小周",
+              "候选乙"
+            ],
+            [
+              "instance_of",
+              "候选乙",
+              "oewn-02837983-n"
+            ]
+          ],
+          "assert": {
+            "kind": "ack",
+            "context": 73,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          },
+          "ask": {
+            "kind": "ack",
+            "context": 73,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "local_0",
+                "local_1"
+              ]
+            }
+          },
+          "expected": "true"
+        }
+      },
+      "legacy_wrong_kind": {
+        "atoms": [
+          [
+            "owns",
+            "小周",
+            "自行车1"
+          ],
+          [
+            "not",
+            [
+              "instance_of",
+              "自行车1",
+              "oewn-02837983-n"
+            ]
+          ],
+          [
+            "not",
+            [
+              "owns",
+              "小周",
+              "候选乙"
+            ]
+          ]
+        ],
+        "domains": {
+          "candidates": [
+            "自行车1",
+            "候选乙"
+          ]
+        },
+        "legacy": {
+          "kind": "ack",
+          "context": 73,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "local_0"
+            ]
+          }
+        },
+        "typed": {
+          "kind": "ack",
+          "context": 73,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "local_1",
+              "local_2"
+            ]
+          }
+        }
+      },
+      "outside_domain": {
+        "atoms": [
+          [
+            "not",
+            [
+              "owns",
+              "小周",
+              "候选甲"
+            ]
+          ],
+          [
+            "not",
+            [
+              "owns",
+              "小周",
+              "候选乙"
+            ]
+          ],
+          [
+            "owns",
+            "小周",
+            "已知但未列入丙"
+          ],
+          [
+            "instance_of",
+            "已知但未列入丙",
+            "oewn-02837983-n"
+          ]
+        ],
+        "scoped_answer": {
+          "kind": "ack",
+          "context": 73,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "local_0",
+              "local_1"
+            ]
+          }
+        },
+        "expanded_domains": {
+          "candidates": [
+            "候选甲",
+            "候选乙",
+            "已知但未列入丙"
+          ]
+        },
+        "old_claim_receipt_at_new_scope": {
+          "kind": "error",
+          "context": 73,
+          "detail": "domain-mismatch"
+        },
+        "new_query_for_expanded_scope": {
+          "kind": "ack",
+          "context": 73,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "local_2",
+              "local_3"
+            ]
+          }
+        }
+      },
+      "assertion_does_not_adopt_facts": {
+        "fresh_ground_claim": {
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "assert",
+              "claim": [
+                "and",
+                [
+                  "owns",
+                  "小周",
+                  "匿名新名"
+                ],
+                [
+                  "instance_of",
+                  "匿名新名",
+                  "oewn-02837983-n"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          },
+          "id": 73,
+          "kind": "request",
+          "version": 1
+        },
+        "fresh_claim_receipt": {
+          "kind": "ack",
+          "context": 73,
+          "state": "received",
+          "value": {
+            "act": "assert"
+          }
+        },
+        "subsequent_same_ground_question": {
+          "kind": "ack",
+          "context": 73,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "instance_of",
+                "匿名新名",
+                "oewn-02837983-n"
+              ],
+              [
+                "owns",
+                "小周",
+                "匿名新名"
+              ]
+            ]
+          }
+        },
+        "subsequent_bounded_question": {
+          "kind": "ack",
+          "context": 73,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "instance_of",
+                "候选乙",
+                "oewn-02837983-n"
+              ],
+              [
+                "instance_of",
+                "候选甲",
+                "oewn-02837983-n"
+              ],
+              [
+                "owns",
+                "小周",
+                "候选乙"
+              ],
+              [
+                "owns",
+                "小周",
+                "候选甲"
+              ]
+            ]
+          }
+        },
+        "wrong_fixed_name_atoms": [
+          [
+            "not",
+            [
+              "owns",
+              "小周",
+              "候选甲"
+            ]
+          ],
+          [
+            "not",
+            [
+              "owns",
+              "小周",
+              "候选乙"
+            ]
+          ],
+          [
+            "owns",
+            "小周",
+            "已知但未列入丙"
+          ],
+          [
+            "instance_of",
+            "已知但未列入丙",
+            "oewn-02837983-n"
+          ],
+          [
+            "not",
+            [
+              "owns",
+              "小周",
+              "匿名新名"
+            ]
+          ]
+        ],
+        "named_witness_refuted": {
+          "kind": "ack",
+          "context": 73,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "local_4"
+            ]
+          }
+        },
+        "some_witness_supported": {
+          "kind": "ack",
+          "context": 73,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "local_2",
+              "local_3"
+            ]
+          }
+        }
+      },
+      "indefinite_article_and_identity": {
+        "exactly_one_with_two_witnesses": {
+          "kind": "ack",
+          "context": 73,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "local_0",
+              "local_1",
+              "local_2",
+              "local_3"
+            ]
+          }
+        },
+        "exactly_one_with_two_labels_and_a_same_as_fact": {
+          "kind": "ack",
+          "context": 73,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "local_0",
+              "local_1",
+              "local_2",
+              "local_3"
+            ]
+          }
+        },
+        "same_as_fixture": [
+          [
+            "owns",
+            "小周",
+            "候选甲"
+          ],
+          [
+            "instance_of",
+            "候选甲",
+            "oewn-02837983-n"
+          ],
+          [
+            "owns",
+            "小周",
+            "候选乙"
+          ],
+          [
+            "instance_of",
+            "候选乙",
+            "oewn-02837983-n"
+          ],
+          [
+            "same_as",
+            "候选甲",
+            "候选乙"
+          ]
+        ]
+      },
+      "subtype_control": {
+        "taxonomy_only": [
+          [
+            "owns",
+            "小周",
+            "候选甲"
+          ],
+          [
+            "oewn_kind_of",
+            "oewn-03798315-n",
+            "oewn-02837983-n"
+          ],
+          [
+            "not",
+            [
+              "owns",
+              "小周",
+              "候选乙"
+            ]
+          ]
+        ],
+        "taxonomy_and_instance": [
+          [
+            "owns",
+            "小周",
+            "候选甲"
+          ],
+          [
+            "oewn_kind_of",
+            "oewn-03798315-n",
+            "oewn-02837983-n"
+          ],
+          [
+            "not",
+            [
+              "owns",
+              "小周",
+              "候选乙"
+            ]
+          ],
+          [
+            "instance_of",
+            "候选甲",
+            "oewn-03798315-n"
+          ]
+        ],
+        "taxonomy_only_without_membership": {
+          "kind": "ack",
+          "context": 73,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "instance_of",
+                "候选甲",
+                "oewn-02837983-n"
+              ],
+              [
+                "instance_of",
+                "候选甲",
+                "oewn-03798315-n"
+              ]
+            ]
+          }
+        },
+        "direct_type_query_on_subtype_instance": {
+          "kind": "ack",
+          "context": 73,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "instance_of",
+                "候选甲",
+                "oewn-02837983-n"
+              ]
+            ]
+          }
+        },
+        "explicit_subtype_bridge": [
+          "and",
+          [
+            "owns",
+            "小周",
+            "?x"
+          ],
+          [
+            "or",
+            [
+              "instance_of",
+              "?x",
+              "oewn-02837983-n"
+            ],
+            [
+              "and",
+              [
+                "instance_of",
+                "?x",
+                "oewn-03798315-n"
+              ],
+              [
+                "oewn_kind_of",
+                "oewn-03798315-n",
+                "oewn-02837983-n"
+              ]
+            ]
+          ]
+        ],
+        "explicit_subtype_bridge_result": {
+          "kind": "ack",
+          "context": 73,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "local_0",
+              "local_1",
+              "local_3"
+            ]
+          }
+        }
+      },
+      "undeclared_domain_error": "variables must bind to declared finite domains",
+      "admit_unqualified": false
+    }
+  ],
+  "promoted_cases": 0,
+  "readings": {
+    "03-17": "The present hospital contains at least one pharmacy room or staffed dispensing location. A context-defined class avoids assuming retail service from the lookup label 药房.",
+    "10-17": "The present farm contains at least one storage building or space. The COW entries for 仓库 denote a narrower farm outbuilding and a regional warehouse term. A context-defined class avoids imposing both.",
+    "12-17": "On the ordinary has-a-bike reading, Xiao Zhou owns at least one bicycle. Physical custody, if intended, uses holds and needs independent evidence. The bicycle sense is fixed; ownership does not say that the owner currently carries it."
+  },
+  "required_semantics": [
+    "Represent a positive open existential as a statement with a bound anonymous witness. Attach the relevant typed relation to that same witness and retain source and message scope.",
+    "Alternatively, define fresh existential witness handles with scope, freshness and no implied uniqueness or list completeness. Do not count multiple fresh names as known distinct entities, or presume that absence from the enumerated roster refutes the claim.",
+    "Use a context-defined class, or a vetted sense with the intended scope, for pharmacy and storage. Category-to-category links remain separate from instance evidence.",
+    "Keep transport receipt separate from evidentiary adoption. A closed-domain claim is exact only when complete scope is expressly agreed; the frozen utterances supply no such scope."
+  ]
+}

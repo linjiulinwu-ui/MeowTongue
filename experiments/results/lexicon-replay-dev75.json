@@ -1,0 +1,67 @@
+{
+  "version": "0.2.0.dev75",
+  "date": "2026-12-02",
+  "seed": null,
+  "model": "local AWLP reference engine",
+  "command": [
+    "python",
+    "runs/language-dev75/verify_replay.py"
+  ],
+  "volume": {
+    "numerator": 8868,
+    "denominator": 69000,
+    "percent": 12.852174,
+    "reached_gates": [
+      10
+    ],
+    "audited_gates": [
+      10
+    ],
+    "pending_gates": []
+  },
+  "logic_quality_gate": {
+    "numerator": 39,
+    "denominator": 240,
+    "percent": 16.25,
+    "reached_gates": [
+      10
+    ],
+    "audited_gates": [
+      10
+    ],
+    "pending_gates": []
+  },
+  "old_nouns_preserved": 7139,
+  "reproduced_evidence_evaluations": 43290,
+  "reproduced_sampled_wav_hashes": 40,
+  "qualification_review": {
+    "count_by_shard": {
+      "nature": 379,
+      "tools": 293,
+      "society": 322,
+      "polysemy": 35
+    },
+    "combined_candidate_count": 8868,
+    "checks": {
+      "canonical labels": 8868,
+      "source sense IDs": 8658,
+      "reviewed definitions": 8658,
+      "source definitions (n)": 8168,
+      "source definitions (v)": 490
+    },
+    "retained_source_labels": [
+      {
+        "sense": "oewn-03584868-n",
+        "label": "间层",
+        "editorial_label": "材料夹层"
+      },
+      {
+        "sense": "oewn-02775873-n",
+        "label": "折流板",
+        "editorial_label": "流控隔板"
+      }
+    ],
+    "source_review_sha256": "471eb290ed469b2ac178b080995c6ec81f67cb27cdf43adcfe88f65ae4aa88f7"
+  },
+  "dialogue_sha256": "a31d168848d82eacdaaa28101348cf64a28adb9a88f4493fac467ed62a0f92be"
+}

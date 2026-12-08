@@ -1,0 +1,224 @@
+{
+  "version": "0.2.0.dev46",
+  "python": "3.13.7",
+  "platform": "Windows",
+  "relations": 133,
+  "groups": 15,
+  "acts": 9,
+  "lexicon_fingerprint": "b33b0d0704e951475ba749e2621bcaf8",
+  "index": {
+    "edition": "2025",
+    "source_url": "https://en-word.net/downloads/english-wordnet-2025.xml.gz",
+    "source_sha256": "9ca6d1dcb75f822fdd66617f7d9da48142ace38dd544d6ad5e2feca1674ad3fe",
+    "concepts": 107519,
+    "lemmas": 127311,
+    "lemma_concept_pairs": 185129,
+    "hypernym_edges": 88075,
+    "overlays": [
+      {
+        "language": "cmn-Hans",
+        "package": "omw-cmn",
+        "version": "2.0",
+        "sha256": "7d07af60a6ced0cedc4ca114d0b60a796d3f138df0f3be21f6322e53d004e91c",
+        "source_url": "https://github.com/omwn/omw-data/releases/download/v2.0/omw-cmn-2.0.tar.xz",
+        "lemmas": 58020,
+        "concepts": 38878,
+        "lemma_concept_pairs": 75943,
+        "source_pairs": 79797,
+        "mapped_source_pairs": 75943
+      },
+      {
+        "language": "ja",
+        "package": "omw-ja",
+        "version": "2.0",
+        "sha256": "dd9d1ee444d5877298083706f011fde4159f3e10cfe48b95f1c334a2a385af44",
+        "source_url": "https://github.com/omwn/omw-data/releases/download/v2.0/omw-ja-2.0.tar.xz",
+        "lemmas": 86098,
+        "concepts": 50818,
+        "lemma_concept_pairs": 150500,
+        "source_pairs": 158069,
+        "mapped_source_pairs": 150500
+      },
+      {
+        "language": "es",
+        "package": "omw-es",
+        "version": "2.0",
+        "sha256": "d8450d42885cd51f3db39fe64219a7a003eeb432b4caa00428285fe6ab224303",
+        "source_url": "https://github.com/omwn/omw-data/releases/download/v2.0/omw-es-2.0.tar.xz",
+        "lemmas": 70167,
+        "concepts": 67827,
+        "lemma_concept_pairs": 124081,
+        "source_pairs": 145641,
+        "mapped_source_pairs": 124081
+      }
+    ]
+  },
+  "cross_language_drafts": {
+    "en": {
+      "label": "cat",
+      "body": {
+        "act": "ask",
+        "ask": [
+          "oewn_kind_of",
+          "oewn-02124272-n",
+          "oewn-01864419-n"
+        ]
+      },
+      "canonical_sha256": "b5fe2788ddb4da50fef589d37b7279f20b5490df60d5c359b75eda48560d7b64"
+    },
+    "cmn-Hans": {
+      "label": "猫",
+      "body": {
+        "act": "ask",
+        "ask": [
+          "oewn_kind_of",
+          "oewn-02124272-n",
+          "oewn-01864419-n"
+        ]
+      },
+      "canonical_sha256": "b5fe2788ddb4da50fef589d37b7279f20b5490df60d5c359b75eda48560d7b64"
+    },
+    "ja": {
+      "label": "ネコ",
+      "body": {
+        "act": "ask",
+        "ask": [
+          "oewn_kind_of",
+          "oewn-02124272-n",
+          "oewn-01864419-n"
+        ]
+      },
+      "canonical_sha256": "b5fe2788ddb4da50fef589d37b7279f20b5490df60d5c359b75eda48560d7b64"
+    },
+    "es": {
+      "label": "gato",
+      "body": {
+        "act": "ask",
+        "ask": [
+          "oewn_kind_of",
+          "oewn-02124272-n",
+          "oewn-01864419-n"
+        ]
+      },
+      "canonical_sha256": "b5fe2788ddb4da50fef589d37b7279f20b5490df60d5c359b75eda48560d7b64"
+    }
+  },
+  "recorded_exchanges": [
+    {
+      "sent": {
+        "version": 1,
+        "id": 101,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "干燥锁",
+              "cover_A",
+              "operator_A",
+              "press_A"
+            ],
+            "define": [
+              {
+                "body": [
+                  "and",
+                  [
+                    "wet",
+                    "?cover"
+                  ],
+                  [
+                    "not",
+                    [
+                      "authorized",
+                      "?operator",
+                      "start",
+                      "?device"
+                    ]
+                  ]
+                ],
+                "name": "干燥锁",
+                "params": [
+                  "?cover",
+                  "?operator",
+                  "?device"
+                ]
+              }
+            ],
+            "with": [
+              [
+                "not",
+                [
+                  "authorized",
+                  "operator_A",
+                  "start",
+                  "press_A"
+                ]
+              ]
+            ]
+          },
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "received": {
+        "version": 1,
+        "id": 2941914309,
+        "kind": "ack",
+        "fields": {
+          "context": 101,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "cover-reading",
+              "local-moisture-limit",
+              "premise:0"
+            ]
+          }
+        }
+      },
+      "request_audio_seconds": 211.86,
+      "reply_audio_seconds": 50.82
+    },
+    {
+      "sent": {
+        "version": 1,
+        "id": 102,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "oewn_kind_of",
+              "oewn-02124272-n",
+              "oewn-01864419-n"
+            ]
+          },
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "received": {
+        "version": 1,
+        "id": 3140888334,
+        "kind": "ack",
+        "fields": {
+          "context": 102,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "oewn2025:oewn-01864419-n",
+              "oewn2025:oewn-01889397-n",
+              "oewn2025:oewn-02077948-n",
+              "oewn2025:oewn-02123649-n",
+              "oewn2025:oewn-02124272-n"
+            ]
+          }
+        }
+      },
+      "request_audio_seconds": 124.74,
+      "reply_audio_seconds": 42.9
+    }
+  ]
+}

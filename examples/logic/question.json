@@ -1,0 +1,9 @@
+{
+  "version": 1, "id": 40, "kind": "request",
+  "fields": {
+    "action": "logic.ask/1",
+    "value": {
+      "ask": ["and", ["reachable", "hub", "lab"], ["authorized", "lab"], ["not", ["closed", "lab"]]]
+    }
+  }
+}

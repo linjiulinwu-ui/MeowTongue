@@ -1,0 +1,7000 @@
+{
+  "version": "0.2.0.dev94",
+  "date": "2026-12-04",
+  "seed": null,
+  "model": "offline AWLP dev77 reference engine",
+  "model_tokens": null,
+  "receiver_version": "0.2.0.dev77",
+  "sessions": {
+    "01-09": {
+      "receipt": {
+        "version": 1,
+        "id": 1876922883,
+        "kind": "ack",
+        "fields": {
+          "context": 9401,
+          "value": {
+            "act": "assert"
+          },
+          "state": "received"
+        }
+      },
+      "checks": {
+        "promise-only": {
+          "version": 1,
+          "id": 4041098733,
+          "kind": "ack",
+          "fields": {
+            "context": 9402,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "本次还钥匙"
+                    ],
+                    [
+                      "during",
+                      "本次还钥匙",
+                      "这次发话所在地的晚上"
+                    ],
+                    [
+                      "happens",
+                      "本次还钥匙"
+                    ],
+                    [
+                      "instance_of",
+                      "本次还钥匙",
+                      "归还"
+                    ],
+                    [
+                      "patient_of",
+                      "双方所指钥匙",
+                      "本次还钥匙"
+                    ],
+                    [
+                      "result_of",
+                      "小林接收指定钥匙的确认",
+                      "本次还钥匙"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "action-without-promise-record": {
+          "version": 1,
+          "id": 970459440,
+          "kind": "ack",
+          "fields": {
+            "context": 9402,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "promises",
+                      "本句说话者",
+                      "本句受话方",
+                      "awlp-commitment/1:{\"goal\":[\"and\",[\"happens\",\"本次还钥匙\"],[\"agent_of\",\"本句说话者\",\"本次还钥匙\"],[\"instance_of\",\"本次还钥匙\",\"归还\"],[\"patient_of\",\"双方所指钥匙\",\"本次还钥匙\"],[\"result_of\",\"小林接收指定钥匙的确认\",\"本次还钥匙\"],[\"during\",\"本次还钥匙\",\"这次发话所在地的晚上\"]]}"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1",
+                    "local-2",
+                    "local-3",
+                    "local-4",
+                    "local-5",
+                    "local-6"
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "matching-party-and-action": {
+          "version": 1,
+          "id": 2587887719,
+          "kind": "ack",
+          "fields": {
+            "context": 9402,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "true",
+                  "support": [
+                    "local-2",
+                    "local-3",
+                    "local-4",
+                    "local-5",
+                    "local-6",
+                    "local-7"
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "different-recipient": {
+          "version": 1,
+          "id": 4226413055,
+          "kind": "ack",
+          "fields": {
+            "context": 9402,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "promises",
+                      "本句说话者",
+                      "本句受话方",
+                      "awlp-commitment/1:{\"goal\":[\"and\",[\"happens\",\"本次还钥匙\"],[\"agent_of\",\"本句说话者\",\"本次还钥匙\"],[\"instance_of\",\"本次还钥匙\",\"归还\"],[\"patient_of\",\"双方所指钥匙\",\"本次还钥匙\"],[\"result_of\",\"小林接收指定钥匙的确认\",\"本次还钥匙\"],[\"during\",\"本次还钥匙\",\"这次发话所在地的晚上\"]]}"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "本次还钥匙"
+                    ],
+                    [
+                      "during",
+                      "本次还钥匙",
+                      "这次发话所在地的晚上"
+                    ],
+                    [
+                      "happens",
+                      "本次还钥匙"
+                    ],
+                    [
+                      "instance_of",
+                      "本次还钥匙",
+                      "归还"
+                    ],
+                    [
+                      "patient_of",
+                      "双方所指钥匙",
+                      "本次还钥匙"
+                    ],
+                    [
+                      "result_of",
+                      "小林接收指定钥匙的确认",
+                      "本次还钥匙"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "promise-denied": {
+          "version": 1,
+          "id": 2455921177,
+          "kind": "ack",
+          "fields": {
+            "context": 9402,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "false",
+                  "refute": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "本次还钥匙"
+                    ],
+                    [
+                      "during",
+                      "本次还钥匙",
+                      "这次发话所在地的晚上"
+                    ],
+                    [
+                      "happens",
+                      "本次还钥匙"
+                    ],
+                    [
+                      "instance_of",
+                      "本次还钥匙",
+                      "归还"
+                    ],
+                    [
+                      "patient_of",
+                      "双方所指钥匙",
+                      "本次还钥匙"
+                    ],
+                    [
+                      "result_of",
+                      "小林接收指定钥匙的确认",
+                      "本次还钥匙"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "promise-disputed": {
+          "version": 1,
+          "id": 2080230266,
+          "kind": "ack",
+          "fields": {
+            "context": 9402,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "both",
+                  "support": [
+                    "local-1"
+                  ],
+                  "refute": [
+                    "local-2"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "本次还钥匙"
+                    ],
+                    [
+                      "during",
+                      "本次还钥匙",
+                      "这次发话所在地的晚上"
+                    ],
+                    [
+                      "happens",
+                      "本次还钥匙"
+                    ],
+                    [
+                      "instance_of",
+                      "本次还钥匙",
+                      "归还"
+                    ],
+                    [
+                      "patient_of",
+                      "双方所指钥匙",
+                      "本次还钥匙"
+                    ],
+                    [
+                      "result_of",
+                      "小林接收指定钥匙的确认",
+                      "本次还钥匙"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "missing-action-scope": {
+          "version": 1,
+          "id": 506496944,
+          "kind": "ack",
+          "fields": {
+            "context": 9402,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "during",
+                      "本次还钥匙",
+                      "这次发话所在地的晚上"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "action-explicitly-ruled-out": {
+          "version": 1,
+          "id": 2216705967,
+          "kind": "ack",
+          "fields": {
+            "context": 9402,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "false",
+                  "refute": [
+                    "local-7"
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "action-disputed": {
+          "version": 1,
+          "id": 4071797618,
+          "kind": "ack",
+          "fields": {
+            "context": 9402,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "both",
+                  "support": [
+                    "local-2",
+                    "local-3",
+                    "local-4",
+                    "local-5",
+                    "local-6",
+                    "local-7"
+                  ],
+                  "refute": [
+                    "local-8"
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "evidence-absent": {
+          "version": 1,
+          "id": 2836898258,
+          "kind": "ack",
+          "fields": {
+            "context": 9402,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "promises",
+                      "本句说话者",
+                      "本句受话方",
+                      "awlp-commitment/1:{\"goal\":[\"and\",[\"happens\",\"本次还钥匙\"],[\"agent_of\",\"本句说话者\",\"本次还钥匙\"],[\"instance_of\",\"本次还钥匙\",\"归还\"],[\"patient_of\",\"双方所指钥匙\",\"本次还钥匙\"],[\"result_of\",\"小林接收指定钥匙的确认\",\"本次还钥匙\"],[\"during\",\"本次还钥匙\",\"这次发话所在地的晚上\"]]}"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "本次还钥匙"
+                    ],
+                    [
+                      "during",
+                      "本次还钥匙",
+                      "这次发话所在地的晚上"
+                    ],
+                    [
+                      "happens",
+                      "本次还钥匙"
+                    ],
+                    [
+                      "instance_of",
+                      "本次还钥匙",
+                      "归还"
+                    ],
+                    [
+                      "patient_of",
+                      "双方所指钥匙",
+                      "本次还钥匙"
+                    ],
+                    [
+                      "result_of",
+                      "小林接收指定钥匙的确认",
+                      "本次还钥匙"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "scope-refusal": {
+          "version": 1,
+          "id": 2896127665,
+          "kind": "error",
+          "fields": {
+            "context": 9402,
+            "detail": "domain-mismatch"
+          }
+        }
+      }
+    },
+    "02-09": {
+      "receipt": {
+        "version": 1,
+        "id": 3403411145,
+        "kind": "ack",
+        "fields": {
+          "context": 9403,
+          "value": {
+            "act": "assert"
+          },
+          "state": "received"
+        }
+      },
+      "checks": {
+        "promise-only": {
+          "version": 1,
+          "id": 3173768179,
+          "kind": "ack",
+          "fields": {
+            "context": 9404,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "本次电话"
+                    ],
+                    [
+                      "before",
+                      "所指人的本次抵达",
+                      "本次电话"
+                    ],
+                    [
+                      "during",
+                      "本次电话",
+                      "本次抵达后的约定紧接时间窗"
+                    ],
+                    [
+                      "happens",
+                      "本次电话"
+                    ],
+                    [
+                      "instance_of",
+                      "本次电话",
+                      "拨出电话"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "所指人的本次抵达"
+                    ],
+                    [
+                      "happens",
+                      "所指人的本次抵达"
+                    ],
+                    [
+                      "located",
+                      "所指人的本次抵达",
+                      "本次行程的酒店"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "条件已发生"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "action-without-promise-record": {
+          "version": 1,
+          "id": 960298388,
+          "kind": "ack",
+          "fields": {
+            "context": 9404,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "promises",
+                      "本句说话者",
+                      "本句受话方",
+                      "awlp-commitment/1:{\"goal\":[\"and\",[\"happens\",\"本次电话\"],[\"agent_of\",\"本句说话者\",\"本次电话\"],[\"instance_of\",\"本次电话\",\"拨出电话\"],[\"before\",\"所指人的本次抵达\",\"本次电话\"],[\"during\",\"本次电话\",\"本次抵达后的约定紧接时间窗\"]],\"when\":[\"and\",[\"happens\",\"所指人的本次抵达\"],[\"agent_of\",\"本句说话者\",\"所指人的本次抵达\"],[\"located\",\"所指人的本次抵达\",\"本次行程的酒店\"]]}"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1",
+                    "local-2",
+                    "local-3",
+                    "local-4",
+                    "local-5"
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "所指人的本次抵达"
+                    ],
+                    [
+                      "happens",
+                      "所指人的本次抵达"
+                    ],
+                    [
+                      "located",
+                      "所指人的本次抵达",
+                      "本次行程的酒店"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "条件已发生"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "matching-party-and-action": {
+          "version": 1,
+          "id": 2760597362,
+          "kind": "ack",
+          "fields": {
+            "context": 9404,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "true",
+                  "support": [
+                    "local-2",
+                    "local-3",
+                    "local-4",
+                    "local-5",
+                    "local-6"
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                },
+                {
+                  "state": "true",
+                  "support": [
+                    "local-7",
+                    "local-8",
+                    "local-9"
+                  ],
+                  "bind": {
+                    "?check": "条件已发生"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "different-recipient": {
+          "version": 1,
+          "id": 2842737307,
+          "kind": "ack",
+          "fields": {
+            "context": 9404,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "promises",
+                      "本句说话者",
+                      "本句受话方",
+                      "awlp-commitment/1:{\"goal\":[\"and\",[\"happens\",\"本次电话\"],[\"agent_of\",\"本句说话者\",\"本次电话\"],[\"instance_of\",\"本次电话\",\"拨出电话\"],[\"before\",\"所指人的本次抵达\",\"本次电话\"],[\"during\",\"本次电话\",\"本次抵达后的约定紧接时间窗\"]],\"when\":[\"and\",[\"happens\",\"所指人的本次抵达\"],[\"agent_of\",\"本句说话者\",\"所指人的本次抵达\"],[\"located\",\"所指人的本次抵达\",\"本次行程的酒店\"]]}"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "本次电话"
+                    ],
+                    [
+                      "before",
+                      "所指人的本次抵达",
+                      "本次电话"
+                    ],
+                    [
+                      "during",
+                      "本次电话",
+                      "本次抵达后的约定紧接时间窗"
+                    ],
+                    [
+                      "happens",
+                      "本次电话"
+                    ],
+                    [
+                      "instance_of",
+                      "本次电话",
+                      "拨出电话"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "所指人的本次抵达"
+                    ],
+                    [
+                      "happens",
+                      "所指人的本次抵达"
+                    ],
+                    [
+                      "located",
+                      "所指人的本次抵达",
+                      "本次行程的酒店"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "条件已发生"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "promise-denied": {
+          "version": 1,
+          "id": 1273041788,
+          "kind": "ack",
+          "fields": {
+            "context": 9404,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "false",
+                  "refute": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "本次电话"
+                    ],
+                    [
+                      "before",
+                      "所指人的本次抵达",
+                      "本次电话"
+                    ],
+                    [
+                      "during",
+                      "本次电话",
+                      "本次抵达后的约定紧接时间窗"
+                    ],
+                    [
+                      "happens",
+                      "本次电话"
+                    ],
+                    [
+                      "instance_of",
+                      "本次电话",
+                      "拨出电话"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "所指人的本次抵达"
+                    ],
+                    [
+                      "happens",
+                      "所指人的本次抵达"
+                    ],
+                    [
+                      "located",
+                      "所指人的本次抵达",
+                      "本次行程的酒店"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "条件已发生"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "promise-disputed": {
+          "version": 1,
+          "id": 491970027,
+          "kind": "ack",
+          "fields": {
+            "context": 9404,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "both",
+                  "support": [
+                    "local-1"
+                  ],
+                  "refute": [
+                    "local-2"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "本次电话"
+                    ],
+                    [
+                      "before",
+                      "所指人的本次抵达",
+                      "本次电话"
+                    ],
+                    [
+                      "during",
+                      "本次电话",
+                      "本次抵达后的约定紧接时间窗"
+                    ],
+                    [
+                      "happens",
+                      "本次电话"
+                    ],
+                    [
+                      "instance_of",
+                      "本次电话",
+                      "拨出电话"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "所指人的本次抵达"
+                    ],
+                    [
+                      "happens",
+                      "所指人的本次抵达"
+                    ],
+                    [
+                      "located",
+                      "所指人的本次抵达",
+                      "本次行程的酒店"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "条件已发生"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "missing-action-scope": {
+          "version": 1,
+          "id": 1782997388,
+          "kind": "ack",
+          "fields": {
+            "context": 9404,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "during",
+                      "本次电话",
+                      "本次抵达后的约定紧接时间窗"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "所指人的本次抵达"
+                    ],
+                    [
+                      "happens",
+                      "所指人的本次抵达"
+                    ],
+                    [
+                      "located",
+                      "所指人的本次抵达",
+                      "本次行程的酒店"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "条件已发生"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "action-explicitly-ruled-out": {
+          "version": 1,
+          "id": 1326214680,
+          "kind": "ack",
+          "fields": {
+            "context": 9404,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "false",
+                  "refute": [
+                    "local-6"
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "所指人的本次抵达"
+                    ],
+                    [
+                      "happens",
+                      "所指人的本次抵达"
+                    ],
+                    [
+                      "located",
+                      "所指人的本次抵达",
+                      "本次行程的酒店"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "条件已发生"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "action-disputed": {
+          "version": 1,
+          "id": 1635107892,
+          "kind": "ack",
+          "fields": {
+            "context": 9404,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "both",
+                  "support": [
+                    "local-2",
+                    "local-3",
+                    "local-4",
+                    "local-5",
+                    "local-6"
+                  ],
+                  "refute": [
+                    "local-7"
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "所指人的本次抵达"
+                    ],
+                    [
+                      "happens",
+                      "所指人的本次抵达"
+                    ],
+                    [
+                      "located",
+                      "所指人的本次抵达",
+                      "本次行程的酒店"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "条件已发生"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "evidence-absent": {
+          "version": 1,
+          "id": 437801502,
+          "kind": "ack",
+          "fields": {
+            "context": 9404,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "promises",
+                      "本句说话者",
+                      "本句受话方",
+                      "awlp-commitment/1:{\"goal\":[\"and\",[\"happens\",\"本次电话\"],[\"agent_of\",\"本句说话者\",\"本次电话\"],[\"instance_of\",\"本次电话\",\"拨出电话\"],[\"before\",\"所指人的本次抵达\",\"本次电话\"],[\"during\",\"本次电话\",\"本次抵达后的约定紧接时间窗\"]],\"when\":[\"and\",[\"happens\",\"所指人的本次抵达\"],[\"agent_of\",\"本句说话者\",\"所指人的本次抵达\"],[\"located\",\"所指人的本次抵达\",\"本次行程的酒店\"]]}"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "本次电话"
+                    ],
+                    [
+                      "before",
+                      "所指人的本次抵达",
+                      "本次电话"
+                    ],
+                    [
+                      "during",
+                      "本次电话",
+                      "本次抵达后的约定紧接时间窗"
+                    ],
+                    [
+                      "happens",
+                      "本次电话"
+                    ],
+                    [
+                      "instance_of",
+                      "本次电话",
+                      "拨出电话"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "所指人的本次抵达"
+                    ],
+                    [
+                      "happens",
+                      "所指人的本次抵达"
+                    ],
+                    [
+                      "located",
+                      "所指人的本次抵达",
+                      "本次行程的酒店"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "条件已发生"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "trigger-without-action": {
+          "version": 1,
+          "id": 1503737144,
+          "kind": "ack",
+          "fields": {
+            "context": 9404,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "本次电话"
+                    ],
+                    [
+                      "before",
+                      "所指人的本次抵达",
+                      "本次电话"
+                    ],
+                    [
+                      "during",
+                      "本次电话",
+                      "本次抵达后的约定紧接时间窗"
+                    ],
+                    [
+                      "happens",
+                      "本次电话"
+                    ],
+                    [
+                      "instance_of",
+                      "本次电话",
+                      "拨出电话"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                },
+                {
+                  "state": "true",
+                  "support": [
+                    "local-2",
+                    "local-3",
+                    "local-4"
+                  ],
+                  "bind": {
+                    "?check": "条件已发生"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "trigger-ruled-out": {
+          "version": 1,
+          "id": 4288526031,
+          "kind": "ack",
+          "fields": {
+            "context": 9404,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "本次电话"
+                    ],
+                    [
+                      "before",
+                      "所指人的本次抵达",
+                      "本次电话"
+                    ],
+                    [
+                      "during",
+                      "本次电话",
+                      "本次抵达后的约定紧接时间窗"
+                    ],
+                    [
+                      "happens",
+                      "本次电话"
+                    ],
+                    [
+                      "instance_of",
+                      "本次电话",
+                      "拨出电话"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                },
+                {
+                  "state": "false",
+                  "refute": [
+                    "local-4"
+                  ],
+                  "bind": {
+                    "?check": "条件已发生"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "unanchored-trigger": {
+          "version": 1,
+          "id": 859398484,
+          "kind": "ack",
+          "fields": {
+            "context": 9404,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "本次电话"
+                    ],
+                    [
+                      "before",
+                      "所指人的本次抵达",
+                      "本次电话"
+                    ],
+                    [
+                      "during",
+                      "本次电话",
+                      "本次抵达后的约定紧接时间窗"
+                    ],
+                    [
+                      "happens",
+                      "本次电话"
+                    ],
+                    [
+                      "instance_of",
+                      "本次电话",
+                      "拨出电话"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "located",
+                      "所指人的本次抵达",
+                      "本次行程的酒店"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "条件已发生"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "scope-refusal": {
+          "version": 1,
+          "id": 3012498643,
+          "kind": "error",
+          "fields": {
+            "context": 9404,
+            "detail": "domain-mismatch"
+          }
+        }
+      }
+    },
+    "03-09": {
+      "receipt": {
+        "version": 1,
+        "id": 4063527529,
+        "kind": "ack",
+        "fields": {
+          "context": 9405,
+          "value": {
+            "act": "assert"
+          },
+          "state": "received"
+        }
+      },
+      "checks": {
+        "promise-only": {
+          "version": 1,
+          "id": 1931942600,
+          "kind": "ack",
+          "fields": {
+            "context": 9406,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "本人本次到诊室"
+                    ],
+                    [
+                      "happens",
+                      "本人本次到诊室"
+                    ],
+                    [
+                      "instance_of",
+                      "本人本次到诊室",
+                      "抵达"
+                    ],
+                    [
+                      "located",
+                      "本人本次到诊室",
+                      "此次排期所指诊室"
+                    ],
+                    [
+                      "occurs_at",
+                      "本人本次到诊室",
+                      1796604600
+                    ],
+                    [
+                      "scheduled_for",
+                      "双方确认的此次就诊",
+                      1796605200
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "action-without-promise-record": {
+          "version": 1,
+          "id": 4104641542,
+          "kind": "ack",
+          "fields": {
+            "context": 9406,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "promises",
+                      "本句说话者",
+                      "本句受话方",
+                      "awlp-commitment/1:{\"goal\":[\"and\",[\"happens\",\"本人本次到诊室\"],[\"agent_of\",\"本句说话者\",\"本人本次到诊室\"],[\"instance_of\",\"本人本次到诊室\",\"抵达\"],[\"located\",\"本人本次到诊室\",\"此次排期所指诊室\"],[\"scheduled_for\",\"双方确认的此次就诊\",1796605200],[\"occurs_at\",\"本人本次到诊室\",1796604600]]}"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1",
+                    "local-2",
+                    "local-3",
+                    "local-4",
+                    "local-5",
+                    "local-6"
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "matching-party-and-action": {
+          "version": 1,
+          "id": 1445936728,
+          "kind": "ack",
+          "fields": {
+            "context": 9406,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "true",
+                  "support": [
+                    "local-2",
+                    "local-3",
+                    "local-4",
+                    "local-5",
+                    "local-6",
+                    "local-7"
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "different-recipient": {
+          "version": 1,
+          "id": 745471664,
+          "kind": "ack",
+          "fields": {
+            "context": 9406,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "promises",
+                      "本句说话者",
+                      "本句受话方",
+                      "awlp-commitment/1:{\"goal\":[\"and\",[\"happens\",\"本人本次到诊室\"],[\"agent_of\",\"本句说话者\",\"本人本次到诊室\"],[\"instance_of\",\"本人本次到诊室\",\"抵达\"],[\"located\",\"本人本次到诊室\",\"此次排期所指诊室\"],[\"scheduled_for\",\"双方确认的此次就诊\",1796605200],[\"occurs_at\",\"本人本次到诊室\",1796604600]]}"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "本人本次到诊室"
+                    ],
+                    [
+                      "happens",
+                      "本人本次到诊室"
+                    ],
+                    [
+                      "instance_of",
+                      "本人本次到诊室",
+                      "抵达"
+                    ],
+                    [
+                      "located",
+                      "本人本次到诊室",
+                      "此次排期所指诊室"
+                    ],
+                    [
+                      "occurs_at",
+                      "本人本次到诊室",
+                      1796604600
+                    ],
+                    [
+                      "scheduled_for",
+                      "双方确认的此次就诊",
+                      1796605200
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "promise-denied": {
+          "version": 1,
+          "id": 1867860938,
+          "kind": "ack",
+          "fields": {
+            "context": 9406,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "false",
+                  "refute": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "本人本次到诊室"
+                    ],
+                    [
+                      "happens",
+                      "本人本次到诊室"
+                    ],
+                    [
+                      "instance_of",
+                      "本人本次到诊室",
+                      "抵达"
+                    ],
+                    [
+                      "located",
+                      "本人本次到诊室",
+                      "此次排期所指诊室"
+                    ],
+                    [
+                      "occurs_at",
+                      "本人本次到诊室",
+                      1796604600
+                    ],
+                    [
+                      "scheduled_for",
+                      "双方确认的此次就诊",
+                      1796605200
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "promise-disputed": {
+          "version": 1,
+          "id": 4293278794,
+          "kind": "ack",
+          "fields": {
+            "context": 9406,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "both",
+                  "support": [
+                    "local-1"
+                  ],
+                  "refute": [
+                    "local-2"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "本人本次到诊室"
+                    ],
+                    [
+                      "happens",
+                      "本人本次到诊室"
+                    ],
+                    [
+                      "instance_of",
+                      "本人本次到诊室",
+                      "抵达"
+                    ],
+                    [
+                      "located",
+                      "本人本次到诊室",
+                      "此次排期所指诊室"
+                    ],
+                    [
+                      "occurs_at",
+                      "本人本次到诊室",
+                      1796604600
+                    ],
+                    [
+                      "scheduled_for",
+                      "双方确认的此次就诊",
+                      1796605200
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "missing-action-scope": {
+          "version": 1,
+          "id": 2654286160,
+          "kind": "ack",
+          "fields": {
+            "context": 9406,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "occurs_at",
+                      "本人本次到诊室",
+                      1796604600
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "action-explicitly-ruled-out": {
+          "version": 1,
+          "id": 1365860880,
+          "kind": "ack",
+          "fields": {
+            "context": 9406,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "false",
+                  "refute": [
+                    "local-7"
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "action-disputed": {
+          "version": 1,
+          "id": 2004381347,
+          "kind": "ack",
+          "fields": {
+            "context": 9406,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "both",
+                  "support": [
+                    "local-2",
+                    "local-3",
+                    "local-4",
+                    "local-5",
+                    "local-6",
+                    "local-7"
+                  ],
+                  "refute": [
+                    "local-8"
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "evidence-absent": {
+          "version": 1,
+          "id": 2135316656,
+          "kind": "ack",
+          "fields": {
+            "context": 9406,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "promises",
+                      "本句说话者",
+                      "本句受话方",
+                      "awlp-commitment/1:{\"goal\":[\"and\",[\"happens\",\"本人本次到诊室\"],[\"agent_of\",\"本句说话者\",\"本人本次到诊室\"],[\"instance_of\",\"本人本次到诊室\",\"抵达\"],[\"located\",\"本人本次到诊室\",\"此次排期所指诊室\"],[\"scheduled_for\",\"双方确认的此次就诊\",1796605200],[\"occurs_at\",\"本人本次到诊室\",1796604600]]}"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "本人本次到诊室"
+                    ],
+                    [
+                      "happens",
+                      "本人本次到诊室"
+                    ],
+                    [
+                      "instance_of",
+                      "本人本次到诊室",
+                      "抵达"
+                    ],
+                    [
+                      "located",
+                      "本人本次到诊室",
+                      "此次排期所指诊室"
+                    ],
+                    [
+                      "occurs_at",
+                      "本人本次到诊室",
+                      1796604600
+                    ],
+                    [
+                      "scheduled_for",
+                      "双方确认的此次就诊",
+                      1796605200
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "scope-refusal": {
+          "version": 1,
+          "id": 3963391195,
+          "kind": "error",
+          "fields": {
+            "context": 9406,
+            "detail": "domain-mismatch"
+          }
+        }
+      }
+    },
+    "04-09": {
+      "receipt": {
+        "version": 1,
+        "id": 1371421656,
+        "kind": "ack",
+        "fields": {
+          "context": 9407,
+          "value": {
+            "act": "assert"
+          },
+          "state": "received"
+        }
+      },
+      "checks": {
+        "promise-only": {
+          "version": 1,
+          "id": 2884812597,
+          "kind": "ack",
+          "fields": {
+            "context": 9408,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "所指债项结清"
+                    ],
+                    [
+                      "before",
+                      "所指债项结清",
+                      "双方所指月份的结束边界"
+                    ],
+                    [
+                      "happens",
+                      "所指债项结清"
+                    ],
+                    [
+                      "instance_of",
+                      "所指债项结清",
+                      "清偿全部欠款"
+                    ],
+                    [
+                      "patient_of",
+                      "双方指认的未结债项",
+                      "所指债项结清"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "action-without-promise-record": {
+          "version": 1,
+          "id": 3164634897,
+          "kind": "ack",
+          "fields": {
+            "context": 9408,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "promises",
+                      "本句说话者",
+                      "本句受话方",
+                      "awlp-commitment/1:{\"goal\":[\"and\",[\"happens\",\"所指债项结清\"],[\"agent_of\",\"本句说话者\",\"所指债项结清\"],[\"instance_of\",\"所指债项结清\",\"清偿全部欠款\"],[\"patient_of\",\"双方指认的未结债项\",\"所指债项结清\"],[\"before\",\"所指债项结清\",\"双方所指月份的结束边界\"]]}"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1",
+                    "local-2",
+                    "local-3",
+                    "local-4",
+                    "local-5"
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "matching-party-and-action": {
+          "version": 1,
+          "id": 2306122345,
+          "kind": "ack",
+          "fields": {
+            "context": 9408,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "true",
+                  "support": [
+                    "local-2",
+                    "local-3",
+                    "local-4",
+                    "local-5",
+                    "local-6"
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "different-recipient": {
+          "version": 1,
+          "id": 3335985678,
+          "kind": "ack",
+          "fields": {
+            "context": 9408,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "promises",
+                      "本句说话者",
+                      "本句受话方",
+                      "awlp-commitment/1:{\"goal\":[\"and\",[\"happens\",\"所指债项结清\"],[\"agent_of\",\"本句说话者\",\"所指债项结清\"],[\"instance_of\",\"所指债项结清\",\"清偿全部欠款\"],[\"patient_of\",\"双方指认的未结债项\",\"所指债项结清\"],[\"before\",\"所指债项结清\",\"双方所指月份的结束边界\"]]}"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "所指债项结清"
+                    ],
+                    [
+                      "before",
+                      "所指债项结清",
+                      "双方所指月份的结束边界"
+                    ],
+                    [
+                      "happens",
+                      "所指债项结清"
+                    ],
+                    [
+                      "instance_of",
+                      "所指债项结清",
+                      "清偿全部欠款"
+                    ],
+                    [
+                      "patient_of",
+                      "双方指认的未结债项",
+                      "所指债项结清"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "promise-denied": {
+          "version": 1,
+          "id": 3935298096,
+          "kind": "ack",
+          "fields": {
+            "context": 9408,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "false",
+                  "refute": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "所指债项结清"
+                    ],
+                    [
+                      "before",
+                      "所指债项结清",
+                      "双方所指月份的结束边界"
+                    ],
+                    [
+                      "happens",
+                      "所指债项结清"
+                    ],
+                    [
+                      "instance_of",
+                      "所指债项结清",
+                      "清偿全部欠款"
+                    ],
+                    [
+                      "patient_of",
+                      "双方指认的未结债项",
+                      "所指债项结清"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "promise-disputed": {
+          "version": 1,
+          "id": 966807668,
+          "kind": "ack",
+          "fields": {
+            "context": 9408,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "both",
+                  "support": [
+                    "local-1"
+                  ],
+                  "refute": [
+                    "local-2"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "所指债项结清"
+                    ],
+                    [
+                      "before",
+                      "所指债项结清",
+                      "双方所指月份的结束边界"
+                    ],
+                    [
+                      "happens",
+                      "所指债项结清"
+                    ],
+                    [
+                      "instance_of",
+                      "所指债项结清",
+                      "清偿全部欠款"
+                    ],
+                    [
+                      "patient_of",
+                      "双方指认的未结债项",
+                      "所指债项结清"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "missing-action-scope": {
+          "version": 1,
+          "id": 2299257330,
+          "kind": "ack",
+          "fields": {
+            "context": 9408,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "before",
+                      "所指债项结清",
+                      "双方所指月份的结束边界"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "action-explicitly-ruled-out": {
+          "version": 1,
+          "id": 1207466627,
+          "kind": "ack",
+          "fields": {
+            "context": 9408,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "false",
+                  "refute": [
+                    "local-6"
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "action-disputed": {
+          "version": 1,
+          "id": 859053707,
+          "kind": "ack",
+          "fields": {
+            "context": 9408,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "both",
+                  "support": [
+                    "local-2",
+                    "local-3",
+                    "local-4",
+                    "local-5",
+                    "local-6"
+                  ],
+                  "refute": [
+                    "local-7"
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "evidence-absent": {
+          "version": 1,
+          "id": 1128886207,
+          "kind": "ack",
+          "fields": {
+            "context": 9408,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "promises",
+                      "本句说话者",
+                      "本句受话方",
+                      "awlp-commitment/1:{\"goal\":[\"and\",[\"happens\",\"所指债项结清\"],[\"agent_of\",\"本句说话者\",\"所指债项结清\"],[\"instance_of\",\"所指债项结清\",\"清偿全部欠款\"],[\"patient_of\",\"双方指认的未结债项\",\"所指债项结清\"],[\"before\",\"所指债项结清\",\"双方所指月份的结束边界\"]]}"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "所指债项结清"
+                    ],
+                    [
+                      "before",
+                      "所指债项结清",
+                      "双方所指月份的结束边界"
+                    ],
+                    [
+                      "happens",
+                      "所指债项结清"
+                    ],
+                    [
+                      "instance_of",
+                      "所指债项结清",
+                      "清偿全部欠款"
+                    ],
+                    [
+                      "patient_of",
+                      "双方指认的未结债项",
+                      "所指债项结清"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "scope-refusal": {
+          "version": 1,
+          "id": 1872689240,
+          "kind": "error",
+          "fields": {
+            "context": 9408,
+            "detail": "domain-mismatch"
+          }
+        }
+      }
+    },
+    "05-09": {
+      "receipt": {
+        "version": 1,
+        "id": 1446670993,
+        "kind": "ack",
+        "fields": {
+          "context": 9409,
+          "value": {
+            "act": "assert"
+          },
+          "state": "received"
+        }
+      },
+      "checks": {
+        "promise-only": {
+          "version": 1,
+          "id": 2208722422,
+          "kind": "ack",
+          "fields": {
+            "context": 9410,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "本次故障修复通知"
+                    ],
+                    [
+                      "before",
+                      "这次故障修复任务",
+                      "本次故障修复通知"
+                    ],
+                    [
+                      "happens",
+                      "本次故障修复通知"
+                    ],
+                    [
+                      "instance_of",
+                      "本次故障修复通知",
+                      "通知值班人"
+                    ],
+                    [
+                      "participant_in",
+                      "该班次现任同事",
+                      "本次故障修复通知"
+                    ],
+                    [
+                      "result_of",
+                      "值班同事取得本次修复信息",
+                      "本次故障修复通知"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "completed",
+                      "这次故障修复任务"
+                    ],
+                    [
+                      "happens",
+                      "这次故障修复任务"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "条件已发生"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "action-without-promise-record": {
+          "version": 1,
+          "id": 2517256308,
+          "kind": "ack",
+          "fields": {
+            "context": 9410,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "promises",
+                      "本句说话者",
+                      "本句受话方",
+                      "awlp-commitment/1:{\"goal\":[\"and\",[\"happens\",\"本次故障修复通知\"],[\"agent_of\",\"本句说话者\",\"本次故障修复通知\"],[\"instance_of\",\"本次故障修复通知\",\"通知值班人\"],[\"before\",\"这次故障修复任务\",\"本次故障修复通知\"],[\"participant_in\",\"该班次现任同事\",\"本次故障修复通知\"],[\"result_of\",\"值班同事取得本次修复信息\",\"本次故障修复通知\"]],\"when\":[\"and\",[\"happens\",\"这次故障修复任务\"],[\"completed\",\"这次故障修复任务\"]]}"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1",
+                    "local-2",
+                    "local-3",
+                    "local-4",
+                    "local-5",
+                    "local-6"
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "completed",
+                      "这次故障修复任务"
+                    ],
+                    [
+                      "happens",
+                      "这次故障修复任务"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "条件已发生"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "matching-party-and-action": {
+          "version": 1,
+          "id": 2771540349,
+          "kind": "ack",
+          "fields": {
+            "context": 9410,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "true",
+                  "support": [
+                    "local-2",
+                    "local-3",
+                    "local-4",
+                    "local-5",
+                    "local-6",
+                    "local-7"
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                },
+                {
+                  "state": "true",
+                  "support": [
+                    "local-8",
+                    "local-9"
+                  ],
+                  "bind": {
+                    "?check": "条件已发生"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "different-recipient": {
+          "version": 1,
+          "id": 189525385,
+          "kind": "ack",
+          "fields": {
+            "context": 9410,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "promises",
+                      "本句说话者",
+                      "本句受话方",
+                      "awlp-commitment/1:{\"goal\":[\"and\",[\"happens\",\"本次故障修复通知\"],[\"agent_of\",\"本句说话者\",\"本次故障修复通知\"],[\"instance_of\",\"本次故障修复通知\",\"通知值班人\"],[\"before\",\"这次故障修复任务\",\"本次故障修复通知\"],[\"participant_in\",\"该班次现任同事\",\"本次故障修复通知\"],[\"result_of\",\"值班同事取得本次修复信息\",\"本次故障修复通知\"]],\"when\":[\"and\",[\"happens\",\"这次故障修复任务\"],[\"completed\",\"这次故障修复任务\"]]}"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "本次故障修复通知"
+                    ],
+                    [
+                      "before",
+                      "这次故障修复任务",
+                      "本次故障修复通知"
+                    ],
+                    [
+                      "happens",
+                      "本次故障修复通知"
+                    ],
+                    [
+                      "instance_of",
+                      "本次故障修复通知",
+                      "通知值班人"
+                    ],
+                    [
+                      "participant_in",
+                      "该班次现任同事",
+                      "本次故障修复通知"
+                    ],
+                    [
+                      "result_of",
+                      "值班同事取得本次修复信息",
+                      "本次故障修复通知"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "completed",
+                      "这次故障修复任务"
+                    ],
+                    [
+                      "happens",
+                      "这次故障修复任务"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "条件已发生"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "promise-denied": {
+          "version": 1,
+          "id": 2335710306,
+          "kind": "ack",
+          "fields": {
+            "context": 9410,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "false",
+                  "refute": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "本次故障修复通知"
+                    ],
+                    [
+                      "before",
+                      "这次故障修复任务",
+                      "本次故障修复通知"
+                    ],
+                    [
+                      "happens",
+                      "本次故障修复通知"
+                    ],
+                    [
+                      "instance_of",
+                      "本次故障修复通知",
+                      "通知值班人"
+                    ],
+                    [
+                      "participant_in",
+                      "该班次现任同事",
+                      "本次故障修复通知"
+                    ],
+                    [
+                      "result_of",
+                      "值班同事取得本次修复信息",
+                      "本次故障修复通知"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "completed",
+                      "这次故障修复任务"
+                    ],
+                    [
+                      "happens",
+                      "这次故障修复任务"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "条件已发生"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "promise-disputed": {
+          "version": 1,
+          "id": 3146954366,
+          "kind": "ack",
+          "fields": {
+            "context": 9410,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "both",
+                  "support": [
+                    "local-1"
+                  ],
+                  "refute": [
+                    "local-2"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "本次故障修复通知"
+                    ],
+                    [
+                      "before",
+                      "这次故障修复任务",
+                      "本次故障修复通知"
+                    ],
+                    [
+                      "happens",
+                      "本次故障修复通知"
+                    ],
+                    [
+                      "instance_of",
+                      "本次故障修复通知",
+                      "通知值班人"
+                    ],
+                    [
+                      "participant_in",
+                      "该班次现任同事",
+                      "本次故障修复通知"
+                    ],
+                    [
+                      "result_of",
+                      "值班同事取得本次修复信息",
+                      "本次故障修复通知"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "completed",
+                      "这次故障修复任务"
+                    ],
+                    [
+                      "happens",
+                      "这次故障修复任务"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "条件已发生"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "missing-action-scope": {
+          "version": 1,
+          "id": 2401584562,
+          "kind": "ack",
+          "fields": {
+            "context": 9410,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "result_of",
+                      "值班同事取得本次修复信息",
+                      "本次故障修复通知"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "completed",
+                      "这次故障修复任务"
+                    ],
+                    [
+                      "happens",
+                      "这次故障修复任务"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "条件已发生"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "action-explicitly-ruled-out": {
+          "version": 1,
+          "id": 2795003699,
+          "kind": "ack",
+          "fields": {
+            "context": 9410,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "false",
+                  "refute": [
+                    "local-7"
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "completed",
+                      "这次故障修复任务"
+                    ],
+                    [
+                      "happens",
+                      "这次故障修复任务"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "条件已发生"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "action-disputed": {
+          "version": 1,
+          "id": 3797892941,
+          "kind": "ack",
+          "fields": {
+            "context": 9410,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "both",
+                  "support": [
+                    "local-2",
+                    "local-3",
+                    "local-4",
+                    "local-5",
+                    "local-6",
+                    "local-7"
+                  ],
+                  "refute": [
+                    "local-8"
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "completed",
+                      "这次故障修复任务"
+                    ],
+                    [
+                      "happens",
+                      "这次故障修复任务"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "条件已发生"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "evidence-absent": {
+          "version": 1,
+          "id": 2932867376,
+          "kind": "ack",
+          "fields": {
+            "context": 9410,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "promises",
+                      "本句说话者",
+                      "本句受话方",
+                      "awlp-commitment/1:{\"goal\":[\"and\",[\"happens\",\"本次故障修复通知\"],[\"agent_of\",\"本句说话者\",\"本次故障修复通知\"],[\"instance_of\",\"本次故障修复通知\",\"通知值班人\"],[\"before\",\"这次故障修复任务\",\"本次故障修复通知\"],[\"participant_in\",\"该班次现任同事\",\"本次故障修复通知\"],[\"result_of\",\"值班同事取得本次修复信息\",\"本次故障修复通知\"]],\"when\":[\"and\",[\"happens\",\"这次故障修复任务\"],[\"completed\",\"这次故障修复任务\"]]}"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "本次故障修复通知"
+                    ],
+                    [
+                      "before",
+                      "这次故障修复任务",
+                      "本次故障修复通知"
+                    ],
+                    [
+                      "happens",
+                      "本次故障修复通知"
+                    ],
+                    [
+                      "instance_of",
+                      "本次故障修复通知",
+                      "通知值班人"
+                    ],
+                    [
+                      "participant_in",
+                      "该班次现任同事",
+                      "本次故障修复通知"
+                    ],
+                    [
+                      "result_of",
+                      "值班同事取得本次修复信息",
+                      "本次故障修复通知"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "completed",
+                      "这次故障修复任务"
+                    ],
+                    [
+                      "happens",
+                      "这次故障修复任务"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "条件已发生"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "trigger-without-action": {
+          "version": 1,
+          "id": 2711732618,
+          "kind": "ack",
+          "fields": {
+            "context": 9410,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "本次故障修复通知"
+                    ],
+                    [
+                      "before",
+                      "这次故障修复任务",
+                      "本次故障修复通知"
+                    ],
+                    [
+                      "happens",
+                      "本次故障修复通知"
+                    ],
+                    [
+                      "instance_of",
+                      "本次故障修复通知",
+                      "通知值班人"
+                    ],
+                    [
+                      "participant_in",
+                      "该班次现任同事",
+                      "本次故障修复通知"
+                    ],
+                    [
+                      "result_of",
+                      "值班同事取得本次修复信息",
+                      "本次故障修复通知"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                },
+                {
+                  "state": "true",
+                  "support": [
+                    "local-2",
+                    "local-3"
+                  ],
+                  "bind": {
+                    "?check": "条件已发生"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "trigger-ruled-out": {
+          "version": 1,
+          "id": 286782790,
+          "kind": "ack",
+          "fields": {
+            "context": 9410,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "本次故障修复通知"
+                    ],
+                    [
+                      "before",
+                      "这次故障修复任务",
+                      "本次故障修复通知"
+                    ],
+                    [
+                      "happens",
+                      "本次故障修复通知"
+                    ],
+                    [
+                      "instance_of",
+                      "本次故障修复通知",
+                      "通知值班人"
+                    ],
+                    [
+                      "participant_in",
+                      "该班次现任同事",
+                      "本次故障修复通知"
+                    ],
+                    [
+                      "result_of",
+                      "值班同事取得本次修复信息",
+                      "本次故障修复通知"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                },
+                {
+                  "state": "false",
+                  "refute": [
+                    "local-3"
+                  ],
+                  "bind": {
+                    "?check": "条件已发生"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "unanchored-trigger": {
+          "version": 1,
+          "id": 3071148959,
+          "kind": "ack",
+          "fields": {
+            "context": 9410,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "本次故障修复通知"
+                    ],
+                    [
+                      "before",
+                      "这次故障修复任务",
+                      "本次故障修复通知"
+                    ],
+                    [
+                      "happens",
+                      "本次故障修复通知"
+                    ],
+                    [
+                      "instance_of",
+                      "本次故障修复通知",
+                      "通知值班人"
+                    ],
+                    [
+                      "participant_in",
+                      "该班次现任同事",
+                      "本次故障修复通知"
+                    ],
+                    [
+                      "result_of",
+                      "值班同事取得本次修复信息",
+                      "本次故障修复通知"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "completed",
+                      "这次故障修复任务"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "条件已发生"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "scope-refusal": {
+          "version": 1,
+          "id": 701911321,
+          "kind": "error",
+          "fields": {
+            "context": 9410,
+            "detail": "domain-mismatch"
+          }
+        }
+      }
+    },
+    "06-09": {
+      "receipt": {
+        "version": 1,
+        "id": 962485107,
+        "kind": "ack",
+        "fields": {
+          "context": 9411,
+          "value": {
+            "act": "assert"
+          },
+          "state": "received"
+        }
+      },
+      "checks": {
+        "promise-only": {
+          "version": 1,
+          "id": 2843852158,
+          "kind": "ack",
+          "fields": {
+            "context": 9412,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "本次公开发布"
+                    ],
+                    [
+                      "happens",
+                      "本次公开发布"
+                    ],
+                    [
+                      "instance_of",
+                      "本次公开发布",
+                      "公开发布资料"
+                    ],
+                    [
+                      "patient_of",
+                      "此次实验的原始记录版本",
+                      "本次公开发布"
+                    ],
+                    [
+                      "public_to",
+                      "此次实验的公开档案",
+                      "公众"
+                    ],
+                    [
+                      "writes_to",
+                      "本次公开发布",
+                      "此次实验的公开档案"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "action-without-promise-record": {
+          "version": 1,
+          "id": 2937029779,
+          "kind": "ack",
+          "fields": {
+            "context": 9412,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "promises",
+                      "本句说话者",
+                      "本句受话方",
+                      "awlp-commitment/1:{\"goal\":[\"and\",[\"happens\",\"本次公开发布\"],[\"agent_of\",\"本句说话者\",\"本次公开发布\"],[\"instance_of\",\"本次公开发布\",\"公开发布资料\"],[\"patient_of\",\"此次实验的原始记录版本\",\"本次公开发布\"],[\"writes_to\",\"本次公开发布\",\"此次实验的公开档案\"],[\"public_to\",\"此次实验的公开档案\",\"公众\"]]}"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1",
+                    "local-2",
+                    "local-3",
+                    "local-4",
+                    "local-5",
+                    "local-6"
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "matching-party-and-action": {
+          "version": 1,
+          "id": 1363591969,
+          "kind": "ack",
+          "fields": {
+            "context": 9412,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "true",
+                  "support": [
+                    "local-2",
+                    "local-3",
+                    "local-4",
+                    "local-5",
+                    "local-6",
+                    "local-7"
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "different-recipient": {
+          "version": 1,
+          "id": 489342120,
+          "kind": "ack",
+          "fields": {
+            "context": 9412,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "promises",
+                      "本句说话者",
+                      "本句受话方",
+                      "awlp-commitment/1:{\"goal\":[\"and\",[\"happens\",\"本次公开发布\"],[\"agent_of\",\"本句说话者\",\"本次公开发布\"],[\"instance_of\",\"本次公开发布\",\"公开发布资料\"],[\"patient_of\",\"此次实验的原始记录版本\",\"本次公开发布\"],[\"writes_to\",\"本次公开发布\",\"此次实验的公开档案\"],[\"public_to\",\"此次实验的公开档案\",\"公众\"]]}"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "本次公开发布"
+                    ],
+                    [
+                      "happens",
+                      "本次公开发布"
+                    ],
+                    [
+                      "instance_of",
+                      "本次公开发布",
+                      "公开发布资料"
+                    ],
+                    [
+                      "patient_of",
+                      "此次实验的原始记录版本",
+                      "本次公开发布"
+                    ],
+                    [
+                      "public_to",
+                      "此次实验的公开档案",
+                      "公众"
+                    ],
+                    [
+                      "writes_to",
+                      "本次公开发布",
+                      "此次实验的公开档案"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "promise-denied": {
+          "version": 1,
+          "id": 126513174,
+          "kind": "ack",
+          "fields": {
+            "context": 9412,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "false",
+                  "refute": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "本次公开发布"
+                    ],
+                    [
+                      "happens",
+                      "本次公开发布"
+                    ],
+                    [
+                      "instance_of",
+                      "本次公开发布",
+                      "公开发布资料"
+                    ],
+                    [
+                      "patient_of",
+                      "此次实验的原始记录版本",
+                      "本次公开发布"
+                    ],
+                    [
+                      "public_to",
+                      "此次实验的公开档案",
+                      "公众"
+                    ],
+                    [
+                      "writes_to",
+                      "本次公开发布",
+                      "此次实验的公开档案"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "promise-disputed": {
+          "version": 1,
+          "id": 2070831938,
+          "kind": "ack",
+          "fields": {
+            "context": 9412,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "both",
+                  "support": [
+                    "local-1"
+                  ],
+                  "refute": [
+                    "local-2"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "本次公开发布"
+                    ],
+                    [
+                      "happens",
+                      "本次公开发布"
+                    ],
+                    [
+                      "instance_of",
+                      "本次公开发布",
+                      "公开发布资料"
+                    ],
+                    [
+                      "patient_of",
+                      "此次实验的原始记录版本",
+                      "本次公开发布"
+                    ],
+                    [
+                      "public_to",
+                      "此次实验的公开档案",
+                      "公众"
+                    ],
+                    [
+                      "writes_to",
+                      "本次公开发布",
+                      "此次实验的公开档案"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "missing-action-scope": {
+          "version": 1,
+          "id": 1533741752,
+          "kind": "ack",
+          "fields": {
+            "context": 9412,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "public_to",
+                      "此次实验的公开档案",
+                      "公众"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "action-explicitly-ruled-out": {
+          "version": 1,
+          "id": 2753255989,
+          "kind": "ack",
+          "fields": {
+            "context": 9412,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "false",
+                  "refute": [
+                    "local-7"
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "action-disputed": {
+          "version": 1,
+          "id": 170567947,
+          "kind": "ack",
+          "fields": {
+            "context": 9412,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "both",
+                  "support": [
+                    "local-2",
+                    "local-3",
+                    "local-4",
+                    "local-5",
+                    "local-6",
+                    "local-7"
+                  ],
+                  "refute": [
+                    "local-8"
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "evidence-absent": {
+          "version": 1,
+          "id": 552469917,
+          "kind": "ack",
+          "fields": {
+            "context": 9412,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "promises",
+                      "本句说话者",
+                      "本句受话方",
+                      "awlp-commitment/1:{\"goal\":[\"and\",[\"happens\",\"本次公开发布\"],[\"agent_of\",\"本句说话者\",\"本次公开发布\"],[\"instance_of\",\"本次公开发布\",\"公开发布资料\"],[\"patient_of\",\"此次实验的原始记录版本\",\"本次公开发布\"],[\"writes_to\",\"本次公开发布\",\"此次实验的公开档案\"],[\"public_to\",\"此次实验的公开档案\",\"公众\"]]}"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "本次公开发布"
+                    ],
+                    [
+                      "happens",
+                      "本次公开发布"
+                    ],
+                    [
+                      "instance_of",
+                      "本次公开发布",
+                      "公开发布资料"
+                    ],
+                    [
+                      "patient_of",
+                      "此次实验的原始记录版本",
+                      "本次公开发布"
+                    ],
+                    [
+                      "public_to",
+                      "此次实验的公开档案",
+                      "公众"
+                    ],
+                    [
+                      "writes_to",
+                      "本次公开发布",
+                      "此次实验的公开档案"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "scope-refusal": {
+          "version": 1,
+          "id": 3854021365,
+          "kind": "error",
+          "fields": {
+            "context": 9412,
+            "detail": "domain-mismatch"
+          }
+        }
+      }
+    },
+    "07-09": {
+      "receipt": {
+        "version": 1,
+        "id": 1353817703,
+        "kind": "ack",
+        "fields": {
+          "context": 9413,
+          "value": {
+            "act": "assert"
+          },
+          "state": "received"
+        }
+      },
+      "checks": {
+        "promise-only": {
+          "version": 1,
+          "id": 2415969796,
+          "kind": "ack",
+          "fields": {
+            "context": 9414,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "本次烤成面包"
+                    ],
+                    [
+                      "before",
+                      "本次烤成面包",
+                      "双方所指晚饭开始"
+                    ],
+                    [
+                      "happens",
+                      "本次烤成面包"
+                    ],
+                    [
+                      "instance_of",
+                      "本次烤成面包",
+                      "完成烘烤"
+                    ],
+                    [
+                      "result_of",
+                      "该次约定的面包",
+                      "本次烤成面包"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "action-without-promise-record": {
+          "version": 1,
+          "id": 3198711504,
+          "kind": "ack",
+          "fields": {
+            "context": 9414,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "promises",
+                      "本句说话者",
+                      "本句受话方",
+                      "awlp-commitment/1:{\"goal\":[\"and\",[\"happens\",\"本次烤成面包\"],[\"agent_of\",\"本句说话者\",\"本次烤成面包\"],[\"instance_of\",\"本次烤成面包\",\"完成烘烤\"],[\"result_of\",\"该次约定的面包\",\"本次烤成面包\"],[\"before\",\"本次烤成面包\",\"双方所指晚饭开始\"]]}"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1",
+                    "local-2",
+                    "local-3",
+                    "local-4",
+                    "local-5"
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "matching-party-and-action": {
+          "version": 1,
+          "id": 464675433,
+          "kind": "ack",
+          "fields": {
+            "context": 9414,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "true",
+                  "support": [
+                    "local-2",
+                    "local-3",
+                    "local-4",
+                    "local-5",
+                    "local-6"
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "different-recipient": {
+          "version": 1,
+          "id": 791041139,
+          "kind": "ack",
+          "fields": {
+            "context": 9414,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "promises",
+                      "本句说话者",
+                      "本句受话方",
+                      "awlp-commitment/1:{\"goal\":[\"and\",[\"happens\",\"本次烤成面包\"],[\"agent_of\",\"本句说话者\",\"本次烤成面包\"],[\"instance_of\",\"本次烤成面包\",\"完成烘烤\"],[\"result_of\",\"该次约定的面包\",\"本次烤成面包\"],[\"before\",\"本次烤成面包\",\"双方所指晚饭开始\"]]}"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "本次烤成面包"
+                    ],
+                    [
+                      "before",
+                      "本次烤成面包",
+                      "双方所指晚饭开始"
+                    ],
+                    [
+                      "happens",
+                      "本次烤成面包"
+                    ],
+                    [
+                      "instance_of",
+                      "本次烤成面包",
+                      "完成烘烤"
+                    ],
+                    [
+                      "result_of",
+                      "该次约定的面包",
+                      "本次烤成面包"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "promise-denied": {
+          "version": 1,
+          "id": 260300778,
+          "kind": "ack",
+          "fields": {
+            "context": 9414,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "false",
+                  "refute": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "本次烤成面包"
+                    ],
+                    [
+                      "before",
+                      "本次烤成面包",
+                      "双方所指晚饭开始"
+                    ],
+                    [
+                      "happens",
+                      "本次烤成面包"
+                    ],
+                    [
+                      "instance_of",
+                      "本次烤成面包",
+                      "完成烘烤"
+                    ],
+                    [
+                      "result_of",
+                      "该次约定的面包",
+                      "本次烤成面包"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "promise-disputed": {
+          "version": 1,
+          "id": 967145641,
+          "kind": "ack",
+          "fields": {
+            "context": 9414,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "both",
+                  "support": [
+                    "local-1"
+                  ],
+                  "refute": [
+                    "local-2"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "本次烤成面包"
+                    ],
+                    [
+                      "before",
+                      "本次烤成面包",
+                      "双方所指晚饭开始"
+                    ],
+                    [
+                      "happens",
+                      "本次烤成面包"
+                    ],
+                    [
+                      "instance_of",
+                      "本次烤成面包",
+                      "完成烘烤"
+                    ],
+                    [
+                      "result_of",
+                      "该次约定的面包",
+                      "本次烤成面包"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "missing-action-scope": {
+          "version": 1,
+          "id": 1287309675,
+          "kind": "ack",
+          "fields": {
+            "context": 9414,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "before",
+                      "本次烤成面包",
+                      "双方所指晚饭开始"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "action-explicitly-ruled-out": {
+          "version": 1,
+          "id": 697841601,
+          "kind": "ack",
+          "fields": {
+            "context": 9414,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "false",
+                  "refute": [
+                    "local-6"
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "action-disputed": {
+          "version": 1,
+          "id": 2765161763,
+          "kind": "ack",
+          "fields": {
+            "context": 9414,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "both",
+                  "support": [
+                    "local-2",
+                    "local-3",
+                    "local-4",
+                    "local-5",
+                    "local-6"
+                  ],
+                  "refute": [
+                    "local-7"
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "evidence-absent": {
+          "version": 1,
+          "id": 4137423012,
+          "kind": "ack",
+          "fields": {
+            "context": 9414,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "promises",
+                      "本句说话者",
+                      "本句受话方",
+                      "awlp-commitment/1:{\"goal\":[\"and\",[\"happens\",\"本次烤成面包\"],[\"agent_of\",\"本句说话者\",\"本次烤成面包\"],[\"instance_of\",\"本次烤成面包\",\"完成烘烤\"],[\"result_of\",\"该次约定的面包\",\"本次烤成面包\"],[\"before\",\"本次烤成面包\",\"双方所指晚饭开始\"]]}"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "本次烤成面包"
+                    ],
+                    [
+                      "before",
+                      "本次烤成面包",
+                      "双方所指晚饭开始"
+                    ],
+                    [
+                      "happens",
+                      "本次烤成面包"
+                    ],
+                    [
+                      "instance_of",
+                      "本次烤成面包",
+                      "完成烘烤"
+                    ],
+                    [
+                      "result_of",
+                      "该次约定的面包",
+                      "本次烤成面包"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "scope-refusal": {
+          "version": 1,
+          "id": 61871138,
+          "kind": "error",
+          "fields": {
+            "context": 9414,
+            "detail": "domain-mismatch"
+          }
+        }
+      }
+    },
+    "08-09": {
+      "receipt": {
+        "version": 1,
+        "id": 2637818766,
+        "kind": "ack",
+        "fields": {
+          "context": 9415,
+          "value": {
+            "act": "assert"
+          },
+          "state": "received"
+        }
+      },
+      "checks": {
+        "promise-only": {
+          "version": 1,
+          "id": 3022347438,
+          "kind": "ack",
+          "fields": {
+            "context": 9416,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "此批试卷全部批完"
+                    ],
+                    [
+                      "before",
+                      "此批试卷全部批完",
+                      "确认的当地周五开始"
+                    ],
+                    [
+                      "happens",
+                      "此批试卷全部批完"
+                    ],
+                    [
+                      "instance_of",
+                      "此批试卷全部批完",
+                      "完成批阅"
+                    ],
+                    [
+                      "patient_of",
+                      "双方指认的全批试卷",
+                      "此批试卷全部批完"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "action-without-promise-record": {
+          "version": 1,
+          "id": 494131385,
+          "kind": "ack",
+          "fields": {
+            "context": 9416,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "promises",
+                      "本句说话者",
+                      "本句受话方",
+                      "awlp-commitment/1:{\"goal\":[\"and\",[\"happens\",\"此批试卷全部批完\"],[\"agent_of\",\"本句说话者\",\"此批试卷全部批完\"],[\"instance_of\",\"此批试卷全部批完\",\"完成批阅\"],[\"patient_of\",\"双方指认的全批试卷\",\"此批试卷全部批完\"],[\"before\",\"此批试卷全部批完\",\"确认的当地周五开始\"]]}"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1",
+                    "local-2",
+                    "local-3",
+                    "local-4",
+                    "local-5"
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "matching-party-and-action": {
+          "version": 1,
+          "id": 2622499126,
+          "kind": "ack",
+          "fields": {
+            "context": 9416,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "true",
+                  "support": [
+                    "local-2",
+                    "local-3",
+                    "local-4",
+                    "local-5",
+                    "local-6"
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "different-recipient": {
+          "version": 1,
+          "id": 3680138237,
+          "kind": "ack",
+          "fields": {
+            "context": 9416,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "promises",
+                      "本句说话者",
+                      "本句受话方",
+                      "awlp-commitment/1:{\"goal\":[\"and\",[\"happens\",\"此批试卷全部批完\"],[\"agent_of\",\"本句说话者\",\"此批试卷全部批完\"],[\"instance_of\",\"此批试卷全部批完\",\"完成批阅\"],[\"patient_of\",\"双方指认的全批试卷\",\"此批试卷全部批完\"],[\"before\",\"此批试卷全部批完\",\"确认的当地周五开始\"]]}"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "此批试卷全部批完"
+                    ],
+                    [
+                      "before",
+                      "此批试卷全部批完",
+                      "确认的当地周五开始"
+                    ],
+                    [
+                      "happens",
+                      "此批试卷全部批完"
+                    ],
+                    [
+                      "instance_of",
+                      "此批试卷全部批完",
+                      "完成批阅"
+                    ],
+                    [
+                      "patient_of",
+                      "双方指认的全批试卷",
+                      "此批试卷全部批完"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "promise-denied": {
+          "version": 1,
+          "id": 2793844119,
+          "kind": "ack",
+          "fields": {
+            "context": 9416,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "false",
+                  "refute": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "此批试卷全部批完"
+                    ],
+                    [
+                      "before",
+                      "此批试卷全部批完",
+                      "确认的当地周五开始"
+                    ],
+                    [
+                      "happens",
+                      "此批试卷全部批完"
+                    ],
+                    [
+                      "instance_of",
+                      "此批试卷全部批完",
+                      "完成批阅"
+                    ],
+                    [
+                      "patient_of",
+                      "双方指认的全批试卷",
+                      "此批试卷全部批完"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "promise-disputed": {
+          "version": 1,
+          "id": 3593007628,
+          "kind": "ack",
+          "fields": {
+            "context": 9416,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "both",
+                  "support": [
+                    "local-1"
+                  ],
+                  "refute": [
+                    "local-2"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "此批试卷全部批完"
+                    ],
+                    [
+                      "before",
+                      "此批试卷全部批完",
+                      "确认的当地周五开始"
+                    ],
+                    [
+                      "happens",
+                      "此批试卷全部批完"
+                    ],
+                    [
+                      "instance_of",
+                      "此批试卷全部批完",
+                      "完成批阅"
+                    ],
+                    [
+                      "patient_of",
+                      "双方指认的全批试卷",
+                      "此批试卷全部批完"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "missing-action-scope": {
+          "version": 1,
+          "id": 1397591360,
+          "kind": "ack",
+          "fields": {
+            "context": 9416,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "before",
+                      "此批试卷全部批完",
+                      "确认的当地周五开始"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "action-explicitly-ruled-out": {
+          "version": 1,
+          "id": 1634950925,
+          "kind": "ack",
+          "fields": {
+            "context": 9416,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "false",
+                  "refute": [
+                    "local-6"
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "action-disputed": {
+          "version": 1,
+          "id": 2256765235,
+          "kind": "ack",
+          "fields": {
+            "context": 9416,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "both",
+                  "support": [
+                    "local-2",
+                    "local-3",
+                    "local-4",
+                    "local-5",
+                    "local-6"
+                  ],
+                  "refute": [
+                    "local-7"
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "evidence-absent": {
+          "version": 1,
+          "id": 3501972535,
+          "kind": "ack",
+          "fields": {
+            "context": 9416,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "promises",
+                      "本句说话者",
+                      "本句受话方",
+                      "awlp-commitment/1:{\"goal\":[\"and\",[\"happens\",\"此批试卷全部批完\"],[\"agent_of\",\"本句说话者\",\"此批试卷全部批完\"],[\"instance_of\",\"此批试卷全部批完\",\"完成批阅\"],[\"patient_of\",\"双方指认的全批试卷\",\"此批试卷全部批完\"],[\"before\",\"此批试卷全部批完\",\"确认的当地周五开始\"]]}"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "此批试卷全部批完"
+                    ],
+                    [
+                      "before",
+                      "此批试卷全部批完",
+                      "确认的当地周五开始"
+                    ],
+                    [
+                      "happens",
+                      "此批试卷全部批完"
+                    ],
+                    [
+                      "instance_of",
+                      "此批试卷全部批完",
+                      "完成批阅"
+                    ],
+                    [
+                      "patient_of",
+                      "双方指认的全批试卷",
+                      "此批试卷全部批完"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "scope-refusal": {
+          "version": 1,
+          "id": 1217172345,
+          "kind": "error",
+          "fields": {
+            "context": 9416,
+            "detail": "domain-mismatch"
+          }
+        }
+      }
+    },
+    "09-09": {
+      "receipt": {
+        "version": 1,
+        "id": 2700312218,
+        "kind": "ack",
+        "fields": {
+          "context": 9417,
+          "value": {
+            "act": "assert"
+          },
+          "state": "received"
+        }
+      },
+      "checks": {
+        "promise-only": {
+          "version": 1,
+          "id": 557048060,
+          "kind": "ack",
+          "fields": {
+            "context": 9418,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "completed",
+                      "本人对此报价的约定披露范围审查"
+                    ],
+                    [
+                      "happens",
+                      "本人在约定范围向第三方披露该报价版本"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "action-without-promise-record": {
+          "version": 1,
+          "id": 2338555028,
+          "kind": "ack",
+          "fields": {
+            "context": 9418,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "promises",
+                      "本句说话者",
+                      "本句受话方",
+                      "awlp-commitment/1:{\"goal\":[\"and\",[\"completed\",\"本人对此报价的约定披露范围审查\"],[\"not\",[\"happens\",\"本人在约定范围向第三方披露该报价版本\"]]]}"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1",
+                    "local-2"
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "matching-party-and-action": {
+          "version": 1,
+          "id": 1597814523,
+          "kind": "ack",
+          "fields": {
+            "context": 9418,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "true",
+                  "support": [
+                    "local-2",
+                    "local-3"
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "different-recipient": {
+          "version": 1,
+          "id": 1157482445,
+          "kind": "ack",
+          "fields": {
+            "context": 9418,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "promises",
+                      "本句说话者",
+                      "本句受话方",
+                      "awlp-commitment/1:{\"goal\":[\"and\",[\"completed\",\"本人对此报价的约定披露范围审查\"],[\"not\",[\"happens\",\"本人在约定范围向第三方披露该报价版本\"]]]}"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "completed",
+                      "本人对此报价的约定披露范围审查"
+                    ],
+                    [
+                      "happens",
+                      "本人在约定范围向第三方披露该报价版本"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "promise-denied": {
+          "version": 1,
+          "id": 2860100052,
+          "kind": "ack",
+          "fields": {
+            "context": 9418,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "false",
+                  "refute": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "completed",
+                      "本人对此报价的约定披露范围审查"
+                    ],
+                    [
+                      "happens",
+                      "本人在约定范围向第三方披露该报价版本"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "promise-disputed": {
+          "version": 1,
+          "id": 3135914853,
+          "kind": "ack",
+          "fields": {
+            "context": 9418,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "both",
+                  "support": [
+                    "local-1"
+                  ],
+                  "refute": [
+                    "local-2"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "completed",
+                      "本人对此报价的约定披露范围审查"
+                    ],
+                    [
+                      "happens",
+                      "本人在约定范围向第三方披露该报价版本"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "missing-action-scope": {
+          "version": 1,
+          "id": 821239221,
+          "kind": "ack",
+          "fields": {
+            "context": 9418,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "happens",
+                      "本人在约定范围向第三方披露该报价版本"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "action-explicitly-ruled-out": {
+          "version": 1,
+          "id": 3165525201,
+          "kind": "ack",
+          "fields": {
+            "context": 9418,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "false",
+                  "refute": [
+                    "local-3"
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "action-disputed": {
+          "version": 1,
+          "id": 1161807121,
+          "kind": "ack",
+          "fields": {
+            "context": 9418,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "both",
+                  "support": [
+                    "local-2",
+                    "local-3"
+                  ],
+                  "refute": [
+                    "local-4"
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "evidence-absent": {
+          "version": 1,
+          "id": 30579288,
+          "kind": "ack",
+          "fields": {
+            "context": 9418,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "promises",
+                      "本句说话者",
+                      "本句受话方",
+                      "awlp-commitment/1:{\"goal\":[\"and\",[\"completed\",\"本人对此报价的约定披露范围审查\"],[\"not\",[\"happens\",\"本人在约定范围向第三方披露该报价版本\"]]]}"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "completed",
+                      "本人对此报价的约定披露范围审查"
+                    ],
+                    [
+                      "happens",
+                      "本人在约定范围向第三方披露该报价版本"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "scope-refusal": {
+          "version": 1,
+          "id": 1210970028,
+          "kind": "error",
+          "fields": {
+            "context": 9418,
+            "detail": "domain-mismatch"
+          }
+        }
+      }
+    },
+    "10-09": {
+      "receipt": {
+        "version": 1,
+        "id": 1952653369,
+        "kind": "ack",
+        "fields": {
+          "context": 9419,
+          "value": {
+            "act": "assert"
+          },
+          "state": "received"
+        }
+      },
+      "checks": {
+        "promise-only": {
+          "version": 1,
+          "id": 280531843,
+          "kind": "ack",
+          "fields": {
+            "context": 9420,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "本次苗床检查"
+                    ],
+                    [
+                      "before",
+                      "所指地块本次霜冻",
+                      "本次苗床检查"
+                    ],
+                    [
+                      "happens",
+                      "本次苗床检查"
+                    ],
+                    [
+                      "instance_of",
+                      "本次苗床检查",
+                      "检查苗床"
+                    ],
+                    [
+                      "patient_of",
+                      "约定的苗床",
+                      "本次苗床检查"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "ends_at",
+                      "所指地块本次霜冻",
+                      "本次霜冻记录的终止时点"
+                    ],
+                    [
+                      "happens",
+                      "所指地块本次霜冻"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "条件已发生"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "action-without-promise-record": {
+          "version": 1,
+          "id": 2808332240,
+          "kind": "ack",
+          "fields": {
+            "context": 9420,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "promises",
+                      "本句说话者",
+                      "本句受话方",
+                      "awlp-commitment/1:{\"goal\":[\"and\",[\"happens\",\"本次苗床检查\"],[\"agent_of\",\"本句说话者\",\"本次苗床检查\"],[\"instance_of\",\"本次苗床检查\",\"检查苗床\"],[\"patient_of\",\"约定的苗床\",\"本次苗床检查\"],[\"before\",\"所指地块本次霜冻\",\"本次苗床检查\"]],\"when\":[\"and\",[\"happens\",\"所指地块本次霜冻\"],[\"ends_at\",\"所指地块本次霜冻\",\"本次霜冻记录的终止时点\"]]}"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1",
+                    "local-2",
+                    "local-3",
+                    "local-4",
+                    "local-5"
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "ends_at",
+                      "所指地块本次霜冻",
+                      "本次霜冻记录的终止时点"
+                    ],
+                    [
+                      "happens",
+                      "所指地块本次霜冻"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "条件已发生"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "matching-party-and-action": {
+          "version": 1,
+          "id": 689515145,
+          "kind": "ack",
+          "fields": {
+            "context": 9420,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "true",
+                  "support": [
+                    "local-2",
+                    "local-3",
+                    "local-4",
+                    "local-5",
+                    "local-6"
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                },
+                {
+                  "state": "true",
+                  "support": [
+                    "local-7",
+                    "local-8"
+                  ],
+                  "bind": {
+                    "?check": "条件已发生"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "different-recipient": {
+          "version": 1,
+          "id": 4071022886,
+          "kind": "ack",
+          "fields": {
+            "context": 9420,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "promises",
+                      "本句说话者",
+                      "本句受话方",
+                      "awlp-commitment/1:{\"goal\":[\"and\",[\"happens\",\"本次苗床检查\"],[\"agent_of\",\"本句说话者\",\"本次苗床检查\"],[\"instance_of\",\"本次苗床检查\",\"检查苗床\"],[\"patient_of\",\"约定的苗床\",\"本次苗床检查\"],[\"before\",\"所指地块本次霜冻\",\"本次苗床检查\"]],\"when\":[\"and\",[\"happens\",\"所指地块本次霜冻\"],[\"ends_at\",\"所指地块本次霜冻\",\"本次霜冻记录的终止时点\"]]}"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "本次苗床检查"
+                    ],
+                    [
+                      "before",
+                      "所指地块本次霜冻",
+                      "本次苗床检查"
+                    ],
+                    [
+                      "happens",
+                      "本次苗床检查"
+                    ],
+                    [
+                      "instance_of",
+                      "本次苗床检查",
+                      "检查苗床"
+                    ],
+                    [
+                      "patient_of",
+                      "约定的苗床",
+                      "本次苗床检查"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "ends_at",
+                      "所指地块本次霜冻",
+                      "本次霜冻记录的终止时点"
+                    ],
+                    [
+                      "happens",
+                      "所指地块本次霜冻"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "条件已发生"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "promise-denied": {
+          "version": 1,
+          "id": 2108095778,
+          "kind": "ack",
+          "fields": {
+            "context": 9420,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "false",
+                  "refute": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "本次苗床检查"
+                    ],
+                    [
+                      "before",
+                      "所指地块本次霜冻",
+                      "本次苗床检查"
+                    ],
+                    [
+                      "happens",
+                      "本次苗床检查"
+                    ],
+                    [
+                      "instance_of",
+                      "本次苗床检查",
+                      "检查苗床"
+                    ],
+                    [
+                      "patient_of",
+                      "约定的苗床",
+                      "本次苗床检查"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "ends_at",
+                      "所指地块本次霜冻",
+                      "本次霜冻记录的终止时点"
+                    ],
+                    [
+                      "happens",
+                      "所指地块本次霜冻"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "条件已发生"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "promise-disputed": {
+          "version": 1,
+          "id": 4215922919,
+          "kind": "ack",
+          "fields": {
+            "context": 9420,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "both",
+                  "support": [
+                    "local-1"
+                  ],
+                  "refute": [
+                    "local-2"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "本次苗床检查"
+                    ],
+                    [
+                      "before",
+                      "所指地块本次霜冻",
+                      "本次苗床检查"
+                    ],
+                    [
+                      "happens",
+                      "本次苗床检查"
+                    ],
+                    [
+                      "instance_of",
+                      "本次苗床检查",
+                      "检查苗床"
+                    ],
+                    [
+                      "patient_of",
+                      "约定的苗床",
+                      "本次苗床检查"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "ends_at",
+                      "所指地块本次霜冻",
+                      "本次霜冻记录的终止时点"
+                    ],
+                    [
+                      "happens",
+                      "所指地块本次霜冻"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "条件已发生"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "missing-action-scope": {
+          "version": 1,
+          "id": 581702708,
+          "kind": "ack",
+          "fields": {
+            "context": 9420,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "before",
+                      "所指地块本次霜冻",
+                      "本次苗床检查"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "ends_at",
+                      "所指地块本次霜冻",
+                      "本次霜冻记录的终止时点"
+                    ],
+                    [
+                      "happens",
+                      "所指地块本次霜冻"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "条件已发生"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "action-explicitly-ruled-out": {
+          "version": 1,
+          "id": 4132151895,
+          "kind": "ack",
+          "fields": {
+            "context": 9420,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "false",
+                  "refute": [
+                    "local-6"
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "ends_at",
+                      "所指地块本次霜冻",
+                      "本次霜冻记录的终止时点"
+                    ],
+                    [
+                      "happens",
+                      "所指地块本次霜冻"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "条件已发生"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "action-disputed": {
+          "version": 1,
+          "id": 3921427920,
+          "kind": "ack",
+          "fields": {
+            "context": 9420,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "both",
+                  "support": [
+                    "local-2",
+                    "local-3",
+                    "local-4",
+                    "local-5",
+                    "local-6"
+                  ],
+                  "refute": [
+                    "local-7"
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "ends_at",
+                      "所指地块本次霜冻",
+                      "本次霜冻记录的终止时点"
+                    ],
+                    [
+                      "happens",
+                      "所指地块本次霜冻"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "条件已发生"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "evidence-absent": {
+          "version": 1,
+          "id": 390499494,
+          "kind": "ack",
+          "fields": {
+            "context": 9420,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "promises",
+                      "本句说话者",
+                      "本句受话方",
+                      "awlp-commitment/1:{\"goal\":[\"and\",[\"happens\",\"本次苗床检查\"],[\"agent_of\",\"本句说话者\",\"本次苗床检查\"],[\"instance_of\",\"本次苗床检查\",\"检查苗床\"],[\"patient_of\",\"约定的苗床\",\"本次苗床检查\"],[\"before\",\"所指地块本次霜冻\",\"本次苗床检查\"]],\"when\":[\"and\",[\"happens\",\"所指地块本次霜冻\"],[\"ends_at\",\"所指地块本次霜冻\",\"本次霜冻记录的终止时点\"]]}"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "本次苗床检查"
+                    ],
+                    [
+                      "before",
+                      "所指地块本次霜冻",
+                      "本次苗床检查"
+                    ],
+                    [
+                      "happens",
+                      "本次苗床检查"
+                    ],
+                    [
+                      "instance_of",
+                      "本次苗床检查",
+                      "检查苗床"
+                    ],
+                    [
+                      "patient_of",
+                      "约定的苗床",
+                      "本次苗床检查"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "ends_at",
+                      "所指地块本次霜冻",
+                      "本次霜冻记录的终止时点"
+                    ],
+                    [
+                      "happens",
+                      "所指地块本次霜冻"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "条件已发生"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "trigger-without-action": {
+          "version": 1,
+          "id": 3806614873,
+          "kind": "ack",
+          "fields": {
+            "context": 9420,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "本次苗床检查"
+                    ],
+                    [
+                      "before",
+                      "所指地块本次霜冻",
+                      "本次苗床检查"
+                    ],
+                    [
+                      "happens",
+                      "本次苗床检查"
+                    ],
+                    [
+                      "instance_of",
+                      "本次苗床检查",
+                      "检查苗床"
+                    ],
+                    [
+                      "patient_of",
+                      "约定的苗床",
+                      "本次苗床检查"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                },
+                {
+                  "state": "true",
+                  "support": [
+                    "local-2",
+                    "local-3"
+                  ],
+                  "bind": {
+                    "?check": "条件已发生"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "trigger-ruled-out": {
+          "version": 1,
+          "id": 3252012338,
+          "kind": "ack",
+          "fields": {
+            "context": 9420,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "本次苗床检查"
+                    ],
+                    [
+                      "before",
+                      "所指地块本次霜冻",
+                      "本次苗床检查"
+                    ],
+                    [
+                      "happens",
+                      "本次苗床检查"
+                    ],
+                    [
+                      "instance_of",
+                      "本次苗床检查",
+                      "检查苗床"
+                    ],
+                    [
+                      "patient_of",
+                      "约定的苗床",
+                      "本次苗床检查"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                },
+                {
+                  "state": "false",
+                  "refute": [
+                    "local-3"
+                  ],
+                  "bind": {
+                    "?check": "条件已发生"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "unanchored-trigger": {
+          "version": 1,
+          "id": 731526242,
+          "kind": "ack",
+          "fields": {
+            "context": 9420,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "本次苗床检查"
+                    ],
+                    [
+                      "before",
+                      "所指地块本次霜冻",
+                      "本次苗床检查"
+                    ],
+                    [
+                      "happens",
+                      "本次苗床检查"
+                    ],
+                    [
+                      "instance_of",
+                      "本次苗床检查",
+                      "检查苗床"
+                    ],
+                    [
+                      "patient_of",
+                      "约定的苗床",
+                      "本次苗床检查"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "ends_at",
+                      "所指地块本次霜冻",
+                      "本次霜冻记录的终止时点"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "条件已发生"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "scope-refusal": {
+          "version": 1,
+          "id": 1648483832,
+          "kind": "error",
+          "fields": {
+            "context": 9420,
+            "detail": "domain-mismatch"
+          }
+        }
+      }
+    },
+    "11-09": {
+      "receipt": {
+        "version": 1,
+        "id": 3413762274,
+        "kind": "ack",
+        "fields": {
+          "context": 9421,
+          "value": {
+            "act": "assert"
+          },
+          "state": "received"
+        }
+      },
+      "checks": {
+        "promise-only": {
+          "version": 1,
+          "id": 1719721441,
+          "kind": "ack",
+          "fields": {
+            "context": 9422,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "本次洗完碗"
+                    ],
+                    [
+                      "during",
+                      "本次洗完碗",
+                      "这次发话所在地的晚上"
+                    ],
+                    [
+                      "happens",
+                      "本次洗完碗"
+                    ],
+                    [
+                      "instance_of",
+                      "本次洗完碗",
+                      "完成清洗"
+                    ],
+                    [
+                      "patient_of",
+                      "这场指认的全部碗具",
+                      "本次洗完碗"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "action-without-promise-record": {
+          "version": 1,
+          "id": 3317095088,
+          "kind": "ack",
+          "fields": {
+            "context": 9422,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "promises",
+                      "本句说话者",
+                      "本句受话方",
+                      "awlp-commitment/1:{\"goal\":[\"and\",[\"happens\",\"本次洗完碗\"],[\"agent_of\",\"本句说话者\",\"本次洗完碗\"],[\"instance_of\",\"本次洗完碗\",\"完成清洗\"],[\"patient_of\",\"这场指认的全部碗具\",\"本次洗完碗\"],[\"during\",\"本次洗完碗\",\"这次发话所在地的晚上\"]]}"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1",
+                    "local-2",
+                    "local-3",
+                    "local-4",
+                    "local-5"
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "matching-party-and-action": {
+          "version": 1,
+          "id": 2340329696,
+          "kind": "ack",
+          "fields": {
+            "context": 9422,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "true",
+                  "support": [
+                    "local-2",
+                    "local-3",
+                    "local-4",
+                    "local-5",
+                    "local-6"
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "different-recipient": {
+          "version": 1,
+          "id": 1111478648,
+          "kind": "ack",
+          "fields": {
+            "context": 9422,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "promises",
+                      "本句说话者",
+                      "本句受话方",
+                      "awlp-commitment/1:{\"goal\":[\"and\",[\"happens\",\"本次洗完碗\"],[\"agent_of\",\"本句说话者\",\"本次洗完碗\"],[\"instance_of\",\"本次洗完碗\",\"完成清洗\"],[\"patient_of\",\"这场指认的全部碗具\",\"本次洗完碗\"],[\"during\",\"本次洗完碗\",\"这次发话所在地的晚上\"]]}"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "本次洗完碗"
+                    ],
+                    [
+                      "during",
+                      "本次洗完碗",
+                      "这次发话所在地的晚上"
+                    ],
+                    [
+                      "happens",
+                      "本次洗完碗"
+                    ],
+                    [
+                      "instance_of",
+                      "本次洗完碗",
+                      "完成清洗"
+                    ],
+                    [
+                      "patient_of",
+                      "这场指认的全部碗具",
+                      "本次洗完碗"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "promise-denied": {
+          "version": 1,
+          "id": 295256991,
+          "kind": "ack",
+          "fields": {
+            "context": 9422,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "false",
+                  "refute": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "本次洗完碗"
+                    ],
+                    [
+                      "during",
+                      "本次洗完碗",
+                      "这次发话所在地的晚上"
+                    ],
+                    [
+                      "happens",
+                      "本次洗完碗"
+                    ],
+                    [
+                      "instance_of",
+                      "本次洗完碗",
+                      "完成清洗"
+                    ],
+                    [
+                      "patient_of",
+                      "这场指认的全部碗具",
+                      "本次洗完碗"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "promise-disputed": {
+          "version": 1,
+          "id": 3797915096,
+          "kind": "ack",
+          "fields": {
+            "context": 9422,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "both",
+                  "support": [
+                    "local-1"
+                  ],
+                  "refute": [
+                    "local-2"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "本次洗完碗"
+                    ],
+                    [
+                      "during",
+                      "本次洗完碗",
+                      "这次发话所在地的晚上"
+                    ],
+                    [
+                      "happens",
+                      "本次洗完碗"
+                    ],
+                    [
+                      "instance_of",
+                      "本次洗完碗",
+                      "完成清洗"
+                    ],
+                    [
+                      "patient_of",
+                      "这场指认的全部碗具",
+                      "本次洗完碗"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "missing-action-scope": {
+          "version": 1,
+          "id": 3921058670,
+          "kind": "ack",
+          "fields": {
+            "context": 9422,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "during",
+                      "本次洗完碗",
+                      "这次发话所在地的晚上"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "action-explicitly-ruled-out": {
+          "version": 1,
+          "id": 2735970481,
+          "kind": "ack",
+          "fields": {
+            "context": 9422,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "false",
+                  "refute": [
+                    "local-6"
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "action-disputed": {
+          "version": 1,
+          "id": 1876938995,
+          "kind": "ack",
+          "fields": {
+            "context": 9422,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "both",
+                  "support": [
+                    "local-2",
+                    "local-3",
+                    "local-4",
+                    "local-5",
+                    "local-6"
+                  ],
+                  "refute": [
+                    "local-7"
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "evidence-absent": {
+          "version": 1,
+          "id": 4203946409,
+          "kind": "ack",
+          "fields": {
+            "context": 9422,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "promises",
+                      "本句说话者",
+                      "本句受话方",
+                      "awlp-commitment/1:{\"goal\":[\"and\",[\"happens\",\"本次洗完碗\"],[\"agent_of\",\"本句说话者\",\"本次洗完碗\"],[\"instance_of\",\"本次洗完碗\",\"完成清洗\"],[\"patient_of\",\"这场指认的全部碗具\",\"本次洗完碗\"],[\"during\",\"本次洗完碗\",\"这次发话所在地的晚上\"]]}"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "本次洗完碗"
+                    ],
+                    [
+                      "during",
+                      "本次洗完碗",
+                      "这次发话所在地的晚上"
+                    ],
+                    [
+                      "happens",
+                      "本次洗完碗"
+                    ],
+                    [
+                      "instance_of",
+                      "本次洗完碗",
+                      "完成清洗"
+                    ],
+                    [
+                      "patient_of",
+                      "这场指认的全部碗具",
+                      "本次洗完碗"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "scope-refusal": {
+          "version": 1,
+          "id": 3188689918,
+          "kind": "error",
+          "fields": {
+            "context": 9422,
+            "detail": "domain-mismatch"
+          }
+        }
+      }
+    },
+    "12-09": {
+      "receipt": {
+        "version": 1,
+        "id": 1100662079,
+        "kind": "ack",
+        "fields": {
+          "context": 9423,
+          "value": {
+            "act": "assert"
+          },
+          "state": "received"
+        }
+      },
+      "checks": {
+        "promise-only": {
+          "version": 1,
+          "id": 3755649398,
+          "kind": "ack",
+          "fields": {
+            "context": 9424,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "本次把指定书借出"
+                    ],
+                    [
+                      "happens",
+                      "本次把指定书借出"
+                    ],
+                    [
+                      "instance_of",
+                      "本次把指定书借出",
+                      "临时出借"
+                    ],
+                    [
+                      "patient_of",
+                      "上下文指认的那本书",
+                      "本次把指定书借出"
+                    ],
+                    [
+                      "result_of",
+                      "受话方以借用身份收到指定书",
+                      "本次把指定书借出"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "action-without-promise-record": {
+          "version": 1,
+          "id": 296249869,
+          "kind": "ack",
+          "fields": {
+            "context": 9424,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "promises",
+                      "本句说话者",
+                      "本句受话方",
+                      "awlp-commitment/1:{\"goal\":[\"and\",[\"happens\",\"本次把指定书借出\"],[\"agent_of\",\"本句说话者\",\"本次把指定书借出\"],[\"instance_of\",\"本次把指定书借出\",\"临时出借\"],[\"patient_of\",\"上下文指认的那本书\",\"本次把指定书借出\"],[\"result_of\",\"受话方以借用身份收到指定书\",\"本次把指定书借出\"]]}"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1",
+                    "local-2",
+                    "local-3",
+                    "local-4",
+                    "local-5"
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "matching-party-and-action": {
+          "version": 1,
+          "id": 4251913163,
+          "kind": "ack",
+          "fields": {
+            "context": 9424,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "true",
+                  "support": [
+                    "local-2",
+                    "local-3",
+                    "local-4",
+                    "local-5",
+                    "local-6"
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "different-recipient": {
+          "version": 1,
+          "id": 383444793,
+          "kind": "ack",
+          "fields": {
+            "context": 9424,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "promises",
+                      "本句说话者",
+                      "本句受话方",
+                      "awlp-commitment/1:{\"goal\":[\"and\",[\"happens\",\"本次把指定书借出\"],[\"agent_of\",\"本句说话者\",\"本次把指定书借出\"],[\"instance_of\",\"本次把指定书借出\",\"临时出借\"],[\"patient_of\",\"上下文指认的那本书\",\"本次把指定书借出\"],[\"result_of\",\"受话方以借用身份收到指定书\",\"本次把指定书借出\"]]}"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "本次把指定书借出"
+                    ],
+                    [
+                      "happens",
+                      "本次把指定书借出"
+                    ],
+                    [
+                      "instance_of",
+                      "本次把指定书借出",
+                      "临时出借"
+                    ],
+                    [
+                      "patient_of",
+                      "上下文指认的那本书",
+                      "本次把指定书借出"
+                    ],
+                    [
+                      "result_of",
+                      "受话方以借用身份收到指定书",
+                      "本次把指定书借出"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "promise-denied": {
+          "version": 1,
+          "id": 3522798399,
+          "kind": "ack",
+          "fields": {
+            "context": 9424,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "false",
+                  "refute": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "本次把指定书借出"
+                    ],
+                    [
+                      "happens",
+                      "本次把指定书借出"
+                    ],
+                    [
+                      "instance_of",
+                      "本次把指定书借出",
+                      "临时出借"
+                    ],
+                    [
+                      "patient_of",
+                      "上下文指认的那本书",
+                      "本次把指定书借出"
+                    ],
+                    [
+                      "result_of",
+                      "受话方以借用身份收到指定书",
+                      "本次把指定书借出"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "promise-disputed": {
+          "version": 1,
+          "id": 3072578712,
+          "kind": "ack",
+          "fields": {
+            "context": 9424,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "both",
+                  "support": [
+                    "local-1"
+                  ],
+                  "refute": [
+                    "local-2"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "本次把指定书借出"
+                    ],
+                    [
+                      "happens",
+                      "本次把指定书借出"
+                    ],
+                    [
+                      "instance_of",
+                      "本次把指定书借出",
+                      "临时出借"
+                    ],
+                    [
+                      "patient_of",
+                      "上下文指认的那本书",
+                      "本次把指定书借出"
+                    ],
+                    [
+                      "result_of",
+                      "受话方以借用身份收到指定书",
+                      "本次把指定书借出"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "missing-action-scope": {
+          "version": 1,
+          "id": 3549577780,
+          "kind": "ack",
+          "fields": {
+            "context": 9424,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "result_of",
+                      "受话方以借用身份收到指定书",
+                      "本次把指定书借出"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "action-explicitly-ruled-out": {
+          "version": 1,
+          "id": 627977744,
+          "kind": "ack",
+          "fields": {
+            "context": 9424,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "false",
+                  "refute": [
+                    "local-6"
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "action-disputed": {
+          "version": 1,
+          "id": 896722324,
+          "kind": "ack",
+          "fields": {
+            "context": 9424,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1"
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "both",
+                  "support": [
+                    "local-2",
+                    "local-3",
+                    "local-4",
+                    "local-5",
+                    "local-6"
+                  ],
+                  "refute": [
+                    "local-7"
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "evidence-absent": {
+          "version": 1,
+          "id": 1515506741,
+          "kind": "ack",
+          "fields": {
+            "context": 9424,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "promises",
+                      "本句说话者",
+                      "本句受话方",
+                      "awlp-commitment/1:{\"goal\":[\"and\",[\"happens\",\"本次把指定书借出\"],[\"agent_of\",\"本句说话者\",\"本次把指定书借出\"],[\"instance_of\",\"本次把指定书借出\",\"临时出借\"],[\"patient_of\",\"上下文指认的那本书\",\"本次把指定书借出\"],[\"result_of\",\"受话方以借用身份收到指定书\",\"本次把指定书借出\"]]}"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "有承诺记录"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "本次把指定书借出"
+                    ],
+                    [
+                      "happens",
+                      "本次把指定书借出"
+                    ],
+                    [
+                      "instance_of",
+                      "本次把指定书借出",
+                      "临时出借"
+                    ],
+                    [
+                      "patient_of",
+                      "上下文指认的那本书",
+                      "本次把指定书借出"
+                    ],
+                    [
+                      "result_of",
+                      "受话方以借用身份收到指定书",
+                      "本次把指定书借出"
+                    ]
+                  ],
+                  "bind": {
+                    "?check": "行动满足所承诺内容"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "scope-refusal": {
+          "version": 1,
+          "id": 4159140035,
+          "kind": "error",
+          "fields": {
+            "context": 9424,
+            "detail": "domain-mismatch"
+          }
+        }
+      }
+    }
+  },
+  "command": "With PYTHONPATH=runs/language-dev77/installed, python runs/language-dev94/verify_commitment.py --legacy"
+}

@@ -1,0 +1,3511 @@
+{
+  "version": "0.2.0.dev79",
+  "work_version": "dev79",
+  "generated_at": "2026-12-02T15:06:00.619152+00:00",
+  "seed": null,
+  "model": "local reference engine",
+  "model_tokens": null,
+  "audio_trials": 0,
+  "command": "python runs/language-dev79/causal-review/check_causal.py",
+  "pythonpath": [
+    "src",
+    "."
+  ],
+  "corpus_sha256": "894b49179e04033348b25b33c14fb091b3e8024f365bef9da3eb0a8a3e50909c",
+  "formal_source_sha256": "9d18f96af7dfbc18542b1e045b4c60d44cfbdc5c7b870c07e0a5b029cefc7f1a",
+  "blind_readings": [
+    {
+      "id": "02-06",
+      "text": "因为道路结冰，公交改道了。",
+      "speech_act": "对已发生事件的因果陈述。",
+      "cause": "语境所指道路实际结冰，形成能影响通行的路面冰层。",
+      "effect": "语境所指公交服务实际改走与原路线不同的路线。",
+      "continuity": "结冰附着在所指道路，并与所指公交的改道有实际因果关联。公交服务的标识可对应一条线路或一趟车，不能在求值时换成别的对象。",
+      "counterexamples": [
+        "路面结冰和公交改道都发生，但公交是因为赛事封路才改道。",
+        "路面只湿未结冰。",
+        "同一区域另一条公交改走了其它道路。",
+        "公交仍行原路线，只拟在后续改道。",
+        "公交停运，没有改走任何路线。"
+      ],
+      "scope": "至少保留同一实际原因和结果及明确的因果方向。并不要求结冰是唯一原因，也没有指定替代路线细节。"
+    },
+    {
+      "id": "03-06",
+      "text": "门诊停诊了，因为医生临时出差。",
+      "speech_act": "对已发生事件的因果陈述。",
+      "cause": "与所指门诊有关的医生遇到临时安排的公务出行。按通常事实叙述可读作临时出差已经事实发生。",
+      "effect": "所指门诊服务实际暂停提供诊疗。",
+      "continuity": "原因是同一个所指医生的出差，结果是同一个所指门诊的停诊。医院整栋楼、另一个科室及其它医生的情况不能直接换入。",
+      "counterexamples": [
+        "医生临时出差和停诊都发生，但实际停诊原因是设备故障。",
+        "医生临时请私人假，也没有出公务差。",
+        "医生出差已按长期日程早作安排，单凭出行短暂不能证明出差是临时安排。",
+        "医院建筑关闭作施工安排，所指门诊仍在别处正常接诊。",
+        "只有猜测将安排医生出差，门诊仍在开放。"
+      ],
+      "scope": "临时可以强调临时安排或短期替派，在这句里常是临时安排。说话也可能是提前通知，宣布某项临时公务行程的确定安排已导致停诊；若公式要求出行实际发生，统计只覆盖已发生出差的读法。"
+    }
+  ],
+  "formal": {
+    "02-06": {
+      "id": "02-06",
+      "text": "因为道路结冰，公交改道了。",
+      "statement": {
+        "act": "assert",
+        "claim": [
+          "and",
+          [
+            "happens",
+            "此次道路结冰"
+          ],
+          [
+            "instance_of",
+            "此次道路结冰",
+            "道路结冰过程"
+          ],
+          [
+            "patient_of",
+            "所指道路",
+            "此次道路结冰"
+          ],
+          [
+            "happens",
+            "此次公交改道"
+          ],
+          [
+            "instance_of",
+            "此次公交改道",
+            "实际改道事件"
+          ],
+          [
+            "patient_of",
+            "所指公交线路",
+            "此次公交改道"
+          ],
+          [
+            "causes",
+            "此次道路结冰",
+            "此次公交改道"
+          ]
+        ]
+      },
+      "question": {
+        "act": "ask",
+        "ask": [
+          "and",
+          [
+            "happens",
+            "此次道路结冰"
+          ],
+          [
+            "instance_of",
+            "此次道路结冰",
+            "道路结冰过程"
+          ],
+          [
+            "patient_of",
+            "所指道路",
+            "此次道路结冰"
+          ],
+          [
+            "happens",
+            "此次公交改道"
+          ],
+          [
+            "instance_of",
+            "此次公交改道",
+            "实际改道事件"
+          ],
+          [
+            "patient_of",
+            "所指公交线路",
+            "此次公交改道"
+          ],
+          [
+            "causes",
+            "此次道路结冰",
+            "此次公交改道"
+          ]
+        ]
+      },
+      "domains": {},
+      "agreement": {
+        "text": "因为道路结冰，公交改道了。",
+        "cause": "此次道路结冰",
+        "effect": "此次公交改道",
+        "cause_class": "道路结冰过程",
+        "effect_class": "实际改道事件",
+        "cause_role": [
+          "patient_of",
+          "所指道路"
+        ],
+        "effect_role": [
+          "patient_of",
+          "所指公交线路"
+        ],
+        "scope": "所指道路的路面实际结冰。仅记录附近路段的位置，不足以确定路面对象。公交按实际运行线路理解。"
+      },
+      "trials": {
+        "both-actual-with-causal-evidence": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "happens",
+                "此次道路结冰"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "此次道路结冰",
+                "道路结冰过程"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "patient_of",
+                "所指道路",
+                "此次道路结冰"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "happens",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "instance_of",
+                "此次公交改道",
+                "实际改道事件"
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "patient_of",
+                "所指公交线路",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "fact:6",
+              "literal": [
+                "causes",
+                "此次道路结冰",
+                "此次公交改道"
+              ]
+            }
+          ],
+          "expected": "true",
+          "received": {
+            "context": 41,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "fact:0",
+                "fact:1",
+                "fact:2",
+                "fact:3",
+                "fact:4",
+                "fact:5",
+                "fact:6"
+              ]
+            }
+          },
+          "decision": "true",
+          "receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "sequence-alone": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "happens",
+                "此次道路结冰"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "此次道路结冰",
+                "道路结冰过程"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "patient_of",
+                "所指道路",
+                "此次道路结冰"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "happens",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "instance_of",
+                "此次公交改道",
+                "实际改道事件"
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "patient_of",
+                "所指公交线路",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "fact:6",
+              "literal": [
+                "before",
+                "此次道路结冰",
+                "此次公交改道"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "received": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "causes",
+                  "此次道路结冰",
+                  "此次公交改道"
+                ]
+              ]
+            }
+          },
+          "decision": "unknown",
+          "receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "different-cause": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "happens",
+                "此次道路结冰"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "此次道路结冰",
+                "道路结冰过程"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "patient_of",
+                "所指道路",
+                "此次道路结冰"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "happens",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "instance_of",
+                "此次公交改道",
+                "实际改道事件"
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "patient_of",
+                "所指公交线路",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "fact:6",
+              "literal": [
+                "causes",
+                "另一实际事件",
+                "此次公交改道"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "received": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "causes",
+                  "此次道路结冰",
+                  "此次公交改道"
+                ]
+              ]
+            }
+          },
+          "decision": "unknown",
+          "receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "reversed-link": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "happens",
+                "此次道路结冰"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "此次道路结冰",
+                "道路结冰过程"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "patient_of",
+                "所指道路",
+                "此次道路结冰"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "happens",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "instance_of",
+                "此次公交改道",
+                "实际改道事件"
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "patient_of",
+                "所指公交线路",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "fact:6",
+              "literal": [
+                "causes",
+                "此次公交改道",
+                "此次道路结冰"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "received": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "causes",
+                  "此次道路结冰",
+                  "此次公交改道"
+                ]
+              ]
+            }
+          },
+          "decision": "unknown",
+          "receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "cause-planned-only": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "instance_of",
+                "此次道路结冰",
+                "道路结冰过程"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "patient_of",
+                "所指道路",
+                "此次道路结冰"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "happens",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "instance_of",
+                "此次公交改道",
+                "实际改道事件"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "patient_of",
+                "所指公交线路",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "scheduled_for",
+                "此次道路结冰",
+                60
+              ]
+            },
+            {
+              "id": "fact:6",
+              "literal": [
+                "causes",
+                "此次道路结冰",
+                "此次公交改道"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "received": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "happens",
+                  "此次道路结冰"
+                ]
+              ]
+            }
+          },
+          "decision": "unknown",
+          "receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "wrong-cause-participant": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "happens",
+                "此次道路结冰"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "此次道路结冰",
+                "道路结冰过程"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "patient_of",
+                "另一条道路",
+                "此次道路结冰"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "happens",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "instance_of",
+                "此次公交改道",
+                "实际改道事件"
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "patient_of",
+                "所指公交线路",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "fact:6",
+              "literal": [
+                "causes",
+                "此次道路结冰",
+                "此次公交改道"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "received": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "patient_of",
+                  "所指道路",
+                  "此次道路结冰"
+                ]
+              ]
+            }
+          },
+          "decision": "unknown",
+          "receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "only-nearby-ice-or-short-private-trip": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "happens",
+                "此次道路结冰"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "此次道路结冰",
+                "道路结冰过程"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "located",
+                "此次道路结冰",
+                "所指道路"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "happens",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "instance_of",
+                "此次公交改道",
+                "实际改道事件"
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "patient_of",
+                "所指公交线路",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "fact:6",
+              "literal": [
+                "causes",
+                "此次道路结冰",
+                "此次公交改道"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "received": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "patient_of",
+                  "所指道路",
+                  "此次道路结冰"
+                ]
+              ]
+            }
+          },
+          "decision": "unknown",
+          "receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "effect-applies-to-something-else": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "happens",
+                "此次道路结冰"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "此次道路结冰",
+                "道路结冰过程"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "patient_of",
+                "所指道路",
+                "此次道路结冰"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "happens",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "instance_of",
+                "此次公交改道",
+                "实际改道事件"
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "patient_of",
+                "另一个受影响对象",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "fact:6",
+              "literal": [
+                "causes",
+                "此次道路结冰",
+                "此次公交改道"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "received": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "patient_of",
+                  "所指公交线路",
+                  "此次公交改道"
+                ]
+              ]
+            }
+          },
+          "decision": "unknown",
+          "receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "denied-causality": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "happens",
+                "此次道路结冰"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "此次道路结冰",
+                "道路结冰过程"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "patient_of",
+                "所指道路",
+                "此次道路结冰"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "happens",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "instance_of",
+                "此次公交改道",
+                "实际改道事件"
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "patient_of",
+                "所指公交线路",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "fact:6",
+              "literal": [
+                "not",
+                [
+                  "causes",
+                  "此次道路结冰",
+                  "此次公交改道"
+                ]
+              ]
+            }
+          ],
+          "expected": "false",
+          "received": {
+            "context": 41,
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "fact:6"
+              ]
+            }
+          },
+          "decision": "false",
+          "receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "two-sources-disagree": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "happens",
+                "此次道路结冰"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "此次道路结冰",
+                "道路结冰过程"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "patient_of",
+                "所指道路",
+                "此次道路结冰"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "happens",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "instance_of",
+                "此次公交改道",
+                "实际改道事件"
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "patient_of",
+                "所指公交线路",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "fact:6",
+              "literal": [
+                "causes",
+                "此次道路结冰",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "fact:7",
+              "literal": [
+                "not",
+                [
+                  "causes",
+                  "此次道路结冰",
+                  "此次公交改道"
+                ]
+              ]
+            }
+          ],
+          "expected": "both",
+          "received": {
+            "context": 41,
+            "state": "both",
+            "value": {
+              "state": "both",
+              "support": [
+                "fact:0",
+                "fact:1",
+                "fact:2",
+                "fact:3",
+                "fact:4",
+                "fact:5",
+                "fact:6"
+              ],
+              "refute": [
+                "fact:7"
+              ]
+            }
+          },
+          "decision": "both",
+          "receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        }
+      }
+    },
+    "03-06": {
+      "id": "03-06",
+      "text": "门诊停诊了，因为医生临时出差。",
+      "statement": {
+        "act": "assert",
+        "claim": [
+          "and",
+          [
+            "happens",
+            "该医生本次临时出差"
+          ],
+          [
+            "instance_of",
+            "该医生本次临时出差",
+            "临时安排的公务出差"
+          ],
+          [
+            "agent_of",
+            "所指医生",
+            "该医生本次临时出差"
+          ],
+          [
+            "happens",
+            "本次门诊停诊"
+          ],
+          [
+            "instance_of",
+            "本次门诊停诊",
+            "停诊事件"
+          ],
+          [
+            "patient_of",
+            "所指门诊",
+            "本次门诊停诊"
+          ],
+          [
+            "causes",
+            "该医生本次临时出差",
+            "本次门诊停诊"
+          ]
+        ]
+      },
+      "question": {
+        "act": "ask",
+        "ask": [
+          "and",
+          [
+            "happens",
+            "该医生本次临时出差"
+          ],
+          [
+            "instance_of",
+            "该医生本次临时出差",
+            "临时安排的公务出差"
+          ],
+          [
+            "agent_of",
+            "所指医生",
+            "该医生本次临时出差"
+          ],
+          [
+            "happens",
+            "本次门诊停诊"
+          ],
+          [
+            "instance_of",
+            "本次门诊停诊",
+            "停诊事件"
+          ],
+          [
+            "patient_of",
+            "所指门诊",
+            "本次门诊停诊"
+          ],
+          [
+            "causes",
+            "该医生本次临时出差",
+            "本次门诊停诊"
+          ]
+        ]
+      },
+      "domains": {},
+      "agreement": {
+        "text": "门诊停诊了，因为医生临时出差。",
+        "cause": "该医生本次临时出差",
+        "effect": "本次门诊停诊",
+        "cause_class": "临时安排的公务出差",
+        "effect_class": "停诊事件",
+        "cause_role": [
+          "agent_of",
+          "所指医生"
+        ],
+        "effect_role": [
+          "patient_of",
+          "所指门诊"
+        ],
+        "scope": "医生和门诊由上下文指认。临时修饰安排，出差依实际发生读法。私假、惯常旅行与未成行计划另行核对。"
+      },
+      "trials": {
+        "both-actual-with-causal-evidence": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "happens",
+                "该医生本次临时出差"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "该医生本次临时出差",
+                "临时安排的公务出差"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "agent_of",
+                "所指医生",
+                "该医生本次临时出差"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "happens",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "instance_of",
+                "本次门诊停诊",
+                "停诊事件"
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "patient_of",
+                "所指门诊",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "fact:6",
+              "literal": [
+                "causes",
+                "该医生本次临时出差",
+                "本次门诊停诊"
+              ]
+            }
+          ],
+          "expected": "true",
+          "received": {
+            "context": 41,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "fact:0",
+                "fact:1",
+                "fact:2",
+                "fact:3",
+                "fact:4",
+                "fact:5",
+                "fact:6"
+              ]
+            }
+          },
+          "decision": "true",
+          "receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "sequence-alone": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "happens",
+                "该医生本次临时出差"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "该医生本次临时出差",
+                "临时安排的公务出差"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "agent_of",
+                "所指医生",
+                "该医生本次临时出差"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "happens",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "instance_of",
+                "本次门诊停诊",
+                "停诊事件"
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "patient_of",
+                "所指门诊",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "fact:6",
+              "literal": [
+                "before",
+                "该医生本次临时出差",
+                "本次门诊停诊"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "received": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "causes",
+                  "该医生本次临时出差",
+                  "本次门诊停诊"
+                ]
+              ]
+            }
+          },
+          "decision": "unknown",
+          "receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "different-cause": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "happens",
+                "该医生本次临时出差"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "该医生本次临时出差",
+                "临时安排的公务出差"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "agent_of",
+                "所指医生",
+                "该医生本次临时出差"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "happens",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "instance_of",
+                "本次门诊停诊",
+                "停诊事件"
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "patient_of",
+                "所指门诊",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "fact:6",
+              "literal": [
+                "causes",
+                "另一实际事件",
+                "本次门诊停诊"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "received": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "causes",
+                  "该医生本次临时出差",
+                  "本次门诊停诊"
+                ]
+              ]
+            }
+          },
+          "decision": "unknown",
+          "receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "reversed-link": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "happens",
+                "该医生本次临时出差"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "该医生本次临时出差",
+                "临时安排的公务出差"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "agent_of",
+                "所指医生",
+                "该医生本次临时出差"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "happens",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "instance_of",
+                "本次门诊停诊",
+                "停诊事件"
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "patient_of",
+                "所指门诊",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "fact:6",
+              "literal": [
+                "causes",
+                "本次门诊停诊",
+                "该医生本次临时出差"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "received": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "causes",
+                  "该医生本次临时出差",
+                  "本次门诊停诊"
+                ]
+              ]
+            }
+          },
+          "decision": "unknown",
+          "receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "cause-planned-only": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "instance_of",
+                "该医生本次临时出差",
+                "临时安排的公务出差"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "agent_of",
+                "所指医生",
+                "该医生本次临时出差"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "happens",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "instance_of",
+                "本次门诊停诊",
+                "停诊事件"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "patient_of",
+                "所指门诊",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "scheduled_for",
+                "该医生本次临时出差",
+                60
+              ]
+            },
+            {
+              "id": "fact:6",
+              "literal": [
+                "causes",
+                "该医生本次临时出差",
+                "本次门诊停诊"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "received": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "happens",
+                  "该医生本次临时出差"
+                ]
+              ]
+            }
+          },
+          "decision": "unknown",
+          "receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "wrong-cause-participant": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "happens",
+                "该医生本次临时出差"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "该医生本次临时出差",
+                "临时安排的公务出差"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "agent_of",
+                "另一名医生",
+                "该医生本次临时出差"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "happens",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "instance_of",
+                "本次门诊停诊",
+                "停诊事件"
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "patient_of",
+                "所指门诊",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "fact:6",
+              "literal": [
+                "causes",
+                "该医生本次临时出差",
+                "本次门诊停诊"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "received": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "agent_of",
+                  "所指医生",
+                  "该医生本次临时出差"
+                ]
+              ]
+            }
+          },
+          "decision": "unknown",
+          "receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "only-nearby-ice-or-short-private-trip": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "happens",
+                "该医生本次临时出差"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "该医生本次临时出差",
+                "短暂私人出行"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "agent_of",
+                "所指医生",
+                "该医生本次临时出差"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "happens",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "instance_of",
+                "本次门诊停诊",
+                "停诊事件"
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "patient_of",
+                "所指门诊",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "fact:6",
+              "literal": [
+                "causes",
+                "该医生本次临时出差",
+                "本次门诊停诊"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "received": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "instance_of",
+                  "该医生本次临时出差",
+                  "临时安排的公务出差"
+                ]
+              ]
+            }
+          },
+          "decision": "unknown",
+          "receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "effect-applies-to-something-else": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "happens",
+                "该医生本次临时出差"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "该医生本次临时出差",
+                "临时安排的公务出差"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "agent_of",
+                "所指医生",
+                "该医生本次临时出差"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "happens",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "instance_of",
+                "本次门诊停诊",
+                "停诊事件"
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "patient_of",
+                "另一个受影响对象",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "fact:6",
+              "literal": [
+                "causes",
+                "该医生本次临时出差",
+                "本次门诊停诊"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "received": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "patient_of",
+                  "所指门诊",
+                  "本次门诊停诊"
+                ]
+              ]
+            }
+          },
+          "decision": "unknown",
+          "receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "denied-causality": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "happens",
+                "该医生本次临时出差"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "该医生本次临时出差",
+                "临时安排的公务出差"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "agent_of",
+                "所指医生",
+                "该医生本次临时出差"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "happens",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "instance_of",
+                "本次门诊停诊",
+                "停诊事件"
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "patient_of",
+                "所指门诊",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "fact:6",
+              "literal": [
+                "not",
+                [
+                  "causes",
+                  "该医生本次临时出差",
+                  "本次门诊停诊"
+                ]
+              ]
+            }
+          ],
+          "expected": "false",
+          "received": {
+            "context": 41,
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "fact:6"
+              ]
+            }
+          },
+          "decision": "false",
+          "receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "two-sources-disagree": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "happens",
+                "该医生本次临时出差"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "该医生本次临时出差",
+                "临时安排的公务出差"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "agent_of",
+                "所指医生",
+                "该医生本次临时出差"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "happens",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "instance_of",
+                "本次门诊停诊",
+                "停诊事件"
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "patient_of",
+                "所指门诊",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "fact:6",
+              "literal": [
+                "causes",
+                "该医生本次临时出差",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "fact:7",
+              "literal": [
+                "not",
+                [
+                  "causes",
+                  "该医生本次临时出差",
+                  "本次门诊停诊"
+                ]
+              ]
+            }
+          ],
+          "expected": "both",
+          "received": {
+            "context": 41,
+            "state": "both",
+            "value": {
+              "state": "both",
+              "support": [
+                "fact:0",
+                "fact:1",
+                "fact:2",
+                "fact:3",
+                "fact:4",
+                "fact:5",
+                "fact:6"
+              ],
+              "refute": [
+                "fact:7"
+              ]
+            }
+          },
+          "decision": "both",
+          "receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        }
+      }
+    }
+  },
+  "independent": {
+    "02-06": {
+      "formal_uses_road_patient": true,
+      "formal_cases": {
+        "right_road_and_right_detour": {
+          "expected": "true",
+          "facts": [
+            {
+              "id": "extra:0",
+              "literal": [
+                "happens",
+                "此次道路结冰"
+              ]
+            },
+            {
+              "id": "extra:1",
+              "literal": [
+                "instance_of",
+                "此次道路结冰",
+                "道路结冰过程"
+              ]
+            },
+            {
+              "id": "extra:2",
+              "literal": [
+                "happens",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "extra:3",
+              "literal": [
+                "instance_of",
+                "此次公交改道",
+                "实际改道事件"
+              ]
+            },
+            {
+              "id": "extra:4",
+              "literal": [
+                "patient_of",
+                "所指公交线路",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "extra:5",
+              "literal": [
+                "causes",
+                "此次道路结冰",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "extra:6",
+              "literal": [
+                "located",
+                "此次道路结冰",
+                "所指道路"
+              ]
+            },
+            {
+              "id": "extra:7",
+              "literal": [
+                "patient_of",
+                "所指道路",
+                "此次道路结冰"
+              ]
+            }
+          ],
+          "question": {
+            "context": 41,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "extra:0",
+                "extra:1",
+                "extra:2",
+                "extra:3",
+                "extra:4",
+                "extra:5",
+                "extra:7"
+              ]
+            }
+          },
+          "assertion_receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          },
+          "state": "true"
+        },
+        "icing_on_service_road_in_same_named_area": {
+          "expected": "false",
+          "facts": [
+            {
+              "id": "extra:0",
+              "literal": [
+                "happens",
+                "此次道路结冰"
+              ]
+            },
+            {
+              "id": "extra:1",
+              "literal": [
+                "instance_of",
+                "此次道路结冰",
+                "道路结冰过程"
+              ]
+            },
+            {
+              "id": "extra:2",
+              "literal": [
+                "happens",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "extra:3",
+              "literal": [
+                "instance_of",
+                "此次公交改道",
+                "实际改道事件"
+              ]
+            },
+            {
+              "id": "extra:4",
+              "literal": [
+                "patient_of",
+                "所指公交线路",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "extra:5",
+              "literal": [
+                "causes",
+                "此次道路结冰",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "extra:6",
+              "literal": [
+                "located",
+                "此次道路结冰",
+                "所指道路"
+              ]
+            },
+            {
+              "id": "extra:7",
+              "literal": [
+                "patient_of",
+                "邻接支路",
+                "此次道路结冰"
+              ]
+            },
+            {
+              "id": "extra:8",
+              "literal": [
+                "not",
+                [
+                  "patient_of",
+                  "所指道路",
+                  "此次道路结冰"
+                ]
+              ]
+            }
+          ],
+          "question": {
+            "context": 41,
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "extra:8"
+              ]
+            }
+          },
+          "assertion_receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          },
+          "state": "false"
+        },
+        "road_icing_but_no_operating_detour": {
+          "expected": "unknown",
+          "facts": [
+            {
+              "id": "extra:0",
+              "literal": [
+                "happens",
+                "此次道路结冰"
+              ]
+            },
+            {
+              "id": "extra:1",
+              "literal": [
+                "instance_of",
+                "此次道路结冰",
+                "道路结冰过程"
+              ]
+            },
+            {
+              "id": "extra:2",
+              "literal": [
+                "happens",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "extra:3",
+              "literal": [
+                "instance_of",
+                "此次公交改道",
+                "临时停驶事件"
+              ]
+            },
+            {
+              "id": "extra:4",
+              "literal": [
+                "patient_of",
+                "所指公交线路",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "extra:5",
+              "literal": [
+                "causes",
+                "此次道路结冰",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "extra:6",
+              "literal": [
+                "located",
+                "此次道路结冰",
+                "所指道路"
+              ]
+            },
+            {
+              "id": "extra:7",
+              "literal": [
+                "patient_of",
+                "所指道路",
+                "此次道路结冰"
+              ]
+            }
+          ],
+          "question": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "instance_of",
+                  "此次公交改道",
+                  "实际改道事件"
+                ]
+              ]
+            }
+          },
+          "assertion_receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          },
+          "state": "unknown"
+        },
+        "detour_planned_and_vehicle_keeps_original_route": {
+          "expected": "false",
+          "facts": [
+            {
+              "id": "extra:0",
+              "literal": [
+                "happens",
+                "此次道路结冰"
+              ]
+            },
+            {
+              "id": "extra:1",
+              "literal": [
+                "instance_of",
+                "此次道路结冰",
+                "道路结冰过程"
+              ]
+            },
+            {
+              "id": "extra:2",
+              "literal": [
+                "instance_of",
+                "此次公交改道",
+                "实际改道事件"
+              ]
+            },
+            {
+              "id": "extra:3",
+              "literal": [
+                "patient_of",
+                "所指公交线路",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "extra:4",
+              "literal": [
+                "causes",
+                "此次道路结冰",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "extra:5",
+              "literal": [
+                "located",
+                "此次道路结冰",
+                "所指道路"
+              ]
+            },
+            {
+              "id": "extra:6",
+              "literal": [
+                "patient_of",
+                "所指道路",
+                "此次道路结冰"
+              ]
+            },
+            {
+              "id": "extra:7",
+              "literal": [
+                "scheduled_for",
+                "此次公交改道",
+                12
+              ]
+            },
+            {
+              "id": "extra:8",
+              "literal": [
+                "not",
+                [
+                  "happens",
+                  "此次公交改道"
+                ]
+              ]
+            }
+          ],
+          "question": {
+            "context": 41,
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "extra:8"
+              ]
+            }
+          },
+          "assertion_receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          },
+          "state": "false"
+        },
+        "actual_detour_attributable_to_a_sports_event": {
+          "expected": "false",
+          "facts": [
+            {
+              "id": "extra:0",
+              "literal": [
+                "happens",
+                "此次道路结冰"
+              ]
+            },
+            {
+              "id": "extra:1",
+              "literal": [
+                "instance_of",
+                "此次道路结冰",
+                "道路结冰过程"
+              ]
+            },
+            {
+              "id": "extra:2",
+              "literal": [
+                "happens",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "extra:3",
+              "literal": [
+                "instance_of",
+                "此次公交改道",
+                "实际改道事件"
+              ]
+            },
+            {
+              "id": "extra:4",
+              "literal": [
+                "patient_of",
+                "所指公交线路",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "extra:5",
+              "literal": [
+                "located",
+                "此次道路结冰",
+                "所指道路"
+              ]
+            },
+            {
+              "id": "extra:6",
+              "literal": [
+                "patient_of",
+                "所指道路",
+                "此次道路结冰"
+              ]
+            },
+            {
+              "id": "extra:7",
+              "literal": [
+                "causes",
+                "临时赛事封路",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "extra:8",
+              "literal": [
+                "not",
+                [
+                  "causes",
+                  "此次道路结冰",
+                  "此次公交改道"
+                ]
+              ]
+            }
+          ],
+          "question": {
+            "context": 41,
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "extra:8"
+              ]
+            }
+          },
+          "assertion_receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          },
+          "state": "false"
+        }
+      },
+      "old_location_only_counterexample": {
+        "actual_icy_road_and_detour": {
+          "expected": "true",
+          "facts": [
+            {
+              "id": "extra:0",
+              "literal": [
+                "happens",
+                "此次道路结冰"
+              ]
+            },
+            {
+              "id": "extra:1",
+              "literal": [
+                "instance_of",
+                "此次道路结冰",
+                "道路结冰过程"
+              ]
+            },
+            {
+              "id": "extra:2",
+              "literal": [
+                "happens",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "extra:3",
+              "literal": [
+                "instance_of",
+                "此次公交改道",
+                "实际改道事件"
+              ]
+            },
+            {
+              "id": "extra:4",
+              "literal": [
+                "patient_of",
+                "所指公交线路",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "extra:5",
+              "literal": [
+                "causes",
+                "此次道路结冰",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "extra:6",
+              "literal": [
+                "located",
+                "此次道路结冰",
+                "所指道路"
+              ]
+            },
+            {
+              "id": "extra:7",
+              "literal": [
+                "patient_of",
+                "所指道路",
+                "此次道路结冰"
+              ]
+            }
+          ],
+          "question": {
+            "context": 41,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "extra:0",
+                "extra:1",
+                "extra:2",
+                "extra:3",
+                "extra:4",
+                "extra:5",
+                "extra:6"
+              ]
+            }
+          },
+          "assertion_receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          },
+          "state": "true"
+        },
+        "only_adjacent_road_is_icy": {
+          "expected": "true",
+          "facts": [
+            {
+              "id": "extra:0",
+              "literal": [
+                "happens",
+                "此次道路结冰"
+              ]
+            },
+            {
+              "id": "extra:1",
+              "literal": [
+                "instance_of",
+                "此次道路结冰",
+                "道路结冰过程"
+              ]
+            },
+            {
+              "id": "extra:2",
+              "literal": [
+                "happens",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "extra:3",
+              "literal": [
+                "instance_of",
+                "此次公交改道",
+                "实际改道事件"
+              ]
+            },
+            {
+              "id": "extra:4",
+              "literal": [
+                "patient_of",
+                "所指公交线路",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "extra:5",
+              "literal": [
+                "causes",
+                "此次道路结冰",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "extra:6",
+              "literal": [
+                "located",
+                "此次道路结冰",
+                "所指道路"
+              ]
+            },
+            {
+              "id": "extra:7",
+              "literal": [
+                "patient_of",
+                "邻接支路",
+                "此次道路结冰"
+              ]
+            },
+            {
+              "id": "extra:8",
+              "literal": [
+                "not",
+                [
+                  "patient_of",
+                  "所指道路",
+                  "此次道路结冰"
+                ]
+              ]
+            }
+          ],
+          "question": {
+            "context": 41,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "extra:0",
+                "extra:1",
+                "extra:2",
+                "extra:3",
+                "extra:4",
+                "extra:5",
+                "extra:6"
+              ]
+            }
+          },
+          "assertion_receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          },
+          "state": "true"
+        }
+      },
+      "patient_role_fix": {
+        "actual_icy_road_and_detour": {
+          "expected": "true",
+          "facts": [
+            {
+              "id": "extra:0",
+              "literal": [
+                "happens",
+                "此次道路结冰"
+              ]
+            },
+            {
+              "id": "extra:1",
+              "literal": [
+                "instance_of",
+                "此次道路结冰",
+                "道路结冰过程"
+              ]
+            },
+            {
+              "id": "extra:2",
+              "literal": [
+                "happens",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "extra:3",
+              "literal": [
+                "instance_of",
+                "此次公交改道",
+                "实际改道事件"
+              ]
+            },
+            {
+              "id": "extra:4",
+              "literal": [
+                "patient_of",
+                "所指公交线路",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "extra:5",
+              "literal": [
+                "causes",
+                "此次道路结冰",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "extra:6",
+              "literal": [
+                "located",
+                "此次道路结冰",
+                "所指道路"
+              ]
+            },
+            {
+              "id": "extra:7",
+              "literal": [
+                "patient_of",
+                "所指道路",
+                "此次道路结冰"
+              ]
+            }
+          ],
+          "question": {
+            "context": 41,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "extra:0",
+                "extra:1",
+                "extra:2",
+                "extra:3",
+                "extra:4",
+                "extra:5",
+                "extra:7"
+              ]
+            }
+          },
+          "assertion_receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          },
+          "state": "true"
+        },
+        "only_adjacent_road_is_icy_explicit_denial": {
+          "expected": "false",
+          "facts": [
+            {
+              "id": "extra:0",
+              "literal": [
+                "happens",
+                "此次道路结冰"
+              ]
+            },
+            {
+              "id": "extra:1",
+              "literal": [
+                "instance_of",
+                "此次道路结冰",
+                "道路结冰过程"
+              ]
+            },
+            {
+              "id": "extra:2",
+              "literal": [
+                "happens",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "extra:3",
+              "literal": [
+                "instance_of",
+                "此次公交改道",
+                "实际改道事件"
+              ]
+            },
+            {
+              "id": "extra:4",
+              "literal": [
+                "patient_of",
+                "所指公交线路",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "extra:5",
+              "literal": [
+                "causes",
+                "此次道路结冰",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "extra:6",
+              "literal": [
+                "located",
+                "此次道路结冰",
+                "所指道路"
+              ]
+            },
+            {
+              "id": "extra:7",
+              "literal": [
+                "patient_of",
+                "邻接支路",
+                "此次道路结冰"
+              ]
+            },
+            {
+              "id": "extra:8",
+              "literal": [
+                "not",
+                [
+                  "patient_of",
+                  "所指道路",
+                  "此次道路结冰"
+                ]
+              ]
+            }
+          ],
+          "question": {
+            "context": 41,
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "extra:8"
+              ]
+            }
+          },
+          "assertion_receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          },
+          "state": "false"
+        },
+        "unclear_which_road_iced": {
+          "expected": "unknown",
+          "facts": [
+            {
+              "id": "extra:0",
+              "literal": [
+                "happens",
+                "此次道路结冰"
+              ]
+            },
+            {
+              "id": "extra:1",
+              "literal": [
+                "instance_of",
+                "此次道路结冰",
+                "道路结冰过程"
+              ]
+            },
+            {
+              "id": "extra:2",
+              "literal": [
+                "happens",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "extra:3",
+              "literal": [
+                "instance_of",
+                "此次公交改道",
+                "实际改道事件"
+              ]
+            },
+            {
+              "id": "extra:4",
+              "literal": [
+                "patient_of",
+                "所指公交线路",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "extra:5",
+              "literal": [
+                "causes",
+                "此次道路结冰",
+                "此次公交改道"
+              ]
+            },
+            {
+              "id": "extra:6",
+              "literal": [
+                "located",
+                "此次道路结冰",
+                "所指道路"
+              ]
+            }
+          ],
+          "question": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "patient_of",
+                  "所指道路",
+                  "此次道路结冰"
+                ]
+              ]
+            }
+          },
+          "assertion_receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          },
+          "state": "unknown"
+        }
+      },
+      "old_location_only": [
+        "and",
+        [
+          "happens",
+          "此次道路结冰"
+        ],
+        [
+          "instance_of",
+          "此次道路结冰",
+          "道路结冰过程"
+        ],
+        [
+          "happens",
+          "此次公交改道"
+        ],
+        [
+          "instance_of",
+          "此次公交改道",
+          "实际改道事件"
+        ],
+        [
+          "patient_of",
+          "所指公交线路",
+          "此次公交改道"
+        ],
+        [
+          "causes",
+          "此次道路结冰",
+          "此次公交改道"
+        ],
+        [
+          "located",
+          "此次道路结冰",
+          "所指道路"
+        ]
+      ],
+      "proposed_patient_role": [
+        "and",
+        [
+          "happens",
+          "此次道路结冰"
+        ],
+        [
+          "instance_of",
+          "此次道路结冰",
+          "道路结冰过程"
+        ],
+        [
+          "happens",
+          "此次公交改道"
+        ],
+        [
+          "instance_of",
+          "此次公交改道",
+          "实际改道事件"
+        ],
+        [
+          "patient_of",
+          "所指公交线路",
+          "此次公交改道"
+        ],
+        [
+          "causes",
+          "此次道路结冰",
+          "此次公交改道"
+        ],
+        [
+          "patient_of",
+          "所指道路",
+          "此次道路结冰"
+        ]
+      ]
+    },
+    "03-06": {
+      "formal_cases": {
+        "temporary_business_trip_resulted_in_actual_clinic_suspension": {
+          "expected": "true",
+          "facts": [
+            {
+              "id": "extra:0",
+              "literal": [
+                "happens",
+                "该医生本次临时出差"
+              ]
+            },
+            {
+              "id": "extra:1",
+              "literal": [
+                "instance_of",
+                "该医生本次临时出差",
+                "临时安排的公务出差"
+              ]
+            },
+            {
+              "id": "extra:2",
+              "literal": [
+                "agent_of",
+                "所指医生",
+                "该医生本次临时出差"
+              ]
+            },
+            {
+              "id": "extra:3",
+              "literal": [
+                "happens",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "extra:4",
+              "literal": [
+                "instance_of",
+                "本次门诊停诊",
+                "停诊事件"
+              ]
+            },
+            {
+              "id": "extra:5",
+              "literal": [
+                "patient_of",
+                "所指门诊",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "extra:6",
+              "literal": [
+                "causes",
+                "该医生本次临时出差",
+                "本次门诊停诊"
+              ]
+            }
+          ],
+          "question": {
+            "context": 41,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "extra:0",
+                "extra:1",
+                "extra:2",
+                "extra:3",
+                "extra:4",
+                "extra:5",
+                "extra:6"
+              ]
+            }
+          },
+          "assertion_receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          },
+          "state": "true"
+        },
+        "short_business_trip_prearranged_months_earlier": {
+          "expected": "unknown",
+          "facts": [
+            {
+              "id": "extra:0",
+              "literal": [
+                "happens",
+                "该医生本次临时出差"
+              ]
+            },
+            {
+              "id": "extra:1",
+              "literal": [
+                "agent_of",
+                "所指医生",
+                "该医生本次临时出差"
+              ]
+            },
+            {
+              "id": "extra:2",
+              "literal": [
+                "happens",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "extra:3",
+              "literal": [
+                "instance_of",
+                "本次门诊停诊",
+                "停诊事件"
+              ]
+            },
+            {
+              "id": "extra:4",
+              "literal": [
+                "patient_of",
+                "所指门诊",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "extra:5",
+              "literal": [
+                "causes",
+                "该医生本次临时出差",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "extra:6",
+              "literal": [
+                "instance_of",
+                "该医生本次临时出差",
+                "长久预排的短期公务出差"
+              ]
+            }
+          ],
+          "question": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "instance_of",
+                  "该医生本次临时出差",
+                  "临时安排的公务出差"
+                ]
+              ]
+            }
+          },
+          "assertion_receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          },
+          "state": "unknown"
+        },
+        "sudden_private_office_absence_instead_of_business_travel": {
+          "expected": "unknown",
+          "facts": [
+            {
+              "id": "extra:0",
+              "literal": [
+                "happens",
+                "该医生本次临时出差"
+              ]
+            },
+            {
+              "id": "extra:1",
+              "literal": [
+                "agent_of",
+                "所指医生",
+                "该医生本次临时出差"
+              ]
+            },
+            {
+              "id": "extra:2",
+              "literal": [
+                "happens",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "extra:3",
+              "literal": [
+                "instance_of",
+                "本次门诊停诊",
+                "停诊事件"
+              ]
+            },
+            {
+              "id": "extra:4",
+              "literal": [
+                "patient_of",
+                "所指门诊",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "extra:5",
+              "literal": [
+                "causes",
+                "该医生本次临时出差",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "extra:6",
+              "literal": [
+                "instance_of",
+                "该医生本次临时出差",
+                "私人离岗"
+              ]
+            }
+          ],
+          "question": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "instance_of",
+                  "该医生本次临时出差",
+                  "临时安排的公务出差"
+                ]
+              ]
+            }
+          },
+          "assertion_receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          },
+          "state": "unknown"
+        },
+        "the_building_closed_but_the_clinic_is_still_operating": {
+          "expected": "false",
+          "facts": [
+            {
+              "id": "extra:0",
+              "literal": [
+                "happens",
+                "该医生本次临时出差"
+              ]
+            },
+            {
+              "id": "extra:1",
+              "literal": [
+                "instance_of",
+                "该医生本次临时出差",
+                "临时安排的公务出差"
+              ]
+            },
+            {
+              "id": "extra:2",
+              "literal": [
+                "agent_of",
+                "所指医生",
+                "该医生本次临时出差"
+              ]
+            },
+            {
+              "id": "extra:3",
+              "literal": [
+                "happens",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "extra:4",
+              "literal": [
+                "patient_of",
+                "所指门诊",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "extra:5",
+              "literal": [
+                "causes",
+                "该医生本次临时出差",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "extra:6",
+              "literal": [
+                "instance_of",
+                "本次门诊停诊",
+                "建筑维护关闭"
+              ]
+            },
+            {
+              "id": "extra:7",
+              "literal": [
+                "not",
+                [
+                  "happens",
+                  "本次门诊停诊"
+                ]
+              ]
+            }
+          ],
+          "question": {
+            "context": 41,
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "extra:7"
+              ]
+            }
+          },
+          "assertion_receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          },
+          "state": "false"
+        },
+        "actual_suspension_due_to_announced_upcoming_business_trip": {
+          "expected": "unknown",
+          "facts": [
+            {
+              "id": "extra:0",
+              "literal": [
+                "instance_of",
+                "该医生本次临时出差",
+                "临时安排的公务出差"
+              ]
+            },
+            {
+              "id": "extra:1",
+              "literal": [
+                "agent_of",
+                "所指医生",
+                "该医生本次临时出差"
+              ]
+            },
+            {
+              "id": "extra:2",
+              "literal": [
+                "happens",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "extra:3",
+              "literal": [
+                "instance_of",
+                "本次门诊停诊",
+                "停诊事件"
+              ]
+            },
+            {
+              "id": "extra:4",
+              "literal": [
+                "patient_of",
+                "所指门诊",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "extra:5",
+              "literal": [
+                "causes",
+                "该医生本次临时出差",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "extra:6",
+              "literal": [
+                "scheduled_for",
+                "该医生本次临时出差",
+                3600
+              ]
+            }
+          ],
+          "question": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "happens",
+                  "该医生本次临时出差"
+                ]
+              ]
+            }
+          },
+          "assertion_receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          },
+          "state": "unknown"
+        },
+        "the_doctor_went_to_a_different_clinic_for_a_routine_visit": {
+          "expected": "unknown",
+          "facts": [
+            {
+              "id": "extra:0",
+              "literal": [
+                "happens",
+                "该医生本次临时出差"
+              ]
+            },
+            {
+              "id": "extra:1",
+              "literal": [
+                "agent_of",
+                "所指医生",
+                "该医生本次临时出差"
+              ]
+            },
+            {
+              "id": "extra:2",
+              "literal": [
+                "happens",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "extra:3",
+              "literal": [
+                "instance_of",
+                "本次门诊停诊",
+                "停诊事件"
+              ]
+            },
+            {
+              "id": "extra:4",
+              "literal": [
+                "patient_of",
+                "所指门诊",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "extra:5",
+              "literal": [
+                "causes",
+                "该医生本次临时出差",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "extra:6",
+              "literal": [
+                "instance_of",
+                "该医生本次临时出差",
+                "同院例行巡诊"
+              ]
+            }
+          ],
+          "question": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "instance_of",
+                  "该医生本次临时出差",
+                  "临时安排的公务出差"
+                ]
+              ]
+            }
+          },
+          "assertion_receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          },
+          "state": "unknown"
+        },
+        "the_departure_happened_but_the_record_identifies_another_cause": {
+          "expected": "false",
+          "facts": [
+            {
+              "id": "extra:0",
+              "literal": [
+                "happens",
+                "该医生本次临时出差"
+              ]
+            },
+            {
+              "id": "extra:1",
+              "literal": [
+                "instance_of",
+                "该医生本次临时出差",
+                "临时安排的公务出差"
+              ]
+            },
+            {
+              "id": "extra:2",
+              "literal": [
+                "agent_of",
+                "所指医生",
+                "该医生本次临时出差"
+              ]
+            },
+            {
+              "id": "extra:3",
+              "literal": [
+                "happens",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "extra:4",
+              "literal": [
+                "instance_of",
+                "本次门诊停诊",
+                "停诊事件"
+              ]
+            },
+            {
+              "id": "extra:5",
+              "literal": [
+                "patient_of",
+                "所指门诊",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "extra:6",
+              "literal": [
+                "causes",
+                "设备故障",
+                "本次门诊停诊"
+              ]
+            },
+            {
+              "id": "extra:7",
+              "literal": [
+                "not",
+                [
+                  "causes",
+                  "该医生本次临时出差",
+                  "本次门诊停诊"
+                ]
+              ]
+            }
+          ],
+          "question": {
+            "context": 41,
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "extra:7"
+              ]
+            }
+          },
+          "assertion_receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          },
+          "state": "false"
+        }
+      },
+      "recommended_scope": "同一医生和门诊。临时描述临时安排的公务出差，排除私假或事前长期稳定安排的短期差旅；仅计实际已发生的出差读法。"
+    }
+  },
+  "recommendations": {
+    "02-06": "Eligible with the cause's affected roadway and the detoured transit line grounded.",
+    "03-06": "Eligible for the explicit happened-business-trip reading and scoped short-notice work assignment."
+  }
+}

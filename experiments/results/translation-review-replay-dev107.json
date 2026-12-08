@@ -1,0 +1,23 @@
+{
+  "version": "0.2.0.dev107",
+  "date": "2026-12-04",
+  "seed": null,
+  "model": "replay of archived editorial decisions; local tokenizer only",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "runs/translation-review-dev107/replay.py"
+  ],
+  "archived_admission_sha256": "8e5ffdecc43e354ec21607cb4be425ca1d0b413ba170a28cb4c9abb076448fab",
+  "rows_exactly_recovered": 777,
+  "preview_selected": 777,
+  "admitted_fixed_entries": 0,
+  "already_reviewed_rows_skipped": 565,
+  "remaining_rows_sent": 212,
+  "tokenizer": {
+    "name": "tokenizer.json",
+    "sha256": "d71e3a44eabb1784df9a68e9f95b251ecbf1a7af6a9f50835856b2ca9d8c14a5"
+  },
+  "without_resume_input_tokens": 67415,
+  "resume_input_tokens": 19940
+}

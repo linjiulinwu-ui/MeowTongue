@@ -1,0 +1,340 @@
+{
+  "version": "0.2.0.dev57",
+  "python": "3.13.7",
+  "platform": "Windows",
+  "device_backend": "simulated PortAudio over unpaced PCM pipes",
+  "model": "local HTTP-interface substitute",
+  "protocol": "open.chat/3",
+  "carrier": "brief-meow",
+  "seed": 20261127,
+  "route": "walk_0618935",
+  "turnaround_seconds": 0.05,
+  "cases": {
+    "unknown": {
+      "trial": "trial_42f897b1165f",
+      "history": [
+        {
+          "speaker": "self",
+          "act": {
+            "act": "define",
+            "define": [
+              {
+                "name": "rain_passage",
+                "params": [],
+                "body": [
+                  "and",
+                  [
+                    "intact",
+                    "walk_0618935"
+                  ],
+                  [
+                    "not",
+                    [
+                      "wet",
+                      "walk_0618935"
+                    ]
+                  ]
+                ]
+              }
+            ],
+            "gloss": {
+              "rain_passage": "The named route remains usable after rainfall."
+            }
+          },
+          "outcome": {
+            "state": "definition-checked",
+            "value": {
+              "act": "define",
+              "definition_digest": "8b9448a34580c5ca406f03cc1021ea2d7286d82d47bfb2daa55d68cf356f5d8d"
+            }
+          }
+        },
+        {
+          "speaker": "peer",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "wet",
+              "walk_0618935"
+            ]
+          },
+          "outcome": {
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "route-wetness"
+              ]
+            }
+          }
+        },
+        {
+          "speaker": "self",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "rain_passage"
+            ],
+            "with": [
+              [
+                "not",
+                [
+                  "wet",
+                  "walk_0618935"
+                ]
+              ]
+            ]
+          },
+          "outcome": {
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "intact",
+                  "walk_0618935"
+                ]
+              ]
+            }
+          }
+        }
+      ],
+      "audio": {
+        "a_to_b": {
+          "frames": 5,
+          "seconds": 206.58
+        },
+        "b_to_a": {
+          "frames": 5,
+          "seconds": 130.02
+        }
+      },
+      "devices": {
+        "start": {
+          "events": [
+            "input-open",
+            "pause",
+            "play",
+            "drain",
+            "resume",
+            "pause",
+            "play",
+            "drain",
+            "resume",
+            "pause",
+            "play",
+            "drain",
+            "resume",
+            "pause",
+            "play",
+            "drain",
+            "resume",
+            "pause",
+            "play",
+            "drain",
+            "resume",
+            "input-close"
+          ],
+          "playback_turns": 5,
+          "capture_reads": 765,
+          "minimum_guard_seconds": 0.050114,
+          "output_bytes": 9915840,
+          "output_sample_rate": 24000
+        },
+        "answer": {
+          "events": [
+            "input-open",
+            "pause",
+            "play",
+            "drain",
+            "resume",
+            "pause",
+            "play",
+            "drain",
+            "resume",
+            "pause",
+            "play",
+            "drain",
+            "resume",
+            "pause",
+            "play",
+            "drain",
+            "resume",
+            "pause",
+            "play",
+            "drain",
+            "resume",
+            "input-close"
+          ],
+          "playback_turns": 5,
+          "capture_reads": 1215,
+          "minimum_guard_seconds": 0.050227,
+          "output_bytes": 6240960,
+          "output_sample_rate": 24000
+        }
+      }
+    },
+    "true": {
+      "trial": "trial_4d64d13c513a",
+      "history": [
+        {
+          "speaker": "self",
+          "act": {
+            "act": "define",
+            "define": [
+              {
+                "name": "rain_passage",
+                "params": [],
+                "body": [
+                  "and",
+                  [
+                    "intact",
+                    "walk_0618935"
+                  ],
+                  [
+                    "not",
+                    [
+                      "wet",
+                      "walk_0618935"
+                    ]
+                  ]
+                ]
+              }
+            ],
+            "gloss": {
+              "rain_passage": "The named route remains usable after rainfall."
+            }
+          },
+          "outcome": {
+            "state": "definition-checked",
+            "value": {
+              "act": "define",
+              "definition_digest": "8b9448a34580c5ca406f03cc1021ea2d7286d82d47bfb2daa55d68cf356f5d8d"
+            }
+          }
+        },
+        {
+          "speaker": "peer",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "wet",
+              "walk_0618935"
+            ]
+          },
+          "outcome": {
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "route-wetness"
+              ]
+            }
+          }
+        },
+        {
+          "speaker": "self",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "rain_passage"
+            ],
+            "with": [
+              [
+                "not",
+                [
+                  "wet",
+                  "walk_0618935"
+                ]
+              ]
+            ]
+          },
+          "outcome": {
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "premise:0",
+                "route-survey"
+              ]
+            }
+          }
+        }
+      ],
+      "audio": {
+        "a_to_b": {
+          "frames": 5,
+          "seconds": 206.58
+        },
+        "b_to_a": {
+          "frames": 5,
+          "seconds": 124.74
+        }
+      },
+      "devices": {
+        "start": {
+          "events": [
+            "input-open",
+            "pause",
+            "play",
+            "drain",
+            "resume",
+            "pause",
+            "play",
+            "drain",
+            "resume",
+            "pause",
+            "play",
+            "drain",
+            "resume",
+            "pause",
+            "play",
+            "drain",
+            "resume",
+            "pause",
+            "play",
+            "drain",
+            "resume",
+            "input-close"
+          ],
+          "playback_turns": 5,
+          "capture_reads": 734,
+          "minimum_guard_seconds": 0.050323,
+          "output_bytes": 9915840,
+          "output_sample_rate": 24000
+        },
+        "answer": {
+          "events": [
+            "input-open",
+            "pause",
+            "play",
+            "drain",
+            "resume",
+            "pause",
+            "play",
+            "drain",
+            "resume",
+            "pause",
+            "play",
+            "drain",
+            "resume",
+            "pause",
+            "play",
+            "drain",
+            "resume",
+            "pause",
+            "play",
+            "drain",
+            "resume",
+            "input-close"
+          ],
+          "playback_turns": 5,
+          "capture_reads": 1215,
+          "minimum_guard_seconds": 0.050147,
+          "output_bytes": 5987520,
+          "output_sample_rate": 24000
+        }
+      }
+    }
+  }
+}

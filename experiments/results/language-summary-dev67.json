@@ -1,0 +1,1650 @@
+{
+  "version": "0.2.0.dev67",
+  "date": "2026-12-02",
+  "seed": null,
+  "model": "local AWLP reference engine",
+  "command": [
+    "python",
+    "experiments/language_progress.py"
+  ],
+  "logic_quality_gate": {
+    "numerator": 37,
+    "denominator": 240,
+    "percent": 15.416667,
+    "reached_gates": [
+      10
+    ],
+    "audited_gates": [
+      10
+    ],
+    "pending_gates": []
+  },
+  "volume": {
+    "numerator": 910,
+    "denominator": 69000,
+    "percent": 1.318841,
+    "reached_gates": [],
+    "audited_gates": [],
+    "pending_gates": []
+  },
+  "volume_prior": {
+    "numerator": 205,
+    "denominator": 69000,
+    "percent": 0.297101,
+    "reached_gates": [],
+    "audited_gates": [],
+    "pending_gates": []
+  },
+  "glyph_inventory": 234,
+  "logic_audit": {
+    "audited_gate": 10,
+    "initial_exact": 40,
+    "counted": 37,
+    "examined": [
+      {
+        "id": "01-05",
+        "text": "先签到，再领钥匙。",
+        "formula": [
+          "before",
+          "签到",
+          "领取钥匙"
+        ],
+        "trials": [
+          {
+            "expected": "true",
+            "received": {
+              "state": "true",
+              "support": [
+                "true:1"
+              ]
+            }
+          },
+          {
+            "expected": "false",
+            "received": {
+              "state": "false",
+              "refute": [
+                "false:1"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "01-08",
+        "text": "请把钥匙交给前台。",
+        "formula": [
+          "deliver",
+          "听话者",
+          "钥匙",
+          "前台"
+        ],
+        "trials": [
+          {
+            "expected": "true",
+            "received": {
+              "state": "true",
+              "support": [
+                "true:1"
+              ]
+            }
+          },
+          {
+            "expected": "false",
+            "received": {
+              "state": "false",
+              "refute": [
+                "false:1"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "01-16",
+        "text": "小林是访客。",
+        "formula": [
+          "instance_of",
+          "小林",
+          "访客"
+        ],
+        "trials": [
+          {
+            "expected": "true",
+            "received": {
+              "state": "true",
+              "support": [
+                "true:1"
+              ]
+            }
+          },
+          {
+            "expected": "false",
+            "received": {
+              "state": "false",
+              "refute": [
+                "false:1"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "01-17",
+        "text": "备用钥匙在抽屉里。",
+        "formula": [
+          "contains",
+          "抽屉",
+          "备用钥匙"
+        ],
+        "trials": [
+          {
+            "expected": "true",
+            "received": {
+              "state": "true",
+              "support": [
+                "true:1"
+              ]
+            }
+          },
+          {
+            "expected": "false",
+            "received": {
+              "state": "false",
+              "refute": [
+                "false:1"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "02-16",
+        "text": "南京是一个城市。",
+        "formula": [
+          "instance_of",
+          "南京",
+          "城市"
+        ],
+        "trials": [
+          {
+            "expected": "true",
+            "received": {
+              "state": "true",
+              "support": [
+                "true:1"
+              ]
+            }
+          },
+          {
+            "expected": "false",
+            "received": {
+              "state": "false",
+              "refute": [
+                "false:1"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "02-17",
+        "text": "护照在背包里。",
+        "formula": [
+          "contains",
+          "背包",
+          "护照"
+        ],
+        "trials": [
+          {
+            "expected": "true",
+            "received": {
+              "state": "true",
+              "support": [
+                "true:1"
+              ]
+            }
+          },
+          {
+            "expected": "false",
+            "received": {
+              "state": "false",
+              "refute": [
+                "false:1"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "03-01",
+        "text": "预约单在护士站。",
+        "formula": [
+          "located",
+          "预约单",
+          "护士站"
+        ],
+        "trials": [
+          {
+            "expected": "true",
+            "received": {
+              "state": "true",
+              "support": [
+                "true:1"
+              ]
+            }
+          },
+          {
+            "expected": "false",
+            "received": {
+              "state": "false",
+              "refute": [
+                "false:1"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "03-16",
+        "text": "陈医生是儿科医生。",
+        "formula": [
+          "instance_of",
+          "陈医生",
+          "儿科医生"
+        ],
+        "trials": [
+          {
+            "expected": "true",
+            "received": {
+              "state": "true",
+              "support": [
+                "true:1"
+              ]
+            }
+          },
+          {
+            "expected": "false",
+            "received": {
+              "state": "false",
+              "refute": [
+                "false:1"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "03-17",
+        "text": "医院里有一间药房。",
+        "formula": [
+          "contains",
+          "医院",
+          "药房"
+        ],
+        "trials": [
+          {
+            "expected": "true",
+            "received": {
+              "state": "true",
+              "support": [
+                "true:1"
+              ]
+            }
+          },
+          {
+            "expected": "false",
+            "received": {
+              "state": "false",
+              "refute": [
+                "false:1"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "04-01",
+        "text": "发票在文件夹里。",
+        "formula": [
+          "contains",
+          "文件夹",
+          "发票"
+        ],
+        "trials": [
+          {
+            "expected": "true",
+            "received": {
+              "state": "true",
+              "support": [
+                "true:1"
+              ]
+            }
+          },
+          {
+            "expected": "false",
+            "received": {
+              "state": "false",
+              "refute": [
+                "false:1"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "04-05",
+        "text": "退款发生在结账之后。",
+        "formula": [
+          "before",
+          "结账",
+          "退款"
+        ],
+        "trials": [
+          {
+            "expected": "true",
+            "received": {
+              "state": "true",
+              "support": [
+                "true:1"
+              ]
+            }
+          },
+          {
+            "expected": "false",
+            "received": {
+              "state": "false",
+              "refute": [
+                "false:1"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "04-16",
+        "text": "这是一张发票。",
+        "formula": [
+          "instance_of",
+          "当前指示对象",
+          "发票"
+        ],
+        "trials": [
+          {
+            "expected": "true",
+            "received": {
+              "state": "true",
+              "support": [
+                "true:1"
+              ]
+            }
+          },
+          {
+            "expected": "false",
+            "received": {
+              "state": "false",
+              "refute": [
+                "false:1"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "04-17",
+        "text": "张敏拥有这张银行卡。",
+        "formula": [
+          "owns",
+          "张敏",
+          "银行卡1"
+        ],
+        "trials": [
+          {
+            "expected": "true",
+            "received": {
+              "state": "true",
+              "support": [
+                "true:1"
+              ]
+            }
+          },
+          {
+            "expected": "false",
+            "received": {
+              "state": "false",
+              "refute": [
+                "false:1"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "05-01",
+        "text": "日志文件在服务器上。",
+        "formula": [
+          "located",
+          "日志文件",
+          "服务器"
+        ],
+        "trials": [
+          {
+            "expected": "true",
+            "received": {
+              "state": "true",
+              "support": [
+                "true:1"
+              ]
+            }
+          },
+          {
+            "expected": "false",
+            "received": {
+              "state": "false",
+              "refute": [
+                "false:1"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "05-02",
+        "text": "备份任务没有运行。",
+        "formula": [
+          "not",
+          [
+            "happens",
+            "备份任务运行"
+          ]
+        ],
+        "trials": [
+          {
+            "expected": "true",
+            "received": {
+              "state": "true",
+              "support": [
+                "true:1"
+              ]
+            }
+          },
+          {
+            "expected": "false",
+            "received": {
+              "state": "false",
+              "refute": [
+                "false:1"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "05-05",
+        "text": "重启发生在更新之前。",
+        "formula": [
+          "before",
+          "重启",
+          "更新"
+        ],
+        "trials": [
+          {
+            "expected": "true",
+            "received": {
+              "state": "true",
+              "support": [
+                "true:1"
+              ]
+            }
+          },
+          {
+            "expected": "false",
+            "received": {
+              "state": "false",
+              "refute": [
+                "false:1"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "05-06",
+        "text": "网关超时是因为数据库连接池耗尽了。",
+        "formula": [
+          "and",
+          [
+            "happens",
+            "事件1"
+          ],
+          [
+            "happens",
+            "事件2"
+          ],
+          [
+            "instance_of",
+            "事件1",
+            "耗尽"
+          ],
+          [
+            "instance_of",
+            "事件2",
+            "超时"
+          ],
+          [
+            "patient_of",
+            "数据库连接池",
+            "事件1"
+          ],
+          [
+            "patient_of",
+            "网关",
+            "事件2"
+          ],
+          [
+            "causes",
+            "事件1",
+            "事件2"
+          ]
+        ],
+        "trials": [
+          {
+            "expected": "true",
+            "received": {
+              "state": "true",
+              "support": [
+                "true:1",
+                "true:2",
+                "true:3",
+                "true:4",
+                "true:5",
+                "true:6",
+                "true:7"
+              ]
+            }
+          },
+          {
+            "expected": "false",
+            "received": {
+              "state": "false",
+              "refute": [
+                "false:1"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "05-16",
+        "text": "日志文件是文件。",
+        "formula": [
+          "instance_of",
+          "日志文件",
+          "文件"
+        ],
+        "trials": [
+          {
+            "expected": "true",
+            "received": {
+              "state": "true",
+              "support": [
+                "true:1"
+              ]
+            }
+          },
+          {
+            "expected": "false",
+            "received": {
+              "state": "false",
+              "refute": [
+                "false:1"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "06-01",
+        "text": "样本在冰箱里。",
+        "formula": [
+          "contains",
+          "冰箱",
+          "样本"
+        ],
+        "trials": [
+          {
+            "expected": "true",
+            "received": {
+              "state": "true",
+              "support": [
+                "true:1"
+              ]
+            }
+          },
+          {
+            "expected": "false",
+            "received": {
+              "state": "false",
+              "refute": [
+                "false:1"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "06-16",
+        "text": "冰箱是设备。",
+        "formula": [
+          "instance_of",
+          "冰箱",
+          "设备"
+        ],
+        "trials": [
+          {
+            "expected": "true",
+            "received": {
+              "state": "true",
+              "support": [
+                "true:1"
+              ]
+            }
+          },
+          {
+            "expected": "false",
+            "received": {
+              "state": "false",
+              "refute": [
+                "false:1"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "07-01",
+        "text": "鸡蛋在冰箱里。",
+        "formula": [
+          "contains",
+          "冰箱",
+          "鸡蛋"
+        ],
+        "trials": [
+          {
+            "expected": "true",
+            "received": {
+              "state": "true",
+              "support": [
+                "true:1"
+              ]
+            }
+          },
+          {
+            "expected": "false",
+            "received": {
+              "state": "false",
+              "refute": [
+                "false:1"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "07-16",
+        "text": "土豆是蔬菜。",
+        "formula": [
+          "instance_of",
+          "土豆",
+          "蔬菜"
+        ],
+        "trials": [
+          {
+            "expected": "true",
+            "received": {
+              "state": "true",
+              "support": [
+                "true:1"
+              ]
+            }
+          },
+          {
+            "expected": "false",
+            "received": {
+              "state": "false",
+              "refute": [
+                "false:1"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "07-17",
+        "text": "盐在罐子里。",
+        "formula": [
+          "contains",
+          "罐子",
+          "盐"
+        ],
+        "trials": [
+          {
+            "expected": "true",
+            "received": {
+              "state": "true",
+              "support": [
+                "true:1"
+              ]
+            }
+          },
+          {
+            "expected": "false",
+            "received": {
+              "state": "false",
+              "refute": [
+                "false:1"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "08-01",
+        "text": "作业本在讲台上。",
+        "formula": [
+          "located",
+          "作业本",
+          "讲台"
+        ],
+        "trials": [
+          {
+            "expected": "true",
+            "received": {
+              "state": "true",
+              "support": [
+                "true:1"
+              ]
+            }
+          },
+          {
+            "expected": "false",
+            "received": {
+              "state": "false",
+              "refute": [
+                "false:1"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "08-10",
+        "text": "这道题允许用计算器吗？",
+        "formula": [
+          "authorized",
+          "答题者",
+          "使用计算器",
+          "本题"
+        ],
+        "trials": [
+          {
+            "expected": "true",
+            "received": {
+              "state": "true",
+              "support": [
+                "true:1"
+              ]
+            }
+          },
+          {
+            "expected": "false",
+            "received": {
+              "state": "false",
+              "refute": [
+                "false:1"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "08-16",
+        "text": "讲台是家具。",
+        "formula": [
+          "instance_of",
+          "讲台",
+          "家具"
+        ],
+        "trials": [
+          {
+            "expected": "true",
+            "received": {
+              "state": "true",
+              "support": [
+                "true:1"
+              ]
+            }
+          },
+          {
+            "expected": "false",
+            "received": {
+              "state": "false",
+              "refute": [
+                "false:1"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "08-17",
+        "text": "小王是学生。",
+        "formula": [
+          "instance_of",
+          "小王",
+          "学生"
+        ],
+        "trials": [
+          {
+            "expected": "true",
+            "received": {
+              "state": "true",
+              "support": [
+                "true:1"
+              ]
+            }
+          },
+          {
+            "expected": "false",
+            "received": {
+              "state": "false",
+              "refute": [
+                "false:1"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "09-01",
+        "text": "合同在档案柜里。",
+        "formula": [
+          "contains",
+          "档案柜",
+          "合同"
+        ],
+        "trials": [
+          {
+            "expected": "true",
+            "received": {
+              "state": "true",
+              "support": [
+                "true:1"
+              ]
+            }
+          },
+          {
+            "expected": "false",
+            "received": {
+              "state": "false",
+              "refute": [
+                "false:1"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "09-16",
+        "text": "合同是文件。",
+        "formula": [
+          "instance_of",
+          "合同",
+          "文件"
+        ],
+        "trials": [
+          {
+            "expected": "true",
+            "received": {
+              "state": "true",
+              "support": [
+                "true:1"
+              ]
+            }
+          },
+          {
+            "expected": "false",
+            "received": {
+              "state": "false",
+              "refute": [
+                "false:1"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "09-17",
+        "text": "租赁物在仓库里。",
+        "formula": [
+          "located",
+          "租赁物",
+          "仓库"
+        ],
+        "trials": [
+          {
+            "expected": "true",
+            "received": {
+              "state": "true",
+              "support": [
+                "true:1"
+              ]
+            }
+          },
+          {
+            "expected": "false",
+            "received": {
+              "state": "false",
+              "refute": [
+                "false:1"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "10-01",
+        "text": "种子在仓库里。",
+        "formula": [
+          "located",
+          "种子",
+          "仓库"
+        ],
+        "trials": [
+          {
+            "expected": "true",
+            "received": {
+              "state": "true",
+              "support": [
+                "true:1"
+              ]
+            }
+          },
+          {
+            "expected": "false",
+            "received": {
+              "state": "false",
+              "refute": [
+                "false:1"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "10-16",
+        "text": "梨树是植物。",
+        "formula": [
+          "instance_of",
+          "梨树",
+          "植物"
+        ],
+        "trials": [
+          {
+            "expected": "true",
+            "received": {
+              "state": "true",
+              "support": [
+                "true:1"
+              ]
+            }
+          },
+          {
+            "expected": "false",
+            "received": {
+              "state": "false",
+              "refute": [
+                "false:1"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "10-17",
+        "text": "农场里有一间仓库。",
+        "formula": [
+          "contains",
+          "农场",
+          "仓库"
+        ],
+        "trials": [
+          {
+            "expected": "true",
+            "received": {
+              "state": "true",
+              "support": [
+                "true:1"
+              ]
+            }
+          },
+          {
+            "expected": "false",
+            "received": {
+              "state": "false",
+              "refute": [
+                "false:1"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "11-01",
+        "text": "扫帚在阳台上。",
+        "formula": [
+          "located",
+          "扫帚",
+          "阳台"
+        ],
+        "trials": [
+          {
+            "expected": "true",
+            "received": {
+              "state": "true",
+              "support": [
+                "true:1"
+              ]
+            }
+          },
+          {
+            "expected": "false",
+            "received": {
+              "state": "false",
+              "refute": [
+                "false:1"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "11-02",
+        "text": "洗衣机没有通电。",
+        "formula": [
+          "not",
+          [
+            "powered",
+            "洗衣机"
+          ]
+        ],
+        "trials": [
+          {
+            "expected": "true",
+            "received": {
+              "state": "true",
+              "support": [
+                "true:1"
+              ]
+            }
+          },
+          {
+            "expected": "false",
+            "received": {
+              "state": "false",
+              "refute": [
+                "false:1"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "11-16",
+        "text": "扫帚是清洁工具。",
+        "formula": [
+          "instance_of",
+          "扫帚",
+          "清洁工具"
+        ],
+        "trials": [
+          {
+            "expected": "true",
+            "received": {
+              "state": "true",
+              "support": [
+                "true:1"
+              ]
+            }
+          },
+          {
+            "expected": "false",
+            "received": {
+              "state": "false",
+              "refute": [
+                "false:1"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "11-17",
+        "text": "杯子在桌子上。",
+        "formula": [
+          "located",
+          "杯子",
+          "桌子"
+        ],
+        "trials": [
+          {
+            "expected": "true",
+            "received": {
+              "state": "true",
+              "support": [
+                "true:1"
+              ]
+            }
+          },
+          {
+            "expected": "false",
+            "received": {
+              "state": "false",
+              "refute": [
+                "false:1"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "12-01",
+        "text": "那只猫在沙发上。",
+        "formula": [
+          "located",
+          "猫1",
+          "沙发"
+        ],
+        "trials": [
+          {
+            "expected": "true",
+            "received": {
+              "state": "true",
+              "support": [
+                "true:1"
+              ]
+            }
+          },
+          {
+            "expected": "false",
+            "received": {
+              "state": "false",
+              "refute": [
+                "false:1"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "12-16",
+        "text": "鲸是哺乳动物。",
+        "formula": [
+          "instance_of",
+          "鲸",
+          "哺乳动物"
+        ],
+        "trials": [
+          {
+            "expected": "true",
+            "received": {
+              "state": "true",
+              "support": [
+                "true:1"
+              ]
+            }
+          },
+          {
+            "expected": "false",
+            "received": {
+              "state": "false",
+              "refute": [
+                "false:1"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "12-17",
+        "text": "小周有一辆自行车。",
+        "formula": [
+          "owns",
+          "小周",
+          "自行车1"
+        ],
+        "trials": [
+          {
+            "expected": "true",
+            "received": {
+              "state": "true",
+              "support": [
+                "true:1"
+              ]
+            }
+          },
+          {
+            "expected": "false",
+            "received": {
+              "state": "false",
+              "refute": [
+                "false:1"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "removed_from_accuracy_count": [
+      {
+        "id": "03-17",
+        "text": "医院里有一间药房。",
+        "old_formula": [
+          "contains",
+          "医院",
+          "药房"
+        ],
+        "intended": [
+          "exists",
+          {
+            "?w": "witnesses"
+          },
+          [
+            "and",
+            [
+              "contains",
+              "医院",
+              "?w"
+            ],
+            [
+              "instance_of",
+              "?w",
+              "药房"
+            ]
+          ]
+        ],
+        "witness_domain": {
+          "witnesses": [
+            "药房"
+          ]
+        },
+        "facts": [
+          {
+            "id": "linked",
+            "literal": [
+              "contains",
+              "医院",
+              "药房"
+            ]
+          },
+          {
+            "id": "wrong-kind",
+            "literal": [
+              "not",
+              [
+                "instance_of",
+                "药房",
+                "药房"
+              ]
+            ]
+          }
+        ],
+        "old": {
+          "state": "true",
+          "support": [
+            "linked"
+          ]
+        },
+        "intended_result": {
+          "state": "false",
+          "refute": [
+            "wrong-kind"
+          ]
+        }
+      },
+      {
+        "id": "10-17",
+        "text": "农场里有一间仓库。",
+        "old_formula": [
+          "contains",
+          "农场",
+          "仓库"
+        ],
+        "intended": [
+          "exists",
+          {
+            "?w": "witnesses"
+          },
+          [
+            "and",
+            [
+              "contains",
+              "农场",
+              "?w"
+            ],
+            [
+              "instance_of",
+              "?w",
+              "仓库"
+            ]
+          ]
+        ],
+        "witness_domain": {
+          "witnesses": [
+            "仓库"
+          ]
+        },
+        "facts": [
+          {
+            "id": "linked",
+            "literal": [
+              "contains",
+              "农场",
+              "仓库"
+            ]
+          },
+          {
+            "id": "wrong-kind",
+            "literal": [
+              "not",
+              [
+                "instance_of",
+                "仓库",
+                "仓库"
+              ]
+            ]
+          }
+        ],
+        "old": {
+          "state": "true",
+          "support": [
+            "linked"
+          ]
+        },
+        "intended_result": {
+          "state": "false",
+          "refute": [
+            "wrong-kind"
+          ]
+        }
+      },
+      {
+        "id": "12-17",
+        "text": "小周有一辆自行车。",
+        "old_formula": [
+          "owns",
+          "小周",
+          "自行车1"
+        ],
+        "intended": [
+          "exists",
+          {
+            "?w": "witnesses"
+          },
+          [
+            "and",
+            [
+              "owns",
+              "小周",
+              "?w"
+            ],
+            [
+              "instance_of",
+              "?w",
+              "自行车"
+            ]
+          ]
+        ],
+        "witness_domain": {
+          "witnesses": [
+            "自行车1"
+          ]
+        },
+        "facts": [
+          {
+            "id": "linked",
+            "literal": [
+              "owns",
+              "小周",
+              "自行车1"
+            ]
+          },
+          {
+            "id": "wrong-kind",
+            "literal": [
+              "not",
+              [
+                "instance_of",
+                "自行车1",
+                "自行车"
+              ]
+            ]
+          }
+        ],
+        "old": {
+          "state": "true",
+          "support": [
+            "linked"
+          ]
+        },
+        "intended_result": {
+          "state": "false",
+          "refute": [
+            "wrong-kind"
+          ]
+        }
+      }
+    ],
+    "frozen_corpus_sha256": "894b49179e04033348b25b33c14fb091b3e8024f365bef9da3eb0a8a3e50909c",
+    "canonical_archive_sha256": "3bac203f6c249c75e1b22b27c8adc5893c8d5643ce8e0f79eac1b51a96896d25",
+    "scope": "fixed task corpus; executable positive and negative replay; selective semantic counterexamples"
+  },
+  "duplicate_spellings": [],
+  "calendar_entries": [
+    {
+      "key": "前天",
+      "meaning": {
+        "operator": "civil-day-offset",
+        "days_from_reference": -2
+      },
+      "entrypoint": "awlp-time --day",
+      "verified_windows": [
+        {
+          "reference": "2026-01-01T00:15:00+08:00",
+          "start_inclusive": 1767024000,
+          "stop_exclusive": 1767110400
+        },
+        {
+          "reference": "2028-02-28T23:50:00-05:30",
+          "start_inclusive": 1835155800,
+          "stop_exclusive": 1835242200
+        }
+      ]
+    },
+    {
+      "key": "昨天",
+      "meaning": {
+        "operator": "civil-day-offset",
+        "days_from_reference": -1
+      },
+      "entrypoint": "awlp-time --day",
+      "verified_windows": [
+        {
+          "reference": "2026-01-01T00:15:00+08:00",
+          "start_inclusive": 1767110400,
+          "stop_exclusive": 1767196800
+        },
+        {
+          "reference": "2028-02-28T23:50:00-05:30",
+          "start_inclusive": 1835242200,
+          "stop_exclusive": 1835328600
+        }
+      ]
+    },
+    {
+      "key": "今天",
+      "meaning": {
+        "operator": "civil-day-offset",
+        "days_from_reference": 0
+      },
+      "entrypoint": "awlp-time --day",
+      "verified_windows": [
+        {
+          "reference": "2026-01-01T00:15:00+08:00",
+          "start_inclusive": 1767196800,
+          "stop_exclusive": 1767283200
+        },
+        {
+          "reference": "2028-02-28T23:50:00-05:30",
+          "start_inclusive": 1835328600,
+          "stop_exclusive": 1835415000
+        }
+      ]
+    },
+    {
+      "key": "明天",
+      "meaning": {
+        "operator": "civil-day-offset",
+        "days_from_reference": 1
+      },
+      "entrypoint": "awlp-time --day",
+      "verified_windows": [
+        {
+          "reference": "2026-01-01T00:15:00+08:00",
+          "start_inclusive": 1767283200,
+          "stop_exclusive": 1767369600
+        },
+        {
+          "reference": "2028-02-28T23:50:00-05:30",
+          "start_inclusive": 1835415000,
+          "stop_exclusive": 1835501400
+        }
+      ]
+    },
+    {
+      "key": "后天",
+      "meaning": {
+        "operator": "civil-day-offset",
+        "days_from_reference": 2
+      },
+      "entrypoint": "awlp-time --day",
+      "verified_windows": [
+        {
+          "reference": "2026-01-01T00:15:00+08:00",
+          "start_inclusive": 1767369600,
+          "stop_exclusive": 1767456000
+        },
+        {
+          "reference": "2028-02-28T23:50:00-05:30",
+          "start_inclusive": 1835501400,
+          "stop_exclusive": 1835587800
+        }
+      ]
+    }
+  ],
+  "enrolled_nouns": 210,
+  "enrolled_actions": 490,
+  "calendar_demo": {
+    "source_case": "01-12",
+    "classification": "conditional fixture, not promoted in the frozen corpus",
+    "reference": "2026-12-02T22:30:00+08:00",
+    "candidate_instants": [
+      "2026-12-03T00:00:00+08:00",
+      "2026-12-02T16:00:00Z",
+      "2026-12-03T09:00:00+08:00",
+      "2026-12-03T20:00:00+08:00",
+      "2026-12-04T00:00:00+08:00"
+    ],
+    "normalized_domain": {
+      "calendar_instants": [
+        1796227200,
+        1796259600,
+        1796299200
+      ]
+    },
+    "body": {
+      "act": "ask",
+      "ask": [
+        "scheduled_for",
+        "集合",
+        "?instant"
+      ],
+      "bind": {
+        "?instant": "calendar_instants"
+      }
+    },
+    "codec_packet_bytes": 208,
+    "glyphs": "",
+    "decoded_packet": {
+      "version": 1,
+      "id": 41,
+      "kind": "request",
+      "fields": {
+        "action": "open.language/1",
+        "value": {
+          "act": "ask",
+          "ask": [
+            "scheduled_for",
+            "集合",
+            "?instant"
+          ],
+          "bind": {
+            "?instant": "calendar_instants"
+          }
+        },
+        "x-awlp-domains": "35b3d4da32a3e7f338bc2ddc082767cf",
+        "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+      }
+    },
+    "received_rows": [
+      {
+        "bind": {
+          "?instant": 1796227200
+        },
+        "state": "unknown",
+        "need": [
+          [
+            "scheduled_for",
+            "集合",
+            1796227200
+          ]
+        ]
+      },
+      {
+        "bind": {
+          "?instant": 1796259600
+        },
+        "state": "true",
+        "support": [
+          "agenda-9am"
+        ]
+      },
+      {
+        "bind": {
+          "?instant": 1796299200
+        },
+        "state": "unknown",
+        "need": [
+          [
+            "scheduled_for",
+            "集合",
+            1796299200
+          ]
+        ]
+      }
+    ],
+    "seconds": 172.26,
+    "wav_sha256": "1ca5aed1b1aa176d1ee9efa6bef3924144e9ed600c29aeb004d7b51d5a5b0b53",
+    "model_tokens": null
+  }
+}

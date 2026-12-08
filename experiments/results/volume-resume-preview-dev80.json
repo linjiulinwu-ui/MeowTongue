@@ -1,0 +1,31 @@
+{
+  "version": "0.2.0.dev80",
+  "date": "2026-12-02",
+  "seed": null,
+  "model": "local AWLP reference engine",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "runs/language-dev81/checkpoint-resume/preview.py"
+  ],
+  "retained_formal_total": 13800,
+  "preview_volume": {
+    "audited_gates": [
+      10,
+      20
+    ],
+    "denominator": 69000,
+    "numerator": 13860,
+    "pending_gates": [],
+    "percent": 20.086957,
+    "reached_gates": [
+      10,
+      20
+    ]
+  },
+  "deferred_review_sha256": "1dad0c903432e441e30c9a8197611daa3583e4e538557acf9f3d72b51e31fdb2",
+  "matched_gate_records": [
+    10,
+    20
+  ]
+}

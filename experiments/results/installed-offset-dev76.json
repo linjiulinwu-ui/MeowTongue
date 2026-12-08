@@ -1,0 +1,55 @@
+{
+  "version": "0.2.0.dev76",
+  "date": "2026-12-02",
+  "seed": null,
+  "model": "local AWLP reference engine",
+  "wheel": "awlp-0.2.0.dev76-py3-none-any.whl",
+  "wheel_sha256": "c637f70398b5a24024868b2c4f57a7cbab3c5907e7b5b80f3abfec6b91acc927",
+  "commands": [
+    "python -m build --no-isolation --wheel --outdir runs/language-dev76/wheel",
+    "python -m pip install --no-deps --no-index --target runs/language-dev76/installed runs/language-dev76/wheel/awlp-0.2.0.dev76-py3-none-any.whl",
+    "python -m awlp.time_order offset 同次加热 本次取得读数 --seconds 180 --out runs/language-dev76/installed-offset.json",
+    "python -m awlp.open_language encode runs/language-dev76/installed-offset.json runs/language-dev76/installed-offset.wav --id 761"
+  ],
+  "same_bytes_as_source": true,
+  "decoded": {
+    "version": 1,
+    "id": 761,
+    "kind": "request",
+    "fields": {
+      "action": "open.language/1",
+      "value": {
+        "act": "assert",
+        "claim": [
+          "exists.open",
+          "?end",
+          [
+            "ends_at",
+            "同次加热",
+            "?end"
+          ],
+          [
+            "exists.open",
+            "?taken",
+            [
+              "occurs_at",
+              "本次取得读数",
+              "?taken"
+            ],
+            [
+              "eq",
+              "?taken",
+              [
+                "add",
+                "?end",
+                180
+              ]
+            ]
+          ]
+        ]
+      },
+      "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+    }
+  },
+  "wav_sha256": "fb17c8a69e739f73c68f609c46b623d9c260b7192aca5c1d151e51e6cd483035"
+}

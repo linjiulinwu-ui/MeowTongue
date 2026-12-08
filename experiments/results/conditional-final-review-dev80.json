@@ -1,0 +1,2390 @@
+{
+  "version": "0.2.0.dev80",
+  "revision": "dev80",
+  "date": "2026-12-02",
+  "command": "python runs/language-dev80/conditional-final-review/review_formal_conditionals.py",
+  "backend": "deterministic reference language engine",
+  "seed": null,
+  "model": null,
+  "frozen_corpus_sha256": "894b49179e04033348b25b33c14fb091b3e8024f365bef9da3eb0a8a3e50909c",
+  "formal_fixture_count": 22,
+  "independent_fixture_count": 19,
+  "formula": {
+    "06-04": {
+      "text": "如果温度超过四度，就弃用该样本。",
+      "request": {
+        "act": "request",
+        "goal": [
+          "excluded_from",
+          "所指样本",
+          "此次试验"
+        ],
+        "when": [
+          "and",
+          [
+            "patient_of",
+            "所指样本",
+            "该样本本次贮存测温"
+          ],
+          [
+            "exists.open",
+            "?value",
+            [
+              "measured",
+              "该样本本次贮存测温",
+              "贮存温度",
+              "?value",
+              "百分之一摄氏度"
+            ],
+            [
+              "gt",
+              "?value",
+              400
+            ]
+          ]
+        ]
+      },
+      "questions": {
+        "when": {
+          "act": "ask",
+          "ask": [
+            "and",
+            [
+              "patient_of",
+              "所指样本",
+              "该样本本次贮存测温"
+            ],
+            [
+              "exists.open",
+              "?value",
+              [
+                "measured",
+                "该样本本次贮存测温",
+                "贮存温度",
+                "?value",
+                "百分之一摄氏度"
+              ],
+              [
+                "gt",
+                "?value",
+                400
+              ]
+            ]
+          ]
+        },
+        "goal": {
+          "act": "ask",
+          "ask": [
+            "excluded_from",
+            "所指样本",
+            "此次试验"
+          ]
+        },
+        "counter": {
+          "act": "ask",
+          "ask": [
+            "and",
+            [
+              "patient_of",
+              "所指样本",
+              "该样本本次贮存测温"
+            ],
+            [
+              "exists.open",
+              "?value",
+              [
+                "measured",
+                "该样本本次贮存测温",
+                "贮存温度",
+                "?value",
+                "百分之一摄氏度"
+              ],
+              [
+                "le",
+                "?value",
+                400
+              ]
+            ]
+          ]
+        }
+      },
+      "agreement": {
+        "sample": "所指样本",
+        "experiment": "此次试验",
+        "observation": "该样本本次贮存测温",
+        "scale": "百分之一摄氏度",
+        "threshold": 400,
+        "recipient": "the recipient who can exclude the sample from this experiment"
+      }
+    },
+    "10-04": {
+      "text": "如果明早降霜，就给幼苗盖膜。",
+      "request": {
+        "act": "request",
+        "goal": [
+          "and",
+          [
+            "happens",
+            "此次盖膜"
+          ],
+          [
+            "instance_of",
+            "此次盖膜",
+            "oewn-01335412-v"
+          ],
+          [
+            "agent_of",
+            "受话执行者",
+            "此次盖膜"
+          ],
+          [
+            "patient_of",
+            "所指幼苗",
+            "此次盖膜"
+          ],
+          [
+            "instrument_of",
+            "所指薄膜",
+            "此次盖膜"
+          ],
+          [
+            "covered_by",
+            "所指幼苗",
+            "所指薄膜"
+          ],
+          [
+            "result_of",
+            "所指幼苗由所指薄膜覆盖的状态",
+            "此次盖膜"
+          ]
+        ],
+        "when": [
+          "and",
+          [
+            "happens",
+            "本苗床这次降霜"
+          ],
+          [
+            "instance_of",
+            "本苗床这次降霜",
+            "实际降霜事件"
+          ],
+          [
+            "located",
+            "本苗床这次降霜",
+            "所指苗床"
+          ],
+          [
+            "exists.open",
+            "?t",
+            [
+              "occurs_at",
+              "本苗床这次降霜",
+              "?t"
+            ],
+            [
+              "and",
+              [
+                "ge",
+                "?t",
+                1796248800
+              ],
+              [
+                "lt",
+                "?t",
+                1796270400
+              ]
+            ]
+          ]
+        ]
+      },
+      "questions": {
+        "when": {
+          "act": "ask",
+          "ask": [
+            "and",
+            [
+              "happens",
+              "本苗床这次降霜"
+            ],
+            [
+              "instance_of",
+              "本苗床这次降霜",
+              "实际降霜事件"
+            ],
+            [
+              "located",
+              "本苗床这次降霜",
+              "所指苗床"
+            ],
+            [
+              "exists.open",
+              "?t",
+              [
+                "occurs_at",
+                "本苗床这次降霜",
+                "?t"
+              ],
+              [
+                "and",
+                [
+                  "ge",
+                  "?t",
+                  1796248800
+                ],
+                [
+                  "lt",
+                  "?t",
+                  1796270400
+                ]
+              ]
+            ]
+          ]
+        },
+        "goal": {
+          "act": "ask",
+          "ask": [
+            "and",
+            [
+              "happens",
+              "此次盖膜"
+            ],
+            [
+              "instance_of",
+              "此次盖膜",
+              "oewn-01335412-v"
+            ],
+            [
+              "agent_of",
+              "受话执行者",
+              "此次盖膜"
+            ],
+            [
+              "patient_of",
+              "所指幼苗",
+              "此次盖膜"
+            ],
+            [
+              "instrument_of",
+              "所指薄膜",
+              "此次盖膜"
+            ],
+            [
+              "covered_by",
+              "所指幼苗",
+              "所指薄膜"
+            ],
+            [
+              "result_of",
+              "所指幼苗由所指薄膜覆盖的状态",
+              "此次盖膜"
+            ]
+          ]
+        }
+      },
+      "agreement": {
+        "utterance_time": "2026-12-02T22:15:00+08:00",
+        "shared_morning_utc": [
+          1796248800,
+          1796270400
+        ],
+        "upper": "exclusive",
+        "bed": "所指苗床",
+        "plants": "所指幼苗",
+        "film": "所指薄膜",
+        "effect": "所指幼苗由所指薄膜覆盖的状态"
+      }
+    },
+    "02-04": {
+      "text": "如果末班车停运，就改乘出租车。",
+      "request": {
+        "act": "request",
+        "goal": [
+          "and",
+          [
+            "has_step",
+            "双方所指行程",
+            "旅客乘出租车"
+          ],
+          [
+            "excluded_from",
+            "此次末班班次",
+            "双方所指行程"
+          ],
+          [
+            "alternative_to",
+            "旅客乘出租车",
+            "此次末班班次"
+          ],
+          [
+            "happens",
+            "旅客乘出租车"
+          ],
+          [
+            "instance_of",
+            "旅客乘出租车",
+            "出租车乘坐事件"
+          ],
+          [
+            "agent_of",
+            "所指乘客",
+            "旅客乘出租车"
+          ],
+          [
+            "instrument_of",
+            "此趟出租车",
+            "旅客乘出租车"
+          ]
+        ],
+        "when": [
+          "and",
+          [
+            "happens",
+            "此班次停运"
+          ],
+          [
+            "instance_of",
+            "此班次停运",
+            "实际停运事件"
+          ],
+          [
+            "patient_of",
+            "此次末班班次",
+            "此班次停运"
+          ]
+        ]
+      },
+      "questions": {
+        "when": {
+          "act": "ask",
+          "ask": [
+            "and",
+            [
+              "happens",
+              "此班次停运"
+            ],
+            [
+              "instance_of",
+              "此班次停运",
+              "实际停运事件"
+            ],
+            [
+              "patient_of",
+              "此次末班班次",
+              "此班次停运"
+            ]
+          ]
+        },
+        "goal": {
+          "act": "ask",
+          "ask": [
+            "and",
+            [
+              "has_step",
+              "双方所指行程",
+              "旅客乘出租车"
+            ],
+            [
+              "excluded_from",
+              "此次末班班次",
+              "双方所指行程"
+            ],
+            [
+              "alternative_to",
+              "旅客乘出租车",
+              "此次末班班次"
+            ],
+            [
+              "happens",
+              "旅客乘出租车"
+            ],
+            [
+              "instance_of",
+              "旅客乘出租车",
+              "出租车乘坐事件"
+            ],
+            [
+              "agent_of",
+              "所指乘客",
+              "旅客乘出租车"
+            ],
+            [
+              "instrument_of",
+              "此趟出租车",
+              "旅客乘出租车"
+            ]
+          ]
+        }
+      },
+      "agreement": {
+        "bus": "此次末班班次",
+        "plan": "双方所指行程",
+        "passenger": "所指乘客",
+        "reading": "conditional directive to replace the bus in the same trip and ride the taxi"
+      }
+    }
+  },
+  "evidence": [
+    {
+      "case": "02-04",
+      "trial": "linked-plan-and-actual-ride",
+      "facts": [
+        {
+          "id": "peer:0",
+          "literal": [
+            "happens",
+            "此班次停运"
+          ]
+        },
+        {
+          "id": "peer:1",
+          "literal": [
+            "instance_of",
+            "此班次停运",
+            "实际停运事件"
+          ]
+        },
+        {
+          "id": "peer:2",
+          "literal": [
+            "patient_of",
+            "此次末班班次",
+            "此班次停运"
+          ]
+        },
+        {
+          "id": "peer:3",
+          "literal": [
+            "has_step",
+            "双方所指行程",
+            "旅客乘出租车"
+          ]
+        },
+        {
+          "id": "peer:4",
+          "literal": [
+            "excluded_from",
+            "此次末班班次",
+            "双方所指行程"
+          ]
+        },
+        {
+          "id": "peer:5",
+          "literal": [
+            "alternative_to",
+            "旅客乘出租车",
+            "此次末班班次"
+          ]
+        },
+        {
+          "id": "peer:6",
+          "literal": [
+            "happens",
+            "旅客乘出租车"
+          ]
+        },
+        {
+          "id": "peer:7",
+          "literal": [
+            "instance_of",
+            "旅客乘出租车",
+            "出租车乘坐事件"
+          ]
+        },
+        {
+          "id": "peer:8",
+          "literal": [
+            "agent_of",
+            "所指乘客",
+            "旅客乘出租车"
+          ]
+        },
+        {
+          "id": "peer:9",
+          "literal": [
+            "instrument_of",
+            "此趟出租车",
+            "旅客乘出租车"
+          ]
+        }
+      ],
+      "receipt": {
+        "context": 41,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      },
+      "answers": {
+        "when": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:0",
+              "peer:1",
+              "peer:2"
+            ]
+          }
+        },
+        "goal": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:3",
+              "peer:4",
+              "peer:5",
+              "peer:6",
+              "peer:7",
+              "peer:8",
+              "peer:9"
+            ]
+          }
+        }
+      },
+      "guard": "true",
+      "goal": "true"
+    },
+    {
+      "case": "02-04",
+      "trial": "planned-ride-split-from-actual-ride",
+      "facts": [
+        {
+          "id": "peer:0",
+          "literal": [
+            "happens",
+            "此班次停运"
+          ]
+        },
+        {
+          "id": "peer:1",
+          "literal": [
+            "instance_of",
+            "此班次停运",
+            "实际停运事件"
+          ]
+        },
+        {
+          "id": "peer:2",
+          "literal": [
+            "patient_of",
+            "此次末班班次",
+            "此班次停运"
+          ]
+        },
+        {
+          "id": "peer:3",
+          "literal": [
+            "has_step",
+            "双方所指行程",
+            "旅客乘出租车"
+          ]
+        },
+        {
+          "id": "peer:4",
+          "literal": [
+            "excluded_from",
+            "此次末班班次",
+            "双方所指行程"
+          ]
+        },
+        {
+          "id": "peer:5",
+          "literal": [
+            "alternative_to",
+            "旅客乘出租车",
+            "此次末班班次"
+          ]
+        },
+        {
+          "id": "peer:6",
+          "literal": [
+            "scheduled_for",
+            "旅客乘出租车",
+            180
+          ]
+        },
+        {
+          "id": "peer:7",
+          "literal": [
+            "happens",
+            "乘客另一次实际乘出租车"
+          ]
+        },
+        {
+          "id": "peer:8",
+          "literal": [
+            "instance_of",
+            "乘客另一次实际乘出租车",
+            "出租车乘坐事件"
+          ]
+        },
+        {
+          "id": "peer:9",
+          "literal": [
+            "agent_of",
+            "所指乘客",
+            "乘客另一次实际乘出租车"
+          ]
+        },
+        {
+          "id": "peer:10",
+          "literal": [
+            "instrument_of",
+            "此趟出租车",
+            "乘客另一次实际乘出租车"
+          ]
+        }
+      ],
+      "receipt": {
+        "context": 41,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      },
+      "answers": {
+        "when": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:0",
+              "peer:1",
+              "peer:2"
+            ]
+          }
+        },
+        "goal": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "agent_of",
+                "所指乘客",
+                "旅客乘出租车"
+              ],
+              [
+                "happens",
+                "旅客乘出租车"
+              ],
+              [
+                "instance_of",
+                "旅客乘出租车",
+                "出租车乘坐事件"
+              ],
+              [
+                "instrument_of",
+                "此趟出租车",
+                "旅客乘出租车"
+              ]
+            ]
+          }
+        }
+      },
+      "guard": "true",
+      "goal": "unknown"
+    },
+    {
+      "case": "02-04",
+      "trial": "finished-ride-split-from-plan-substitution",
+      "facts": [
+        {
+          "id": "peer:0",
+          "literal": [
+            "happens",
+            "此班次停运"
+          ]
+        },
+        {
+          "id": "peer:1",
+          "literal": [
+            "instance_of",
+            "此班次停运",
+            "实际停运事件"
+          ]
+        },
+        {
+          "id": "peer:2",
+          "literal": [
+            "patient_of",
+            "此次末班班次",
+            "此班次停运"
+          ]
+        },
+        {
+          "id": "peer:3",
+          "literal": [
+            "has_step",
+            "双方所指行程",
+            "预订代步出租车"
+          ]
+        },
+        {
+          "id": "peer:4",
+          "literal": [
+            "excluded_from",
+            "此次末班班次",
+            "双方所指行程"
+          ]
+        },
+        {
+          "id": "peer:5",
+          "literal": [
+            "alternative_to",
+            "预订代步出租车",
+            "此次末班班次"
+          ]
+        },
+        {
+          "id": "peer:6",
+          "literal": [
+            "happens",
+            "旅客乘出租车"
+          ]
+        },
+        {
+          "id": "peer:7",
+          "literal": [
+            "instance_of",
+            "旅客乘出租车",
+            "出租车乘坐事件"
+          ]
+        },
+        {
+          "id": "peer:8",
+          "literal": [
+            "agent_of",
+            "所指乘客",
+            "旅客乘出租车"
+          ]
+        },
+        {
+          "id": "peer:9",
+          "literal": [
+            "instrument_of",
+            "此趟出租车",
+            "旅客乘出租车"
+          ]
+        }
+      ],
+      "receipt": {
+        "context": 41,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      },
+      "answers": {
+        "when": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:0",
+              "peer:1",
+              "peer:2"
+            ]
+          }
+        },
+        "goal": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "alternative_to",
+                "旅客乘出租车",
+                "此次末班班次"
+              ],
+              [
+                "has_step",
+                "双方所指行程",
+                "旅客乘出租车"
+              ]
+            ]
+          }
+        }
+      },
+      "guard": "true",
+      "goal": "unknown"
+    },
+    {
+      "case": "02-04",
+      "trial": "wrong-passenger-in-right-taxi",
+      "facts": [
+        {
+          "id": "peer:0",
+          "literal": [
+            "happens",
+            "此班次停运"
+          ]
+        },
+        {
+          "id": "peer:1",
+          "literal": [
+            "instance_of",
+            "此班次停运",
+            "实际停运事件"
+          ]
+        },
+        {
+          "id": "peer:2",
+          "literal": [
+            "patient_of",
+            "此次末班班次",
+            "此班次停运"
+          ]
+        },
+        {
+          "id": "peer:3",
+          "literal": [
+            "has_step",
+            "双方所指行程",
+            "旅客乘出租车"
+          ]
+        },
+        {
+          "id": "peer:4",
+          "literal": [
+            "excluded_from",
+            "此次末班班次",
+            "双方所指行程"
+          ]
+        },
+        {
+          "id": "peer:5",
+          "literal": [
+            "alternative_to",
+            "旅客乘出租车",
+            "此次末班班次"
+          ]
+        },
+        {
+          "id": "peer:6",
+          "literal": [
+            "happens",
+            "旅客乘出租车"
+          ]
+        },
+        {
+          "id": "peer:7",
+          "literal": [
+            "instance_of",
+            "旅客乘出租车",
+            "出租车乘坐事件"
+          ]
+        },
+        {
+          "id": "peer:8",
+          "literal": [
+            "agent_of",
+            "另一乘客",
+            "旅客乘出租车"
+          ]
+        },
+        {
+          "id": "peer:9",
+          "literal": [
+            "instrument_of",
+            "此趟出租车",
+            "旅客乘出租车"
+          ]
+        }
+      ],
+      "receipt": {
+        "context": 41,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      },
+      "answers": {
+        "when": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:0",
+              "peer:1",
+              "peer:2"
+            ]
+          }
+        },
+        "goal": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "agent_of",
+                "所指乘客",
+                "旅客乘出租车"
+              ]
+            ]
+          }
+        }
+      },
+      "guard": "true",
+      "goal": "unknown"
+    },
+    {
+      "case": "02-04",
+      "trial": "service-only-scheduled-to-stop",
+      "facts": [
+        {
+          "id": "peer:0",
+          "literal": [
+            "instance_of",
+            "此班次停运",
+            "实际停运事件"
+          ]
+        },
+        {
+          "id": "peer:1",
+          "literal": [
+            "patient_of",
+            "此次末班班次",
+            "此班次停运"
+          ]
+        },
+        {
+          "id": "peer:2",
+          "literal": [
+            "scheduled_for",
+            "此班次停运",
+            180
+          ]
+        }
+      ],
+      "receipt": {
+        "context": 41,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      },
+      "answers": {
+        "when": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "happens",
+                "此班次停运"
+              ]
+            ]
+          }
+        },
+        "goal": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "agent_of",
+                "所指乘客",
+                "旅客乘出租车"
+              ],
+              [
+                "alternative_to",
+                "旅客乘出租车",
+                "此次末班班次"
+              ],
+              [
+                "excluded_from",
+                "此次末班班次",
+                "双方所指行程"
+              ],
+              [
+                "happens",
+                "旅客乘出租车"
+              ],
+              [
+                "has_step",
+                "双方所指行程",
+                "旅客乘出租车"
+              ],
+              [
+                "instance_of",
+                "旅客乘出租车",
+                "出租车乘坐事件"
+              ],
+              [
+                "instrument_of",
+                "此趟出租车",
+                "旅客乘出租车"
+              ]
+            ]
+          }
+        }
+      },
+      "guard": "unknown",
+      "goal": "unknown"
+    },
+    {
+      "case": "06-04",
+      "trial": "above-by-one-centidegree",
+      "facts": [
+        {
+          "id": "peer:0",
+          "literal": [
+            "patient_of",
+            "所指样本",
+            "该样本本次贮存测温"
+          ]
+        },
+        {
+          "id": "peer:1",
+          "literal": [
+            "measured",
+            "该样本本次贮存测温",
+            "贮存温度",
+            401,
+            "百分之一摄氏度"
+          ]
+        },
+        {
+          "id": "peer:2",
+          "literal": [
+            "excluded_from",
+            "所指样本",
+            "此次试验"
+          ]
+        }
+      ],
+      "receipt": {
+        "context": 41,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      },
+      "answers": {
+        "when": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:0",
+              "peer:1"
+            ]
+          }
+        },
+        "goal": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:2"
+            ]
+          }
+        },
+        "counter": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        }
+      },
+      "guard": "true",
+      "goal": "true"
+    },
+    {
+      "case": "06-04",
+      "trial": "exactly-four-is-a-supported-counter-witness",
+      "facts": [
+        {
+          "id": "peer:0",
+          "literal": [
+            "patient_of",
+            "所指样本",
+            "该样本本次贮存测温"
+          ]
+        },
+        {
+          "id": "peer:1",
+          "literal": [
+            "measured",
+            "该样本本次贮存测温",
+            "贮存温度",
+            400,
+            "百分之一摄氏度"
+          ]
+        }
+      ],
+      "receipt": {
+        "context": 41,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      },
+      "answers": {
+        "when": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        },
+        "goal": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "excluded_from",
+                "所指样本",
+                "此次试验"
+              ]
+            ]
+          }
+        },
+        "counter": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:0",
+              "peer:1"
+            ]
+          }
+        }
+      },
+      "guard": "false",
+      "goal": "unknown"
+    },
+    {
+      "case": "06-04",
+      "trial": "below-by-one-centidegree",
+      "facts": [
+        {
+          "id": "peer:0",
+          "literal": [
+            "patient_of",
+            "所指样本",
+            "该样本本次贮存测温"
+          ]
+        },
+        {
+          "id": "peer:1",
+          "literal": [
+            "measured",
+            "该样本本次贮存测温",
+            "贮存温度",
+            399,
+            "百分之一摄氏度"
+          ]
+        }
+      ],
+      "receipt": {
+        "context": 41,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      },
+      "answers": {
+        "when": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        },
+        "goal": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "excluded_from",
+                "所指样本",
+                "此次试验"
+              ]
+            ]
+          }
+        },
+        "counter": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:0",
+              "peer:1"
+            ]
+          }
+        }
+      },
+      "guard": "false",
+      "goal": "unknown"
+    },
+    {
+      "case": "06-04",
+      "trial": "previous-reading-of-same-sample-does-not-substitute",
+      "facts": [
+        {
+          "id": "peer:0",
+          "literal": [
+            "patient_of",
+            "所指样本",
+            "该样本本次贮存测温"
+          ]
+        },
+        {
+          "id": "peer:1",
+          "literal": [
+            "patient_of",
+            "所指样本",
+            "所指样本上次贮存测温"
+          ]
+        },
+        {
+          "id": "peer:2",
+          "literal": [
+            "measured",
+            "所指样本上次贮存测温",
+            "贮存温度",
+            401,
+            "百分之一摄氏度"
+          ]
+        }
+      ],
+      "receipt": {
+        "context": 41,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      },
+      "answers": {
+        "when": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        },
+        "goal": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "excluded_from",
+                "所指样本",
+                "此次试验"
+              ]
+            ]
+          }
+        },
+        "counter": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        }
+      },
+      "guard": "unknown",
+      "goal": "unknown"
+    },
+    {
+      "case": "06-04",
+      "trial": "current-reading-of-the-wrong-sample",
+      "facts": [
+        {
+          "id": "peer:0",
+          "literal": [
+            "patient_of",
+            "别的样本",
+            "该样本本次贮存测温"
+          ]
+        },
+        {
+          "id": "peer:1",
+          "literal": [
+            "measured",
+            "该样本本次贮存测温",
+            "贮存温度",
+            401,
+            "百分之一摄氏度"
+          ]
+        }
+      ],
+      "receipt": {
+        "context": 41,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      },
+      "answers": {
+        "when": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "patient_of",
+                "所指样本",
+                "该样本本次贮存测温"
+              ]
+            ]
+          }
+        },
+        "goal": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "excluded_from",
+                "所指样本",
+                "此次试验"
+              ]
+            ]
+          }
+        },
+        "counter": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "patient_of",
+                "所指样本",
+                "该样本本次贮存测温"
+              ]
+            ]
+          }
+        }
+      },
+      "guard": "unknown",
+      "goal": "unknown"
+    },
+    {
+      "case": "06-04",
+      "trial": "wrong-unit-and-actual-use-of-sample",
+      "facts": [
+        {
+          "id": "peer:0",
+          "literal": [
+            "patient_of",
+            "所指样本",
+            "该样本本次贮存测温"
+          ]
+        },
+        {
+          "id": "peer:1",
+          "literal": [
+            "measured",
+            "该样本本次贮存测温",
+            "贮存温度",
+            401,
+            "摄氏度"
+          ]
+        },
+        {
+          "id": "peer:2",
+          "literal": [
+            "not",
+            [
+              "excluded_from",
+              "所指样本",
+              "此次试验"
+            ]
+          ]
+        }
+      ],
+      "receipt": {
+        "context": 41,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      },
+      "answers": {
+        "when": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        },
+        "goal": {
+          "context": 41,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "peer:2"
+            ]
+          }
+        },
+        "counter": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        }
+      },
+      "guard": "unknown",
+      "goal": "false"
+    },
+    {
+      "case": "06-04",
+      "trial": "active-reading-conflict-needs-a-separate-counter",
+      "facts": [
+        {
+          "id": "peer:0",
+          "literal": [
+            "patient_of",
+            "所指样本",
+            "该样本本次贮存测温"
+          ]
+        },
+        {
+          "id": "peer:1",
+          "literal": [
+            "measured",
+            "该样本本次贮存测温",
+            "贮存温度",
+            401,
+            "百分之一摄氏度"
+          ]
+        },
+        {
+          "id": "peer:2",
+          "literal": [
+            "measured",
+            "该样本本次贮存测温",
+            "贮存温度",
+            399,
+            "百分之一摄氏度"
+          ]
+        }
+      ],
+      "receipt": {
+        "context": 41,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      },
+      "answers": {
+        "when": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:0",
+              "peer:1"
+            ]
+          }
+        },
+        "goal": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "excluded_from",
+                "所指样本",
+                "此次试验"
+              ]
+            ]
+          }
+        },
+        "counter": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:0",
+              "peer:2"
+            ]
+          }
+        }
+      },
+      "guard": "both",
+      "goal": "unknown"
+    },
+    {
+      "case": "10-04",
+      "trial": "one-second-before-local-noon",
+      "facts": [
+        {
+          "id": "peer:0",
+          "literal": [
+            "happens",
+            "本苗床这次降霜"
+          ]
+        },
+        {
+          "id": "peer:1",
+          "literal": [
+            "instance_of",
+            "本苗床这次降霜",
+            "实际降霜事件"
+          ]
+        },
+        {
+          "id": "peer:2",
+          "literal": [
+            "located",
+            "本苗床这次降霜",
+            "所指苗床"
+          ]
+        },
+        {
+          "id": "peer:3",
+          "literal": [
+            "occurs_at",
+            "本苗床这次降霜",
+            1796270399
+          ]
+        },
+        {
+          "id": "peer:4",
+          "literal": [
+            "happens",
+            "此次盖膜"
+          ]
+        },
+        {
+          "id": "peer:5",
+          "literal": [
+            "instance_of",
+            "此次盖膜",
+            "oewn-01335412-v"
+          ]
+        },
+        {
+          "id": "peer:6",
+          "literal": [
+            "agent_of",
+            "受话执行者",
+            "此次盖膜"
+          ]
+        },
+        {
+          "id": "peer:7",
+          "literal": [
+            "patient_of",
+            "所指幼苗",
+            "此次盖膜"
+          ]
+        },
+        {
+          "id": "peer:8",
+          "literal": [
+            "instrument_of",
+            "所指薄膜",
+            "此次盖膜"
+          ]
+        },
+        {
+          "id": "peer:9",
+          "literal": [
+            "covered_by",
+            "所指幼苗",
+            "所指薄膜"
+          ]
+        },
+        {
+          "id": "peer:10",
+          "literal": [
+            "result_of",
+            "所指幼苗由所指薄膜覆盖的状态",
+            "此次盖膜"
+          ]
+        }
+      ],
+      "receipt": {
+        "context": 41,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      },
+      "answers": {
+        "when": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:0",
+              "peer:1",
+              "peer:2",
+              "peer:3"
+            ]
+          }
+        },
+        "goal": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:10",
+              "peer:4",
+              "peer:5",
+              "peer:6",
+              "peer:7",
+              "peer:8",
+              "peer:9"
+            ]
+          }
+        }
+      },
+      "guard": "true",
+      "goal": "true"
+    },
+    {
+      "case": "10-04",
+      "trial": "at-local-noon",
+      "facts": [
+        {
+          "id": "peer:0",
+          "literal": [
+            "happens",
+            "本苗床这次降霜"
+          ]
+        },
+        {
+          "id": "peer:1",
+          "literal": [
+            "instance_of",
+            "本苗床这次降霜",
+            "实际降霜事件"
+          ]
+        },
+        {
+          "id": "peer:2",
+          "literal": [
+            "located",
+            "本苗床这次降霜",
+            "所指苗床"
+          ]
+        },
+        {
+          "id": "peer:3",
+          "literal": [
+            "occurs_at",
+            "本苗床这次降霜",
+            1796270400
+          ]
+        }
+      ],
+      "receipt": {
+        "context": 41,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      },
+      "answers": {
+        "when": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        },
+        "goal": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "agent_of",
+                "受话执行者",
+                "此次盖膜"
+              ],
+              [
+                "covered_by",
+                "所指幼苗",
+                "所指薄膜"
+              ],
+              [
+                "happens",
+                "此次盖膜"
+              ],
+              [
+                "instance_of",
+                "此次盖膜",
+                "oewn-01335412-v"
+              ],
+              [
+                "instrument_of",
+                "所指薄膜",
+                "此次盖膜"
+              ],
+              [
+                "patient_of",
+                "所指幼苗",
+                "此次盖膜"
+              ],
+              [
+                "result_of",
+                "所指幼苗由所指薄膜覆盖的状态",
+                "此次盖膜"
+              ]
+            ]
+          }
+        }
+      },
+      "guard": "unknown",
+      "goal": "unknown"
+    },
+    {
+      "case": "10-04",
+      "trial": "one-second-before-agreed-morning",
+      "facts": [
+        {
+          "id": "peer:0",
+          "literal": [
+            "happens",
+            "本苗床这次降霜"
+          ]
+        },
+        {
+          "id": "peer:1",
+          "literal": [
+            "instance_of",
+            "本苗床这次降霜",
+            "实际降霜事件"
+          ]
+        },
+        {
+          "id": "peer:2",
+          "literal": [
+            "located",
+            "本苗床这次降霜",
+            "所指苗床"
+          ]
+        },
+        {
+          "id": "peer:3",
+          "literal": [
+            "occurs_at",
+            "本苗床这次降霜",
+            1796248799
+          ]
+        }
+      ],
+      "receipt": {
+        "context": 41,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      },
+      "answers": {
+        "when": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        },
+        "goal": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "agent_of",
+                "受话执行者",
+                "此次盖膜"
+              ],
+              [
+                "covered_by",
+                "所指幼苗",
+                "所指薄膜"
+              ],
+              [
+                "happens",
+                "此次盖膜"
+              ],
+              [
+                "instance_of",
+                "此次盖膜",
+                "oewn-01335412-v"
+              ],
+              [
+                "instrument_of",
+                "所指薄膜",
+                "此次盖膜"
+              ],
+              [
+                "patient_of",
+                "所指幼苗",
+                "此次盖膜"
+              ],
+              [
+                "result_of",
+                "所指幼苗由所指薄膜覆盖的状态",
+                "此次盖膜"
+              ]
+            ]
+          }
+        }
+      },
+      "guard": "unknown",
+      "goal": "unknown"
+    },
+    {
+      "case": "10-04",
+      "trial": "forecast-probability-only",
+      "facts": [
+        {
+          "id": "peer:0",
+          "literal": [
+            "instance_of",
+            "本苗床这次降霜",
+            "实际降霜事件"
+          ]
+        },
+        {
+          "id": "peer:1",
+          "literal": [
+            "located",
+            "本苗床这次降霜",
+            "所指苗床"
+          ]
+        },
+        {
+          "id": "peer:2",
+          "literal": [
+            "estimated",
+            "本苗床这次降霜",
+            "降霜发生时刻",
+            1796249700,
+            "UTC秒"
+          ]
+        }
+      ],
+      "receipt": {
+        "context": 41,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      },
+      "answers": {
+        "when": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "happens",
+                "本苗床这次降霜"
+              ]
+            ]
+          }
+        },
+        "goal": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "agent_of",
+                "受话执行者",
+                "此次盖膜"
+              ],
+              [
+                "covered_by",
+                "所指幼苗",
+                "所指薄膜"
+              ],
+              [
+                "happens",
+                "此次盖膜"
+              ],
+              [
+                "instance_of",
+                "此次盖膜",
+                "oewn-01335412-v"
+              ],
+              [
+                "instrument_of",
+                "所指薄膜",
+                "此次盖膜"
+              ],
+              [
+                "patient_of",
+                "所指幼苗",
+                "此次盖膜"
+              ],
+              [
+                "result_of",
+                "所指幼苗由所指薄膜覆盖的状态",
+                "此次盖膜"
+              ]
+            ]
+          }
+        }
+      },
+      "guard": "unknown",
+      "goal": "unknown"
+    },
+    {
+      "case": "10-04",
+      "trial": "forecast-with-explicit-nonoccurrence",
+      "facts": [
+        {
+          "id": "peer:0",
+          "literal": [
+            "instance_of",
+            "本苗床这次降霜",
+            "实际降霜事件"
+          ]
+        },
+        {
+          "id": "peer:1",
+          "literal": [
+            "located",
+            "本苗床这次降霜",
+            "所指苗床"
+          ]
+        },
+        {
+          "id": "peer:2",
+          "literal": [
+            "estimated",
+            "本苗床这次降霜",
+            "降霜发生时刻",
+            1796249700,
+            "UTC秒"
+          ]
+        },
+        {
+          "id": "peer:3",
+          "literal": [
+            "not",
+            [
+              "happens",
+              "本苗床这次降霜"
+            ]
+          ]
+        }
+      ],
+      "receipt": {
+        "context": 41,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      },
+      "answers": {
+        "when": {
+          "context": 41,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "peer:3"
+            ]
+          }
+        },
+        "goal": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "agent_of",
+                "受话执行者",
+                "此次盖膜"
+              ],
+              [
+                "covered_by",
+                "所指幼苗",
+                "所指薄膜"
+              ],
+              [
+                "happens",
+                "此次盖膜"
+              ],
+              [
+                "instance_of",
+                "此次盖膜",
+                "oewn-01335412-v"
+              ],
+              [
+                "instrument_of",
+                "所指薄膜",
+                "此次盖膜"
+              ],
+              [
+                "patient_of",
+                "所指幼苗",
+                "此次盖膜"
+              ],
+              [
+                "result_of",
+                "所指幼苗由所指薄膜覆盖的状态",
+                "此次盖膜"
+              ]
+            ]
+          }
+        }
+      },
+      "guard": "false",
+      "goal": "unknown"
+    },
+    {
+      "case": "10-04",
+      "trial": "actual-frost-with-denied-occurrence",
+      "facts": [
+        {
+          "id": "peer:0",
+          "literal": [
+            "happens",
+            "本苗床这次降霜"
+          ]
+        },
+        {
+          "id": "peer:1",
+          "literal": [
+            "instance_of",
+            "本苗床这次降霜",
+            "实际降霜事件"
+          ]
+        },
+        {
+          "id": "peer:2",
+          "literal": [
+            "located",
+            "本苗床这次降霜",
+            "所指苗床"
+          ]
+        },
+        {
+          "id": "peer:3",
+          "literal": [
+            "occurs_at",
+            "本苗床这次降霜",
+            1796248800
+          ]
+        },
+        {
+          "id": "peer:4",
+          "literal": [
+            "not",
+            [
+              "happens",
+              "本苗床这次降霜"
+            ]
+          ]
+        }
+      ],
+      "receipt": {
+        "context": 41,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      },
+      "answers": {
+        "when": {
+          "context": 41,
+          "state": "both",
+          "value": {
+            "state": "both",
+            "support": [
+              "peer:0",
+              "peer:1",
+              "peer:2",
+              "peer:3"
+            ],
+            "refute": [
+              "peer:4"
+            ]
+          }
+        },
+        "goal": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "agent_of",
+                "受话执行者",
+                "此次盖膜"
+              ],
+              [
+                "covered_by",
+                "所指幼苗",
+                "所指薄膜"
+              ],
+              [
+                "happens",
+                "此次盖膜"
+              ],
+              [
+                "instance_of",
+                "此次盖膜",
+                "oewn-01335412-v"
+              ],
+              [
+                "instrument_of",
+                "所指薄膜",
+                "此次盖膜"
+              ],
+              [
+                "patient_of",
+                "所指幼苗",
+                "此次盖膜"
+              ],
+              [
+                "result_of",
+                "所指幼苗由所指薄膜覆盖的状态",
+                "此次盖膜"
+              ]
+            ]
+          }
+        }
+      },
+      "guard": "both",
+      "goal": "unknown"
+    },
+    {
+      "case": "10-04",
+      "trial": "old-goal-could-mix-two-covering-events",
+      "facts": [
+        {
+          "id": "peer:0",
+          "literal": [
+            "happens",
+            "本苗床这次降霜"
+          ]
+        },
+        {
+          "id": "peer:1",
+          "literal": [
+            "instance_of",
+            "本苗床这次降霜",
+            "实际降霜事件"
+          ]
+        },
+        {
+          "id": "peer:2",
+          "literal": [
+            "located",
+            "本苗床这次降霜",
+            "所指苗床"
+          ]
+        },
+        {
+          "id": "peer:3",
+          "literal": [
+            "occurs_at",
+            "本苗床这次降霜",
+            1796248800
+          ]
+        },
+        {
+          "id": "peer:4",
+          "literal": [
+            "happens",
+            "此次盖膜"
+          ]
+        },
+        {
+          "id": "peer:5",
+          "literal": [
+            "instance_of",
+            "此次盖膜",
+            "oewn-01335412-v"
+          ]
+        },
+        {
+          "id": "peer:6",
+          "literal": [
+            "agent_of",
+            "受话执行者",
+            "此次盖膜"
+          ]
+        },
+        {
+          "id": "peer:7",
+          "literal": [
+            "patient_of",
+            "所指幼苗",
+            "此次盖膜"
+          ]
+        },
+        {
+          "id": "peer:8",
+          "literal": [
+            "instrument_of",
+            "所指薄膜",
+            "此次盖膜"
+          ]
+        },
+        {
+          "id": "peer:9",
+          "literal": [
+            "covered_by",
+            "所指幼苗",
+            "所指薄膜"
+          ]
+        },
+        {
+          "id": "peer:10",
+          "literal": [
+            "changes_state",
+            "此次盖膜",
+            "所指幼苗",
+            "未覆盖",
+            "由布毯覆盖"
+          ]
+        },
+        {
+          "id": "peer:11",
+          "literal": [
+            "changes_state",
+            "他人后续盖膜",
+            "所指幼苗",
+            "由布毯覆盖",
+            "所指幼苗由所指薄膜覆盖的状态"
+          ]
+        },
+        {
+          "id": "peer:12",
+          "literal": [
+            "result_of",
+            "所指幼苗由所指薄膜覆盖的状态",
+            "他人后续盖膜"
+          ]
+        }
+      ],
+      "receipt": {
+        "context": 41,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      },
+      "answers": {
+        "when": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "peer:0",
+              "peer:1",
+              "peer:2",
+              "peer:3"
+            ]
+          }
+        },
+        "goal": {
+          "context": 41,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "result_of",
+                "所指幼苗由所指薄膜覆盖的状态",
+                "此次盖膜"
+              ]
+            ]
+          }
+        }
+      },
+      "guard": "true",
+      "goal": "unknown",
+      "previous_goal": [
+        "and",
+        [
+          "happens",
+          "此次盖膜"
+        ],
+        [
+          "instance_of",
+          "此次盖膜",
+          "oewn-01335412-v"
+        ],
+        [
+          "agent_of",
+          "受话执行者",
+          "此次盖膜"
+        ],
+        [
+          "patient_of",
+          "所指幼苗",
+          "此次盖膜"
+        ],
+        [
+          "instrument_of",
+          "所指薄膜",
+          "此次盖膜"
+        ],
+        [
+          "covered_by",
+          "所指幼苗",
+          "所指薄膜"
+        ]
+      ],
+      "previous_answer": {
+        "context": 41,
+        "state": "true",
+        "value": {
+          "state": "true",
+          "support": [
+            "peer:4",
+            "peer:5",
+            "peer:6",
+            "peer:7",
+            "peer:8",
+            "peer:9"
+          ]
+        }
+      }
+    }
+  ]
+}

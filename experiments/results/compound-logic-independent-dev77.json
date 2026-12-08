@@ -1,0 +1,3482 @@
+{
+  "version": "0.2.0.dev77",
+  "work_version": "dev77",
+  "generated_at": "2026-12-02T14:39:25.351963+00:00",
+  "seed": null,
+  "command": "python runs/language-dev77/admission-review/review_admission.py",
+  "pythonpath": [
+    "src",
+    "."
+  ],
+  "model": "offline reference engine",
+  "corpus_sha256": "894b49179e04033348b25b33c14fb091b3e8024f365bef9da3eb0a8a3e50909c",
+  "coverage_source_sha256": "f8c9c930a150f65aa4b58ddec77b986b0cd2b3069e2d704445b3f45e40a5361e",
+  "observation_source_sha256": "1ceec01af8884242b08d28a0b735a4d5343a23c25ad381755fdabbaa2c6a82fb",
+  "fixed_lexicon_sha256": "671c664b9a27b120c5445faa64ddc9dd7140fb2e2cf6db528f187765b147a8c3",
+  "admission": "All six are eligible as exact contextual expressions when the per-case shared references, measurement and aggregation conventions are explicit.",
+  "current_recalculated_count": 46,
+  "denominator": 240,
+  "lexical_contrast": {
+    "离开": {
+      "id": "oewn-02013448-v",
+      "english_definition": "go away from a place"
+    },
+    "退休": {
+      "id": "oewn-02384895-v",
+      "english_definition": "go into retirement; stop performing one's work or withdraw from one's position"
+    }
+  },
+  "counts": {
+    "formal_trials": 43,
+    "independent_trials": 18,
+    "tested_outside_agreed_context": 6,
+    "audio_trials": 0
+  },
+  "examined": [
+    {
+      "id": "06-20",
+      "text": "剩下那份样本和昨天取的是同一批。",
+      "statement": {
+        "act": "assert",
+        "claim": [
+          "exists.open",
+          "?lot",
+          [
+            "member_of",
+            "剩余样本",
+            "?lot"
+          ],
+          [
+            "and",
+            [
+              "member_of",
+              "昨取样本",
+              "?lot"
+            ],
+            [
+              "instance_of",
+              "?lot",
+              "采样批次"
+            ]
+          ]
+        ]
+      },
+      "question": {
+        "act": "ask",
+        "ask": [
+          "exists.open",
+          "?lot",
+          [
+            "member_of",
+            "剩余样本",
+            "?lot"
+          ],
+          [
+            "and",
+            [
+              "member_of",
+              "昨取样本",
+              "?lot"
+            ],
+            [
+              "instance_of",
+              "?lot",
+              "采样批次"
+            ]
+          ]
+        ]
+      },
+      "domains": {},
+      "agreement": {
+        "references": [
+          "剩余样本",
+          "昨取样本"
+        ],
+        "batch_type": "采样批次",
+        "selection": "the second reference was collected on the previous local calendar day"
+      },
+      "trials": {
+        "one-batch": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "member_of",
+                "剩余样本",
+                "采样批次甲"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "member_of",
+                "昨取样本",
+                "采样批次甲"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "instance_of",
+                "采样批次甲",
+                "采样批次"
+              ]
+            }
+          ],
+          "expected": "true",
+          "received": {
+            "context": 41,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "fact:0",
+                "fact:1",
+                "fact:2"
+              ]
+            }
+          },
+          "decision": "true",
+          "receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "two-batches": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "member_of",
+                "剩余样本",
+                "采样批次甲"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "member_of",
+                "昨取样本",
+                "批次乙"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "instance_of",
+                "采样批次甲",
+                "采样批次"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "instance_of",
+                "批次乙",
+                "采样批次"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "received": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "member_of",
+                  "昨取样本",
+                  "采样批次甲"
+                ]
+              ]
+            }
+          },
+          "decision": "unknown",
+          "receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "same-container": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "member_of",
+                "剩余样本",
+                "采样批次甲"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "member_of",
+                "昨取样本",
+                "采样批次甲"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "instance_of",
+                "采样批次甲",
+                "运输箱"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "received": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "instance_of",
+                  "采样批次甲",
+                  "采样批次"
+                ]
+              ]
+            }
+          },
+          "decision": "unknown",
+          "receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "wrong-sample": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "member_of",
+                "剩余样本",
+                "采样批次甲"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "member_of",
+                "上周样本",
+                "采样批次甲"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "instance_of",
+                "采样批次甲",
+                "采样批次"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "received": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "member_of",
+                  "昨取样本",
+                  "采样批次甲"
+                ]
+              ]
+            }
+          },
+          "decision": "unknown",
+          "receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "contradictory-records": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "member_of",
+                "剩余样本",
+                "采样批次甲"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "member_of",
+                "昨取样本",
+                "采样批次甲"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "instance_of",
+                "采样批次甲",
+                "采样批次"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "not",
+                [
+                  "member_of",
+                  "昨取样本",
+                  "采样批次甲"
+                ]
+              ]
+            }
+          ],
+          "expected": "true",
+          "received": {
+            "context": 41,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "fact:0",
+                "fact:1",
+                "fact:2"
+              ]
+            }
+          },
+          "decision": "true",
+          "receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        }
+      },
+      "reading": "剩余的那份样本和昨天取的那份样本归入同一采样批次。",
+      "license": "剩余样本和昨天实际取得的样本须已分别定位到唯一记录；后者须按同一会话参照日和日界解释。开放绑定一项采样批次，不预先要求其编号。"
+    },
+    {
+      "id": "11-18",
+      "text": "大浴巾比小浴巾重。",
+      "statement": {
+        "act": "assert",
+        "claim": [
+          "exists.open",
+          "?left",
+          [
+            "measured",
+            "大浴巾",
+            "质量",
+            "?left",
+            "毫克"
+          ],
+          [
+            "exists.open",
+            "?right",
+            [
+              "measured",
+              "小浴巾",
+              "质量",
+              "?right",
+              "毫克"
+            ],
+            [
+              "gt",
+              "?left",
+              "?right"
+            ]
+          ]
+        ]
+      },
+      "question": {
+        "act": "ask",
+        "ask": [
+          "exists.open",
+          "?left",
+          [
+            "measured",
+            "大浴巾",
+            "质量",
+            "?left",
+            "毫克"
+          ],
+          [
+            "exists.open",
+            "?right",
+            [
+              "measured",
+              "小浴巾",
+              "质量",
+              "?right",
+              "毫克"
+            ],
+            [
+              "gt",
+              "?left",
+              "?right"
+            ]
+          ]
+        ]
+      },
+      "domains": {},
+      "agreement": {
+        "larger_towel": "大浴巾",
+        "smaller_towel": "小浴巾",
+        "unit": "毫克",
+        "attribute": "质量"
+      },
+      "trials": {
+        "greater-mass": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "measured",
+                "大浴巾",
+                "质量",
+                481000,
+                "毫克"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "measured",
+                "小浴巾",
+                "质量",
+                480000,
+                "毫克"
+              ]
+            }
+          ],
+          "expected": "true",
+          "received": {
+            "context": 41,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "fact:0",
+                "fact:1"
+              ]
+            }
+          },
+          "decision": "true",
+          "receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "equal": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "measured",
+                "大浴巾",
+                "质量",
+                480000,
+                "毫克"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "measured",
+                "小浴巾",
+                "质量",
+                480000,
+                "毫克"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "received": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          },
+          "decision": "unknown",
+          "receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "reverse": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "measured",
+                "大浴巾",
+                "质量",
+                479000,
+                "毫克"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "measured",
+                "小浴巾",
+                "质量",
+                480000,
+                "毫克"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "received": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          },
+          "decision": "unknown",
+          "receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "wrong-quantity": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "measured",
+                "大浴巾",
+                "面积",
+                481000,
+                "平方毫米"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "measured",
+                "小浴巾",
+                "质量",
+                480000,
+                "毫克"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "received": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          },
+          "decision": "unknown",
+          "receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "different-unit": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "measured",
+                "大浴巾",
+                "质量",
+                481,
+                "克"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "measured",
+                "小浴巾",
+                "质量",
+                480000,
+                "毫克"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "received": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          },
+          "decision": "unknown",
+          "receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "other-towel": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "measured",
+                "另一浴巾",
+                "质量",
+                481000,
+                "毫克"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "measured",
+                "小浴巾",
+                "质量",
+                480000,
+                "毫克"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "received": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          },
+          "decision": "unknown",
+          "receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "missing-right-observation": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "measured",
+                "大浴巾",
+                "质量",
+                481000,
+                "毫克"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "received": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          },
+          "decision": "unknown",
+          "receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        }
+      },
+      "reading": "所指大浴巾的质量严格大于所指小浴巾。",
+      "license": "两个对象身份、相比的现实状态和量纲已约定；需使用可比较的同现况数值和共享的精确单位。"
+    },
+    {
+      "id": "04-18",
+      "text": "退款金额少于原付款的一半。",
+      "statement": {
+        "act": "assert",
+        "claim": [
+          "exists.open",
+          "?paid",
+          [
+            "paid",
+            "原付款人",
+            "这笔交易",
+            "?paid",
+            "人民币分"
+          ],
+          [
+            "exists.open",
+            "?back",
+            [
+              "refunded",
+              "这笔交易",
+              "?back",
+              "人民币分"
+            ],
+            [
+              "and",
+              [
+                "ge",
+                "?paid",
+                0
+              ],
+              [
+                "ge",
+                "?back",
+                0
+              ],
+              [
+                "lt",
+                "?back",
+                [
+                  "sub",
+                  "?paid",
+                  "?back"
+                ]
+              ]
+            ]
+          ]
+        ]
+      },
+      "question": {
+        "act": "ask",
+        "ask": [
+          "exists.open",
+          "?paid",
+          [
+            "paid",
+            "原付款人",
+            "这笔交易",
+            "?paid",
+            "人民币分"
+          ],
+          [
+            "exists.open",
+            "?back",
+            [
+              "refunded",
+              "这笔交易",
+              "?back",
+              "人民币分"
+            ],
+            [
+              "and",
+              [
+                "ge",
+                "?paid",
+                0
+              ],
+              [
+                "ge",
+                "?back",
+                0
+              ],
+              [
+                "lt",
+                "?back",
+                [
+                  "sub",
+                  "?paid",
+                  "?back"
+                ]
+              ]
+            ]
+          ]
+        ]
+      },
+      "domains": {},
+      "agreement": {
+        "transaction": "这笔交易",
+        "payer": "原付款人",
+        "unit": "人民币分",
+        "amount_basis": "complete original payment and aggregate refund"
+      },
+      "trials": {
+        "odd-total-below-half": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "paid",
+                "原付款人",
+                "这笔交易",
+                99,
+                "人民币分"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "refunded",
+                "这笔交易",
+                49,
+                "人民币分"
+              ]
+            }
+          ],
+          "expected": "true",
+          "received": {
+            "context": 41,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "fact:0",
+                "fact:1"
+              ]
+            }
+          },
+          "decision": "true",
+          "receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "exact-half": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "paid",
+                "原付款人",
+                "这笔交易",
+                98,
+                "人民币分"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "refunded",
+                "这笔交易",
+                49,
+                "人民币分"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "received": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          },
+          "decision": "unknown",
+          "receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "above-half": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "paid",
+                "原付款人",
+                "这笔交易",
+                97,
+                "人民币分"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "refunded",
+                "这笔交易",
+                49,
+                "人民币分"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "received": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          },
+          "decision": "unknown",
+          "receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "different-transaction": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "paid",
+                "原付款人",
+                "其他交易",
+                99,
+                "人民币分"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "refunded",
+                "这笔交易",
+                49,
+                "人民币分"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "received": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          },
+          "decision": "unknown",
+          "receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "different-currency": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "paid",
+                "原付款人",
+                "这笔交易",
+                99,
+                "美元分"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "refunded",
+                "这笔交易",
+                49,
+                "人民币分"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "received": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          },
+          "decision": "unknown",
+          "receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "unsigned-boundary": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "paid",
+                "原付款人",
+                "这笔交易",
+                9223372036854775807,
+                "人民币分"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "refunded",
+                "这笔交易",
+                4611686018427387904,
+                "人民币分"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "received": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          },
+          "decision": "unknown",
+          "receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "invalid-negative-refund": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "paid",
+                "原付款人",
+                "这笔交易",
+                99,
+                "人民币分"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "refunded",
+                "这笔交易",
+                -1,
+                "人民币分"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "received": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          },
+          "decision": "unknown",
+          "receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        }
+      },
+      "reading": "所指退款总金额严格少于与其对应的原始付款总金额的一半。",
+      "license": "原付款与退款用同一交易标识、同一货币的整数最小单位和非负金额表示；接收账本须明确两边均为该次比较所需的总额。"
+    },
+    {
+      "id": "01-20",
+      "text": "他把那张表交给她了。",
+      "statement": {
+        "act": "assert",
+        "claim": [
+          "deliver",
+          "上述交付者",
+          "那张表",
+          "上述接收者"
+        ]
+      },
+      "question": {
+        "act": "ask",
+        "ask": [
+          "deliver",
+          "上述交付者",
+          "那张表",
+          "上述接收者"
+        ]
+      },
+      "domains": {},
+      "agreement": {
+        "courier": "上述交付者",
+        "item": "那张表",
+        "recipient": "上述接收者"
+      },
+      "trials": {
+        "delivered": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "deliver",
+                "上述交付者",
+                "那张表",
+                "上述接收者"
+              ]
+            }
+          ],
+          "expected": "true",
+          "received": {
+            "context": 41,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "fact:0"
+              ]
+            }
+          },
+          "decision": "true",
+          "receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "other-recipient": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "deliver",
+                "上述交付者",
+                "那张表",
+                "另一人"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "received": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "deliver",
+                  "上述交付者",
+                  "那张表",
+                  "上述接收者"
+                ]
+              ]
+            }
+          },
+          "decision": "unknown",
+          "receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "different-item": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "deliver",
+                "上述交付者",
+                "另一张表",
+                "上述接收者"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "received": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "deliver",
+                  "上述交付者",
+                  "那张表",
+                  "上述接收者"
+                ]
+              ]
+            }
+          },
+          "decision": "unknown",
+          "receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "received-without-courier": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "received",
+                "上述接收者",
+                "那张表"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "received": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "deliver",
+                  "上述交付者",
+                  "那张表",
+                  "上述接收者"
+                ]
+              ]
+            }
+          },
+          "decision": "unknown",
+          "receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "reverse": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "deliver",
+                "上述接收者",
+                "那张表",
+                "上述交付者"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "received": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "deliver",
+                  "上述交付者",
+                  "那张表",
+                  "上述接收者"
+                ]
+              ]
+            }
+          },
+          "decision": "unknown",
+          "receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "explicit-refutation": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "not",
+                [
+                  "deliver",
+                  "上述交付者",
+                  "那张表",
+                  "上述接收者"
+                ]
+              ]
+            }
+          ],
+          "expected": "false",
+          "received": {
+            "context": 41,
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "fact:0"
+              ]
+            }
+          },
+          "decision": "false",
+          "receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "conflicting-observations": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "deliver",
+                "上述交付者",
+                "那张表",
+                "上述接收者"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "not",
+                [
+                  "deliver",
+                  "上述交付者",
+                  "那张表",
+                  "上述接收者"
+                ]
+              ]
+            }
+          ],
+          "expected": "both",
+          "received": {
+            "context": 41,
+            "state": "both",
+            "value": {
+              "state": "both",
+              "support": [
+                "fact:0"
+              ],
+              "refute": [
+                "fact:1"
+              ]
+            }
+          },
+          "decision": "both",
+          "receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        }
+      },
+      "reading": "双方已指清的他、表和她，发生了他把表交给她的交付。",
+      "license": "保留三方角色和实际完成的陈述；交付无需先知道一个独立时点。"
+    },
+    {
+      "id": "12-20",
+      "text": "他在她离开后也走了。",
+      "statement": {
+        "act": "assert",
+        "claim": [
+          "and",
+          [
+            "happens",
+            "她先前离开"
+          ],
+          [
+            "happens",
+            "他实际离开"
+          ],
+          [
+            "instance_of",
+            "她先前离开",
+            "oewn-02013448-v"
+          ],
+          [
+            "instance_of",
+            "他实际离开",
+            "oewn-02013448-v"
+          ],
+          [
+            "agent_of",
+            "她",
+            "她先前离开"
+          ],
+          [
+            "agent_of",
+            "他",
+            "他实际离开"
+          ],
+          [
+            "before",
+            "她先前离开",
+            "他实际离开"
+          ]
+        ]
+      },
+      "question": {
+        "act": "ask",
+        "ask": [
+          "and",
+          [
+            "happens",
+            "她先前离开"
+          ],
+          [
+            "happens",
+            "他实际离开"
+          ],
+          [
+            "instance_of",
+            "她先前离开",
+            "oewn-02013448-v"
+          ],
+          [
+            "instance_of",
+            "他实际离开",
+            "oewn-02013448-v"
+          ],
+          [
+            "agent_of",
+            "她",
+            "她先前离开"
+          ],
+          [
+            "agent_of",
+            "他",
+            "他实际离开"
+          ],
+          [
+            "before",
+            "她先前离开",
+            "他实际离开"
+          ]
+        ]
+      },
+      "domains": {},
+      "agreement": {
+        "earlier": "她先前离开",
+        "later": "他实际离开",
+        "action_sense": "oewn-02013448-v"
+      },
+      "trials": {
+        "two-actual-departures": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "happens",
+                "她先前离开"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "happens",
+                "他实际离开"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "instance_of",
+                "她先前离开",
+                "oewn-02013448-v"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "instance_of",
+                "他实际离开",
+                "oewn-02013448-v"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "agent_of",
+                "她",
+                "她先前离开"
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "agent_of",
+                "他",
+                "他实际离开"
+              ]
+            },
+            {
+              "id": "fact:6",
+              "literal": [
+                "before",
+                "她先前离开",
+                "他实际离开"
+              ]
+            }
+          ],
+          "expected": "true",
+          "received": {
+            "context": 41,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "fact:0",
+                "fact:1",
+                "fact:2",
+                "fact:3",
+                "fact:4",
+                "fact:5",
+                "fact:6"
+              ]
+            }
+          },
+          "decision": "true",
+          "receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "reversed": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "happens",
+                "她先前离开"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "happens",
+                "他实际离开"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "instance_of",
+                "她先前离开",
+                "oewn-02013448-v"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "instance_of",
+                "他实际离开",
+                "oewn-02013448-v"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "agent_of",
+                "她",
+                "她先前离开"
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "agent_of",
+                "他",
+                "他实际离开"
+              ]
+            },
+            {
+              "id": "fact:6",
+              "literal": [
+                "before",
+                "他实际离开",
+                "她先前离开"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "received": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "before",
+                  "她先前离开",
+                  "他实际离开"
+                ]
+              ]
+            }
+          },
+          "decision": "unknown",
+          "receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "planned": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "instance_of",
+                "她先前离开",
+                "oewn-02013448-v"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "他实际离开",
+                "oewn-02013448-v"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "agent_of",
+                "她",
+                "她先前离开"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "agent_of",
+                "他",
+                "他实际离开"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "scheduled_for",
+                "她先前离开",
+                10
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "scheduled_for",
+                "他实际离开",
+                20
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "received": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "before",
+                  "她先前离开",
+                  "他实际离开"
+                ],
+                [
+                  "happens",
+                  "他实际离开"
+                ],
+                [
+                  "happens",
+                  "她先前离开"
+                ]
+              ]
+            }
+          },
+          "decision": "unknown",
+          "receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "wrong-later-kind": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "happens",
+                "她先前离开"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "happens",
+                "他实际离开"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "agent_of",
+                "她",
+                "她先前离开"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "agent_of",
+                "他",
+                "他实际离开"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "instance_of",
+                "她先前离开",
+                "oewn-02013448-v"
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "instance_of",
+                "他实际离开",
+                "留在原地"
+              ]
+            },
+            {
+              "id": "fact:6",
+              "literal": [
+                "before",
+                "她先前离开",
+                "他实际离开"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "received": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "instance_of",
+                  "他实际离开",
+                  "oewn-02013448-v"
+                ]
+              ]
+            }
+          },
+          "decision": "unknown",
+          "receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "wrong-later-actor": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "happens",
+                "她先前离开"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "happens",
+                "他实际离开"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "instance_of",
+                "她先前离开",
+                "oewn-02013448-v"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "instance_of",
+                "他实际离开",
+                "oewn-02013448-v"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "agent_of",
+                "她",
+                "她先前离开"
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "agent_of",
+                "旁人",
+                "他实际离开"
+              ]
+            },
+            {
+              "id": "fact:6",
+              "literal": [
+                "before",
+                "她先前离开",
+                "他实际离开"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "received": {
+            "context": 41,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "agent_of",
+                  "他",
+                  "他实际离开"
+                ]
+              ]
+            }
+          },
+          "decision": "unknown",
+          "receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        },
+        "explicit-denial-of-order": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "happens",
+                "她先前离开"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "happens",
+                "他实际离开"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "instance_of",
+                "她先前离开",
+                "oewn-02013448-v"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "instance_of",
+                "他实际离开",
+                "oewn-02013448-v"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "agent_of",
+                "她",
+                "她先前离开"
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "agent_of",
+                "他",
+                "他实际离开"
+              ]
+            },
+            {
+              "id": "fact:6",
+              "literal": [
+                "not",
+                [
+                  "before",
+                  "她先前离开",
+                  "他实际离开"
+                ]
+              ]
+            }
+          ],
+          "expected": "false",
+          "received": {
+            "context": 41,
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "fact:6"
+              ]
+            }
+          },
+          "decision": "false",
+          "receipt": {
+            "context": 41,
+            "state": "received",
+            "value": {
+              "act": "assert"
+            }
+          }
+        }
+      },
+      "reading": "她已经离开，在这次离开结束之后，他也实际离开。",
+      "license": "两个事件、两名人物均为本处所指，选择离开词义，使用实际发生及严格时间顺序。退休和计划出门是不同证据。"
+    },
+    {
+      "id": "06-10",
+      "text": "测量误差低于百分之一吗？",
+      "statement": {
+        "act": "ask",
+        "ask": [
+          "or",
+          [
+            "and",
+            [
+              "eq",
+              "?side",
+              "below"
+            ],
+            [
+              "exists.open",
+              "?amount",
+              [
+                "measured",
+                "所指测量",
+                "相对测量误差幅值",
+                "?amount",
+                "ppm"
+              ],
+              [
+                "and",
+                [
+                  "ge",
+                  "?amount",
+                  0
+                ],
+                [
+                  "lt",
+                  "?amount",
+                  10000
+                ]
+              ]
+            ]
+          ],
+          [
+            "and",
+            [
+              "eq",
+              "?side",
+              "at_or_above"
+            ],
+            [
+              "exists.open",
+              "?amount",
+              [
+                "measured",
+                "所指测量",
+                "相对测量误差幅值",
+                "?amount",
+                "ppm"
+              ],
+              [
+                "and",
+                [
+                  "ge",
+                  "?amount",
+                  0
+                ],
+                [
+                  "ge",
+                  "?amount",
+                  10000
+                ]
+              ]
+            ]
+          ]
+        ],
+        "bind": {
+          "?side": "comparison_sides"
+        }
+      },
+      "question": {
+        "act": "ask",
+        "ask": [
+          "or",
+          [
+            "and",
+            [
+              "eq",
+              "?side",
+              "below"
+            ],
+            [
+              "exists.open",
+              "?amount",
+              [
+                "measured",
+                "所指测量",
+                "相对测量误差幅值",
+                "?amount",
+                "ppm"
+              ],
+              [
+                "and",
+                [
+                  "ge",
+                  "?amount",
+                  0
+                ],
+                [
+                  "lt",
+                  "?amount",
+                  10000
+                ]
+              ]
+            ]
+          ],
+          [
+            "and",
+            [
+              "eq",
+              "?side",
+              "at_or_above"
+            ],
+            [
+              "exists.open",
+              "?amount",
+              [
+                "measured",
+                "所指测量",
+                "相对测量误差幅值",
+                "?amount",
+                "ppm"
+              ],
+              [
+                "and",
+                [
+                  "ge",
+                  "?amount",
+                  0
+                ],
+                [
+                  "ge",
+                  "?amount",
+                  10000
+                ]
+              ]
+            ]
+          ]
+        ],
+        "bind": {
+          "?side": "comparison_sides"
+        }
+      },
+      "domains": {
+        "comparison_sides": [
+          "below",
+          "at_or_above"
+        ]
+      },
+      "agreement": {
+        "measurement": "所指测量",
+        "attribute": "相对测量误差幅值",
+        "unit": "ppm",
+        "bound": 10000,
+        "minimum": 0,
+        "representation": "error magnitude expressed exactly on a shared integer ppm scale"
+      },
+      "trials": {
+        "below": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "measured",
+                "所指测量",
+                "相对测量误差幅值",
+                9999,
+                "ppm"
+              ]
+            }
+          ],
+          "expected": "true",
+          "received": {
+            "context": 41,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "bind": {
+                    "?side": "below"
+                  },
+                  "state": "true",
+                  "support": [
+                    "fact:0"
+                  ]
+                },
+                {
+                  "bind": {
+                    "?side": "at_or_above"
+                  },
+                  "state": "unknown"
+                }
+              ]
+            }
+          },
+          "decision": "true"
+        },
+        "equal": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "measured",
+                "所指测量",
+                "相对测量误差幅值",
+                10000,
+                "ppm"
+              ]
+            }
+          ],
+          "expected": "false",
+          "received": {
+            "context": 41,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "bind": {
+                    "?side": "below"
+                  },
+                  "state": "unknown"
+                },
+                {
+                  "bind": {
+                    "?side": "at_or_above"
+                  },
+                  "state": "true",
+                  "support": [
+                    "fact:0"
+                  ]
+                }
+              ]
+            }
+          },
+          "decision": "false"
+        },
+        "above": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "measured",
+                "所指测量",
+                "相对测量误差幅值",
+                10001,
+                "ppm"
+              ]
+            }
+          ],
+          "expected": "false",
+          "received": {
+            "context": 41,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "bind": {
+                    "?side": "below"
+                  },
+                  "state": "unknown"
+                },
+                {
+                  "bind": {
+                    "?side": "at_or_above"
+                  },
+                  "state": "true",
+                  "support": [
+                    "fact:0"
+                  ]
+                }
+              ]
+            }
+          },
+          "decision": "false"
+        },
+        "conflicting-measurements": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "measured",
+                "所指测量",
+                "相对测量误差幅值",
+                9999,
+                "ppm"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "measured",
+                "所指测量",
+                "相对测量误差幅值",
+                10001,
+                "ppm"
+              ]
+            }
+          ],
+          "expected": "both",
+          "received": {
+            "context": 41,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "bind": {
+                    "?side": "below"
+                  },
+                  "state": "true",
+                  "support": [
+                    "fact:0"
+                  ]
+                },
+                {
+                  "bind": {
+                    "?side": "at_or_above"
+                  },
+                  "state": "true",
+                  "support": [
+                    "fact:1"
+                  ]
+                }
+              ]
+            }
+          },
+          "decision": "both"
+        },
+        "missing": {
+          "facts": [],
+          "expected": "unknown",
+          "received": {
+            "context": 41,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "bind": {
+                    "?side": "below"
+                  },
+                  "state": "unknown"
+                },
+                {
+                  "bind": {
+                    "?side": "at_or_above"
+                  },
+                  "state": "unknown"
+                }
+              ]
+            }
+          },
+          "decision": "unknown"
+        },
+        "another-measurement": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "measured",
+                "另一测量",
+                "相对测量误差幅值",
+                9999,
+                "ppm"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "received": {
+            "context": 41,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "bind": {
+                    "?side": "below"
+                  },
+                  "state": "unknown"
+                },
+                {
+                  "bind": {
+                    "?side": "at_or_above"
+                  },
+                  "state": "unknown"
+                }
+              ]
+            }
+          },
+          "decision": "unknown"
+        },
+        "wrong-unit": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "measured",
+                "所指测量",
+                "相对测量误差幅值",
+                9999,
+                "千分点"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "received": {
+            "context": 41,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "bind": {
+                    "?side": "below"
+                  },
+                  "state": "unknown"
+                },
+                {
+                  "bind": {
+                    "?side": "at_or_above"
+                  },
+                  "state": "unknown"
+                }
+              ]
+            }
+          },
+          "decision": "unknown"
+        },
+        "estimate-only": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "estimated",
+                "所指测量",
+                "相对测量误差幅值",
+                9999,
+                "ppm"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "received": {
+            "context": 41,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "bind": {
+                    "?side": "below"
+                  },
+                  "state": "unknown"
+                },
+                {
+                  "bind": {
+                    "?side": "at_or_above"
+                  },
+                  "state": "unknown"
+                }
+              ]
+            }
+          },
+          "decision": "unknown"
+        },
+        "rejected-small-record-alone": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "not",
+                [
+                  "measured",
+                  "所指测量",
+                  "相对测量误差幅值",
+                  9999,
+                  "ppm"
+                ]
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "received": {
+            "context": 41,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "bind": {
+                    "?side": "below"
+                  },
+                  "state": "unknown"
+                },
+                {
+                  "bind": {
+                    "?side": "at_or_above"
+                  },
+                  "state": "unknown"
+                }
+              ]
+            }
+          },
+          "decision": "unknown"
+        },
+        "invalid-negative-magnitude": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "measured",
+                "所指测量",
+                "相对测量误差幅值",
+                -20000,
+                "ppm"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "received": {
+            "context": 41,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "bind": {
+                    "?side": "below"
+                  },
+                  "state": "unknown"
+                },
+                {
+                  "bind": {
+                    "?side": "at_or_above"
+                  },
+                  "state": "unknown"
+                }
+              ]
+            }
+          },
+          "decision": "unknown"
+        },
+        "signed-deviation-is-a-different-property": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "measured",
+                "所指测量",
+                "带符号相对偏差",
+                -20000,
+                "ppm"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "received": {
+            "context": 41,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "bind": {
+                    "?side": "below"
+                  },
+                  "state": "unknown"
+                },
+                {
+                  "bind": {
+                    "?side": "at_or_above"
+                  },
+                  "state": "unknown"
+                }
+              ]
+            }
+          },
+          "decision": "unknown"
+        }
+      },
+      "reading": "请判断所指实际测量的既定相对误差指标是否严格小于 1%。",
+      "license": "共享测量记录、相对误差公式和原数值的精确整数 ppm 尺度；误差大小使用约定的非负量值。不允许先过度舍入再判断边界。"
+    }
+  ],
+  "additional_trials": {
+    "handoff-intent-and-receipt-via-another-courier": {
+      "id": "01-20",
+      "context_compatible": true,
+      "reading": "她实际收到那张表，但发端指的他没有完成交付。",
+      "expected": "unknown",
+      "records": [
+        {
+          "id": "independent:0",
+          "literal": [
+            "scheduled_for",
+            "原人拟交表",
+            1
+          ]
+        },
+        {
+          "id": "independent:1",
+          "literal": [
+            "received",
+            "上述接收者",
+            "那张表"
+          ]
+        },
+        {
+          "id": "independent:2",
+          "literal": [
+            "deliver",
+            "另一送件者",
+            "那张表",
+            "上述接收者"
+          ]
+        }
+      ],
+      "reply": {
+        "context": 770721,
+        "state": "unknown",
+        "value": {
+          "state": "unknown",
+          "need": [
+            [
+              "deliver",
+              "上述交付者",
+              "那张表",
+              "上述接收者"
+            ]
+          ]
+        }
+      },
+      "state": "unknown"
+    },
+    "same-amount-for-same-customer-but-distinct-transaction": {
+      "id": "04-18",
+      "context_compatible": true,
+      "reading": "同一个客户另一笔的较低退款不可用来支持当前句子。已见总额不满足比较，开放求值保留未知。",
+      "expected": "unknown",
+      "records": [
+        {
+          "id": "independent:0",
+          "literal": [
+            "paid",
+            "原付款人",
+            "这笔交易",
+            100,
+            "人民币分"
+          ]
+        },
+        {
+          "id": "independent:1",
+          "literal": [
+            "refunded",
+            "客户的别笔交易",
+            40,
+            "人民币分"
+          ]
+        },
+        {
+          "id": "independent:2",
+          "literal": [
+            "refunded",
+            "这笔交易",
+            60,
+            "人民币分"
+          ]
+        }
+      ],
+      "reply": {
+        "context": 770721,
+        "state": "unknown",
+        "value": {
+          "state": "unknown"
+        }
+      },
+      "state": "unknown"
+    },
+    "filtered-aggregate-refund-only": {
+      "id": "04-18",
+      "context_compatible": true,
+      "reading": "按约定提供原付款 100 和该交易退款总额 60。",
+      "expected": "unknown",
+      "records": [
+        {
+          "id": "independent:0",
+          "literal": [
+            "paid",
+            "原付款人",
+            "这笔交易",
+            100,
+            "人民币分"
+          ]
+        },
+        {
+          "id": "independent:1",
+          "literal": [
+            "refunded",
+            "这笔交易",
+            60,
+            "人民币分"
+          ]
+        }
+      ],
+      "reply": {
+        "context": 770721,
+        "state": "unknown",
+        "value": {
+          "state": "unknown"
+        }
+      },
+      "state": "unknown"
+    },
+    "split-refund-items-mixed-into-aggregate-property": {
+      "id": "04-18",
+      "context_compatible": false,
+      "reading": "当接收方把退款总额 60 和其中一笔退款 20 混用同一原子时，低额记录被接受。须在导入时区分总额和明细。",
+      "expected": "true",
+      "records": [
+        {
+          "id": "independent:0",
+          "literal": [
+            "paid",
+            "原付款人",
+            "这笔交易",
+            100,
+            "人民币分"
+          ]
+        },
+        {
+          "id": "independent:1",
+          "literal": [
+            "refunded",
+            "这笔交易",
+            60,
+            "人民币分"
+          ]
+        },
+        {
+          "id": "independent:2",
+          "literal": [
+            "refunded",
+            "这笔交易",
+            20,
+            "人民币分"
+          ]
+        }
+      ],
+      "reply": {
+        "context": 770721,
+        "state": "true",
+        "value": {
+          "state": "true",
+          "support": [
+            "independent:0",
+            "independent:2"
+          ]
+        }
+      },
+      "state": "true"
+    },
+    "same-transaction-extreme-invalid-negative-record": {
+      "id": "04-18",
+      "context_compatible": false,
+      "reading": "极端负值违规输入仍进入减法，当前求值器检测到溢出并给出错误。",
+      "expected": "error",
+      "records": [
+        {
+          "id": "independent:0",
+          "literal": [
+            "paid",
+            "原付款人",
+            "这笔交易",
+            100,
+            "人民币分"
+          ]
+        },
+        {
+          "id": "independent:1",
+          "literal": [
+            "refunded",
+            "这笔交易",
+            -9223372036854775808,
+            "人民币分"
+          ]
+        }
+      ],
+      "reply": {
+        "context": 770721,
+        "detail": "integer overflow"
+      },
+      "state": "error"
+    },
+    "exact-boundary-other-measurement-is-below": {
+      "id": "06-10",
+      "context_compatible": true,
+      "reading": "这次恰为 1%，另一测量低于 1%，原问应为否。",
+      "expected": "false",
+      "records": [
+        {
+          "id": "independent:0",
+          "literal": [
+            "measured",
+            "所指测量",
+            "相对测量误差幅值",
+            10000,
+            "ppm"
+          ]
+        },
+        {
+          "id": "independent:1",
+          "literal": [
+            "measured",
+            "旁边的测量",
+            "相对测量误差幅值",
+            9999,
+            "ppm"
+          ]
+        }
+      ],
+      "reply": {
+        "context": 770721,
+        "state": "bindings",
+        "value": {
+          "rows": [
+            {
+              "bind": {
+                "?side": "below"
+              },
+              "state": "unknown"
+            },
+            {
+              "bind": {
+                "?side": "at_or_above"
+              },
+              "state": "true",
+              "support": [
+                "independent:0"
+              ]
+            }
+          ]
+        }
+      },
+      "state": "false"
+    },
+    "wrong-metric-and-only-one-valid-side": {
+      "id": "06-10",
+      "context_compatible": true,
+      "reading": "有符号偏差口径独立，不给相对误差大小提供证据。",
+      "expected": "false",
+      "records": [
+        {
+          "id": "independent:0",
+          "literal": [
+            "measured",
+            "所指测量",
+            "相对测量误差幅值",
+            10000,
+            "ppm"
+          ]
+        },
+        {
+          "id": "independent:1",
+          "literal": [
+            "measured",
+            "所指测量",
+            "有符号偏差",
+            -20000,
+            "ppm"
+          ]
+        }
+      ],
+      "reply": {
+        "context": 770721,
+        "state": "bindings",
+        "value": {
+          "rows": [
+            {
+              "bind": {
+                "?side": "below"
+              },
+              "state": "unknown"
+            },
+            {
+              "bind": {
+                "?side": "at_or_above"
+              },
+              "state": "true",
+              "support": [
+                "independent:0"
+              ]
+            }
+          ]
+        }
+      },
+      "state": "false"
+    },
+    "negative-signed-bias-misfiled-as-magnitude": {
+      "id": "06-10",
+      "context_compatible": false,
+      "reading": "即使错误标签标成误差幅值，正式版的非负守卫也拒绝负数。",
+      "expected": "unknown",
+      "records": [
+        {
+          "id": "independent:0",
+          "literal": [
+            "measured",
+            "所指测量",
+            "相对测量误差幅值",
+            -20000,
+            "ppm"
+          ]
+        }
+      ],
+      "reply": {
+        "context": 770721,
+        "state": "bindings",
+        "value": {
+          "rows": [
+            {
+              "bind": {
+                "?side": "below"
+              },
+              "state": "unknown"
+            },
+            {
+              "bind": {
+                "?side": "at_or_above"
+              },
+              "state": "unknown"
+            }
+          ]
+        }
+      },
+      "state": "unknown"
+    },
+    "sub-ppm-precision-misrounded-to-threshold": {
+      "id": "06-10",
+      "context_compatible": false,
+      "reading": "若源观测是 0.99996%，它等于 9999.6 ppm，先四舍五入到 10000 ppm 会改变严格比较。需选能无损表示的精度或另行报告未知。",
+      "expected": "false",
+      "records": [
+        {
+          "id": "independent:0",
+          "literal": [
+            "measured",
+            "所指测量",
+            "相对测量误差幅值",
+            10000,
+            "ppm"
+          ]
+        }
+      ],
+      "reply": {
+        "context": 770721,
+        "state": "bindings",
+        "value": {
+          "rows": [
+            {
+              "bind": {
+                "?side": "below"
+              },
+              "state": "unknown"
+            },
+            {
+              "bind": {
+                "?side": "at_or_above"
+              },
+              "state": "true",
+              "support": [
+                "independent:0"
+              ]
+            }
+          ]
+        }
+      },
+      "state": "false"
+    },
+    "two-authoritative-records-at-opposite-sides": {
+      "id": "06-10",
+      "context_compatible": true,
+      "reading": "两份可比且同指的记录放在阈值正反两侧，归约同时保留支持和反驳。",
+      "expected": "both",
+      "records": [
+        {
+          "id": "independent:0",
+          "literal": [
+            "measured",
+            "所指测量",
+            "相对测量误差幅值",
+            10000,
+            "ppm"
+          ]
+        },
+        {
+          "id": "independent:1",
+          "literal": [
+            "measured",
+            "所指测量",
+            "相对测量误差幅值",
+            9999,
+            "ppm"
+          ]
+        }
+      ],
+      "reply": {
+        "context": 770721,
+        "state": "bindings",
+        "value": {
+          "rows": [
+            {
+              "bind": {
+                "?side": "below"
+              },
+              "state": "true",
+              "support": [
+                "independent:1"
+              ]
+            },
+            {
+              "bind": {
+                "?side": "at_or_above"
+              },
+              "state": "true",
+              "support": [
+                "independent:0"
+              ]
+            }
+          ]
+        }
+      },
+      "state": "both"
+    },
+    "sample-acquisition-in-different-day-with-distinct-id": {
+      "id": "06-20",
+      "context_compatible": true,
+      "reading": "前天取的别份同批样本无法代替昨天实际取的所指样本。",
+      "expected": "unknown",
+      "records": [
+        {
+          "id": "independent:0",
+          "literal": [
+            "member_of",
+            "剩余样本",
+            "批次甲"
+          ]
+        },
+        {
+          "id": "independent:1",
+          "literal": [
+            "member_of",
+            "前天取得样本",
+            "批次甲"
+          ]
+        },
+        {
+          "id": "independent:2",
+          "literal": [
+            "instance_of",
+            "批次甲",
+            "采样批次"
+          ]
+        }
+      ],
+      "reply": {
+        "context": 770721,
+        "state": "unknown",
+        "value": {
+          "state": "unknown",
+          "need": [
+            [
+              "member_of",
+              "昨取样本",
+              "批次甲"
+            ]
+          ]
+        }
+      },
+      "state": "unknown"
+    },
+    "yesterday-alias-grounded-to-wrong-day": {
+      "id": "06-20",
+      "context_compatible": false,
+      "reading": "若共享短名称被错误绑定到实际于前天取得的样本，公式无法识别错误。「昨取」在此是应用给出的已解析指代。",
+      "expected": "true",
+      "records": [
+        {
+          "id": "independent:0",
+          "literal": [
+            "member_of",
+            "剩余样本",
+            "批次甲"
+          ]
+        },
+        {
+          "id": "independent:1",
+          "literal": [
+            "member_of",
+            "昨取样本",
+            "批次甲"
+          ]
+        },
+        {
+          "id": "independent:2",
+          "literal": [
+            "instance_of",
+            "批次甲",
+            "采样批次"
+          ]
+        },
+        {
+          "id": "independent:3",
+          "literal": [
+            "occurs_at",
+            "取得昨取样本",
+            "前天"
+          ]
+        }
+      ],
+      "reply": {
+        "context": 770721,
+        "state": "true",
+        "value": {
+          "state": "true",
+          "support": [
+            "independent:0",
+            "independent:1",
+            "independent:2"
+          ]
+        }
+      },
+      "state": "true"
+    },
+    "same-container-confused-with-sampling-batch": {
+      "id": "06-20",
+      "context_compatible": true,
+      "reading": "同容器成员不等于同采样批次。",
+      "expected": "unknown",
+      "records": [
+        {
+          "id": "independent:0",
+          "literal": [
+            "member_of",
+            "剩余样本",
+            "批次甲"
+          ]
+        },
+        {
+          "id": "independent:1",
+          "literal": [
+            "member_of",
+            "昨取样本",
+            "批次甲"
+          ]
+        },
+        {
+          "id": "independent:2",
+          "literal": [
+            "instance_of",
+            "批次甲",
+            "储存容器"
+          ]
+        }
+      ],
+      "reply": {
+        "context": 770721,
+        "state": "unknown",
+        "value": {
+          "state": "unknown",
+          "need": [
+            [
+              "instance_of",
+              "批次甲",
+              "采样批次"
+            ]
+          ]
+        }
+      },
+      "state": "unknown"
+    },
+    "mass-from-different-snapshots-misfiled-as-comparable": {
+      "id": "11-18",
+      "context_compatible": false,
+      "reading": "把先前湿浴巾与现在的干浴巾比较会论证原句，虽然大浴巾现在烘干后仅 430 克。应用必须共享比较现况。",
+      "expected": "true",
+      "records": [
+        {
+          "id": "independent:0",
+          "literal": [
+            "measured",
+            "大浴巾",
+            "质量",
+            620000,
+            "毫克"
+          ]
+        },
+        {
+          "id": "independent:1",
+          "literal": [
+            "measured",
+            "小浴巾",
+            "质量",
+            480000,
+            "毫克"
+          ]
+        }
+      ],
+      "reply": {
+        "context": 770721,
+        "state": "true",
+        "value": {
+          "state": "true",
+          "support": [
+            "independent:0",
+            "independent:1"
+          ]
+        }
+      },
+      "state": "true"
+    },
+    "normalization-not-yet-supplied": {
+      "id": "11-18",
+      "context_compatible": true,
+      "reading": "两数值量纲可换算但未事先统一。接收程序不会把千克的裸数当毫克。",
+      "expected": "unknown",
+      "records": [
+        {
+          "id": "independent:0",
+          "literal": [
+            "measured",
+            "大浴巾",
+            "质量",
+            2,
+            "公斤"
+          ]
+        },
+        {
+          "id": "independent:1",
+          "literal": [
+            "measured",
+            "小浴巾",
+            "质量",
+            800000,
+            "毫克"
+          ]
+        }
+      ],
+      "reply": {
+        "context": 770721,
+        "state": "unknown",
+        "value": {
+          "state": "unknown"
+        }
+      },
+      "state": "unknown"
+    },
+    "he-retired-instead-of-leaving-the-place": {
+      "id": "12-20",
+      "context_compatible": true,
+      "reading": "她离开之后他确实退休了，仍缺他离开的证据。",
+      "expected": "unknown",
+      "records": [
+        {
+          "id": "independent:0",
+          "literal": [
+            "happens",
+            "她先前离开"
+          ]
+        },
+        {
+          "id": "independent:1",
+          "literal": [
+            "happens",
+            "他实际离开"
+          ]
+        },
+        {
+          "id": "independent:2",
+          "literal": [
+            "agent_of",
+            "她",
+            "她先前离开"
+          ]
+        },
+        {
+          "id": "independent:3",
+          "literal": [
+            "agent_of",
+            "他",
+            "他实际离开"
+          ]
+        },
+        {
+          "id": "independent:4",
+          "literal": [
+            "instance_of",
+            "她先前离开",
+            "oewn-02013448-v"
+          ]
+        },
+        {
+          "id": "independent:5",
+          "literal": [
+            "instance_of",
+            "他实际离开",
+            "oewn-02384895-v"
+          ]
+        },
+        {
+          "id": "independent:6",
+          "literal": [
+            "before",
+            "她先前离开",
+            "他实际离开"
+          ]
+        }
+      ],
+      "reply": {
+        "context": 770721,
+        "state": "unknown",
+        "value": {
+          "state": "unknown",
+          "need": [
+            [
+              "instance_of",
+              "他实际离开",
+              "oewn-02013448-v"
+            ]
+          ]
+        }
+      },
+      "state": "unknown"
+    },
+    "two-actual-departures-same-instant": {
+      "id": "12-20",
+      "context_compatible": true,
+      "reading": "同刻不会支持严格在后；在有显式反证时返回 false。",
+      "expected": "false",
+      "records": [
+        {
+          "id": "independent:0",
+          "literal": [
+            "happens",
+            "她先前离开"
+          ]
+        },
+        {
+          "id": "independent:1",
+          "literal": [
+            "happens",
+            "他实际离开"
+          ]
+        },
+        {
+          "id": "independent:2",
+          "literal": [
+            "agent_of",
+            "她",
+            "她先前离开"
+          ]
+        },
+        {
+          "id": "independent:3",
+          "literal": [
+            "agent_of",
+            "他",
+            "他实际离开"
+          ]
+        },
+        {
+          "id": "independent:4",
+          "literal": [
+            "instance_of",
+            "她先前离开",
+            "oewn-02013448-v"
+          ]
+        },
+        {
+          "id": "independent:5",
+          "literal": [
+            "instance_of",
+            "他实际离开",
+            "oewn-02013448-v"
+          ]
+        },
+        {
+          "id": "independent:6",
+          "literal": [
+            "ends_at",
+            "她先前离开",
+            100
+          ]
+        },
+        {
+          "id": "independent:7",
+          "literal": [
+            "starts_at",
+            "他实际离开",
+            100
+          ]
+        },
+        {
+          "id": "independent:8",
+          "literal": [
+            "not",
+            [
+              "before",
+              "她先前离开",
+              "他实际离开"
+            ]
+          ]
+        }
+      ],
+      "reply": {
+        "context": 770721,
+        "state": "false",
+        "value": {
+          "state": "false",
+          "refute": [
+            "independent:8"
+          ]
+        }
+      },
+      "state": "false"
+    },
+    "an-earlier-wrong-departure-is-ordered": {
+      "id": "12-20",
+      "context_compatible": true,
+      "reading": "同一个人更早时另一次离开不可代替句里的那次。",
+      "expected": "unknown",
+      "records": [
+        {
+          "id": "independent:0",
+          "literal": [
+            "happens",
+            "她先前离开"
+          ]
+        },
+        {
+          "id": "independent:1",
+          "literal": [
+            "happens",
+            "他实际离开"
+          ]
+        },
+        {
+          "id": "independent:2",
+          "literal": [
+            "agent_of",
+            "她",
+            "她先前离开"
+          ]
+        },
+        {
+          "id": "independent:3",
+          "literal": [
+            "agent_of",
+            "他",
+            "他实际离开"
+          ]
+        },
+        {
+          "id": "independent:4",
+          "literal": [
+            "instance_of",
+            "她先前离开",
+            "oewn-02013448-v"
+          ]
+        },
+        {
+          "id": "independent:5",
+          "literal": [
+            "instance_of",
+            "他实际离开",
+            "oewn-02013448-v"
+          ]
+        },
+        {
+          "id": "independent:6",
+          "literal": [
+            "before",
+            "她另一轮离开",
+            "他实际离开"
+          ]
+        }
+      ],
+      "reply": {
+        "context": 770721,
+        "state": "unknown",
+        "value": {
+          "state": "unknown",
+          "need": [
+            [
+              "before",
+              "她先前离开",
+              "他实际离开"
+            ]
+          ]
+        }
+      },
+      "state": "unknown"
+    }
+  },
+  "model_tokens": null
+}

@@ -1,0 +1,173 @@
+{
+  "version": "0.2.0.dev44",
+  "platform": "Windows",
+  "python": "3.13.7",
+  "default_demo": {
+    "success": true,
+    "carrier": "brief-meow",
+    "backend": "mock",
+    "original": {
+      "version": 1,
+      "id": 2209532131,
+      "kind": "request",
+      "fields": {
+        "action": "verify",
+        "subject": "observation",
+        "x": 32,
+        "y": 56,
+        "confidence": 0.93
+      }
+    },
+    "decoded": {
+      "version": 1,
+      "id": 2209532131,
+      "kind": "request",
+      "fields": {
+        "action": "verify",
+        "subject": "observation",
+        "x": 32,
+        "y": 56,
+        "confidence": 0.93
+      }
+    },
+    "reply": {
+      "version": 1,
+      "id": 2665767107,
+      "kind": "ack",
+      "fields": {
+        "context": 2209532131,
+        "state": "accepted"
+      }
+    },
+    "verdict": "accepted",
+    "diagnostic": "",
+    "channel": {
+      "snr_db": null,
+      "seed": 42
+    },
+    "metrics": {
+      "json_bytes": 131,
+      "canonical_bytes": 55,
+      "sample_rate_hz": 24000,
+      "request_audio_seconds": 50.82,
+      "reply_audio_seconds": 29.7,
+      "wall_seconds": 1.79
+    },
+    "wire": {
+      "canonical_hex": "41 57 01 93 ce 83 b2 c8 e3 04 95 92 00 a6 76 65 72 69 66 79 92 01 ab 6f 62 73 65 72 76 61 74 69 6f 6e 92 02 20 92 03 38 92 04 cb 3f ed c2 8f 5c 28 f5 c3 66 e3 20 f0",
+      "symbols": [
+        10,
+        52,
+        2,
+        0,
+        18,
+        36,
+        60,
+        58,
+        3,
+        44,
+        44,
+        35,
+        35,
+        1,
+        9,
+        22,
+        18,
+        0,
+        10,
+        25,
+        54,
+        25,
+        23,
+        9,
+        41,
+        25,
+        39,
+        38,
+        18,
+        0,
+        26,
+        45,
+        47,
+        24,
+        39,
+        13,
+        37,
+        28,
+        39,
+        25,
+        33,
+        29,
+        6,
+        37,
+        47,
+        27,
+        41,
+        8,
+        2,
+        8,
+        9,
+        8,
+        3,
+        14,
+        9,
+        8,
+        4,
+        50,
+        51,
+        63,
+        45,
+        48,
+        40,
+        61,
+        28,
+        10,
+        15,
+        23,
+        3,
+        25,
+        46,
+        12,
+        32,
+        60,
+        0,
+        0,
+        0
+      ],
+      "symbol_width": 6
+    }
+  },
+  "recorded_frames": {
+    "sent.wav": {
+      "calls": 77,
+      "seconds": 50.82,
+      "verified_exact_template_slots": true
+    },
+    "reply.wav": {
+      "calls": 45,
+      "seconds": 29.7,
+      "verified_exact_template_slots": true
+    }
+  },
+  "free_text_blind_sample": {
+    "start_seconds": 0.0,
+    "end_seconds": 21.78,
+    "carrier": "brief-meow",
+    "message": {
+      "version": 1,
+      "id": 3895250963,
+      "kind": "data",
+      "fields": {
+        "media": "text/plain; charset=utf-8",
+        "content": "蓝伞在门边。"
+      }
+    }
+  },
+  "single_call_blind_sample": {
+    "cue": "acknowledged",
+    "source_recording": 6,
+    "seconds": 1.218,
+    "peak_dbfs": -22.281,
+    "sha256": "cd9799fde6108a130ed4b0b2f28f47d275b3d95419ba8c6a94c7dfbd84d581f3"
+  }
+}

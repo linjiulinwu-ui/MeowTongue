@@ -1,0 +1,312 @@
+{
+  "version": "0.2.0.dev74",
+  "date": "2026-12-02",
+  "seed": null,
+  "model": "local AWLP reference engine",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "examples/language/open_witness_demo.py"
+  ],
+  "source_id": "12-17",
+  "source_text": "小周有一辆自行车。",
+  "semantic_acts": {
+    "assert": 1,
+    "ask": 1
+  },
+  "nonexhaustive_local_domains": {
+    "objects": [
+      "校登记旧车",
+      "玩具甲"
+    ]
+  },
+  "claim": {
+    "decoded": {
+      "version": 1,
+      "id": 741,
+      "kind": "request",
+      "fields": {
+        "action": "open.language/1",
+        "value": {
+          "act": "assert",
+          "claim": [
+            "exists.open",
+            "?w",
+            [
+              "owns",
+              "小周",
+              "?w"
+            ],
+            [
+              "instance_of",
+              "?w",
+              "oewn-02837983-n"
+            ]
+          ]
+        },
+        "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+      }
+    },
+    "canonical_packet_bytes": 165,
+    "original_speed_seconds": 145.86,
+    "sha256": "5e60da8629c2b1d71a0c8768737f2cd1c779738aaad343b711c5cf02642577f7"
+  },
+  "receipt": {
+    "decoded": {
+      "version": 1,
+      "id": 3934893024,
+      "kind": "ack",
+      "fields": {
+        "context": 741,
+        "value": {
+          "act": "assert"
+        },
+        "state": "received"
+      }
+    },
+    "canonical_packet_bytes": 45,
+    "original_speed_seconds": 40.26,
+    "sha256": "60bf1ea99840d2a010b294f92a017cf63ae13f9e9e8d0df74a948c25330524f6"
+  },
+  "question": {
+    "decoded": {
+      "version": 1,
+      "id": 742,
+      "kind": "request",
+      "fields": {
+        "action": "open.language/1",
+        "value": {
+          "act": "ask",
+          "ask": [
+            "exists.open",
+            "?w",
+            [
+              "owns",
+              "小周",
+              "?w"
+            ],
+            [
+              "instance_of",
+              "?w",
+              "oewn-02837983-n"
+            ]
+          ]
+        },
+        "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+      }
+    },
+    "canonical_packet_bytes": 160,
+    "original_speed_seconds": 143.22,
+    "sha256": "211770124888b3430ff36bfa3a70526692d68d66c8dbd3ceff766e6a52c70b5c"
+  },
+  "trials": {
+    "absent-evidence": {
+      "receiver_facts": [],
+      "result": {
+        "decoded": {
+          "version": 1,
+          "id": 1202043345,
+          "kind": "ack",
+          "fields": {
+            "context": 742,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          }
+        },
+        "canonical_packet_bytes": 47,
+        "original_speed_seconds": 13.86,
+        "sha256": "0afc556692af4620516433d60187bc6b316ab7a8c625452d3a8cdd4b509a353b"
+      }
+    },
+    "split-roles": {
+      "receiver_facts": [
+        {
+          "id": "fact:0",
+          "literal": [
+            "owns",
+            "小周",
+            "玩具甲"
+          ]
+        },
+        {
+          "id": "fact:1",
+          "literal": [
+            "instance_of",
+            "别人的车",
+            "oewn-02837983-n"
+          ]
+        }
+      ],
+      "result": {
+        "decoded": {
+          "version": 1,
+          "id": 4111284295,
+          "kind": "ack",
+          "fields": {
+            "context": 742,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "instance_of",
+                  "玩具甲",
+                  "oewn-02837983-n"
+                ]
+              ]
+            }
+          }
+        },
+        "canonical_packet_bytes": 92,
+        "original_speed_seconds": 45.54,
+        "sha256": "3fb2a62a7ceb30b38cf47ba416e0ed95745f2e59ef7a4c26ab5c408ec324fb96"
+      }
+    },
+    "all-known-ruled-out": {
+      "receiver_facts": [
+        {
+          "id": "fact:0",
+          "literal": [
+            "owns",
+            "小周",
+            "玩具甲"
+          ]
+        },
+        {
+          "id": "fact:1",
+          "literal": [
+            "not",
+            [
+              "instance_of",
+              "玩具甲",
+              "oewn-02837983-n"
+            ]
+          ]
+        },
+        {
+          "id": "fact:2",
+          "literal": [
+            "not",
+            [
+              "owns",
+              "小周",
+              "校登记旧车"
+            ]
+          ]
+        }
+      ],
+      "result": {
+        "decoded": {
+          "version": 1,
+          "id": 2773151602,
+          "kind": "ack",
+          "fields": {
+            "context": 742,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          }
+        },
+        "canonical_packet_bytes": 47,
+        "original_speed_seconds": 13.86,
+        "sha256": "06b9395d896f435a2c16457a08e70a78051cbef1c22f3293e6245c6ea9ad159f"
+      }
+    },
+    "actual-witness-outside-roster": {
+      "receiver_facts": [
+        {
+          "id": "fact:0",
+          "literal": [
+            "owns",
+            "小周",
+            "脚踏车乙"
+          ]
+        },
+        {
+          "id": "fact:1",
+          "literal": [
+            "instance_of",
+            "脚踏车乙",
+            "oewn-02837983-n"
+          ]
+        }
+      ],
+      "result": {
+        "decoded": {
+          "version": 1,
+          "id": 3142440169,
+          "kind": "ack",
+          "fields": {
+            "context": 742,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "fact:0",
+                "fact:1"
+              ]
+            }
+          }
+        },
+        "canonical_packet_bytes": 64,
+        "original_speed_seconds": 32.34,
+        "sha256": "67647e7afbf6b2d9faddf8e395f8530ebc9886310dd62ece77eea3de2d86989b"
+      }
+    },
+    "positive-witness-with-local-conflict": {
+      "receiver_facts": [
+        {
+          "id": "fact:0",
+          "literal": [
+            "owns",
+            "小周",
+            "脚踏车乙"
+          ]
+        },
+        {
+          "id": "fact:1",
+          "literal": [
+            "instance_of",
+            "脚踏车乙",
+            "oewn-02837983-n"
+          ]
+        },
+        {
+          "id": "fact:2",
+          "literal": [
+            "not",
+            [
+              "instance_of",
+              "脚踏车乙",
+              "oewn-02837983-n"
+            ]
+          ]
+        }
+      ],
+      "result": {
+        "decoded": {
+          "version": 1,
+          "id": 3733121189,
+          "kind": "ack",
+          "fields": {
+            "context": 742,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "fact:0",
+                "fact:1"
+              ]
+            }
+          }
+        },
+        "canonical_packet_bytes": 64,
+        "original_speed_seconds": 32.34,
+        "sha256": "94a1f1179023476a84926e327e9f10b4a23af7c745fcaf66c446bc32855f38e3"
+      }
+    }
+  }
+}

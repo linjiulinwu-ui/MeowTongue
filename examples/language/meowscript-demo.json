@@ -1,0 +1,7 @@
+[
+  {"act":"assert","claim":["located","小猫","窝"]},
+  {"act":"ask","ask":["not",["wet","窝"]]},
+  {"act":"request","goal":["located","小猫","窝"],"when":["weather_at","雨","庭院"]},
+  {"act":"define","define":[{"name":"回窝约定","params":["?猫"],"body":["implies",["weather_at","雨","庭院"],["located","?猫","窝"]]}]},
+  {"act":"ask","ask":["forall",{"?猫":"猫们"},["回窝约定","?猫"]]}
+]

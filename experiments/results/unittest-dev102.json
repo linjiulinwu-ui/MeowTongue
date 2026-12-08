@@ -1,0 +1,21 @@
+{
+  "version": "0.2.0.dev102",
+  "date": "2026-12-04",
+  "seed": null,
+  "model": "local unit-test runner",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-v"
+  ],
+  "final_status": "OK",
+  "test_count": 362,
+  "elapsed_seconds": 241.67,
+  "log_file": "runs/language-dev102/unittest-final.log",
+  "log_sha256": "b70f43ea4179f42da0a086297948c78e8f0bcbfc0aff0b502fe8f1961508de31"
+}

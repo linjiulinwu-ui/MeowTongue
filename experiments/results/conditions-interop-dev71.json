@@ -1,0 +1,135 @@
+{
+  "version": "0.2.0.dev71",
+  "receiver_version": "0.2.0.dev70",
+  "date": "2026-12-02",
+  "seed": null,
+  "model": "local AWLP reference compatibility test",
+  "preparation": [
+    "python",
+    "examples/language/condition_demo.py"
+  ],
+  "cases": {
+    "diagnostic_rows": {
+      "command": [
+        "python",
+        "-m",
+        "awlp.open_language",
+        "receive",
+        "runs\\language-dev71\\conditions\\diagnostic_rows\\question.wav",
+        "runs\\language-dev71\\conditions\\diagnostic_rows\\reply-dev70.wav",
+        "--knowledge",
+        "runs\\language-dev71\\conditions\\diagnostic_rows\\knowledge.json"
+      ],
+      "packet": {
+        "version": 1,
+        "id": 3154148879,
+        "kind": "ack",
+        "fields": {
+          "context": 71,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "bind": {
+                  "?item": "甲"
+                },
+                "state": "true",
+                "support": [
+                  "obs:0",
+                  "obs:1"
+                ]
+              },
+              {
+                "bind": {
+                  "?item": "乙"
+                },
+                "state": "both",
+                "support": [
+                  "obs:2",
+                  "obs:4"
+                ],
+                "refute": [
+                  "obs:3"
+                ]
+              },
+              {
+                "bind": {
+                  "?item": "丙"
+                },
+                "state": "unknown",
+                "need": [
+                  [
+                    "ready",
+                    "丙",
+                    "出库"
+                  ]
+                ]
+              },
+              {
+                "bind": {
+                  "?item": "丁"
+                },
+                "state": "unknown",
+                "need": [
+                  [
+                    "available",
+                    "丁"
+                  ]
+                ]
+              },
+              {
+                "bind": {
+                  "?item": "戊"
+                },
+                "state": "false",
+                "refute": [
+                  "obs:7"
+                ]
+              },
+              {
+                "bind": {
+                  "?item": "己"
+                },
+                "state": "false",
+                "refute": [
+                  "obs:8"
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    "contested": {
+      "command": [
+        "python",
+        "-m",
+        "awlp.open_language",
+        "receive",
+        "runs\\language-dev71\\conditions\\contested\\question.wav",
+        "runs\\language-dev71\\conditions\\contested\\reply-dev70.wav",
+        "--knowledge",
+        "runs\\language-dev71\\conditions\\contested\\knowledge.json"
+      ],
+      "packet": {
+        "version": 1,
+        "id": 3950095650,
+        "kind": "ack",
+        "fields": {
+          "context": 71,
+          "state": "both",
+          "value": {
+            "state": "both",
+            "support": [
+              "obs:0",
+              "obs:2"
+            ],
+            "refute": [
+              "obs:1"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

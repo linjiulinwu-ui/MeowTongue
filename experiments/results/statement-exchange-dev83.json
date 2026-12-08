@@ -1,0 +1,1102 @@
+{
+  "version": "0.2.0.dev83",
+  "date": "2026-12-03",
+  "seed": null,
+  "model": "independent local AWLP reference processes",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "examples/language/statement_scope_demo.py"
+  ],
+  "frozen_corpus_sha256": "894b49179e04033348b25b33c14fb091b3e8024f365bef9da3eb0a8a3e50909c",
+  "id": "04-03",
+  "text": "账单里有五笔退款。",
+  "exchanges": {
+    "complete-five": {
+      "local_evidence_sha256": "e6e0fbcd5cf5b6fa79de0078ec176dcacc2aca71b50663e604f9e96f95a47fa1",
+      "assertion": {
+        "question": {
+          "decoded": {
+            "version": 1,
+            "id": 8310,
+            "kind": "request",
+            "fields": {
+              "action": "open.language/1",
+              "value": {
+                "act": "assert",
+                "claim": [
+                  "count.exactly",
+                  5,
+                  {
+                    "?line": "statement_lines"
+                  },
+                  [
+                    "and",
+                    [
+                      "listed_in",
+                      "?line",
+                      "银行账单B17/v3"
+                    ],
+                    [
+                      "instance_of",
+                      "?line",
+                      "发行账单退款分录"
+                    ]
+                  ]
+                ]
+              },
+              "x-awlp-domains": "f2fb7ff799a04732633c1949bf4dcdcf",
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          },
+          "canonical_packet_bytes": 275,
+          "original_speed_seconds": 227.7,
+          "sha256": "e5da437a9b2b8decf79d7439d77d23ee25ec65fd78295317b2f83c90711216c8"
+        },
+        "reply": {
+          "decoded": {
+            "version": 1,
+            "id": 362386893,
+            "kind": "ack",
+            "fields": {
+              "context": 8310,
+              "value": {
+                "act": "assert"
+              },
+              "state": "received"
+            }
+          },
+          "canonical_packet_bytes": 45,
+          "original_speed_seconds": 40.26,
+          "sha256": "6dc5fe1a2b9260ae79e75f69a57ed0c92a994bd685c804e8799caa8d0dc9917f"
+        }
+      },
+      "exact_question": {
+        "question": {
+          "decoded": {
+            "version": 1,
+            "id": 8311,
+            "kind": "request",
+            "fields": {
+              "action": "open.language/1",
+              "context": 362386893,
+              "value": {
+                "act": "ask",
+                "ask": [
+                  "count.exactly",
+                  5,
+                  {
+                    "?line": "statement_lines"
+                  },
+                  [
+                    "and",
+                    [
+                      "listed_in",
+                      "?line",
+                      "银行账单B17/v3"
+                    ],
+                    [
+                      "instance_of",
+                      "?line",
+                      "发行账单退款分录"
+                    ]
+                  ]
+                ]
+              },
+              "x-awlp-domains": "f2fb7ff799a04732633c1949bf4dcdcf",
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          },
+          "canonical_packet_bytes": 277,
+          "original_speed_seconds": 230.34,
+          "sha256": "9e828b5391ac527b1af9bc5aab4861377c70bd72864aadefe7799011422bd41a"
+        },
+        "reply": {
+          "decoded": {
+            "version": 1,
+            "id": 1209095066,
+            "kind": "ack",
+            "fields": {
+              "context": 8311,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "issuer-line:1",
+                  "issuer-line:10",
+                  "issuer-line:12",
+                  "issuer-line:14",
+                  "issuer-line:16",
+                  "issuer-line:2",
+                  "issuer-line:3",
+                  "issuer-line:4",
+                  "issuer-line:5",
+                  "issuer-line:6",
+                  "issuer-line:7",
+                  "issuer-line:8",
+                  "issuer-line:9"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 236,
+          "original_speed_seconds": 69.3,
+          "sha256": "d7041d18fd225386fd5fa1a9f00adbe0138e0849a88c704df451ad2427183b34"
+        }
+      },
+      "known_members": [
+        "B17-v3/第01行",
+        "B17-v3/第02行",
+        "B17-v3/第03行",
+        "B17-v3/第04行",
+        "B17-v3/第05行",
+        "B17-v3/第06行",
+        "B17-v3/第07行",
+        "B17-v3/第08行"
+      ]
+    },
+    "complete-six": {
+      "local_evidence_sha256": "f45b40b536f6826232c421af9d8143b8dde6b8c30da59782c386ab12699c68d8",
+      "assertion": {
+        "question": {
+          "decoded": {
+            "version": 1,
+            "id": 8320,
+            "kind": "request",
+            "fields": {
+              "action": "open.language/1",
+              "value": {
+                "act": "assert",
+                "claim": [
+                  "count.exactly",
+                  5,
+                  {
+                    "?line": "statement_lines"
+                  },
+                  [
+                    "and",
+                    [
+                      "listed_in",
+                      "?line",
+                      "银行账单B17/v3"
+                    ],
+                    [
+                      "instance_of",
+                      "?line",
+                      "发行账单退款分录"
+                    ]
+                  ]
+                ]
+              },
+              "x-awlp-domains": "f2fb7ff799a04732633c1949bf4dcdcf",
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          },
+          "canonical_packet_bytes": 275,
+          "original_speed_seconds": 227.7,
+          "sha256": "9390d5ebe955f190dfc8087594867c4a2b1e22514ba46f3a14294f5cfa4dfe97"
+        },
+        "reply": {
+          "decoded": {
+            "version": 1,
+            "id": 3238788678,
+            "kind": "ack",
+            "fields": {
+              "context": 8320,
+              "value": {
+                "act": "assert"
+              },
+              "state": "received"
+            }
+          },
+          "canonical_packet_bytes": 45,
+          "original_speed_seconds": 40.26,
+          "sha256": "761ac5ed113a1b26329595d361cc630912bbcb9e98cfe492dbeb70b632a6f425"
+        }
+      },
+      "exact_question": {
+        "question": {
+          "decoded": {
+            "version": 1,
+            "id": 8321,
+            "kind": "request",
+            "fields": {
+              "action": "open.language/1",
+              "context": 3238788678,
+              "value": {
+                "act": "ask",
+                "ask": [
+                  "count.exactly",
+                  5,
+                  {
+                    "?line": "statement_lines"
+                  },
+                  [
+                    "and",
+                    [
+                      "listed_in",
+                      "?line",
+                      "银行账单B17/v3"
+                    ],
+                    [
+                      "instance_of",
+                      "?line",
+                      "发行账单退款分录"
+                    ]
+                  ]
+                ]
+              },
+              "x-awlp-domains": "f2fb7ff799a04732633c1949bf4dcdcf",
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          },
+          "canonical_packet_bytes": 277,
+          "original_speed_seconds": 230.34,
+          "sha256": "5401079168498673f41010c22b07e2818611a25770878b832b1ec0859bd80372"
+        },
+        "reply": {
+          "decoded": {
+            "version": 1,
+            "id": 2294295953,
+            "kind": "ack",
+            "fields": {
+              "context": 8321,
+              "state": "false",
+              "value": {
+                "state": "false",
+                "refute": [
+                  "issuer-line:1",
+                  "issuer-line:10",
+                  "issuer-line:11",
+                  "issuer-line:12",
+                  "issuer-line:2",
+                  "issuer-line:3",
+                  "issuer-line:4",
+                  "issuer-line:5",
+                  "issuer-line:6",
+                  "issuer-line:7",
+                  "issuer-line:8",
+                  "issuer-line:9"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 222,
+          "original_speed_seconds": 66.66,
+          "sha256": "ef2fe7507d838138a5e945a44938fe6dcc60efbed41cbe24ab3aafb52fb9c987"
+        }
+      },
+      "known_members": [
+        "B17-v3/第01行",
+        "B17-v3/第02行",
+        "B17-v3/第03行",
+        "B17-v3/第04行",
+        "B17-v3/第05行",
+        "B17-v3/第06行",
+        "B17-v3/第07行",
+        "B17-v3/第08行"
+      ]
+    },
+    "complete-four": {
+      "local_evidence_sha256": "da41eef5c4573a94bb5b766969889414b4a337ee6493609cd131d741458da289",
+      "assertion": {
+        "question": {
+          "decoded": {
+            "version": 1,
+            "id": 8330,
+            "kind": "request",
+            "fields": {
+              "action": "open.language/1",
+              "value": {
+                "act": "assert",
+                "claim": [
+                  "count.exactly",
+                  5,
+                  {
+                    "?line": "statement_lines"
+                  },
+                  [
+                    "and",
+                    [
+                      "listed_in",
+                      "?line",
+                      "银行账单B17/v3"
+                    ],
+                    [
+                      "instance_of",
+                      "?line",
+                      "发行账单退款分录"
+                    ]
+                  ]
+                ]
+              },
+              "x-awlp-domains": "f2fb7ff799a04732633c1949bf4dcdcf",
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          },
+          "canonical_packet_bytes": 275,
+          "original_speed_seconds": 227.7,
+          "sha256": "86591478f27a4474498ba76f067c1cd9d0e6cb75fe648e8e470dea4a9ca9c30a"
+        },
+        "reply": {
+          "decoded": {
+            "version": 1,
+            "id": 353044432,
+            "kind": "ack",
+            "fields": {
+              "context": 8330,
+              "value": {
+                "act": "assert"
+              },
+              "state": "received"
+            }
+          },
+          "canonical_packet_bytes": 45,
+          "original_speed_seconds": 40.26,
+          "sha256": "20e072deb11318e9956d74088fdd4d5815b7be8acfda2f176ce82fcf481fac10"
+        }
+      },
+      "exact_question": {
+        "question": {
+          "decoded": {
+            "version": 1,
+            "id": 8331,
+            "kind": "request",
+            "fields": {
+              "action": "open.language/1",
+              "context": 353044432,
+              "value": {
+                "act": "ask",
+                "ask": [
+                  "count.exactly",
+                  5,
+                  {
+                    "?line": "statement_lines"
+                  },
+                  [
+                    "and",
+                    [
+                      "listed_in",
+                      "?line",
+                      "银行账单B17/v3"
+                    ],
+                    [
+                      "instance_of",
+                      "?line",
+                      "发行账单退款分录"
+                    ]
+                  ]
+                ]
+              },
+              "x-awlp-domains": "f2fb7ff799a04732633c1949bf4dcdcf",
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          },
+          "canonical_packet_bytes": 277,
+          "original_speed_seconds": 230.34,
+          "sha256": "199b96fcd570d87fe2be6b5937bbbfc118ea06bf1ca3761884b7eef87a6ec8c5"
+        },
+        "reply": {
+          "decoded": {
+            "version": 1,
+            "id": 4105043383,
+            "kind": "ack",
+            "fields": {
+              "context": 8331,
+              "state": "false",
+              "value": {
+                "state": "false",
+                "refute": [
+                  "issuer-line:10",
+                  "issuer-line:12",
+                  "issuer-line:14",
+                  "issuer-line:16"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 111,
+          "original_speed_seconds": 45.54,
+          "sha256": "aa34e2c2d83d643f9474e0f8e3e4c2309823a7ea765f0e36ed9bb7fcee9136ef"
+        }
+      },
+      "known_members": [
+        "B17-v3/第01行",
+        "B17-v3/第02行",
+        "B17-v3/第03行",
+        "B17-v3/第04行",
+        "B17-v3/第05行",
+        "B17-v3/第06行",
+        "B17-v3/第07行",
+        "B17-v3/第08行"
+      ]
+    },
+    "unclear-line": {
+      "local_evidence_sha256": "bee841fe99ba5b83399332fd313f9aa8b1752b85bdf34fbc5de4266bb1e4e8f4",
+      "assertion": {
+        "question": {
+          "decoded": {
+            "version": 1,
+            "id": 8340,
+            "kind": "request",
+            "fields": {
+              "action": "open.language/1",
+              "value": {
+                "act": "assert",
+                "claim": [
+                  "count.exactly",
+                  5,
+                  {
+                    "?line": "statement_lines"
+                  },
+                  [
+                    "and",
+                    [
+                      "listed_in",
+                      "?line",
+                      "银行账单B17/v3"
+                    ],
+                    [
+                      "instance_of",
+                      "?line",
+                      "发行账单退款分录"
+                    ]
+                  ]
+                ]
+              },
+              "x-awlp-domains": "f2fb7ff799a04732633c1949bf4dcdcf",
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          },
+          "canonical_packet_bytes": 275,
+          "original_speed_seconds": 227.7,
+          "sha256": "b9ada4ccd8456be4eb343db5d3c37bedf14c971bfc858937d2c7101e85baa0af"
+        },
+        "reply": {
+          "decoded": {
+            "version": 1,
+            "id": 1789601754,
+            "kind": "ack",
+            "fields": {
+              "context": 8340,
+              "value": {
+                "act": "assert"
+              },
+              "state": "received"
+            }
+          },
+          "canonical_packet_bytes": 45,
+          "original_speed_seconds": 40.26,
+          "sha256": "14cc32683e4ce61fa0333e1f4ac75c2dc5d160f49f8ff9aeda3abb2cdc251907"
+        }
+      },
+      "exact_question": {
+        "question": {
+          "decoded": {
+            "version": 1,
+            "id": 8341,
+            "kind": "request",
+            "fields": {
+              "action": "open.language/1",
+              "context": 1789601754,
+              "value": {
+                "act": "ask",
+                "ask": [
+                  "count.exactly",
+                  5,
+                  {
+                    "?line": "statement_lines"
+                  },
+                  [
+                    "and",
+                    [
+                      "listed_in",
+                      "?line",
+                      "银行账单B17/v3"
+                    ],
+                    [
+                      "instance_of",
+                      "?line",
+                      "发行账单退款分录"
+                    ]
+                  ]
+                ]
+              },
+              "x-awlp-domains": "f2fb7ff799a04732633c1949bf4dcdcf",
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          },
+          "canonical_packet_bytes": 277,
+          "original_speed_seconds": 230.34,
+          "sha256": "81aee4c497b21545464a3beae70ec652ed0840b1eb388b9e1e1952b28dd67729"
+        },
+        "reply": {
+          "decoded": {
+            "version": 1,
+            "id": 76581481,
+            "kind": "ack",
+            "fields": {
+              "context": 8341,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "instance_of",
+                    "B17-v3/第06行",
+                    "发行账单退款分录"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 107,
+          "original_speed_seconds": 66.66,
+          "sha256": "0e01d209cb17490bf05183be07cb926c55f017105b91a7f2c12163d1e695646d"
+        }
+      },
+      "known_members": [
+        "B17-v3/第01行",
+        "B17-v3/第02行",
+        "B17-v3/第03行",
+        "B17-v3/第04行",
+        "B17-v3/第05行",
+        "B17-v3/第06行",
+        "B17-v3/第07行",
+        "B17-v3/第08行"
+      ]
+    },
+    "missing-page": {
+      "local_evidence_sha256": "283646844b69dcad2a6791fae1502a41392e4ac576a3d3b18ca4f8b9aa17f88a",
+      "assertion": {
+        "question": {
+          "decoded": {
+            "version": 1,
+            "id": 8350,
+            "kind": "request",
+            "fields": {
+              "action": "open.language/1",
+              "value": {
+                "act": "assert",
+                "claim": [
+                  "count.exactly",
+                  5,
+                  {
+                    "?line": "statement_lines"
+                  },
+                  [
+                    "and",
+                    [
+                      "listed_in",
+                      "?line",
+                      "银行账单B17/v3"
+                    ],
+                    [
+                      "instance_of",
+                      "?line",
+                      "发行账单退款分录"
+                    ]
+                  ]
+                ]
+              },
+              "x-awlp-domains": "8189f32d964c13afc40bd91612864a3b",
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          },
+          "canonical_packet_bytes": 275,
+          "original_speed_seconds": 227.7,
+          "sha256": "ff124b8811894328538e02041663b8e9e74f91771cb5e348fa12b259ee5382b2"
+        },
+        "reply": {
+          "decoded": {
+            "version": 1,
+            "id": 3822259295,
+            "kind": "ack",
+            "fields": {
+              "context": 8350,
+              "value": {
+                "act": "assert"
+              },
+              "state": "received"
+            }
+          },
+          "canonical_packet_bytes": 45,
+          "original_speed_seconds": 40.26,
+          "sha256": "477b1b523a3f86f6324dd7878e157337a648eb5e335bae49feb51102c8c7c67d"
+        }
+      },
+      "exact_question": {
+        "question": {
+          "decoded": {
+            "version": 1,
+            "id": 8351,
+            "kind": "request",
+            "fields": {
+              "action": "open.language/1",
+              "context": 3822259295,
+              "value": {
+                "act": "ask",
+                "ask": [
+                  "count.exactly",
+                  5,
+                  {
+                    "?line": "statement_lines"
+                  },
+                  [
+                    "and",
+                    [
+                      "listed_in",
+                      "?line",
+                      "银行账单B17/v3"
+                    ],
+                    [
+                      "instance_of",
+                      "?line",
+                      "发行账单退款分录"
+                    ]
+                  ]
+                ]
+              },
+              "x-awlp-domains": "8189f32d964c13afc40bd91612864a3b",
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          },
+          "canonical_packet_bytes": 277,
+          "original_speed_seconds": 230.34,
+          "sha256": "3f212494a80b498ea01ddb37372533bee9c3635b7632a72d4966ea8006a4466c"
+        },
+        "reply": {
+          "decoded": {
+            "version": 1,
+            "id": 9351,
+            "kind": "error",
+            "fields": {
+              "context": 8351,
+              "detail": "statement-not-verified"
+            }
+          },
+          "canonical_packet_bytes": 43,
+          "original_speed_seconds": 40.26,
+          "sha256": "8cc9307a11d1453c5e8401248dc779544de144b41d281c1eb9fe888fa70ab02d"
+        }
+      },
+      "known_members": [
+        "B17-v3/第01行",
+        "B17-v3/第02行",
+        "B17-v3/第03行",
+        "B17-v3/第04行"
+      ]
+    },
+    "follow-up-confirms-extra": {
+      "local_evidence_sha256": "f11925a57a19ac4336e60fe6bf11e57dfcba7132f77fa93e45f9a68c6ecd3608",
+      "assertion": {
+        "question": {
+          "decoded": {
+            "version": 1,
+            "id": 8360,
+            "kind": "request",
+            "fields": {
+              "action": "open.language/1",
+              "value": {
+                "act": "assert",
+                "claim": [
+                  "count.exactly",
+                  5,
+                  {
+                    "?line": "statement_lines"
+                  },
+                  [
+                    "and",
+                    [
+                      "listed_in",
+                      "?line",
+                      "银行账单B17/v3"
+                    ],
+                    [
+                      "instance_of",
+                      "?line",
+                      "发行账单退款分录"
+                    ]
+                  ]
+                ]
+              },
+              "x-awlp-domains": "1b05bc4f998c947df35604b7240373ba",
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          },
+          "canonical_packet_bytes": 275,
+          "original_speed_seconds": 230.34,
+          "sha256": "5025b4b2d30da681a8fde1756ad6e8ba0aec522b6fa85a26b575b68b4b46da80"
+        },
+        "reply": {
+          "decoded": {
+            "version": 1,
+            "id": 3942478520,
+            "kind": "ack",
+            "fields": {
+              "context": 8360,
+              "value": {
+                "act": "assert"
+              },
+              "state": "received"
+            }
+          },
+          "canonical_packet_bytes": 45,
+          "original_speed_seconds": 40.26,
+          "sha256": "8b9956e57d314730df2ef574b13bfa3ca0f405345643f58774b238fe42b82d7b"
+        }
+      },
+      "exact_question": {
+        "question": {
+          "decoded": {
+            "version": 1,
+            "id": 8361,
+            "kind": "request",
+            "fields": {
+              "action": "open.language/1",
+              "context": 3942478520,
+              "value": {
+                "act": "ask",
+                "ask": [
+                  "count.exactly",
+                  5,
+                  {
+                    "?line": "statement_lines"
+                  },
+                  [
+                    "and",
+                    [
+                      "listed_in",
+                      "?line",
+                      "银行账单B17/v3"
+                    ],
+                    [
+                      "instance_of",
+                      "?line",
+                      "发行账单退款分录"
+                    ]
+                  ]
+                ]
+              },
+              "x-awlp-domains": "1b05bc4f998c947df35604b7240373ba",
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          },
+          "canonical_packet_bytes": 277,
+          "original_speed_seconds": 230.34,
+          "sha256": "60eeb1bcc7a6e05624867ed0afbd58d74c2c063fde6612966f2b18b7488ba446"
+        },
+        "reply": {
+          "decoded": {
+            "version": 1,
+            "id": 9361,
+            "kind": "error",
+            "fields": {
+              "context": 8361,
+              "detail": "scope-membership-mismatch"
+            }
+          },
+          "canonical_packet_bytes": 46,
+          "original_speed_seconds": 42.9,
+          "sha256": "1e88bf878b201a6fb1156d04ff7721a48dd2e6cb90680307a62a737496cbdebe"
+        }
+      },
+      "known_members": [
+        "B17-v3/第01行",
+        "B17-v3/第02行",
+        "B17-v3/第03行",
+        "B17-v3/第04行",
+        "B17-v3/第05行"
+      ],
+      "open_followup": {
+        "question": {
+          "decoded": {
+            "version": 1,
+            "id": 8362,
+            "kind": "request",
+            "fields": {
+              "action": "open.language/1",
+              "context": 9361,
+              "value": {
+                "act": "ask",
+                "ask": [
+                  "exists.open",
+                  "?extra",
+                  [
+                    "listed_in",
+                    "?extra",
+                    "银行账单B17/v3"
+                  ],
+                  [
+                    "and",
+                    [
+                      "instance_of",
+                      "?extra",
+                      "发行账单退款分录"
+                    ],
+                    [
+                      "differs_from",
+                      "?extra",
+                      "B17-v3/第01行"
+                    ],
+                    [
+                      "differs_from",
+                      "?extra",
+                      "B17-v3/第02行"
+                    ],
+                    [
+                      "differs_from",
+                      "?extra",
+                      "B17-v3/第03行"
+                    ],
+                    [
+                      "differs_from",
+                      "?extra",
+                      "B17-v3/第04行"
+                    ],
+                    [
+                      "differs_from",
+                      "?extra",
+                      "B17-v3/第05行"
+                    ]
+                  ]
+                ]
+              },
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          },
+          "canonical_packet_bytes": 393,
+          "original_speed_seconds": 214.5,
+          "sha256": "bf83baf126699b7171a215b0508cf5cd0e36eeefe08e56201b0ffe6f1dc16a79"
+        },
+        "reply": {
+          "decoded": {
+            "version": 1,
+            "id": 2173661338,
+            "kind": "ack",
+            "fields": {
+              "context": 8362,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "issuer-distinct:1-1",
+                  "issuer-distinct:1-2",
+                  "issuer-distinct:1-3",
+                  "issuer-distinct:1-4",
+                  "issuer-distinct:1-5",
+                  "issuer-line:1",
+                  "issuer-line:2"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 178,
+          "original_speed_seconds": 66.66,
+          "sha256": "4e55c2e3438dc8e6e03f5df02057789df97ae8b9b309b40c4b39b6613d7e55bc"
+        }
+      }
+    },
+    "follow-up-cannot-confirm-extra": {
+      "local_evidence_sha256": "5163686299a40e9f6ad9e4cc1e90d290bfc9eadfe27ada2aa63af34efa21f7a3",
+      "assertion": {
+        "question": {
+          "decoded": {
+            "version": 1,
+            "id": 8370,
+            "kind": "request",
+            "fields": {
+              "action": "open.language/1",
+              "value": {
+                "act": "assert",
+                "claim": [
+                  "count.exactly",
+                  5,
+                  {
+                    "?line": "statement_lines"
+                  },
+                  [
+                    "and",
+                    [
+                      "listed_in",
+                      "?line",
+                      "银行账单B17/v3"
+                    ],
+                    [
+                      "instance_of",
+                      "?line",
+                      "发行账单退款分录"
+                    ]
+                  ]
+                ]
+              },
+              "x-awlp-domains": "1b05bc4f998c947df35604b7240373ba",
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          },
+          "canonical_packet_bytes": 275,
+          "original_speed_seconds": 227.7,
+          "sha256": "ceac68f8b859e776e60da6544f46556f07567d9ec4c26d7d504a53671f42bdcc"
+        },
+        "reply": {
+          "decoded": {
+            "version": 1,
+            "id": 3900528034,
+            "kind": "ack",
+            "fields": {
+              "context": 8370,
+              "value": {
+                "act": "assert"
+              },
+              "state": "received"
+            }
+          },
+          "canonical_packet_bytes": 45,
+          "original_speed_seconds": 40.26,
+          "sha256": "87adaf9725c44f081757daa6c8be750a67cc72ac3debebe77a34da3759d4390f"
+        }
+      },
+      "exact_question": {
+        "question": {
+          "decoded": {
+            "version": 1,
+            "id": 8371,
+            "kind": "request",
+            "fields": {
+              "action": "open.language/1",
+              "context": 3900528034,
+              "value": {
+                "act": "ask",
+                "ask": [
+                  "count.exactly",
+                  5,
+                  {
+                    "?line": "statement_lines"
+                  },
+                  [
+                    "and",
+                    [
+                      "listed_in",
+                      "?line",
+                      "银行账单B17/v3"
+                    ],
+                    [
+                      "instance_of",
+                      "?line",
+                      "发行账单退款分录"
+                    ]
+                  ]
+                ]
+              },
+              "x-awlp-domains": "1b05bc4f998c947df35604b7240373ba",
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          },
+          "canonical_packet_bytes": 277,
+          "original_speed_seconds": 230.34,
+          "sha256": "faf8bfa33feaef776aaf7b44eef6921aee389952476140613bdc64acdd0da313"
+        },
+        "reply": {
+          "decoded": {
+            "version": 1,
+            "id": 9371,
+            "kind": "error",
+            "fields": {
+              "context": 8371,
+              "detail": "scope-membership-mismatch"
+            }
+          },
+          "canonical_packet_bytes": 46,
+          "original_speed_seconds": 42.9,
+          "sha256": "1bb63d59d5b277811be7d0b43c6b6535b57a2ef28a61ba38ea38b62a1b29c57f"
+        }
+      },
+      "known_members": [
+        "B17-v3/第01行",
+        "B17-v3/第02行",
+        "B17-v3/第03行",
+        "B17-v3/第04行",
+        "B17-v3/第05行"
+      ],
+      "open_followup": {
+        "question": {
+          "decoded": {
+            "version": 1,
+            "id": 8372,
+            "kind": "request",
+            "fields": {
+              "action": "open.language/1",
+              "context": 9371,
+              "value": {
+                "act": "ask",
+                "ask": [
+                  "exists.open",
+                  "?extra",
+                  [
+                    "listed_in",
+                    "?extra",
+                    "银行账单B17/v3"
+                  ],
+                  [
+                    "and",
+                    [
+                      "instance_of",
+                      "?extra",
+                      "发行账单退款分录"
+                    ],
+                    [
+                      "differs_from",
+                      "?extra",
+                      "B17-v3/第01行"
+                    ],
+                    [
+                      "differs_from",
+                      "?extra",
+                      "B17-v3/第02行"
+                    ],
+                    [
+                      "differs_from",
+                      "?extra",
+                      "B17-v3/第03行"
+                    ],
+                    [
+                      "differs_from",
+                      "?extra",
+                      "B17-v3/第04行"
+                    ],
+                    [
+                      "differs_from",
+                      "?extra",
+                      "B17-v3/第05行"
+                    ]
+                  ]
+                ]
+              },
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          },
+          "canonical_packet_bytes": 393,
+          "original_speed_seconds": 214.5,
+          "sha256": "85bf8bf2c04ba6e2dbe25b7702b4ee75846ac8dc1fbdd34d470a6f4612e52a69"
+        },
+        "reply": {
+          "decoded": {
+            "version": 1,
+            "id": 2945432343,
+            "kind": "ack",
+            "fields": {
+              "context": 8372,
+              "state": "unknown",
+              "value": {
+                "state": "unknown"
+              }
+            }
+          },
+          "canonical_packet_bytes": 47,
+          "original_speed_seconds": 13.86,
+          "sha256": "94634b91e1cbfe282f9080e2b093548832566af2838e566eaff0d730c8086e14"
+        }
+      }
+    }
+  }
+}

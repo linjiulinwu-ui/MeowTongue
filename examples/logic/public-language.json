@@ -1,0 +1,82 @@
+{
+  "entities": {
+    "hub": ["调度中心", "控制中心", "the dispatch center", "dispatch center"],
+    "lab": ["实验室", "西实验室", "the lab", "the west lab", "west lab"],
+    "east_lab": ["实验室", "东实验室", "the lab", "the east lab", "east lab"],
+    "junction": ["走廊", "the corridor", "corridor"],
+    "maya": ["玛雅", "Maya"],
+    "mei": ["小梅", "Mei"],
+    "sample": ["样品", "the sample", "sample"],
+    "folder": ["文件夹", "the folder", "folder"],
+    "courier": ["快递员", "the courier", "courier"],
+    "review": ["审阅", "the review", "review"],
+    "delivery": ["送达", "the delivery", "delivery"],
+    "release": ["发布", "the release", "release"]
+  },
+  "domains": {
+    "places": ["hub", "lab", "east_lab", "junction"],
+    "actors": ["maya", "mei", "courier"],
+    "items": ["sample", "folder"],
+    "tasks": ["review", "delivery", "release"]
+  },
+  "domain_words": {
+    "places": ["地点", "place"],
+    "actors": ["人", "人员", "person", "people"],
+    "items": ["物品", "item"],
+    "tasks": ["任务", "task"]
+  },
+  "question_words": {
+    "places": {
+      "which": ["哪里", "哪个地点", "which place"],
+      "same": ["那里", "同一个地点", "there", "that place", "the same place"],
+      "exists": ["有没有地点", "有地点", "any place", "some place"],
+      "forall": ["每个地点", "所有地点", "every place", "all places"]
+    },
+    "actors": {
+      "which": ["谁", "哪个人", "who", "which person"],
+      "same": ["同一个人", "这个人", "that person", "the same person"],
+      "exists": ["有没有人", "有人", "anyone", "someone"],
+      "forall": ["每个人", "everyone", "every person"]
+    },
+    "items": {
+      "which": ["哪件物品", "哪个东西", "which item"],
+      "same": ["它", "同一件物品", "it", "that item", "the same item"],
+      "exists": ["某件物品", "some item", "any item"],
+      "forall": ["每件物品", "every item"]
+    },
+    "tasks": {
+      "which": ["哪个任务", "which task"],
+      "same": ["同一个任务", "that task"]
+    }
+  },
+  "forms": [
+    {"verb": "reachable", "roles": {"start": "places", "destination": "places"},
+     "wording": ["能从{start}到{destination}", "从{start}能到{destination}", "可以从{start}到{destination}",
+                 "can {start} reach {destination}", "is {destination} reachable from {start}"]},
+    {"verb": "authorized", "roles": {"place": "places"},
+     "wording": ["允许进入{place}", "获准进入{place}", "已经获准进入{place}", "may i enter {place}",
+                 "i am allowed to enter {place}"]},
+    {"verb": "authorized", "roles": {"place": "places"}, "negated": true,
+     "wording": ["未获准进入{place}", "没有获准进入{place}", "i am not allowed to enter {place}"]},
+    {"verb": "closed", "roles": {"place": "places"},
+     "wording": ["{place}关闭了", "{place}关闭", "{place}都关闭了",
+                 "is {place} closed", "{place} is closed", "are {place} closed", "is it closed {place}"]},
+    {"verb": "closed", "roles": {"place": "places"}, "negated": true,
+     "wording": ["{place}没有关闭", "{place}没关", "{place}都没有关闭",
+                 "is {place} still open", "{place} is not closed", "is it still open {place}"]},
+    {"verb": "located", "roles": {"entity": "items", "place": "places"},
+     "wording": ["{entity}在{place}", "is {entity} in {place}", "{entity} is in {place}", "{place} is {entity} in"]},
+    {"verb": "owns", "roles": {"owner": "actors", "item": "items"},
+     "wording": ["{owner}拥有{item}", "{owner}都拥有{item}", "{owner} owns {item}",
+                 "does {owner} own {item}", "does {item} belong to {owner}"]},
+    {"verb": "deliver", "roles": {"courier": "actors", "item": "items", "recipient": "actors"},
+     "wording": ["{courier}把{item}交给{recipient}了", "{courier}都把{item}交给{recipient}了",
+                 "did {courier} deliver {item} to {recipient}", "{courier} delivered {item} to {recipient}"]},
+    {"verb": "before", "roles": {"earlier": "tasks", "later": "tasks"},
+     "wording": ["{earlier}在{later}之前完成", "does {earlier} finish before {later} starts",
+                 "{earlier} finishes before {later} starts"]},
+    {"verb": "depends_on", "roles": {"task": "tasks", "prerequisite": "tasks"},
+     "wording": ["{task}依赖{prerequisite}", "does {task} depend on {prerequisite}",
+                 "{task} depends on {prerequisite}"]}
+  ]
+}

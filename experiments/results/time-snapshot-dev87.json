@@ -1,0 +1,45 @@
+{
+  "version": "0.2.0.dev87",
+  "date": "2026-12-04",
+  "seed": null,
+  "model": "local reference engine and saved catalog reference",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "runs/language-dev87/verify_time.py"
+  ],
+  "volume": {
+    "numerator": 17371,
+    "denominator": 69000,
+    "percent": 25.175362,
+    "reached_gates": [
+      10,
+      20
+    ],
+    "audited_gates": [
+      10,
+      20
+    ],
+    "pending_gates": []
+  },
+  "logic_quality_gate": {
+    "numerator": 78,
+    "denominator": 240,
+    "percent": 32.5,
+    "reached_gates": [
+      10,
+      20,
+      30
+    ],
+    "audited_gates": [
+      10,
+      20,
+      30
+    ],
+    "pending_gates": []
+  },
+  "questions": 6,
+  "canonical_question_bytes": 2638,
+  "question_audio_seconds": 1614.36,
+  "decoded_evidence_replies": 56
+}

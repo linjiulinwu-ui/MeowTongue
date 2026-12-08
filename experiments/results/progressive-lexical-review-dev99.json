@@ -1,0 +1,41 @@
+{
+  "version": "0.2.0.dev99",
+  "date": "2026-12-04",
+  "seed": null,
+  "model": "deterministic local reference selection",
+  "model_tokens": null,
+  "admitted_fixed_entries": 0,
+  "command": [
+    "python",
+    "experiments/progressive_lexical_review.py",
+    "runs/language-dev99/review.jsonl",
+    "--minimum",
+    "3",
+    "--out",
+    "runs/language-dev99/first-pass.jsonl",
+    "--report",
+    "experiments/results/progressive-lexical-review-dev99.json",
+    "--tokenizer",
+    "C:/Users/Administrator/.cache/huggingface\\hub\\models--ResembleAI--chatterbox\\snapshots\\5bb1f6ee58e50c3b8d408bc82a6d3740c2db6e18\\tokenizer.json"
+  ],
+  "source_packet_sha256": "98534393b37c453d666ccfd1b99cec2719ae76eb910fc1100455b8b4a5a03089",
+  "first_pass_sha256": "16b4aa6a85206f52829fe1a61a81046dd9f311c19210bb5b4476e059c01fa980",
+  "minimum_references": 3,
+  "priority_threshold": 0.72,
+  "candidates": 329,
+  "full_references": 1316,
+  "first_pass_references": 1027,
+  "expandable_candidates": 289,
+  "full_context_utf8_bytes": 256485,
+  "first_pass_utf8_bytes": 216299,
+  "known_pairs": {},
+  "historical_holds": null,
+  "historical_holds_with_omitted_references": [],
+  "proxy_tokenizer": {
+    "name": "tokenizer.json",
+    "sha256": "d71e3a44eabb1784df9a68e9f95b251ecbf1a7af6a9f50835856b2ca9d8c14a5",
+    "full_context_tokens": 134349,
+    "first_pass_tokens": 113238,
+    "replay_tokens_to_expand_missing_known_pairs": 0
+  }
+}

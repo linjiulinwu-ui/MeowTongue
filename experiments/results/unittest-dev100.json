@@ -1,0 +1,30 @@
+{
+  "version": "0.2.0.dev100",
+  "date": "2026-12-04",
+  "seed": null,
+  "model": "local unit-test runner",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-v"
+  ],
+  "final_status": "OK",
+  "test_count": 362,
+  "elapsed_seconds": 227.95,
+  "log_file": "runs/language-dev100/unittest-final.log",
+  "log_sha256": "0fb9dc5c60dcbc7930e41e4238ceaa1eae2cf7d74c1ed10ce3c34d4b50a6c723",
+  "initial_run": {
+    "status": "FAILED",
+    "test_count": 362,
+    "failures": 1,
+    "failed_test": "test_complete_cohort_closes_seventh_gate",
+    "corrected_input": "use frozen checkpoint-70.ids to construct the seventh-gate cohort",
+    "log_file": "runs/language-dev100/unittest-before-seventh-scope-fix.log",
+    "log_sha256": "4118a3a7776dbc606c50661ea2abbd0c5b905eca9db736f041bbb42ef31484a0"
+  }
+}

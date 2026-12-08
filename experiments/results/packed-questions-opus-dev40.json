@@ -1,0 +1,34 @@
+{
+  "encoder": "ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+  "channel": "Opus VOIP decoded as PCM16",
+  "trials": [
+    {
+      "case": "one-per-person",
+      "bitrate_bps": 8000,
+      "sample_rate_hz": 16000,
+      "exact": true,
+      "error": null
+    },
+    {
+      "case": "one-per-person",
+      "bitrate_bps": 12000,
+      "sample_rate_hz": 16000,
+      "exact": true,
+      "error": null
+    },
+    {
+      "case": "one-for-everyone",
+      "bitrate_bps": 8000,
+      "sample_rate_hz": 16000,
+      "exact": true,
+      "error": null
+    },
+    {
+      "case": "one-for-everyone",
+      "bitrate_bps": 12000,
+      "sample_rate_hz": 16000,
+      "exact": true,
+      "error": null
+    }
+  ]
+}

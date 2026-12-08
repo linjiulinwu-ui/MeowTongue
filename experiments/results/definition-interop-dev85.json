@@ -1,0 +1,616 @@
+{
+  "version": "0.2.0.dev85",
+  "date": "2026-12-03",
+  "seed": null,
+  "model": "offline AWLP dev77 reference engine",
+  "model_tokens": null,
+  "receiver_version": "0.2.0.dev77",
+  "command": "With PYTHONPATH=runs/language-dev77/installed, python runs/language-dev85/verify_legacy.py",
+  "acoustic_sessions": 13,
+  "semantic_matches": 12,
+  "sessions": {
+    "01-15/qualifying-loan": {
+      "frame_decoding": "identical",
+      "semantic_replay": "identical",
+      "replayed_outcomes": [
+        {
+          "state": "definition-checked",
+          "value": {
+            "act": "define",
+            "definition_digest": "01a932e46c3b9f170d51892f79a4fec04f1d20a3ab44ce4e4dcea68010a5cc83"
+          }
+        },
+        {
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "instance_of",
+                "访客甲",
+                "人员"
+              ]
+            ]
+          }
+        },
+        {
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "loc:0",
+              "loc:1",
+              "loc:2",
+              "loc:3",
+              "loc:4",
+              "loc:5"
+            ]
+          }
+        }
+      ]
+    },
+    "01-15/confirmed-not-a-person": {
+      "frame_decoding": "identical",
+      "semantic_replay": "identical",
+      "replayed_outcomes": [
+        {
+          "state": "definition-checked",
+          "value": {
+            "act": "define",
+            "definition_digest": "01a932e46c3b9f170d51892f79a4fec04f1d20a3ab44ce4e4dcea68010a5cc83"
+          }
+        },
+        {
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "instance_of",
+                "访客甲",
+                "人员"
+              ]
+            ]
+          }
+        },
+        {
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "loc:0"
+            ]
+          }
+        }
+      ]
+    },
+    "01-15/same-referent-is-both-classified-and-denied": {
+      "frame_decoding": "identical",
+      "semantic_replay": "identical",
+      "replayed_outcomes": [
+        {
+          "state": "definition-checked",
+          "value": {
+            "act": "define",
+            "definition_digest": "01a932e46c3b9f170d51892f79a4fec04f1d20a3ab44ce4e4dcea68010a5cc83"
+          }
+        },
+        {
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "instance_of",
+                "访客甲",
+                "人员"
+              ]
+            ]
+          }
+        },
+        {
+          "state": "both",
+          "value": {
+            "state": "both",
+            "support": [
+              "loc:0",
+              "loc:1",
+              "loc:2",
+              "loc:3",
+              "loc:4",
+              "loc:5"
+            ],
+            "refute": [
+              "loc:6"
+            ]
+          }
+        }
+      ]
+    },
+    "01-15/workspace-owner": {
+      "frame_decoding": "identical",
+      "semantic_replay": "identical",
+      "replayed_outcomes": [
+        {
+          "state": "definition-checked",
+          "value": {
+            "act": "define",
+            "definition_digest": "01a932e46c3b9f170d51892f79a4fec04f1d20a3ab44ce4e4dcea68010a5cc83"
+          }
+        },
+        {
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "instance_of",
+                "访客甲",
+                "人员"
+              ]
+            ]
+          }
+        },
+        {
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        }
+      ]
+    },
+    "07-15/first-pass-produced-this-oil": {
+      "frame_decoding": "identical",
+      "semantic_replay": "identical",
+      "replayed_outcomes": [
+        {
+          "state": "definition-checked",
+          "value": {
+            "act": "define",
+            "definition_digest": "c4563dc35122c74aac21f2ae6e130982b713e85ad020773cb0d1dd8ef211eb02"
+          }
+        },
+        {
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "happens",
+                "此滤油工序"
+              ],
+              [
+                "has_step",
+                "本次约定的油批",
+                "此滤油工序"
+              ],
+              [
+                "instance_of",
+                "此滤油工序",
+                "实际滤油工序"
+              ],
+              [
+                "instance_of",
+                "这一盘滤后油",
+                "食用油"
+              ],
+              [
+                "measured",
+                "此滤油工序",
+                "本批实际滤油遍次",
+                1,
+                "遍"
+              ],
+              [
+                "result_of",
+                "这一盘滤后油",
+                "此滤油工序"
+              ]
+            ]
+          }
+        },
+        {
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "loc:0",
+              "loc:1",
+              "loc:2",
+              "loc:3",
+              "loc:4",
+              "loc:5"
+            ]
+          }
+        }
+      ]
+    },
+    "07-15/second-pass": {
+      "frame_decoding": "identical",
+      "semantic_replay": "identical",
+      "replayed_outcomes": [
+        {
+          "state": "definition-checked",
+          "value": {
+            "act": "define",
+            "definition_digest": "c4563dc35122c74aac21f2ae6e130982b713e85ad020773cb0d1dd8ef211eb02"
+          }
+        },
+        {
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "happens",
+                "此滤油工序"
+              ],
+              [
+                "has_step",
+                "本次约定的油批",
+                "此滤油工序"
+              ],
+              [
+                "instance_of",
+                "此滤油工序",
+                "实际滤油工序"
+              ],
+              [
+                "instance_of",
+                "这一盘滤后油",
+                "食用油"
+              ],
+              [
+                "measured",
+                "此滤油工序",
+                "本批实际滤油遍次",
+                1,
+                "遍"
+              ],
+              [
+                "result_of",
+                "这一盘滤后油",
+                "此滤油工序"
+              ]
+            ]
+          }
+        },
+        {
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "loc:6"
+            ]
+          }
+        }
+      ]
+    },
+    "07-15/same-pass-has-conflicting-ranks": {
+      "frame_decoding": "identical",
+      "semantic_replay": "identical",
+      "replayed_outcomes": [
+        {
+          "state": "definition-checked",
+          "value": {
+            "act": "define",
+            "definition_digest": "c4563dc35122c74aac21f2ae6e130982b713e85ad020773cb0d1dd8ef211eb02"
+          }
+        },
+        {
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "happens",
+                "此滤油工序"
+              ],
+              [
+                "has_step",
+                "本次约定的油批",
+                "此滤油工序"
+              ],
+              [
+                "instance_of",
+                "此滤油工序",
+                "实际滤油工序"
+              ],
+              [
+                "instance_of",
+                "这一盘滤后油",
+                "食用油"
+              ],
+              [
+                "measured",
+                "此滤油工序",
+                "本批实际滤油遍次",
+                1,
+                "遍"
+              ],
+              [
+                "result_of",
+                "这一盘滤后油",
+                "此滤油工序"
+              ]
+            ]
+          }
+        },
+        {
+          "state": "both",
+          "value": {
+            "state": "both",
+            "support": [
+              "loc:0",
+              "loc:1",
+              "loc:2",
+              "loc:3",
+              "loc:4",
+              "loc:5"
+            ],
+            "refute": [
+              "loc:7"
+            ]
+          }
+        }
+      ]
+    },
+    "07-15/first-pass-rank-from-another-oil-batch": {
+      "frame_decoding": "identical",
+      "semantic_replay": "identical",
+      "replayed_outcomes": [
+        {
+          "state": "definition-checked",
+          "value": {
+            "act": "define",
+            "definition_digest": "c4563dc35122c74aac21f2ae6e130982b713e85ad020773cb0d1dd8ef211eb02"
+          }
+        },
+        {
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "happens",
+                "此滤油工序"
+              ],
+              [
+                "has_step",
+                "本次约定的油批",
+                "此滤油工序"
+              ],
+              [
+                "instance_of",
+                "此滤油工序",
+                "实际滤油工序"
+              ],
+              [
+                "instance_of",
+                "这一盘滤后油",
+                "食用油"
+              ],
+              [
+                "measured",
+                "此滤油工序",
+                "本批实际滤油遍次",
+                1,
+                "遍"
+              ],
+              [
+                "result_of",
+                "这一盘滤后油",
+                "此滤油工序"
+              ]
+            ]
+          }
+        },
+        {
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "measured",
+                "此滤油工序",
+                "本批实际滤油遍次",
+                1,
+                "遍"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    "08-15/exact-opening-boundary": {
+      "frame_decoding": "identical",
+      "semantic_replay": "identical",
+      "replayed_outcomes": [
+        {
+          "state": "definition-checked",
+          "value": {
+            "act": "define",
+            "definition_digest": "b1e2596cf06b855cfaddc244be01ad96a00c76c4ce575deea78a5b49030f029e"
+          }
+        },
+        {
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "happens",
+                "这场测验"
+              ],
+              [
+                "instance_of",
+                "这场测验",
+                "实际测验"
+              ]
+            ]
+          }
+        },
+        {
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "loc:0",
+              "loc:1",
+              "loc:2",
+              "loc:3",
+              "loc:4",
+              "loc:5",
+              "loc:6",
+              "loc:7",
+              "loc:8"
+            ]
+          }
+        }
+      ]
+    },
+    "08-15/cancelled-quiz": {
+      "frame_decoding": "identical",
+      "semantic_replay": "identical",
+      "replayed_outcomes": [
+        {
+          "state": "definition-checked",
+          "value": {
+            "act": "define",
+            "definition_digest": "b1e2596cf06b855cfaddc244be01ad96a00c76c4ce575deea78a5b49030f029e"
+          }
+        },
+        {
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "happens",
+                "这场测验"
+              ],
+              [
+                "instance_of",
+                "这场测验",
+                "实际测验"
+              ]
+            ]
+          }
+        },
+        {
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "loc:0"
+            ]
+          }
+        }
+      ]
+    },
+    "08-15/did-and-did-not-happen": {
+      "frame_decoding": "identical",
+      "semantic_replay": "identical",
+      "replayed_outcomes": [
+        {
+          "state": "definition-checked",
+          "value": {
+            "act": "define",
+            "definition_digest": "b1e2596cf06b855cfaddc244be01ad96a00c76c4ce575deea78a5b49030f029e"
+          }
+        },
+        {
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "happens",
+                "这场测验"
+              ],
+              [
+                "instance_of",
+                "这场测验",
+                "实际测验"
+              ]
+            ]
+          }
+        },
+        {
+          "state": "both",
+          "value": {
+            "state": "both",
+            "support": [
+              "loc:0",
+              "loc:1",
+              "loc:2",
+              "loc:3",
+              "loc:4",
+              "loc:5",
+              "loc:6",
+              "loc:7",
+              "loc:8"
+            ],
+            "refute": [
+              "loc:9"
+            ]
+          }
+        }
+      ]
+    },
+    "08-15/starts-before-window": {
+      "frame_decoding": "identical",
+      "semantic_replay": "identical",
+      "replayed_outcomes": [
+        {
+          "state": "definition-checked",
+          "value": {
+            "act": "define",
+            "definition_digest": "b1e2596cf06b855cfaddc244be01ad96a00c76c4ce575deea78a5b49030f029e"
+          }
+        },
+        {
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "happens",
+                "这场测验"
+              ],
+              [
+                "instance_of",
+                "这场测验",
+                "实际测验"
+              ]
+            ]
+          }
+        },
+        {
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        }
+      ]
+    },
+    "01-15/transitive-open-witness": {
+      "frame_decoding": "identical",
+      "semantic_replay": "older resolver rejected dependency",
+      "failed_turn": 1,
+      "reply": {
+        "context": 1730763696,
+        "detail": "unknown predicate or invalid arity"
+      },
+      "replayed_outcomes": [
+        {
+          "state": "definition-checked",
+          "value": {
+            "act": "define",
+            "definition_digest": "01a932e46c3b9f170d51892f79a4fec04f1d20a3ab44ce4e4dcea68010a5cc83"
+          }
+        }
+      ]
+    }
+  }
+}

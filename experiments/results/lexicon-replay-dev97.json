@@ -1,0 +1,79 @@
+{
+  "version": "0.2.0.dev97",
+  "date": "2026-12-04",
+  "seed": null,
+  "model": "local AWLP reference engine",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "runs/language-dev97/verify_replay.py"
+  ],
+  "volume": {
+    "numerator": 18631,
+    "denominator": 69000,
+    "percent": 27.001449,
+    "reached_gates": [
+      10,
+      20
+    ],
+    "audited_gates": [
+      10,
+      20
+    ],
+    "pending_gates": []
+  },
+  "logic_quality_gate": {
+    "numerator": 144,
+    "denominator": 240,
+    "percent": 60.0,
+    "reached_gates": [
+      10,
+      20,
+      30,
+      40,
+      50,
+      60
+    ],
+    "audited_gates": [
+      10,
+      20,
+      30,
+      40,
+      50,
+      60
+    ],
+    "pending_gates": []
+  },
+  "previous_counts_preserved": {
+    "nouns": 15332,
+    "actions": 2857
+  },
+  "retained_checkpoints": [
+    10,
+    20
+  ],
+  "reproduced_evidence_evaluations": 92105,
+  "reproduced_sampled_wav_hashes": 40,
+  "editorial": {
+    "candidates": 278,
+    "accepted_by_shard": {
+      "mapped-everyday": 167,
+      "translated-actions": 65
+    },
+    "held": 46,
+    "editorial_holds": 44,
+    "targeted_context_utf8_bytes": 227054,
+    "old_catalog_pairs_checked": 1112,
+    "within_batch_close_pairs": 26,
+    "full_context_utf8_bytes": 3764144,
+    "byte_reduction_percent": 93.96797784569347,
+    "progressive_review": {
+      "name": "tokenizer.json",
+      "sha256": "d71e3a44eabb1784df9a68e9f95b251ecbf1a7af6a9f50835856b2ca9d8c14a5",
+      "full_context_tokens": 118792,
+      "first_pass_tokens": 98892,
+      "replay_tokens_to_expand_missing_known_pairs": 0
+    },
+    "historical_holds_rechecked": 3
+  }
+}

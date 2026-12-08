@@ -1,0 +1,23 @@
+{
+  "domains": {"sites": ["hub", "junction", "lab"]},
+  "predicates": {"link": 2, "reachable": 2, "authorized": 1, "closed": 1},
+  "facts": [
+    {"id": "f1", "literal": ["link", "hub", "junction"]},
+    {"id": "f2", "literal": ["link", "junction", "lab"]},
+    {"id": "f3", "literal": ["not", ["closed", "lab"]]}
+  ],
+  "rules": [
+    {
+      "id": "r1",
+      "vars": {"?x": "sites", "?y": "sites"},
+      "if": ["link", "?x", "?y"],
+      "then": ["reachable", "?x", "?y"]
+    },
+    {
+      "id": "r2",
+      "vars": {"?x": "sites", "?y": "sites", "?z": "sites"},
+      "if": ["and", ["reachable", "?x", "?y"], ["link", "?y", "?z"]],
+      "then": ["reachable", "?x", "?z"]
+    }
+  ]
+}

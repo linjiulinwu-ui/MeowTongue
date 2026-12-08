@@ -1,0 +1,44 @@
+{
+  "version": "0.2.0.dev86",
+  "date": "2026-12-04",
+  "seed": null,
+  "model": "local AWLP reference engine and saved independent catalog reference",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "runs/language-dev86/verify_snapshot.py"
+  ],
+  "volume": {
+    "numerator": 17371,
+    "denominator": 69000,
+    "percent": 25.175362,
+    "reached_gates": [
+      10,
+      20
+    ],
+    "audited_gates": [
+      10,
+      20
+    ],
+    "pending_gates": []
+  },
+  "logic_quality_gate": {
+    "numerator": 72,
+    "denominator": 240,
+    "percent": 30.0,
+    "reached_gates": [
+      10,
+      20,
+      30
+    ],
+    "audited_gates": [
+      10,
+      20,
+      30
+    ],
+    "pending_gates": []
+  },
+  "reproduced_evidence_evaluations": 85805,
+  "reproduced_sampled_wav_hashes": 40,
+  "legacy_binding_questions": 6
+}

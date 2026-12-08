@@ -1,0 +1,4134 @@
+{
+  "version": "0.2.0.dev100",
+  "date": "2026-12-04",
+  "seed": null,
+  "model": "offline AWLP dev77 reference engine",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "runs/language-dev100/verify_operational_language.py",
+    "--legacy"
+  ],
+  "receiver_version": "0.2.0.dev77",
+  "sessions": {
+    "02-15": {
+      "receipt": {
+        "version": 1,
+        "id": 1952510748,
+        "kind": "ack",
+        "fields": {
+          "context": 10000,
+          "value": {
+            "act": "define",
+            "definition_digest": "59fa0384c1714cfdb8b99f915861dcce0b9f352b2f06ca073c36ff8cf594d578"
+          },
+          "state": "definition-checked"
+        }
+      },
+      "fits-agreed-definition": {
+        "version": 1,
+        "id": 185643207,
+        "kind": "ack",
+        "fields": {
+          "context": 10001,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "loc:0",
+              "loc:1",
+              "loc:2",
+              "loc:3",
+              "loc:4",
+              "loc:5",
+              "loc:6",
+              "loc:7",
+              "loc:8",
+              "loc:9"
+            ]
+          }
+        }
+      },
+      "category-refuted": {
+        "version": 1,
+        "id": 2742109243,
+        "kind": "ack",
+        "fields": {
+          "context": 10001,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "loc:0"
+            ]
+          }
+        }
+      },
+      "conflicting-category": {
+        "version": 1,
+        "id": 1070766966,
+        "kind": "ack",
+        "fields": {
+          "context": 10001,
+          "state": "both",
+          "value": {
+            "state": "both",
+            "support": [
+              "loc:0",
+              "loc:1",
+              "loc:2",
+              "loc:3",
+              "loc:4",
+              "loc:5",
+              "loc:6",
+              "loc:7",
+              "loc:8",
+              "loc:9"
+            ],
+            "refute": [
+              "loc:10"
+            ]
+          }
+        }
+      },
+      "category-alone": {
+        "version": 1,
+        "id": 120177235,
+        "kind": "ack",
+        "fields": {
+          "context": 10001,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "during",
+                "海滨本次行程",
+                "本次出发地的当地民用日"
+              ],
+              [
+                "happens",
+                "海滨本次行程"
+              ]
+            ]
+          }
+        }
+      },
+      "last-required-evidence-missing": {
+        "version": 1,
+        "id": 520888286,
+        "kind": "ack",
+        "fields": {
+          "context": 10001,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "before",
+                "本次出门",
+                "本次出门"
+              ],
+              [
+                "before",
+                "本次出门",
+                "本次回家"
+              ],
+              [
+                "before",
+                "本次回家",
+                "本次出门"
+              ],
+              [
+                "before",
+                "本次回家",
+                "本次回家"
+              ],
+              [
+                "instance_of",
+                "本次出门",
+                "实际回到同一起点"
+              ],
+              [
+                "instance_of",
+                "本次回家",
+                "由约定起点出发"
+              ]
+            ]
+          }
+        }
+      },
+      "different-context-only": {
+        "version": 1,
+        "id": 1208757656,
+        "kind": "ack",
+        "fields": {
+          "context": 10001,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "during",
+                "海滨本次行程",
+                "本次出发地的当地民用日"
+              ]
+            ]
+          }
+        }
+      },
+      "definition-alone-is-not-evidence": {
+        "version": 1,
+        "id": 3803111821,
+        "kind": "ack",
+        "fields": {
+          "context": 10001,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "during",
+                "海滨本次行程",
+                "本次出发地的当地民用日"
+              ],
+              [
+                "happens",
+                "海滨本次行程"
+              ],
+              [
+                "instance_of",
+                "海滨本次行程",
+                "实际往返行程"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "03-15": {
+      "receipt": {
+        "version": 1,
+        "id": 2637862842,
+        "kind": "ack",
+        "fields": {
+          "context": 10003,
+          "value": {
+            "act": "define",
+            "definition_digest": "d082c3db29e2f0f65a96ad44d01af0c23874cb956489befa93f1421cb945386b"
+          },
+          "state": "definition-checked"
+        }
+      },
+      "fits-agreed-definition": {
+        "version": 1,
+        "id": 3163720872,
+        "kind": "ack",
+        "fields": {
+          "context": 10004,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "loc:0",
+              "loc:1",
+              "loc:2",
+              "loc:3",
+              "loc:4",
+              "loc:5"
+            ]
+          }
+        }
+      },
+      "category-refuted": {
+        "version": 1,
+        "id": 2003136256,
+        "kind": "ack",
+        "fields": {
+          "context": 10004,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "loc:0"
+            ]
+          }
+        }
+      },
+      "conflicting-category": {
+        "version": 1,
+        "id": 1728534628,
+        "kind": "ack",
+        "fields": {
+          "context": 10004,
+          "state": "both",
+          "value": {
+            "state": "both",
+            "support": [
+              "loc:0",
+              "loc:1",
+              "loc:2",
+              "loc:3",
+              "loc:4",
+              "loc:5"
+            ],
+            "refute": [
+              "loc:6"
+            ]
+          }
+        }
+      },
+      "category-alone": {
+        "version": 1,
+        "id": 3971018310,
+        "kind": "ack",
+        "fields": {
+          "context": 10004,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "happens",
+                "本案实际初诊"
+              ],
+              [
+                "happens",
+                "预约号甲的本次回访"
+              ],
+              [
+                "has_step",
+                "所指病案",
+                "本案实际初诊"
+              ],
+              [
+                "has_step",
+                "所指病案",
+                "预约号甲的本次回访"
+              ]
+            ]
+          }
+        }
+      },
+      "last-required-evidence-missing": {
+        "version": 1,
+        "id": 20259779,
+        "kind": "ack",
+        "fields": {
+          "context": 10004,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        }
+      },
+      "different-context-only": {
+        "version": 1,
+        "id": 2394492368,
+        "kind": "ack",
+        "fields": {
+          "context": 10004,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        }
+      },
+      "definition-alone-is-not-evidence": {
+        "version": 1,
+        "id": 2723058052,
+        "kind": "ack",
+        "fields": {
+          "context": 10004,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "happens",
+                "本案实际初诊"
+              ],
+              [
+                "happens",
+                "预约号甲的本次回访"
+              ],
+              [
+                "has_step",
+                "所指病案",
+                "本案实际初诊"
+              ],
+              [
+                "has_step",
+                "所指病案",
+                "预约号甲的本次回访"
+              ],
+              [
+                "instance_of",
+                "预约号甲的本次回访",
+                "实际医疗回访"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "04-15": {
+      "receipt": {
+        "version": 1,
+        "id": 2735425516,
+        "kind": "ack",
+        "fields": {
+          "context": 10006,
+          "value": {
+            "act": "define",
+            "definition_digest": "212d790d60ae0b3bd4a55f8569716f7848cfd8ec5dc1ff07f8b5576cfad54401"
+          },
+          "state": "definition-checked"
+        }
+      },
+      "fits-agreed-definition": {
+        "version": 1,
+        "id": 2840682575,
+        "kind": "ack",
+        "fields": {
+          "context": 10007,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "loc:0",
+              "loc:1",
+              "loc:2",
+              "loc:3",
+              "loc:4",
+              "loc:5",
+              "loc:6",
+              "loc:7"
+            ]
+          }
+        }
+      },
+      "category-refuted": {
+        "version": 1,
+        "id": 1712270430,
+        "kind": "ack",
+        "fields": {
+          "context": 10007,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "loc:0"
+            ]
+          }
+        }
+      },
+      "conflicting-category": {
+        "version": 1,
+        "id": 2169078657,
+        "kind": "ack",
+        "fields": {
+          "context": 10007,
+          "state": "both",
+          "value": {
+            "state": "both",
+            "support": [
+              "loc:0",
+              "loc:1",
+              "loc:2",
+              "loc:3",
+              "loc:4",
+              "loc:5",
+              "loc:6",
+              "loc:7"
+            ],
+            "refute": [
+              "loc:8"
+            ]
+          }
+        }
+      },
+      "category-alone": {
+        "version": 1,
+        "id": 3661719107,
+        "kind": "ack",
+        "fields": {
+          "context": 10007,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "before",
+                "所指实际转出",
+                "所指实际到账"
+              ],
+              [
+                "during",
+                "所指实际到账",
+                "约定账本之后的月份"
+              ],
+              [
+                "during",
+                "所指实际转出",
+                "约定账本上一个月"
+              ],
+              [
+                "happens",
+                "所指实际到账"
+              ],
+              [
+                "happens",
+                "所指实际转出"
+              ],
+              [
+                "patient_of",
+                "该合同预付款甲",
+                "所指实际到账"
+              ],
+              [
+                "patient_of",
+                "该合同预付款甲",
+                "所指实际转出"
+              ]
+            ]
+          }
+        }
+      },
+      "last-required-evidence-missing": {
+        "version": 1,
+        "id": 2961577892,
+        "kind": "ack",
+        "fields": {
+          "context": 10007,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "before",
+                "所指实际转出",
+                "所指实际到账"
+              ]
+            ]
+          }
+        }
+      },
+      "different-context-only": {
+        "version": 1,
+        "id": 1841661189,
+        "kind": "ack",
+        "fields": {
+          "context": 10007,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "happens",
+                "所指实际到账"
+              ]
+            ]
+          }
+        }
+      },
+      "definition-alone-is-not-evidence": {
+        "version": 1,
+        "id": 3926428385,
+        "kind": "ack",
+        "fields": {
+          "context": 10007,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "before",
+                "所指实际转出",
+                "所指实际到账"
+              ],
+              [
+                "during",
+                "所指实际到账",
+                "约定账本之后的月份"
+              ],
+              [
+                "during",
+                "所指实际转出",
+                "约定账本上一个月"
+              ],
+              [
+                "happens",
+                "所指实际到账"
+              ],
+              [
+                "happens",
+                "所指实际转出"
+              ],
+              [
+                "instance_of",
+                "该合同预付款甲",
+                "预付款"
+              ],
+              [
+                "patient_of",
+                "该合同预付款甲",
+                "所指实际到账"
+              ],
+              [
+                "patient_of",
+                "该合同预付款甲",
+                "所指实际转出"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "05-15": {
+      "receipt": {
+        "version": 1,
+        "id": 3941269349,
+        "kind": "ack",
+        "fields": {
+          "context": 10009,
+          "value": {
+            "act": "define",
+            "definition_digest": "27abf62f13f3217a1f558517415f79734f8f62f936a7033f53318b212a0aaff9"
+          },
+          "state": "definition-checked"
+        }
+      },
+      "fits-agreed-definition": {
+        "version": 1,
+        "id": 1843082559,
+        "kind": "ack",
+        "fields": {
+          "context": 10010,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "loc:0",
+              "loc:1",
+              "loc:2",
+              "loc:3",
+              "loc:4",
+              "loc:5",
+              "loc:6"
+            ]
+          }
+        }
+      },
+      "category-refuted": {
+        "version": 1,
+        "id": 829367148,
+        "kind": "ack",
+        "fields": {
+          "context": 10010,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "loc:0"
+            ]
+          }
+        }
+      },
+      "conflicting-category": {
+        "version": 1,
+        "id": 1708221408,
+        "kind": "ack",
+        "fields": {
+          "context": 10010,
+          "state": "both",
+          "value": {
+            "state": "both",
+            "support": [
+              "loc:0",
+              "loc:1",
+              "loc:2",
+              "loc:3",
+              "loc:4",
+              "loc:5",
+              "loc:6"
+            ],
+            "refute": [
+              "loc:7"
+            ]
+          }
+        }
+      },
+      "category-alone": {
+        "version": 1,
+        "id": 3622532281,
+        "kind": "ack",
+        "fields": {
+          "context": 10010,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "happens",
+                "温度探针告警甲"
+              ]
+            ]
+          }
+        }
+      },
+      "last-required-evidence-missing": {
+        "version": 1,
+        "id": 2561465249,
+        "kind": "ack",
+        "fields": {
+          "context": 10010,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        }
+      },
+      "different-context-only": {
+        "version": 1,
+        "id": 3724054195,
+        "kind": "ack",
+        "fields": {
+          "context": 10010,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "instance_of",
+                "本次恢复",
+                "系统自动恢复事件"
+              ]
+            ]
+          }
+        }
+      },
+      "definition-alone-is-not-evidence": {
+        "version": 1,
+        "id": 1326079532,
+        "kind": "ack",
+        "fields": {
+          "context": 10010,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "happens",
+                "温度探针告警甲"
+              ],
+              [
+                "instance_of",
+                "温度探针告警甲",
+                "实际告警"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "06-15": {
+      "receipt": {
+        "version": 1,
+        "id": 339544857,
+        "kind": "ack",
+        "fields": {
+          "context": 10012,
+          "value": {
+            "act": "define",
+            "definition_digest": "4b0455610eebc57fad85dbef0572e7ec45aeb4b425cd76a117f76b6317fd6c5f"
+          },
+          "state": "definition-checked"
+        }
+      },
+      "fits-agreed-definition": {
+        "version": 1,
+        "id": 3141799124,
+        "kind": "ack",
+        "fields": {
+          "context": 10013,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "loc:0",
+              "loc:1",
+              "loc:2",
+              "loc:3",
+              "loc:4",
+              "loc:5",
+              "loc:6",
+              "loc:7"
+            ]
+          }
+        }
+      },
+      "category-refuted": {
+        "version": 1,
+        "id": 405785632,
+        "kind": "ack",
+        "fields": {
+          "context": 10013,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "loc:0"
+            ]
+          }
+        }
+      },
+      "conflicting-category": {
+        "version": 1,
+        "id": 1353179245,
+        "kind": "ack",
+        "fields": {
+          "context": 10013,
+          "state": "both",
+          "value": {
+            "state": "both",
+            "support": [
+              "loc:0",
+              "loc:1",
+              "loc:2",
+              "loc:3",
+              "loc:4",
+              "loc:5",
+              "loc:6",
+              "loc:7"
+            ],
+            "refute": [
+              "loc:8"
+            ]
+          }
+        }
+      },
+      "category-alone": {
+        "version": 1,
+        "id": 1190651904,
+        "kind": "ack",
+        "fields": {
+          "context": 10013,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "before",
+                "实验甲第一测次",
+                "该批次实际混合"
+              ],
+              [
+                "completed",
+                "该批读数顺位已核验"
+              ],
+              [
+                "happens",
+                "实验甲第一测次"
+              ],
+              [
+                "happens",
+                "该批次实际混合"
+              ],
+              [
+                "has_step",
+                "该实验批次",
+                "实验甲第一测次"
+              ],
+              [
+                "has_step",
+                "该实验批次",
+                "该批次实际混合"
+              ],
+              [
+                "measured",
+                "实验甲第一测次",
+                "该批实际读数顺位",
+                1,
+                "位"
+              ]
+            ]
+          }
+        }
+      },
+      "last-required-evidence-missing": {
+        "version": 1,
+        "id": 88126176,
+        "kind": "ack",
+        "fields": {
+          "context": 10013,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "before",
+                "实验甲第一测次",
+                "该批次实际混合"
+              ]
+            ]
+          }
+        }
+      },
+      "different-context-only": {
+        "version": 1,
+        "id": 3038658826,
+        "kind": "ack",
+        "fields": {
+          "context": 10013,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "measured",
+                "实验甲第一测次",
+                "该批实际读数顺位",
+                1,
+                "位"
+              ]
+            ]
+          }
+        }
+      },
+      "definition-alone-is-not-evidence": {
+        "version": 1,
+        "id": 3110805267,
+        "kind": "ack",
+        "fields": {
+          "context": 10013,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "before",
+                "实验甲第一测次",
+                "该批次实际混合"
+              ],
+              [
+                "completed",
+                "该批读数顺位已核验"
+              ],
+              [
+                "happens",
+                "实验甲第一测次"
+              ],
+              [
+                "happens",
+                "该批次实际混合"
+              ],
+              [
+                "has_step",
+                "该实验批次",
+                "实验甲第一测次"
+              ],
+              [
+                "has_step",
+                "该实验批次",
+                "该批次实际混合"
+              ],
+              [
+                "instance_of",
+                "实验甲第一测次",
+                "实际读数"
+              ],
+              [
+                "measured",
+                "实验甲第一测次",
+                "该批实际读数顺位",
+                1,
+                "位"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "09-15": {
+      "receipt": {
+        "version": 1,
+        "id": 3005237310,
+        "kind": "ack",
+        "fields": {
+          "context": 10015,
+          "value": {
+            "act": "define",
+            "definition_digest": "8bad77cbd063da43443eebdc0ae7b7f1f3922927bf25b6fc0e548c7200170481"
+          },
+          "state": "definition-checked"
+        }
+      },
+      "fits-agreed-definition": {
+        "version": 1,
+        "id": 1662832451,
+        "kind": "ack",
+        "fields": {
+          "context": 10016,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "loc:0",
+              "loc:1",
+              "loc:2",
+              "loc:3",
+              "loc:4"
+            ]
+          }
+        }
+      },
+      "category-refuted": {
+        "version": 1,
+        "id": 3720175293,
+        "kind": "ack",
+        "fields": {
+          "context": 10016,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "loc:0"
+            ]
+          }
+        }
+      },
+      "conflicting-category": {
+        "version": 1,
+        "id": 1249505594,
+        "kind": "ack",
+        "fields": {
+          "context": 10016,
+          "state": "both",
+          "value": {
+            "state": "both",
+            "support": [
+              "loc:0",
+              "loc:1",
+              "loc:2",
+              "loc:3",
+              "loc:4"
+            ],
+            "refute": [
+              "loc:5"
+            ]
+          }
+        }
+      },
+      "category-alone": {
+        "version": 1,
+        "id": 2092875808,
+        "kind": "ack",
+        "fields": {
+          "context": 10016,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "agent_of",
+                "所指分包方",
+                "账册中记录的甲分包"
+              ],
+              [
+                "authorized",
+                "所指分包方",
+                "执行前批准的分包",
+                "账册中记录的甲分包"
+              ],
+              [
+                "happens",
+                "账册中记录的甲分包"
+              ],
+              [
+                "part_of",
+                "账册中记录的甲分包",
+                "所指正式合同"
+              ]
+            ]
+          }
+        }
+      },
+      "last-required-evidence-missing": {
+        "version": 1,
+        "id": 750683909,
+        "kind": "ack",
+        "fields": {
+          "context": 10016,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "authorized",
+                "所指分包方",
+                "执行前批准的分包",
+                "账册中记录的甲分包"
+              ]
+            ]
+          }
+        }
+      },
+      "different-context-only": {
+        "version": 1,
+        "id": 3664674415,
+        "kind": "ack",
+        "fields": {
+          "context": 10016,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "authorized",
+                "所指分包方",
+                "执行前批准的分包",
+                "账册中记录的甲分包"
+              ]
+            ]
+          }
+        }
+      },
+      "definition-alone-is-not-evidence": {
+        "version": 1,
+        "id": 2233485259,
+        "kind": "ack",
+        "fields": {
+          "context": 10016,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "agent_of",
+                "所指分包方",
+                "账册中记录的甲分包"
+              ],
+              [
+                "authorized",
+                "所指分包方",
+                "执行前批准的分包",
+                "账册中记录的甲分包"
+              ],
+              [
+                "happens",
+                "账册中记录的甲分包"
+              ],
+              [
+                "instance_of",
+                "账册中记录的甲分包",
+                "实际分包活动"
+              ],
+              [
+                "part_of",
+                "账册中记录的甲分包",
+                "所指正式合同"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "10-15": {
+      "receipt": {
+        "version": 1,
+        "id": 2610435672,
+        "kind": "ack",
+        "fields": {
+          "context": 10018,
+          "value": {
+            "act": "define",
+            "definition_digest": "2a5a1e0981a9e22dd65b2f8546a6c8da926db92922bb8cc4054441809b4da1a4"
+          },
+          "state": "definition-checked"
+        }
+      },
+      "fits-agreed-definition": {
+        "version": 1,
+        "id": 517351916,
+        "kind": "ack",
+        "fields": {
+          "context": 10019,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "loc:0",
+              "loc:1",
+              "loc:2",
+              "loc:3",
+              "loc:4",
+              "loc:5",
+              "loc:6",
+              "loc:7"
+            ]
+          }
+        }
+      },
+      "category-refuted": {
+        "version": 1,
+        "id": 327163310,
+        "kind": "ack",
+        "fields": {
+          "context": 10019,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "loc:0"
+            ]
+          }
+        }
+      },
+      "conflicting-category": {
+        "version": 1,
+        "id": 149974956,
+        "kind": "ack",
+        "fields": {
+          "context": 10019,
+          "state": "both",
+          "value": {
+            "state": "both",
+            "support": [
+              "loc:0",
+              "loc:1",
+              "loc:2",
+              "loc:3",
+              "loc:4",
+              "loc:5",
+              "loc:6",
+              "loc:7"
+            ],
+            "refute": [
+              "loc:8"
+            ]
+          }
+        }
+      },
+      "category-alone": {
+        "version": 1,
+        "id": 2608098011,
+        "kind": "ack",
+        "fields": {
+          "context": 10019,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "happens",
+                "茶地上一当地日降雨"
+              ],
+              [
+                "located",
+                "茶地上一当地日降雨",
+                "所指茶地"
+              ]
+            ]
+          }
+        }
+      },
+      "last-required-evidence-missing": {
+        "version": 1,
+        "id": 1989224403,
+        "kind": "ack",
+        "fields": {
+          "context": 10019,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "before",
+                "茶地上一当地日降雨",
+                "本次采摘"
+              ]
+            ]
+          }
+        }
+      },
+      "different-context-only": {
+        "version": 1,
+        "id": 931498981,
+        "kind": "ack",
+        "fields": {
+          "context": 10019,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "during",
+                "本次采摘",
+                "经核定的雨后次日清晨"
+              ]
+            ]
+          }
+        }
+      },
+      "definition-alone-is-not-evidence": {
+        "version": 1,
+        "id": 1493696005,
+        "kind": "ack",
+        "fields": {
+          "context": 10019,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "happens",
+                "茶地上一当地日降雨"
+              ],
+              [
+                "instance_of",
+                "东坡茶小批甲",
+                "实际采出茶批"
+              ],
+              [
+                "located",
+                "茶地上一当地日降雨",
+                "所指茶地"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "11-15": {
+      "receipt": {
+        "version": 1,
+        "id": 777766521,
+        "kind": "ack",
+        "fields": {
+          "context": 10021,
+          "value": {
+            "act": "define",
+            "definition_digest": "526d72a75a422c40680f76fc17adea51df1b98979dbb341fc7f51bdd3be9a20d"
+          },
+          "state": "definition-checked"
+        }
+      },
+      "fits-agreed-definition": {
+        "version": 1,
+        "id": 2226777364,
+        "kind": "ack",
+        "fields": {
+          "context": 10022,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "loc:0",
+              "loc:1",
+              "loc:2",
+              "loc:3",
+              "loc:4",
+              "loc:5",
+              "loc:6",
+              "loc:7",
+              "loc:8",
+              "loc:9"
+            ]
+          }
+        }
+      },
+      "category-refuted": {
+        "version": 1,
+        "id": 769184730,
+        "kind": "ack",
+        "fields": {
+          "context": 10022,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "loc:0"
+            ]
+          }
+        }
+      },
+      "conflicting-category": {
+        "version": 1,
+        "id": 4182524672,
+        "kind": "ack",
+        "fields": {
+          "context": 10022,
+          "state": "both",
+          "value": {
+            "state": "both",
+            "support": [
+              "loc:0",
+              "loc:1",
+              "loc:2",
+              "loc:3",
+              "loc:4",
+              "loc:5",
+              "loc:6",
+              "loc:7",
+              "loc:8",
+              "loc:9"
+            ],
+            "refute": [
+              "loc:10"
+            ]
+          }
+        }
+      },
+      "category-alone": {
+        "version": 1,
+        "id": 3142164837,
+        "kind": "ack",
+        "fields": {
+          "context": 10022,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "completed",
+                "乙周整理"
+              ],
+              [
+                "completed",
+                "甲周整理"
+              ],
+              [
+                "completed",
+                "该安排观测周名册核完"
+              ],
+              [
+                "during",
+                "乙周整理",
+                "乙周"
+              ],
+              [
+                "during",
+                "乙周整理",
+                "甲周"
+              ],
+              [
+                "during",
+                "甲周整理",
+                "乙周"
+              ],
+              [
+                "during",
+                "甲周整理",
+                "甲周"
+              ],
+              [
+                "has_step",
+                "办公室整理安排甲",
+                "乙周整理"
+              ],
+              [
+                "has_step",
+                "办公室整理安排甲",
+                "甲周整理"
+              ]
+            ]
+          }
+        }
+      },
+      "last-required-evidence-missing": {
+        "version": 1,
+        "id": 3098699515,
+        "kind": "ack",
+        "fields": {
+          "context": 10022,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "during",
+                "乙周整理",
+                "甲周"
+              ]
+            ]
+          }
+        }
+      },
+      "different-context-only": {
+        "version": 1,
+        "id": 1782178826,
+        "kind": "ack",
+        "fields": {
+          "context": 10022,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "completed",
+                "乙周整理"
+              ]
+            ]
+          }
+        }
+      },
+      "definition-alone-is-not-evidence": {
+        "version": 1,
+        "id": 102240813,
+        "kind": "ack",
+        "fields": {
+          "context": 10022,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "completed",
+                "乙周整理"
+              ],
+              [
+                "completed",
+                "甲周整理"
+              ],
+              [
+                "completed",
+                "该安排观测周名册核完"
+              ],
+              [
+                "during",
+                "乙周整理",
+                "乙周"
+              ],
+              [
+                "during",
+                "乙周整理",
+                "甲周"
+              ],
+              [
+                "during",
+                "甲周整理",
+                "乙周"
+              ],
+              [
+                "during",
+                "甲周整理",
+                "甲周"
+              ],
+              [
+                "has_step",
+                "办公室整理安排甲",
+                "乙周整理"
+              ],
+              [
+                "has_step",
+                "办公室整理安排甲",
+                "甲周整理"
+              ],
+              [
+                "instance_of",
+                "办公室整理安排甲",
+                "集中整理安排"
+              ]
+            ]
+          }
+        }
+      },
+      "scope-refusal": {
+        "version": 1,
+        "id": 3567828018,
+        "kind": "error",
+        "fields": {
+          "context": 10022,
+          "detail": "domain-mismatch"
+        }
+      }
+    },
+    "12-15": {
+      "receipt": {
+        "version": 1,
+        "id": 3850274951,
+        "kind": "ack",
+        "fields": {
+          "context": 10024,
+          "value": {
+            "act": "define",
+            "definition_digest": "bb24e145655c87b0d66c6d671d5bb8119aecc1f9bd8d5850aca6054496581961"
+          },
+          "state": "definition-checked"
+        }
+      },
+      "fits-agreed-definition": {
+        "version": 1,
+        "id": 409354929,
+        "kind": "ack",
+        "fields": {
+          "context": 10025,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "loc:0",
+              "loc:1",
+              "loc:2",
+              "loc:3",
+              "loc:4"
+            ]
+          }
+        }
+      },
+      "category-refuted": {
+        "version": 1,
+        "id": 300566146,
+        "kind": "ack",
+        "fields": {
+          "context": 10025,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "loc:0"
+            ]
+          }
+        }
+      },
+      "conflicting-category": {
+        "version": 1,
+        "id": 1388368306,
+        "kind": "ack",
+        "fields": {
+          "context": 10025,
+          "state": "both",
+          "value": {
+            "state": "both",
+            "support": [
+              "loc:0",
+              "loc:1",
+              "loc:2",
+              "loc:3",
+              "loc:4"
+            ],
+            "refute": [
+              "loc:5"
+            ]
+          }
+        }
+      },
+      "category-alone": {
+        "version": 1,
+        "id": 1938619031,
+        "kind": "ack",
+        "fields": {
+          "context": 10025,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "completed",
+                "本窗前昼夜观察已经结束"
+              ],
+              [
+                "participant_in",
+                "本窗前识别的甲猫",
+                "本轮窗前夜查"
+              ],
+              [
+                "participant_in",
+                "本窗前识别的甲猫",
+                "本轮窗前日查乙"
+              ],
+              [
+                "participant_in",
+                "本窗前识别的甲猫",
+                "本轮窗前日查甲"
+              ]
+            ]
+          }
+        }
+      },
+      "last-required-evidence-missing": {
+        "version": 1,
+        "id": 2935414317,
+        "kind": "ack",
+        "fields": {
+          "context": 10025,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "participant_in",
+                "本窗前识别的甲猫",
+                "本轮窗前日查乙"
+              ]
+            ]
+          }
+        }
+      },
+      "different-context-only": {
+        "version": 1,
+        "id": 3067244967,
+        "kind": "ack",
+        "fields": {
+          "context": 10025,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "participant_in",
+                "本窗前识别的甲猫",
+                "本轮窗前夜查"
+              ]
+            ]
+          }
+        }
+      },
+      "definition-alone-is-not-evidence": {
+        "version": 1,
+        "id": 4267451855,
+        "kind": "ack",
+        "fields": {
+          "context": 10025,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "completed",
+                "本窗前昼夜观察已经结束"
+              ],
+              [
+                "instance_of",
+                "本窗前识别的甲猫",
+                "猫"
+              ],
+              [
+                "participant_in",
+                "本窗前识别的甲猫",
+                "本轮窗前夜查"
+              ],
+              [
+                "participant_in",
+                "本窗前识别的甲猫",
+                "本轮窗前日查乙"
+              ],
+              [
+                "participant_in",
+                "本窗前识别的甲猫",
+                "本轮窗前日查甲"
+              ]
+            ]
+          }
+        }
+      },
+      "scope-refusal": {
+        "version": 1,
+        "id": 382241902,
+        "kind": "error",
+        "fields": {
+          "context": 10025,
+          "detail": "domain-mismatch"
+        }
+      }
+    },
+    "02-08": {
+      "receipt": {
+        "version": 1,
+        "id": 2390254894,
+        "kind": "ack",
+        "fields": {
+          "context": 10027,
+          "value": {
+            "act": "request"
+          },
+          "state": "received"
+        }
+      },
+      "same-target-completed": {
+        "version": 1,
+        "id": 1514365804,
+        "kind": "ack",
+        "fields": {
+          "context": 10028,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "evidence:1",
+              "evidence:2",
+              "evidence:3"
+            ]
+          }
+        }
+      },
+      "explicitly-not-done": {
+        "version": 1,
+        "id": 2877054664,
+        "kind": "ack",
+        "fields": {
+          "context": 10028,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "evidence:1"
+            ]
+          }
+        }
+      },
+      "conflicting-execution": {
+        "version": 1,
+        "id": 1286393640,
+        "kind": "ack",
+        "fields": {
+          "context": 10028,
+          "state": "both",
+          "value": {
+            "state": "both",
+            "support": [
+              "evidence:1",
+              "evidence:2",
+              "evidence:3"
+            ],
+            "refute": [
+              "evidence:4"
+            ]
+          }
+        }
+      },
+      "planned-only": {
+        "version": 1,
+        "id": 640901534,
+        "kind": "ack",
+        "fields": {
+          "context": 10028,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "happens",
+                "该旅客本次下车"
+              ]
+            ]
+          }
+        }
+      },
+      "other-target": {
+        "version": 1,
+        "id": 4215089695,
+        "kind": "ack",
+        "fields": {
+          "context": 10028,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "located",
+                "该旅客本次下车",
+                "本车当前下一停站"
+              ]
+            ]
+          }
+        }
+      },
+      "receipt-only": {
+        "version": 1,
+        "id": 3443461361,
+        "kind": "ack",
+        "fields": {
+          "context": 10028,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "agent_of",
+                "受话旅客",
+                "该旅客本次下车"
+              ],
+              [
+                "happens",
+                "该旅客本次下车"
+              ],
+              [
+                "located",
+                "该旅客本次下车",
+                "本车当前下一停站"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "03-08": {
+      "receipt": {
+        "version": 1,
+        "id": 2685627562,
+        "kind": "ack",
+        "fields": {
+          "context": 10030,
+          "value": {
+            "act": "request"
+          },
+          "state": "received"
+        }
+      },
+      "same-target-completed": {
+        "version": 1,
+        "id": 544767684,
+        "kind": "ack",
+        "fields": {
+          "context": 10031,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "evidence:1",
+              "evidence:2",
+              "evidence:3",
+              "evidence:4"
+            ]
+          }
+        }
+      },
+      "explicitly-not-done": {
+        "version": 1,
+        "id": 1622247342,
+        "kind": "ack",
+        "fields": {
+          "context": 10031,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "evidence:1"
+            ]
+          }
+        }
+      },
+      "conflicting-execution": {
+        "version": 1,
+        "id": 1943015763,
+        "kind": "ack",
+        "fields": {
+          "context": 10031,
+          "state": "both",
+          "value": {
+            "state": "both",
+            "support": [
+              "evidence:1",
+              "evidence:2",
+              "evidence:3",
+              "evidence:4"
+            ],
+            "refute": [
+              "evidence:5"
+            ]
+          }
+        }
+      },
+      "planned-only": {
+        "version": 1,
+        "id": 2909216228,
+        "kind": "ack",
+        "fields": {
+          "context": 10031,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "happens",
+                "本次预约实际改期"
+              ]
+            ]
+          }
+        }
+      },
+      "other-target": {
+        "version": 1,
+        "id": 3072821744,
+        "kind": "ack",
+        "fields": {
+          "context": 10031,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "result_of",
+                "改期后的同一预约",
+                "本次预约实际改期"
+              ]
+            ]
+          }
+        }
+      },
+      "receipt-only": {
+        "version": 1,
+        "id": 4227630538,
+        "kind": "ack",
+        "fields": {
+          "context": 10031,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "happens",
+                "本次预约实际改期"
+              ],
+              [
+                "patient_of",
+                "该号码原预约",
+                "本次预约实际改期"
+              ],
+              [
+                "result_of",
+                "改期后的同一预约",
+                "本次预约实际改期"
+              ],
+              [
+                "scheduled_for",
+                "改期后的同一预约",
+                "双方确认的周五"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "04-08": {
+      "receipt": {
+        "version": 1,
+        "id": 2665507112,
+        "kind": "ack",
+        "fields": {
+          "context": 10033,
+          "value": {
+            "act": "request"
+          },
+          "state": "received"
+        }
+      },
+      "same-target-completed": {
+        "version": 1,
+        "id": 1938118115,
+        "kind": "ack",
+        "fields": {
+          "context": 10034,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "evidence:1",
+              "evidence:2",
+              "evidence:3"
+            ]
+          }
+        }
+      },
+      "explicitly-not-done": {
+        "version": 1,
+        "id": 224331771,
+        "kind": "ack",
+        "fields": {
+          "context": 10034,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "evidence:1"
+            ]
+          }
+        }
+      },
+      "conflicting-execution": {
+        "version": 1,
+        "id": 2804970174,
+        "kind": "ack",
+        "fields": {
+          "context": 10034,
+          "state": "both",
+          "value": {
+            "state": "both",
+            "support": [
+              "evidence:1",
+              "evidence:2",
+              "evidence:3"
+            ],
+            "refute": [
+              "evidence:4"
+            ]
+          }
+        }
+      },
+      "planned-only": {
+        "version": 1,
+        "id": 2482029883,
+        "kind": "ack",
+        "fields": {
+          "context": 10034,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "happens",
+                "本回单实际发送"
+              ]
+            ]
+          }
+        }
+      },
+      "other-target": {
+        "version": 1,
+        "id": 3960479224,
+        "kind": "ack",
+        "fields": {
+          "context": 10034,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "deliver",
+                "本次受托人",
+                "本笔账电子回单",
+                "本账负责会计"
+              ]
+            ]
+          }
+        }
+      },
+      "receipt-only": {
+        "version": 1,
+        "id": 902830805,
+        "kind": "ack",
+        "fields": {
+          "context": 10034,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "deliver",
+                "本次受托人",
+                "本笔账电子回单",
+                "本账负责会计"
+              ],
+              [
+                "happens",
+                "本回单实际发送"
+              ],
+              [
+                "patient_of",
+                "本笔账电子回单",
+                "本回单实际发送"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "05-08": {
+      "receipt": {
+        "version": 1,
+        "id": 1994285038,
+        "kind": "ack",
+        "fields": {
+          "context": 10036,
+          "value": {
+            "act": "request"
+          },
+          "state": "received"
+        }
+      },
+      "same-target-completed": {
+        "version": 1,
+        "id": 3391637285,
+        "kind": "ack",
+        "fields": {
+          "context": 10037,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "evidence:1",
+              "evidence:2",
+              "evidence:3",
+              "evidence:4"
+            ]
+          }
+        }
+      },
+      "explicitly-not-done": {
+        "version": 1,
+        "id": 105130262,
+        "kind": "ack",
+        "fields": {
+          "context": 10037,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "evidence:1"
+            ]
+          }
+        }
+      },
+      "conflicting-execution": {
+        "version": 1,
+        "id": 1687907980,
+        "kind": "ack",
+        "fields": {
+          "context": 10037,
+          "state": "both",
+          "value": {
+            "state": "both",
+            "support": [
+              "evidence:1",
+              "evidence:2",
+              "evidence:3",
+              "evidence:4"
+            ],
+            "refute": [
+              "evidence:5"
+            ]
+          }
+        }
+      },
+      "planned-only": {
+        "version": 1,
+        "id": 3075324464,
+        "kind": "ack",
+        "fields": {
+          "context": 10037,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "happens",
+                "本工作区实际恢复"
+              ]
+            ]
+          }
+        }
+      },
+      "other-target": {
+        "version": 1,
+        "id": 527418955,
+        "kind": "ack",
+        "fields": {
+          "context": 10037,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "derived_from",
+                "恢复所得工作区",
+                "本机昨天的已确认备份"
+              ]
+            ]
+          }
+        }
+      },
+      "receipt-only": {
+        "version": 1,
+        "id": 1479884836,
+        "kind": "ack",
+        "fields": {
+          "context": 10037,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "derived_from",
+                "恢复所得工作区",
+                "本机昨天的已确认备份"
+              ],
+              [
+                "happens",
+                "本工作区实际恢复"
+              ],
+              [
+                "patient_of",
+                "这台设备的工作区",
+                "本工作区实际恢复"
+              ],
+              [
+                "result_of",
+                "恢复所得工作区",
+                "本工作区实际恢复"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "06-08": {
+      "receipt": {
+        "version": 1,
+        "id": 192071571,
+        "kind": "ack",
+        "fields": {
+          "context": 10039,
+          "value": {
+            "act": "request"
+          },
+          "state": "received"
+        }
+      },
+      "same-target-completed": {
+        "version": 1,
+        "id": 1118454173,
+        "kind": "ack",
+        "fields": {
+          "context": 10040,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "evidence:1",
+              "evidence:2",
+              "evidence:3"
+            ]
+          }
+        }
+      },
+      "explicitly-not-done": {
+        "version": 1,
+        "id": 3698106270,
+        "kind": "ack",
+        "fields": {
+          "context": 10040,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "evidence:1"
+            ]
+          }
+        }
+      },
+      "conflicting-execution": {
+        "version": 1,
+        "id": 1873045370,
+        "kind": "ack",
+        "fields": {
+          "context": 10040,
+          "state": "both",
+          "value": {
+            "state": "both",
+            "support": [
+              "evidence:1",
+              "evidence:2",
+              "evidence:3"
+            ],
+            "refute": [
+              "evidence:4"
+            ]
+          }
+        }
+      },
+      "planned-only": {
+        "version": 1,
+        "id": 313925138,
+        "kind": "ack",
+        "fields": {
+          "context": 10040,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "happens",
+                "原始读数只读标记生效"
+              ]
+            ]
+          }
+        }
+      },
+      "other-target": {
+        "version": 1,
+        "id": 1552917411,
+        "kind": "ack",
+        "fields": {
+          "context": 10040,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "changes_state",
+                "原始读数只读标记生效",
+                "本次原始读数文件",
+                "原访问状态",
+                "只读"
+              ]
+            ]
+          }
+        }
+      },
+      "receipt-only": {
+        "version": 1,
+        "id": 2617476370,
+        "kind": "ack",
+        "fields": {
+          "context": 10040,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "changes_state",
+                "原始读数只读标记生效",
+                "本次原始读数文件",
+                "原访问状态",
+                "只读"
+              ],
+              [
+                "happens",
+                "原始读数只读标记生效"
+              ],
+              [
+                "patient_of",
+                "本次原始读数文件",
+                "原始读数只读标记生效"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "08-08": {
+      "receipt": {
+        "version": 1,
+        "id": 3555898717,
+        "kind": "ack",
+        "fields": {
+          "context": 10042,
+          "value": {
+            "act": "request"
+          },
+          "state": "received"
+        }
+      },
+      "same-target-completed": {
+        "version": 1,
+        "id": 3798428226,
+        "kind": "ack",
+        "fields": {
+          "context": 10043,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "evidence:1",
+              "evidence:2",
+              "evidence:3"
+            ]
+          }
+        }
+      },
+      "explicitly-not-done": {
+        "version": 1,
+        "id": 2984248095,
+        "kind": "ack",
+        "fields": {
+          "context": 10043,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "evidence:1"
+            ]
+          }
+        }
+      },
+      "conflicting-execution": {
+        "version": 1,
+        "id": 592563867,
+        "kind": "ack",
+        "fields": {
+          "context": 10043,
+          "state": "both",
+          "value": {
+            "state": "both",
+            "support": [
+              "evidence:1",
+              "evidence:2",
+              "evidence:3"
+            ],
+            "refute": [
+              "evidence:4"
+            ]
+          }
+        }
+      },
+      "planned-only": {
+        "version": 1,
+        "id": 4266383824,
+        "kind": "ack",
+        "fields": {
+          "context": 10043,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "happens",
+                "本答卷答案实际落笔"
+              ]
+            ]
+          }
+        }
+      },
+      "other-target": {
+        "version": 1,
+        "id": 3064066917,
+        "kind": "ack",
+        "fields": {
+          "context": 10043,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "located",
+                "本答卷答案实际落笔",
+                "指定答卷第二页"
+              ]
+            ]
+          }
+        }
+      },
+      "receipt-only": {
+        "version": 1,
+        "id": 1436389162,
+        "kind": "ack",
+        "fields": {
+          "context": 10043,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "happens",
+                "本答卷答案实际落笔"
+              ],
+              [
+                "located",
+                "本答卷答案实际落笔",
+                "指定答卷第二页"
+              ],
+              [
+                "patient_of",
+                "本题所指答案",
+                "本答卷答案实际落笔"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "09-08": {
+      "receipt": {
+        "version": 1,
+        "id": 3672796901,
+        "kind": "ack",
+        "fields": {
+          "context": 10045,
+          "value": {
+            "act": "request"
+          },
+          "state": "received"
+        }
+      },
+      "same-target-completed": {
+        "version": 1,
+        "id": 815075855,
+        "kind": "ack",
+        "fields": {
+          "context": 10046,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "evidence:1",
+              "evidence:2",
+              "evidence:3",
+              "evidence:4"
+            ]
+          }
+        }
+      },
+      "explicitly-not-done": {
+        "version": 1,
+        "id": 1197042313,
+        "kind": "ack",
+        "fields": {
+          "context": 10046,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "evidence:1"
+            ]
+          }
+        }
+      },
+      "conflicting-execution": {
+        "version": 1,
+        "id": 1125953618,
+        "kind": "ack",
+        "fields": {
+          "context": 10046,
+          "state": "both",
+          "value": {
+            "state": "both",
+            "support": [
+              "evidence:1",
+              "evidence:2",
+              "evidence:3",
+              "evidence:4"
+            ],
+            "refute": [
+              "evidence:5"
+            ]
+          }
+        }
+      },
+      "planned-only": {
+        "version": 1,
+        "id": 1609293224,
+        "kind": "ack",
+        "fields": {
+          "context": 10046,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "happens",
+                "本页签署和附署日期完成"
+              ]
+            ]
+          }
+        }
+      },
+      "other-target": {
+        "version": 1,
+        "id": 1466888881,
+        "kind": "ack",
+        "fields": {
+          "context": 10046,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "listed_in",
+                "该次签署的实际日期",
+                "双方指认本页"
+              ]
+            ]
+          }
+        }
+      },
+      "receipt-only": {
+        "version": 1,
+        "id": 1343811884,
+        "kind": "ack",
+        "fields": {
+          "context": 10046,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "happens",
+                "本页签署和附署日期完成"
+              ],
+              [
+                "listed_in",
+                "该次签署的实际日期",
+                "双方指认本页"
+              ],
+              [
+                "located",
+                "本页签署和附署日期完成",
+                "双方指认本页"
+              ],
+              [
+                "signed_by",
+                "双方指认本页",
+                "受话签署者"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "11-08": {
+      "receipt": {
+        "version": 1,
+        "id": 3053707200,
+        "kind": "ack",
+        "fields": {
+          "context": 10048,
+          "value": {
+            "act": "request"
+          },
+          "state": "received"
+        }
+      },
+      "same-target-completed": {
+        "version": 1,
+        "id": 3579930152,
+        "kind": "ack",
+        "fields": {
+          "context": 10049,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "evidence:1",
+              "evidence:2",
+              "evidence:3",
+              "evidence:4"
+            ]
+          }
+        }
+      },
+      "explicitly-not-done": {
+        "version": 1,
+        "id": 4131969120,
+        "kind": "ack",
+        "fields": {
+          "context": 10049,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "evidence:1"
+            ]
+          }
+        }
+      },
+      "conflicting-execution": {
+        "version": 1,
+        "id": 723483939,
+        "kind": "ack",
+        "fields": {
+          "context": 10049,
+          "state": "both",
+          "value": {
+            "state": "both",
+            "support": [
+              "evidence:1",
+              "evidence:2",
+              "evidence:3",
+              "evidence:4"
+            ],
+            "refute": [
+              "evidence:5"
+            ]
+          }
+        }
+      },
+      "planned-only": {
+        "version": 1,
+        "id": 3645121856,
+        "kind": "ack",
+        "fields": {
+          "context": 10049,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "happens",
+                "所指湿毛巾实际挂起"
+              ]
+            ]
+          }
+        }
+      },
+      "other-target": {
+        "version": 1,
+        "id": 3722502069,
+        "kind": "ack",
+        "fields": {
+          "context": 10049,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "patient_of",
+                "交接时潮湿的毛巾",
+                "所指湿毛巾实际挂起"
+              ]
+            ]
+          }
+        }
+      },
+      "receipt-only": {
+        "version": 1,
+        "id": 3136489404,
+        "kind": "ack",
+        "fields": {
+          "context": 10049,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "happens",
+                "所指湿毛巾实际挂起"
+              ],
+              [
+                "patient_of",
+                "交接时潮湿的毛巾",
+                "所指湿毛巾实际挂起"
+              ],
+              [
+                "result_of",
+                "该毛巾已悬挂",
+                "所指湿毛巾实际挂起"
+              ],
+              [
+                "wet",
+                "交接时潮湿的毛巾"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "03-04": {
+      "receipt": {
+        "version": 1,
+        "id": 556553137,
+        "kind": "ack",
+        "fields": {
+          "context": 10051,
+          "value": {
+            "act": "request"
+          },
+          "state": "received"
+        }
+      },
+      "same-target-completed": {
+        "version": 1,
+        "id": 1272602756,
+        "kind": "ack",
+        "fields": {
+          "context": 10052,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "evidence:1",
+              "evidence:2",
+              "evidence:3"
+            ]
+          }
+        }
+      },
+      "explicitly-not-done": {
+        "version": 1,
+        "id": 1213664122,
+        "kind": "ack",
+        "fields": {
+          "context": 10052,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "evidence:1"
+            ]
+          }
+        }
+      },
+      "conflicting-execution": {
+        "version": 1,
+        "id": 4277273987,
+        "kind": "ack",
+        "fields": {
+          "context": 10052,
+          "state": "both",
+          "value": {
+            "state": "both",
+            "support": [
+              "evidence:1",
+              "evidence:2",
+              "evidence:3"
+            ],
+            "refute": [
+              "evidence:4"
+            ]
+          }
+        }
+      },
+      "planned-only": {
+        "version": 1,
+        "id": 2781741049,
+        "kind": "ack",
+        "fields": {
+          "context": 10052,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "happens",
+                "所指问诊实际改为线上"
+              ]
+            ]
+          }
+        }
+      },
+      "other-target": {
+        "version": 1,
+        "id": 2049855600,
+        "kind": "ack",
+        "fields": {
+          "context": 10052,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "result_of",
+                "此人新线上预约",
+                "所指问诊实际改为线上"
+              ]
+            ]
+          }
+        }
+      },
+      "receipt-only": {
+        "version": 1,
+        "id": 3972158197,
+        "kind": "ack",
+        "fields": {
+          "context": 10052,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "happens",
+                "所指问诊实际改为线上"
+              ],
+              [
+                "patient_of",
+                "此人原问诊预约",
+                "所指问诊实际改为线上"
+              ],
+              [
+                "result_of",
+                "此人新线上预约",
+                "所指问诊实际改为线上"
+              ]
+            ]
+          }
+        }
+      },
+      "guard-without-execution": {
+        "version": 1,
+        "id": 2674577909,
+        "kind": "ack",
+        "fields": {
+          "context": 10052,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "happens",
+                "所指问诊实际改为线上"
+              ],
+              [
+                "patient_of",
+                "此人原问诊预约",
+                "所指问诊实际改为线上"
+              ],
+              [
+                "result_of",
+                "此人新线上预约",
+                "所指问诊实际改为线上"
+              ]
+            ]
+          }
+        }
+      },
+      "trigger-verified": {
+        "version": 1,
+        "id": 3533154606,
+        "kind": "ack",
+        "fields": {
+          "context": 10053,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "guard:0",
+              "guard:1"
+            ]
+          }
+        }
+      },
+      "trigger-explicitly-refuted": {
+        "version": 1,
+        "id": 2872234007,
+        "kind": "ack",
+        "fields": {
+          "context": 10053,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "guard:0"
+            ]
+          }
+        }
+      },
+      "trigger-conflicted": {
+        "version": 1,
+        "id": 2735329397,
+        "kind": "ack",
+        "fields": {
+          "context": 10053,
+          "state": "both",
+          "value": {
+            "state": "both",
+            "support": [
+              "guard:0",
+              "guard:1"
+            ],
+            "refute": [
+              "guard:2"
+            ]
+          }
+        }
+      },
+      "lookalike-only": {
+        "version": 1,
+        "id": 305148298,
+        "kind": "ack",
+        "fields": {
+          "context": 10053,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "happens",
+                "本病例本轮实际发烧"
+              ],
+              [
+                "participant_in",
+                "本病例预约人",
+                "本病例本轮实际发烧"
+              ]
+            ]
+          }
+        }
+      },
+      "executed-without-trigger-proof": {
+        "version": 1,
+        "id": 2673382135,
+        "kind": "ack",
+        "fields": {
+          "context": 10053,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "happens",
+                "本病例本轮实际发烧"
+              ],
+              [
+                "participant_in",
+                "本病例预约人",
+                "本病例本轮实际发烧"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "07-04": {
+      "receipt": {
+        "version": 1,
+        "id": 3663981320,
+        "kind": "ack",
+        "fields": {
+          "context": 10054,
+          "value": {
+            "act": "request"
+          },
+          "state": "received"
+        }
+      },
+      "same-target-completed": {
+        "version": 1,
+        "id": 3343621251,
+        "kind": "ack",
+        "fields": {
+          "context": 10055,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "evidence:1",
+              "evidence:2",
+              "evidence:3"
+            ]
+          }
+        }
+      },
+      "explicitly-not-done": {
+        "version": 1,
+        "id": 2824091780,
+        "kind": "ack",
+        "fields": {
+          "context": 10055,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "evidence:1"
+            ]
+          }
+        }
+      },
+      "conflicting-execution": {
+        "version": 1,
+        "id": 2096735667,
+        "kind": "ack",
+        "fields": {
+          "context": 10055,
+          "state": "both",
+          "value": {
+            "state": "both",
+            "support": [
+              "evidence:1",
+              "evidence:2",
+              "evidence:3"
+            ],
+            "refute": [
+              "evidence:4"
+            ]
+          }
+        }
+      },
+      "planned-only": {
+        "version": 1,
+        "id": 667846949,
+        "kind": "ack",
+        "fields": {
+          "context": 10055,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "happens",
+                "本锅酱汁实际加水"
+              ]
+            ]
+          }
+        }
+      },
+      "other-target": {
+        "version": 1,
+        "id": 156939192,
+        "kind": "ack",
+        "fields": {
+          "context": 10055,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "consumes",
+                "本锅酱汁实际加水",
+                "温度合格的热水",
+                15,
+                "毫升"
+              ]
+            ]
+          }
+        }
+      },
+      "receipt-only": {
+        "version": 1,
+        "id": 4010253561,
+        "kind": "ack",
+        "fields": {
+          "context": 10055,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "consumes",
+                "本锅酱汁实际加水",
+                "温度合格的热水",
+                15,
+                "毫升"
+              ],
+              [
+                "happens",
+                "本锅酱汁实际加水"
+              ],
+              [
+                "patient_of",
+                "本锅酱汁",
+                "本锅酱汁实际加水"
+              ]
+            ]
+          }
+        }
+      },
+      "guard-without-execution": {
+        "version": 1,
+        "id": 172738069,
+        "kind": "ack",
+        "fields": {
+          "context": 10055,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "consumes",
+                "本锅酱汁实际加水",
+                "温度合格的热水",
+                15,
+                "毫升"
+              ],
+              [
+                "happens",
+                "本锅酱汁实际加水"
+              ],
+              [
+                "patient_of",
+                "本锅酱汁",
+                "本锅酱汁实际加水"
+              ]
+            ]
+          }
+        }
+      },
+      "trigger-verified": {
+        "version": 1,
+        "id": 598249299,
+        "kind": "ack",
+        "fields": {
+          "context": 10056,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "guard:0"
+            ]
+          }
+        }
+      },
+      "trigger-explicitly-refuted": {
+        "version": 1,
+        "id": 3992248033,
+        "kind": "ack",
+        "fields": {
+          "context": 10056,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "guard:0"
+            ]
+          }
+        }
+      },
+      "trigger-conflicted": {
+        "version": 1,
+        "id": 536908484,
+        "kind": "ack",
+        "fields": {
+          "context": 10056,
+          "state": "both",
+          "value": {
+            "state": "both",
+            "support": [
+              "guard:0"
+            ],
+            "refute": [
+              "guard:1"
+            ]
+          }
+        }
+      },
+      "lookalike-only": {
+        "version": 1,
+        "id": 3640731099,
+        "kind": "ack",
+        "fields": {
+          "context": 10056,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "instance_of",
+                "本锅酱汁",
+                "本次核验超过约定稠度"
+              ]
+            ]
+          }
+        }
+      },
+      "executed-without-trigger-proof": {
+        "version": 1,
+        "id": 181314189,
+        "kind": "ack",
+        "fields": {
+          "context": 10056,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "instance_of",
+                "本锅酱汁",
+                "本次核验超过约定稠度"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "12-04": {
+      "receipt": {
+        "version": 1,
+        "id": 64434830,
+        "kind": "ack",
+        "fields": {
+          "context": 10057,
+          "value": {
+            "act": "request"
+          },
+          "state": "received"
+        }
+      },
+      "same-target-completed": {
+        "version": 1,
+        "id": 2693311650,
+        "kind": "ack",
+        "fields": {
+          "context": 10058,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "evidence:1",
+              "evidence:2",
+              "evidence:3"
+            ]
+          }
+        }
+      },
+      "explicitly-not-done": {
+        "version": 1,
+        "id": 3551330380,
+        "kind": "ack",
+        "fields": {
+          "context": 10058,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "evidence:1"
+            ]
+          }
+        }
+      },
+      "conflicting-execution": {
+        "version": 1,
+        "id": 1928835674,
+        "kind": "ack",
+        "fields": {
+          "context": 10058,
+          "state": "both",
+          "value": {
+            "state": "both",
+            "support": [
+              "evidence:1",
+              "evidence:2",
+              "evidence:3"
+            ],
+            "refute": [
+              "evidence:4"
+            ]
+          }
+        }
+      },
+      "planned-only": {
+        "version": 1,
+        "id": 3051647165,
+        "kind": "ack",
+        "fields": {
+          "context": 10058,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "happens",
+                "指定楼下店今日实际提早关闭"
+              ]
+            ]
+          }
+        }
+      },
+      "other-target": {
+        "version": 1,
+        "id": 2726772643,
+        "kind": "ack",
+        "fields": {
+          "context": 10058,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "patient_of",
+                "楼下双方指认的店",
+                "指定楼下店今日实际提早关闭"
+              ]
+            ]
+          }
+        }
+      },
+      "receipt-only": {
+        "version": 1,
+        "id": 2897085382,
+        "kind": "ack",
+        "fields": {
+          "context": 10058,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "before",
+                "指定楼下店今日实际提早关闭",
+                "该店今日平时闭店时点"
+              ],
+              [
+                "happens",
+                "指定楼下店今日实际提早关闭"
+              ],
+              [
+                "patient_of",
+                "楼下双方指认的店",
+                "指定楼下店今日实际提早关闭"
+              ]
+            ]
+          }
+        }
+      },
+      "guard-without-execution": {
+        "version": 1,
+        "id": 213095820,
+        "kind": "ack",
+        "fields": {
+          "context": 10058,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "before",
+                "指定楼下店今日实际提早关闭",
+                "该店今日平时闭店时点"
+              ],
+              [
+                "happens",
+                "指定楼下店今日实际提早关闭"
+              ],
+              [
+                "patient_of",
+                "楼下双方指认的店",
+                "指定楼下店今日实际提早关闭"
+              ]
+            ]
+          }
+        }
+      },
+      "trigger-verified": {
+        "version": 1,
+        "id": 3113740162,
+        "kind": "ack",
+        "fields": {
+          "context": 10059,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "guard:0",
+              "guard:1"
+            ]
+          }
+        }
+      },
+      "trigger-explicitly-refuted": {
+        "version": 1,
+        "id": 405582602,
+        "kind": "ack",
+        "fields": {
+          "context": 10059,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "guard:0"
+            ]
+          }
+        }
+      },
+      "trigger-conflicted": {
+        "version": 1,
+        "id": 3843747539,
+        "kind": "ack",
+        "fields": {
+          "context": 10059,
+          "state": "both",
+          "value": {
+            "state": "both",
+            "support": [
+              "guard:0",
+              "guard:1"
+            ],
+            "refute": [
+              "guard:2"
+            ]
+          }
+        }
+      },
+      "lookalike-only": {
+        "version": 1,
+        "id": 3364238242,
+        "kind": "ack",
+        "fields": {
+          "context": 10059,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "happens",
+                "本店所在地今日降雨"
+              ],
+              [
+                "located",
+                "本店所在地今日降雨",
+                "店所在街区"
+              ]
+            ]
+          }
+        }
+      },
+      "executed-without-trigger-proof": {
+        "version": 1,
+        "id": 324626512,
+        "kind": "ack",
+        "fields": {
+          "context": 10059,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "happens",
+                "本店所在地今日降雨"
+              ],
+              [
+                "located",
+                "本店所在地今日降雨",
+                "店所在街区"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "04-19": {
+      "receipt": {
+        "version": 1,
+        "id": 3383193353,
+        "kind": "ack",
+        "fields": {
+          "context": 10060,
+          "value": {
+            "act": "request"
+          },
+          "state": "received"
+        }
+      },
+      "complete-qualified-compliance": {
+        "version": 1,
+        "id": 361961951,
+        "kind": "ack",
+        "fields": {
+          "context": 10061,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "evidence:1",
+              "evidence:3",
+              "evidence:4"
+            ]
+          }
+        }
+      },
+      "verified-counterexample": {
+        "version": 1,
+        "id": 1601781320,
+        "kind": "ack",
+        "fields": {
+          "context": 10061,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "evidence:2",
+              "evidence:4"
+            ]
+          }
+        }
+      },
+      "conflicting-compliance": {
+        "version": 1,
+        "id": 804065773,
+        "kind": "ack",
+        "fields": {
+          "context": 10061,
+          "state": "both",
+          "value": {
+            "state": "both",
+            "support": [
+              "evidence:1",
+              "evidence:3",
+              "evidence:4"
+            ],
+            "refute": [
+              "evidence:2",
+              "evidence:5"
+            ]
+          }
+        }
+      },
+      "unchecked-roster": {
+        "version": 1,
+        "id": 1700948544,
+        "kind": "ack",
+        "fields": {
+          "context": 10061,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "completed",
+                "本轮付款清单范围核对"
+              ]
+            ]
+          }
+        }
+      },
+      "other-result": {
+        "version": 1,
+        "id": 1907174805,
+        "kind": "ack",
+        "fields": {
+          "context": 10061,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "requires_resource",
+                "04-19/甲",
+                "经办人的独立复核"
+              ]
+            ]
+          }
+        }
+      },
+      "second-member-unchecked": {
+        "version": 1,
+        "id": 1702087828,
+        "kind": "ack",
+        "fields": {
+          "context": 10061,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "listed_in",
+                "04-19/乙",
+                "本轮核过的付款有效凭证清单"
+              ],
+              [
+                "requires_resource",
+                "04-19/乙",
+                "经办人的独立复核"
+              ]
+            ]
+          }
+        }
+      },
+      "scope-refusal": {
+        "version": 1,
+        "id": 291870712,
+        "kind": "error",
+        "fields": {
+          "context": 10061,
+          "detail": "domain-mismatch"
+        }
+      }
+    },
+    "06-17": {
+      "receipt": {
+        "version": 1,
+        "id": 2419137539,
+        "kind": "ack",
+        "fields": {
+          "context": 10063,
+          "value": {
+            "act": "request"
+          },
+          "state": "received"
+        }
+      },
+      "complete-qualified-compliance": {
+        "version": 1,
+        "id": 822360513,
+        "kind": "ack",
+        "fields": {
+          "context": 10064,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "evidence:1",
+              "evidence:3",
+              "evidence:4"
+            ]
+          }
+        }
+      },
+      "verified-counterexample": {
+        "version": 1,
+        "id": 1323859870,
+        "kind": "ack",
+        "fields": {
+          "context": 10064,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "evidence:2",
+              "evidence:4"
+            ]
+          }
+        }
+      },
+      "conflicting-compliance": {
+        "version": 1,
+        "id": 1243680902,
+        "kind": "ack",
+        "fields": {
+          "context": 10064,
+          "state": "both",
+          "value": {
+            "state": "both",
+            "support": [
+              "evidence:1",
+              "evidence:3",
+              "evidence:4"
+            ],
+            "refute": [
+              "evidence:2",
+              "evidence:5"
+            ]
+          }
+        }
+      },
+      "unchecked-roster": {
+        "version": 1,
+        "id": 491417252,
+        "kind": "ack",
+        "fields": {
+          "context": 10064,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "completed",
+                "本轮峰类型名册范围核对"
+              ]
+            ]
+          }
+        }
+      },
+      "other-result": {
+        "version": 1,
+        "id": 1231472054,
+        "kind": "ack",
+        "fields": {
+          "context": 10064,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "requires_resource",
+                "06-17/甲",
+                "可核对的峰成因说明"
+              ]
+            ]
+          }
+        }
+      },
+      "second-member-unchecked": {
+        "version": 1,
+        "id": 318388875,
+        "kind": "ack",
+        "fields": {
+          "context": 10064,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "listed_in",
+                "06-17/乙",
+                "本次实验新发现峰类型登记"
+              ],
+              [
+                "requires_resource",
+                "06-17/乙",
+                "可核对的峰成因说明"
+              ]
+            ]
+          }
+        }
+      },
+      "scope-refusal": {
+        "version": 1,
+        "id": 895235555,
+        "kind": "error",
+        "fields": {
+          "context": 10064,
+          "detail": "domain-mismatch"
+        }
+      }
+    },
+    "08-19": {
+      "receipt": {
+        "version": 1,
+        "id": 2719304557,
+        "kind": "ack",
+        "fields": {
+          "context": 10066,
+          "value": {
+            "act": "request"
+          },
+          "state": "received"
+        }
+      },
+      "complete-qualified-compliance": {
+        "version": 1,
+        "id": 2397499172,
+        "kind": "ack",
+        "fields": {
+          "context": 10067,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "evidence:1",
+              "evidence:3",
+              "evidence:4"
+            ]
+          }
+        }
+      },
+      "verified-counterexample": {
+        "version": 1,
+        "id": 2108549322,
+        "kind": "ack",
+        "fields": {
+          "context": 10067,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "evidence:2",
+              "evidence:4"
+            ]
+          }
+        }
+      },
+      "conflicting-compliance": {
+        "version": 1,
+        "id": 449394145,
+        "kind": "ack",
+        "fields": {
+          "context": 10067,
+          "state": "both",
+          "value": {
+            "state": "both",
+            "support": [
+              "evidence:1",
+              "evidence:3",
+              "evidence:4"
+            ],
+            "refute": [
+              "evidence:2",
+              "evidence:5"
+            ]
+          }
+        }
+      },
+      "unchecked-roster": {
+        "version": 1,
+        "id": 2183716583,
+        "kind": "ack",
+        "fields": {
+          "context": 10067,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "completed",
+                "本题审阅名单范围核对"
+              ]
+            ]
+          }
+        }
+      },
+      "other-result": {
+        "version": 1,
+        "id": 2146793954,
+        "kind": "ack",
+        "fields": {
+          "context": 10067,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "authorized",
+                "本题评分方",
+                "给予本题额外分",
+                "08-19/甲"
+              ]
+            ]
+          }
+        }
+      },
+      "second-member-unchecked": {
+        "version": 1,
+        "id": 805711756,
+        "kind": "ack",
+        "fields": {
+          "context": 10067,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "authorized",
+                "本题评分方",
+                "给予本题额外分",
+                "08-19/乙"
+              ],
+              [
+                "listed_in",
+                "08-19/乙",
+                "本题已核可给其他合理解法的学生"
+              ]
+            ]
+          }
+        }
+      },
+      "scope-refusal": {
+        "version": 1,
+        "id": 987533309,
+        "kind": "error",
+        "fields": {
+          "context": 10067,
+          "detail": "domain-mismatch"
+        }
+      }
+    },
+    "11-19": {
+      "receipt": {
+        "version": 1,
+        "id": 2968685012,
+        "kind": "ack",
+        "fields": {
+          "context": 10069,
+          "value": {
+            "act": "request"
+          },
+          "state": "received"
+        }
+      },
+      "complete-qualified-compliance": {
+        "version": 1,
+        "id": 3953222873,
+        "kind": "ack",
+        "fields": {
+          "context": 10070,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "evidence:1",
+              "evidence:3",
+              "evidence:4"
+            ]
+          }
+        }
+      },
+      "verified-counterexample": {
+        "version": 1,
+        "id": 2668045866,
+        "kind": "ack",
+        "fields": {
+          "context": 10070,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "evidence:2",
+              "evidence:4"
+            ]
+          }
+        }
+      },
+      "conflicting-compliance": {
+        "version": 1,
+        "id": 1355275563,
+        "kind": "ack",
+        "fields": {
+          "context": 10070,
+          "state": "both",
+          "value": {
+            "state": "both",
+            "support": [
+              "evidence:1",
+              "evidence:3",
+              "evidence:4"
+            ],
+            "refute": [
+              "evidence:2",
+              "evidence:5"
+            ]
+          }
+        }
+      },
+      "unchecked-roster": {
+        "version": 1,
+        "id": 2627158632,
+        "kind": "ack",
+        "fields": {
+          "context": 10070,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "completed",
+                "本轮待分拣物品名册范围核对"
+              ]
+            ]
+          }
+        }
+      },
+      "other-result": {
+        "version": 1,
+        "id": 758514132,
+        "kind": "ack",
+        "fields": {
+          "context": 10070,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "located",
+                "11-19/甲",
+                "双方指认蓝桶内"
+              ]
+            ]
+          }
+        }
+      },
+      "second-member-unchecked": {
+        "version": 1,
+        "id": 2711572208,
+        "kind": "ack",
+        "fields": {
+          "context": 10070,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "listed_in",
+                "11-19/乙",
+                "本地本轮可回收名册"
+              ],
+              [
+                "located",
+                "11-19/乙",
+                "双方指认蓝桶内"
+              ]
+            ]
+          }
+        }
+      },
+      "scope-refusal": {
+        "version": 1,
+        "id": 4052037210,
+        "kind": "error",
+        "fields": {
+          "context": 10070,
+          "detail": "domain-mismatch"
+        }
+      }
+    }
+  },
+  "pythonpath": "runs/language-dev77/installed"
+}

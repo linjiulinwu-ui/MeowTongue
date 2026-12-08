@@ -1,0 +1,14 @@
+{
+  "domains": {"levels": [44, 78]},
+  "facts": [
+    {"id": "cover-reading", "literal": ["measured", "cover_A", "relative_moisture", 78, "percent"]}
+  ],
+  "rules": [
+    {
+      "id": "local-moisture-limit",
+      "vars": {"?level": "levels"},
+      "if": ["and", ["measured", "cover_A", "relative_moisture", "?level", "percent"], ["ge", "?level", 60]],
+      "then": ["wet", "cover_A"]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "version": "0.2.0.dev74",
+  "date": "2026-12-02",
+  "seed": null,
+  "model": "local AWLP reference engine",
+  "wheel": "awlp-0.2.0.dev74-py3-none-any.whl",
+  "wheel_sha256": "aad6351e22d7254442270e8f75bd8bcf6bd9e399bae17d7f6737abac2b0eaa4d",
+  "commands": [
+    "python -m build --no-isolation --wheel --outdir runs/language-dev74/wheel",
+    "python -m pip install --no-deps --no-index --target runs/language-dev74/installed runs/language-dev74/wheel/awlp-0.2.0.dev74-py3-none-any.whl",
+    "python -m awlp.noun_lexicon --catalog runs/language-dev74/cat-nouns.json open-witness 自行车 小周 --meow runs/language-dev74/installed-claim.meow --wav runs/language-dev74/installed-claim.wav --id 741"
+  ],
+  "decoded": {
+    "version": 1,
+    "id": 741,
+    "kind": "request",
+    "fields": {
+      "action": "open.language/1",
+      "value": {
+        "act": "assert",
+        "claim": [
+          "exists.open",
+          "?w",
+          [
+            "owns",
+            "小周",
+            "?w"
+          ],
+          [
+            "instance_of",
+            "?w",
+            "oewn-02837983-n"
+          ]
+        ]
+      },
+      "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+    }
+  },
+  "same_bytes_as_source_wav": true,
+  "same_bytes_as_source_meowscript": true,
+  "wav_sha256": "5e60da8629c2b1d71a0c8768737f2cd1c779738aaad343b711c5cf02642577f7"
+}

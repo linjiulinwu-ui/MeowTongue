@@ -1,0 +1,711 @@
+{
+  "version": "0.2.0.dev52",
+  "platform": "Windows",
+  "python": "3.13.7",
+  "model": "scripted HTTP transport substitute",
+  "requests": 3,
+  "invalid_plan_pcm_bytes": 0,
+  "cases": {
+    "intact": {
+      "events": [
+        {
+          "request": {
+            "version": 1,
+            "id": 4099811602,
+            "kind": "hello",
+            "fields": {
+              "sender": "A",
+              "versions": [
+                1
+              ],
+              "action": "logic.dialogue/1",
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8",
+              "x-awlp-compact-open": 1,
+              "x-awlp-compact-turns": 1,
+              "x-awlp-definitions": 1,
+              "x-awlp-indexed-definitions": 1
+            }
+          },
+          "reply": {
+            "version": 1,
+            "id": 4099811603,
+            "kind": "ack",
+            "fields": {
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8",
+              "x-awlp-compact-open": 1,
+              "x-awlp-compact-turns": 1,
+              "x-awlp-definitions": 1,
+              "x-awlp-indexed-definitions": 1,
+              "state": "ready",
+              "context": 4099811602,
+              "x-awlp-session": 4099811602
+            }
+          }
+        },
+        {
+          "request": {
+            "version": 1,
+            "id": 4099811604,
+            "kind": "request",
+            "fields": {
+              "context": 4099811603,
+              "x-awlp-session": 4099811602,
+              "action": "logic.dialogue.define/1",
+              "value": [
+                {
+                  "body": [
+                    "and",
+                    [
+                      "intact",
+                      "?parcel"
+                    ],
+                    [
+                      "verified_by",
+                      "?parcel",
+                      "inspection_A"
+                    ]
+                  ],
+                  "name": "可出库",
+                  "params": [
+                    "?parcel"
+                  ]
+                },
+                {
+                  "body": [
+                    "verified_by",
+                    "?parcel",
+                    "inspection_A"
+                  ],
+                  "name": "完成复验",
+                  "params": [
+                    "?parcel"
+                  ]
+                }
+              ]
+            }
+          },
+          "reply": {
+            "version": 1,
+            "id": 4099811605,
+            "kind": "ack",
+            "fields": {
+              "context": 4099811604,
+              "x-awlp-session": 4099811602,
+              "state": "defined",
+              "value": "9be6c42cb11a6b8167b3c05a7315cd64"
+            }
+          }
+        },
+        {
+          "request": {
+            "version": 1,
+            "id": 4099811606,
+            "kind": "request",
+            "fields": {
+              "context": 4099811605,
+              "x-awlp-session": 4099811602,
+              "action": "logic.dialogue.ask-indexed/1",
+              "value": {
+                "ask": [
+                  "$def",
+                  0,
+                  "parcel_A"
+                ]
+              },
+              "x-awlp-definition-ref": 4099811605
+            }
+          },
+          "reply": {
+            "version": 1,
+            "id": 4099811607,
+            "kind": "ack",
+            "fields": {
+              "context": 4099811606,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "verified_by",
+                    "parcel_A",
+                    "inspection_A"
+                  ]
+                ]
+              },
+              "x-awlp-session": 4099811602
+            }
+          }
+        },
+        {
+          "request": {
+            "version": 1,
+            "id": 4099811608,
+            "kind": "request",
+            "fields": {
+              "context": 4099811607,
+              "x-awlp-session": 4099811602,
+              "action": "logic.dialogue.supply/1",
+              "value": [
+                [
+                  "verified_by",
+                  "parcel_A",
+                  "inspection_A"
+                ]
+              ]
+            }
+          },
+          "reply": {
+            "version": 1,
+            "id": 4099811609,
+            "kind": "ack",
+            "fields": {
+              "context": 4099811608,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "peer-inspection",
+                  "premise:0"
+                ]
+              },
+              "x-awlp-session": 4099811602
+            }
+          }
+        },
+        {
+          "request": {
+            "version": 1,
+            "id": 4099811610,
+            "kind": "request",
+            "fields": {
+              "context": 4099811609,
+              "x-awlp-session": 4099811602,
+              "action": "logic.dialogue.ask-indexed/1",
+              "value": {
+                "ask": [
+                  "$def",
+                  1,
+                  "parcel_A"
+                ]
+              },
+              "x-awlp-definition-ref": 4099811605
+            }
+          },
+          "reply": {
+            "version": 1,
+            "id": 4099811611,
+            "kind": "ack",
+            "fields": {
+              "context": 4099811610,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "verified_by",
+                    "parcel_A",
+                    "inspection_A"
+                  ]
+                ]
+              },
+              "x-awlp-session": 4099811602
+            }
+          }
+        },
+        {
+          "request": {
+            "version": 1,
+            "id": 4099811612,
+            "kind": "request",
+            "fields": {
+              "context": 4099811611,
+              "x-awlp-session": 4099811602,
+              "action": "logic.dialogue.supply/1",
+              "value": [
+                [
+                  "verified_by",
+                  "parcel_A",
+                  "inspection_A"
+                ]
+              ]
+            }
+          },
+          "reply": {
+            "version": 1,
+            "id": 4099811613,
+            "kind": "ack",
+            "fields": {
+              "context": 4099811612,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "premise:0"
+                ]
+              },
+              "x-awlp-session": 4099811602
+            }
+          }
+        },
+        {
+          "request": {
+            "version": 1,
+            "id": 4099811614,
+            "kind": "close",
+            "fields": {
+              "context": 4099811613,
+              "x-awlp-session": 4099811602
+            }
+          },
+          "reply": {
+            "version": 1,
+            "id": 4099811615,
+            "kind": "ack",
+            "fields": {
+              "context": 4099811614,
+              "x-awlp-session": 4099811602,
+              "state": "closed"
+            }
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "release",
+          "status": "answered",
+          "result": {
+            "version": 1,
+            "id": 4099811609,
+            "kind": "ack",
+            "fields": {
+              "context": 4099811608,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "peer-inspection",
+                  "premise:0"
+                ]
+              },
+              "x-awlp-session": 4099811602
+            }
+          },
+          "evidence_rounds": 1,
+          "unresolved": []
+        },
+        {
+          "id": "review",
+          "status": "answered",
+          "result": {
+            "version": 1,
+            "id": 4099811613,
+            "kind": "ack",
+            "fields": {
+              "context": 4099811612,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "premise:0"
+                ]
+              },
+              "x-awlp-session": 4099811602
+            }
+          },
+          "evidence_rounds": 1,
+          "unresolved": []
+        },
+        {
+          "id": "replacement",
+          "status": "skipped"
+        }
+      ],
+      "draft": {
+        "schema": "awlp.plan-draft/1",
+        "lexicon": "b33b0d0704e951475ba749e2621bcaf8",
+        "status": "ready",
+        "goal": {
+          "define": [
+            {
+              "body": [
+                "and",
+                [
+                  "intact",
+                  "?parcel"
+                ],
+                [
+                  "verified_by",
+                  "?parcel",
+                  "inspection_A"
+                ]
+              ],
+              "name": "可出库",
+              "params": [
+                "?parcel"
+              ]
+            },
+            {
+              "body": [
+                "verified_by",
+                "?parcel",
+                "inspection_A"
+              ],
+              "name": "完成复验",
+              "params": [
+                "?parcel"
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "ask": [
+                "可出库",
+                "parcel_A"
+              ],
+              "id": "release"
+            },
+            {
+              "ask": [
+                "完成复验",
+                "parcel_A"
+              ],
+              "id": "review",
+              "when": {
+                "id": "release",
+                "states": [
+                  "true"
+                ]
+              }
+            },
+            {
+              "ask": [
+                "available",
+                "replacement_A"
+              ],
+              "id": "replacement",
+              "when": {
+                "id": "release",
+                "states": [
+                  "false"
+                ]
+              }
+            }
+          ]
+        },
+        "domains": null
+      },
+      "request_audio_seconds": 234.3,
+      "reply_audio_seconds": 184.14
+    },
+    "damaged": {
+      "events": [
+        {
+          "request": {
+            "version": 1,
+            "id": 3478199770,
+            "kind": "hello",
+            "fields": {
+              "sender": "A",
+              "versions": [
+                1
+              ],
+              "action": "logic.dialogue/1",
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8",
+              "x-awlp-compact-open": 1,
+              "x-awlp-compact-turns": 1,
+              "x-awlp-definitions": 1,
+              "x-awlp-indexed-definitions": 1
+            }
+          },
+          "reply": {
+            "version": 1,
+            "id": 3478199771,
+            "kind": "ack",
+            "fields": {
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8",
+              "x-awlp-compact-open": 1,
+              "x-awlp-compact-turns": 1,
+              "x-awlp-definitions": 1,
+              "x-awlp-indexed-definitions": 1,
+              "state": "ready",
+              "context": 3478199770,
+              "x-awlp-session": 3478199770
+            }
+          }
+        },
+        {
+          "request": {
+            "version": 1,
+            "id": 3478199772,
+            "kind": "request",
+            "fields": {
+              "context": 3478199771,
+              "x-awlp-session": 3478199770,
+              "action": "logic.dialogue.define/1",
+              "value": [
+                {
+                  "body": [
+                    "and",
+                    [
+                      "intact",
+                      "?parcel"
+                    ],
+                    [
+                      "verified_by",
+                      "?parcel",
+                      "inspection_A"
+                    ]
+                  ],
+                  "name": "可出库",
+                  "params": [
+                    "?parcel"
+                  ]
+                },
+                {
+                  "body": [
+                    "verified_by",
+                    "?parcel",
+                    "inspection_A"
+                  ],
+                  "name": "完成复验",
+                  "params": [
+                    "?parcel"
+                  ]
+                }
+              ]
+            }
+          },
+          "reply": {
+            "version": 1,
+            "id": 3478199773,
+            "kind": "ack",
+            "fields": {
+              "context": 3478199772,
+              "x-awlp-session": 3478199770,
+              "state": "defined",
+              "value": "9be6c42cb11a6b8167b3c05a7315cd64"
+            }
+          }
+        },
+        {
+          "request": {
+            "version": 1,
+            "id": 3478199774,
+            "kind": "request",
+            "fields": {
+              "context": 3478199773,
+              "x-awlp-session": 3478199770,
+              "action": "logic.dialogue.ask-indexed/1",
+              "value": {
+                "ask": [
+                  "$def",
+                  0,
+                  "parcel_A"
+                ]
+              },
+              "x-awlp-definition-ref": 3478199773
+            }
+          },
+          "reply": {
+            "version": 1,
+            "id": 3478199775,
+            "kind": "ack",
+            "fields": {
+              "context": 3478199774,
+              "state": "false",
+              "value": {
+                "state": "false",
+                "refute": [
+                  "peer-inspection"
+                ]
+              },
+              "x-awlp-session": 3478199770
+            }
+          }
+        },
+        {
+          "request": {
+            "version": 1,
+            "id": 3478199776,
+            "kind": "request",
+            "fields": {
+              "context": 3478199775,
+              "x-awlp-session": 3478199770,
+              "action": "logic.dialogue.ask-defined/1",
+              "value": {
+                "ask": [
+                  "available",
+                  "replacement_A"
+                ]
+              },
+              "x-awlp-definition-ref": 3478199773
+            }
+          },
+          "reply": {
+            "version": 1,
+            "id": 3478199777,
+            "kind": "ack",
+            "fields": {
+              "context": 3478199776,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "peer-spare"
+                ]
+              },
+              "x-awlp-session": 3478199770
+            }
+          }
+        },
+        {
+          "request": {
+            "version": 1,
+            "id": 3478199778,
+            "kind": "close",
+            "fields": {
+              "context": 3478199777,
+              "x-awlp-session": 3478199770
+            }
+          },
+          "reply": {
+            "version": 1,
+            "id": 3478199779,
+            "kind": "ack",
+            "fields": {
+              "context": 3478199778,
+              "x-awlp-session": 3478199770,
+              "state": "closed"
+            }
+          }
+        }
+      ],
+      "questions": [
+        {
+          "id": "release",
+          "status": "answered",
+          "result": {
+            "version": 1,
+            "id": 3478199775,
+            "kind": "ack",
+            "fields": {
+              "context": 3478199774,
+              "state": "false",
+              "value": {
+                "state": "false",
+                "refute": [
+                  "peer-inspection"
+                ]
+              },
+              "x-awlp-session": 3478199770
+            }
+          },
+          "evidence_rounds": 0,
+          "unresolved": []
+        },
+        {
+          "id": "review",
+          "status": "skipped"
+        },
+        {
+          "id": "replacement",
+          "status": "answered",
+          "result": {
+            "version": 1,
+            "id": 3478199777,
+            "kind": "ack",
+            "fields": {
+              "context": 3478199776,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "peer-spare"
+                ]
+              },
+              "x-awlp-session": 3478199770
+            }
+          },
+          "evidence_rounds": 0,
+          "unresolved": []
+        }
+      ],
+      "draft": {
+        "schema": "awlp.plan-draft/1",
+        "lexicon": "b33b0d0704e951475ba749e2621bcaf8",
+        "status": "ready",
+        "goal": {
+          "define": [
+            {
+              "body": [
+                "and",
+                [
+                  "intact",
+                  "?parcel"
+                ],
+                [
+                  "verified_by",
+                  "?parcel",
+                  "inspection_A"
+                ]
+              ],
+              "name": "可出库",
+              "params": [
+                "?parcel"
+              ]
+            },
+            {
+              "body": [
+                "verified_by",
+                "?parcel",
+                "inspection_A"
+              ],
+              "name": "完成复验",
+              "params": [
+                "?parcel"
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "ask": [
+                "可出库",
+                "parcel_A"
+              ],
+              "id": "release"
+            },
+            {
+              "ask": [
+                "完成复验",
+                "parcel_A"
+              ],
+              "id": "review",
+              "when": {
+                "id": "release",
+                "states": [
+                  "true"
+                ]
+              }
+            },
+            {
+              "ask": [
+                "available",
+                "replacement_A"
+              ],
+              "id": "replacement",
+              "when": {
+                "id": "release",
+                "states": [
+                  "false"
+                ]
+              }
+            }
+          ]
+        },
+        "domains": null
+      },
+      "request_audio_seconds": 164.34,
+      "reply_audio_seconds": 111.54
+    }
+  }
+}

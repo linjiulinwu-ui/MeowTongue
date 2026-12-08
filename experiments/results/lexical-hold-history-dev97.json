@@ -1,0 +1,41 @@
+{
+  "version": "0.2.0.dev97",
+  "date": "2026-12-04",
+  "seed": null,
+  "model": "local editorial replay",
+  "command": [
+    "python",
+    "runs/language-dev97/check_history.py"
+  ],
+  "model_tokens": null,
+  "historical_reports": {
+    "lexicon-admission-dev80.json": "2ffb4fc68ad5fee13abaaf98d81621c5ca865381509349dcbe7bbc12ffd8011d",
+    "lexicon-admission-dev81.json": "10a99f567412aeea3b5d5fd78247ab95e7a5b7b46811562a625cfb6054cc9743",
+    "lexicon-admission-dev82.json": "dc244731e416e990d7bc3db22c259f6dcb149edcebea74654f84f9cba77be177",
+    "lexicon-admission-dev83.json": "9311c7666927571ce96df59d6ea357ad1b607f100ec620c9d090bcf44040a446",
+    "lexicon-admission-dev84.json": "7c9384c851cc2ad2829d81eca76df3bced2cf0e46c414729bb3910a0d942e449",
+    "lexicon-admission-dev85.json": "86dc24d9bedc9821e88706e28d5c216842f88086d996dfd68306edb2adb038d1",
+    "lexicon-admission-dev88.json": "a88a46af82d5ea640204e5384e9580df98e5db8ff0a58ef191dfd2e71f49c325",
+    "lexicon-admission-dev90.json": "293162b0de1cb7e3fe58a09a044e2c32018b4271649a6c8cf8db4ba24cc3a58a",
+    "lexicon-admission-dev92.json": "9327d78cc73f6c93cd0338333959860d0aac42dac6a571f659207792b4f832e5",
+    "lexicon-admission-dev95.json": "08de8b95e4697d4ece2f581880d47de0cde8e6d561574070f21fe272c0424532"
+  },
+  "candidates_compared": 278,
+  "matches_and_resolutions": [
+    {
+      "sense": "oewn-03255983-n",
+      "origin": "lexicon-admission-dev80.json",
+      "reason": "沿用 dev80 复核：原映射采用「乾电池」混合用字，且源义仅指特定的干式勒克朗谢电池。需审定现代规范名和区分通用干电池的释义。"
+    },
+    {
+      "sense": "oewn-00279050-v",
+      "origin": "lexicon-admission-dev88.json",
+      "reason": "沿用 dev88 复核：已有改变次序。布局变化的扩展义仍需单独复核。"
+    },
+    {
+      "sense": "oewn-00279845-v",
+      "origin": "lexicon-admission-dev88.json",
+      "reason": "沿用 dev88 复核：与本批排出顺序同为按先后布列，源义未给出可检验的差别。"
+    }
+  ]
+}

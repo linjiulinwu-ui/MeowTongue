@@ -1,0 +1,23 @@
+01-01|L P located:小林,会议室 | 当前位置不能推出小林已经抵达
+01-05|= request before:签到,领取钥匙
+02-08|L R request happens:下车事件 | 下车目标可表达，缺与下一站动态指代的绑定
+03-08|L T request scheduled_for:本次预约,周五 | 可请求周五时段，无法表达取代旧排期
+03-11|L T ask responsible_for:候选医生,值班 | 可验证候选人，缺当天值班的范围和候选完整性
+04-16|= instance_of:当前指示对象,发票
+05-09|L T promises:说话者,听话者,通知事项 | 缺修完与通知的先后约束嵌入承诺
+06-04|L G excluded_from:样本,可用样本集 | 弃用结果可写，缺将温度变量绑定进条件规则的测量角色
+06-09|L R promises:说话者,听话者,公开事项 | public_to 表权限，缺承诺实施公开这一结构
+07-04|L G request ingredient_of:热水,本酱汁配方 | 可表达配料目标，丢过稠判断和少量程度
+08-02|L T !happens:布置作业事件 | 只能否定某次布置，缺今天的完整时间范围
+08-03|L P member_of:候选学生,本班 | 班级成员可表达，缺按日期记录缺席的状态及完整的计数范围
+08-05|L R request before:交作业,下课 | 缺交付指令的交付物和接受者
+08-08|L R request located:答案,第二页 | 只保留目标位置，缺书写动作
+09-04|L T authorized:卖方,解除,合同 | 缺逾期付款与解约许可的条件联结
+09-11|L R represents:候选代理人,出租方 | 代表身份不保留特定签约授权
+10-04|L T request covered_by:幼苗,薄膜 | 只保留目标覆盖状态，缺明早降霜条件和时间锚
+10-08|L T request before:收谷物,降雨 | 只保留先后，缺晒着的谷物及收纳结果
+11-04|L P request happens:套袋事件 | 缺套袋对象配价与漏水条件
+11-08|L P request wet:毛巾 | 湿是主句的对象限制，缺悬挂动作
+12-04|L T implies weather_at:雨,本地 happens:关门事件 | 缺比店铺惯常时间早的程度锚及店铺指代
+05-06|= happens:事件1 happens:事件2 instance_of:事件1,耗尽 instance_of:事件2,超时 patient_of:数据库连接池,事件1 patient_of:网关,事件2 causes:事件1,事件2
+07-11|L P ask agent_of:候选人,放置事件 | 可询问给定候选人是否实施事件，缺目标容器角色及完整人员域

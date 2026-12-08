@@ -1,0 +1,5639 @@
+{
+  "version": "0.2.0.dev100",
+  "date": "2026-12-04",
+  "seed": null,
+  "model_tokens": null,
+  "model": "local AWLP reference sender and independent receiver",
+  "command": [
+    "python",
+    "examples/language/operational_language_demo.py",
+    "--shared"
+  ],
+  "corpus_sha256": "894b49179e04033348b25b33c14fb091b3e8024f365bef9da3eb0a8a3e50909c",
+  "sessions": {
+    "02-15/fits-agreed-definition": {
+      "id": "02-15",
+      "label": "fits-agreed-definition",
+      "text": "我们把当天来回的行程叫作折返游。",
+      "chain": false,
+      "history": [
+        {
+          "speaker": "self",
+          "act": {
+            "act": "define",
+            "define": [
+              {
+                "name": "折返游",
+                "params": [
+                  "?item"
+                ],
+                "body": [
+                  "and",
+                  [
+                    "instance_of",
+                    "?item",
+                    "实际往返行程"
+                  ],
+                  [
+                    "and",
+                    [
+                      "during",
+                      "?item",
+                      "本次出发地的当地民用日"
+                    ],
+                    [
+                      "happens",
+                      "?item"
+                    ],
+                    [
+                      "exists.open",
+                      "?out",
+                      [
+                        "has_step",
+                        "?item",
+                        "?out"
+                      ],
+                      [
+                        "and",
+                        [
+                          "happens",
+                          "?out"
+                        ],
+                        [
+                          "instance_of",
+                          "?out",
+                          "由约定起点出发"
+                        ],
+                        [
+                          "exists.open",
+                          "?ret",
+                          [
+                            "has_step",
+                            "?item",
+                            "?ret"
+                          ],
+                          [
+                            "and",
+                            [
+                              "happens",
+                              "?ret"
+                            ],
+                            [
+                              "instance_of",
+                              "?ret",
+                              "实际回到同一起点"
+                            ],
+                            [
+                              "before",
+                              "?out",
+                              "?ret"
+                            ]
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              }
+            ],
+            "gloss": {
+              "折返游": "在双方确认的同一个当地民用日内实际出发、回到起点的同一趟行程。"
+            }
+          },
+          "outcome": {
+            "state": "definition-checked",
+            "value": {
+              "act": "define",
+              "definition_digest": "59fa0384c1714cfdb8b99f915861dcce0b9f352b2f06ca073c36ff8cf594d578"
+            }
+          }
+        },
+        {
+          "speaker": "peer",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "折返游",
+              "海滨本次行程"
+            ]
+          },
+          "outcome": {
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "during",
+                  "海滨本次行程",
+                  "本次出发地的当地民用日"
+                ],
+                [
+                  "happens",
+                  "海滨本次行程"
+                ],
+                [
+                  "instance_of",
+                  "海滨本次行程",
+                  "实际往返行程"
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "speaker": "self",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "折返游",
+              "海滨本次行程"
+            ]
+          },
+          "outcome": {
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "loc:0",
+                "loc:1",
+                "loc:2",
+                "loc:3",
+                "loc:4",
+                "loc:5",
+                "loc:6",
+                "loc:7",
+                "loc:8",
+                "loc:9"
+              ]
+            }
+          }
+        }
+      ],
+      "catalog": {
+        "definitions": [
+          {
+            "body": [
+              "and",
+              [
+                "instance_of",
+                "?item",
+                "实际往返行程"
+              ],
+              [
+                "and",
+                [
+                  "during",
+                  "?item",
+                  "本次出发地的当地民用日"
+                ],
+                [
+                  "happens",
+                  "?item"
+                ],
+                [
+                  "exists.open",
+                  "?out",
+                  [
+                    "has_step",
+                    "?item",
+                    "?out"
+                  ],
+                  [
+                    "and",
+                    [
+                      "happens",
+                      "?out"
+                    ],
+                    [
+                      "instance_of",
+                      "?out",
+                      "由约定起点出发"
+                    ],
+                    [
+                      "exists.open",
+                      "?ret",
+                      [
+                        "has_step",
+                        "?item",
+                        "?ret"
+                      ],
+                      [
+                        "and",
+                        [
+                          "happens",
+                          "?ret"
+                        ],
+                        [
+                          "instance_of",
+                          "?ret",
+                          "实际回到同一起点"
+                        ],
+                        [
+                          "before",
+                          "?out",
+                          "?ret"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            "name": "折返游",
+            "params": [
+              "?item"
+            ]
+          }
+        ],
+        "gloss": {
+          "折返游": "在双方确认的同一个当地民用日内实际出发、回到起点的同一趟行程。"
+        }
+      },
+      "audio": {
+        "a_to_b": {
+          "frames": 5,
+          "seconds": 423.06,
+          "wav_sha256": "c44102538c426e38677c05e7dc5e1c413f7e06b80ba110e202acd24f9846d5f0",
+          "canonical_packet_bytes": 953
+        },
+        "b_to_a": {
+          "frames": 5,
+          "seconds": 159.06,
+          "wav_sha256": "917932768a1950671eead5bd6083e703654a806ffcb6184277fc4b058d0ed32a",
+          "canonical_packet_bytes": 486
+        }
+      },
+      "wire": [
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 2681670867,
+            "kind": "hello",
+            "fields": {
+              "sender": "open.chat/3",
+              "versions": [
+                3
+              ],
+              "value": 4,
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 2681670868,
+            "kind": "ack",
+            "fields": {
+              "context": 2681670867,
+              "state": "ready",
+              "value": 4,
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8",
+              "x-awlp-chat-version": 3
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 2681670869,
+            "kind": "request",
+            "fields": {
+              "context": 2681670867,
+              "action": "open.chat/2",
+              "value": "f7+DEYMA1CCMBJGDB5PUII+T1CA9pT9pdGVtsuWunumZheW+gOi/lOihjOeoi5TUII+T1CAlpT9pdGVt2SHmnKzmrKHlh7rlj5HlnLDnmoTlvZPlnLDmsJHnlKjml6WS1CAypT9pdGVtlKtleGlzdHMub3BlbqQ/b3V0k9QgNqU/aXRlbaQ/b3V0lNQgj5LUIDKkP291dJPUID2kP291dLXnlLHnuqblrprotbfngrnlh7rlj5GUq2V4aXN0cy5vcGVupD9yZXST1CA2pT9pdGVtpD9yZXSU1CCPktQgMqQ/cmV0k9QgPaQ/cmV0uOWunumZheWbnuWIsOWQjOS4gOi1t+eCuZPUIAukP291dKQ/cmV0Banmipjov5TmuLgGkaU/aXRlbQuBqeaKmOi/lOa4uNld5Zyo5Y+M5pa556Gu6K6k55qE5ZCM5LiA5Liq5b2T5Zyw5rCR55So5pel5YaF5a6e6ZmF5Ye65Y+R44CB5Zue5Yiw6LW354K555qE5ZCM5LiA6Laf6KGM56iL44CC"
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 2681670870,
+            "kind": "ack",
+            "fields": {
+              "context": 2681670869,
+              "state": "definition-checked",
+              "x-awlp-chat-version": 3,
+              "value": {
+                "act": "define",
+                "definition_digest": "59fa0384c1714cfdb8b99f915861dcce0b9f352b2f06ca073c36ff8cf594d578"
+              }
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 2681670871,
+            "kind": "request",
+            "fields": {
+              "context": 2681670869,
+              "action": "open.chat/2",
+              "value": "pkQbJoIA1CCGAZLUIQiy5rW35ruo5pys5qyh6KGM56iL"
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 2681670872,
+            "kind": "ack",
+            "fields": {
+              "context": 2681670871,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "during",
+                    "海滨本次行程",
+                    "本次出发地的当地民用日"
+                  ],
+                  [
+                    "happens",
+                    "海滨本次行程"
+                  ],
+                  [
+                    "instance_of",
+                    "海滨本次行程",
+                    "实际往返行程"
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 2681670873,
+            "kind": "request",
+            "fields": {
+              "context": 2681670871,
+              "action": "open.chat/2",
+              "value": "Lx+jq4IA1CCGAZLUIQjUIQo="
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 2681670874,
+            "kind": "ack",
+            "fields": {
+              "context": 2681670873,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "loc:0",
+                  "loc:1",
+                  "loc:2",
+                  "loc:3",
+                  "loc:4",
+                  "loc:5",
+                  "loc:6",
+                  "loc:7",
+                  "loc:8",
+                  "loc:9"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 2681670875,
+            "kind": "close",
+            "fields": {
+              "context": 2681670873
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 2681670876,
+            "kind": "ack",
+            "fields": {
+              "context": 2681670875,
+              "state": "closed"
+            }
+          }
+        }
+      ]
+    },
+    "03-15/different-context-only": {
+      "id": "03-15",
+      "label": "different-context-only",
+      "text": "把初诊后七天内的回访叫作短访。",
+      "chain": false,
+      "history": [
+        {
+          "speaker": "self",
+          "act": {
+            "act": "define",
+            "define": [
+              {
+                "name": "短访",
+                "params": [
+                  "?item"
+                ],
+                "body": [
+                  "and",
+                  [
+                    "instance_of",
+                    "?item",
+                    "实际医疗回访"
+                  ],
+                  [
+                    "and",
+                    [
+                      "happens",
+                      "?item"
+                    ],
+                    [
+                      "has_step",
+                      "所指病案",
+                      "?item"
+                    ],
+                    [
+                      "has_step",
+                      "所指病案",
+                      "本案实际初诊"
+                    ],
+                    [
+                      "happens",
+                      "本案实际初诊"
+                    ],
+                    [
+                      "exists.open",
+                      "?elapsed",
+                      [
+                        "measured",
+                        "?item",
+                        "距本案实际初诊结束",
+                        "?elapsed",
+                        "秒"
+                      ],
+                      [
+                        "and",
+                        [
+                          "ge",
+                          "?elapsed",
+                          1
+                        ],
+                        [
+                          "le",
+                          "?elapsed",
+                          604800
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              }
+            ],
+            "gloss": {
+              "短访": "同一病案实际初诊结束后七个完整日以内实际完成的回访，计算含第七日界点。"
+            }
+          },
+          "outcome": {
+            "state": "definition-checked",
+            "value": {
+              "act": "define",
+              "definition_digest": "d082c3db29e2f0f65a96ad44d01af0c23874cb956489befa93f1421cb945386b"
+            }
+          }
+        },
+        {
+          "speaker": "peer",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "短访",
+              "预约号甲的本次回访"
+            ]
+          },
+          "outcome": {
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "happens",
+                  "本案实际初诊"
+                ],
+                [
+                  "happens",
+                  "预约号甲的本次回访"
+                ],
+                [
+                  "has_step",
+                  "所指病案",
+                  "本案实际初诊"
+                ],
+                [
+                  "has_step",
+                  "所指病案",
+                  "预约号甲的本次回访"
+                ],
+                [
+                  "instance_of",
+                  "预约号甲的本次回访",
+                  "实际医疗回访"
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "speaker": "self",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "短访",
+              "预约号甲的本次回访"
+            ]
+          },
+          "outcome": {
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          }
+        }
+      ],
+      "catalog": {
+        "definitions": [
+          {
+            "body": [
+              "and",
+              [
+                "instance_of",
+                "?item",
+                "实际医疗回访"
+              ],
+              [
+                "and",
+                [
+                  "happens",
+                  "?item"
+                ],
+                [
+                  "has_step",
+                  "所指病案",
+                  "?item"
+                ],
+                [
+                  "has_step",
+                  "所指病案",
+                  "本案实际初诊"
+                ],
+                [
+                  "happens",
+                  "本案实际初诊"
+                ],
+                [
+                  "exists.open",
+                  "?elapsed",
+                  [
+                    "measured",
+                    "?item",
+                    "距本案实际初诊结束",
+                    "?elapsed",
+                    "秒"
+                  ],
+                  [
+                    "and",
+                    [
+                      "ge",
+                      "?elapsed",
+                      1
+                    ],
+                    [
+                      "le",
+                      "?elapsed",
+                      604800
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            "name": "短访",
+            "params": [
+              "?item"
+            ]
+          }
+        ],
+        "gloss": {
+          "短访": "同一病案实际初诊结束后七个完整日以内实际完成的回访，计算含第七日界点。"
+        }
+      },
+      "audio": {
+        "a_to_b": {
+          "frames": 5,
+          "seconds": 428.34,
+          "wav_sha256": "b28cf0cda8e6a63f28428d2444c69a40adcfd56f2b798d1335bdfcea030c296d",
+          "canonical_packet_bytes": 1006
+        },
+        "b_to_a": {
+          "frames": 5,
+          "seconds": 130.02,
+          "wav_sha256": "1b3b6511cd3e1206540ed0182192f52bbaf174672bd2ad16097fe57c65ca2eb5",
+          "canonical_packet_bytes": 435
+        }
+      },
+      "wire": [
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 233619236,
+            "kind": "hello",
+            "fields": {
+              "sender": "open.chat/3",
+              "versions": [
+                3
+              ],
+              "value": 4,
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 233619237,
+            "kind": "ack",
+            "fields": {
+              "context": 233619236,
+              "state": "ready",
+              "value": 4,
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8",
+              "x-awlp-chat-version": 3
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 233619238,
+            "kind": "request",
+            "fields": {
+              "context": 233619236,
+              "action": "open.chat/2",
+              "value": "YkVJtYMA1CCMBJGDB5PUII+T1CA9pT9pdGVtsuWunumZheWMu+eWl+Wbnuiuv5bUII+S1CAypT9pdGVtk9QgNqzmiYDmjIfnl4XmoYilP2l0ZW2T1CA2rOaJgOaMh+eXheahiLLmnKzmoYjlrp7pmYXliJ3or4qS1CAysuacrOahiOWunumZheWIneivipSrZXhpc3RzLm9wZW6oP2VsYXBzZWSV1CBFpT9pdGVtu+i3neacrOahiOWunumZheWIneiviue7k+adn6g/ZWxhcHNlZKPnp5KT1CCPk6JnZag/ZWxhcHNlZAGTomxlqD9lbGFwc2VkzgAJOoAFpuefreiuvwaRpT9pdGVtC4Gm55+t6K6/2WnlkIzkuIDnl4XmoYjlrp7pmYXliJ3or4rnu5PmnZ/lkI7kuIPkuKrlrozmlbTml6Xku6XlhoXlrp7pmYXlrozmiJDnmoTlm57orr/vvIzorqHnrpflkKvnrKzkuIPml6XnlYzngrnjgII="
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 233619239,
+            "kind": "ack",
+            "fields": {
+              "context": 233619238,
+              "state": "definition-checked",
+              "x-awlp-chat-version": 3,
+              "value": {
+                "act": "define",
+                "definition_digest": "d082c3db29e2f0f65a96ad44d01af0c23874cb956489befa93f1421cb945386b"
+              }
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 233619240,
+            "kind": "request",
+            "fields": {
+              "context": 233619238,
+              "action": "open.chat/2",
+              "value": "R5OdoYIA1CCGAZLUIQe76aKE57qm5Y+355Sy55qE5pys5qyh5Zue6K6/"
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 233619241,
+            "kind": "ack",
+            "fields": {
+              "context": 233619240,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "happens",
+                    "本案实际初诊"
+                  ],
+                  [
+                    "happens",
+                    "预约号甲的本次回访"
+                  ],
+                  [
+                    "has_step",
+                    "所指病案",
+                    "本案实际初诊"
+                  ],
+                  [
+                    "has_step",
+                    "所指病案",
+                    "预约号甲的本次回访"
+                  ],
+                  [
+                    "instance_of",
+                    "预约号甲的本次回访",
+                    "实际医疗回访"
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 233619242,
+            "kind": "request",
+            "fields": {
+              "context": 233619240,
+              "action": "open.chat/2",
+              "value": "sjSbg4IA1CCGAZLUIQfUIQk="
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 233619243,
+            "kind": "ack",
+            "fields": {
+              "context": 233619242,
+              "state": "unknown",
+              "value": {
+                "state": "unknown"
+              }
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 233619244,
+            "kind": "close",
+            "fields": {
+              "context": 233619242
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 233619245,
+            "kind": "ack",
+            "fields": {
+              "context": 233619244,
+              "state": "closed"
+            }
+          }
+        }
+      ]
+    },
+    "03-15/fits-agreed-definition": {
+      "id": "03-15",
+      "label": "fits-agreed-definition",
+      "text": "把初诊后七天内的回访叫作短访。",
+      "chain": false,
+      "history": [
+        {
+          "speaker": "self",
+          "act": {
+            "act": "define",
+            "define": [
+              {
+                "name": "短访",
+                "params": [
+                  "?item"
+                ],
+                "body": [
+                  "and",
+                  [
+                    "instance_of",
+                    "?item",
+                    "实际医疗回访"
+                  ],
+                  [
+                    "and",
+                    [
+                      "happens",
+                      "?item"
+                    ],
+                    [
+                      "has_step",
+                      "所指病案",
+                      "?item"
+                    ],
+                    [
+                      "has_step",
+                      "所指病案",
+                      "本案实际初诊"
+                    ],
+                    [
+                      "happens",
+                      "本案实际初诊"
+                    ],
+                    [
+                      "exists.open",
+                      "?elapsed",
+                      [
+                        "measured",
+                        "?item",
+                        "距本案实际初诊结束",
+                        "?elapsed",
+                        "秒"
+                      ],
+                      [
+                        "and",
+                        [
+                          "ge",
+                          "?elapsed",
+                          1
+                        ],
+                        [
+                          "le",
+                          "?elapsed",
+                          604800
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              }
+            ],
+            "gloss": {
+              "短访": "同一病案实际初诊结束后七个完整日以内实际完成的回访，计算含第七日界点。"
+            }
+          },
+          "outcome": {
+            "state": "definition-checked",
+            "value": {
+              "act": "define",
+              "definition_digest": "d082c3db29e2f0f65a96ad44d01af0c23874cb956489befa93f1421cb945386b"
+            }
+          }
+        },
+        {
+          "speaker": "peer",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "短访",
+              "预约号甲的本次回访"
+            ]
+          },
+          "outcome": {
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "happens",
+                  "本案实际初诊"
+                ],
+                [
+                  "happens",
+                  "预约号甲的本次回访"
+                ],
+                [
+                  "has_step",
+                  "所指病案",
+                  "本案实际初诊"
+                ],
+                [
+                  "has_step",
+                  "所指病案",
+                  "预约号甲的本次回访"
+                ],
+                [
+                  "instance_of",
+                  "预约号甲的本次回访",
+                  "实际医疗回访"
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "speaker": "self",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "短访",
+              "预约号甲的本次回访"
+            ]
+          },
+          "outcome": {
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "loc:0",
+                "loc:1",
+                "loc:2",
+                "loc:3",
+                "loc:4",
+                "loc:5"
+              ]
+            }
+          }
+        }
+      ],
+      "catalog": {
+        "definitions": [
+          {
+            "body": [
+              "and",
+              [
+                "instance_of",
+                "?item",
+                "实际医疗回访"
+              ],
+              [
+                "and",
+                [
+                  "happens",
+                  "?item"
+                ],
+                [
+                  "has_step",
+                  "所指病案",
+                  "?item"
+                ],
+                [
+                  "has_step",
+                  "所指病案",
+                  "本案实际初诊"
+                ],
+                [
+                  "happens",
+                  "本案实际初诊"
+                ],
+                [
+                  "exists.open",
+                  "?elapsed",
+                  [
+                    "measured",
+                    "?item",
+                    "距本案实际初诊结束",
+                    "?elapsed",
+                    "秒"
+                  ],
+                  [
+                    "and",
+                    [
+                      "ge",
+                      "?elapsed",
+                      1
+                    ],
+                    [
+                      "le",
+                      "?elapsed",
+                      604800
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            "name": "短访",
+            "params": [
+              "?item"
+            ]
+          }
+        ],
+        "gloss": {
+          "短访": "同一病案实际初诊结束后七个完整日以内实际完成的回访，计算含第七日界点。"
+        }
+      },
+      "audio": {
+        "a_to_b": {
+          "frames": 5,
+          "seconds": 428.34,
+          "wav_sha256": "fd8d8a109e58d7e3ade5d5b489a38578d11fa6315c647dd317a91e0c6aa25054",
+          "canonical_packet_bytes": 1006
+        },
+        "b_to_a": {
+          "frames": 5,
+          "seconds": 156.42,
+          "wav_sha256": "19596e7cbb3108d55195d8841445154152f2ca7a1e6de9a150491fa4a76fb732",
+          "canonical_packet_bytes": 474
+        }
+      },
+      "wire": [
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 702338341,
+            "kind": "hello",
+            "fields": {
+              "sender": "open.chat/3",
+              "versions": [
+                3
+              ],
+              "value": 4,
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 702338342,
+            "kind": "ack",
+            "fields": {
+              "context": 702338341,
+              "state": "ready",
+              "value": 4,
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8",
+              "x-awlp-chat-version": 3
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 702338343,
+            "kind": "request",
+            "fields": {
+              "context": 702338341,
+              "action": "open.chat/2",
+              "value": "U7YnGYMA1CCMBJGDB5PUII+T1CA9pT9pdGVtsuWunumZheWMu+eWl+Wbnuiuv5bUII+S1CAypT9pdGVtk9QgNqzmiYDmjIfnl4XmoYilP2l0ZW2T1CA2rOaJgOaMh+eXheahiLLmnKzmoYjlrp7pmYXliJ3or4qS1CAysuacrOahiOWunumZheWIneivipSrZXhpc3RzLm9wZW6oP2VsYXBzZWSV1CBFpT9pdGVtu+i3neacrOahiOWunumZheWIneiviue7k+adn6g/ZWxhcHNlZKPnp5KT1CCPk6JnZag/ZWxhcHNlZAGTomxlqD9lbGFwc2VkzgAJOoAFpuefreiuvwaRpT9pdGVtC4Gm55+t6K6/2WnlkIzkuIDnl4XmoYjlrp7pmYXliJ3or4rnu5PmnZ/lkI7kuIPkuKrlrozmlbTml6Xku6XlhoXlrp7pmYXlrozmiJDnmoTlm57orr/vvIzorqHnrpflkKvnrKzkuIPml6XnlYzngrnjgII="
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 702338344,
+            "kind": "ack",
+            "fields": {
+              "context": 702338343,
+              "state": "definition-checked",
+              "x-awlp-chat-version": 3,
+              "value": {
+                "act": "define",
+                "definition_digest": "d082c3db29e2f0f65a96ad44d01af0c23874cb956489befa93f1421cb945386b"
+              }
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 702338345,
+            "kind": "request",
+            "fields": {
+              "context": 702338343,
+              "action": "open.chat/2",
+              "value": "hQwY6YIA1CCGAZLUIQe76aKE57qm5Y+355Sy55qE5pys5qyh5Zue6K6/"
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 702338346,
+            "kind": "ack",
+            "fields": {
+              "context": 702338345,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "happens",
+                    "本案实际初诊"
+                  ],
+                  [
+                    "happens",
+                    "预约号甲的本次回访"
+                  ],
+                  [
+                    "has_step",
+                    "所指病案",
+                    "本案实际初诊"
+                  ],
+                  [
+                    "has_step",
+                    "所指病案",
+                    "预约号甲的本次回访"
+                  ],
+                  [
+                    "instance_of",
+                    "预约号甲的本次回访",
+                    "实际医疗回访"
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 702338347,
+            "kind": "request",
+            "fields": {
+              "context": 702338345,
+              "action": "open.chat/2",
+              "value": "cKsey4IA1CCGAZLUIQfUIQk="
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 702338348,
+            "kind": "ack",
+            "fields": {
+              "context": 702338347,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "loc:0",
+                  "loc:1",
+                  "loc:2",
+                  "loc:3",
+                  "loc:4",
+                  "loc:5"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 702338349,
+            "kind": "close",
+            "fields": {
+              "context": 702338347
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 702338350,
+            "kind": "ack",
+            "fields": {
+              "context": 702338349,
+              "state": "closed"
+            }
+          }
+        }
+      ]
+    },
+    "04-15/fits-agreed-definition": {
+      "id": "04-15",
+      "label": "fits-agreed-definition",
+      "text": "把跨月到账的预付款叫作迟入款。",
+      "chain": false,
+      "history": [
+        {
+          "speaker": "self",
+          "act": {
+            "act": "define",
+            "define": [
+              {
+                "name": "迟入款",
+                "params": [
+                  "?item"
+                ],
+                "body": [
+                  "and",
+                  [
+                    "instance_of",
+                    "?item",
+                    "预付款"
+                  ],
+                  [
+                    "and",
+                    [
+                      "patient_of",
+                      "?item",
+                      "所指实际转出"
+                    ],
+                    [
+                      "patient_of",
+                      "?item",
+                      "所指实际到账"
+                    ],
+                    [
+                      "happens",
+                      "所指实际转出"
+                    ],
+                    [
+                      "happens",
+                      "所指实际到账"
+                    ],
+                    [
+                      "during",
+                      "所指实际转出",
+                      "约定账本上一个月"
+                    ],
+                    [
+                      "during",
+                      "所指实际到账",
+                      "约定账本之后的月份"
+                    ],
+                    [
+                      "before",
+                      "所指实际转出",
+                      "所指实际到账"
+                    ]
+                  ]
+                ]
+              }
+            ],
+            "gloss": {
+              "迟入款": "所指账本中，预付款实际发出和确认到账分别落在前后不同账月。"
+            }
+          },
+          "outcome": {
+            "state": "definition-checked",
+            "value": {
+              "act": "define",
+              "definition_digest": "212d790d60ae0b3bd4a55f8569716f7848cfd8ec5dc1ff07f8b5576cfad54401"
+            }
+          }
+        },
+        {
+          "speaker": "peer",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "迟入款",
+              "该合同预付款甲"
+            ]
+          },
+          "outcome": {
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "before",
+                  "所指实际转出",
+                  "所指实际到账"
+                ],
+                [
+                  "during",
+                  "所指实际到账",
+                  "约定账本之后的月份"
+                ],
+                [
+                  "during",
+                  "所指实际转出",
+                  "约定账本上一个月"
+                ],
+                [
+                  "happens",
+                  "所指实际到账"
+                ],
+                [
+                  "happens",
+                  "所指实际转出"
+                ],
+                [
+                  "instance_of",
+                  "该合同预付款甲",
+                  "预付款"
+                ],
+                [
+                  "patient_of",
+                  "该合同预付款甲",
+                  "所指实际到账"
+                ],
+                [
+                  "patient_of",
+                  "该合同预付款甲",
+                  "所指实际转出"
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "speaker": "self",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "迟入款",
+              "该合同预付款甲"
+            ]
+          },
+          "outcome": {
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "loc:0",
+                "loc:1",
+                "loc:2",
+                "loc:3",
+                "loc:4",
+                "loc:5",
+                "loc:6",
+                "loc:7"
+              ]
+            }
+          }
+        }
+      ],
+      "catalog": {
+        "definitions": [
+          {
+            "body": [
+              "and",
+              [
+                "instance_of",
+                "?item",
+                "预付款"
+              ],
+              [
+                "and",
+                [
+                  "patient_of",
+                  "?item",
+                  "所指实际转出"
+                ],
+                [
+                  "patient_of",
+                  "?item",
+                  "所指实际到账"
+                ],
+                [
+                  "happens",
+                  "所指实际转出"
+                ],
+                [
+                  "happens",
+                  "所指实际到账"
+                ],
+                [
+                  "during",
+                  "所指实际转出",
+                  "约定账本上一个月"
+                ],
+                [
+                  "during",
+                  "所指实际到账",
+                  "约定账本之后的月份"
+                ],
+                [
+                  "before",
+                  "所指实际转出",
+                  "所指实际到账"
+                ]
+              ]
+            ],
+            "name": "迟入款",
+            "params": [
+              "?item"
+            ]
+          }
+        ],
+        "gloss": {
+          "迟入款": "所指账本中，预付款实际发出和确认到账分别落在前后不同账月。"
+        }
+      },
+      "audio": {
+        "a_to_b": {
+          "frames": 5,
+          "seconds": 441.54,
+          "wav_sha256": "b35379d6a960ef41bcc1d97b0203805d296fed3f144fa9a52a5e3f42f1d4704c",
+          "canonical_packet_bytes": 1180
+        },
+        "b_to_a": {
+          "frames": 5,
+          "seconds": 156.42,
+          "wav_sha256": "8541957afae823bd1aaa25aa8ab64077c96d500c7c3875f67e4eed1ca063b451",
+          "canonical_packet_bytes": 478
+        }
+      },
+      "wire": [
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 761300524,
+            "kind": "hello",
+            "fields": {
+              "sender": "open.chat/3",
+              "versions": [
+                3
+              ],
+              "value": 4,
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 761300525,
+            "kind": "ack",
+            "fields": {
+              "context": 761300524,
+              "state": "ready",
+              "value": 4,
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8",
+              "x-awlp-chat-version": 3
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 761300526,
+            "kind": "request",
+            "fields": {
+              "context": 761300524,
+              "action": "open.chat/2",
+              "value": "hu16JYMA1CCMBJGDB5PUII+T1CA9pT9pdGVtqemihOS7mOasvpjUII+T1CBUpT9pdGVtsuaJgOaMh+WunumZhei9rOWHupPUIFSlP2l0ZW2y5omA5oyH5a6e6ZmF5Yiw6LSmktQgMrLmiYDmjIflrp7pmYXovazlh7qS1CAysuaJgOaMh+WunumZheWIsOi0ppPUICWy5omA5oyH5a6e6ZmF6L2s5Ye6uOe6puWumui0puacrOS4iuS4gOS4quaciJPUICWy5omA5oyH5a6e6ZmF5Yiw6LSmu+e6puWumui0puacrOS5i+WQjueahOaciOS7vZPUIAuy5omA5oyH5a6e6ZmF6L2s5Ye6suaJgOaMh+WunumZheWIsOi0pgWp6L+f5YWl5qy+BpGlP2l0ZW0Lganov5/lhaXmrL7ZV+aJgOaMh+i0puacrOS4re+8jOmihOS7mOasvuWunumZheWPkeWHuuWSjOehruiupOWIsOi0puWIhuWIq+iQveWcqOWJjeWQjuS4jeWQjOi0puaciOOAgg=="
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 761300527,
+            "kind": "ack",
+            "fields": {
+              "context": 761300526,
+              "state": "definition-checked",
+              "x-awlp-chat-version": 3,
+              "value": {
+                "act": "define",
+                "definition_digest": "212d790d60ae0b3bd4a55f8569716f7848cfd8ec5dc1ff07f8b5576cfad54401"
+              }
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 761300528,
+            "kind": "request",
+            "fields": {
+              "context": 761300526,
+              "action": "open.chat/2",
+              "value": "42fi6IIA1CCGAZLUIQa16K+l5ZCI5ZCM6aKE5LuY5qy+55Sy"
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 761300529,
+            "kind": "ack",
+            "fields": {
+              "context": 761300528,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "before",
+                    "所指实际转出",
+                    "所指实际到账"
+                  ],
+                  [
+                    "during",
+                    "所指实际到账",
+                    "约定账本之后的月份"
+                  ],
+                  [
+                    "during",
+                    "所指实际转出",
+                    "约定账本上一个月"
+                  ],
+                  [
+                    "happens",
+                    "所指实际到账"
+                  ],
+                  [
+                    "happens",
+                    "所指实际转出"
+                  ],
+                  [
+                    "instance_of",
+                    "该合同预付款甲",
+                    "预付款"
+                  ],
+                  [
+                    "patient_of",
+                    "该合同预付款甲",
+                    "所指实际到账"
+                  ],
+                  [
+                    "patient_of",
+                    "该合同预付款甲",
+                    "所指实际转出"
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 761300530,
+            "kind": "request",
+            "fields": {
+              "context": 761300528,
+              "action": "open.chat/2",
+              "value": "9aK8j4IA1CCGAZLUIQbUIQg="
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 761300531,
+            "kind": "ack",
+            "fields": {
+              "context": 761300530,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "loc:0",
+                  "loc:1",
+                  "loc:2",
+                  "loc:3",
+                  "loc:4",
+                  "loc:5",
+                  "loc:6",
+                  "loc:7"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 761300532,
+            "kind": "close",
+            "fields": {
+              "context": 761300530
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 761300533,
+            "kind": "ack",
+            "fields": {
+              "context": 761300532,
+              "state": "closed"
+            }
+          }
+        }
+      ]
+    },
+    "05-15/different-context-only": {
+      "id": "05-15",
+      "label": "different-context-only",
+      "text": "把自动恢复的短时告警叫作瞬警。",
+      "chain": false,
+      "history": [
+        {
+          "speaker": "self",
+          "act": {
+            "act": "define",
+            "define": [
+              {
+                "name": "瞬警",
+                "params": [
+                  "?item"
+                ],
+                "body": [
+                  "and",
+                  [
+                    "instance_of",
+                    "?item",
+                    "实际告警"
+                  ],
+                  [
+                    "and",
+                    [
+                      "happens",
+                      "?item"
+                    ],
+                    [
+                      "exists.open",
+                      "?reset",
+                      [
+                        "patient_of",
+                        "?item",
+                        "?reset"
+                      ],
+                      [
+                        "and",
+                        [
+                          "happens",
+                          "?reset"
+                        ],
+                        [
+                          "instance_of",
+                          "?reset",
+                          "系统自动恢复事件"
+                        ],
+                        [
+                          "before",
+                          "?item",
+                          "?reset"
+                        ],
+                        [
+                          "exists.open",
+                          "?elapsed",
+                          [
+                            "measured",
+                            "?reset",
+                            "距该告警实际发出",
+                            "?elapsed",
+                            "秒"
+                          ],
+                          [
+                            "and",
+                            [
+                              "ge",
+                              "?elapsed",
+                              0
+                            ],
+                            [
+                              "le",
+                              "?elapsed",
+                              120
+                            ]
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              }
+            ],
+            "gloss": {
+              "瞬警": "同一告警真实发出并在约定的两分钟内由系统自动恢复。"
+            }
+          },
+          "outcome": {
+            "state": "definition-checked",
+            "value": {
+              "act": "define",
+              "definition_digest": "27abf62f13f3217a1f558517415f79734f8f62f936a7033f53318b212a0aaff9"
+            }
+          }
+        },
+        {
+          "speaker": "peer",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "瞬警",
+              "温度探针告警甲"
+            ]
+          },
+          "outcome": {
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "happens",
+                  "温度探针告警甲"
+                ],
+                [
+                  "instance_of",
+                  "温度探针告警甲",
+                  "实际告警"
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "speaker": "self",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "瞬警",
+              "温度探针告警甲"
+            ]
+          },
+          "outcome": {
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "instance_of",
+                  "本次恢复",
+                  "系统自动恢复事件"
+                ]
+              ]
+            }
+          }
+        }
+      ],
+      "catalog": {
+        "definitions": [
+          {
+            "body": [
+              "and",
+              [
+                "instance_of",
+                "?item",
+                "实际告警"
+              ],
+              [
+                "and",
+                [
+                  "happens",
+                  "?item"
+                ],
+                [
+                  "exists.open",
+                  "?reset",
+                  [
+                    "patient_of",
+                    "?item",
+                    "?reset"
+                  ],
+                  [
+                    "and",
+                    [
+                      "happens",
+                      "?reset"
+                    ],
+                    [
+                      "instance_of",
+                      "?reset",
+                      "系统自动恢复事件"
+                    ],
+                    [
+                      "before",
+                      "?item",
+                      "?reset"
+                    ],
+                    [
+                      "exists.open",
+                      "?elapsed",
+                      [
+                        "measured",
+                        "?reset",
+                        "距该告警实际发出",
+                        "?elapsed",
+                        "秒"
+                      ],
+                      [
+                        "and",
+                        [
+                          "ge",
+                          "?elapsed",
+                          0
+                        ],
+                        [
+                          "le",
+                          "?elapsed",
+                          120
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            "name": "瞬警",
+            "params": [
+              "?item"
+            ]
+          }
+        ],
+        "gloss": {
+          "瞬警": "同一告警真实发出并在约定的两分钟内由系统自动恢复。"
+        }
+      },
+      "audio": {
+        "a_to_b": {
+          "frames": 5,
+          "seconds": 364.98,
+          "wav_sha256": "a787c24e354de23dfc62a71648ec1c75a7768517376412710af0b86367bcc8b8",
+          "canonical_packet_bytes": 843
+        },
+        "b_to_a": {
+          "frames": 5,
+          "seconds": 174.9,
+          "wav_sha256": "5661829ceddf058032c5f5fa2510726b448e929da303b4e06533cc2e08613479",
+          "canonical_packet_bytes": 484
+        }
+      },
+      "wire": [
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 1826375430,
+            "kind": "hello",
+            "fields": {
+              "sender": "open.chat/3",
+              "versions": [
+                3
+              ],
+              "value": 4,
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 1826375431,
+            "kind": "ack",
+            "fields": {
+              "context": 1826375430,
+              "state": "ready",
+              "value": 4,
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8",
+              "x-awlp-chat-version": 3
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 1826375432,
+            "kind": "request",
+            "fields": {
+              "context": 1826375430,
+              "action": "open.chat/2",
+              "value": "c1KKHoMA1CCMBJGDB5PUII+T1CA9pT9pdGVtrOWunumZheWRiuitppPUII+S1CAypT9pdGVtlKtleGlzdHMub3BlbqY/cmVzZXST1CBUpT9pdGVtpj9yZXNldJXUII+S1CAypj9yZXNldJPUID2mP3Jlc2V0uOezu+e7n+iHquWKqOaBouWkjeS6i+S7tpPUIAulP2l0ZW2mP3Jlc2V0lKtleGlzdHMub3Blbqg/ZWxhcHNlZJXUIEWmP3Jlc2V0uOi3neivpeWRiuitpuWunumZheWPkeWHuqg/ZWxhcHNlZKPnp5KT1CCPk6JnZag/ZWxhcHNlZACTomxlqD9lbGFwc2VkeAWm556s6K2mBpGlP2l0ZW0LgabnnqzorabZS+WQjOS4gOWRiuitpuecn+WunuWPkeWHuuW5tuWcqOe6puWumueahOS4pOWIhumSn+WGheeUseezu+e7n+iHquWKqOaBouWkjeOAgg=="
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 1826375433,
+            "kind": "ack",
+            "fields": {
+              "context": 1826375432,
+              "state": "definition-checked",
+              "x-awlp-chat-version": 3,
+              "value": {
+                "act": "define",
+                "definition_digest": "27abf62f13f3217a1f558517415f79734f8f62f936a7033f53318b212a0aaff9"
+              }
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 1826375434,
+            "kind": "request",
+            "fields": {
+              "context": 1826375432,
+              "action": "open.chat/2",
+              "value": "Df0784IA1CCGAZLUIQe15rip5bqm5o6i6ZKI5ZGK6K2m55Sy"
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 1826375435,
+            "kind": "ack",
+            "fields": {
+              "context": 1826375434,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "happens",
+                    "温度探针告警甲"
+                  ],
+                  [
+                    "instance_of",
+                    "温度探针告警甲",
+                    "实际告警"
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 1826375436,
+            "kind": "request",
+            "fields": {
+              "context": 1826375434,
+              "action": "open.chat/2",
+              "value": "EbXIS4IA1CCGAZLUIQfUIQk="
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 1826375437,
+            "kind": "ack",
+            "fields": {
+              "context": 1826375436,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "instance_of",
+                    "本次恢复",
+                    "系统自动恢复事件"
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 1826375438,
+            "kind": "close",
+            "fields": {
+              "context": 1826375436
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 1826375439,
+            "kind": "ack",
+            "fields": {
+              "context": 1826375438,
+              "state": "closed"
+            }
+          }
+        }
+      ]
+    },
+    "05-15/fits-agreed-definition": {
+      "id": "05-15",
+      "label": "fits-agreed-definition",
+      "text": "把自动恢复的短时告警叫作瞬警。",
+      "chain": false,
+      "history": [
+        {
+          "speaker": "self",
+          "act": {
+            "act": "define",
+            "define": [
+              {
+                "name": "瞬警",
+                "params": [
+                  "?item"
+                ],
+                "body": [
+                  "and",
+                  [
+                    "instance_of",
+                    "?item",
+                    "实际告警"
+                  ],
+                  [
+                    "and",
+                    [
+                      "happens",
+                      "?item"
+                    ],
+                    [
+                      "exists.open",
+                      "?reset",
+                      [
+                        "patient_of",
+                        "?item",
+                        "?reset"
+                      ],
+                      [
+                        "and",
+                        [
+                          "happens",
+                          "?reset"
+                        ],
+                        [
+                          "instance_of",
+                          "?reset",
+                          "系统自动恢复事件"
+                        ],
+                        [
+                          "before",
+                          "?item",
+                          "?reset"
+                        ],
+                        [
+                          "exists.open",
+                          "?elapsed",
+                          [
+                            "measured",
+                            "?reset",
+                            "距该告警实际发出",
+                            "?elapsed",
+                            "秒"
+                          ],
+                          [
+                            "and",
+                            [
+                              "ge",
+                              "?elapsed",
+                              0
+                            ],
+                            [
+                              "le",
+                              "?elapsed",
+                              120
+                            ]
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              }
+            ],
+            "gloss": {
+              "瞬警": "同一告警真实发出并在约定的两分钟内由系统自动恢复。"
+            }
+          },
+          "outcome": {
+            "state": "definition-checked",
+            "value": {
+              "act": "define",
+              "definition_digest": "27abf62f13f3217a1f558517415f79734f8f62f936a7033f53318b212a0aaff9"
+            }
+          }
+        },
+        {
+          "speaker": "peer",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "瞬警",
+              "温度探针告警甲"
+            ]
+          },
+          "outcome": {
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "happens",
+                  "温度探针告警甲"
+                ],
+                [
+                  "instance_of",
+                  "温度探针告警甲",
+                  "实际告警"
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "speaker": "self",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "瞬警",
+              "温度探针告警甲"
+            ]
+          },
+          "outcome": {
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "loc:0",
+                "loc:1",
+                "loc:2",
+                "loc:3",
+                "loc:4",
+                "loc:5",
+                "loc:6"
+              ]
+            }
+          }
+        }
+      ],
+      "catalog": {
+        "definitions": [
+          {
+            "body": [
+              "and",
+              [
+                "instance_of",
+                "?item",
+                "实际告警"
+              ],
+              [
+                "and",
+                [
+                  "happens",
+                  "?item"
+                ],
+                [
+                  "exists.open",
+                  "?reset",
+                  [
+                    "patient_of",
+                    "?item",
+                    "?reset"
+                  ],
+                  [
+                    "and",
+                    [
+                      "happens",
+                      "?reset"
+                    ],
+                    [
+                      "instance_of",
+                      "?reset",
+                      "系统自动恢复事件"
+                    ],
+                    [
+                      "before",
+                      "?item",
+                      "?reset"
+                    ],
+                    [
+                      "exists.open",
+                      "?elapsed",
+                      [
+                        "measured",
+                        "?reset",
+                        "距该告警实际发出",
+                        "?elapsed",
+                        "秒"
+                      ],
+                      [
+                        "and",
+                        [
+                          "ge",
+                          "?elapsed",
+                          0
+                        ],
+                        [
+                          "le",
+                          "?elapsed",
+                          120
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            "name": "瞬警",
+            "params": [
+              "?item"
+            ]
+          }
+        ],
+        "gloss": {
+          "瞬警": "同一告警真实发出并在约定的两分钟内由系统自动恢复。"
+        }
+      },
+      "audio": {
+        "a_to_b": {
+          "frames": 5,
+          "seconds": 364.98,
+          "wav_sha256": "ecd337a541a709b086cb8a8253187e60e01a336cb99ddacc23b529ffc3480e07",
+          "canonical_packet_bytes": 843
+        },
+        "b_to_a": {
+          "frames": 5,
+          "seconds": 153.78,
+          "wav_sha256": "31967b27aeca68b1b5f1983f67ed13194057f273b8730b9049aec96129319a46",
+          "canonical_packet_bytes": 472
+        }
+      },
+      "wire": [
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 1067960107,
+            "kind": "hello",
+            "fields": {
+              "sender": "open.chat/3",
+              "versions": [
+                3
+              ],
+              "value": 4,
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 1067960108,
+            "kind": "ack",
+            "fields": {
+              "context": 1067960107,
+              "state": "ready",
+              "value": 4,
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8",
+              "x-awlp-chat-version": 3
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 1067960109,
+            "kind": "request",
+            "fields": {
+              "context": 1067960107,
+              "action": "open.chat/2",
+              "value": "VFJYwoMA1CCMBJGDB5PUII+T1CA9pT9pdGVtrOWunumZheWRiuitppPUII+S1CAypT9pdGVtlKtleGlzdHMub3BlbqY/cmVzZXST1CBUpT9pdGVtpj9yZXNldJXUII+S1CAypj9yZXNldJPUID2mP3Jlc2V0uOezu+e7n+iHquWKqOaBouWkjeS6i+S7tpPUIAulP2l0ZW2mP3Jlc2V0lKtleGlzdHMub3Blbqg/ZWxhcHNlZJXUIEWmP3Jlc2V0uOi3neivpeWRiuitpuWunumZheWPkeWHuqg/ZWxhcHNlZKPnp5KT1CCPk6JnZag/ZWxhcHNlZACTomxlqD9lbGFwc2VkeAWm556s6K2mBpGlP2l0ZW0LgabnnqzorabZS+WQjOS4gOWRiuitpuecn+WunuWPkeWHuuW5tuWcqOe6puWumueahOS4pOWIhumSn+WGheeUseezu+e7n+iHquWKqOaBouWkjeOAgg=="
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 1067960110,
+            "kind": "ack",
+            "fields": {
+              "context": 1067960109,
+              "state": "definition-checked",
+              "x-awlp-chat-version": 3,
+              "value": {
+                "act": "define",
+                "definition_digest": "27abf62f13f3217a1f558517415f79734f8f62f936a7033f53318b212a0aaff9"
+              }
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 1067960111,
+            "kind": "request",
+            "fields": {
+              "context": 1067960109,
+              "action": "open.chat/2",
+              "value": "VHKSpoIA1CCGAZLUIQe15rip5bqm5o6i6ZKI5ZGK6K2m55Sy"
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 1067960112,
+            "kind": "ack",
+            "fields": {
+              "context": 1067960111,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "happens",
+                    "温度探针告警甲"
+                  ],
+                  [
+                    "instance_of",
+                    "温度探针告警甲",
+                    "实际告警"
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 1067960113,
+            "kind": "request",
+            "fields": {
+              "context": 1067960111,
+              "action": "open.chat/2",
+              "value": "LH66AIIA1CCGAZLUIQfUIQk="
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 1067960114,
+            "kind": "ack",
+            "fields": {
+              "context": 1067960113,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "loc:0",
+                  "loc:1",
+                  "loc:2",
+                  "loc:3",
+                  "loc:4",
+                  "loc:5",
+                  "loc:6"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 1067960115,
+            "kind": "close",
+            "fields": {
+              "context": 1067960113
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 1067960116,
+            "kind": "ack",
+            "fields": {
+              "context": 1067960115,
+              "state": "closed"
+            }
+          }
+        }
+      ]
+    },
+    "06-15/fits-agreed-definition": {
+      "id": "06-15",
+      "label": "fits-agreed-definition",
+      "text": "把混合前的第一次读数叫作起始读数。",
+      "chain": false,
+      "history": [
+        {
+          "speaker": "self",
+          "act": {
+            "act": "define",
+            "define": [
+              {
+                "name": "起始读数",
+                "params": [
+                  "?item"
+                ],
+                "body": [
+                  "and",
+                  [
+                    "instance_of",
+                    "?item",
+                    "实际读数"
+                  ],
+                  [
+                    "and",
+                    [
+                      "happens",
+                      "?item"
+                    ],
+                    [
+                      "has_step",
+                      "该实验批次",
+                      "?item"
+                    ],
+                    [
+                      "has_step",
+                      "该实验批次",
+                      "该批次实际混合"
+                    ],
+                    [
+                      "happens",
+                      "该批次实际混合"
+                    ],
+                    [
+                      "completed",
+                      "该批读数顺位已核验"
+                    ],
+                    [
+                      "measured",
+                      "?item",
+                      "该批实际读数顺位",
+                      1,
+                      "位"
+                    ],
+                    [
+                      "before",
+                      "?item",
+                      "该批次实际混合"
+                    ]
+                  ]
+                ]
+              }
+            ],
+            "gloss": {
+              "起始读数": "实际属于该实验批次、由完整测序确认排第一且在同一次混合前的读数。"
+            }
+          },
+          "outcome": {
+            "state": "definition-checked",
+            "value": {
+              "act": "define",
+              "definition_digest": "4b0455610eebc57fad85dbef0572e7ec45aeb4b425cd76a117f76b6317fd6c5f"
+            }
+          }
+        },
+        {
+          "speaker": "peer",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "起始读数",
+              "实验甲第一测次"
+            ]
+          },
+          "outcome": {
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "before",
+                  "实验甲第一测次",
+                  "该批次实际混合"
+                ],
+                [
+                  "completed",
+                  "该批读数顺位已核验"
+                ],
+                [
+                  "happens",
+                  "实验甲第一测次"
+                ],
+                [
+                  "happens",
+                  "该批次实际混合"
+                ],
+                [
+                  "has_step",
+                  "该实验批次",
+                  "实验甲第一测次"
+                ],
+                [
+                  "has_step",
+                  "该实验批次",
+                  "该批次实际混合"
+                ],
+                [
+                  "instance_of",
+                  "实验甲第一测次",
+                  "实际读数"
+                ],
+                [
+                  "measured",
+                  "实验甲第一测次",
+                  "该批实际读数顺位",
+                  1,
+                  "位"
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "speaker": "self",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "起始读数",
+              "实验甲第一测次"
+            ]
+          },
+          "outcome": {
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "loc:0",
+                "loc:1",
+                "loc:2",
+                "loc:3",
+                "loc:4",
+                "loc:5",
+                "loc:6",
+                "loc:7"
+              ]
+            }
+          }
+        }
+      ],
+      "catalog": {
+        "definitions": [
+          {
+            "body": [
+              "and",
+              [
+                "instance_of",
+                "?item",
+                "实际读数"
+              ],
+              [
+                "and",
+                [
+                  "happens",
+                  "?item"
+                ],
+                [
+                  "has_step",
+                  "该实验批次",
+                  "?item"
+                ],
+                [
+                  "has_step",
+                  "该实验批次",
+                  "该批次实际混合"
+                ],
+                [
+                  "happens",
+                  "该批次实际混合"
+                ],
+                [
+                  "completed",
+                  "该批读数顺位已核验"
+                ],
+                [
+                  "measured",
+                  "?item",
+                  "该批实际读数顺位",
+                  1,
+                  "位"
+                ],
+                [
+                  "before",
+                  "?item",
+                  "该批次实际混合"
+                ]
+              ]
+            ],
+            "name": "起始读数",
+            "params": [
+              "?item"
+            ]
+          }
+        ],
+        "gloss": {
+          "起始读数": "实际属于该实验批次、由完整测序确认排第一且在同一次混合前的读数。"
+        }
+      },
+      "audio": {
+        "a_to_b": {
+          "frames": 5,
+          "seconds": 449.46,
+          "wav_sha256": "9a499408cf190312248f2d365710b0b48d98539c22e69d58d1b9834f80cd3524",
+          "canonical_packet_bytes": 1151
+        },
+        "b_to_a": {
+          "frames": 5,
+          "seconds": 156.42,
+          "wav_sha256": "5fc49810286455b4c79c47d222455423b848704902f47e844be1e23794612e00",
+          "canonical_packet_bytes": 478
+        }
+      },
+      "wire": [
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 3994655050,
+            "kind": "hello",
+            "fields": {
+              "sender": "open.chat/3",
+              "versions": [
+                3
+              ],
+              "value": 4,
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 3994655051,
+            "kind": "ack",
+            "fields": {
+              "context": 3994655050,
+              "state": "ready",
+              "value": 4,
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8",
+              "x-awlp-chat-version": 3
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 3994655052,
+            "kind": "request",
+            "fields": {
+              "context": 3994655050,
+              "action": "open.chat/2",
+              "value": "p51qeYMA1CCMBJGDB5PUII+T1CA9pT9pdGVtrOWunumZheivu+aVsJjUII+S1CAypT9pdGVtk9QgNq/or6Xlrp7pqozmibnmrKGlP2l0ZW2T1CA2r+ivpeWunumqjOaJueasobXor6XmibnmrKHlrp7pmYXmt7flkIiS1CAyteivpeaJueasoeWunumZhea3t+WQiJLUIBO76K+l5om56K+75pWw6aG65L2N5bey5qC46aqMldQgRaU/aXRlbbjor6Xmibnlrp7pmYXor7vmlbDpobrkvY0Bo+S9jZPUIAulP2l0ZW216K+l5om55qyh5a6e6ZmF5re35ZCIBazotbflp4vor7vmlbAGkaU/aXRlbQuBrOi1t+Wni+ivu+aVsNlg5a6e6ZmF5bGe5LqO6K+l5a6e6aqM5om55qyh44CB55Sx5a6M5pW05rWL5bqP56Gu6K6k5o6S56ys5LiA5LiU5Zyo5ZCM5LiA5qyh5re35ZCI5YmN55qE6K+75pWw44CC"
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 3994655053,
+            "kind": "ack",
+            "fields": {
+              "context": 3994655052,
+              "state": "definition-checked",
+              "x-awlp-chat-version": 3,
+              "value": {
+                "act": "define",
+                "definition_digest": "4b0455610eebc57fad85dbef0572e7ec45aeb4b425cd76a117f76b6317fd6c5f"
+              }
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 3994655054,
+            "kind": "request",
+            "fields": {
+              "context": 3994655052,
+              "action": "open.chat/2",
+              "value": "Zvvpk4IA1CCGAZLUIQa15a6e6aqM55Sy56ys5LiA5rWL5qyh"
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 3994655055,
+            "kind": "ack",
+            "fields": {
+              "context": 3994655054,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "before",
+                    "实验甲第一测次",
+                    "该批次实际混合"
+                  ],
+                  [
+                    "completed",
+                    "该批读数顺位已核验"
+                  ],
+                  [
+                    "happens",
+                    "实验甲第一测次"
+                  ],
+                  [
+                    "happens",
+                    "该批次实际混合"
+                  ],
+                  [
+                    "has_step",
+                    "该实验批次",
+                    "实验甲第一测次"
+                  ],
+                  [
+                    "has_step",
+                    "该实验批次",
+                    "该批次实际混合"
+                  ],
+                  [
+                    "instance_of",
+                    "实验甲第一测次",
+                    "实际读数"
+                  ],
+                  [
+                    "measured",
+                    "实验甲第一测次",
+                    "该批实际读数顺位",
+                    1,
+                    "位"
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 3994655056,
+            "kind": "request",
+            "fields": {
+              "context": 3994655054,
+              "action": "open.chat/2",
+              "value": "SDv59YIA1CCGAZLUIQbUIQg="
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 3994655057,
+            "kind": "ack",
+            "fields": {
+              "context": 3994655056,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "loc:0",
+                  "loc:1",
+                  "loc:2",
+                  "loc:3",
+                  "loc:4",
+                  "loc:5",
+                  "loc:6",
+                  "loc:7"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 3994655058,
+            "kind": "close",
+            "fields": {
+              "context": 3994655056
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 3994655059,
+            "kind": "ack",
+            "fields": {
+              "context": 3994655058,
+              "state": "closed"
+            }
+          }
+        }
+      ]
+    },
+    "09-15/category-refuted": {
+      "id": "09-15",
+      "label": "category-refuted",
+      "text": "把未经事先批准的分包称为擅自分包。",
+      "chain": false,
+      "history": [
+        {
+          "speaker": "self",
+          "act": {
+            "act": "define",
+            "define": [
+              {
+                "name": "擅自分包",
+                "params": [
+                  "?item"
+                ],
+                "body": [
+                  "and",
+                  [
+                    "instance_of",
+                    "?item",
+                    "实际分包活动"
+                  ],
+                  [
+                    "and",
+                    [
+                      "happens",
+                      "?item"
+                    ],
+                    [
+                      "agent_of",
+                      "所指分包方",
+                      "?item"
+                    ],
+                    [
+                      "part_of",
+                      "?item",
+                      "所指正式合同"
+                    ],
+                    [
+                      "not",
+                      [
+                        "authorized",
+                        "所指分包方",
+                        "执行前批准的分包",
+                        "?item"
+                      ]
+                    ]
+                  ]
+                ]
+              }
+            ],
+            "gloss": {
+              "擅自分包": "实际分包且对该组织、该合同和该行动有明确证据证明行动前未获批准。"
+            }
+          },
+          "outcome": {
+            "state": "definition-checked",
+            "value": {
+              "act": "define",
+              "definition_digest": "8bad77cbd063da43443eebdc0ae7b7f1f3922927bf25b6fc0e548c7200170481"
+            }
+          }
+        },
+        {
+          "speaker": "peer",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "擅自分包",
+              "账册中记录的甲分包"
+            ]
+          },
+          "outcome": {
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "agent_of",
+                  "所指分包方",
+                  "账册中记录的甲分包"
+                ],
+                [
+                  "authorized",
+                  "所指分包方",
+                  "执行前批准的分包",
+                  "账册中记录的甲分包"
+                ],
+                [
+                  "happens",
+                  "账册中记录的甲分包"
+                ],
+                [
+                  "instance_of",
+                  "账册中记录的甲分包",
+                  "实际分包活动"
+                ],
+                [
+                  "part_of",
+                  "账册中记录的甲分包",
+                  "所指正式合同"
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "speaker": "self",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "擅自分包",
+              "账册中记录的甲分包"
+            ]
+          },
+          "outcome": {
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "loc:0"
+              ]
+            }
+          }
+        }
+      ],
+      "catalog": {
+        "definitions": [
+          {
+            "body": [
+              "and",
+              [
+                "instance_of",
+                "?item",
+                "实际分包活动"
+              ],
+              [
+                "and",
+                [
+                  "happens",
+                  "?item"
+                ],
+                [
+                  "agent_of",
+                  "所指分包方",
+                  "?item"
+                ],
+                [
+                  "part_of",
+                  "?item",
+                  "所指正式合同"
+                ],
+                [
+                  "not",
+                  [
+                    "authorized",
+                    "所指分包方",
+                    "执行前批准的分包",
+                    "?item"
+                  ]
+                ]
+              ]
+            ],
+            "name": "擅自分包",
+            "params": [
+              "?item"
+            ]
+          }
+        ],
+        "gloss": {
+          "擅自分包": "实际分包且对该组织、该合同和该行动有明确证据证明行动前未获批准。"
+        }
+      },
+      "audio": {
+        "a_to_b": {
+          "frames": 5,
+          "seconds": 420.42,
+          "wav_sha256": "824ce650650ff8d737d0a25ea8b193d83c753a35a31423e4b2d6bd3f0531a8bf",
+          "canonical_packet_bytes": 972
+        },
+        "b_to_a": {
+          "frames": 5,
+          "seconds": 137.94,
+          "wav_sha256": "d3ae3edeeb6ab8780d56a199686021cbfed111b44cc69333d884b85819a092a1",
+          "canonical_packet_bytes": 445
+        }
+      },
+      "wire": [
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 2461703397,
+            "kind": "hello",
+            "fields": {
+              "sender": "open.chat/3",
+              "versions": [
+                3
+              ],
+              "value": 4,
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 2461703398,
+            "kind": "ack",
+            "fields": {
+              "context": 2461703397,
+              "state": "ready",
+              "value": 4,
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8",
+              "x-awlp-chat-version": 3
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 2461703399,
+            "kind": "request",
+            "fields": {
+              "context": 2461703397,
+              "action": "open.chat/2",
+              "value": "qLHT1YMA1CCMBJGDB5PUII+T1CA9pT9pdGVtsuWunumZheWIhuWMhea0u+WKqJXUII+S1CAypT9pdGVtk9QgAq/miYDmjIfliIbljIXmlrmlP2l0ZW2T1CBSpT9pdGVtsuaJgOaMh+ato+W8j+WQiOWQjJLUIJGU1CAJr+aJgOaMh+WIhuWMheaWubjmiafooYzliY3mibnlh4bnmoTliIbljIWlP2l0ZW0FrOaTheiHquWIhuWMhQaRpT9pdGVtC4Gs5pOF6Ieq5YiG5YyF2WDlrp7pmYXliIbljIXkuJTlr7nor6Xnu4Tnu4fjgIHor6XlkIjlkIzlkozor6XooYzliqjmnInmmI7noa7or4Hmja7or4HmmI7ooYzliqjliY3mnKrojrfmibnlh4bjgII="
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 2461703400,
+            "kind": "ack",
+            "fields": {
+              "context": 2461703399,
+              "state": "definition-checked",
+              "x-awlp-chat-version": 3,
+              "value": {
+                "act": "define",
+                "definition_digest": "8bad77cbd063da43443eebdc0ae7b7f1f3922927bf25b6fc0e548c7200170481"
+              }
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 2461703401,
+            "kind": "request",
+            "fields": {
+              "context": 2461703399,
+              "action": "open.chat/2",
+              "value": "es3KboIA1CCGAZLUIQW76LSm5YaM5Lit6K6w5b2V55qE55Sy5YiG5YyF"
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 2461703402,
+            "kind": "ack",
+            "fields": {
+              "context": 2461703401,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "agent_of",
+                    "所指分包方",
+                    "账册中记录的甲分包"
+                  ],
+                  [
+                    "authorized",
+                    "所指分包方",
+                    "执行前批准的分包",
+                    "账册中记录的甲分包"
+                  ],
+                  [
+                    "happens",
+                    "账册中记录的甲分包"
+                  ],
+                  [
+                    "instance_of",
+                    "账册中记录的甲分包",
+                    "实际分包活动"
+                  ],
+                  [
+                    "part_of",
+                    "账册中记录的甲分包",
+                    "所指正式合同"
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 2461703403,
+            "kind": "request",
+            "fields": {
+              "context": 2461703401,
+              "action": "open.chat/2",
+              "value": "3FoLdIIA1CCGAZLUIQXUIQc="
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 2461703404,
+            "kind": "ack",
+            "fields": {
+              "context": 2461703403,
+              "state": "false",
+              "value": {
+                "state": "false",
+                "refute": [
+                  "loc:0"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 2461703405,
+            "kind": "close",
+            "fields": {
+              "context": 2461703403
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 2461703406,
+            "kind": "ack",
+            "fields": {
+              "context": 2461703405,
+              "state": "closed"
+            }
+          }
+        }
+      ]
+    },
+    "09-15/fits-agreed-definition": {
+      "id": "09-15",
+      "label": "fits-agreed-definition",
+      "text": "把未经事先批准的分包称为擅自分包。",
+      "chain": false,
+      "history": [
+        {
+          "speaker": "self",
+          "act": {
+            "act": "define",
+            "define": [
+              {
+                "name": "擅自分包",
+                "params": [
+                  "?item"
+                ],
+                "body": [
+                  "and",
+                  [
+                    "instance_of",
+                    "?item",
+                    "实际分包活动"
+                  ],
+                  [
+                    "and",
+                    [
+                      "happens",
+                      "?item"
+                    ],
+                    [
+                      "agent_of",
+                      "所指分包方",
+                      "?item"
+                    ],
+                    [
+                      "part_of",
+                      "?item",
+                      "所指正式合同"
+                    ],
+                    [
+                      "not",
+                      [
+                        "authorized",
+                        "所指分包方",
+                        "执行前批准的分包",
+                        "?item"
+                      ]
+                    ]
+                  ]
+                ]
+              }
+            ],
+            "gloss": {
+              "擅自分包": "实际分包且对该组织、该合同和该行动有明确证据证明行动前未获批准。"
+            }
+          },
+          "outcome": {
+            "state": "definition-checked",
+            "value": {
+              "act": "define",
+              "definition_digest": "8bad77cbd063da43443eebdc0ae7b7f1f3922927bf25b6fc0e548c7200170481"
+            }
+          }
+        },
+        {
+          "speaker": "peer",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "擅自分包",
+              "账册中记录的甲分包"
+            ]
+          },
+          "outcome": {
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "agent_of",
+                  "所指分包方",
+                  "账册中记录的甲分包"
+                ],
+                [
+                  "authorized",
+                  "所指分包方",
+                  "执行前批准的分包",
+                  "账册中记录的甲分包"
+                ],
+                [
+                  "happens",
+                  "账册中记录的甲分包"
+                ],
+                [
+                  "instance_of",
+                  "账册中记录的甲分包",
+                  "实际分包活动"
+                ],
+                [
+                  "part_of",
+                  "账册中记录的甲分包",
+                  "所指正式合同"
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "speaker": "self",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "擅自分包",
+              "账册中记录的甲分包"
+            ]
+          },
+          "outcome": {
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "loc:0",
+                "loc:1",
+                "loc:2",
+                "loc:3",
+                "loc:4"
+              ]
+            }
+          }
+        }
+      ],
+      "catalog": {
+        "definitions": [
+          {
+            "body": [
+              "and",
+              [
+                "instance_of",
+                "?item",
+                "实际分包活动"
+              ],
+              [
+                "and",
+                [
+                  "happens",
+                  "?item"
+                ],
+                [
+                  "agent_of",
+                  "所指分包方",
+                  "?item"
+                ],
+                [
+                  "part_of",
+                  "?item",
+                  "所指正式合同"
+                ],
+                [
+                  "not",
+                  [
+                    "authorized",
+                    "所指分包方",
+                    "执行前批准的分包",
+                    "?item"
+                  ]
+                ]
+              ]
+            ],
+            "name": "擅自分包",
+            "params": [
+              "?item"
+            ]
+          }
+        ],
+        "gloss": {
+          "擅自分包": "实际分包且对该组织、该合同和该行动有明确证据证明行动前未获批准。"
+        }
+      },
+      "audio": {
+        "a_to_b": {
+          "frames": 5,
+          "seconds": 417.78,
+          "wav_sha256": "54d444abc09473835cbc87b13e3ad8ae8a484296f2bd3673d3045dd163e2e73b",
+          "canonical_packet_bytes": 972
+        },
+        "b_to_a": {
+          "frames": 5,
+          "seconds": 153.78,
+          "wav_sha256": "c52b9b58da9ac2f38e1f41b4a4d84d64447105273b5fa44f273f2f58fa22a079",
+          "canonical_packet_bytes": 468
+        }
+      },
+      "wire": [
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 4094952905,
+            "kind": "hello",
+            "fields": {
+              "sender": "open.chat/3",
+              "versions": [
+                3
+              ],
+              "value": 4,
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 4094952906,
+            "kind": "ack",
+            "fields": {
+              "context": 4094952905,
+              "state": "ready",
+              "value": 4,
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8",
+              "x-awlp-chat-version": 3
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 4094952907,
+            "kind": "request",
+            "fields": {
+              "context": 4094952905,
+              "action": "open.chat/2",
+              "value": "iwZXIIMA1CCMBJGDB5PUII+T1CA9pT9pdGVtsuWunumZheWIhuWMhea0u+WKqJXUII+S1CAypT9pdGVtk9QgAq/miYDmjIfliIbljIXmlrmlP2l0ZW2T1CBSpT9pdGVtsuaJgOaMh+ato+W8j+WQiOWQjJLUIJGU1CAJr+aJgOaMh+WIhuWMheaWubjmiafooYzliY3mibnlh4bnmoTliIbljIWlP2l0ZW0FrOaTheiHquWIhuWMhQaRpT9pdGVtC4Gs5pOF6Ieq5YiG5YyF2WDlrp7pmYXliIbljIXkuJTlr7nor6Xnu4Tnu4fjgIHor6XlkIjlkIzlkozor6XooYzliqjmnInmmI7noa7or4Hmja7or4HmmI7ooYzliqjliY3mnKrojrfmibnlh4bjgII="
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 4094952908,
+            "kind": "ack",
+            "fields": {
+              "context": 4094952907,
+              "state": "definition-checked",
+              "x-awlp-chat-version": 3,
+              "value": {
+                "act": "define",
+                "definition_digest": "8bad77cbd063da43443eebdc0ae7b7f1f3922927bf25b6fc0e548c7200170481"
+              }
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 4094952909,
+            "kind": "request",
+            "fields": {
+              "context": 4094952907,
+              "action": "open.chat/2",
+              "value": "H2/N3IIA1CCGAZLUIQW76LSm5YaM5Lit6K6w5b2V55qE55Sy5YiG5YyF"
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 4094952910,
+            "kind": "ack",
+            "fields": {
+              "context": 4094952909,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "agent_of",
+                    "所指分包方",
+                    "账册中记录的甲分包"
+                  ],
+                  [
+                    "authorized",
+                    "所指分包方",
+                    "执行前批准的分包",
+                    "账册中记录的甲分包"
+                  ],
+                  [
+                    "happens",
+                    "账册中记录的甲分包"
+                  ],
+                  [
+                    "instance_of",
+                    "账册中记录的甲分包",
+                    "实际分包活动"
+                  ],
+                  [
+                    "part_of",
+                    "账册中记录的甲分包",
+                    "所指正式合同"
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 4094952911,
+            "kind": "request",
+            "fields": {
+              "context": 4094952909,
+              "action": "open.chat/2",
+              "value": "HolBcoIA1CCGAZLUIQXUIQc="
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 4094952912,
+            "kind": "ack",
+            "fields": {
+              "context": 4094952911,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "loc:0",
+                  "loc:1",
+                  "loc:2",
+                  "loc:3",
+                  "loc:4"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 4094952913,
+            "kind": "close",
+            "fields": {
+              "context": 4094952911
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 4094952914,
+            "kind": "ack",
+            "fields": {
+              "context": 4094952913,
+              "state": "closed"
+            }
+          }
+        }
+      ]
+    },
+    "10-15/fits-agreed-definition": {
+      "id": "10-15",
+      "label": "fits-agreed-definition",
+      "text": "把雨后次日清晨采的茶叫作雨后头采。",
+      "chain": false,
+      "history": [
+        {
+          "speaker": "self",
+          "act": {
+            "act": "define",
+            "define": [
+              {
+                "name": "雨后头采",
+                "params": [
+                  "?item"
+                ],
+                "body": [
+                  "and",
+                  [
+                    "instance_of",
+                    "?item",
+                    "实际采出茶批"
+                  ],
+                  [
+                    "and",
+                    [
+                      "happens",
+                      "茶地上一当地日降雨"
+                    ],
+                    [
+                      "located",
+                      "茶地上一当地日降雨",
+                      "所指茶地"
+                    ],
+                    [
+                      "exists.open",
+                      "?pick",
+                      [
+                        "result_of",
+                        "?item",
+                        "?pick"
+                      ],
+                      [
+                        "and",
+                        [
+                          "happens",
+                          "?pick"
+                        ],
+                        [
+                          "located",
+                          "?pick",
+                          "所指茶地"
+                        ],
+                        [
+                          "during",
+                          "?pick",
+                          "经核定的雨后次日清晨"
+                        ],
+                        [
+                          "before",
+                          "茶地上一当地日降雨",
+                          "?pick"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              }
+            ],
+            "gloss": {
+              "雨后头采": "同一茶地实际降雨后的下一当地民用日，在约定清晨时段实际采出的茶。"
+            }
+          },
+          "outcome": {
+            "state": "definition-checked",
+            "value": {
+              "act": "define",
+              "definition_digest": "2a5a1e0981a9e22dd65b2f8546a6c8da926db92922bb8cc4054441809b4da1a4"
+            }
+          }
+        },
+        {
+          "speaker": "peer",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "雨后头采",
+              "东坡茶小批甲"
+            ]
+          },
+          "outcome": {
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "happens",
+                  "茶地上一当地日降雨"
+                ],
+                [
+                  "instance_of",
+                  "东坡茶小批甲",
+                  "实际采出茶批"
+                ],
+                [
+                  "located",
+                  "茶地上一当地日降雨",
+                  "所指茶地"
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "speaker": "self",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "雨后头采",
+              "东坡茶小批甲"
+            ]
+          },
+          "outcome": {
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "loc:0",
+                "loc:1",
+                "loc:2",
+                "loc:3",
+                "loc:4",
+                "loc:5",
+                "loc:6",
+                "loc:7"
+              ]
+            }
+          }
+        }
+      ],
+      "catalog": {
+        "definitions": [
+          {
+            "body": [
+              "and",
+              [
+                "instance_of",
+                "?item",
+                "实际采出茶批"
+              ],
+              [
+                "and",
+                [
+                  "happens",
+                  "茶地上一当地日降雨"
+                ],
+                [
+                  "located",
+                  "茶地上一当地日降雨",
+                  "所指茶地"
+                ],
+                [
+                  "exists.open",
+                  "?pick",
+                  [
+                    "result_of",
+                    "?item",
+                    "?pick"
+                  ],
+                  [
+                    "and",
+                    [
+                      "happens",
+                      "?pick"
+                    ],
+                    [
+                      "located",
+                      "?pick",
+                      "所指茶地"
+                    ],
+                    [
+                      "during",
+                      "?pick",
+                      "经核定的雨后次日清晨"
+                    ],
+                    [
+                      "before",
+                      "茶地上一当地日降雨",
+                      "?pick"
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            "name": "雨后头采",
+            "params": [
+              "?item"
+            ]
+          }
+        ],
+        "gloss": {
+          "雨后头采": "同一茶地实际降雨后的下一当地民用日，在约定清晨时段实际采出的茶。"
+        }
+      },
+      "audio": {
+        "a_to_b": {
+          "frames": 5,
+          "seconds": 417.78,
+          "wav_sha256": "b21562aa1b349532a86e40c958ebcf849e5f11e6b896519d607dec29fb12f1ea",
+          "canonical_packet_bytes": 966
+        },
+        "b_to_a": {
+          "frames": 5,
+          "seconds": 153.78,
+          "wav_sha256": "c6986502e10e13d50404184a050bc7ef5457e821ec29fb470c23a7e993207509",
+          "canonical_packet_bytes": 474
+        }
+      },
+      "wire": [
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 996723523,
+            "kind": "hello",
+            "fields": {
+              "sender": "open.chat/3",
+              "versions": [
+                3
+              ],
+              "value": 4,
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 996723524,
+            "kind": "ack",
+            "fields": {
+              "context": 996723523,
+              "state": "ready",
+              "value": 4,
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8",
+              "x-awlp-chat-version": 3
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 996723525,
+            "kind": "request",
+            "fields": {
+              "context": 996723523,
+              "action": "open.chat/2",
+              "value": "q1gF3oMA1CCMBJGDB5PUII+T1CA9pT9pdGVtsuWunumZhemHh+WHuuiMtuaJuZTUII+S1CAyu+iMtuWcsOS4iuS4gOW9k+WcsOaXpemZjembqJPUIEO76Iy25Zyw5LiK5LiA5b2T5Zyw5pel6ZmN6ZuorOaJgOaMh+iMtuWcsJSrZXhpc3RzLm9wZW6lP3BpY2uT1CBspT9pdGVtpT9waWNrldQgj5LUIDKlP3BpY2uT1CBDpT9waWNrrOaJgOaMh+iMtuWcsJPUICWlP3BpY2u+57uP5qC45a6a55qE6Zuo5ZCO5qyh5pel5riF5pmok9QgC7vojLblnLDkuIrkuIDlvZPlnLDml6XpmY3pm6ilP3BpY2sFrOmbqOWQjuWktOmHhwaRpT9pdGVtC4Gs6Zuo5ZCO5aS06YeH2WDlkIzkuIDojLblnLDlrp7pmYXpmY3pm6jlkI7nmoTkuIvkuIDlvZPlnLDmsJHnlKjml6XvvIzlnKjnuqblrprmuIXmmajml7bmrrXlrp7pmYXph4flh7rnmoTojLbjgII="
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 996723526,
+            "kind": "ack",
+            "fields": {
+              "context": 996723525,
+              "state": "definition-checked",
+              "x-awlp-chat-version": 3,
+              "value": {
+                "act": "define",
+                "definition_digest": "2a5a1e0981a9e22dd65b2f8546a6c8da926db92922bb8cc4054441809b4da1a4"
+              }
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 996723527,
+            "kind": "request",
+            "fields": {
+              "context": 996723525,
+              "action": "open.chat/2",
+              "value": "uN/zgYIA1CCGAZLUIQey5Lic5Z2h6Iy25bCP5om555Sy"
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 996723528,
+            "kind": "ack",
+            "fields": {
+              "context": 996723527,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "happens",
+                    "茶地上一当地日降雨"
+                  ],
+                  [
+                    "instance_of",
+                    "东坡茶小批甲",
+                    "实际采出茶批"
+                  ],
+                  [
+                    "located",
+                    "茶地上一当地日降雨",
+                    "所指茶地"
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 996723529,
+            "kind": "request",
+            "fields": {
+              "context": 996723527,
+              "action": "open.chat/2",
+              "value": "gZfXF4IA1CCGAZLUIQfUIQk="
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 996723530,
+            "kind": "ack",
+            "fields": {
+              "context": 996723529,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "loc:0",
+                  "loc:1",
+                  "loc:2",
+                  "loc:3",
+                  "loc:4",
+                  "loc:5",
+                  "loc:6",
+                  "loc:7"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 996723531,
+            "kind": "close",
+            "fields": {
+              "context": 996723529
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 996723532,
+            "kind": "ack",
+            "fields": {
+              "context": 996723531,
+              "state": "closed"
+            }
+          }
+        }
+      ]
+    },
+    "11-15/conflicting-category": {
+      "id": "11-15",
+      "label": "conflicting-category",
+      "text": "我们把每周一次的集中整理叫作周清。",
+      "chain": false,
+      "history": [
+        {
+          "speaker": "self",
+          "act": {
+            "act": "define",
+            "define": [
+              {
+                "name": "周清",
+                "params": [
+                  "?item"
+                ],
+                "body": [
+                  "and",
+                  [
+                    "instance_of",
+                    "?item",
+                    "集中整理安排"
+                  ],
+                  [
+                    "and",
+                    [
+                      "completed",
+                      "该安排观测周名册核完"
+                    ],
+                    [
+                      "forall",
+                      {
+                        "?week": "weeks"
+                      },
+                      [
+                        "count.exactly",
+                        1,
+                        {
+                          "?slot": "slots"
+                        },
+                        [
+                          "and",
+                          [
+                            "has_step",
+                            "?item",
+                            "?slot"
+                          ],
+                          [
+                            "during",
+                            "?slot",
+                            "?week"
+                          ],
+                          [
+                            "completed",
+                            "?slot"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              }
+            ],
+            "gloss": {
+              "周清": "在双方约定的完整观测周名册内，同一集中整理安排每周恰有一次实际完成。"
+            }
+          },
+          "outcome": {
+            "state": "definition-checked",
+            "value": {
+              "act": "define",
+              "definition_digest": "526d72a75a422c40680f76fc17adea51df1b98979dbb341fc7f51bdd3be9a20d"
+            }
+          }
+        },
+        {
+          "speaker": "peer",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "周清",
+              "办公室整理安排甲"
+            ]
+          },
+          "outcome": {
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "completed",
+                  "乙周整理"
+                ],
+                [
+                  "completed",
+                  "甲周整理"
+                ],
+                [
+                  "completed",
+                  "该安排观测周名册核完"
+                ],
+                [
+                  "during",
+                  "乙周整理",
+                  "乙周"
+                ],
+                [
+                  "during",
+                  "乙周整理",
+                  "甲周"
+                ],
+                [
+                  "during",
+                  "甲周整理",
+                  "乙周"
+                ],
+                [
+                  "during",
+                  "甲周整理",
+                  "甲周"
+                ],
+                [
+                  "has_step",
+                  "办公室整理安排甲",
+                  "乙周整理"
+                ],
+                [
+                  "has_step",
+                  "办公室整理安排甲",
+                  "甲周整理"
+                ],
+                [
+                  "instance_of",
+                  "办公室整理安排甲",
+                  "集中整理安排"
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "speaker": "self",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "周清",
+              "办公室整理安排甲"
+            ]
+          },
+          "outcome": {
+            "state": "both",
+            "value": {
+              "state": "both",
+              "support": [
+                "loc:0",
+                "loc:1",
+                "loc:2",
+                "loc:3",
+                "loc:4",
+                "loc:5",
+                "loc:6",
+                "loc:7",
+                "loc:8",
+                "loc:9"
+              ],
+              "refute": [
+                "loc:10"
+              ]
+            }
+          }
+        }
+      ],
+      "catalog": {
+        "definitions": [
+          {
+            "body": [
+              "and",
+              [
+                "instance_of",
+                "?item",
+                "集中整理安排"
+              ],
+              [
+                "and",
+                [
+                  "completed",
+                  "该安排观测周名册核完"
+                ],
+                [
+                  "forall",
+                  {
+                    "?week": "weeks"
+                  },
+                  [
+                    "count.exactly",
+                    1,
+                    {
+                      "?slot": "slots"
+                    },
+                    [
+                      "and",
+                      [
+                        "has_step",
+                        "?item",
+                        "?slot"
+                      ],
+                      [
+                        "during",
+                        "?slot",
+                        "?week"
+                      ],
+                      [
+                        "completed",
+                        "?slot"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            "name": "周清",
+            "params": [
+              "?item"
+            ]
+          }
+        ],
+        "gloss": {
+          "周清": "在双方约定的完整观测周名册内，同一集中整理安排每周恰有一次实际完成。"
+        }
+      },
+      "audio": {
+        "a_to_b": {
+          "frames": 5,
+          "seconds": 454.74,
+          "wav_sha256": "da34b72269fa7f8ff859d7bcfd71e13ac7d03b1aa71a062ace0d9201539af11a",
+          "canonical_packet_bytes": 1127
+        },
+        "b_to_a": {
+          "frames": 5,
+          "seconds": 182.82,
+          "wav_sha256": "8a72124638f29007480d9b6854af0a2593829656fb79d55ee2ab79ea0474beed",
+          "canonical_packet_bytes": 559
+        }
+      },
+      "wire": [
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 123654919,
+            "kind": "hello",
+            "fields": {
+              "sender": "open.chat/3",
+              "versions": [
+                3
+              ],
+              "value": 4,
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 123654920,
+            "kind": "ack",
+            "fields": {
+              "context": 123654919,
+              "state": "ready",
+              "value": 4,
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8",
+              "x-awlp-chat-version": 3
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 123654921,
+            "kind": "request",
+            "fields": {
+              "context": 123654919,
+              "action": "open.chat/2",
+              "x-awlp-domains": "d804d29cac3b97020b24e5d0b1d6f39f",
+              "value": "2tM7LoMA1CCMBJGDB5PUII+T1CA9pT9pdGVtsumbhuS4reaVtOeQhuWuieaOkpPUII+S1CATvuivpeWuieaOkuingua1i+WRqOWQjeWGjOaguOWujJPUIJSBpT93ZWVrpXdlZWtzlNQgmAGBpT9zbG90pXNsb3RzlNQgj5PUIDalP2l0ZW2lP3Nsb3ST1CAlpT9zbG90pT93ZWVrktQgE6U/c2xvdAWm5ZGo5riFBpGlP2l0ZW0LgablkajmuIXZZuWcqOWPjOaWuee6puWumueahOWujOaVtOingua1i+WRqOWQjeWGjOWGhe+8jOWQjOS4gOmbhuS4reaVtOeQhuWuieaOkuavj+WRqOaBsOacieS4gOasoeWunumZheWujOaIkOOAgg=="
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 123654922,
+            "kind": "ack",
+            "fields": {
+              "context": 123654921,
+              "state": "definition-checked",
+              "x-awlp-chat-version": 3,
+              "value": {
+                "act": "define",
+                "definition_digest": "526d72a75a422c40680f76fc17adea51df1b98979dbb341fc7f51bdd3be9a20d"
+              }
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 123654923,
+            "kind": "request",
+            "fields": {
+              "context": 123654921,
+              "action": "open.chat/2",
+              "x-awlp-domains": "d804d29cac3b97020b24e5d0b1d6f39f",
+              "value": "8fQF2YIA1CCGAZLUIQe45Yqe5YWs5a6k5pW055CG5a6J5o6S55Sy"
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 123654924,
+            "kind": "ack",
+            "fields": {
+              "context": 123654923,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "completed",
+                    "乙周整理"
+                  ],
+                  [
+                    "completed",
+                    "甲周整理"
+                  ],
+                  [
+                    "completed",
+                    "该安排观测周名册核完"
+                  ],
+                  [
+                    "during",
+                    "乙周整理",
+                    "乙周"
+                  ],
+                  [
+                    "during",
+                    "乙周整理",
+                    "甲周"
+                  ],
+                  [
+                    "during",
+                    "甲周整理",
+                    "乙周"
+                  ],
+                  [
+                    "during",
+                    "甲周整理",
+                    "甲周"
+                  ],
+                  [
+                    "has_step",
+                    "办公室整理安排甲",
+                    "乙周整理"
+                  ],
+                  [
+                    "has_step",
+                    "办公室整理安排甲",
+                    "甲周整理"
+                  ],
+                  [
+                    "instance_of",
+                    "办公室整理安排甲",
+                    "集中整理安排"
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 123654925,
+            "kind": "request",
+            "fields": {
+              "context": 123654923,
+              "action": "open.chat/2",
+              "x-awlp-domains": "d804d29cac3b97020b24e5d0b1d6f39f",
+              "value": "z/w2eIIA1CCGAZLUIQfUIQk="
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 123654926,
+            "kind": "ack",
+            "fields": {
+              "context": 123654925,
+              "state": "both",
+              "value": {
+                "state": "both",
+                "support": [
+                  "loc:0",
+                  "loc:1",
+                  "loc:2",
+                  "loc:3",
+                  "loc:4",
+                  "loc:5",
+                  "loc:6",
+                  "loc:7",
+                  "loc:8",
+                  "loc:9"
+                ],
+                "refute": [
+                  "loc:10"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 123654927,
+            "kind": "close",
+            "fields": {
+              "context": 123654925
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 123654928,
+            "kind": "ack",
+            "fields": {
+              "context": 123654927,
+              "state": "closed"
+            }
+          }
+        }
+      ]
+    },
+    "11-15/fits-agreed-definition": {
+      "id": "11-15",
+      "label": "fits-agreed-definition",
+      "text": "我们把每周一次的集中整理叫作周清。",
+      "chain": false,
+      "history": [
+        {
+          "speaker": "self",
+          "act": {
+            "act": "define",
+            "define": [
+              {
+                "name": "周清",
+                "params": [
+                  "?item"
+                ],
+                "body": [
+                  "and",
+                  [
+                    "instance_of",
+                    "?item",
+                    "集中整理安排"
+                  ],
+                  [
+                    "and",
+                    [
+                      "completed",
+                      "该安排观测周名册核完"
+                    ],
+                    [
+                      "forall",
+                      {
+                        "?week": "weeks"
+                      },
+                      [
+                        "count.exactly",
+                        1,
+                        {
+                          "?slot": "slots"
+                        },
+                        [
+                          "and",
+                          [
+                            "has_step",
+                            "?item",
+                            "?slot"
+                          ],
+                          [
+                            "during",
+                            "?slot",
+                            "?week"
+                          ],
+                          [
+                            "completed",
+                            "?slot"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              }
+            ],
+            "gloss": {
+              "周清": "在双方约定的完整观测周名册内，同一集中整理安排每周恰有一次实际完成。"
+            }
+          },
+          "outcome": {
+            "state": "definition-checked",
+            "value": {
+              "act": "define",
+              "definition_digest": "526d72a75a422c40680f76fc17adea51df1b98979dbb341fc7f51bdd3be9a20d"
+            }
+          }
+        },
+        {
+          "speaker": "peer",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "周清",
+              "办公室整理安排甲"
+            ]
+          },
+          "outcome": {
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "completed",
+                  "乙周整理"
+                ],
+                [
+                  "completed",
+                  "甲周整理"
+                ],
+                [
+                  "completed",
+                  "该安排观测周名册核完"
+                ],
+                [
+                  "during",
+                  "乙周整理",
+                  "乙周"
+                ],
+                [
+                  "during",
+                  "乙周整理",
+                  "甲周"
+                ],
+                [
+                  "during",
+                  "甲周整理",
+                  "乙周"
+                ],
+                [
+                  "during",
+                  "甲周整理",
+                  "甲周"
+                ],
+                [
+                  "has_step",
+                  "办公室整理安排甲",
+                  "乙周整理"
+                ],
+                [
+                  "has_step",
+                  "办公室整理安排甲",
+                  "甲周整理"
+                ],
+                [
+                  "instance_of",
+                  "办公室整理安排甲",
+                  "集中整理安排"
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "speaker": "self",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "周清",
+              "办公室整理安排甲"
+            ]
+          },
+          "outcome": {
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "loc:0",
+                "loc:1",
+                "loc:2",
+                "loc:3",
+                "loc:4",
+                "loc:5",
+                "loc:6",
+                "loc:7",
+                "loc:8",
+                "loc:9"
+              ]
+            }
+          }
+        }
+      ],
+      "catalog": {
+        "definitions": [
+          {
+            "body": [
+              "and",
+              [
+                "instance_of",
+                "?item",
+                "集中整理安排"
+              ],
+              [
+                "and",
+                [
+                  "completed",
+                  "该安排观测周名册核完"
+                ],
+                [
+                  "forall",
+                  {
+                    "?week": "weeks"
+                  },
+                  [
+                    "count.exactly",
+                    1,
+                    {
+                      "?slot": "slots"
+                    },
+                    [
+                      "and",
+                      [
+                        "has_step",
+                        "?item",
+                        "?slot"
+                      ],
+                      [
+                        "during",
+                        "?slot",
+                        "?week"
+                      ],
+                      [
+                        "completed",
+                        "?slot"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            "name": "周清",
+            "params": [
+              "?item"
+            ]
+          }
+        ],
+        "gloss": {
+          "周清": "在双方约定的完整观测周名册内，同一集中整理安排每周恰有一次实际完成。"
+        }
+      },
+      "audio": {
+        "a_to_b": {
+          "frames": 5,
+          "seconds": 454.74,
+          "wav_sha256": "18af86121f289db12670165e6318472933d5e75134f0e80a8ede6c918c1502ca",
+          "canonical_packet_bytes": 1127
+        },
+        "b_to_a": {
+          "frames": 5,
+          "seconds": 180.18,
+          "wav_sha256": "0e970a03539d4d40fb2d5499c75e23488a046e01e5d8356247872695e8bfa8d7",
+          "canonical_packet_bytes": 544
+        }
+      },
+      "wire": [
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 3237994427,
+            "kind": "hello",
+            "fields": {
+              "sender": "open.chat/3",
+              "versions": [
+                3
+              ],
+              "value": 4,
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 3237994428,
+            "kind": "ack",
+            "fields": {
+              "context": 3237994427,
+              "state": "ready",
+              "value": 4,
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8",
+              "x-awlp-chat-version": 3
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 3237994429,
+            "kind": "request",
+            "fields": {
+              "context": 3237994427,
+              "action": "open.chat/2",
+              "x-awlp-domains": "d804d29cac3b97020b24e5d0b1d6f39f",
+              "value": "bvRlVIMA1CCMBJGDB5PUII+T1CA9pT9pdGVtsumbhuS4reaVtOeQhuWuieaOkpPUII+S1CATvuivpeWuieaOkuingua1i+WRqOWQjeWGjOaguOWujJPUIJSBpT93ZWVrpXdlZWtzlNQgmAGBpT9zbG90pXNsb3RzlNQgj5PUIDalP2l0ZW2lP3Nsb3ST1CAlpT9zbG90pT93ZWVrktQgE6U/c2xvdAWm5ZGo5riFBpGlP2l0ZW0LgablkajmuIXZZuWcqOWPjOaWuee6puWumueahOWujOaVtOingua1i+WRqOWQjeWGjOWGhe+8jOWQjOS4gOmbhuS4reaVtOeQhuWuieaOkuavj+WRqOaBsOacieS4gOasoeWunumZheWujOaIkOOAgg=="
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 3237994430,
+            "kind": "ack",
+            "fields": {
+              "context": 3237994429,
+              "state": "definition-checked",
+              "x-awlp-chat-version": 3,
+              "value": {
+                "act": "define",
+                "definition_digest": "526d72a75a422c40680f76fc17adea51df1b98979dbb341fc7f51bdd3be9a20d"
+              }
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 3237994431,
+            "kind": "request",
+            "fields": {
+              "context": 3237994429,
+              "action": "open.chat/2",
+              "x-awlp-domains": "d804d29cac3b97020b24e5d0b1d6f39f",
+              "value": "ikXy1oIA1CCGAZLUIQe45Yqe5YWs5a6k5pW055CG5a6J5o6S55Sy"
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 3237994432,
+            "kind": "ack",
+            "fields": {
+              "context": 3237994431,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "completed",
+                    "乙周整理"
+                  ],
+                  [
+                    "completed",
+                    "甲周整理"
+                  ],
+                  [
+                    "completed",
+                    "该安排观测周名册核完"
+                  ],
+                  [
+                    "during",
+                    "乙周整理",
+                    "乙周"
+                  ],
+                  [
+                    "during",
+                    "乙周整理",
+                    "甲周"
+                  ],
+                  [
+                    "during",
+                    "甲周整理",
+                    "乙周"
+                  ],
+                  [
+                    "during",
+                    "甲周整理",
+                    "甲周"
+                  ],
+                  [
+                    "has_step",
+                    "办公室整理安排甲",
+                    "乙周整理"
+                  ],
+                  [
+                    "has_step",
+                    "办公室整理安排甲",
+                    "甲周整理"
+                  ],
+                  [
+                    "instance_of",
+                    "办公室整理安排甲",
+                    "集中整理安排"
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 3237994433,
+            "kind": "request",
+            "fields": {
+              "context": 3237994431,
+              "action": "open.chat/2",
+              "x-awlp-domains": "d804d29cac3b97020b24e5d0b1d6f39f",
+              "value": "oXJKjIIA1CCGAZLUIQfUIQk="
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 3237994434,
+            "kind": "ack",
+            "fields": {
+              "context": 3237994433,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "loc:0",
+                  "loc:1",
+                  "loc:2",
+                  "loc:3",
+                  "loc:4",
+                  "loc:5",
+                  "loc:6",
+                  "loc:7",
+                  "loc:8",
+                  "loc:9"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 3237994435,
+            "kind": "close",
+            "fields": {
+              "context": 3237994433
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 3237994436,
+            "kind": "ack",
+            "fields": {
+              "context": 3237994435,
+              "state": "closed"
+            }
+          }
+        }
+      ]
+    },
+    "12-15/different-context-only": {
+      "id": "12-15",
+      "label": "different-context-only",
+      "text": "我们把只在晚上出现的猫叫作夜猫邻居。",
+      "chain": false,
+      "history": [
+        {
+          "speaker": "self",
+          "act": {
+            "act": "define",
+            "define": [
+              {
+                "name": "夜猫邻居",
+                "params": [
+                  "?item"
+                ],
+                "body": [
+                  "and",
+                  [
+                    "instance_of",
+                    "?item",
+                    "猫"
+                  ],
+                  [
+                    "and",
+                    [
+                      "completed",
+                      "本窗前昼夜观察已经结束"
+                    ],
+                    [
+                      "participant_in",
+                      "?item",
+                      "本轮窗前夜查"
+                    ],
+                    [
+                      "forall",
+                      {
+                        "?slot": "daytime"
+                      },
+                      [
+                        "not",
+                        [
+                          "participant_in",
+                          "?item",
+                          "?slot"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              }
+            ],
+            "gloss": {
+              "夜猫邻居": "就双方约定且已完成核对的观察窗而言，有夜间出现证据，所有日间查点均有实际未出现证据的猫。"
+            }
+          },
+          "outcome": {
+            "state": "definition-checked",
+            "value": {
+              "act": "define",
+              "definition_digest": "bb24e145655c87b0d66c6d671d5bb8119aecc1f9bd8d5850aca6054496581961"
+            }
+          }
+        },
+        {
+          "speaker": "peer",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "夜猫邻居",
+              "本窗前识别的甲猫"
+            ]
+          },
+          "outcome": {
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "completed",
+                  "本窗前昼夜观察已经结束"
+                ],
+                [
+                  "instance_of",
+                  "本窗前识别的甲猫",
+                  "猫"
+                ],
+                [
+                  "participant_in",
+                  "本窗前识别的甲猫",
+                  "本轮窗前夜查"
+                ],
+                [
+                  "participant_in",
+                  "本窗前识别的甲猫",
+                  "本轮窗前日查乙"
+                ],
+                [
+                  "participant_in",
+                  "本窗前识别的甲猫",
+                  "本轮窗前日查甲"
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "speaker": "self",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "夜猫邻居",
+              "本窗前识别的甲猫"
+            ]
+          },
+          "outcome": {
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "participant_in",
+                  "本窗前识别的甲猫",
+                  "本轮窗前夜查"
+                ]
+              ]
+            }
+          }
+        }
+      ],
+      "catalog": {
+        "definitions": [
+          {
+            "body": [
+              "and",
+              [
+                "instance_of",
+                "?item",
+                "猫"
+              ],
+              [
+                "and",
+                [
+                  "completed",
+                  "本窗前昼夜观察已经结束"
+                ],
+                [
+                  "participant_in",
+                  "?item",
+                  "本轮窗前夜查"
+                ],
+                [
+                  "forall",
+                  {
+                    "?slot": "daytime"
+                  },
+                  [
+                    "not",
+                    [
+                      "participant_in",
+                      "?item",
+                      "?slot"
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            "name": "夜猫邻居",
+            "params": [
+              "?item"
+            ]
+          }
+        ],
+        "gloss": {
+          "夜猫邻居": "就双方约定且已完成核对的观察窗而言，有夜间出现证据，所有日间查点均有实际未出现证据的猫。"
+        }
+      },
+      "audio": {
+        "a_to_b": {
+          "frames": 5,
+          "seconds": 475.86,
+          "wav_sha256": "49e7dbe2b710a3f913f46800f8f8ba557ce124f4a83fa522f146e5cf769cddfd",
+          "canonical_packet_bytes": 1070
+        },
+        "b_to_a": {
+          "frames": 5,
+          "seconds": 201.3,
+          "wav_sha256": "a9b6f385c2f676441c92e391d6bbd1f5d9462bb584025fe48de98e863dbc5ab8",
+          "canonical_packet_bytes": 547
+        }
+      },
+      "wire": [
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 2925370324,
+            "kind": "hello",
+            "fields": {
+              "sender": "open.chat/3",
+              "versions": [
+                3
+              ],
+              "value": 4,
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 2925370325,
+            "kind": "ack",
+            "fields": {
+              "context": 2925370324,
+              "state": "ready",
+              "value": 4,
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8",
+              "x-awlp-chat-version": 3
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 2925370326,
+            "kind": "request",
+            "fields": {
+              "context": 2925370324,
+              "action": "open.chat/2",
+              "x-awlp-domains": "e83f73caa9a798852ccd00de5bab8fc2",
+              "value": "DCxKzoMA1CCMBJGDB5PUII+T1CA9pT9pdGVto+eMq5TUII+S1CAT2SHmnKznqpfliY3mmLzlpJzop4Llr5/lt7Lnu4/nu5PmnZ+T1CBTpT9pdGVtsuacrOi9rueql+WJjeWknOafpZPUIJSBpT9zbG90p2RheXRpbWWS1CCRk9QgU6U/aXRlbaU/c2xvdAWs5aSc54yr6YK75bGFBpGlP2l0ZW0LgazlpJznjKvpgrvlsYXZhOWwseWPjOaWuee6puWumuS4lOW3suWujOaIkOaguOWvueeahOinguWvn+eql+iAjOiogO+8jOacieWknOmXtOWHuueOsOivgeaNru+8jOaJgOacieaXpemXtOafpeeCueWdh+acieWunumZheacquWHuueOsOivgeaNrueahOeMq+OAgg=="
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 2925370327,
+            "kind": "ack",
+            "fields": {
+              "context": 2925370326,
+              "state": "definition-checked",
+              "x-awlp-chat-version": 3,
+              "value": {
+                "act": "define",
+                "definition_digest": "bb24e145655c87b0d66c6d671d5bb8119aecc1f9bd8d5850aca6054496581961"
+              }
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 2925370328,
+            "kind": "request",
+            "fields": {
+              "context": 2925370326,
+              "action": "open.chat/2",
+              "x-awlp-domains": "e83f73caa9a798852ccd00de5bab8fc2",
+              "value": "ZC//LYIA1CCGAZLUIQW45pys56qX5YmN6K+G5Yir55qE55Sy54yr"
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 2925370329,
+            "kind": "ack",
+            "fields": {
+              "context": 2925370328,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "completed",
+                    "本窗前昼夜观察已经结束"
+                  ],
+                  [
+                    "instance_of",
+                    "本窗前识别的甲猫",
+                    "猫"
+                  ],
+                  [
+                    "participant_in",
+                    "本窗前识别的甲猫",
+                    "本轮窗前夜查"
+                  ],
+                  [
+                    "participant_in",
+                    "本窗前识别的甲猫",
+                    "本轮窗前日查乙"
+                  ],
+                  [
+                    "participant_in",
+                    "本窗前识别的甲猫",
+                    "本轮窗前日查甲"
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 2925370330,
+            "kind": "request",
+            "fields": {
+              "context": 2925370328,
+              "action": "open.chat/2",
+              "x-awlp-domains": "e83f73caa9a798852ccd00de5bab8fc2",
+              "value": "63yOcYIA1CCGAZLUIQXUIQc="
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 2925370331,
+            "kind": "ack",
+            "fields": {
+              "context": 2925370330,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "participant_in",
+                    "本窗前识别的甲猫",
+                    "本轮窗前夜查"
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 2925370332,
+            "kind": "close",
+            "fields": {
+              "context": 2925370330
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 2925370333,
+            "kind": "ack",
+            "fields": {
+              "context": 2925370332,
+              "state": "closed"
+            }
+          }
+        }
+      ]
+    },
+    "12-15/fits-agreed-definition": {
+      "id": "12-15",
+      "label": "fits-agreed-definition",
+      "text": "我们把只在晚上出现的猫叫作夜猫邻居。",
+      "chain": false,
+      "history": [
+        {
+          "speaker": "self",
+          "act": {
+            "act": "define",
+            "define": [
+              {
+                "name": "夜猫邻居",
+                "params": [
+                  "?item"
+                ],
+                "body": [
+                  "and",
+                  [
+                    "instance_of",
+                    "?item",
+                    "猫"
+                  ],
+                  [
+                    "and",
+                    [
+                      "completed",
+                      "本窗前昼夜观察已经结束"
+                    ],
+                    [
+                      "participant_in",
+                      "?item",
+                      "本轮窗前夜查"
+                    ],
+                    [
+                      "forall",
+                      {
+                        "?slot": "daytime"
+                      },
+                      [
+                        "not",
+                        [
+                          "participant_in",
+                          "?item",
+                          "?slot"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              }
+            ],
+            "gloss": {
+              "夜猫邻居": "就双方约定且已完成核对的观察窗而言，有夜间出现证据，所有日间查点均有实际未出现证据的猫。"
+            }
+          },
+          "outcome": {
+            "state": "definition-checked",
+            "value": {
+              "act": "define",
+              "definition_digest": "bb24e145655c87b0d66c6d671d5bb8119aecc1f9bd8d5850aca6054496581961"
+            }
+          }
+        },
+        {
+          "speaker": "peer",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "夜猫邻居",
+              "本窗前识别的甲猫"
+            ]
+          },
+          "outcome": {
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "completed",
+                  "本窗前昼夜观察已经结束"
+                ],
+                [
+                  "instance_of",
+                  "本窗前识别的甲猫",
+                  "猫"
+                ],
+                [
+                  "participant_in",
+                  "本窗前识别的甲猫",
+                  "本轮窗前夜查"
+                ],
+                [
+                  "participant_in",
+                  "本窗前识别的甲猫",
+                  "本轮窗前日查乙"
+                ],
+                [
+                  "participant_in",
+                  "本窗前识别的甲猫",
+                  "本轮窗前日查甲"
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "speaker": "self",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "夜猫邻居",
+              "本窗前识别的甲猫"
+            ]
+          },
+          "outcome": {
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "loc:0",
+                "loc:1",
+                "loc:2",
+                "loc:3",
+                "loc:4"
+              ]
+            }
+          }
+        }
+      ],
+      "catalog": {
+        "definitions": [
+          {
+            "body": [
+              "and",
+              [
+                "instance_of",
+                "?item",
+                "猫"
+              ],
+              [
+                "and",
+                [
+                  "completed",
+                  "本窗前昼夜观察已经结束"
+                ],
+                [
+                  "participant_in",
+                  "?item",
+                  "本轮窗前夜查"
+                ],
+                [
+                  "forall",
+                  {
+                    "?slot": "daytime"
+                  },
+                  [
+                    "not",
+                    [
+                      "participant_in",
+                      "?item",
+                      "?slot"
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            "name": "夜猫邻居",
+            "params": [
+              "?item"
+            ]
+          }
+        ],
+        "gloss": {
+          "夜猫邻居": "就双方约定且已完成核对的观察窗而言，有夜间出现证据，所有日间查点均有实际未出现证据的猫。"
+        }
+      },
+      "audio": {
+        "a_to_b": {
+          "frames": 5,
+          "seconds": 475.86,
+          "wav_sha256": "d3a3cfe78e1c277bc139c33bbaf4b37e23608ab77655da620cc6ba8ee9b66190",
+          "canonical_packet_bytes": 1070
+        },
+        "b_to_a": {
+          "frames": 5,
+          "seconds": 166.98,
+          "wav_sha256": "fceaa4db69827f33ed89898f45277786645a6dc9de740a037c01ea990578def4",
+          "canonical_packet_bytes": 514
+        }
+      },
+      "wire": [
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 1048497905,
+            "kind": "hello",
+            "fields": {
+              "sender": "open.chat/3",
+              "versions": [
+                3
+              ],
+              "value": 4,
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 1048497906,
+            "kind": "ack",
+            "fields": {
+              "context": 1048497905,
+              "state": "ready",
+              "value": 4,
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8",
+              "x-awlp-chat-version": 3
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 1048497907,
+            "kind": "request",
+            "fields": {
+              "context": 1048497905,
+              "action": "open.chat/2",
+              "x-awlp-domains": "e83f73caa9a798852ccd00de5bab8fc2",
+              "value": "2xiMtIMA1CCMBJGDB5PUII+T1CA9pT9pdGVto+eMq5TUII+S1CAT2SHmnKznqpfliY3mmLzlpJzop4Llr5/lt7Lnu4/nu5PmnZ+T1CBTpT9pdGVtsuacrOi9rueql+WJjeWknOafpZPUIJSBpT9zbG90p2RheXRpbWWS1CCRk9QgU6U/aXRlbaU/c2xvdAWs5aSc54yr6YK75bGFBpGlP2l0ZW0LgazlpJznjKvpgrvlsYXZhOWwseWPjOaWuee6puWumuS4lOW3suWujOaIkOaguOWvueeahOinguWvn+eql+iAjOiogO+8jOacieWknOmXtOWHuueOsOivgeaNru+8jOaJgOacieaXpemXtOafpeeCueWdh+acieWunumZheacquWHuueOsOivgeaNrueahOeMq+OAgg=="
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 1048497908,
+            "kind": "ack",
+            "fields": {
+              "context": 1048497907,
+              "state": "definition-checked",
+              "x-awlp-chat-version": 3,
+              "value": {
+                "act": "define",
+                "definition_digest": "bb24e145655c87b0d66c6d671d5bb8119aecc1f9bd8d5850aca6054496581961"
+              }
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 1048497909,
+            "kind": "request",
+            "fields": {
+              "context": 1048497907,
+              "action": "open.chat/2",
+              "x-awlp-domains": "e83f73caa9a798852ccd00de5bab8fc2",
+              "value": "Vyla6IIA1CCGAZLUIQW45pys56qX5YmN6K+G5Yir55qE55Sy54yr"
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 1048497910,
+            "kind": "ack",
+            "fields": {
+              "context": 1048497909,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "completed",
+                    "本窗前昼夜观察已经结束"
+                  ],
+                  [
+                    "instance_of",
+                    "本窗前识别的甲猫",
+                    "猫"
+                  ],
+                  [
+                    "participant_in",
+                    "本窗前识别的甲猫",
+                    "本轮窗前夜查"
+                  ],
+                  [
+                    "participant_in",
+                    "本窗前识别的甲猫",
+                    "本轮窗前日查乙"
+                  ],
+                  [
+                    "participant_in",
+                    "本窗前识别的甲猫",
+                    "本轮窗前日查甲"
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 1048497911,
+            "kind": "request",
+            "fields": {
+              "context": 1048497909,
+              "action": "open.chat/2",
+              "x-awlp-domains": "e83f73caa9a798852ccd00de5bab8fc2",
+              "value": "f0CScoIA1CCGAZLUIQXUIQc="
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 1048497912,
+            "kind": "ack",
+            "fields": {
+              "context": 1048497911,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "loc:0",
+                  "loc:1",
+                  "loc:2",
+                  "loc:3",
+                  "loc:4"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 1048497913,
+            "kind": "close",
+            "fields": {
+              "context": 1048497911
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 1048497914,
+            "kind": "ack",
+            "fields": {
+              "context": 1048497913,
+              "state": "closed"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,2414 @@
+{
+  "version": "0.2.0.dev105",
+  "date": "2026-12-04",
+  "seed": null,
+  "model_tokens": null,
+  "model": "local AWLP reference agents and receiver-owned scenario rules",
+  "command": [
+    "python",
+    "examples/language/scenario_language_demo.py"
+  ],
+  "corpus_sha256": "894b49179e04033348b25b33c14fb091b3e8024f365bef9da3eb0a8a3e50909c",
+  "exchanges": [
+    {
+      "id": "01-19",
+      "text": "要是我昨天带了伞，就不会淋湿。",
+      "statement": {
+        "decoded": {
+          "version": 1,
+          "id": 10500,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "assert",
+              "claim": [
+                "and",
+                [
+                  "instance_of",
+                  "说话者昨日带伞的替代行程",
+                  "awlp-scenario/1:counterfactual"
+                ],
+                [
+                  "describes",
+                  "说话者昨日带伞的替代行程",
+                  "awlp-quote/1:[\"happens\",\"说话者昨日出门带伞\"]"
+                ],
+                [
+                  "exists",
+                  {
+                    "?world": "worlds"
+                  },
+                  [
+                    "listed_in",
+                    "?world",
+                    "说话者昨日带伞的替代行程"
+                  ]
+                ],
+                [
+                  "forall",
+                  {
+                    "?world": "worlds"
+                  },
+                  [
+                    "and",
+                    [
+                      "listed_in",
+                      "?world",
+                      "说话者昨日带伞的替代行程"
+                    ],
+                    [
+                      "supports",
+                      "?world",
+                      "awlp-quote/1:[\"not\",[\"wet\",\"说话者昨日行程末的衣物\"]]"
+                    ]
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-domains": "09df3239f0b37d0aae0a52092cf20b33",
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 589,
+        "original_speed_seconds": 325.38,
+        "sha256": "91ba8484e389b958ad508a69a9ab0a7d6c8cf23bb57fedb6d92a2d7a6f210afa"
+      },
+      "receipt": {
+        "decoded": {
+          "version": 1,
+          "id": 1166945494,
+          "kind": "ack",
+          "fields": {
+            "context": 10500,
+            "value": {
+              "act": "assert"
+            },
+            "state": "received"
+          }
+        },
+        "canonical_packet_bytes": 45,
+        "original_speed_seconds": 40.26,
+        "sha256": "a1ad3a072bfbd363a9a16c5613c4779fb923a2de4c3a7be853e8161b3af0d5cf"
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 10501,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "instance_of",
+                  "说话者昨日带伞的替代行程",
+                  "awlp-scenario/1:counterfactual"
+                ],
+                [
+                  "describes",
+                  "说话者昨日带伞的替代行程",
+                  "awlp-quote/1:[\"happens\",\"说话者昨日出门带伞\"]"
+                ],
+                [
+                  "exists",
+                  {
+                    "?world": "worlds"
+                  },
+                  [
+                    "listed_in",
+                    "?world",
+                    "说话者昨日带伞的替代行程"
+                  ]
+                ],
+                [
+                  "forall",
+                  {
+                    "?world": "worlds"
+                  },
+                  [
+                    "and",
+                    [
+                      "listed_in",
+                      "?world",
+                      "说话者昨日带伞的替代行程"
+                    ],
+                    [
+                      "supports",
+                      "?world",
+                      "awlp-quote/1:[\"not\",[\"wet\",\"说话者昨日行程末的衣物\"]]"
+                    ]
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-domains": "09df3239f0b37d0aae0a52092cf20b33",
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 584,
+        "original_speed_seconds": 322.74,
+        "sha256": "3429986209a206cb7e34ff881cb2f2e759fb6d95791ca89c31efc25d3d7617ad"
+      },
+      "trials": {
+        "all-models-support": {
+          "decoded": {
+            "version": 1,
+            "id": 3760077981,
+            "kind": "ack",
+            "fields": {
+              "context": 10501,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "evidence:1",
+                  "evidence:2",
+                  "evidence:3",
+                  "evidence:4",
+                  "evidence:5",
+                  "evidence:6"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 116,
+          "original_speed_seconds": 48.18,
+          "sha256": "27d803fc22ea1aed1eb832634023d49e20414185793dac4f9ea0477ea23c9009"
+        },
+        "one-real-model-counterexample": {
+          "decoded": {
+            "version": 1,
+            "id": 1162607978,
+            "kind": "ack",
+            "fields": {
+              "context": 10501,
+              "state": "false",
+              "value": {
+                "state": "false",
+                "refute": [
+                  "evidence:6"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 62,
+          "original_speed_seconds": 27.06,
+          "sha256": "113e0903ebd9cdd9742d66a1e0e52f7bc39b9053f6c43047cae0db83f4ee89bf"
+        },
+        "all-models-refute": {
+          "decoded": {
+            "version": 1,
+            "id": 2288621364,
+            "kind": "ack",
+            "fields": {
+              "context": 10501,
+              "state": "false",
+              "value": {
+                "state": "false",
+                "refute": [
+                  "evidence:4"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 62,
+          "original_speed_seconds": 27.06,
+          "sha256": "f0b61d50a6941cedb586f82825d8bfca3f2c92f45cefea758eee971054830979"
+        },
+        "one-model-lacks-result": {
+          "decoded": {
+            "version": 1,
+            "id": 2765755984,
+            "kind": "ack",
+            "fields": {
+              "context": 10501,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "supports",
+                    "w-5739d531dc9a2ef355a2d68c5d941310",
+                    "awlp-quote/1:[\"not\",[\"wet\",\"说话者昨日行程末的衣物\"]]"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 165,
+          "original_speed_seconds": 106.26,
+          "sha256": "88dd1ab4a2d2bad19768b85b256254571b46a10b7afaefb48bfe1bdf9dac9fdf"
+        },
+        "contested-model-outcome": {
+          "decoded": {
+            "version": 1,
+            "id": 2333380091,
+            "kind": "ack",
+            "fields": {
+              "context": 10501,
+              "state": "both",
+              "value": {
+                "state": "both",
+                "support": [
+                  "evidence:1",
+                  "evidence:2",
+                  "evidence:3",
+                  "evidence:4",
+                  "evidence:5",
+                  "evidence:6"
+                ],
+                "refute": [
+                  "evidence:7"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 135,
+          "original_speed_seconds": 50.82,
+          "sha256": "8c240ad2947eaed22377e99ee1bbf530462ad010f52143e735c8ae73c653b621"
+        },
+        "support-under-the-wrong-assumption": {
+          "decoded": {
+            "version": 1,
+            "id": 2083347441,
+            "kind": "ack",
+            "fields": {
+              "context": 10501,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "listed_in",
+                    "w-5739d531dc9a2ef355a2d68c5d941310",
+                    "说话者昨日带伞的替代行程"
+                  ],
+                  [
+                    "supports",
+                    "w-5739d531dc9a2ef355a2d68c5d941310",
+                    "awlp-quote/1:[\"not\",[\"wet\",\"说话者昨日行程末的衣物\"]]"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 250,
+          "original_speed_seconds": 145.86,
+          "sha256": "495dd9fa0176fc08c1d86725914422812d307964088fea33e723522c59db6146"
+        },
+        "assumption-and-mechanism-in-different-worlds": {
+          "decoded": {
+            "version": 1,
+            "id": 784405937,
+            "kind": "ack",
+            "fields": {
+              "context": 10501,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "listed_in",
+                    "w-5739d531dc9a2ef355a2d68c5d941310",
+                    "说话者昨日带伞的替代行程"
+                  ],
+                  [
+                    "supports",
+                    "w-02157829a729aaf6fdbeb7fe99cb3b01",
+                    "awlp-quote/1:[\"not\",[\"wet\",\"说话者昨日行程末的衣物\"]]"
+                  ],
+                  [
+                    "supports",
+                    "w-5739d531dc9a2ef355a2d68c5d941310",
+                    "awlp-quote/1:[\"not\",[\"wet\",\"说话者昨日行程末的衣物\"]]"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 362,
+          "original_speed_seconds": 180.18,
+          "sha256": "ac79e109d5656f500ff303c63a573411d295a14d1379dbc5fd80fc4e0bcb4d7f"
+        },
+        "actual-outcome-alone": {
+          "decoded": {
+            "version": 1,
+            "id": 2022797188,
+            "kind": "ack",
+            "fields": {
+              "context": 10501,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "listed_in",
+                    "w-02157829a729aaf6fdbeb7fe99cb3b01",
+                    "说话者昨日带伞的替代行程"
+                  ],
+                  [
+                    "listed_in",
+                    "w-5739d531dc9a2ef355a2d68c5d941310",
+                    "说话者昨日带伞的替代行程"
+                  ],
+                  [
+                    "supports",
+                    "w-02157829a729aaf6fdbeb7fe99cb3b01",
+                    "awlp-quote/1:[\"not\",[\"wet\",\"说话者昨日行程末的衣物\"]]"
+                  ],
+                  [
+                    "supports",
+                    "w-5739d531dc9a2ef355a2d68c5d941310",
+                    "awlp-quote/1:[\"not\",[\"wet\",\"说话者昨日行程末的衣物\"]]"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 447,
+          "original_speed_seconds": 182.82,
+          "sha256": "0ba924c6c72210c85871116fbce64eed47a09f59709f60d4e54246b677bea1e0"
+        }
+      },
+      "isolation": {
+        "assumption": {
+          "question": {
+            "decoded": {
+              "version": 1,
+              "id": 10502,
+              "kind": "request",
+              "fields": {
+                "action": "open.language/1",
+                "value": {
+                  "act": "ask",
+                  "ask": [
+                    "happens",
+                    "说话者昨日出门带伞"
+                  ]
+                },
+                "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+              }
+            },
+            "canonical_packet_bytes": 133,
+            "original_speed_seconds": 119.46,
+            "sha256": "67bb09860b85b10fc6db1e7afb9eac2ceaeb6945215e1a1f8b050bdf857227f6"
+          },
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 2530521540,
+              "kind": "ack",
+              "fields": {
+                "context": 10502,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "happens",
+                      "说话者昨日出门带伞"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 90,
+            "original_speed_seconds": 50.82,
+            "sha256": "408b80e03e1599c2ab0a0320111894c7b5725caadc8a337f118d5ce4f1f613e2"
+          }
+        },
+        "outcome": {
+          "question": {
+            "decoded": {
+              "version": 1,
+              "id": 10503,
+              "kind": "request",
+              "fields": {
+                "action": "open.language/1",
+                "value": {
+                  "act": "ask",
+                  "ask": [
+                    "not",
+                    [
+                      "wet",
+                      "说话者昨日行程末的衣物"
+                    ]
+                  ]
+                },
+                "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+              }
+            },
+            "canonical_packet_bytes": 141,
+            "original_speed_seconds": 124.74,
+            "sha256": "7b9785a3aa51da1c64daca9a5ab72f56a1a3c12400a50d5d2fd7f2db6e60f09e"
+          },
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 2119512256,
+              "kind": "ack",
+              "fields": {
+                "context": 10503,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "wet",
+                      "说话者昨日行程末的衣物"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 93,
+            "original_speed_seconds": 50.82,
+            "sha256": "d078eadf694ff6c00fe6cc3d869477e7166ce85c5886c4d31cebdb90e5a02380"
+          }
+        }
+      },
+      "scope_refusal": {
+        "decoded": {
+          "version": 1,
+          "id": 855154025,
+          "kind": "error",
+          "fields": {
+            "context": 10501,
+            "detail": "domain-mismatch"
+          }
+        },
+        "canonical_packet_bytes": 38,
+        "original_speed_seconds": 34.98,
+        "sha256": "d4fc4835b559a8e65755561587c59569409586dff94bff03accb283e10d84564"
+      }
+    },
+    {
+      "id": "06-19",
+      "text": "要是没有断电，实验本可以提前完成。",
+      "statement": {
+        "decoded": {
+          "version": 1,
+          "id": 10504,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "assert",
+              "claim": [
+                "and",
+                [
+                  "instance_of",
+                  "本实验无断电的替代经历",
+                  "awlp-scenario/1:counterfactual"
+                ],
+                [
+                  "describes",
+                  "本实验无断电的替代经历",
+                  "awlp-quote/1:[\"not\",[\"happens\",\"这次实验当轮断电\"]]"
+                ],
+                [
+                  "exists",
+                  {
+                    "?world": "worlds"
+                  },
+                  [
+                    "listed_in",
+                    "?world",
+                    "本实验无断电的替代经历"
+                  ]
+                ],
+                [
+                  "exists",
+                  {
+                    "?world": "worlds"
+                  },
+                  [
+                    "and",
+                    [
+                      "listed_in",
+                      "?world",
+                      "本实验无断电的替代经历"
+                    ],
+                    [
+                      "supports",
+                      "?world",
+                      "awlp-quote/1:[\"and\",[\"happens\",\"这次实验完成\"],[\"before\",\"这次实验完成\",\"原约定完成时点\"]]"
+                    ]
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-domains": "d9618766242f233b78e94faf46684a47",
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 627,
+        "original_speed_seconds": 346.5,
+        "sha256": "a69a8484bbce15c0b4d1cdf37178c848e69d7ed75e44b6533db72ab8c23f9ed0"
+      },
+      "receipt": {
+        "decoded": {
+          "version": 1,
+          "id": 983255050,
+          "kind": "ack",
+          "fields": {
+            "context": 10504,
+            "value": {
+              "act": "assert"
+            },
+            "state": "received"
+          }
+        },
+        "canonical_packet_bytes": 45,
+        "original_speed_seconds": 40.26,
+        "sha256": "0cc0b270380cd2d822f779d50024ceb943943b41b47114a5a4459a486eb7e58c"
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 10505,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "instance_of",
+                  "本实验无断电的替代经历",
+                  "awlp-scenario/1:counterfactual"
+                ],
+                [
+                  "describes",
+                  "本实验无断电的替代经历",
+                  "awlp-quote/1:[\"not\",[\"happens\",\"这次实验当轮断电\"]]"
+                ],
+                [
+                  "exists",
+                  {
+                    "?world": "worlds"
+                  },
+                  [
+                    "listed_in",
+                    "?world",
+                    "本实验无断电的替代经历"
+                  ]
+                ],
+                [
+                  "exists",
+                  {
+                    "?world": "worlds"
+                  },
+                  [
+                    "and",
+                    [
+                      "listed_in",
+                      "?world",
+                      "本实验无断电的替代经历"
+                    ],
+                    [
+                      "supports",
+                      "?world",
+                      "awlp-quote/1:[\"and\",[\"happens\",\"这次实验完成\"],[\"before\",\"这次实验完成\",\"原约定完成时点\"]]"
+                    ]
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-domains": "d9618766242f233b78e94faf46684a47",
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 622,
+        "original_speed_seconds": 338.58,
+        "sha256": "5bbe0ecc4823f555b784117a32803e3c779aa42a3d6b5630b713060affe0e4a2"
+      },
+      "trials": {
+        "all-models-support": {
+          "decoded": {
+            "version": 1,
+            "id": 2789840593,
+            "kind": "ack",
+            "fields": {
+              "context": 10505,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "evidence:1",
+                  "evidence:2",
+                  "evidence:3",
+                  "evidence:4"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 94,
+          "original_speed_seconds": 42.9,
+          "sha256": "cc4daa5a5bf4d46e794949f089b16c56a1c0efa4aa061a075c9c1c81938ce419"
+        },
+        "one-real-model-counterexample": {
+          "decoded": {
+            "version": 1,
+            "id": 2701726586,
+            "kind": "ack",
+            "fields": {
+              "context": 10505,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "evidence:1",
+                  "evidence:2",
+                  "evidence:3",
+                  "evidence:4"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 94,
+          "original_speed_seconds": 42.9,
+          "sha256": "5ce638e29599fec2782f917a0c66cf3ee472b58aea86b12161051577d51d3ff8"
+        },
+        "all-models-refute": {
+          "decoded": {
+            "version": 1,
+            "id": 556657900,
+            "kind": "ack",
+            "fields": {
+              "context": 10505,
+              "state": "false",
+              "value": {
+                "state": "false",
+                "refute": [
+                  "evidence:4",
+                  "evidence:6"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 73,
+          "original_speed_seconds": 37.62,
+          "sha256": "2385150305ea963a99b253163c8914027fd85f9ff725a64e3c40a82e83e99338"
+        },
+        "one-model-lacks-result": {
+          "decoded": {
+            "version": 1,
+            "id": 691697611,
+            "kind": "ack",
+            "fields": {
+              "context": 10505,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "supports",
+                    "w-1896f4f86e2fe18c6855616156e0b48a",
+                    "awlp-quote/1:[\"and\",[\"happens\",\"这次实验完成\"],[\"before\",\"这次实验完成\",\"原约定完成时点\"]]"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 210,
+          "original_speed_seconds": 135.3,
+          "sha256": "e365e2d34a9e12a9fa82b0fba158d84679019e7adaa4108d1673674423f47083"
+        },
+        "contested-model-outcome": {
+          "decoded": {
+            "version": 1,
+            "id": 2820316280,
+            "kind": "ack",
+            "fields": {
+              "context": 10505,
+              "state": "both",
+              "value": {
+                "state": "both",
+                "support": [
+                  "evidence:1",
+                  "evidence:2",
+                  "evidence:3",
+                  "evidence:5",
+                  "evidence:6"
+                ],
+                "refute": [
+                  "evidence:4",
+                  "evidence:7"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 135,
+          "original_speed_seconds": 50.82,
+          "sha256": "873f02cd40d860f9e739103b426b21b27bffb64255032aa9972ebc525a2eb1d0"
+        },
+        "support-under-the-wrong-assumption": {
+          "decoded": {
+            "version": 1,
+            "id": 3066310053,
+            "kind": "ack",
+            "fields": {
+              "context": 10505,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "listed_in",
+                    "w-1896f4f86e2fe18c6855616156e0b48a",
+                    "本实验无断电的替代经历"
+                  ],
+                  [
+                    "supports",
+                    "w-1896f4f86e2fe18c6855616156e0b48a",
+                    "awlp-quote/1:[\"and\",[\"happens\",\"这次实验完成\"],[\"before\",\"这次实验完成\",\"原约定完成时点\"]]"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 292,
+          "original_speed_seconds": 177.54,
+          "sha256": "5eb2af508c27856291faf933327022c6e4f8b03821b62b266b40d943c66d022e"
+        },
+        "assumption-and-mechanism-in-different-worlds": {
+          "decoded": {
+            "version": 1,
+            "id": 143828688,
+            "kind": "ack",
+            "fields": {
+              "context": 10505,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "listed_in",
+                    "w-1896f4f86e2fe18c6855616156e0b48a",
+                    "本实验无断电的替代经历"
+                  ],
+                  [
+                    "supports",
+                    "w-1896f4f86e2fe18c6855616156e0b48a",
+                    "awlp-quote/1:[\"and\",[\"happens\",\"这次实验完成\"],[\"before\",\"这次实验完成\",\"原约定完成时点\"]]"
+                  ],
+                  [
+                    "supports",
+                    "w-f9570cb60a11e8a6668352f225b0b9f2",
+                    "awlp-quote/1:[\"and\",[\"happens\",\"这次实验完成\"],[\"before\",\"这次实验完成\",\"原约定完成时点\"]]"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 449,
+          "original_speed_seconds": 209.22,
+          "sha256": "560a9b2d27dcf5967930c2ef09d2feb8399bf899f9ec61de6998c579b09fb507"
+        },
+        "actual-outcome-alone": {
+          "decoded": {
+            "version": 1,
+            "id": 2923378307,
+            "kind": "ack",
+            "fields": {
+              "context": 10505,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "listed_in",
+                    "w-1896f4f86e2fe18c6855616156e0b48a",
+                    "本实验无断电的替代经历"
+                  ],
+                  [
+                    "listed_in",
+                    "w-f9570cb60a11e8a6668352f225b0b9f2",
+                    "本实验无断电的替代经历"
+                  ],
+                  [
+                    "supports",
+                    "w-1896f4f86e2fe18c6855616156e0b48a",
+                    "awlp-quote/1:[\"and\",[\"happens\",\"这次实验完成\"],[\"before\",\"这次实验完成\",\"原约定完成时点\"]]"
+                  ],
+                  [
+                    "supports",
+                    "w-f9570cb60a11e8a6668352f225b0b9f2",
+                    "awlp-quote/1:[\"and\",[\"happens\",\"这次实验完成\"],[\"before\",\"这次实验完成\",\"原约定完成时点\"]]"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 531,
+          "original_speed_seconds": 214.5,
+          "sha256": "c1fcb904df4ded133ae9dcd5a319cdb72f0c04e56897f1c3a6b3b5c51a32d6eb"
+        }
+      },
+      "isolation": {
+        "assumption": {
+          "question": {
+            "decoded": {
+              "version": 1,
+              "id": 10506,
+              "kind": "request",
+              "fields": {
+                "action": "open.language/1",
+                "value": {
+                  "act": "ask",
+                  "ask": [
+                    "not",
+                    [
+                      "happens",
+                      "这次实验当轮断电"
+                    ]
+                  ]
+                },
+                "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+              }
+            },
+            "canonical_packet_bytes": 135,
+            "original_speed_seconds": 119.46,
+            "sha256": "7f190e527e0e4cd4d543eece6cb24dc87ffc1be63f484a42b1b7204c7bb0bae6"
+          },
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 4057500553,
+              "kind": "ack",
+              "fields": {
+                "context": 10506,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "happens",
+                      "这次实验当轮断电"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 87,
+            "original_speed_seconds": 48.18,
+            "sha256": "f8cfa71057d5b7626180dfb71add32869f8a73a011d81ade03aa1b24119a6896"
+          }
+        },
+        "outcome": {
+          "question": {
+            "decoded": {
+              "version": 1,
+              "id": 10507,
+              "kind": "request",
+              "fields": {
+                "action": "open.language/1",
+                "value": {
+                  "act": "ask",
+                  "ask": [
+                    "and",
+                    [
+                      "happens",
+                      "这次实验完成"
+                    ],
+                    [
+                      "before",
+                      "这次实验完成",
+                      "原约定完成时点"
+                    ]
+                  ]
+                },
+                "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+              }
+            },
+            "canonical_packet_bytes": 178,
+            "original_speed_seconds": 148.5,
+            "sha256": "e019583c6e5a4cbce3fa7922461d778518e0f68d8ee60ab1cce039c124bd8a1a"
+          },
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 2492700207,
+              "kind": "ack",
+              "fields": {
+                "context": 10507,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "before",
+                      "这次实验完成",
+                      "原约定完成时点"
+                    ],
+                    [
+                      "happens",
+                      "这次实验完成"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 130,
+            "original_speed_seconds": 71.94,
+            "sha256": "ba476ea7f074776aa409202c45ec3bae868a66034d8995bb3474fcbd7e2890ce"
+          }
+        }
+      },
+      "scope_refusal": {
+        "decoded": {
+          "version": 1,
+          "id": 1866775185,
+          "kind": "error",
+          "fields": {
+            "context": 10505,
+            "detail": "domain-mismatch"
+          }
+        },
+        "canonical_packet_bytes": 38,
+        "original_speed_seconds": 34.98,
+        "sha256": "fe6bc036adf73b261ff3efbe19ffcc9683a5cacca9c6435be7e7f0de7a5a1edc"
+      }
+    },
+    {
+      "id": "12-19",
+      "text": "要是我早一点认识她，我们可能会成为同事。",
+      "statement": {
+        "decoded": {
+          "version": 1,
+          "id": 10508,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "assert",
+              "claim": [
+                "and",
+                [
+                  "instance_of",
+                  "与所指她较早相识的替代历程",
+                  "awlp-scenario/1:counterfactual"
+                ],
+                [
+                  "describes",
+                  "与所指她较早相识的替代历程",
+                  "awlp-quote/1:[\"before\",\"说话者与所指她初次相识\",\"相关岗位窗口关闭\"]"
+                ],
+                [
+                  "exists",
+                  {
+                    "?world": "worlds"
+                  },
+                  [
+                    "listed_in",
+                    "?world",
+                    "与所指她较早相识的替代历程"
+                  ]
+                ],
+                [
+                  "exists",
+                  {
+                    "?world": "worlds"
+                  },
+                  [
+                    "and",
+                    [
+                      "listed_in",
+                      "?world",
+                      "与所指她较早相识的替代历程"
+                    ],
+                    [
+                      "supports",
+                      "?world",
+                      "awlp-quote/1:[\"instance_of\",\"这两人的假设工作关系\",\"同事关系\"]"
+                    ]
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-domains": "52b8a6dd4baeb20970d2dbce5daf752a",
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 645,
+        "original_speed_seconds": 372.9,
+        "sha256": "c46e02710787908944a24f0e4e49a857a23e2cb7c9032b46ea6c89828f8cdb16"
+      },
+      "receipt": {
+        "decoded": {
+          "version": 1,
+          "id": 3261835315,
+          "kind": "ack",
+          "fields": {
+            "context": 10508,
+            "value": {
+              "act": "assert"
+            },
+            "state": "received"
+          }
+        },
+        "canonical_packet_bytes": 45,
+        "original_speed_seconds": 40.26,
+        "sha256": "73b1c17446227ecfccf736b863536054c0ca5cd4898a131e5b94f6bbf8c997ad"
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 10509,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "instance_of",
+                  "与所指她较早相识的替代历程",
+                  "awlp-scenario/1:counterfactual"
+                ],
+                [
+                  "describes",
+                  "与所指她较早相识的替代历程",
+                  "awlp-quote/1:[\"before\",\"说话者与所指她初次相识\",\"相关岗位窗口关闭\"]"
+                ],
+                [
+                  "exists",
+                  {
+                    "?world": "worlds"
+                  },
+                  [
+                    "listed_in",
+                    "?world",
+                    "与所指她较早相识的替代历程"
+                  ]
+                ],
+                [
+                  "exists",
+                  {
+                    "?world": "worlds"
+                  },
+                  [
+                    "and",
+                    [
+                      "listed_in",
+                      "?world",
+                      "与所指她较早相识的替代历程"
+                    ],
+                    [
+                      "supports",
+                      "?world",
+                      "awlp-quote/1:[\"instance_of\",\"这两人的假设工作关系\",\"同事关系\"]"
+                    ]
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-domains": "52b8a6dd4baeb20970d2dbce5daf752a",
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 640,
+        "original_speed_seconds": 364.98,
+        "sha256": "1d45060374dd2f20caa095ea5632e7627d9ae64203f5986ece6e3258d185dd52"
+      },
+      "trials": {
+        "all-models-support": {
+          "decoded": {
+            "version": 1,
+            "id": 1026783343,
+            "kind": "ack",
+            "fields": {
+              "context": 10509,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "evidence:1",
+                  "evidence:2",
+                  "evidence:3",
+                  "evidence:4"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 94,
+          "original_speed_seconds": 42.9,
+          "sha256": "d955ee40745771759d668f1f607db22a40dda081ae8e239cffc5d9c8a5c55054"
+        },
+        "one-real-model-counterexample": {
+          "decoded": {
+            "version": 1,
+            "id": 793540675,
+            "kind": "ack",
+            "fields": {
+              "context": 10509,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "evidence:1",
+                  "evidence:2",
+                  "evidence:3",
+                  "evidence:4"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 94,
+          "original_speed_seconds": 42.9,
+          "sha256": "a5628d3dad919d8b1386d29ec6b00a5c755762d3643537a5ca63a391e15aba80"
+        },
+        "all-models-refute": {
+          "decoded": {
+            "version": 1,
+            "id": 3937827007,
+            "kind": "ack",
+            "fields": {
+              "context": 10509,
+              "state": "false",
+              "value": {
+                "state": "false",
+                "refute": [
+                  "evidence:4",
+                  "evidence:6"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 73,
+          "original_speed_seconds": 37.62,
+          "sha256": "8fc73c4c3c0463966173565b1cd3fe62a9832d4820dad4fe474956398babf120"
+        },
+        "one-model-lacks-result": {
+          "decoded": {
+            "version": 1,
+            "id": 1750282299,
+            "kind": "ack",
+            "fields": {
+              "context": 10509,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "supports",
+                    "w-8379496ff576d6efa112f5d95b7d8de5",
+                    "awlp-quote/1:[\"instance_of\",\"这两人的假设工作关系\",\"同事关系\"]"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 177,
+          "original_speed_seconds": 116.82,
+          "sha256": "4d43b5564cb33f6e56b80d5cd9433e54e26635102e70d3126b59b0280b41fb19"
+        },
+        "contested-model-outcome": {
+          "decoded": {
+            "version": 1,
+            "id": 2801524692,
+            "kind": "ack",
+            "fields": {
+              "context": 10509,
+              "state": "both",
+              "value": {
+                "state": "both",
+                "support": [
+                  "evidence:1",
+                  "evidence:2",
+                  "evidence:3",
+                  "evidence:5",
+                  "evidence:6"
+                ],
+                "refute": [
+                  "evidence:4",
+                  "evidence:7"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 135,
+          "original_speed_seconds": 50.82,
+          "sha256": "d5fe21c7976d5215b5614d24934958bc825b9d0cc16b269c39de27be2fe39cce"
+        },
+        "support-under-the-wrong-assumption": {
+          "decoded": {
+            "version": 1,
+            "id": 1427317953,
+            "kind": "ack",
+            "fields": {
+              "context": 10509,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "listed_in",
+                    "w-8379496ff576d6efa112f5d95b7d8de5",
+                    "与所指她较早相识的替代历程"
+                  ],
+                  [
+                    "supports",
+                    "w-8379496ff576d6efa112f5d95b7d8de5",
+                    "awlp-quote/1:[\"instance_of\",\"这两人的假设工作关系\",\"同事关系\"]"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 265,
+          "original_speed_seconds": 172.26,
+          "sha256": "fd7bbd94cd97b5f02b37f493cc014a85fff26b8c83e87b4c7dddbda4dc164151"
+        },
+        "assumption-and-mechanism-in-different-worlds": {
+          "decoded": {
+            "version": 1,
+            "id": 1498724507,
+            "kind": "ack",
+            "fields": {
+              "context": 10509,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "listed_in",
+                    "w-8379496ff576d6efa112f5d95b7d8de5",
+                    "与所指她较早相识的替代历程"
+                  ],
+                  [
+                    "supports",
+                    "w-80ae4292e71f9098d741bdb71b964c4c",
+                    "awlp-quote/1:[\"instance_of\",\"这两人的假设工作关系\",\"同事关系\"]"
+                  ],
+                  [
+                    "supports",
+                    "w-8379496ff576d6efa112f5d95b7d8de5",
+                    "awlp-quote/1:[\"instance_of\",\"这两人的假设工作关系\",\"同事关系\"]"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 389,
+          "original_speed_seconds": 206.58,
+          "sha256": "ae01d0d627e831894b3b3ff33f83ea21170d0a5a3a9f8c87c8df68636b74522b"
+        },
+        "actual-outcome-alone": {
+          "decoded": {
+            "version": 1,
+            "id": 708712027,
+            "kind": "ack",
+            "fields": {
+              "context": 10509,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "listed_in",
+                    "w-80ae4292e71f9098d741bdb71b964c4c",
+                    "与所指她较早相识的替代历程"
+                  ],
+                  [
+                    "listed_in",
+                    "w-8379496ff576d6efa112f5d95b7d8de5",
+                    "与所指她较早相识的替代历程"
+                  ],
+                  [
+                    "supports",
+                    "w-80ae4292e71f9098d741bdb71b964c4c",
+                    "awlp-quote/1:[\"instance_of\",\"这两人的假设工作关系\",\"同事关系\"]"
+                  ],
+                  [
+                    "supports",
+                    "w-8379496ff576d6efa112f5d95b7d8de5",
+                    "awlp-quote/1:[\"instance_of\",\"这两人的假设工作关系\",\"同事关系\"]"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 477,
+          "original_speed_seconds": 209.22,
+          "sha256": "5d1366e5e9aff1de9a7b8c25dc8763ac578d11e2fe2dbcd2853030c36a6e5c74"
+        }
+      },
+      "isolation": {
+        "assumption": {
+          "question": {
+            "decoded": {
+              "version": 1,
+              "id": 10510,
+              "kind": "request",
+              "fields": {
+                "action": "open.language/1",
+                "value": {
+                  "act": "ask",
+                  "ask": [
+                    "before",
+                    "说话者与所指她初次相识",
+                    "相关岗位窗口关闭"
+                  ]
+                },
+                "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+              }
+            },
+            "canonical_packet_bytes": 164,
+            "original_speed_seconds": 145.86,
+            "sha256": "f3ca76bc4f128993563f9a2495227399eb3d2f3c0917206da73ed961af82b4d8"
+          },
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 2419694257,
+              "kind": "ack",
+              "fields": {
+                "context": 10510,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "before",
+                      "说话者与所指她初次相识",
+                      "相关岗位窗口关闭"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 121,
+            "original_speed_seconds": 71.94,
+            "sha256": "7fd1bf3b524da39ba12d633d0c9f55024ce4ba0e17d49569979455d55fe5b207"
+          }
+        },
+        "outcome": {
+          "question": {
+            "decoded": {
+              "version": 1,
+              "id": 10511,
+              "kind": "request",
+              "fields": {
+                "action": "open.language/1",
+                "value": {
+                  "act": "ask",
+                  "ask": [
+                    "instance_of",
+                    "这两人的假设工作关系",
+                    "同事关系"
+                  ]
+                },
+                "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+              }
+            },
+            "canonical_packet_bytes": 153,
+            "original_speed_seconds": 135.3,
+            "sha256": "6031f522d29dc8f51983aafd9ed0fa28a110dd952105f83471793b9e37c843c4"
+          },
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 3486397184,
+              "kind": "ack",
+              "fields": {
+                "context": 10511,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "instance_of",
+                      "这两人的假设工作关系",
+                      "同事关系"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 110,
+            "original_speed_seconds": 69.3,
+            "sha256": "129753e7f1699891197cb0b7b24cda98fc48ca72171b5bf911317b7cc08e225e"
+          }
+        }
+      },
+      "scope_refusal": {
+        "decoded": {
+          "version": 1,
+          "id": 410243584,
+          "kind": "error",
+          "fields": {
+            "context": 10509,
+            "detail": "domain-mismatch"
+          }
+        },
+        "canonical_packet_bytes": 38,
+        "original_speed_seconds": 34.98,
+        "sha256": "85ff6269112ec168455ded72f900856f6372429f785d1ff068987836a6438d22"
+      }
+    },
+    {
+      "id": "05-17",
+      "text": "外部服务可能拒绝这次请求。",
+      "statement": {
+        "decoded": {
+          "version": 1,
+          "id": 10512,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "assert",
+              "claim": [
+                "and",
+                [
+                  "instance_of",
+                  "本外部服务处理这次请求的候选情景",
+                  "awlp-scenario/1:possibility"
+                ],
+                [
+                  "describes",
+                  "本外部服务处理这次请求的候选情景",
+                  "awlp-quote/1:[\"patient_of\",\"这次请求\",\"该外部服务本次处置\"]"
+                ],
+                [
+                  "exists",
+                  {
+                    "?world": "worlds"
+                  },
+                  [
+                    "listed_in",
+                    "?world",
+                    "本外部服务处理这次请求的候选情景"
+                  ]
+                ],
+                [
+                  "exists",
+                  {
+                    "?world": "worlds"
+                  },
+                  [
+                    "and",
+                    [
+                      "listed_in",
+                      "?world",
+                      "本外部服务处理这次请求的候选情景"
+                    ],
+                    [
+                      "supports",
+                      "?world",
+                      "awlp-quote/1:[\"instance_of\",\"该外部服务本次响应\",\"拒绝该请求的响应\"]"
+                    ]
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-domains": "d90d5ecf57853403f00e29a14b23852a",
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 673,
+        "original_speed_seconds": 341.22,
+        "sha256": "3785c6064c556069d0e7bf5523ef8514c18ac0f6ac60368d8676c482dc77ae15"
+      },
+      "receipt": {
+        "decoded": {
+          "version": 1,
+          "id": 2879727705,
+          "kind": "ack",
+          "fields": {
+            "context": 10512,
+            "value": {
+              "act": "assert"
+            },
+            "state": "received"
+          }
+        },
+        "canonical_packet_bytes": 45,
+        "original_speed_seconds": 40.26,
+        "sha256": "317c00b9f5a3ecb376e54e3b81a9985324caf026e33c4d287cd5fd274cdcf458"
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 10513,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "instance_of",
+                  "本外部服务处理这次请求的候选情景",
+                  "awlp-scenario/1:possibility"
+                ],
+                [
+                  "describes",
+                  "本外部服务处理这次请求的候选情景",
+                  "awlp-quote/1:[\"patient_of\",\"这次请求\",\"该外部服务本次处置\"]"
+                ],
+                [
+                  "exists",
+                  {
+                    "?world": "worlds"
+                  },
+                  [
+                    "listed_in",
+                    "?world",
+                    "本外部服务处理这次请求的候选情景"
+                  ]
+                ],
+                [
+                  "exists",
+                  {
+                    "?world": "worlds"
+                  },
+                  [
+                    "and",
+                    [
+                      "listed_in",
+                      "?world",
+                      "本外部服务处理这次请求的候选情景"
+                    ],
+                    [
+                      "supports",
+                      "?world",
+                      "awlp-quote/1:[\"instance_of\",\"该外部服务本次响应\",\"拒绝该请求的响应\"]"
+                    ]
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-domains": "d90d5ecf57853403f00e29a14b23852a",
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 668,
+        "original_speed_seconds": 335.94,
+        "sha256": "177c019714366b0699ed847f51a05311da97f85baf3a40de2d4608ae83140e52"
+      },
+      "trials": {
+        "all-models-support": {
+          "decoded": {
+            "version": 1,
+            "id": 4178217877,
+            "kind": "ack",
+            "fields": {
+              "context": 10513,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "evidence:1",
+                  "evidence:2",
+                  "evidence:3",
+                  "evidence:4"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 94,
+          "original_speed_seconds": 42.9,
+          "sha256": "3c08ef27f873ee488a8204f44a6805685a3c6da320d4651001f4cf3b7777fe54"
+        },
+        "one-real-model-counterexample": {
+          "decoded": {
+            "version": 1,
+            "id": 3138726407,
+            "kind": "ack",
+            "fields": {
+              "context": 10513,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "evidence:1",
+                  "evidence:2",
+                  "evidence:3",
+                  "evidence:4"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 94,
+          "original_speed_seconds": 42.9,
+          "sha256": "b2f349d26ef4654d91c808d0789a7963a0b0fb9592e50c0c6cab5838154f8ba0"
+        },
+        "all-models-refute": {
+          "decoded": {
+            "version": 1,
+            "id": 2965393411,
+            "kind": "ack",
+            "fields": {
+              "context": 10513,
+              "state": "false",
+              "value": {
+                "state": "false",
+                "refute": [
+                  "evidence:4",
+                  "evidence:6"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 73,
+          "original_speed_seconds": 37.62,
+          "sha256": "4044335d2a184d1dff97c503fb2b2b7af98cc50573b6f46d47099b10c6259da0"
+        },
+        "one-model-lacks-result": {
+          "decoded": {
+            "version": 1,
+            "id": 1289383563,
+            "kind": "ack",
+            "fields": {
+              "context": 10513,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "supports",
+                    "w-36978f8aaa008a8a7043565cb48ba521",
+                    "awlp-quote/1:[\"instance_of\",\"该外部服务本次响应\",\"拒绝该请求的响应\"]"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 186,
+          "original_speed_seconds": 124.74,
+          "sha256": "3c725c4bad0bb6a23bf85e569efeb9beaaf93dc2532a1dca3b70ef6a82c6365f"
+        },
+        "contested-model-outcome": {
+          "decoded": {
+            "version": 1,
+            "id": 166876035,
+            "kind": "ack",
+            "fields": {
+              "context": 10513,
+              "state": "both",
+              "value": {
+                "state": "both",
+                "support": [
+                  "evidence:1",
+                  "evidence:2",
+                  "evidence:3",
+                  "evidence:5",
+                  "evidence:6"
+                ],
+                "refute": [
+                  "evidence:4",
+                  "evidence:7"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 135,
+          "original_speed_seconds": 50.82,
+          "sha256": "16d5cb6283b58414a0ffcacab5e5756475a40b7978a81f0ab443447ebd17aa4b"
+        },
+        "support-under-the-wrong-assumption": {
+          "decoded": {
+            "version": 1,
+            "id": 567633845,
+            "kind": "ack",
+            "fields": {
+              "context": 10513,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "listed_in",
+                    "w-36978f8aaa008a8a7043565cb48ba521",
+                    "本外部服务处理这次请求的候选情景"
+                  ],
+                  [
+                    "supports",
+                    "w-36978f8aaa008a8a7043565cb48ba521",
+                    "awlp-quote/1:[\"instance_of\",\"该外部服务本次响应\",\"拒绝该请求的响应\"]"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 283,
+          "original_speed_seconds": 172.26,
+          "sha256": "8a2c72fecf9f9305a9dcf086f170e8e9c6d89f10ad539bfe43db204bfbc82462"
+        },
+        "assumption-and-mechanism-in-different-worlds": {
+          "decoded": {
+            "version": 1,
+            "id": 255274273,
+            "kind": "ack",
+            "fields": {
+              "context": 10513,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "listed_in",
+                    "w-36978f8aaa008a8a7043565cb48ba521",
+                    "本外部服务处理这次请求的候选情景"
+                  ],
+                  [
+                    "supports",
+                    "w-355a2f7e2a693872c910f92c6c06ea18",
+                    "awlp-quote/1:[\"instance_of\",\"该外部服务本次响应\",\"拒绝该请求的响应\"]"
+                  ],
+                  [
+                    "supports",
+                    "w-36978f8aaa008a8a7043565cb48ba521",
+                    "awlp-quote/1:[\"instance_of\",\"该外部服务本次响应\",\"拒绝该请求的响应\"]"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 416,
+          "original_speed_seconds": 203.94,
+          "sha256": "71e8bb38ecc974dc52baf9ac2ee9e519e7596cedd94c12e1d872f37d7519fd31"
+        },
+        "actual-outcome-alone": {
+          "decoded": {
+            "version": 1,
+            "id": 142107728,
+            "kind": "ack",
+            "fields": {
+              "context": 10513,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "listed_in",
+                    "w-355a2f7e2a693872c910f92c6c06ea18",
+                    "本外部服务处理这次请求的候选情景"
+                  ],
+                  [
+                    "listed_in",
+                    "w-36978f8aaa008a8a7043565cb48ba521",
+                    "本外部服务处理这次请求的候选情景"
+                  ],
+                  [
+                    "supports",
+                    "w-355a2f7e2a693872c910f92c6c06ea18",
+                    "awlp-quote/1:[\"instance_of\",\"该外部服务本次响应\",\"拒绝该请求的响应\"]"
+                  ],
+                  [
+                    "supports",
+                    "w-36978f8aaa008a8a7043565cb48ba521",
+                    "awlp-quote/1:[\"instance_of\",\"该外部服务本次响应\",\"拒绝该请求的响应\"]"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 513,
+          "original_speed_seconds": 209.22,
+          "sha256": "8e80075ddc9cd0d97a04969fdd2c143a558966bd9b820aa2652249959989a6a2"
+        }
+      },
+      "isolation": {
+        "assumption": {
+          "question": {
+            "decoded": {
+              "version": 1,
+              "id": 10514,
+              "kind": "request",
+              "fields": {
+                "action": "open.language/1",
+                "value": {
+                  "act": "ask",
+                  "ask": [
+                    "patient_of",
+                    "这次请求",
+                    "该外部服务本次处置"
+                  ]
+                },
+                "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+              }
+            },
+            "canonical_packet_bytes": 149,
+            "original_speed_seconds": 132.66,
+            "sha256": "a20cec30ab754e517216280b2e9e1ae687687ce645150d88b86f9a91a2841dc0"
+          },
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 560763878,
+              "kind": "ack",
+              "fields": {
+                "context": 10514,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "patient_of",
+                      "这次请求",
+                      "该外部服务本次处置"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 106,
+            "original_speed_seconds": 64.02,
+            "sha256": "3e4a2c565d67ec06cf89ab0ed58758d0963bdae7e546ea697f36a59a228c19b2"
+          }
+        },
+        "outcome": {
+          "question": {
+            "decoded": {
+              "version": 1,
+              "id": 10515,
+              "kind": "request",
+              "fields": {
+                "action": "open.language/1",
+                "value": {
+                  "act": "ask",
+                  "ask": [
+                    "instance_of",
+                    "该外部服务本次响应",
+                    "拒绝该请求的响应"
+                  ]
+                },
+                "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+              }
+            },
+            "canonical_packet_bytes": 162,
+            "original_speed_seconds": 143.22,
+            "sha256": "37ab89110651cde0bdeae97c3d9526ed0360baa087f35e8f8183c821e4eba2b8"
+          },
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 1330152514,
+              "kind": "ack",
+              "fields": {
+                "context": 10515,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "instance_of",
+                      "该外部服务本次响应",
+                      "拒绝该请求的响应"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 119,
+            "original_speed_seconds": 77.22,
+            "sha256": "6fe52fcfe36b8384b5bbb4f158789ab544529c3d6ad52bcaa3bd5e2208ae0110"
+          }
+        }
+      },
+      "scope_refusal": {
+        "decoded": {
+          "version": 1,
+          "id": 728930131,
+          "kind": "error",
+          "fields": {
+            "context": 10513,
+            "detail": "domain-mismatch"
+          }
+        },
+        "canonical_packet_bytes": 38,
+        "original_speed_seconds": 34.98,
+        "sha256": "431e57dcefcaa62b2473506b0c23b457162b847d0ffab7c0a5982191c19b742a"
+      }
+    },
+    {
+      "id": "10-19",
+      "text": "哪怕今天不下雨，沟里也可能有积水。",
+      "statement": {
+        "decoded": {
+          "version": 1,
+          "id": 10516,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "assert",
+              "claim": [
+                "and",
+                [
+                  "instance_of",
+                  "沟所在街区本日无雨的备选情景",
+                  "awlp-scenario/1:possibility"
+                ],
+                [
+                  "describes",
+                  "沟所在街区本日无雨的备选情景",
+                  "awlp-quote/1:[\"not\",[\"happens\",\"这条沟所在街区今天降雨\"]]"
+                ],
+                [
+                  "exists",
+                  {
+                    "?world": "worlds"
+                  },
+                  [
+                    "listed_in",
+                    "?world",
+                    "沟所在街区本日无雨的备选情景"
+                  ]
+                ],
+                [
+                  "exists",
+                  {
+                    "?world": "worlds"
+                  },
+                  [
+                    "and",
+                    [
+                      "listed_in",
+                      "?world",
+                      "沟所在街区本日无雨的备选情景"
+                    ],
+                    [
+                      "supports",
+                      "?world",
+                      "awlp-quote/1:[\"contains\",\"所指排水沟\",\"积水\"]"
+                    ]
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-domains": "097254e9dd38baef1ac339882b6551ff",
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 612,
+        "original_speed_seconds": 343.86,
+        "sha256": "58884696b165b2375f930cd9373d6f2b963765d993001f5f2ef8515342e53877"
+      },
+      "receipt": {
+        "decoded": {
+          "version": 1,
+          "id": 2178540852,
+          "kind": "ack",
+          "fields": {
+            "context": 10516,
+            "value": {
+              "act": "assert"
+            },
+            "state": "received"
+          }
+        },
+        "canonical_packet_bytes": 45,
+        "original_speed_seconds": 40.26,
+        "sha256": "f589aa5056a0e31a14ae972b45dc8f6f61db0467286efe93225c18b54762695b"
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 10517,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "instance_of",
+                  "沟所在街区本日无雨的备选情景",
+                  "awlp-scenario/1:possibility"
+                ],
+                [
+                  "describes",
+                  "沟所在街区本日无雨的备选情景",
+                  "awlp-quote/1:[\"not\",[\"happens\",\"这条沟所在街区今天降雨\"]]"
+                ],
+                [
+                  "exists",
+                  {
+                    "?world": "worlds"
+                  },
+                  [
+                    "listed_in",
+                    "?world",
+                    "沟所在街区本日无雨的备选情景"
+                  ]
+                ],
+                [
+                  "exists",
+                  {
+                    "?world": "worlds"
+                  },
+                  [
+                    "and",
+                    [
+                      "listed_in",
+                      "?world",
+                      "沟所在街区本日无雨的备选情景"
+                    ],
+                    [
+                      "supports",
+                      "?world",
+                      "awlp-quote/1:[\"contains\",\"所指排水沟\",\"积水\"]"
+                    ]
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-domains": "097254e9dd38baef1ac339882b6551ff",
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 607,
+        "original_speed_seconds": 338.58,
+        "sha256": "84ed997b06bf2bb511cf212573bbb8ec745ccacb16e362e3901c9cb59f8fc369"
+      },
+      "trials": {
+        "all-models-support": {
+          "decoded": {
+            "version": 1,
+            "id": 3092407676,
+            "kind": "ack",
+            "fields": {
+              "context": 10517,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "evidence:1",
+                  "evidence:2",
+                  "evidence:3",
+                  "evidence:4"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 94,
+          "original_speed_seconds": 42.9,
+          "sha256": "0af63b674a2381f4b29b0d6dcd53f70bbd1ea25d8b1f97632829097b662e9f17"
+        },
+        "one-real-model-counterexample": {
+          "decoded": {
+            "version": 1,
+            "id": 2979432754,
+            "kind": "ack",
+            "fields": {
+              "context": 10517,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "evidence:1",
+                  "evidence:2",
+                  "evidence:3",
+                  "evidence:4"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 94,
+          "original_speed_seconds": 42.9,
+          "sha256": "2bd5ee8af2a038e18f48f941addfc2e9120e2498d480d196ccce91f5f19bfc42"
+        },
+        "all-models-refute": {
+          "decoded": {
+            "version": 1,
+            "id": 1097959384,
+            "kind": "ack",
+            "fields": {
+              "context": 10517,
+              "state": "false",
+              "value": {
+                "state": "false",
+                "refute": [
+                  "evidence:4",
+                  "evidence:6"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 73,
+          "original_speed_seconds": 37.62,
+          "sha256": "efd469a6a4a114c34d2bfa39278457641d1bbfeebf7a905db30e5ad7b66ee73e"
+        },
+        "one-model-lacks-result": {
+          "decoded": {
+            "version": 1,
+            "id": 1212215109,
+            "kind": "ack",
+            "fields": {
+              "context": 10517,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "supports",
+                    "w-832525ba6682becef649f4d834b74757",
+                    "awlp-quote/1:[\"contains\",\"所指排水沟\",\"积水\"]"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 153,
+          "original_speed_seconds": 95.7,
+          "sha256": "87bc887ce8d70d16ea8529b75e11f6b25944df9e5b0020e908481657d42e029f"
+        },
+        "contested-model-outcome": {
+          "decoded": {
+            "version": 1,
+            "id": 2823577577,
+            "kind": "ack",
+            "fields": {
+              "context": 10517,
+              "state": "both",
+              "value": {
+                "state": "both",
+                "support": [
+                  "evidence:1",
+                  "evidence:2",
+                  "evidence:3",
+                  "evidence:5",
+                  "evidence:6"
+                ],
+                "refute": [
+                  "evidence:4",
+                  "evidence:7"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 135,
+          "original_speed_seconds": 50.82,
+          "sha256": "c0f1004220060ea392c8d87b187f0ffc4b3adce48e0b36eafccf145eaf9b62f3"
+        },
+        "support-under-the-wrong-assumption": {
+          "decoded": {
+            "version": 1,
+            "id": 546113024,
+            "kind": "ack",
+            "fields": {
+              "context": 10517,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "listed_in",
+                    "w-832525ba6682becef649f4d834b74757",
+                    "沟所在街区本日无雨的备选情景"
+                  ],
+                  [
+                    "supports",
+                    "w-832525ba6682becef649f4d834b74757",
+                    "awlp-quote/1:[\"contains\",\"所指排水沟\",\"积水\"]"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 244,
+          "original_speed_seconds": 153.78,
+          "sha256": "d48fb1a1704cf269d7e0da5e1c597a5a7f1b5e29d9b8f31f3ca3059b88e07a19"
+        },
+        "assumption-and-mechanism-in-different-worlds": {
+          "decoded": {
+            "version": 1,
+            "id": 1683711600,
+            "kind": "ack",
+            "fields": {
+              "context": 10517,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "listed_in",
+                    "w-832525ba6682becef649f4d834b74757",
+                    "沟所在街区本日无雨的备选情景"
+                  ],
+                  [
+                    "supports",
+                    "w-832525ba6682becef649f4d834b74757",
+                    "awlp-quote/1:[\"contains\",\"所指排水沟\",\"积水\"]"
+                  ],
+                  [
+                    "supports",
+                    "w-cd34ff8e094492269916f368ec7792d6",
+                    "awlp-quote/1:[\"contains\",\"所指排水沟\",\"积水\"]"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 344,
+          "original_speed_seconds": 188.1,
+          "sha256": "3ef9714caeed9827bcb352fb4701beb83beb4419a82cf783d48c4691d5f3cffc"
+        },
+        "actual-outcome-alone": {
+          "decoded": {
+            "version": 1,
+            "id": 389581934,
+            "kind": "ack",
+            "fields": {
+              "context": 10517,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "listed_in",
+                    "w-832525ba6682becef649f4d834b74757",
+                    "沟所在街区本日无雨的备选情景"
+                  ],
+                  [
+                    "listed_in",
+                    "w-cd34ff8e094492269916f368ec7792d6",
+                    "沟所在街区本日无雨的备选情景"
+                  ],
+                  [
+                    "supports",
+                    "w-832525ba6682becef649f4d834b74757",
+                    "awlp-quote/1:[\"contains\",\"所指排水沟\",\"积水\"]"
+                  ],
+                  [
+                    "supports",
+                    "w-cd34ff8e094492269916f368ec7792d6",
+                    "awlp-quote/1:[\"contains\",\"所指排水沟\",\"积水\"]"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 435,
+          "original_speed_seconds": 193.38,
+          "sha256": "df2fa040f0624e7158582f8f1b1c6e1559a9fcca2a82e9770e2c62b9b12f6c1a"
+        }
+      },
+      "isolation": {
+        "assumption": {
+          "question": {
+            "decoded": {
+              "version": 1,
+              "id": 10518,
+              "kind": "request",
+              "fields": {
+                "action": "open.language/1",
+                "value": {
+                  "act": "ask",
+                  "ask": [
+                    "not",
+                    [
+                      "happens",
+                      "这条沟所在街区今天降雨"
+                    ]
+                  ]
+                },
+                "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+              }
+            },
+            "canonical_packet_bytes": 145,
+            "original_speed_seconds": 130.02,
+            "sha256": "80382d7c4efd320405d93d47e7edc6d625151684deb43f4c5c0fdd3c79ff334f"
+          },
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 2476865584,
+              "kind": "ack",
+              "fields": {
+                "context": 10518,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "happens",
+                      "这条沟所在街区今天降雨"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 97,
+            "original_speed_seconds": 56.1,
+            "sha256": "a6a10d0183d53fd13e63a48a5a52b277e81fd4107da4181c06d451c5772732bd"
+          }
+        },
+        "outcome": {
+          "question": {
+            "decoded": {
+              "version": 1,
+              "id": 10519,
+              "kind": "request",
+              "fields": {
+                "action": "open.language/1",
+                "value": {
+                  "act": "ask",
+                  "ask": [
+                    "contains",
+                    "所指排水沟",
+                    "积水"
+                  ]
+                },
+                "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+              }
+            },
+            "canonical_packet_bytes": 129,
+            "original_speed_seconds": 114.18,
+            "sha256": "37324a76557b830cabb4749a483e55fc833b1ee9325844a0544b81ddd15df20e"
+          },
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 3488915844,
+              "kind": "ack",
+              "fields": {
+                "context": 10519,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "contains",
+                      "所指排水沟",
+                      "积水"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 86,
+            "original_speed_seconds": 40.26,
+            "sha256": "933de5d673440b6a0b1e246ea25d16e2be172fa91596b45262b32145ea8047e8"
+          }
+        }
+      },
+      "scope_refusal": {
+        "decoded": {
+          "version": 1,
+          "id": 959575656,
+          "kind": "error",
+          "fields": {
+            "context": 10517,
+            "detail": "domain-mismatch"
+          }
+        },
+        "canonical_packet_bytes": 38,
+        "original_speed_seconds": 34.98,
+        "sha256": "59e08496299d646a75ddf635d50806ce330dd1cf7d667e6e86c4dd3999ffe0df"
+      }
+    }
+  ]
+}

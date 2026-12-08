@@ -1,0 +1,313 @@
+{
+  "carrier": "brief-meow",
+  "scenario": "assumptions",
+  "compact_turns": true,
+  "compact_open": true,
+  "packed_replies": 3,
+  "relative_packed_replies": 3,
+  "reply_states": [
+    "ready",
+    "bindings",
+    "true",
+    "unknown",
+    "closed"
+  ],
+  "decoded_recorded_frames": 10,
+  "clarification_transmitted": false,
+  "events": [
+    {
+      "event": "send",
+      "message": {
+        "version": 1,
+        "id": 1389895297,
+        "kind": "hello",
+        "fields": {
+          "sender": "A",
+          "versions": [
+            2
+          ],
+          "action": "logic.dialogue/2",
+          "x-awlp-lexicon": "caacca3048ea884dff4054b36fffd64e",
+          "x-awlp-compact-open": 1,
+          "x-awlp-compact-turns": 1,
+          "x-awlp-domain-names": [
+            "places"
+          ],
+          "x-awlp-domains": "785e2f07b9d7bd812a8768c6a7d39a0f"
+        }
+      }
+    },
+    {
+      "event": "reply",
+      "message": {
+        "version": 1,
+        "id": 1389895298,
+        "kind": "ack",
+        "fields": {
+          "x-awlp-lexicon": "caacca3048ea884dff4054b36fffd64e",
+          "x-awlp-compact-open": 1,
+          "x-awlp-compact-turns": 1,
+          "x-awlp-domain-names": [
+            "places"
+          ],
+          "x-awlp-domains": "785e2f07b9d7bd812a8768c6a7d39a0f",
+          "state": "ready",
+          "context": 1389895297,
+          "x-awlp-session": 1389895297
+        }
+      }
+    },
+    {
+      "event": "send",
+      "message": {
+        "version": 1,
+        "id": 1389895299,
+        "kind": "request",
+        "fields": {
+          "context": 1389895298,
+          "x-awlp-session": 1389895297,
+          "action": "logic.dialogue.ask/1",
+          "value": {
+            "ask": [
+              "located",
+              "sample",
+              "?q_place"
+            ],
+            "bind": {
+              "?q_place": "places"
+            }
+          }
+        }
+      }
+    },
+    {
+      "event": "reply",
+      "message": {
+        "version": 1,
+        "id": 1389895300,
+        "kind": "ack",
+        "fields": {
+          "context": 1389895299,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "false",
+                "refute": [
+                  "not-hub"
+                ],
+                "bind": {
+                  "?q_place": "hub"
+                }
+              },
+              {
+                "state": "true",
+                "support": [
+                  "private-location"
+                ],
+                "bind": {
+                  "?q_place": "lab"
+                }
+              },
+              {
+                "state": "false",
+                "refute": [
+                  "not-east"
+                ],
+                "bind": {
+                  "?q_place": "east_lab"
+                }
+              },
+              {
+                "state": "false",
+                "refute": [
+                  "not-corridor"
+                ],
+                "bind": {
+                  "?q_place": "junction"
+                }
+              }
+            ]
+          },
+          "x-awlp-session": 1389895297
+        }
+      }
+    },
+    {
+      "event": "send",
+      "message": {
+        "version": 1,
+        "id": 1389895301,
+        "kind": "request",
+        "fields": {
+          "context": 1389895300,
+          "x-awlp-session": 1389895297,
+          "action": "logic.dialogue.ask/1",
+          "value": {
+            "ask": [
+              "reachable",
+              "hub",
+              "lab"
+            ],
+            "with": [
+              [
+                "authorized",
+                "lab"
+              ],
+              [
+                "located",
+                "folder",
+                "lab"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    {
+      "event": "reply",
+      "message": {
+        "version": 1,
+        "id": 1389895302,
+        "kind": "ack",
+        "fields": {
+          "context": 1389895301,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "premise:0",
+              "premise:1",
+              "private-open",
+              "private-route"
+            ]
+          },
+          "x-awlp-session": 1389895297
+        }
+      }
+    },
+    {
+      "event": "send",
+      "message": {
+        "version": 1,
+        "id": 1389895303,
+        "kind": "request",
+        "fields": {
+          "context": 1389895302,
+          "x-awlp-session": 1389895297,
+          "action": "logic.dialogue.ask/1",
+          "value": {
+            "ask": [
+              "reachable",
+              "hub",
+              "lab"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "event": "reply",
+      "message": {
+        "version": 1,
+        "id": 1389895304,
+        "kind": "ack",
+        "fields": {
+          "context": 1389895303,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "reachable",
+                "hub",
+                "lab"
+              ]
+            ]
+          },
+          "x-awlp-session": 1389895297
+        }
+      }
+    },
+    {
+      "event": "send",
+      "message": {
+        "version": 1,
+        "id": 1389895305,
+        "kind": "close",
+        "fields": {
+          "context": 1389895304,
+          "x-awlp-session": 1389895297
+        }
+      }
+    },
+    {
+      "event": "reply",
+      "message": {
+        "version": 1,
+        "id": 1389895306,
+        "kind": "ack",
+        "fields": {
+          "context": 1389895305,
+          "x-awlp-session": 1389895297,
+          "state": "closed"
+        }
+      }
+    }
+  ],
+  "legacy_dev44_decodes": [
+    {
+      "clip": "question",
+      "message": {
+        "version": 1,
+        "id": 1389895301,
+        "kind": "request",
+        "fields": {
+          "action": "logic.dialogue.ask/1",
+          "value": {
+            "ask": [
+              "reachable",
+              "hub",
+              "lab"
+            ],
+            "with": [
+              [
+                "authorized",
+                "lab"
+              ],
+              [
+                "located",
+                "folder",
+                "lab"
+              ]
+            ]
+          },
+          "context": 1389895300,
+          "x-awlp-session": 1389895297
+        }
+      }
+    },
+    {
+      "clip": "reply",
+      "message": {
+        "version": 1,
+        "id": 1389895302,
+        "kind": "ack",
+        "fields": {
+          "context": 1389895301,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "premise:0",
+              "premise:1",
+              "private-open",
+              "private-route"
+            ]
+          },
+          "x-awlp-session": 1389895297
+        }
+      }
+    }
+  ]
+}

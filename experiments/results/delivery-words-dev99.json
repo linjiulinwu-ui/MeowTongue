@@ -1,0 +1,500 @@
+{
+  "version": "0.2.0.dev99",
+  "date": "2026-12-04",
+  "seed": null,
+  "model": "independent local AWLP reference receiver",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "runs/language-dev99/verify_delivery_words.py"
+  ],
+  "words": {
+    "错写地址": "oewn-00993057-v",
+    "送错地址": "oewn-01441222-v"
+  },
+  "question": {
+    "decoded": {
+      "version": 1,
+      "id": 9901,
+      "kind": "request",
+      "fields": {
+        "action": "open.language/1",
+        "value": {
+          "act": "ask",
+          "ask": [
+            "and",
+            [
+              "instance_of",
+              "甲包裹填单",
+              "oewn-00993057-v"
+            ],
+            [
+              "happens",
+              "甲包裹填单"
+            ],
+            [
+              "patient_of",
+              "甲包裹",
+              "甲包裹填单"
+            ],
+            [
+              "instance_of",
+              "甲包裹递交",
+              "oewn-01441222-v"
+            ],
+            [
+              "happens",
+              "甲包裹递交"
+            ],
+            [
+              "patient_of",
+              "甲包裹",
+              "甲包裹递交"
+            ],
+            [
+              "before",
+              "甲包裹填单",
+              "甲包裹递交"
+            ]
+          ]
+        },
+        "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+      }
+    },
+    "canonical_packet_bytes": 357,
+    "original_speed_seconds": 196.02,
+    "sha256": "f81a7df70e76e33f41c2cc63d4ebab97288a238630d03635b224950090d56f94"
+  },
+  "trials": {
+    "both-actions-observed": {
+      "expected": "true",
+      "receiver_facts": [
+        {
+          "id": "record:1",
+          "literal": [
+            "instance_of",
+            "甲包裹填单",
+            "oewn-00993057-v"
+          ]
+        },
+        {
+          "id": "record:2",
+          "literal": [
+            "happens",
+            "甲包裹填单"
+          ]
+        },
+        {
+          "id": "record:3",
+          "literal": [
+            "patient_of",
+            "甲包裹",
+            "甲包裹填单"
+          ]
+        },
+        {
+          "id": "record:4",
+          "literal": [
+            "instance_of",
+            "甲包裹递交",
+            "oewn-01441222-v"
+          ]
+        },
+        {
+          "id": "record:5",
+          "literal": [
+            "happens",
+            "甲包裹递交"
+          ]
+        },
+        {
+          "id": "record:6",
+          "literal": [
+            "patient_of",
+            "甲包裹",
+            "甲包裹递交"
+          ]
+        },
+        {
+          "id": "record:7",
+          "literal": [
+            "before",
+            "甲包裹填单",
+            "甲包裹递交"
+          ]
+        }
+      ],
+      "reply": {
+        "decoded": {
+          "version": 1,
+          "id": 1766005471,
+          "kind": "ack",
+          "fields": {
+            "context": 9901,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "record:1",
+                "record:2",
+                "record:3",
+                "record:4",
+                "record:5",
+                "record:6",
+                "record:7"
+              ]
+            }
+          }
+        },
+        "canonical_packet_bytes": 113,
+        "original_speed_seconds": 48.18,
+        "sha256": "b8c5a381f74c023811abe492f0ff0373183080dd5662918ba82f9e364ba20cfc"
+      }
+    },
+    "only-misaddressing-observed": {
+      "expected": "unknown",
+      "receiver_facts": [
+        {
+          "id": "record:1",
+          "literal": [
+            "instance_of",
+            "甲包裹填单",
+            "oewn-00993057-v"
+          ]
+        },
+        {
+          "id": "record:2",
+          "literal": [
+            "happens",
+            "甲包裹填单"
+          ]
+        },
+        {
+          "id": "record:3",
+          "literal": [
+            "patient_of",
+            "甲包裹",
+            "甲包裹填单"
+          ]
+        }
+      ],
+      "reply": {
+        "decoded": {
+          "version": 1,
+          "id": 1799485507,
+          "kind": "ack",
+          "fields": {
+            "context": 9901,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "before",
+                  "甲包裹填单",
+                  "甲包裹递交"
+                ],
+                [
+                  "happens",
+                  "甲包裹递交"
+                ],
+                [
+                  "instance_of",
+                  "甲包裹递交",
+                  "oewn-01441222-v"
+                ],
+                [
+                  "patient_of",
+                  "甲包裹",
+                  "甲包裹递交"
+                ]
+              ]
+            }
+          }
+        },
+        "canonical_packet_bytes": 201,
+        "original_speed_seconds": 100.98,
+        "sha256": "8cd0015d9e84dac0a90b6d496e967c191c3a20b621cc1c8c7ec7d8b926068a25"
+      }
+    },
+    "different-parcel-misdelivered": {
+      "expected": "unknown",
+      "receiver_facts": [
+        {
+          "id": "record:1",
+          "literal": [
+            "instance_of",
+            "甲包裹填单",
+            "oewn-00993057-v"
+          ]
+        },
+        {
+          "id": "record:2",
+          "literal": [
+            "happens",
+            "甲包裹填单"
+          ]
+        },
+        {
+          "id": "record:3",
+          "literal": [
+            "patient_of",
+            "甲包裹",
+            "甲包裹填单"
+          ]
+        },
+        {
+          "id": "record:4",
+          "literal": [
+            "instance_of",
+            "甲包裹递交",
+            "oewn-01441222-v"
+          ]
+        },
+        {
+          "id": "record:5",
+          "literal": [
+            "happens",
+            "甲包裹递交"
+          ]
+        },
+        {
+          "id": "record:6",
+          "literal": [
+            "patient_of",
+            "乙包裹",
+            "甲包裹递交"
+          ]
+        },
+        {
+          "id": "record:7",
+          "literal": [
+            "before",
+            "甲包裹填单",
+            "甲包裹递交"
+          ]
+        }
+      ],
+      "reply": {
+        "decoded": {
+          "version": 1,
+          "id": 1480836178,
+          "kind": "ack",
+          "fields": {
+            "context": 9901,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "patient_of",
+                  "甲包裹",
+                  "甲包裹递交"
+                ]
+              ]
+            }
+          }
+        },
+        "canonical_packet_bytes": 91,
+        "original_speed_seconds": 50.82,
+        "sha256": "e82d202319542b1c7b3026f6ec429b4b3997765d7a16c5f58bff5acaad7098e6"
+      }
+    },
+    "address-corrected-before-delivery": {
+      "expected": "false",
+      "receiver_facts": [
+        {
+          "id": "record:1",
+          "literal": [
+            "instance_of",
+            "甲包裹填单",
+            "oewn-00993057-v"
+          ]
+        },
+        {
+          "id": "record:2",
+          "literal": [
+            "happens",
+            "甲包裹填单"
+          ]
+        },
+        {
+          "id": "record:3",
+          "literal": [
+            "patient_of",
+            "甲包裹",
+            "甲包裹填单"
+          ]
+        },
+        {
+          "id": "record:4",
+          "literal": [
+            "happens",
+            "甲包裹递交"
+          ]
+        },
+        {
+          "id": "record:5",
+          "literal": [
+            "patient_of",
+            "甲包裹",
+            "甲包裹递交"
+          ]
+        },
+        {
+          "id": "record:6",
+          "literal": [
+            "not",
+            [
+              "instance_of",
+              "甲包裹递交",
+              "oewn-01441222-v"
+            ]
+          ]
+        },
+        {
+          "id": "record:7",
+          "literal": [
+            "before",
+            "甲包裹填单",
+            "甲包裹递交"
+          ]
+        },
+        {
+          "id": "record:8",
+          "literal": [
+            "happens",
+            "甲包裹更正地址"
+          ]
+        },
+        {
+          "id": "record:9",
+          "literal": [
+            "before",
+            "甲包裹更正地址",
+            "甲包裹递交"
+          ]
+        }
+      ],
+      "reply": {
+        "decoded": {
+          "version": 1,
+          "id": 1828459041,
+          "kind": "ack",
+          "fields": {
+            "context": 9901,
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "record:6"
+              ]
+            }
+          }
+        },
+        "canonical_packet_bytes": 60,
+        "original_speed_seconds": 24.42,
+        "sha256": "9ba35f14049f8c3c2c568d02da262cae6e1d4ea91cf91993f855b8404d71fd6f"
+      }
+    },
+    "disputed-delivery": {
+      "expected": "both",
+      "receiver_facts": [
+        {
+          "id": "record:1",
+          "literal": [
+            "instance_of",
+            "甲包裹填单",
+            "oewn-00993057-v"
+          ]
+        },
+        {
+          "id": "record:2",
+          "literal": [
+            "happens",
+            "甲包裹填单"
+          ]
+        },
+        {
+          "id": "record:3",
+          "literal": [
+            "patient_of",
+            "甲包裹",
+            "甲包裹填单"
+          ]
+        },
+        {
+          "id": "record:4",
+          "literal": [
+            "instance_of",
+            "甲包裹递交",
+            "oewn-01441222-v"
+          ]
+        },
+        {
+          "id": "record:5",
+          "literal": [
+            "happens",
+            "甲包裹递交"
+          ]
+        },
+        {
+          "id": "record:6",
+          "literal": [
+            "patient_of",
+            "甲包裹",
+            "甲包裹递交"
+          ]
+        },
+        {
+          "id": "record:7",
+          "literal": [
+            "before",
+            "甲包裹填单",
+            "甲包裹递交"
+          ]
+        },
+        {
+          "id": "record:8",
+          "literal": [
+            "not",
+            [
+              "instance_of",
+              "甲包裹递交",
+              "oewn-01441222-v"
+            ]
+          ]
+        }
+      ],
+      "reply": {
+        "decoded": {
+          "version": 1,
+          "id": 4006510464,
+          "kind": "ack",
+          "fields": {
+            "context": 9901,
+            "state": "both",
+            "value": {
+              "state": "both",
+              "support": [
+                "record:1",
+                "record:2",
+                "record:3",
+                "record:4",
+                "record:5",
+                "record:6",
+                "record:7"
+              ],
+              "refute": [
+                "record:8"
+              ]
+            }
+          }
+        },
+        "canonical_packet_bytes": 130,
+        "original_speed_seconds": 50.82,
+        "sha256": "734f2f454b84f3fac261022fe8cf65aef6548916addaeab84795a2e8642ee1b4"
+      }
+    }
+  }
+}

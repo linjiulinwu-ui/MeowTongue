@@ -1,0 +1,724 @@
+{
+  "work_version": "dev73",
+  "runtime_version": "0.2.0.dev73",
+  "generated_at": "2026-12-02T13:49:58.180630+00:00",
+  "seed": null,
+  "engine": "local reference engine over constructed evidence fixtures",
+  "corpus_sha256": "894b49179e04033348b25b33c14fb091b3e8024f365bef9da3eb0a8a3e50909c",
+  "source_archive_canonical_sha256": "3bac203f6c249c75e1b22b27c8adc5893c8d5643ce8e0f79eac1b51a96896d25",
+  "command": "python runs/language-dev73/logic-review/screen_more_cases.py",
+  "provisionally_recommended": [
+    "07-08"
+  ],
+  "score_increase": 0,
+  "reviewed": [
+    {
+      "id": "01-01",
+      "text": "小林已经到了会议室。",
+      "prior": "有损",
+      "decision": "待核对事件定位",
+      "available": "用抵达 OEWN 动作、happens、agent_of 表示小林已经执行一次抵达。",
+      "missing": "主体当前位于会议室不能表示实际到达；抵达事件所处地点不能由通用 located 自动构成动作的目的地。若绑定被明确设为抵达终点，可重审。",
+      "counterexample": "小林抵达的是一楼门厅；另一件事发生在会议室。也可能抵达过会议室之后已经离开。"
+    },
+    {
+      "id": "04-11",
+      "text": "谁批准了这笔支出？",
+      "prior": "降格",
+      "decision": "否决开放问句闭域化",
+      "available": "用审批动作和同事件 agent_of、patient_of 区分实际审批与权限。bind 可返回完整名册内的匹配人。",
+      "missing": "原句没有审批人完整候选名册，一个人的审批权限也不能推出他真正批准。",
+      "counterexample": "甲具有审批权，域外乙才实际批准本笔支出。只收到甲的候选名单不能回答无人批准。"
+    },
+    {
+      "id": "04-20",
+      "text": "这两份里只有后者是真的。",
+      "prior": "降格",
+      "decision": "需先解指代和何谓真",
+      "available": "若两份材料和对应真值命题均由上下文提供，恰可用前者的显式反证与后者的正证。二元合取无需另设计数范围。",
+      "missing": "语料没有两份材料的正序 ID，也没有说明文件真伪还是内容命题真假。不能用只有后者具正证来代替前者的反证。",
+      "counterexample": "后者确有正证，前者没有证据。另一个反例是真实文件载有错误内容。"
+    },
+    {
+      "id": "05-03",
+      "text": "队列里有六条失败消息。",
+      "prior": "降格",
+      "decision": "否决封闭队列快照代替全量",
+      "available": "member_of、失败状态和 count.exactly 可统计双方约定的一组消息。",
+      "missing": "原句未指定候选消息清单或快照识别，也未给出失败状态依据是传输、处理还是交付。",
+      "counterexample": "截断日志中有六条失败消息，后面还有第七条；六条失败任务也未必对应六条消息。"
+    },
+    {
+      "id": "06-05",
+      "text": "读数在加热结束三分钟后取得。",
+      "prior": "有损",
+      "decision": "可复用算术，缺开放量值联结",
+      "available": "对结束时刻与采集时刻做严格 180 秒比较；ends_at、occurs_at 区分实际和排定。",
+      "missing": "两个具体时间不在冻结原句里。现有公式需要给定两值，或绑定双方共享的有限候选范围；原句没有这一额外先决条件。",
+      "counterexample": "实际只相隔 179 秒仍满足普通 before；安排在结束 180 秒后且实际迟到，也不满足原陈述。"
+    },
+    {
+      "id": "06-10",
+      "text": "测量误差低于百分之一吗？",
+      "prior": "降格",
+      "decision": "可复用量值比较，缺开放取得量值",
+      "available": "同一误差属性以相同百分比尺度编码后，可用 lt 对已知读数做严格比较。",
+      "missing": "需要被查询测量的身份和适用误差指标；原句没给读数及其有限取值范围。不能预填恰好 1% 作为被测误差。",
+      "counterexample": "测得 1% 等于阈值，不能用小于等于；测量甲低于 1% 而所指测量乙超过 1%。"
+    },
+    {
+      "id": "07-03",
+      "text": "篮子里有八个土豆。",
+      "prior": "有损",
+      "decision": "否决未经约定的计数全集",
+      "available": "在双方确认的有限物件名册上，count.exactly 可以同时约束土豆类别和同一篮子的包含关系。",
+      "missing": "封闭名册须与篮子实际相关对象完整对应，语料并未给出这种外部约定。",
+      "counterexample": "清单中八个土豆都满足，实际篮子里还有未录入的第九个。"
+    },
+    {
+      "id": "07-08",
+      "text": "请把葱切碎。",
+      "prior": "降格",
+      "decision": "首选精确候选，待独立语义复核",
+      "available": "共享 OEWN 动词 oewn-01563365-v 明确 cut into small pieces；request 目标中的事件发生、同事件受事和类型均可现有公开语法表达。葱按原句指当前做菜语境中的原料。",
+      "missing": "此候选使用开放词义 ID，未因此新增固定词。原句暗含受话方执行，由请求接收端承担这一语用角色；有独立评审后再决定计分。",
+      "counterexample": "切成大块、反复剁击但没切小，或切碎的是蒜而葱只切块，均不能满足目标。请求也不会自动报告切碎已经发生。"
+    },
+    {
+      "id": "08-08",
+      "text": "请把答案写在第二页。",
+      "prior": "有损",
+      "decision": "待验证书写落点约束",
+      "available": "可以用书写动作和结果、空间关系表达草拟目标。",
+      "missing": "现有 located 任意对象位置不足以建立该答案以书面方式落在这份材料第二页；结果和页必须被同一书写动作绑定，同时保留书面媒介。",
+      "counterexample": "答案写在第一页，口头提示第二页；或题目印在第二页，受话人把答案念出来。"
+    },
+    {
+      "id": "10-11",
+      "text": "谁负责修排水沟？",
+      "prior": "有损",
+      "decision": "否决开放问句闭域化",
+      "available": "responsible_for 可表达谁负责修沟这一已命名职责；bind 可以枚举指定候选人。",
+      "missing": "原句不限制人员范围，不应把指定候选人空集当成无人负责。实际修理者与责任人也不是同一公开关系。",
+      "counterexample": "甲负责且安排乙实际维修，检索面只包含乙；不能报告乙负责或无人负责。"
+    },
+    {
+      "id": "11-08",
+      "text": "请把湿毛巾挂起来。",
+      "prior": "有损",
+      "decision": "先表达按潮湿条件辨认受事",
+      "available": "现有悬挂词义可编码动作，wet 记录湿度状态，patient_of 绑定受事。",
+      "missing": "潮湿在原句作为名词短语的识别限制。把 wet 写进 when 改成命令生效条件；写进 goal 又会要求完成时仍湿。若场景中已确认唯一目标，动作部分可以执行。",
+      "counterexample": "干、湿两条毛巾同在。挂了干毛巾不合请求；原先湿的毛巾挂好后晾干，仍算完成。"
+    }
+  ],
+  "runs": {
+    "07-08": {
+      "request": {
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "request",
+            "goal": [
+              "and",
+              [
+                "happens",
+                "切碎葱的目标事件"
+              ],
+              [
+                "instance_of",
+                "切碎葱的目标事件",
+                "oewn-01563365-v"
+              ],
+              [
+                "patient_of",
+                "葱",
+                "切碎葱的目标事件"
+              ]
+            ]
+          },
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        },
+        "id": 73,
+        "kind": "request",
+        "version": 1
+      },
+      "goal_question_for_audit": {
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "and",
+              [
+                "happens",
+                "切碎葱的目标事件"
+              ],
+              [
+                "instance_of",
+                "切碎葱的目标事件",
+                "oewn-01563365-v"
+              ],
+              [
+                "patient_of",
+                "葱",
+                "切碎葱的目标事件"
+              ]
+            ]
+          },
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        },
+        "id": 73,
+        "kind": "request",
+        "version": 1
+      },
+      "cases": {
+        "right_kind_and_patient": {
+          "facts": [
+            [
+              "happens",
+              "切碎葱的目标事件"
+            ],
+            [
+              "instance_of",
+              "切碎葱的目标事件",
+              "oewn-01563365-v"
+            ],
+            [
+              "patient_of",
+              "葱",
+              "切碎葱的目标事件"
+            ]
+          ],
+          "request": {
+            "kind": "ack",
+            "context": 73,
+            "state": "received",
+            "value": {
+              "act": "request"
+            }
+          },
+          "verify_goal": {
+            "kind": "ack",
+            "context": 73,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "local_0",
+                "local_1",
+                "local_2"
+              ]
+            }
+          },
+          "expected": "true"
+        },
+        "type_unspecified": {
+          "facts": [
+            [
+              "happens",
+              "切碎葱的目标事件"
+            ],
+            [
+              "instance_of",
+              "切碎葱的目标事件",
+              "oewn-01258531-v"
+            ],
+            [
+              "patient_of",
+              "葱",
+              "切碎葱的目标事件"
+            ]
+          ],
+          "request": {
+            "kind": "ack",
+            "context": 73,
+            "state": "received",
+            "value": {
+              "act": "request"
+            }
+          },
+          "verify_goal": {
+            "kind": "ack",
+            "context": 73,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "instance_of",
+                  "切碎葱的目标事件",
+                  "oewn-01563365-v"
+                ]
+              ]
+            }
+          },
+          "expected": "unknown"
+        },
+        "cut_into_large_pieces": {
+          "facts": [
+            [
+              "happens",
+              "切碎葱的目标事件"
+            ],
+            [
+              "instance_of",
+              "切碎葱的目标事件",
+              "oewn-01258531-v"
+            ],
+            [
+              "patient_of",
+              "葱",
+              "切碎葱的目标事件"
+            ],
+            [
+              "not",
+              [
+                "instance_of",
+                "切碎葱的目标事件",
+                "oewn-01563365-v"
+              ]
+            ]
+          ],
+          "request": {
+            "kind": "ack",
+            "context": 73,
+            "state": "received",
+            "value": {
+              "act": "request"
+            }
+          },
+          "verify_goal": {
+            "kind": "ack",
+            "context": 73,
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "local_3"
+              ]
+            }
+          },
+          "expected": "false"
+        },
+        "minced_a_different_patient": {
+          "facts": [
+            [
+              "happens",
+              "切碎葱的目标事件"
+            ],
+            [
+              "instance_of",
+              "切碎葱的目标事件",
+              "oewn-01563365-v"
+            ],
+            [
+              "patient_of",
+              "蒜",
+              "切碎葱的目标事件"
+            ],
+            [
+              "not",
+              [
+                "patient_of",
+                "葱",
+                "切碎葱的目标事件"
+              ]
+            ]
+          ],
+          "request": {
+            "kind": "ack",
+            "context": 73,
+            "state": "received",
+            "value": {
+              "act": "request"
+            }
+          },
+          "verify_goal": {
+            "kind": "ack",
+            "context": 73,
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "local_3"
+              ]
+            }
+          },
+          "expected": "false"
+        },
+        "classification_conflict": {
+          "facts": [
+            [
+              "happens",
+              "切碎葱的目标事件"
+            ],
+            [
+              "instance_of",
+              "切碎葱的目标事件",
+              "oewn-01563365-v"
+            ],
+            [
+              "patient_of",
+              "葱",
+              "切碎葱的目标事件"
+            ],
+            [
+              "not",
+              [
+                "instance_of",
+                "切碎葱的目标事件",
+                "oewn-01563365-v"
+              ]
+            ]
+          ],
+          "request": {
+            "kind": "ack",
+            "context": 73,
+            "state": "received",
+            "value": {
+              "act": "request"
+            }
+          },
+          "verify_goal": {
+            "kind": "ack",
+            "context": 73,
+            "state": "both",
+            "value": {
+              "state": "both",
+              "support": [
+                "local_0",
+                "local_1",
+                "local_2"
+              ],
+              "refute": [
+                "local_3"
+              ]
+            }
+          },
+          "expected": "both"
+        },
+        "not_yet_done": {
+          "facts": [],
+          "request": {
+            "kind": "ack",
+            "context": 73,
+            "state": "received",
+            "value": {
+              "act": "request"
+            }
+          },
+          "verify_goal": {
+            "kind": "ack",
+            "context": 73,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "happens",
+                  "切碎葱的目标事件"
+                ],
+                [
+                  "instance_of",
+                  "切碎葱的目标事件",
+                  "oewn-01563365-v"
+                ],
+                [
+                  "patient_of",
+                  "葱",
+                  "切碎葱的目标事件"
+                ]
+              ]
+            }
+          },
+          "expected": "unknown"
+        }
+      }
+    },
+    "06-05": {
+      "bounded_question": {
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "exists",
+              {
+                "?end": "seconds",
+                "?get": "seconds"
+              },
+              [
+                "and",
+                [
+                  "ends_at",
+                  "加热",
+                  "?end"
+                ],
+                [
+                  "occurs_at",
+                  "取读数",
+                  "?get"
+                ],
+                [
+                  "eq",
+                  [
+                    "sub",
+                    "?get",
+                    "?end"
+                  ],
+                  180
+                ]
+              ]
+            ]
+          },
+          "x-awlp-domains": "7b795bc2821b53ddfc9a9af760a34452",
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        },
+        "id": 73,
+        "kind": "request",
+        "version": 1
+      },
+      "period": {
+        "seconds": [
+          1000,
+          1179,
+          1180,
+          1181
+        ]
+      },
+      "traces": {
+        "1179": {
+          "facts": [
+            [
+              "ends_at",
+              "加热",
+              1000
+            ],
+            [
+              "not",
+              [
+                "ends_at",
+                "加热",
+                1179
+              ]
+            ],
+            [
+              "not",
+              [
+                "ends_at",
+                "加热",
+                1180
+              ]
+            ],
+            [
+              "not",
+              [
+                "ends_at",
+                "加热",
+                1181
+              ]
+            ],
+            [
+              "not",
+              [
+                "occurs_at",
+                "取读数",
+                1000
+              ]
+            ],
+            [
+              "occurs_at",
+              "取读数",
+              1179
+            ],
+            [
+              "not",
+              [
+                "occurs_at",
+                "取读数",
+                1180
+              ]
+            ],
+            [
+              "not",
+              [
+                "occurs_at",
+                "取读数",
+                1181
+              ]
+            ]
+          ],
+          "received": {
+            "kind": "ack",
+            "context": 73,
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "local_1",
+                "local_2",
+                "local_3",
+                "local_4",
+                "local_6",
+                "local_7"
+              ]
+            }
+          }
+        },
+        "1180": {
+          "facts": [
+            [
+              "ends_at",
+              "加热",
+              1000
+            ],
+            [
+              "not",
+              [
+                "ends_at",
+                "加热",
+                1179
+              ]
+            ],
+            [
+              "not",
+              [
+                "ends_at",
+                "加热",
+                1180
+              ]
+            ],
+            [
+              "not",
+              [
+                "ends_at",
+                "加热",
+                1181
+              ]
+            ],
+            [
+              "not",
+              [
+                "occurs_at",
+                "取读数",
+                1000
+              ]
+            ],
+            [
+              "not",
+              [
+                "occurs_at",
+                "取读数",
+                1179
+              ]
+            ],
+            [
+              "occurs_at",
+              "取读数",
+              1180
+            ],
+            [
+              "not",
+              [
+                "occurs_at",
+                "取读数",
+                1181
+              ]
+            ]
+          ],
+          "received": {
+            "kind": "ack",
+            "context": 73,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "local_0",
+                "local_6"
+              ]
+            }
+          }
+        },
+        "1181": {
+          "facts": [
+            [
+              "ends_at",
+              "加热",
+              1000
+            ],
+            [
+              "not",
+              [
+                "ends_at",
+                "加热",
+                1179
+              ]
+            ],
+            [
+              "not",
+              [
+                "ends_at",
+                "加热",
+                1180
+              ]
+            ],
+            [
+              "not",
+              [
+                "ends_at",
+                "加热",
+                1181
+              ]
+            ],
+            [
+              "not",
+              [
+                "occurs_at",
+                "取读数",
+                1000
+              ]
+            ],
+            [
+              "not",
+              [
+                "occurs_at",
+                "取读数",
+                1179
+              ]
+            ],
+            [
+              "not",
+              [
+                "occurs_at",
+                "取读数",
+                1180
+              ]
+            ],
+            [
+              "occurs_at",
+              "取读数",
+              1181
+            ]
+          ],
+          "received": {
+            "kind": "ack",
+            "context": 73,
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "local_1",
+                "local_2",
+                "local_3",
+                "local_4",
+                "local_5",
+                "local_6"
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

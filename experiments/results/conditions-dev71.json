@@ -1,0 +1,634 @@
+{
+  "version": "0.2.0.dev71",
+  "date": "2026-12-02",
+  "seed": null,
+  "model": "local AWLP reference engine",
+  "policy": {
+    "if": [
+      "available",
+      "?item"
+    ],
+    "then": [
+      "ready",
+      "?item",
+      "出库"
+    ],
+    "bind": {
+      "?item": "items"
+    }
+  },
+  "command": [
+    "python",
+    "examples/language/condition_demo.py"
+  ],
+  "cases": {
+    "diagnostic_rows": {
+      "mode": "rows",
+      "expected": {
+        "甲": "true",
+        "乙": "both",
+        "丙": "unknown",
+        "丁": "unknown",
+        "戊": "false",
+        "己": "false"
+      },
+      "receiver_knowledge": {
+        "domains": {
+          "items": [
+            "甲",
+            "乙",
+            "丙",
+            "丁",
+            "戊",
+            "己"
+          ]
+        },
+        "facts": [
+          {
+            "id": "obs:0",
+            "literal": [
+              "available",
+              "甲"
+            ]
+          },
+          {
+            "id": "obs:1",
+            "literal": [
+              "not",
+              [
+                "ready",
+                "甲",
+                "出库"
+              ]
+            ]
+          },
+          {
+            "id": "obs:2",
+            "literal": [
+              "available",
+              "乙"
+            ]
+          },
+          {
+            "id": "obs:3",
+            "literal": [
+              "ready",
+              "乙",
+              "出库"
+            ]
+          },
+          {
+            "id": "obs:4",
+            "literal": [
+              "not",
+              [
+                "ready",
+                "乙",
+                "出库"
+              ]
+            ]
+          },
+          {
+            "id": "obs:5",
+            "literal": [
+              "available",
+              "丙"
+            ]
+          },
+          {
+            "id": "obs:6",
+            "literal": [
+              "not",
+              [
+                "ready",
+                "丁",
+                "出库"
+              ]
+            ]
+          },
+          {
+            "id": "obs:7",
+            "literal": [
+              "not",
+              [
+                "available",
+                "戊"
+              ]
+            ]
+          },
+          {
+            "id": "obs:8",
+            "literal": [
+              "ready",
+              "己",
+              "出库"
+            ]
+          }
+        ]
+      },
+      "question": {
+        "packet": {
+          "version": 1,
+          "id": 71,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "available",
+                  "?item"
+                ],
+                [
+                  "not",
+                  [
+                    "ready",
+                    "?item",
+                    "出库"
+                  ]
+                ]
+              ],
+              "bind": {
+                "?item": "items"
+              }
+            },
+            "x-awlp-domains": "16abe5a387a27863c29e3f5b5f7a1413",
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "wav_sha256": "e02379860d3ca8eda89e0e2e203bbed6d3e29cc2d7930d0ae710425770469b5e",
+        "canonical_packet_bytes": 209,
+        "original_speed_seconds": 174.9,
+        "semantic_acts": 1,
+        "model_tokens": null
+      },
+      "reply": {
+        "packet": {
+          "version": 1,
+          "id": 3052451860,
+          "kind": "ack",
+          "fields": {
+            "context": 71,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "obs:0",
+                    "obs:1"
+                  ],
+                  "bind": {
+                    "?item": "甲"
+                  }
+                },
+                {
+                  "state": "both",
+                  "support": [
+                    "obs:2",
+                    "obs:4"
+                  ],
+                  "refute": [
+                    "obs:3"
+                  ],
+                  "bind": {
+                    "?item": "乙"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "ready",
+                      "丙",
+                      "出库"
+                    ]
+                  ],
+                  "bind": {
+                    "?item": "丙"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "available",
+                      "丁"
+                    ]
+                  ],
+                  "bind": {
+                    "?item": "丁"
+                  }
+                },
+                {
+                  "state": "false",
+                  "refute": [
+                    "obs:7"
+                  ],
+                  "bind": {
+                    "?item": "戊"
+                  }
+                },
+                {
+                  "state": "false",
+                  "refute": [
+                    "obs:8"
+                  ],
+                  "bind": {
+                    "?item": "己"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "wav_sha256": "19dd2a39fbec9f8b15acbaa6c83335d48bb8d8ae04c4081cb45becd3021108bb",
+        "canonical_packet_bytes": 343,
+        "original_speed_seconds": 106.26,
+        "semantic_acts": 1,
+        "model_tokens": null
+      }
+    },
+    "unresolved": {
+      "mode": "any",
+      "expected": "unknown",
+      "receiver_knowledge": {
+        "domains": {
+          "items": [
+            "甲"
+          ]
+        },
+        "facts": [
+          {
+            "id": "obs:0",
+            "literal": [
+              "available",
+              "甲"
+            ]
+          }
+        ]
+      },
+      "question": {
+        "packet": {
+          "version": 1,
+          "id": 71,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "exists",
+                {
+                  "?item": "items"
+                },
+                [
+                  "and",
+                  [
+                    "available",
+                    "?item"
+                  ],
+                  [
+                    "not",
+                    [
+                      "ready",
+                      "?item",
+                      "出库"
+                    ]
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-domains": "3f8dc6a5ef291d91fe75c54f98a5155c",
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "wav_sha256": "615b80c243423b84f20301e501aabc0f8a8fde3e4899a965b4c9ee9208a380c2",
+        "canonical_packet_bytes": 212,
+        "original_speed_seconds": 174.9,
+        "semantic_acts": 1,
+        "model_tokens": null
+      },
+      "reply": {
+        "packet": {
+          "version": 1,
+          "id": 2860590582,
+          "kind": "ack",
+          "fields": {
+            "context": 71,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "ready",
+                  "甲",
+                  "出库"
+                ]
+              ]
+            }
+          }
+        },
+        "wav_sha256": "75c89c6f223a5a64e74a79962bbb0b5526d483c64ab64ceff52f5d6bd782ea46",
+        "canonical_packet_bytes": 69,
+        "original_speed_seconds": 27.06,
+        "semantic_acts": 1,
+        "model_tokens": null
+      }
+    },
+    "clear": {
+      "mode": "any",
+      "expected": "false",
+      "receiver_knowledge": {
+        "domains": {
+          "items": [
+            "甲"
+          ]
+        },
+        "facts": [
+          {
+            "id": "obs:0",
+            "literal": [
+              "available",
+              "甲"
+            ]
+          },
+          {
+            "id": "obs:1",
+            "literal": [
+              "ready",
+              "甲",
+              "出库"
+            ]
+          }
+        ]
+      },
+      "question": {
+        "packet": {
+          "version": 1,
+          "id": 71,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "exists",
+                {
+                  "?item": "items"
+                },
+                [
+                  "and",
+                  [
+                    "available",
+                    "?item"
+                  ],
+                  [
+                    "not",
+                    [
+                      "ready",
+                      "?item",
+                      "出库"
+                    ]
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-domains": "3f8dc6a5ef291d91fe75c54f98a5155c",
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "wav_sha256": "615b80c243423b84f20301e501aabc0f8a8fde3e4899a965b4c9ee9208a380c2",
+        "canonical_packet_bytes": 212,
+        "original_speed_seconds": 174.9,
+        "semantic_acts": 1,
+        "model_tokens": null
+      },
+      "reply": {
+        "packet": {
+          "version": 1,
+          "id": 2712730183,
+          "kind": "ack",
+          "fields": {
+            "context": 71,
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "obs:1"
+              ]
+            }
+          }
+        },
+        "wav_sha256": "d98eeb782a430254e6b399a3e186f4032ced61d96bb983f1dde7c2cf21b69150",
+        "canonical_packet_bytes": 55,
+        "original_speed_seconds": 21.78,
+        "semantic_acts": 1,
+        "model_tokens": null
+      }
+    },
+    "violation": {
+      "mode": "any",
+      "expected": "true",
+      "receiver_knowledge": {
+        "domains": {
+          "items": [
+            "甲"
+          ]
+        },
+        "facts": [
+          {
+            "id": "obs:0",
+            "literal": [
+              "available",
+              "甲"
+            ]
+          },
+          {
+            "id": "obs:1",
+            "literal": [
+              "not",
+              [
+                "ready",
+                "甲",
+                "出库"
+              ]
+            ]
+          }
+        ]
+      },
+      "question": {
+        "packet": {
+          "version": 1,
+          "id": 71,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "exists",
+                {
+                  "?item": "items"
+                },
+                [
+                  "and",
+                  [
+                    "available",
+                    "?item"
+                  ],
+                  [
+                    "not",
+                    [
+                      "ready",
+                      "?item",
+                      "出库"
+                    ]
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-domains": "3f8dc6a5ef291d91fe75c54f98a5155c",
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "wav_sha256": "615b80c243423b84f20301e501aabc0f8a8fde3e4899a965b4c9ee9208a380c2",
+        "canonical_packet_bytes": 212,
+        "original_speed_seconds": 174.9,
+        "semantic_acts": 1,
+        "model_tokens": null
+      },
+      "reply": {
+        "packet": {
+          "version": 1,
+          "id": 2539693509,
+          "kind": "ack",
+          "fields": {
+            "context": 71,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "obs:0",
+                "obs:1"
+              ]
+            }
+          }
+        },
+        "wav_sha256": "4e200f039d4bcf48e4e64139d28f0865188eb080f190d36496bc72cc3961f471",
+        "canonical_packet_bytes": 60,
+        "original_speed_seconds": 27.06,
+        "semantic_acts": 1,
+        "model_tokens": null
+      }
+    },
+    "contested": {
+      "mode": "any",
+      "expected": "both",
+      "receiver_knowledge": {
+        "domains": {
+          "items": [
+            "甲"
+          ]
+        },
+        "facts": [
+          {
+            "id": "obs:0",
+            "literal": [
+              "available",
+              "甲"
+            ]
+          },
+          {
+            "id": "obs:1",
+            "literal": [
+              "ready",
+              "甲",
+              "出库"
+            ]
+          },
+          {
+            "id": "obs:2",
+            "literal": [
+              "not",
+              [
+                "ready",
+                "甲",
+                "出库"
+              ]
+            ]
+          }
+        ]
+      },
+      "question": {
+        "packet": {
+          "version": 1,
+          "id": 71,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "exists",
+                {
+                  "?item": "items"
+                },
+                [
+                  "and",
+                  [
+                    "available",
+                    "?item"
+                  ],
+                  [
+                    "not",
+                    [
+                      "ready",
+                      "?item",
+                      "出库"
+                    ]
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-domains": "3f8dc6a5ef291d91fe75c54f98a5155c",
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "wav_sha256": "615b80c243423b84f20301e501aabc0f8a8fde3e4899a965b4c9ee9208a380c2",
+        "canonical_packet_bytes": 212,
+        "original_speed_seconds": 174.9,
+        "semantic_acts": 1,
+        "model_tokens": null
+      },
+      "reply": {
+        "packet": {
+          "version": 1,
+          "id": 3494153151,
+          "kind": "ack",
+          "fields": {
+            "context": 71,
+            "state": "both",
+            "value": {
+              "state": "both",
+              "support": [
+                "obs:0",
+                "obs:2"
+              ],
+              "refute": [
+                "obs:1"
+              ]
+            }
+          }
+        },
+        "wav_sha256": "3b9aac8b8cfc756404a51fcf0872c6f4e5933b647f7821a72744cf1f87eda169",
+        "canonical_packet_bytes": 74,
+        "original_speed_seconds": 34.98,
+        "semantic_acts": 1,
+        "model_tokens": null
+      }
+    }
+  }
+}

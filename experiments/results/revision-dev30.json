@@ -1,0 +1,420 @@
+{
+  "carrier": "rhythmic-meow",
+  "scenario": "revision",
+  "reply_states": [
+    "ready",
+    "unknown",
+    "true",
+    "unknown",
+    "true",
+    "false",
+    "true",
+    "closed"
+  ],
+  "decoded_recorded_frames": 16,
+  "clarification_transmitted": false,
+  "events": [
+    {
+      "event": "send",
+      "message": {
+        "version": 1,
+        "id": 1707379706,
+        "kind": "hello",
+        "fields": {
+          "sender": "A",
+          "versions": [
+            2
+          ],
+          "action": "logic.dialogue/2",
+          "x-awlp-lexicon": "caacca3048ea884dff4054b36fffd64e",
+          "x-awlp-revision": 1,
+          "x-awlp-domain-names": [
+            "places"
+          ],
+          "x-awlp-domains": "785e2f07b9d7bd812a8768c6a7d39a0f"
+        }
+      }
+    },
+    {
+      "event": "reply",
+      "message": {
+        "version": 1,
+        "id": 4183997045,
+        "kind": "ack",
+        "fields": {
+          "context": 1707379706,
+          "x-awlp-session": 1707379706,
+          "x-awlp-revision": 1,
+          "state": "ready",
+          "x-awlp-lexicon": "caacca3048ea884dff4054b36fffd64e",
+          "x-awlp-domain-names": [
+            "places"
+          ],
+          "x-awlp-domains": "785e2f07b9d7bd812a8768c6a7d39a0f"
+        }
+      }
+    },
+    {
+      "event": "send",
+      "message": {
+        "version": 1,
+        "id": 425270644,
+        "kind": "request",
+        "fields": {
+          "context": 4183997045,
+          "x-awlp-session": 1707379706,
+          "action": "logic.dialogue.ask/1",
+          "value": {
+            "ask": [
+              "and",
+              [
+                "authorized",
+                "lab"
+              ],
+              [
+                "closed",
+                "lab"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    {
+      "event": "reply",
+      "message": {
+        "version": 1,
+        "id": 1416589273,
+        "kind": "ack",
+        "fields": {
+          "context": 425270644,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "authorized",
+                "lab"
+              ]
+            ]
+          },
+          "x-awlp-session": 1707379706
+        }
+      }
+    },
+    {
+      "event": "send",
+      "message": {
+        "version": 1,
+        "id": 171720403,
+        "kind": "request",
+        "fields": {
+          "context": 1416589273,
+          "x-awlp-session": 1707379706,
+          "action": "logic.dialogue.supply/2",
+          "value": [
+            [
+              "authorized",
+              "lab"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "event": "reply",
+      "message": {
+        "version": 1,
+        "id": 2667724492,
+        "kind": "ack",
+        "fields": {
+          "context": 171720403,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "premise:0",
+              "private-close"
+            ]
+          },
+          "x-awlp-session": 1707379706
+        }
+      }
+    },
+    {
+      "event": "send",
+      "message": {
+        "version": 1,
+        "id": 45929966,
+        "kind": "request",
+        "fields": {
+          "context": 2667724492,
+          "x-awlp-session": 1707379706,
+          "action": "logic.dialogue.revise/1",
+          "value": {
+            "remove": [
+              [
+                "authorized",
+                "lab"
+              ]
+            ],
+            "add": []
+          }
+        }
+      }
+    },
+    {
+      "event": "reply",
+      "message": {
+        "version": 1,
+        "id": 300502770,
+        "kind": "ack",
+        "fields": {
+          "context": 45929966,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "authorized",
+                "lab"
+              ]
+            ]
+          },
+          "x-awlp-session": 1707379706
+        }
+      }
+    },
+    {
+      "event": "send",
+      "message": {
+        "version": 1,
+        "id": 532253281,
+        "kind": "request",
+        "fields": {
+          "context": 300502770,
+          "x-awlp-session": 1707379706,
+          "action": "logic.dialogue.supply/2",
+          "value": [
+            [
+              "authorized",
+              "lab"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "event": "reply",
+      "message": {
+        "version": 1,
+        "id": 3262954266,
+        "kind": "ack",
+        "fields": {
+          "context": 532253281,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "premise:0",
+              "private-close"
+            ]
+          },
+          "x-awlp-session": 1707379706
+        }
+      }
+    },
+    {
+      "event": "send",
+      "message": {
+        "version": 1,
+        "id": 32927284,
+        "kind": "request",
+        "fields": {
+          "context": 3262954266,
+          "x-awlp-session": 1707379706,
+          "action": "logic.dialogue.revise/1",
+          "value": {
+            "remove": [
+              [
+                "authorized",
+                "lab"
+              ]
+            ],
+            "add": [
+              [
+                "not",
+                [
+                  "authorized",
+                  "lab"
+                ]
+              ]
+            ]
+          }
+        }
+      }
+    },
+    {
+      "event": "reply",
+      "message": {
+        "version": 1,
+        "id": 4101449847,
+        "kind": "ack",
+        "fields": {
+          "context": 32927284,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "premise:0"
+            ]
+          },
+          "x-awlp-session": 1707379706
+        }
+      }
+    },
+    {
+      "event": "send",
+      "message": {
+        "version": 1,
+        "id": 4060679134,
+        "kind": "request",
+        "fields": {
+          "context": 4101449847,
+          "x-awlp-session": 1707379706,
+          "action": "logic.dialogue.ask/1",
+          "value": {
+            "ask": [
+              "closed",
+              "lab"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "event": "reply",
+      "message": {
+        "version": 1,
+        "id": 532879056,
+        "kind": "ack",
+        "fields": {
+          "context": 4060679134,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "private-close"
+            ]
+          },
+          "x-awlp-session": 1707379706
+        }
+      }
+    },
+    {
+      "event": "send",
+      "message": {
+        "version": 1,
+        "id": 1118552462,
+        "kind": "close",
+        "fields": {
+          "context": 532879056,
+          "x-awlp-session": 1707379706
+        }
+      }
+    },
+    {
+      "event": "reply",
+      "message": {
+        "version": 1,
+        "id": 1075134472,
+        "kind": "ack",
+        "fields": {
+          "context": 1118552462,
+          "x-awlp-session": 1707379706,
+          "state": "closed"
+        }
+      }
+    }
+  ],
+  "withdrawal": {
+    "duration_seconds": 43.5,
+    "message": {
+      "version": 1,
+      "id": 45929966,
+      "kind": "request",
+      "fields": {
+        "context": 2667724492,
+        "x-awlp-session": 1707379706,
+        "action": "logic.dialogue.revise/1",
+        "value": {
+          "remove": [
+            [
+              "authorized",
+              "lab"
+            ]
+          ],
+          "add": []
+        }
+      }
+    }
+  },
+  "correction": {
+    "duration_seconds": 53.02,
+    "message": {
+      "version": 1,
+      "id": 32927284,
+      "kind": "request",
+      "fields": {
+        "context": 3262954266,
+        "x-awlp-session": 1707379706,
+        "action": "logic.dialogue.revise/1",
+        "value": {
+          "remove": [
+            [
+              "authorized",
+              "lab"
+            ]
+          ],
+          "add": [
+            [
+              "not",
+              [
+                "authorized",
+                "lab"
+              ]
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "tracks": {
+    "initiator": {
+      "seconds": 568.28,
+      "frames": 8
+    },
+    "responder": {
+      "seconds": 437.0,
+      "frames": 8
+    }
+  },
+  "environment": {
+    "platform": "Windows",
+    "python": "3.13.7",
+    "numpy": "2.2.6"
+  },
+  "channel": "local PCM pipes between independent processes",
+  "legacy_receiver": {
+    "initiator_version": "0.2.0.dev30",
+    "receiver_version": "0.2.0.dev29",
+    "reply_states": [
+      "ready",
+      "true",
+      "true",
+      "closed"
+    ],
+    "local_error": "revision-not-negotiated",
+    "revision_transmitted": false
+  }
+}

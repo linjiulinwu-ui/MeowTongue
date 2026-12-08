@@ -1,0 +1,152 @@
+{
+  "environment": {
+    "system": "Windows",
+    "python": "3.13.7"
+  },
+  "clean": {
+    "audio_seconds": 287.893,
+    "processing_seconds": 0.5182,
+    "recovered": [
+      {
+        "id": 143825571,
+        "start_seconds": 0.0,
+        "end_seconds": 28.91
+      },
+      {
+        "id": 1161997825,
+        "start_seconds": 29.24,
+        "end_seconds": 65.23
+      },
+      {
+        "id": 276376648,
+        "start_seconds": 65.57,
+        "end_seconds": 127.52
+      },
+      {
+        "id": 1003712881,
+        "start_seconds": 127.85,
+        "end_seconds": 166.2
+      },
+      {
+        "id": 3273758264,
+        "start_seconds": 166.53,
+        "end_seconds": 200.16
+      },
+      {
+        "id": 1161299397,
+        "start_seconds": 200.5,
+        "end_seconds": 243.57
+      },
+      {
+        "id": 314056661,
+        "start_seconds": 243.9,
+        "end_seconds": 265.73
+      },
+      {
+        "id": 849542839,
+        "start_seconds": 266.06,
+        "end_seconds": 287.89
+      }
+    ]
+  },
+  "simulated": {
+    "audio_seconds": 289.509,
+    "processing_seconds": 0.3633,
+    "recovered": [
+      {
+        "id": 143825571,
+        "start_seconds": 0.65,
+        "end_seconds": 29.56
+      },
+      {
+        "id": 1161997825,
+        "start_seconds": 29.89,
+        "end_seconds": 65.88
+      },
+      {
+        "id": 276376648,
+        "start_seconds": 66.21,
+        "end_seconds": 128.16
+      },
+      {
+        "id": 1003712881,
+        "start_seconds": 128.48,
+        "end_seconds": 166.83
+      },
+      {
+        "id": 3273758264,
+        "start_seconds": 167.16,
+        "end_seconds": 200.79
+      },
+      {
+        "id": 1161299397,
+        "start_seconds": 201.12,
+        "end_seconds": 244.19
+      },
+      {
+        "id": 314056661,
+        "start_seconds": 244.52,
+        "end_seconds": 266.35
+      },
+      {
+        "id": 849542839,
+        "start_seconds": 266.68,
+        "end_seconds": 288.51
+      }
+    ],
+    "band_hz": [
+      300,
+      3400
+    ],
+    "codec": "G.711 mu-law",
+    "rate": 8000,
+    "snr_db": 15,
+    "seed": 391,
+    "clock_ppm": 120,
+    "leading_samples": 5203,
+    "trailing_samples": 8000
+  },
+  "erased": {
+    "audio_seconds": 287.893,
+    "processing_seconds": 0.6295,
+    "recovered": [
+      {
+        "id": 143825571,
+        "start_seconds": 0.0,
+        "end_seconds": 28.91
+      },
+      {
+        "id": 1161997825,
+        "start_seconds": 29.24,
+        "end_seconds": 65.23
+      },
+      {
+        "id": 1003712881,
+        "start_seconds": 127.85,
+        "end_seconds": 166.2
+      },
+      {
+        "id": 3273758264,
+        "start_seconds": 166.53,
+        "end_seconds": 200.16
+      },
+      {
+        "id": 1161299397,
+        "start_seconds": 200.5,
+        "end_seconds": 243.57
+      },
+      {
+        "id": 314056661,
+        "start_seconds": 243.9,
+        "end_seconds": 265.73
+      },
+      {
+        "id": 849542839,
+        "start_seconds": 266.06,
+        "end_seconds": 287.89
+      }
+    ],
+    "damaged_frame_id": 276376648,
+    "erased_seconds": 1
+  }
+}

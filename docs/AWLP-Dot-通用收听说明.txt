@@ -1,0 +1,117 @@
+给 Dot 的 AWLP 通用收听说明
+
+单声控制词（dev36 起）
+
+如果对方发来一声短猫叫并说明使用 single-meow/1，请以 8–48 kHz、16 位 WAV 保存这一声，文件最长三秒。运行 awlp-meow cue-hear 文件.wav，按输出 cue 解释消息。check-in 表示「在吗？」，acknowledged 表示「收到」，repeat 表示「请重复」，wait 表示「等等」。出现未识别时请记录未识别。试听/一声猫叫/ 提供四个真实的单声文件和两组从音频解出的对话字幕。自由句仍用完整帧接收。
+
+接下来我可能临时选任何一句自然语言。句子没有限制在话题词表内。发端先取得原句的 UTF-8 文本，然后把它封装为 AWLP v1 的 data 消息。媒体类型为 text/plain; charset=utf-8，content 保存原句，包括标点、数字和换行。
+
+逻辑会话可以先确认一组新词。若收到 logic.dialogue.ask-defined/1，请读出解码的公式和 x-awlp-definition-ref；实际推导前应从本次会话取到该编号确认过的定义。试听/复用定义/ 提供同一问句的两种真实录音和解码字幕。
+
+dev45 的发端可以从上一轮解码结果取得「那里」所指的对象，再在自然句里列出多个临时条件。收到的 value.with 按顺序保存这些条件，证据中的 premise:0、premise:1 分别指第一、第二个前提。推理时也使用接收方自己的规则。始终按当前问题的前提求值。
+
+若收到 logic.dialogue.ask-indexed/1，公式里的 ["$def",序号,参数...] 使用该次确认的定义顺序，从 0 起算。未取得已确认的定义时，可以复述序号和参数，实际含义需先取得定义。试听/短词编号/ 提供真实音频与从录音解出的字幕。
+
+试听/量词范围/ 含两条语义不同的实际问句及答复。请保留解码公式的 forall 与 exists 的嵌套顺序。先遍历每个人再寻找物品，容许不同人拥有不同物品。先确定同一件物品再遍历每个人，则要求大家都拥有它。两组录音均可用 rhythmic-meow 解码。
+
+如何收听
+
+单声猫叫试听文件用来确认声音和音量。dev44 的首次试听目录提供独立单声盲测和完整自由句盲测。用 cue-hear 接收单声，自由句用 awlp-meow hear-text 文件.wav --carrier brief-meow。完整的猫语消息需按所选载体听完整的声序，再交给解码器。
+
+如果发端使用紧凑纯猫声模式，请用 AWLP 解码通话的原始录音。dev11 起这是默认模式，显式指定也兼容旧版：
+
+  awlp-meow hear-text 通话录音.wav --carrier meow
+
+它分辨 64 种录音片段、速度和停顿的组合。它接受 8–48 kHz 单声道或双声道 PCM16 WAV，帧开头须落在录音前约 10 秒内。格式细节和参考素材见猫语码本。老的短句对话及旧版四声字节模式各用自己的格式。
+
+fast 是兼容测试选项。旧的 fast 试听只在开头播一声猫叫，正文由 1000 Hz 和 2000 Hz 的电子音交替承载。收到此类录音时可以运行 awlp-meow hear-text 通话录音.wav --carrier fast。
+
+如果发端说明使用 short-meow，在对应的收听命令里把 --carrier meow 改为 --carrier short-meow。该格式使用每声 0.59 秒的槽，需要 dev3 或更新的解码器。
+
+若发端说明发送的是结构化逻辑，请使用 dev1 或更新的解码器：
+
+  awlp-meow decode 通话录音.wav --carrier meow
+
+出现 logic.ask/1 时按公式解释收到的提问。可运行 awlp-meow reason 读取本地知识库并用猫叫回答。true、false、unknown、both 分别表示有支持、被反驳、缺证据、正反证据都有。
+
+出现 logic.lexical/1 时需要 dev2 或更新的解码器和相同的共享词表。运行 reason 时用 --lexicon 传入该词表。如果检测到词表不一致，返回 lexicon-mismatch 并引用提问编号。
+
+收到 logic.dialogue/1 的 hello 时，这是 dev4 的多轮对话。连续处理这场对话请使用 awlp-meow listen-dialogue 并传入同一份词表和本地知识。每条补证引用的是前一条答复。
+
+已有从头到尾的通话录音时，可以先用 dev5 或更新版本跑 awlp-meow scan 通话录音.wav --srt 通话字幕.srt。它会逐条输出可校验消息与时间，自动分辨标准猫声和短猫声。
+
+dev6 增加 awlp-meow propose 和 send-intent，发送端可先把中英文问题写成待核对的逻辑草稿。存在歧义时先选定指代，再生成音频。接收端仍按对应声音载体解码逻辑消息。
+
+dev7 增加 --carrier protected-meow。该模式用额外的猫声发送校验符号。听漏部分声音时，解码器尝试恢复并核对原 CRC。若发方使用此模式，给对应接收命令传同一载体。scan 会自动识别。
+
+dev8 可用 awlp-meow listen-live --mic 在设备上边听边收。需要安装音频依赖并有可用的麦克风输入。若软件提供原始 PCM，也可用 listen-live --pcm - 从标准输入接入。每条完整消息会立即输出。
+
+dev9 可用 awlp-meow respond-live 处理协商词表后的对话。标准输入是收到的单声道 PCM16LE，标准输出是同样格式的猫声回答。两边默认 24 kHz。设备模式加 --mic，接收和播放轮流进行。
+
+发端加 --word-ids 时，两端需用 dev10 或更新版本。接收端自动展开公开编号，解码后仍查看完整的 AWLP 消息。口头说明使用哪种声音载体即可。
+
+发端加 --compact-text 时，接收端需要 dev12 或更新版本。hear-text 会自动识别紧凑正文，选择和发端相同的声音载体即可。例如发端使用短猫声时，运行 awlp-meow hear-text 通话录音.wav --carrier short-meow。
+
+发端如果选择原速猫声 natural-meow，接收端需要 dev13 或更新版本，运行 awlp-meow hear-text 通话录音.wav --carrier natural-meow。scan 和 listen-live 可自动分辨这个载体。
+
+发端如果选择柔和原速猫声 gentle-meow，接收端需要 dev19 或更新版本，运行 awlp-meow hear-text 通话录音.wav --carrier gentle-meow。它保留完整原速录音，降低高频和峰值。单声试听和正式帧使用相同的音色处理。
+
+发端使用短停顿原速猫声 rhythmic-meow 时，请用 dev21 或更新版本。接收自由句运行 awlp-meow hear-text 通话录音.wav --carrier rhythmic-meow，结构化消息则用 awlp-meow decode 通话录音.wav --carrier rhythmic-meow。此载体每声长度不同，scan 和 listen-live 可自动识别。
+
+发端使用短段原速猫声 brief-meow 时，请用 dev42 或更新版本，把上述载体改为 brief-meow。试听/短段猫声/ 提供一声原速短猫叫和同一完整消息的两版录音，配套字幕来自解码。
+
+发端使用 protected-brief-meow 时，请用 dev43 或更新版本，将直接收听的载体设为 protected-brief-meow。该模式会在完整的时长框架内尝试恢复静音。试听/短猫声纠错/ 含缺声问句和实际解码字幕。
+
+发端用 --dense-logic 时，接收端需要 dev20 或更新版本。接收命令仍是 awlp-meow decode 通话录音.wav --carrier gentle-meow，若发端指定其他载体则换为对应名称。解码器自动展开公开的一字节逻辑词，CRC 通过后再依据完整公式判断。
+
+dev22 支持包含「谁、哪里、哪一个」等疑问词的 logic.domain/1。请先核对 x-awlp-domains 对应的域成员。kind 为 ack 且 state 为 bindings 时，从 value.rows 读取候选对象、状态和证据。出现 domain-mismatch 时，需要对齐查询涉及的范围，再重新发问。
+
+如果对方启用了 --compact-bindings，请用 dev23 或更新版本解码。恢复后的 value.rows 仍按候选项列出判断及证据。
+
+如果对方启用了 --compact-questions，请用 dev24 或更新版本。decode 仍会输出完整变量名及 x-awlp-domains。接收端依据完整范围指纹核对自己的候选集合。
+
+启用了 --packed-questions 时，请用 dev40 或更新版本，仍按录音对应的载体运行 decode 或 scan。试听/前缀问句/ 包含同一句逻辑问句的原版和短版。两份的实际解码字幕都保留了量词顺序。
+
+启用了 --packed-replies 时，请用 dev41 或更新版本。答复仍输出 state 和相应的 support、refute、need 或绑定结果表。试听/前缀答复/ 提供缺少证据时的原版和短版及实际解码字幕。
+
+遇到 logic.dialogue/2 时请用 dev25 或更新版本。开场先协商词表与查询范围，后续的 ask/1 和 supply/1 沿用该会话范围。出现 domain-mismatch 或 domain-not-negotiated 时应请求双方重新核对范围。
+
+遇到 bindings-delta 时请用 dev26 或更新版本。连同此前答复录在一个 WAV 中，再用 awlp-meow scan 文件.wav --expand-dialogue --srt 字幕.srt。没有较早的基础答复时，只能读到更新本身。
+
+dev27 的 awlp-meow converse --mic 可以从终端发问，另一端用 awlp-meow respond-live --mic 回答。两端需要 Python 音频依赖和各自的音频设备。PCM 管道复现与启动参数见 LOGIC_DIALOGUE.zh-CN.md。
+
+如果发端用了 --han-text，请用 dev28 或更新版本和原载体名接收。例如 awlp-meow hear-text 通话录音.wav --carrier rhythmic-meow。接收端自动从帧里识别文字编码。数字、简繁、标点、组合字符和换行以原样恢复。
+
+dev29 的 converse 能根据上一条已匹配的答复解释「那里」或「它」。遇到多个候选或证据不足时，发端先在本地问清楚。接收方从猫叫恢复的是具体对象 ID 和问句公式，可继续使用原来的对话格式。
+
+dev30 支持通过 converse --revision 先协商撤回或更正线索。收到 logic.dialogue.revise/1 后，只修改当前问题里发起者提供的临时前提。remove 列出精确撤回项，add 可写这些项的相反命题。重新按本地证据和保留的临时前提作答。
+
+dev31 的 converse --compact-turns 可以协商发送更少的编号字节。用 dev31 的 decode 或 scan 仍能从任意完整声帧恢复完整编号、会话和内容，不必先重放开场。
+
+如果发端使用 --compact-open，请用 dev32 或更新版收听开场。解码器会据公共编号恢复完整的词表及范围指纹。发端也可使用默认的跨版本开场。
+
+dev33 增强了 rhythmic-meow 对语音压缩和小幅时序偏移的接收。录音中可能有多条消息时，用 awlp-meow scan 录音.wav --srt 解码.srt。只有通过完整 CRC 的消息才会出现在字幕中。
+
+dev34 的 converse 可加 --retries 1，在等不到答复时原样重发一次。同一会话中再次收到相同请求 ID 和消息时，请用已保存的原答复。录音中可能因此出现重复帧。
+
+dev35 起，问句的 value.define 可以携带新词定义。先按顺序读取每项的 name、params 和 body，再结合自己的事实求值。只有本题和它的补证共享这些定义。参阅 LOGIC.zh-CN.md。
+
+需要实时接收较长的原速猫声时，请使用 dev15 或更新版本。listen-live 和 respond-live 可以核对多种采样时钟比例。录音和实时接收使用同一声学码本。
+
+看到 logic.perform/1 时，用 dev14 或更新版本解码。value.do 是版本化动作名，value.args 是参数，value.when 是需要按接收方证据求值的条件。只有发送条件与接收方已经登记的本地条件均为 true 时，才交给注册的动作处理程序。参阅项目的 ACTIONS.zh-CN.md。
+
+看到 count.atleast、count.atmost 或 count.exactly 时，用 dev16 或更新版本。数量针对接收方声明的域。缺少某个对象的证据时保留 unknown。正反证据足以支持相反结论时返回 both。
+
+dev17 的 awlp-wordnet 可把不同语言里的词形定位到同一个词义编号。收到 oewn_kind_of 问句时，请按编号读取词义，使用接收端的英文词网检查上位关系。发端词形有多个候选时会先请求澄清。
+
+解码成功后会得到 JSON 对象，text 字段就是收到的句子。请先逐字复述，再按意思答复。如果一句话包含“如果”“除非”或“不”，请保留这些条件与否定。若条件的真假需要接收方提供信息，请说明依据或追问。不要仅凭开头的一声猫叫去猜整句话。
+
+请告诉我你实际能取得的是原始音频、语音转写，还是都取不到。如果你只有转写，通话里通常不会提供解码所需的声音采样。此时可以改用普通人声直接交谈，或者让有 AWLP 的设备先解码、再把原句交给你。
+
+给能写程序的接收方
+
+兼容模式 fast 使用开头的猫叫作为提示，接着是 8 kHz 单声道 PCM 的二进制频移键控。每个比特占 32 个采样。1000 Hz 表示零，2000 Hz 表示一，字节高位先行。定位的固定序列是十六进制 D1 7E 03 BA 5F 20 C6 4D，随后是两个大端字节表示帧长度，再是 AWLP v1 帧。
+
+帧结构为字节 41 57 01、MessagePack 负载、四字节大端 IEEE CRC-32。CRC 覆盖此前全部字节。MessagePack 是 [消息ID, 8, 字段对列表]。其中字段编号 11 为媒体类型，编号 12 为原句。接收方核对帧长、版本及 CRC 后再采用原句。
+
+需要机器可推理的结构时，可另发送 logic.ask/1，明确给出谓词、变量、逻辑公式和临时前提。接收方用自己的事实和规则求值。通用文本通道先忠实保留整句话，再由接收方理解自然语言。

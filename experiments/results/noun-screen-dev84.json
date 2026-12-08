@@ -1,0 +1,26 @@
+{
+  "version": "0.2.0.dev84",
+  "date": "2026-12-03",
+  "seed": null,
+  "model": "local pinned WordNet catalog",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "experiments/produce_cat_words.py",
+    "--screen",
+    "6900",
+    "--work",
+    "runs/language-dev85/next-review"
+  ],
+  "candidates": 6900,
+  "accepted_overlap": 0,
+  "admitted_fixed_entries": 0,
+  "queue_file": "runs/language-dev85/next-review/noun-candidates.json",
+  "queue_sha256": "19fae18500bf03a9546ef915efaea28697de92ba37f2afa3ece0e5788908cee9",
+  "selection": {
+    "duplicate_or_preexisting": 20436,
+    "outside_scope": 500,
+    "screened_weak_labels": 461,
+    "seen": 28297
+  }
+}

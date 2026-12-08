@@ -1,0 +1,10 @@
+{
+  "domains": {
+    "places": ["hub", "lab", "east_lab", "junction"],
+    "items": ["sample", "folder"]
+  },
+  "facts": [
+    {"id": "f1", "literal": ["not", ["closed", "lab"]]},
+    {"id": "f2", "literal": ["located", "sample", "lab"]}
+  ]
+}

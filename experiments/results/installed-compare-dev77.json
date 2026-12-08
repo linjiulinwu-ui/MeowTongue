@@ -1,0 +1,99 @@
+{
+  "version": "0.2.0.dev77",
+  "date": "2026-12-02",
+  "seed": null,
+  "model": "local AWLP reference engine",
+  "wheel": "awlp-0.2.0.dev77-py3-none-any.whl",
+  "wheel_sha256": "eb18db079ece49464b22523f8a688378148872677022eae4f0236a4c827029ba",
+  "commands": [
+    "python -m build --no-isolation --wheel --outdir runs/language-dev77/wheel",
+    "python -m pip install --no-deps --no-index --target runs/language-dev77/installed runs/language-dev77/wheel/awlp-0.2.0.dev77-py3-none-any.whl",
+    "With PYTHONPATH=runs/language-dev77/installed, python -m awlp.observation below 所指测量 --property 相对测量误差幅值 --unit ppm --bound 10000 --minimum 0 --out runs/language-dev77/installed-threshold.json --domains-out runs/language-dev77/installed-scope.json",
+    "With the same PYTHONPATH, python -m awlp.open_language encode runs/language-dev77/installed-threshold.json runs/language-dev77/installed-threshold.wav --id 7712 --domains runs/language-dev77/installed-scope.json"
+  ],
+  "same_bytes_as_source": true,
+  "decoded": {
+    "version": 1,
+    "id": 7712,
+    "kind": "request",
+    "fields": {
+      "action": "open.language/1",
+      "value": {
+        "act": "ask",
+        "ask": [
+          "or",
+          [
+            "and",
+            [
+              "eq",
+              "?side",
+              "below"
+            ],
+            [
+              "exists.open",
+              "?amount",
+              [
+                "measured",
+                "所指测量",
+                "相对测量误差幅值",
+                "?amount",
+                "ppm"
+              ],
+              [
+                "and",
+                [
+                  "ge",
+                  "?amount",
+                  0
+                ],
+                [
+                  "lt",
+                  "?amount",
+                  10000
+                ]
+              ]
+            ]
+          ],
+          [
+            "and",
+            [
+              "eq",
+              "?side",
+              "at_or_above"
+            ],
+            [
+              "exists.open",
+              "?amount",
+              [
+                "measured",
+                "所指测量",
+                "相对测量误差幅值",
+                "?amount",
+                "ppm"
+              ],
+              [
+                "and",
+                [
+                  "ge",
+                  "?amount",
+                  0
+                ],
+                [
+                  "ge",
+                  "?amount",
+                  10000
+                ]
+              ]
+            ]
+          ]
+        ],
+        "bind": {
+          "?side": "comparison_sides"
+        }
+      },
+      "x-awlp-domains": "ea6fc56bfcd77201c1aead2cc1ae23cf",
+      "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+    }
+  },
+  "wav_sha256": "14252b25be964ece92983b52e654aa482eddb0af27d3c8ce45caaec85f3fab76"
+}

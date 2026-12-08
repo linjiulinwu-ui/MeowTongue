@@ -1,0 +1,4977 @@
+{
+  "version": "0.2.0.dev81",
+  "date": "2026-12-02",
+  "seed": null,
+  "model": "local AWLP reference engine",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "examples/language/scoped_condition_demo.py"
+  ],
+  "semantic_acts": {
+    "requests": 2,
+    "evidence_replies": 89
+  },
+  "exchanges": [
+    {
+      "id": "01-04",
+      "text": "如果前台关门，就到西门等我。",
+      "agreement": {
+        "reading": "a service closure with an applicable state during the agreed window",
+        "scope": "此次办理时间窗",
+        "listener": "本次受话者",
+        "speaker": "本次说话者",
+        "meeting_goal": "与本次说话者在西门会合",
+        "gate": "双方所指西门",
+        "timing": "integer seconds on the agreed time base"
+      },
+      "sent": {
+        "request": {
+          "decoded": {
+            "version": 1,
+            "id": 8110,
+            "kind": "request",
+            "fields": {
+              "action": "open.language/1",
+              "value": {
+                "act": "request",
+                "goal": [
+                  "and",
+                  [
+                    "happens",
+                    "本次去西门抵达"
+                  ],
+                  [
+                    "instance_of",
+                    "本次去西门抵达",
+                    "oewn-02009962-v"
+                  ],
+                  [
+                    "agent_of",
+                    "本次受话者",
+                    "本次去西门抵达"
+                  ],
+                  [
+                    "changes_state",
+                    "本次去西门抵达",
+                    "本次受话者",
+                    "尚未抵达所指西门",
+                    "抵达所指西门"
+                  ],
+                  [
+                    "happens",
+                    "抵达后准备的等待"
+                  ],
+                  [
+                    "instance_of",
+                    "抵达后准备的等待",
+                    "oewn-02647547-v"
+                  ],
+                  [
+                    "agent_of",
+                    "本次受话者",
+                    "抵达后准备的等待"
+                  ],
+                  [
+                    "located",
+                    "抵达后准备的等待",
+                    "双方所指西门"
+                  ],
+                  [
+                    "has_goal",
+                    "抵达后准备的等待",
+                    "与本次说话者在西门会合"
+                  ],
+                  [
+                    "exists.open",
+                    "?arrival_end",
+                    [
+                      "ends_at",
+                      "本次去西门抵达",
+                      "?arrival_end"
+                    ],
+                    [
+                      "exists.open",
+                      "?wait_start",
+                      [
+                        "starts_at",
+                        "抵达后准备的等待",
+                        "?wait_start"
+                      ],
+                      [
+                        "ge",
+                        "?wait_start",
+                        "?arrival_end"
+                      ]
+                    ]
+                  ]
+                ],
+                "when": [
+                  "and",
+                  [
+                    "happens",
+                    "所指前台停止对外服务"
+                  ],
+                  [
+                    "changes_state",
+                    "所指前台停止对外服务",
+                    "此次办理的前台服务",
+                    "对外办事",
+                    "停止对外办事"
+                  ],
+                  [
+                    "result_of",
+                    "由所指前台关停形成的状态",
+                    "所指前台停止对外服务"
+                  ],
+                  [
+                    "valid_for",
+                    "由所指前台关停形成的状态",
+                    "此次办理时间窗"
+                  ]
+                ]
+              },
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          },
+          "canonical_packet_bytes": 1074,
+          "original_speed_seconds": 462.66,
+          "sha256": "4587cf3cec344c4236c44a98626ebda82e05c17f0488a7b5534e2fe3425b29b0"
+        },
+        "when": {
+          "decoded": {
+            "version": 1,
+            "id": 8111,
+            "kind": "request",
+            "fields": {
+              "action": "open.language/1",
+              "value": {
+                "act": "ask",
+                "ask": [
+                  "and",
+                  [
+                    "happens",
+                    "所指前台停止对外服务"
+                  ],
+                  [
+                    "changes_state",
+                    "所指前台停止对外服务",
+                    "此次办理的前台服务",
+                    "对外办事",
+                    "停止对外办事"
+                  ],
+                  [
+                    "result_of",
+                    "由所指前台关停形成的状态",
+                    "所指前台停止对外服务"
+                  ],
+                  [
+                    "valid_for",
+                    "由所指前台关停形成的状态",
+                    "此次办理时间窗"
+                  ]
+                ]
+              },
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          },
+          "canonical_packet_bytes": 398,
+          "original_speed_seconds": 238.26,
+          "sha256": "25b538e8c814b8995fb5fade2afbf36cf5940fbadce7f514dfce6443f901b3b7"
+        },
+        "goal": {
+          "decoded": {
+            "version": 1,
+            "id": 8112,
+            "kind": "request",
+            "fields": {
+              "action": "open.language/1",
+              "value": {
+                "act": "ask",
+                "ask": [
+                  "and",
+                  [
+                    "happens",
+                    "本次去西门抵达"
+                  ],
+                  [
+                    "instance_of",
+                    "本次去西门抵达",
+                    "oewn-02009962-v"
+                  ],
+                  [
+                    "agent_of",
+                    "本次受话者",
+                    "本次去西门抵达"
+                  ],
+                  [
+                    "changes_state",
+                    "本次去西门抵达",
+                    "本次受话者",
+                    "尚未抵达所指西门",
+                    "抵达所指西门"
+                  ],
+                  [
+                    "happens",
+                    "抵达后准备的等待"
+                  ],
+                  [
+                    "instance_of",
+                    "抵达后准备的等待",
+                    "oewn-02647547-v"
+                  ],
+                  [
+                    "agent_of",
+                    "本次受话者",
+                    "抵达后准备的等待"
+                  ],
+                  [
+                    "located",
+                    "抵达后准备的等待",
+                    "双方所指西门"
+                  ],
+                  [
+                    "has_goal",
+                    "抵达后准备的等待",
+                    "与本次说话者在西门会合"
+                  ],
+                  [
+                    "exists.open",
+                    "?arrival_end",
+                    [
+                      "ends_at",
+                      "本次去西门抵达",
+                      "?arrival_end"
+                    ],
+                    [
+                      "exists.open",
+                      "?wait_start",
+                      [
+                        "starts_at",
+                        "抵达后准备的等待",
+                        "?wait_start"
+                      ],
+                      [
+                        "ge",
+                        "?wait_start",
+                        "?arrival_end"
+                      ]
+                    ]
+                  ]
+                ]
+              },
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          },
+          "canonical_packet_bytes": 762,
+          "original_speed_seconds": 349.14,
+          "sha256": "b574fea57cfb00c21a76dbab8d7a7648abd3377325a9811c1c737558eb5780ee"
+        },
+        "goal_counter": {
+          "decoded": {
+            "version": 1,
+            "id": 8113,
+            "kind": "request",
+            "fields": {
+              "action": "open.language/1",
+              "value": {
+                "act": "ask",
+                "ask": [
+                  "and",
+                  [
+                    "happens",
+                    "本次去西门抵达"
+                  ],
+                  [
+                    "happens",
+                    "抵达后准备的等待"
+                  ],
+                  [
+                    "exists.open",
+                    "?arrival_end",
+                    [
+                      "ends_at",
+                      "本次去西门抵达",
+                      "?arrival_end"
+                    ],
+                    [
+                      "exists.open",
+                      "?wait_start",
+                      [
+                        "starts_at",
+                        "抵达后准备的等待",
+                        "?wait_start"
+                      ],
+                      [
+                        "lt",
+                        "?wait_start",
+                        "?arrival_end"
+                      ]
+                    ]
+                  ]
+                ]
+              },
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          },
+          "canonical_packet_bytes": 338,
+          "original_speed_seconds": 206.58,
+          "sha256": "bedb4fdc620f51d4706900991fc23517169cf6cb211a5fed6bf038df044854a1"
+        }
+      },
+      "receipt": {
+        "decoded": {
+          "version": 1,
+          "id": 3172010071,
+          "kind": "ack",
+          "fields": {
+            "context": 8110,
+            "value": {
+              "act": "request"
+            },
+            "state": "received"
+          }
+        },
+        "canonical_packet_bytes": 46,
+        "original_speed_seconds": 42.9,
+        "sha256": "6f740f1809d541cacb25f2e80fc6ca0abb82866a52a3e93a12f85c202172ae0e"
+      },
+      "trials": {
+        "closed-before-window-and-still-current": {
+          "facts": [
+            {
+              "id": "local:0",
+              "literal": [
+                "happens",
+                "所指前台停止对外服务"
+              ]
+            },
+            {
+              "id": "local:1",
+              "literal": [
+                "changes_state",
+                "所指前台停止对外服务",
+                "此次办理的前台服务",
+                "对外办事",
+                "停止对外办事"
+              ]
+            },
+            {
+              "id": "local:2",
+              "literal": [
+                "result_of",
+                "由所指前台关停形成的状态",
+                "所指前台停止对外服务"
+              ]
+            },
+            {
+              "id": "local:3",
+              "literal": [
+                "valid_for",
+                "由所指前台关停形成的状态",
+                "此次办理时间窗"
+              ]
+            },
+            {
+              "id": "local:4",
+              "literal": [
+                "during",
+                "所指前台停止对外服务",
+                "办理前"
+              ]
+            }
+          ],
+          "replies": {
+            "when": {
+              "decoded": {
+                "version": 1,
+                "id": 934165206,
+                "kind": "ack",
+                "fields": {
+                  "context": 8111,
+                  "state": "true",
+                  "value": {
+                    "state": "true",
+                    "support": [
+                      "local:0",
+                      "local:1",
+                      "local:2",
+                      "local:3"
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 82,
+              "original_speed_seconds": 40.26,
+              "sha256": "219654be3d388b9b4414f1ac47222e8a365b6a1a402f27a8f2e2147126317741"
+            },
+            "goal": {
+              "decoded": {
+                "version": 1,
+                "id": 4272545403,
+                "kind": "ack",
+                "fields": {
+                  "context": 8112,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "本次受话者",
+                        "抵达后准备的等待"
+                      ],
+                      [
+                        "agent_of",
+                        "本次受话者",
+                        "本次去西门抵达"
+                      ],
+                      [
+                        "changes_state",
+                        "本次去西门抵达",
+                        "本次受话者",
+                        "尚未抵达所指西门",
+                        "抵达所指西门"
+                      ],
+                      [
+                        "happens",
+                        "抵达后准备的等待"
+                      ],
+                      [
+                        "happens",
+                        "本次去西门抵达"
+                      ],
+                      [
+                        "has_goal",
+                        "抵达后准备的等待",
+                        "与本次说话者在西门会合"
+                      ],
+                      [
+                        "instance_of",
+                        "抵达后准备的等待",
+                        "oewn-02647547-v"
+                      ],
+                      [
+                        "instance_of",
+                        "本次去西门抵达",
+                        "oewn-02009962-v"
+                      ],
+                      [
+                        "located",
+                        "抵达后准备的等待",
+                        "双方所指西门"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 542,
+              "original_speed_seconds": 219.78,
+              "sha256": "0552892a49d6d49e46e0ae9bfe96144f4c183519203472438b4139d30c785b41"
+            },
+            "goal_counter": {
+              "decoded": {
+                "version": 1,
+                "id": 1675559915,
+                "kind": "ack",
+                "fields": {
+                  "context": 8113,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "happens",
+                        "抵达后准备的等待"
+                      ],
+                      [
+                        "happens",
+                        "本次去西门抵达"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 118,
+              "original_speed_seconds": 77.22,
+              "sha256": "56c0f462a64a8d747c358f723cdb804c599668530abf6d41b9c78ce2ef031996"
+            }
+          },
+          "guard": "true",
+          "goal": "unknown"
+        },
+        "closed-earlier-but-reopened": {
+          "facts": [
+            {
+              "id": "local:0",
+              "literal": [
+                "happens",
+                "所指前台停止对外服务"
+              ]
+            },
+            {
+              "id": "local:1",
+              "literal": [
+                "changes_state",
+                "所指前台停止对外服务",
+                "此次办理的前台服务",
+                "对外办事",
+                "停止对外办事"
+              ]
+            },
+            {
+              "id": "local:2",
+              "literal": [
+                "result_of",
+                "由所指前台关停形成的状态",
+                "所指前台停止对外服务"
+              ]
+            },
+            {
+              "id": "local:3",
+              "literal": [
+                "not",
+                [
+                  "valid_for",
+                  "由所指前台关停形成的状态",
+                  "此次办理时间窗"
+                ]
+              ]
+            }
+          ],
+          "replies": {
+            "when": {
+              "decoded": {
+                "version": 1,
+                "id": 1314800542,
+                "kind": "ack",
+                "fields": {
+                  "context": 8111,
+                  "state": "false",
+                  "value": {
+                    "state": "false",
+                    "refute": [
+                      "local:3"
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 59,
+              "original_speed_seconds": 24.42,
+              "sha256": "817b049723957c12023fdfdf0cdf6df08f9092080e458efc6755cd6b60a3f804"
+            },
+            "goal": {
+              "decoded": {
+                "version": 1,
+                "id": 2366786339,
+                "kind": "ack",
+                "fields": {
+                  "context": 8112,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "本次受话者",
+                        "抵达后准备的等待"
+                      ],
+                      [
+                        "agent_of",
+                        "本次受话者",
+                        "本次去西门抵达"
+                      ],
+                      [
+                        "changes_state",
+                        "本次去西门抵达",
+                        "本次受话者",
+                        "尚未抵达所指西门",
+                        "抵达所指西门"
+                      ],
+                      [
+                        "happens",
+                        "抵达后准备的等待"
+                      ],
+                      [
+                        "happens",
+                        "本次去西门抵达"
+                      ],
+                      [
+                        "has_goal",
+                        "抵达后准备的等待",
+                        "与本次说话者在西门会合"
+                      ],
+                      [
+                        "instance_of",
+                        "抵达后准备的等待",
+                        "oewn-02647547-v"
+                      ],
+                      [
+                        "instance_of",
+                        "本次去西门抵达",
+                        "oewn-02009962-v"
+                      ],
+                      [
+                        "located",
+                        "抵达后准备的等待",
+                        "双方所指西门"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 542,
+              "original_speed_seconds": 219.78,
+              "sha256": "9f68430314a3b4f59c808e3e5b763c9258a04a71e85c8e8ee48de623238f3e08"
+            },
+            "goal_counter": {
+              "decoded": {
+                "version": 1,
+                "id": 2451190139,
+                "kind": "ack",
+                "fields": {
+                  "context": 8113,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "happens",
+                        "抵达后准备的等待"
+                      ],
+                      [
+                        "happens",
+                        "本次去西门抵达"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 118,
+              "original_speed_seconds": 74.58,
+              "sha256": "acbe9de1727e956ec5728a6546964e0c0baa814598a4002abee38c5d719c6967"
+            }
+          },
+          "guard": "false",
+          "goal": "unknown"
+        },
+        "physical-door-shut": {
+          "facts": [
+            {
+              "id": "local:0",
+              "literal": [
+                "closed",
+                "前台实体入口"
+              ]
+            }
+          ],
+          "replies": {
+            "when": {
+              "decoded": {
+                "version": 1,
+                "id": 760681886,
+                "kind": "ack",
+                "fields": {
+                  "context": 8111,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "changes_state",
+                        "所指前台停止对外服务",
+                        "此次办理的前台服务",
+                        "对外办事",
+                        "停止对外办事"
+                      ],
+                      [
+                        "happens",
+                        "所指前台停止对外服务"
+                      ],
+                      [
+                        "result_of",
+                        "由所指前台关停形成的状态",
+                        "所指前台停止对外服务"
+                      ],
+                      [
+                        "valid_for",
+                        "由所指前台关停形成的状态",
+                        "此次办理时间窗"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 350,
+              "original_speed_seconds": 169.62,
+              "sha256": "c0c8174db3c47558319fe530cf899928e63e62b618fb1e163f177d2064fbe8aa"
+            },
+            "goal": {
+              "decoded": {
+                "version": 1,
+                "id": 1363191619,
+                "kind": "ack",
+                "fields": {
+                  "context": 8112,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "本次受话者",
+                        "抵达后准备的等待"
+                      ],
+                      [
+                        "agent_of",
+                        "本次受话者",
+                        "本次去西门抵达"
+                      ],
+                      [
+                        "changes_state",
+                        "本次去西门抵达",
+                        "本次受话者",
+                        "尚未抵达所指西门",
+                        "抵达所指西门"
+                      ],
+                      [
+                        "happens",
+                        "抵达后准备的等待"
+                      ],
+                      [
+                        "happens",
+                        "本次去西门抵达"
+                      ],
+                      [
+                        "has_goal",
+                        "抵达后准备的等待",
+                        "与本次说话者在西门会合"
+                      ],
+                      [
+                        "instance_of",
+                        "抵达后准备的等待",
+                        "oewn-02647547-v"
+                      ],
+                      [
+                        "instance_of",
+                        "本次去西门抵达",
+                        "oewn-02009962-v"
+                      ],
+                      [
+                        "located",
+                        "抵达后准备的等待",
+                        "双方所指西门"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 542,
+              "original_speed_seconds": 219.78,
+              "sha256": "1c480496326e0920ccda93bbc9a4dbbc2f0cf7c2c205631645fcf5418d73c49e"
+            },
+            "goal_counter": {
+              "decoded": {
+                "version": 1,
+                "id": 1363759608,
+                "kind": "ack",
+                "fields": {
+                  "context": 8113,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "happens",
+                        "抵达后准备的等待"
+                      ],
+                      [
+                        "happens",
+                        "本次去西门抵达"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 118,
+              "original_speed_seconds": 74.58,
+              "sha256": "70e84be7434a50d7c6cf7a5bb2a678f7e2f25456d39699df6cb7539f26274338"
+            }
+          },
+          "guard": "unknown",
+          "goal": "unknown"
+        },
+        "only-planned-closure": {
+          "facts": [
+            {
+              "id": "local:0",
+              "literal": [
+                "scheduled_for",
+                "所指前台停止对外服务",
+                700
+              ]
+            },
+            {
+              "id": "local:1",
+              "literal": [
+                "result_of",
+                "由所指前台关停形成的状态",
+                "所指前台停止对外服务"
+              ]
+            },
+            {
+              "id": "local:2",
+              "literal": [
+                "valid_for",
+                "由所指前台关停形成的状态",
+                "此次办理时间窗"
+              ]
+            }
+          ],
+          "replies": {
+            "when": {
+              "decoded": {
+                "version": 1,
+                "id": 2359920761,
+                "kind": "ack",
+                "fields": {
+                  "context": 8111,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "changes_state",
+                        "所指前台停止对外服务",
+                        "此次办理的前台服务",
+                        "对外办事",
+                        "停止对外办事"
+                      ],
+                      [
+                        "happens",
+                        "所指前台停止对外服务"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 199,
+              "original_speed_seconds": 111.54,
+              "sha256": "6bc3c9748a2e7e1a7f7c34e3d9dec891f8ea9904b3127d1c9517d5c56124a578"
+            },
+            "goal": {
+              "decoded": {
+                "version": 1,
+                "id": 4226424371,
+                "kind": "ack",
+                "fields": {
+                  "context": 8112,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "本次受话者",
+                        "抵达后准备的等待"
+                      ],
+                      [
+                        "agent_of",
+                        "本次受话者",
+                        "本次去西门抵达"
+                      ],
+                      [
+                        "changes_state",
+                        "本次去西门抵达",
+                        "本次受话者",
+                        "尚未抵达所指西门",
+                        "抵达所指西门"
+                      ],
+                      [
+                        "happens",
+                        "抵达后准备的等待"
+                      ],
+                      [
+                        "happens",
+                        "本次去西门抵达"
+                      ],
+                      [
+                        "has_goal",
+                        "抵达后准备的等待",
+                        "与本次说话者在西门会合"
+                      ],
+                      [
+                        "instance_of",
+                        "抵达后准备的等待",
+                        "oewn-02647547-v"
+                      ],
+                      [
+                        "instance_of",
+                        "本次去西门抵达",
+                        "oewn-02009962-v"
+                      ],
+                      [
+                        "located",
+                        "抵达后准备的等待",
+                        "双方所指西门"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 542,
+              "original_speed_seconds": 219.78,
+              "sha256": "84bf75a02ed64cdfa5aa1389329969e945eed0f69b80c4e0cbbca5c6e21b14ef"
+            },
+            "goal_counter": {
+              "decoded": {
+                "version": 1,
+                "id": 1182259380,
+                "kind": "ack",
+                "fields": {
+                  "context": 8113,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "happens",
+                        "抵达后准备的等待"
+                      ],
+                      [
+                        "happens",
+                        "本次去西门抵达"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 118,
+              "original_speed_seconds": 77.22,
+              "sha256": "e21ac8674f142919e6d781be883f31a5ee8ec60c7863bc30c67aff0d463170b6"
+            }
+          },
+          "guard": "unknown",
+          "goal": "unknown"
+        },
+        "closure-status-from-another-desk": {
+          "facts": [
+            {
+              "id": "local:0",
+              "literal": [
+                "happens",
+                "所指前台停止对外服务"
+              ]
+            },
+            {
+              "id": "local:1",
+              "literal": [
+                "changes_state",
+                "所指前台停止对外服务",
+                "此次办理的前台服务",
+                "对外办事",
+                "停止对外办事"
+              ]
+            },
+            {
+              "id": "local:2",
+              "literal": [
+                "result_of",
+                "由所指前台关停形成的状态",
+                "另一前台的关停"
+              ]
+            },
+            {
+              "id": "local:3",
+              "literal": [
+                "valid_for",
+                "由所指前台关停形成的状态",
+                "此次办理时间窗"
+              ]
+            }
+          ],
+          "replies": {
+            "when": {
+              "decoded": {
+                "version": 1,
+                "id": 1375196332,
+                "kind": "ack",
+                "fields": {
+                  "context": 8111,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "result_of",
+                        "由所指前台关停形成的状态",
+                        "所指前台停止对外服务"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 133,
+              "original_speed_seconds": 87.78,
+              "sha256": "0e8160b755dd2acbb20e506b38f1e8abad459a2cd7ddb6aa890b026fb4ac2b42"
+            },
+            "goal": {
+              "decoded": {
+                "version": 1,
+                "id": 1945940164,
+                "kind": "ack",
+                "fields": {
+                  "context": 8112,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "本次受话者",
+                        "抵达后准备的等待"
+                      ],
+                      [
+                        "agent_of",
+                        "本次受话者",
+                        "本次去西门抵达"
+                      ],
+                      [
+                        "changes_state",
+                        "本次去西门抵达",
+                        "本次受话者",
+                        "尚未抵达所指西门",
+                        "抵达所指西门"
+                      ],
+                      [
+                        "happens",
+                        "抵达后准备的等待"
+                      ],
+                      [
+                        "happens",
+                        "本次去西门抵达"
+                      ],
+                      [
+                        "has_goal",
+                        "抵达后准备的等待",
+                        "与本次说话者在西门会合"
+                      ],
+                      [
+                        "instance_of",
+                        "抵达后准备的等待",
+                        "oewn-02647547-v"
+                      ],
+                      [
+                        "instance_of",
+                        "本次去西门抵达",
+                        "oewn-02009962-v"
+                      ],
+                      [
+                        "located",
+                        "抵达后准备的等待",
+                        "双方所指西门"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 542,
+              "original_speed_seconds": 219.78,
+              "sha256": "fa3f78d6c6a8390128fc24eaab1391b17a94f61000c253f7ad9d8e6ef4b23089"
+            },
+            "goal_counter": {
+              "decoded": {
+                "version": 1,
+                "id": 105097388,
+                "kind": "ack",
+                "fields": {
+                  "context": 8113,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "happens",
+                        "抵达后准备的等待"
+                      ],
+                      [
+                        "happens",
+                        "本次去西门抵达"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 118,
+              "original_speed_seconds": 74.58,
+              "sha256": "53e62a141d0526e2b5cb57bc9ef15f9853b06764b44a692edd921a29c11cb1bb"
+            }
+          },
+          "guard": "unknown",
+          "goal": "unknown"
+        },
+        "closure-records-disagree": {
+          "facts": [
+            {
+              "id": "local:0",
+              "literal": [
+                "happens",
+                "所指前台停止对外服务"
+              ]
+            },
+            {
+              "id": "local:1",
+              "literal": [
+                "changes_state",
+                "所指前台停止对外服务",
+                "此次办理的前台服务",
+                "对外办事",
+                "停止对外办事"
+              ]
+            },
+            {
+              "id": "local:2",
+              "literal": [
+                "result_of",
+                "由所指前台关停形成的状态",
+                "所指前台停止对外服务"
+              ]
+            },
+            {
+              "id": "local:3",
+              "literal": [
+                "valid_for",
+                "由所指前台关停形成的状态",
+                "此次办理时间窗"
+              ]
+            },
+            {
+              "id": "local:4",
+              "literal": [
+                "not",
+                [
+                  "valid_for",
+                  "由所指前台关停形成的状态",
+                  "此次办理时间窗"
+                ]
+              ]
+            }
+          ],
+          "replies": {
+            "when": {
+              "decoded": {
+                "version": 1,
+                "id": 3510498191,
+                "kind": "ack",
+                "fields": {
+                  "context": 8111,
+                  "state": "both",
+                  "value": {
+                    "state": "both",
+                    "support": [
+                      "local:0",
+                      "local:1",
+                      "local:2",
+                      "local:3"
+                    ],
+                    "refute": [
+                      "local:4"
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 98,
+              "original_speed_seconds": 42.9,
+              "sha256": "18adbfee888d057e3e6509df11c00d443ab0ecf52972824b89e808a2e6b7b80a"
+            },
+            "goal": {
+              "decoded": {
+                "version": 1,
+                "id": 1018433243,
+                "kind": "ack",
+                "fields": {
+                  "context": 8112,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "本次受话者",
+                        "抵达后准备的等待"
+                      ],
+                      [
+                        "agent_of",
+                        "本次受话者",
+                        "本次去西门抵达"
+                      ],
+                      [
+                        "changes_state",
+                        "本次去西门抵达",
+                        "本次受话者",
+                        "尚未抵达所指西门",
+                        "抵达所指西门"
+                      ],
+                      [
+                        "happens",
+                        "抵达后准备的等待"
+                      ],
+                      [
+                        "happens",
+                        "本次去西门抵达"
+                      ],
+                      [
+                        "has_goal",
+                        "抵达后准备的等待",
+                        "与本次说话者在西门会合"
+                      ],
+                      [
+                        "instance_of",
+                        "抵达后准备的等待",
+                        "oewn-02647547-v"
+                      ],
+                      [
+                        "instance_of",
+                        "本次去西门抵达",
+                        "oewn-02009962-v"
+                      ],
+                      [
+                        "located",
+                        "抵达后准备的等待",
+                        "双方所指西门"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 542,
+              "original_speed_seconds": 219.78,
+              "sha256": "12a5f4bd74ae4dc238d50bbebb3e6ff0daefc445c92e616dc716fa56f282cedf"
+            },
+            "goal_counter": {
+              "decoded": {
+                "version": 1,
+                "id": 2700118691,
+                "kind": "ack",
+                "fields": {
+                  "context": 8113,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "happens",
+                        "抵达后准备的等待"
+                      ],
+                      [
+                        "happens",
+                        "本次去西门抵达"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 118,
+              "original_speed_seconds": 74.58,
+              "sha256": "3223282abaf1036c70bdcbad03e7e54f4292d8821a24a8adf2d1a3e6c998d679"
+            }
+          },
+          "guard": "both",
+          "goal": "unknown"
+        },
+        "waits-for-speaker-even-if-speaker-never-arrives": {
+          "facts": [
+            {
+              "id": "local:0",
+              "literal": [
+                "happens",
+                "所指前台停止对外服务"
+              ]
+            },
+            {
+              "id": "local:1",
+              "literal": [
+                "changes_state",
+                "所指前台停止对外服务",
+                "此次办理的前台服务",
+                "对外办事",
+                "停止对外办事"
+              ]
+            },
+            {
+              "id": "local:2",
+              "literal": [
+                "result_of",
+                "由所指前台关停形成的状态",
+                "所指前台停止对外服务"
+              ]
+            },
+            {
+              "id": "local:3",
+              "literal": [
+                "valid_for",
+                "由所指前台关停形成的状态",
+                "此次办理时间窗"
+              ]
+            },
+            {
+              "id": "local:4",
+              "literal": [
+                "happens",
+                "本次去西门抵达"
+              ]
+            },
+            {
+              "id": "local:5",
+              "literal": [
+                "instance_of",
+                "本次去西门抵达",
+                "oewn-02009962-v"
+              ]
+            },
+            {
+              "id": "local:6",
+              "literal": [
+                "agent_of",
+                "本次受话者",
+                "本次去西门抵达"
+              ]
+            },
+            {
+              "id": "local:7",
+              "literal": [
+                "changes_state",
+                "本次去西门抵达",
+                "本次受话者",
+                "尚未抵达所指西门",
+                "抵达所指西门"
+              ]
+            },
+            {
+              "id": "local:8",
+              "literal": [
+                "happens",
+                "抵达后准备的等待"
+              ]
+            },
+            {
+              "id": "local:9",
+              "literal": [
+                "instance_of",
+                "抵达后准备的等待",
+                "oewn-02647547-v"
+              ]
+            },
+            {
+              "id": "local:10",
+              "literal": [
+                "agent_of",
+                "本次受话者",
+                "抵达后准备的等待"
+              ]
+            },
+            {
+              "id": "local:11",
+              "literal": [
+                "located",
+                "抵达后准备的等待",
+                "双方所指西门"
+              ]
+            },
+            {
+              "id": "local:12",
+              "literal": [
+                "has_goal",
+                "抵达后准备的等待",
+                "与本次说话者在西门会合"
+              ]
+            },
+            {
+              "id": "local:13",
+              "literal": [
+                "ends_at",
+                "本次去西门抵达",
+                900
+              ]
+            },
+            {
+              "id": "local:14",
+              "literal": [
+                "starts_at",
+                "抵达后准备的等待",
+                900
+              ]
+            },
+            {
+              "id": "local:15",
+              "literal": [
+                "not",
+                [
+                  "happens",
+                  "与本次说话者在西门会合"
+                ]
+              ]
+            }
+          ],
+          "replies": {
+            "when": {
+              "decoded": {
+                "version": 1,
+                "id": 2713861821,
+                "kind": "ack",
+                "fields": {
+                  "context": 8111,
+                  "state": "true",
+                  "value": {
+                    "state": "true",
+                    "support": [
+                      "local:0",
+                      "local:1",
+                      "local:2",
+                      "local:3"
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 82,
+              "original_speed_seconds": 40.26,
+              "sha256": "2d3ffca8bece40499feae8fba366823b86b91959dc561450e428c3042da93c6b"
+            },
+            "goal": {
+              "decoded": {
+                "version": 1,
+                "id": 1748471868,
+                "kind": "ack",
+                "fields": {
+                  "context": 8112,
+                  "state": "true",
+                  "value": {
+                    "state": "true",
+                    "support": [
+                      "local:10",
+                      "local:11",
+                      "local:12",
+                      "local:13",
+                      "local:14",
+                      "local:4",
+                      "local:5",
+                      "local:6",
+                      "local:7",
+                      "local:8",
+                      "local:9"
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 143,
+              "original_speed_seconds": 58.74,
+              "sha256": "efcf8bb1912601d7b237102c5c9ca8cedb6ec6b0cc772e40fd6e00b0e9f069f2"
+            },
+            "goal_counter": {
+              "decoded": {
+                "version": 1,
+                "id": 1266766149,
+                "kind": "ack",
+                "fields": {
+                  "context": 8113,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown"
+                  }
+                }
+              },
+              "canonical_packet_bytes": 47,
+              "original_speed_seconds": 13.86,
+              "sha256": "bcdd03200fc13e17368e51283294d8bd3655b96f2ce4a39f10aa34a5cf97bb92"
+            }
+          },
+          "guard": "true",
+          "goal": "true"
+        },
+        "west-gate-is-only-nearby": {
+          "facts": [
+            {
+              "id": "local:0",
+              "literal": [
+                "happens",
+                "所指前台停止对外服务"
+              ]
+            },
+            {
+              "id": "local:1",
+              "literal": [
+                "changes_state",
+                "所指前台停止对外服务",
+                "此次办理的前台服务",
+                "对外办事",
+                "停止对外办事"
+              ]
+            },
+            {
+              "id": "local:2",
+              "literal": [
+                "result_of",
+                "由所指前台关停形成的状态",
+                "所指前台停止对外服务"
+              ]
+            },
+            {
+              "id": "local:3",
+              "literal": [
+                "valid_for",
+                "由所指前台关停形成的状态",
+                "此次办理时间窗"
+              ]
+            },
+            {
+              "id": "local:4",
+              "literal": [
+                "happens",
+                "本次去西门抵达"
+              ]
+            },
+            {
+              "id": "local:5",
+              "literal": [
+                "instance_of",
+                "本次去西门抵达",
+                "oewn-02009962-v"
+              ]
+            },
+            {
+              "id": "local:6",
+              "literal": [
+                "agent_of",
+                "本次受话者",
+                "本次去西门抵达"
+              ]
+            },
+            {
+              "id": "local:7",
+              "literal": [
+                "near",
+                "本次去西门抵达",
+                "双方所指西门"
+              ]
+            },
+            {
+              "id": "local:8",
+              "literal": [
+                "happens",
+                "抵达后准备的等待"
+              ]
+            },
+            {
+              "id": "local:9",
+              "literal": [
+                "instance_of",
+                "抵达后准备的等待",
+                "oewn-02647547-v"
+              ]
+            },
+            {
+              "id": "local:10",
+              "literal": [
+                "agent_of",
+                "本次受话者",
+                "抵达后准备的等待"
+              ]
+            },
+            {
+              "id": "local:11",
+              "literal": [
+                "located",
+                "抵达后准备的等待",
+                "双方所指西门"
+              ]
+            },
+            {
+              "id": "local:12",
+              "literal": [
+                "has_goal",
+                "抵达后准备的等待",
+                "与本次说话者在西门会合"
+              ]
+            },
+            {
+              "id": "local:13",
+              "literal": [
+                "ends_at",
+                "本次去西门抵达",
+                900
+              ]
+            },
+            {
+              "id": "local:14",
+              "literal": [
+                "starts_at",
+                "抵达后准备的等待",
+                900
+              ]
+            }
+          ],
+          "replies": {
+            "when": {
+              "decoded": {
+                "version": 1,
+                "id": 1651065310,
+                "kind": "ack",
+                "fields": {
+                  "context": 8111,
+                  "state": "true",
+                  "value": {
+                    "state": "true",
+                    "support": [
+                      "local:0",
+                      "local:1",
+                      "local:2",
+                      "local:3"
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 82,
+              "original_speed_seconds": 40.26,
+              "sha256": "a437b452c6fb8de2db9ae06169243b59b47c2bc8e77d532102129f08f4341184"
+            },
+            "goal": {
+              "decoded": {
+                "version": 1,
+                "id": 4256836413,
+                "kind": "ack",
+                "fields": {
+                  "context": 8112,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "changes_state",
+                        "本次去西门抵达",
+                        "本次受话者",
+                        "尚未抵达所指西门",
+                        "抵达所指西门"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 150,
+              "original_speed_seconds": 90.42,
+              "sha256": "79213b359e026e16fe31c4f3f0938faa698158f65064f2a41fd596b975bc0145"
+            },
+            "goal_counter": {
+              "decoded": {
+                "version": 1,
+                "id": 654326922,
+                "kind": "ack",
+                "fields": {
+                  "context": 8113,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown"
+                  }
+                }
+              },
+              "canonical_packet_bytes": 47,
+              "original_speed_seconds": 13.86,
+              "sha256": "8433fcb7496fa1617d83ed8dbed2e26fca8c7e5d8ef87e08bddcd2f7b3bcc296"
+            }
+          },
+          "guard": "true",
+          "goal": "unknown"
+        },
+        "awaits-another-person": {
+          "facts": [
+            {
+              "id": "local:0",
+              "literal": [
+                "happens",
+                "所指前台停止对外服务"
+              ]
+            },
+            {
+              "id": "local:1",
+              "literal": [
+                "changes_state",
+                "所指前台停止对外服务",
+                "此次办理的前台服务",
+                "对外办事",
+                "停止对外办事"
+              ]
+            },
+            {
+              "id": "local:2",
+              "literal": [
+                "result_of",
+                "由所指前台关停形成的状态",
+                "所指前台停止对外服务"
+              ]
+            },
+            {
+              "id": "local:3",
+              "literal": [
+                "valid_for",
+                "由所指前台关停形成的状态",
+                "此次办理时间窗"
+              ]
+            },
+            {
+              "id": "local:4",
+              "literal": [
+                "happens",
+                "本次去西门抵达"
+              ]
+            },
+            {
+              "id": "local:5",
+              "literal": [
+                "instance_of",
+                "本次去西门抵达",
+                "oewn-02009962-v"
+              ]
+            },
+            {
+              "id": "local:6",
+              "literal": [
+                "agent_of",
+                "本次受话者",
+                "本次去西门抵达"
+              ]
+            },
+            {
+              "id": "local:7",
+              "literal": [
+                "changes_state",
+                "本次去西门抵达",
+                "本次受话者",
+                "尚未抵达所指西门",
+                "抵达所指西门"
+              ]
+            },
+            {
+              "id": "local:8",
+              "literal": [
+                "happens",
+                "抵达后准备的等待"
+              ]
+            },
+            {
+              "id": "local:9",
+              "literal": [
+                "instance_of",
+                "抵达后准备的等待",
+                "oewn-02647547-v"
+              ]
+            },
+            {
+              "id": "local:10",
+              "literal": [
+                "agent_of",
+                "本次受话者",
+                "抵达后准备的等待"
+              ]
+            },
+            {
+              "id": "local:11",
+              "literal": [
+                "located",
+                "抵达后准备的等待",
+                "双方所指西门"
+              ]
+            },
+            {
+              "id": "local:12",
+              "literal": [
+                "has_goal",
+                "抵达后准备的等待",
+                "在西门会合另一人"
+              ]
+            },
+            {
+              "id": "local:13",
+              "literal": [
+                "ends_at",
+                "本次去西门抵达",
+                900
+              ]
+            },
+            {
+              "id": "local:14",
+              "literal": [
+                "starts_at",
+                "抵达后准备的等待",
+                900
+              ]
+            }
+          ],
+          "replies": {
+            "when": {
+              "decoded": {
+                "version": 1,
+                "id": 3694264375,
+                "kind": "ack",
+                "fields": {
+                  "context": 8111,
+                  "state": "true",
+                  "value": {
+                    "state": "true",
+                    "support": [
+                      "local:0",
+                      "local:1",
+                      "local:2",
+                      "local:3"
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 82,
+              "original_speed_seconds": 40.26,
+              "sha256": "fdd1bd1f761c452f96ea086a62df47aaf192f12e5737068fd6919eb4d1205381"
+            },
+            "goal": {
+              "decoded": {
+                "version": 1,
+                "id": 1307481801,
+                "kind": "ack",
+                "fields": {
+                  "context": 8112,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "has_goal",
+                        "抵达后准备的等待",
+                        "与本次说话者在西门会合"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 123,
+              "original_speed_seconds": 79.86,
+              "sha256": "40a8fa5e4fcef516383a08fbb600f0b4b4ebfe604e51871ac55e62934304d32c"
+            },
+            "goal_counter": {
+              "decoded": {
+                "version": 1,
+                "id": 3428789976,
+                "kind": "ack",
+                "fields": {
+                  "context": 8113,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown"
+                  }
+                }
+              },
+              "canonical_packet_bytes": 47,
+              "original_speed_seconds": 13.86,
+              "sha256": "b299c2ccc359ebe0eff4b3684624c74f913a448a5e4910cdab578cf72acad6b8"
+            }
+          },
+          "guard": "true",
+          "goal": "unknown"
+        },
+        "began-waiting-before-arrival": {
+          "facts": [
+            {
+              "id": "local:0",
+              "literal": [
+                "happens",
+                "所指前台停止对外服务"
+              ]
+            },
+            {
+              "id": "local:1",
+              "literal": [
+                "changes_state",
+                "所指前台停止对外服务",
+                "此次办理的前台服务",
+                "对外办事",
+                "停止对外办事"
+              ]
+            },
+            {
+              "id": "local:2",
+              "literal": [
+                "result_of",
+                "由所指前台关停形成的状态",
+                "所指前台停止对外服务"
+              ]
+            },
+            {
+              "id": "local:3",
+              "literal": [
+                "valid_for",
+                "由所指前台关停形成的状态",
+                "此次办理时间窗"
+              ]
+            },
+            {
+              "id": "local:4",
+              "literal": [
+                "happens",
+                "本次去西门抵达"
+              ]
+            },
+            {
+              "id": "local:5",
+              "literal": [
+                "instance_of",
+                "本次去西门抵达",
+                "oewn-02009962-v"
+              ]
+            },
+            {
+              "id": "local:6",
+              "literal": [
+                "agent_of",
+                "本次受话者",
+                "本次去西门抵达"
+              ]
+            },
+            {
+              "id": "local:7",
+              "literal": [
+                "changes_state",
+                "本次去西门抵达",
+                "本次受话者",
+                "尚未抵达所指西门",
+                "抵达所指西门"
+              ]
+            },
+            {
+              "id": "local:8",
+              "literal": [
+                "happens",
+                "抵达后准备的等待"
+              ]
+            },
+            {
+              "id": "local:9",
+              "literal": [
+                "instance_of",
+                "抵达后准备的等待",
+                "oewn-02647547-v"
+              ]
+            },
+            {
+              "id": "local:10",
+              "literal": [
+                "agent_of",
+                "本次受话者",
+                "抵达后准备的等待"
+              ]
+            },
+            {
+              "id": "local:11",
+              "literal": [
+                "located",
+                "抵达后准备的等待",
+                "双方所指西门"
+              ]
+            },
+            {
+              "id": "local:12",
+              "literal": [
+                "has_goal",
+                "抵达后准备的等待",
+                "与本次说话者在西门会合"
+              ]
+            },
+            {
+              "id": "local:13",
+              "literal": [
+                "ends_at",
+                "本次去西门抵达",
+                900
+              ]
+            },
+            {
+              "id": "local:14",
+              "literal": [
+                "starts_at",
+                "抵达后准备的等待",
+                899
+              ]
+            }
+          ],
+          "replies": {
+            "when": {
+              "decoded": {
+                "version": 1,
+                "id": 3945320672,
+                "kind": "ack",
+                "fields": {
+                  "context": 8111,
+                  "state": "true",
+                  "value": {
+                    "state": "true",
+                    "support": [
+                      "local:0",
+                      "local:1",
+                      "local:2",
+                      "local:3"
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 82,
+              "original_speed_seconds": 40.26,
+              "sha256": "d7232a955ff4255449ab59f55b38dbff7b1c90f14cd9900802fd5176fdca638a"
+            },
+            "goal": {
+              "decoded": {
+                "version": 1,
+                "id": 1224885016,
+                "kind": "ack",
+                "fields": {
+                  "context": 8112,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown"
+                  }
+                }
+              },
+              "canonical_packet_bytes": 47,
+              "original_speed_seconds": 13.86,
+              "sha256": "f34b2d14e3ed14207a30dccbbb0d04c461c5f0fb60b381663405b0d1f5c4c366"
+            },
+            "goal_counter": {
+              "decoded": {
+                "version": 1,
+                "id": 961422131,
+                "kind": "ack",
+                "fields": {
+                  "context": 8113,
+                  "state": "true",
+                  "value": {
+                    "state": "true",
+                    "support": [
+                      "local:13",
+                      "local:14",
+                      "local:4",
+                      "local:8"
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 84,
+              "original_speed_seconds": 42.9,
+              "sha256": "21d4411117a340e4d33586cc3e19c600b7f97827b402fefdc9702147bb5a9a68"
+            }
+          },
+          "guard": "true",
+          "goal": "false"
+        },
+        "two-contradictory-starts": {
+          "facts": [
+            {
+              "id": "local:0",
+              "literal": [
+                "happens",
+                "所指前台停止对外服务"
+              ]
+            },
+            {
+              "id": "local:1",
+              "literal": [
+                "changes_state",
+                "所指前台停止对外服务",
+                "此次办理的前台服务",
+                "对外办事",
+                "停止对外办事"
+              ]
+            },
+            {
+              "id": "local:2",
+              "literal": [
+                "result_of",
+                "由所指前台关停形成的状态",
+                "所指前台停止对外服务"
+              ]
+            },
+            {
+              "id": "local:3",
+              "literal": [
+                "valid_for",
+                "由所指前台关停形成的状态",
+                "此次办理时间窗"
+              ]
+            },
+            {
+              "id": "local:4",
+              "literal": [
+                "happens",
+                "本次去西门抵达"
+              ]
+            },
+            {
+              "id": "local:5",
+              "literal": [
+                "instance_of",
+                "本次去西门抵达",
+                "oewn-02009962-v"
+              ]
+            },
+            {
+              "id": "local:6",
+              "literal": [
+                "agent_of",
+                "本次受话者",
+                "本次去西门抵达"
+              ]
+            },
+            {
+              "id": "local:7",
+              "literal": [
+                "changes_state",
+                "本次去西门抵达",
+                "本次受话者",
+                "尚未抵达所指西门",
+                "抵达所指西门"
+              ]
+            },
+            {
+              "id": "local:8",
+              "literal": [
+                "happens",
+                "抵达后准备的等待"
+              ]
+            },
+            {
+              "id": "local:9",
+              "literal": [
+                "instance_of",
+                "抵达后准备的等待",
+                "oewn-02647547-v"
+              ]
+            },
+            {
+              "id": "local:10",
+              "literal": [
+                "agent_of",
+                "本次受话者",
+                "抵达后准备的等待"
+              ]
+            },
+            {
+              "id": "local:11",
+              "literal": [
+                "located",
+                "抵达后准备的等待",
+                "双方所指西门"
+              ]
+            },
+            {
+              "id": "local:12",
+              "literal": [
+                "has_goal",
+                "抵达后准备的等待",
+                "与本次说话者在西门会合"
+              ]
+            },
+            {
+              "id": "local:13",
+              "literal": [
+                "ends_at",
+                "本次去西门抵达",
+                900
+              ]
+            },
+            {
+              "id": "local:14",
+              "literal": [
+                "starts_at",
+                "抵达后准备的等待",
+                900
+              ]
+            },
+            {
+              "id": "local:15",
+              "literal": [
+                "starts_at",
+                "抵达后准备的等待",
+                899
+              ]
+            }
+          ],
+          "replies": {
+            "when": {
+              "decoded": {
+                "version": 1,
+                "id": 1715870014,
+                "kind": "ack",
+                "fields": {
+                  "context": 8111,
+                  "state": "true",
+                  "value": {
+                    "state": "true",
+                    "support": [
+                      "local:0",
+                      "local:1",
+                      "local:2",
+                      "local:3"
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 82,
+              "original_speed_seconds": 40.26,
+              "sha256": "bc632ad2a214f1712ebb85f865f56b132f78478f12b6988c2599c6300f7842e9"
+            },
+            "goal": {
+              "decoded": {
+                "version": 1,
+                "id": 3680220621,
+                "kind": "ack",
+                "fields": {
+                  "context": 8112,
+                  "state": "true",
+                  "value": {
+                    "state": "true",
+                    "support": [
+                      "local:10",
+                      "local:11",
+                      "local:12",
+                      "local:13",
+                      "local:14",
+                      "local:4",
+                      "local:5",
+                      "local:6",
+                      "local:7",
+                      "local:8",
+                      "local:9"
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 143,
+              "original_speed_seconds": 58.74,
+              "sha256": "55d04a1f6f73699361066e182f2349c3d4f8f1aabb5060a258a2d2c12c23cc94"
+            },
+            "goal_counter": {
+              "decoded": {
+                "version": 1,
+                "id": 3414230338,
+                "kind": "ack",
+                "fields": {
+                  "context": 8113,
+                  "state": "true",
+                  "value": {
+                    "state": "true",
+                    "support": [
+                      "local:13",
+                      "local:15",
+                      "local:4",
+                      "local:8"
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 84,
+              "original_speed_seconds": 42.9,
+              "sha256": "c5714a1f049afac62c64558472e4238759225f444b240f12095aec2542402e7b"
+            }
+          },
+          "guard": "true",
+          "goal": "both"
+        }
+      }
+    },
+    {
+      "id": "04-04",
+      "text": "如果金额对不上，就先核对手续费。",
+      "agreement": {
+        "snapshot": "该轮同一对账快照",
+        "currency": "人民币分",
+        "phase": "本次差额后的下一轮排查",
+        "check": "此次手续费核对",
+        "order": "the one actual first position in the specified investigation, not planning rank",
+        "rank_property": "本次差额后的下一轮排查的实际开始顺位"
+      },
+      "sent": {
+        "request": {
+          "decoded": {
+            "version": 1,
+            "id": 8120,
+            "kind": "request",
+            "fields": {
+              "action": "open.language/1",
+              "value": {
+                "act": "request",
+                "goal": [
+                  "and",
+                  [
+                    "happens",
+                    "此次手续费核对"
+                  ],
+                  [
+                    "instance_of",
+                    "此次手续费核对",
+                    "oewn-00654571-v"
+                  ],
+                  [
+                    "agent_of",
+                    "本次受话执行者",
+                    "此次手续费核对"
+                  ],
+                  [
+                    "patient_of",
+                    "该快照的双方手续费明细",
+                    "此次手续费核对"
+                  ],
+                  [
+                    "has_goal",
+                    "此次手续费核对",
+                    "确认该快照手续费明细是否相符"
+                  ],
+                  [
+                    "has_step",
+                    "本次差额后的下一轮排查",
+                    "此次手续费核对"
+                  ],
+                  [
+                    "measured",
+                    "此次手续费核对",
+                    "本次差额后的下一轮排查的实际开始顺位",
+                    1,
+                    "顺位"
+                  ]
+                ],
+                "when": [
+                  "exists.open",
+                  "?book",
+                  [
+                    "measured",
+                    "该轮同一对账快照",
+                    "当前应核对的账载额",
+                    "?book",
+                    "人民币分"
+                  ],
+                  [
+                    "exists.open",
+                    "?voucher",
+                    [
+                      "measured",
+                      "该轮同一对账快照",
+                      "当前应核对的凭证额",
+                      "?voucher",
+                      "人民币分"
+                    ],
+                    [
+                      "not",
+                      [
+                        "eq",
+                        "?book",
+                        "?voucher"
+                      ]
+                    ]
+                  ]
+                ]
+              },
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          },
+          "canonical_packet_bytes": 787,
+          "original_speed_seconds": 412.5,
+          "sha256": "c114aaaa873a87fbd18813736dfda726e0890dd898299d8f6189f845416e78cb"
+        },
+        "when": {
+          "decoded": {
+            "version": 1,
+            "id": 8121,
+            "kind": "request",
+            "fields": {
+              "action": "open.language/1",
+              "value": {
+                "act": "ask",
+                "ask": [
+                  "exists.open",
+                  "?book",
+                  [
+                    "measured",
+                    "该轮同一对账快照",
+                    "当前应核对的账载额",
+                    "?book",
+                    "人民币分"
+                  ],
+                  [
+                    "exists.open",
+                    "?voucher",
+                    [
+                      "measured",
+                      "该轮同一对账快照",
+                      "当前应核对的凭证额",
+                      "?voucher",
+                      "人民币分"
+                    ],
+                    [
+                      "not",
+                      [
+                        "eq",
+                        "?book",
+                        "?voucher"
+                      ]
+                    ]
+                  ]
+                ]
+              },
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          },
+          "canonical_packet_bytes": 328,
+          "original_speed_seconds": 214.5,
+          "sha256": "deebaf1ee1ec1b35f33ad2acf91655e5c060cd521fc51e382294385957d4715f"
+        },
+        "goal": {
+          "decoded": {
+            "version": 1,
+            "id": 8122,
+            "kind": "request",
+            "fields": {
+              "action": "open.language/1",
+              "value": {
+                "act": "ask",
+                "ask": [
+                  "and",
+                  [
+                    "happens",
+                    "此次手续费核对"
+                  ],
+                  [
+                    "instance_of",
+                    "此次手续费核对",
+                    "oewn-00654571-v"
+                  ],
+                  [
+                    "agent_of",
+                    "本次受话执行者",
+                    "此次手续费核对"
+                  ],
+                  [
+                    "patient_of",
+                    "该快照的双方手续费明细",
+                    "此次手续费核对"
+                  ],
+                  [
+                    "has_goal",
+                    "此次手续费核对",
+                    "确认该快照手续费明细是否相符"
+                  ],
+                  [
+                    "has_step",
+                    "本次差额后的下一轮排查",
+                    "此次手续费核对"
+                  ],
+                  [
+                    "measured",
+                    "此次手续费核对",
+                    "本次差额后的下一轮排查的实际开始顺位",
+                    1,
+                    "顺位"
+                  ]
+                ]
+              },
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          },
+          "canonical_packet_bytes": 545,
+          "original_speed_seconds": 314.82,
+          "sha256": "f6d69c395e99aa84e32a225ba8ef42afca8c6d3718db0fbbd51a982e66cdfc1c"
+        },
+        "counter": {
+          "decoded": {
+            "version": 1,
+            "id": 8123,
+            "kind": "request",
+            "fields": {
+              "action": "open.language/1",
+              "value": {
+                "act": "ask",
+                "ask": [
+                  "exists.open",
+                  "?book",
+                  [
+                    "measured",
+                    "该轮同一对账快照",
+                    "当前应核对的账载额",
+                    "?book",
+                    "人民币分"
+                  ],
+                  [
+                    "exists.open",
+                    "?voucher",
+                    [
+                      "measured",
+                      "该轮同一对账快照",
+                      "当前应核对的凭证额",
+                      "?voucher",
+                      "人民币分"
+                    ],
+                    [
+                      "eq",
+                      "?book",
+                      "?voucher"
+                    ]
+                  ]
+                ]
+              },
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          },
+          "canonical_packet_bytes": 323,
+          "original_speed_seconds": 209.22,
+          "sha256": "861900a3275df2ad9f50d9b25009f58d472eba2b7ad8ab4472431b0a553d2145"
+        },
+        "goal_counter": {
+          "decoded": {
+            "version": 1,
+            "id": 8124,
+            "kind": "request",
+            "fields": {
+              "action": "open.language/1",
+              "value": {
+                "act": "ask",
+                "ask": [
+                  "or",
+                  [
+                    "and",
+                    [
+                      "happens",
+                      "此次手续费核对"
+                    ],
+                    [
+                      "has_step",
+                      "本次差额后的下一轮排查",
+                      "此次手续费核对"
+                    ],
+                    [
+                      "exists.open",
+                      "?position",
+                      [
+                        "measured",
+                        "此次手续费核对",
+                        "本次差额后的下一轮排查的实际开始顺位",
+                        "?position",
+                        "顺位"
+                      ],
+                      [
+                        "gt",
+                        "?position",
+                        1
+                      ]
+                    ]
+                  ],
+                  [
+                    "exists.open",
+                    "?action",
+                    [
+                      "has_step",
+                      "本次差额后的下一轮排查",
+                      "?action"
+                    ],
+                    [
+                      "and",
+                      [
+                        "not",
+                        [
+                          "eq",
+                          "?action",
+                          "此次手续费核对"
+                        ]
+                      ],
+                      [
+                        "happens",
+                        "?action"
+                      ],
+                      [
+                        "measured",
+                        "?action",
+                        "本次差额后的下一轮排查的实际开始顺位",
+                        1,
+                        "顺位"
+                      ]
+                    ]
+                  ]
+                ]
+              },
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          },
+          "canonical_packet_bytes": 563,
+          "original_speed_seconds": 272.58,
+          "sha256": "51474ca13744e3e12a6426e5611cf043800873ff0defc39c020204a7a2b29fac"
+        }
+      },
+      "receipt": {
+        "decoded": {
+          "version": 1,
+          "id": 2702020429,
+          "kind": "ack",
+          "fields": {
+            "context": 8120,
+            "value": {
+              "act": "request"
+            },
+            "state": "received"
+          }
+        },
+        "canonical_packet_bytes": 46,
+        "original_speed_seconds": 42.9,
+        "sha256": "a4773e204bced2306b2fdb6c50ab629b258d7173df4750812854a3feba042e7f"
+      },
+      "trials": {
+        "same-snapshot-fee-first": {
+          "facts": [
+            {
+              "id": "local:0",
+              "literal": [
+                "measured",
+                "该轮同一对账快照",
+                "当前应核对的账载额",
+                140,
+                "人民币分"
+              ]
+            },
+            {
+              "id": "local:1",
+              "literal": [
+                "measured",
+                "该轮同一对账快照",
+                "当前应核对的凭证额",
+                139,
+                "人民币分"
+              ]
+            },
+            {
+              "id": "local:2",
+              "literal": [
+                "happens",
+                "此次手续费核对"
+              ]
+            },
+            {
+              "id": "local:3",
+              "literal": [
+                "instance_of",
+                "此次手续费核对",
+                "oewn-00654571-v"
+              ]
+            },
+            {
+              "id": "local:4",
+              "literal": [
+                "agent_of",
+                "本次受话执行者",
+                "此次手续费核对"
+              ]
+            },
+            {
+              "id": "local:5",
+              "literal": [
+                "patient_of",
+                "该快照的双方手续费明细",
+                "此次手续费核对"
+              ]
+            },
+            {
+              "id": "local:6",
+              "literal": [
+                "has_goal",
+                "此次手续费核对",
+                "确认该快照手续费明细是否相符"
+              ]
+            },
+            {
+              "id": "local:7",
+              "literal": [
+                "has_step",
+                "本次差额后的下一轮排查",
+                "此次手续费核对"
+              ]
+            },
+            {
+              "id": "local:8",
+              "literal": [
+                "measured",
+                "此次手续费核对",
+                "本次差额后的下一轮排查的实际开始顺位",
+                1,
+                "顺位"
+              ]
+            }
+          ],
+          "replies": {
+            "when": {
+              "decoded": {
+                "version": 1,
+                "id": 2503691759,
+                "kind": "ack",
+                "fields": {
+                  "context": 8121,
+                  "state": "true",
+                  "value": {
+                    "state": "true",
+                    "support": [
+                      "local:0",
+                      "local:1"
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 66,
+              "original_speed_seconds": 32.34,
+              "sha256": "879508ac383e875d625ed91de0959f4e693e9995dfc6f855368d034e43a5bf2b"
+            },
+            "goal": {
+              "decoded": {
+                "version": 1,
+                "id": 1995987951,
+                "kind": "ack",
+                "fields": {
+                  "context": 8122,
+                  "state": "true",
+                  "value": {
+                    "state": "true",
+                    "support": [
+                      "local:2",
+                      "local:3",
+                      "local:4",
+                      "local:5",
+                      "local:6",
+                      "local:7",
+                      "local:8"
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 106,
+              "original_speed_seconds": 45.54,
+              "sha256": "1b6a57518944459feeb2c91813cf839ebf1deebe5342b530bf374b12c7729863"
+            },
+            "counter": {
+              "decoded": {
+                "version": 1,
+                "id": 397208774,
+                "kind": "ack",
+                "fields": {
+                  "context": 8123,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown"
+                  }
+                }
+              },
+              "canonical_packet_bytes": 47,
+              "original_speed_seconds": 13.86,
+              "sha256": "a58fbc0db3fce3dfb98d302bdbb61ca8698e1c1fe859a67048cfe45511a16098"
+            },
+            "goal_counter": {
+              "decoded": {
+                "version": 1,
+                "id": 2314927056,
+                "kind": "ack",
+                "fields": {
+                  "context": 8124,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown"
+                  }
+                }
+              },
+              "canonical_packet_bytes": 47,
+              "original_speed_seconds": 13.86,
+              "sha256": "7fe7b5faa1613390ae10ee074a74996084b3283f7a103c6dd053564c62948487"
+            }
+          },
+          "guard": "true",
+          "goal": "true"
+        },
+        "equal-amounts": {
+          "facts": [
+            {
+              "id": "local:0",
+              "literal": [
+                "measured",
+                "该轮同一对账快照",
+                "当前应核对的账载额",
+                140,
+                "人民币分"
+              ]
+            },
+            {
+              "id": "local:1",
+              "literal": [
+                "measured",
+                "该轮同一对账快照",
+                "当前应核对的凭证额",
+                140,
+                "人民币分"
+              ]
+            }
+          ],
+          "replies": {
+            "when": {
+              "decoded": {
+                "version": 1,
+                "id": 911249011,
+                "kind": "ack",
+                "fields": {
+                  "context": 8121,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown"
+                  }
+                }
+              },
+              "canonical_packet_bytes": 47,
+              "original_speed_seconds": 13.86,
+              "sha256": "855fd6257618d2e3982026a18dd8d0a299d73067a12c121d93eff21f9d516390"
+            },
+            "goal": {
+              "decoded": {
+                "version": 1,
+                "id": 1623324287,
+                "kind": "ack",
+                "fields": {
+                  "context": 8122,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "本次受话执行者",
+                        "此次手续费核对"
+                      ],
+                      [
+                        "happens",
+                        "此次手续费核对"
+                      ],
+                      [
+                        "has_goal",
+                        "此次手续费核对",
+                        "确认该快照手续费明细是否相符"
+                      ],
+                      [
+                        "has_step",
+                        "本次差额后的下一轮排查",
+                        "此次手续费核对"
+                      ],
+                      [
+                        "instance_of",
+                        "此次手续费核对",
+                        "oewn-00654571-v"
+                      ],
+                      [
+                        "measured",
+                        "此次手续费核对",
+                        "本次差额后的下一轮排查的实际开始顺位",
+                        1,
+                        "顺位"
+                      ],
+                      [
+                        "patient_of",
+                        "该快照的双方手续费明细",
+                        "此次手续费核对"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 497,
+              "original_speed_seconds": 248.82,
+              "sha256": "d340d7d4985800f1b36c8f8a22849e6cbbaee33bd1b56d57c1de46574c04e8f5"
+            },
+            "counter": {
+              "decoded": {
+                "version": 1,
+                "id": 2089968390,
+                "kind": "ack",
+                "fields": {
+                  "context": 8123,
+                  "state": "true",
+                  "value": {
+                    "state": "true",
+                    "support": [
+                      "local:0",
+                      "local:1"
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 66,
+              "original_speed_seconds": 32.34,
+              "sha256": "4e9580e9f8914b7570313f359e8058637410bda27f7c184afa2d59f8d0f22c98"
+            },
+            "goal_counter": {
+              "decoded": {
+                "version": 1,
+                "id": 2335787637,
+                "kind": "ack",
+                "fields": {
+                  "context": 8124,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "happens",
+                        "此次手续费核对"
+                      ],
+                      [
+                        "has_step",
+                        "本次差额后的下一轮排查",
+                        "此次手续费核对"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 151,
+              "original_speed_seconds": 98.34,
+              "sha256": "d421bbb6a3228059d061baed34f3b0129753a8bfe9a6509185fddb2791e54fd3"
+            }
+          },
+          "guard": "false",
+          "goal": "unknown"
+        },
+        "conflicting-voucher-records": {
+          "facts": [
+            {
+              "id": "local:0",
+              "literal": [
+                "measured",
+                "该轮同一对账快照",
+                "当前应核对的账载额",
+                140,
+                "人民币分"
+              ]
+            },
+            {
+              "id": "local:1",
+              "literal": [
+                "measured",
+                "该轮同一对账快照",
+                "当前应核对的凭证额",
+                140,
+                "人民币分"
+              ]
+            },
+            {
+              "id": "local:2",
+              "literal": [
+                "measured",
+                "该轮同一对账快照",
+                "当前应核对的凭证额",
+                139,
+                "人民币分"
+              ]
+            }
+          ],
+          "replies": {
+            "when": {
+              "decoded": {
+                "version": 1,
+                "id": 4137621256,
+                "kind": "ack",
+                "fields": {
+                  "context": 8121,
+                  "state": "true",
+                  "value": {
+                    "state": "true",
+                    "support": [
+                      "local:0",
+                      "local:2"
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 66,
+              "original_speed_seconds": 32.34,
+              "sha256": "fedc5e0b33cc93ed67784935491e8b974a79b13a72680acaa29569c18a5a53de"
+            },
+            "goal": {
+              "decoded": {
+                "version": 1,
+                "id": 2214094272,
+                "kind": "ack",
+                "fields": {
+                  "context": 8122,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "本次受话执行者",
+                        "此次手续费核对"
+                      ],
+                      [
+                        "happens",
+                        "此次手续费核对"
+                      ],
+                      [
+                        "has_goal",
+                        "此次手续费核对",
+                        "确认该快照手续费明细是否相符"
+                      ],
+                      [
+                        "has_step",
+                        "本次差额后的下一轮排查",
+                        "此次手续费核对"
+                      ],
+                      [
+                        "instance_of",
+                        "此次手续费核对",
+                        "oewn-00654571-v"
+                      ],
+                      [
+                        "measured",
+                        "此次手续费核对",
+                        "本次差额后的下一轮排查的实际开始顺位",
+                        1,
+                        "顺位"
+                      ],
+                      [
+                        "patient_of",
+                        "该快照的双方手续费明细",
+                        "此次手续费核对"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 497,
+              "original_speed_seconds": 248.82,
+              "sha256": "dba067c9515cd533ccde3faab7ab6e9b19f46c6c7d798a905d3e438cd901bb14"
+            },
+            "counter": {
+              "decoded": {
+                "version": 1,
+                "id": 2103707735,
+                "kind": "ack",
+                "fields": {
+                  "context": 8123,
+                  "state": "true",
+                  "value": {
+                    "state": "true",
+                    "support": [
+                      "local:0",
+                      "local:1"
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 66,
+              "original_speed_seconds": 32.34,
+              "sha256": "44b5c6741e3ce9d2586ccf9dbacc0833cc62e07198c74e521c895c468108b9bf"
+            },
+            "goal_counter": {
+              "decoded": {
+                "version": 1,
+                "id": 2758795864,
+                "kind": "ack",
+                "fields": {
+                  "context": 8124,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "happens",
+                        "此次手续费核对"
+                      ],
+                      [
+                        "has_step",
+                        "本次差额后的下一轮排查",
+                        "此次手续费核对"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 151,
+              "original_speed_seconds": 98.34,
+              "sha256": "e6d692560526ac4c684f0229879ddd34e9ee5d23e585fc62c434f7605068b4c0"
+            }
+          },
+          "guard": "both",
+          "goal": "unknown"
+        },
+        "only-one-reading": {
+          "facts": [
+            {
+              "id": "local:0",
+              "literal": [
+                "measured",
+                "该轮同一对账快照",
+                "当前应核对的账载额",
+                140,
+                "人民币分"
+              ]
+            }
+          ],
+          "replies": {
+            "when": {
+              "decoded": {
+                "version": 1,
+                "id": 1059963235,
+                "kind": "ack",
+                "fields": {
+                  "context": 8121,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown"
+                  }
+                }
+              },
+              "canonical_packet_bytes": 47,
+              "original_speed_seconds": 13.86,
+              "sha256": "2db46c0437ef1603196ca4ac3d31acdc48feec8b1524cd69079637e1dc47e2ce"
+            },
+            "goal": {
+              "decoded": {
+                "version": 1,
+                "id": 3209589921,
+                "kind": "ack",
+                "fields": {
+                  "context": 8122,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "本次受话执行者",
+                        "此次手续费核对"
+                      ],
+                      [
+                        "happens",
+                        "此次手续费核对"
+                      ],
+                      [
+                        "has_goal",
+                        "此次手续费核对",
+                        "确认该快照手续费明细是否相符"
+                      ],
+                      [
+                        "has_step",
+                        "本次差额后的下一轮排查",
+                        "此次手续费核对"
+                      ],
+                      [
+                        "instance_of",
+                        "此次手续费核对",
+                        "oewn-00654571-v"
+                      ],
+                      [
+                        "measured",
+                        "此次手续费核对",
+                        "本次差额后的下一轮排查的实际开始顺位",
+                        1,
+                        "顺位"
+                      ],
+                      [
+                        "patient_of",
+                        "该快照的双方手续费明细",
+                        "此次手续费核对"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 497,
+              "original_speed_seconds": 248.82,
+              "sha256": "08c8c3648c3807b21e01b0206e3658dbdc052d915abec7409500d27638c1e405"
+            },
+            "counter": {
+              "decoded": {
+                "version": 1,
+                "id": 302472252,
+                "kind": "ack",
+                "fields": {
+                  "context": 8123,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown"
+                  }
+                }
+              },
+              "canonical_packet_bytes": 47,
+              "original_speed_seconds": 13.86,
+              "sha256": "8cd9a1e91759d0065ff96479d6e9b20739920f384672dc07a07cdd02eba5a0d7"
+            },
+            "goal_counter": {
+              "decoded": {
+                "version": 1,
+                "id": 2985331794,
+                "kind": "ack",
+                "fields": {
+                  "context": 8124,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "happens",
+                        "此次手续费核对"
+                      ],
+                      [
+                        "has_step",
+                        "本次差额后的下一轮排查",
+                        "此次手续费核对"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 151,
+              "original_speed_seconds": 98.34,
+              "sha256": "2166946edf9ec7ab0ac953024f9bf91693a7f4a3aca33c9c3f262fbd28149317"
+            }
+          },
+          "guard": "unknown",
+          "goal": "unknown"
+        },
+        "different-currency": {
+          "facts": [
+            {
+              "id": "local:0",
+              "literal": [
+                "measured",
+                "该轮同一对账快照",
+                "当前应核对的账载额",
+                140,
+                "人民币分"
+              ]
+            },
+            {
+              "id": "local:1",
+              "literal": [
+                "measured",
+                "该轮同一对账快照",
+                "当前应核对的凭证额",
+                139,
+                "美元分"
+              ]
+            }
+          ],
+          "replies": {
+            "when": {
+              "decoded": {
+                "version": 1,
+                "id": 1380045508,
+                "kind": "ack",
+                "fields": {
+                  "context": 8121,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown"
+                  }
+                }
+              },
+              "canonical_packet_bytes": 47,
+              "original_speed_seconds": 13.86,
+              "sha256": "90cb564a98ceb9680dab243d7f2ccbfda4d5e97c8fef698deb0fc4a536cae159"
+            },
+            "goal": {
+              "decoded": {
+                "version": 1,
+                "id": 1055716708,
+                "kind": "ack",
+                "fields": {
+                  "context": 8122,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "本次受话执行者",
+                        "此次手续费核对"
+                      ],
+                      [
+                        "happens",
+                        "此次手续费核对"
+                      ],
+                      [
+                        "has_goal",
+                        "此次手续费核对",
+                        "确认该快照手续费明细是否相符"
+                      ],
+                      [
+                        "has_step",
+                        "本次差额后的下一轮排查",
+                        "此次手续费核对"
+                      ],
+                      [
+                        "instance_of",
+                        "此次手续费核对",
+                        "oewn-00654571-v"
+                      ],
+                      [
+                        "measured",
+                        "此次手续费核对",
+                        "本次差额后的下一轮排查的实际开始顺位",
+                        1,
+                        "顺位"
+                      ],
+                      [
+                        "patient_of",
+                        "该快照的双方手续费明细",
+                        "此次手续费核对"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 497,
+              "original_speed_seconds": 248.82,
+              "sha256": "fd15f9fa2138b4dee4a0a7060b7ee0d2cd150348ccfeac14c9400dd1c0d8fe2e"
+            },
+            "counter": {
+              "decoded": {
+                "version": 1,
+                "id": 3771393459,
+                "kind": "ack",
+                "fields": {
+                  "context": 8123,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown"
+                  }
+                }
+              },
+              "canonical_packet_bytes": 47,
+              "original_speed_seconds": 13.86,
+              "sha256": "7a5efb19747518cedc06487594ded4b2f3534fc878fefa693b5eec1a7c65a249"
+            },
+            "goal_counter": {
+              "decoded": {
+                "version": 1,
+                "id": 3008726286,
+                "kind": "ack",
+                "fields": {
+                  "context": 8124,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "happens",
+                        "此次手续费核对"
+                      ],
+                      [
+                        "has_step",
+                        "本次差额后的下一轮排查",
+                        "此次手续费核对"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 151,
+              "original_speed_seconds": 98.34,
+              "sha256": "50bd23c219e12f78beb152df4828ff4929d77ad23f30ab883b07c8f62231ddeb"
+            }
+          },
+          "guard": "unknown",
+          "goal": "unknown"
+        },
+        "different-snapshot": {
+          "facts": [
+            {
+              "id": "local:0",
+              "literal": [
+                "measured",
+                "该轮同一对账快照",
+                "当前应核对的账载额",
+                140,
+                "人民币分"
+              ]
+            },
+            {
+              "id": "local:1",
+              "literal": [
+                "measured",
+                "另一快照",
+                "当前应核对的凭证额",
+                139,
+                "人民币分"
+              ]
+            }
+          ],
+          "replies": {
+            "when": {
+              "decoded": {
+                "version": 1,
+                "id": 499640434,
+                "kind": "ack",
+                "fields": {
+                  "context": 8121,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown"
+                  }
+                }
+              },
+              "canonical_packet_bytes": 47,
+              "original_speed_seconds": 13.86,
+              "sha256": "65aa979f7f0de0e0cce4be70a96786ad0cb3d1f2a09bf76c83e0bcda28bd3200"
+            },
+            "goal": {
+              "decoded": {
+                "version": 1,
+                "id": 3844092971,
+                "kind": "ack",
+                "fields": {
+                  "context": 8122,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "本次受话执行者",
+                        "此次手续费核对"
+                      ],
+                      [
+                        "happens",
+                        "此次手续费核对"
+                      ],
+                      [
+                        "has_goal",
+                        "此次手续费核对",
+                        "确认该快照手续费明细是否相符"
+                      ],
+                      [
+                        "has_step",
+                        "本次差额后的下一轮排查",
+                        "此次手续费核对"
+                      ],
+                      [
+                        "instance_of",
+                        "此次手续费核对",
+                        "oewn-00654571-v"
+                      ],
+                      [
+                        "measured",
+                        "此次手续费核对",
+                        "本次差额后的下一轮排查的实际开始顺位",
+                        1,
+                        "顺位"
+                      ],
+                      [
+                        "patient_of",
+                        "该快照的双方手续费明细",
+                        "此次手续费核对"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 497,
+              "original_speed_seconds": 248.82,
+              "sha256": "077f9dd051ded593d8c5496a42461db7288b1db161ac28b90c1f145da8669527"
+            },
+            "counter": {
+              "decoded": {
+                "version": 1,
+                "id": 2945425445,
+                "kind": "ack",
+                "fields": {
+                  "context": 8123,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown"
+                  }
+                }
+              },
+              "canonical_packet_bytes": 47,
+              "original_speed_seconds": 13.86,
+              "sha256": "a93c7bc65987ed6f34117e13fe055235ecf99db0f25446c0fac53fde54438079"
+            },
+            "goal_counter": {
+              "decoded": {
+                "version": 1,
+                "id": 1614935649,
+                "kind": "ack",
+                "fields": {
+                  "context": 8124,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "happens",
+                        "此次手续费核对"
+                      ],
+                      [
+                        "has_step",
+                        "本次差额后的下一轮排查",
+                        "此次手续费核对"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 151,
+              "original_speed_seconds": 98.34,
+              "sha256": "2132ae2594ef17c55de141e9cfb438551805e45a100f629c28225243bcbfa6fe"
+            }
+          },
+          "guard": "unknown",
+          "goal": "unknown"
+        },
+        "planned-first-no-observed-action": {
+          "facts": [
+            {
+              "id": "local:0",
+              "literal": [
+                "measured",
+                "该轮同一对账快照",
+                "当前应核对的账载额",
+                140,
+                "人民币分"
+              ]
+            },
+            {
+              "id": "local:1",
+              "literal": [
+                "measured",
+                "该轮同一对账快照",
+                "当前应核对的凭证额",
+                139,
+                "人民币分"
+              ]
+            },
+            {
+              "id": "local:2",
+              "literal": [
+                "instance_of",
+                "此次手续费核对",
+                "oewn-00654571-v"
+              ]
+            },
+            {
+              "id": "local:3",
+              "literal": [
+                "agent_of",
+                "本次受话执行者",
+                "此次手续费核对"
+              ]
+            },
+            {
+              "id": "local:4",
+              "literal": [
+                "patient_of",
+                "该快照的双方手续费明细",
+                "此次手续费核对"
+              ]
+            },
+            {
+              "id": "local:5",
+              "literal": [
+                "has_goal",
+                "此次手续费核对",
+                "确认该快照手续费明细是否相符"
+              ]
+            },
+            {
+              "id": "local:6",
+              "literal": [
+                "has_step",
+                "本次差额后的下一轮排查",
+                "此次手续费核对"
+              ]
+            },
+            {
+              "id": "local:7",
+              "literal": [
+                "scheduled_for",
+                "此次手续费核对",
+                500
+              ]
+            },
+            {
+              "id": "local:8",
+              "literal": [
+                "estimated",
+                "此次手续费核对",
+                "本次差额后的下一轮排查的实际开始顺位",
+                1,
+                "顺位"
+              ]
+            }
+          ],
+          "replies": {
+            "when": {
+              "decoded": {
+                "version": 1,
+                "id": 3254841350,
+                "kind": "ack",
+                "fields": {
+                  "context": 8121,
+                  "state": "true",
+                  "value": {
+                    "state": "true",
+                    "support": [
+                      "local:0",
+                      "local:1"
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 66,
+              "original_speed_seconds": 32.34,
+              "sha256": "25907a8bd071f67c753fbba2de4283cd54a8bb2d7fe2c32bfb7dc8a5c313d5fe"
+            },
+            "goal": {
+              "decoded": {
+                "version": 1,
+                "id": 5322450,
+                "kind": "ack",
+                "fields": {
+                  "context": 8122,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "happens",
+                        "此次手续费核对"
+                      ],
+                      [
+                        "measured",
+                        "此次手续费核对",
+                        "本次差额后的下一轮排查的实际开始顺位",
+                        1,
+                        "顺位"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 180,
+              "original_speed_seconds": 122.1,
+              "sha256": "e3c3edd1dbc31cf91f799bc02f2767636bdade960e0f923d1c9e4578856f57cb"
+            },
+            "counter": {
+              "decoded": {
+                "version": 1,
+                "id": 2854439215,
+                "kind": "ack",
+                "fields": {
+                  "context": 8123,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown"
+                  }
+                }
+              },
+              "canonical_packet_bytes": 47,
+              "original_speed_seconds": 13.86,
+              "sha256": "f7559dbb6c9ef728999b45e93a461b9afda776701bc5baf47b50d5313f6524aa"
+            },
+            "goal_counter": {
+              "decoded": {
+                "version": 1,
+                "id": 1091700217,
+                "kind": "ack",
+                "fields": {
+                  "context": 8124,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "happens",
+                        "此次手续费核对"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 84,
+              "original_speed_seconds": 45.54,
+              "sha256": "8858b50c3cb19d956f84ee674b6daaeb06ad0928724d68835e7568c2fd8562da"
+            }
+          },
+          "guard": "true",
+          "goal": "unknown"
+        },
+        "actual-fee-check-is-second": {
+          "facts": [
+            {
+              "id": "local:0",
+              "literal": [
+                "measured",
+                "该轮同一对账快照",
+                "当前应核对的账载额",
+                140,
+                "人民币分"
+              ]
+            },
+            {
+              "id": "local:1",
+              "literal": [
+                "measured",
+                "该轮同一对账快照",
+                "当前应核对的凭证额",
+                139,
+                "人民币分"
+              ]
+            },
+            {
+              "id": "local:2",
+              "literal": [
+                "happens",
+                "此次手续费核对"
+              ]
+            },
+            {
+              "id": "local:3",
+              "literal": [
+                "instance_of",
+                "此次手续费核对",
+                "oewn-00654571-v"
+              ]
+            },
+            {
+              "id": "local:4",
+              "literal": [
+                "agent_of",
+                "本次受话执行者",
+                "此次手续费核对"
+              ]
+            },
+            {
+              "id": "local:5",
+              "literal": [
+                "patient_of",
+                "该快照的双方手续费明细",
+                "此次手续费核对"
+              ]
+            },
+            {
+              "id": "local:6",
+              "literal": [
+                "has_goal",
+                "此次手续费核对",
+                "确认该快照手续费明细是否相符"
+              ]
+            },
+            {
+              "id": "local:7",
+              "literal": [
+                "has_step",
+                "本次差额后的下一轮排查",
+                "此次手续费核对"
+              ]
+            },
+            {
+              "id": "local:8",
+              "literal": [
+                "measured",
+                "此次手续费核对",
+                "本次差额后的下一轮排查的实际开始顺位",
+                2,
+                "顺位"
+              ]
+            }
+          ],
+          "replies": {
+            "when": {
+              "decoded": {
+                "version": 1,
+                "id": 1337801923,
+                "kind": "ack",
+                "fields": {
+                  "context": 8121,
+                  "state": "true",
+                  "value": {
+                    "state": "true",
+                    "support": [
+                      "local:0",
+                      "local:1"
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 66,
+              "original_speed_seconds": 32.34,
+              "sha256": "06286a635a2c872d18a3d38c6b7ebaf3e8b3525dabdefe1fb84ae44f68778f16"
+            },
+            "goal": {
+              "decoded": {
+                "version": 1,
+                "id": 1479486734,
+                "kind": "ack",
+                "fields": {
+                  "context": 8122,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "measured",
+                        "此次手续费核对",
+                        "本次差额后的下一轮排查的实际开始顺位",
+                        1,
+                        "顺位"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 149,
+              "original_speed_seconds": 103.62,
+              "sha256": "aaa20783f88f37877bec9ff07d9c8df10666a6e1a1863880fa2322a299c5225c"
+            },
+            "counter": {
+              "decoded": {
+                "version": 1,
+                "id": 2562748756,
+                "kind": "ack",
+                "fields": {
+                  "context": 8123,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown"
+                  }
+                }
+              },
+              "canonical_packet_bytes": 47,
+              "original_speed_seconds": 13.86,
+              "sha256": "aaf17a4acca9238c796b87f878d857837e2c3d0d360372579fd83e106a682568"
+            },
+            "goal_counter": {
+              "decoded": {
+                "version": 1,
+                "id": 3083677792,
+                "kind": "ack",
+                "fields": {
+                  "context": 8124,
+                  "state": "true",
+                  "value": {
+                    "state": "true",
+                    "support": [
+                      "local:2",
+                      "local:7",
+                      "local:8"
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 74,
+              "original_speed_seconds": 37.62,
+              "sha256": "28757d5d569365f3e13986dbf0db6de40514e65e4f08e65a3f39061b281600a6"
+            }
+          },
+          "guard": "true",
+          "goal": "false"
+        },
+        "same-check-has-both-ranks": {
+          "facts": [
+            {
+              "id": "local:0",
+              "literal": [
+                "measured",
+                "该轮同一对账快照",
+                "当前应核对的账载额",
+                140,
+                "人民币分"
+              ]
+            },
+            {
+              "id": "local:1",
+              "literal": [
+                "measured",
+                "该轮同一对账快照",
+                "当前应核对的凭证额",
+                139,
+                "人民币分"
+              ]
+            },
+            {
+              "id": "local:2",
+              "literal": [
+                "happens",
+                "此次手续费核对"
+              ]
+            },
+            {
+              "id": "local:3",
+              "literal": [
+                "instance_of",
+                "此次手续费核对",
+                "oewn-00654571-v"
+              ]
+            },
+            {
+              "id": "local:4",
+              "literal": [
+                "agent_of",
+                "本次受话执行者",
+                "此次手续费核对"
+              ]
+            },
+            {
+              "id": "local:5",
+              "literal": [
+                "patient_of",
+                "该快照的双方手续费明细",
+                "此次手续费核对"
+              ]
+            },
+            {
+              "id": "local:6",
+              "literal": [
+                "has_goal",
+                "此次手续费核对",
+                "确认该快照手续费明细是否相符"
+              ]
+            },
+            {
+              "id": "local:7",
+              "literal": [
+                "has_step",
+                "本次差额后的下一轮排查",
+                "此次手续费核对"
+              ]
+            },
+            {
+              "id": "local:8",
+              "literal": [
+                "measured",
+                "此次手续费核对",
+                "本次差额后的下一轮排查的实际开始顺位",
+                1,
+                "顺位"
+              ]
+            },
+            {
+              "id": "local:9",
+              "literal": [
+                "measured",
+                "此次手续费核对",
+                "本次差额后的下一轮排查的实际开始顺位",
+                2,
+                "顺位"
+              ]
+            }
+          ],
+          "replies": {
+            "when": {
+              "decoded": {
+                "version": 1,
+                "id": 2757031199,
+                "kind": "ack",
+                "fields": {
+                  "context": 8121,
+                  "state": "true",
+                  "value": {
+                    "state": "true",
+                    "support": [
+                      "local:0",
+                      "local:1"
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 66,
+              "original_speed_seconds": 32.34,
+              "sha256": "59c160358c49b6a555d005355e9178c8e3759191f3858f276cda2fe1f128ffdd"
+            },
+            "goal": {
+              "decoded": {
+                "version": 1,
+                "id": 1332103758,
+                "kind": "ack",
+                "fields": {
+                  "context": 8122,
+                  "state": "true",
+                  "value": {
+                    "state": "true",
+                    "support": [
+                      "local:2",
+                      "local:3",
+                      "local:4",
+                      "local:5",
+                      "local:6",
+                      "local:7",
+                      "local:8"
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 106,
+              "original_speed_seconds": 45.54,
+              "sha256": "57a06fee6d53a1e5e8183d0877259afd27dda36adfb7244dbce7406798fc66c7"
+            },
+            "counter": {
+              "decoded": {
+                "version": 1,
+                "id": 3830701658,
+                "kind": "ack",
+                "fields": {
+                  "context": 8123,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown"
+                  }
+                }
+              },
+              "canonical_packet_bytes": 47,
+              "original_speed_seconds": 13.86,
+              "sha256": "cfd484d6dbd0ea50d273fa77b86bd40612e82012214e4934b1ec4e9bd7b5e4cd"
+            },
+            "goal_counter": {
+              "decoded": {
+                "version": 1,
+                "id": 3750276572,
+                "kind": "ack",
+                "fields": {
+                  "context": 8124,
+                  "state": "true",
+                  "value": {
+                    "state": "true",
+                    "support": [
+                      "local:2",
+                      "local:7",
+                      "local:9"
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 74,
+              "original_speed_seconds": 37.62,
+              "sha256": "f4ccaf93576c3a70adf5205b6b8b6f57a652bdbf0d04cbe7170da29086ec8a72"
+            }
+          },
+          "guard": "true",
+          "goal": "both"
+        },
+        "two-actual-steps-claim-first": {
+          "facts": [
+            {
+              "id": "local:0",
+              "literal": [
+                "measured",
+                "该轮同一对账快照",
+                "当前应核对的账载额",
+                140,
+                "人民币分"
+              ]
+            },
+            {
+              "id": "local:1",
+              "literal": [
+                "measured",
+                "该轮同一对账快照",
+                "当前应核对的凭证额",
+                139,
+                "人民币分"
+              ]
+            },
+            {
+              "id": "local:2",
+              "literal": [
+                "happens",
+                "此次手续费核对"
+              ]
+            },
+            {
+              "id": "local:3",
+              "literal": [
+                "instance_of",
+                "此次手续费核对",
+                "oewn-00654571-v"
+              ]
+            },
+            {
+              "id": "local:4",
+              "literal": [
+                "agent_of",
+                "本次受话执行者",
+                "此次手续费核对"
+              ]
+            },
+            {
+              "id": "local:5",
+              "literal": [
+                "patient_of",
+                "该快照的双方手续费明细",
+                "此次手续费核对"
+              ]
+            },
+            {
+              "id": "local:6",
+              "literal": [
+                "has_goal",
+                "此次手续费核对",
+                "确认该快照手续费明细是否相符"
+              ]
+            },
+            {
+              "id": "local:7",
+              "literal": [
+                "has_step",
+                "本次差额后的下一轮排查",
+                "此次手续费核对"
+              ]
+            },
+            {
+              "id": "local:8",
+              "literal": [
+                "measured",
+                "此次手续费核对",
+                "本次差额后的下一轮排查的实际开始顺位",
+                1,
+                "顺位"
+              ]
+            },
+            {
+              "id": "local:9",
+              "literal": [
+                "has_step",
+                "本次差额后的下一轮排查",
+                "另一项检查"
+              ]
+            },
+            {
+              "id": "local:10",
+              "literal": [
+                "happens",
+                "另一项检查"
+              ]
+            },
+            {
+              "id": "local:11",
+              "literal": [
+                "measured",
+                "另一项检查",
+                "本次差额后的下一轮排查的实际开始顺位",
+                1,
+                "顺位"
+              ]
+            }
+          ],
+          "replies": {
+            "when": {
+              "decoded": {
+                "version": 1,
+                "id": 1937981572,
+                "kind": "ack",
+                "fields": {
+                  "context": 8121,
+                  "state": "true",
+                  "value": {
+                    "state": "true",
+                    "support": [
+                      "local:0",
+                      "local:1"
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 66,
+              "original_speed_seconds": 32.34,
+              "sha256": "865f96b1ea3c0f67e8e9564ec9a3b695345baeea3caaf9d15edb6e8b7ca3648c"
+            },
+            "goal": {
+              "decoded": {
+                "version": 1,
+                "id": 819004780,
+                "kind": "ack",
+                "fields": {
+                  "context": 8122,
+                  "state": "true",
+                  "value": {
+                    "state": "true",
+                    "support": [
+                      "local:2",
+                      "local:3",
+                      "local:4",
+                      "local:5",
+                      "local:6",
+                      "local:7",
+                      "local:8"
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 106,
+              "original_speed_seconds": 45.54,
+              "sha256": "fb9f41d1d43f908c5c1c9a79cd40f88ef059d11714e0c9e87b8a04731452d86b"
+            },
+            "counter": {
+              "decoded": {
+                "version": 1,
+                "id": 2905967059,
+                "kind": "ack",
+                "fields": {
+                  "context": 8123,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown"
+                  }
+                }
+              },
+              "canonical_packet_bytes": 47,
+              "original_speed_seconds": 13.86,
+              "sha256": "e5a501504b7507f52daa6acf1ac332e849f9b032a0770d355a6dd55bb864778d"
+            },
+            "goal_counter": {
+              "decoded": {
+                "version": 1,
+                "id": 2860612313,
+                "kind": "ack",
+                "fields": {
+                  "context": 8124,
+                  "state": "true",
+                  "value": {
+                    "state": "true",
+                    "support": [
+                      "local:10",
+                      "local:11",
+                      "local:9"
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 76,
+              "original_speed_seconds": 40.26,
+              "sha256": "fc6a33fd95cedea1524dc862031d6ceff8e103f42b59c06f239250698dac87ff"
+            }
+          },
+          "guard": "true",
+          "goal": "both"
+        },
+        "later-rank-without-current-step-binding": {
+          "facts": [
+            {
+              "id": "local:0",
+              "literal": [
+                "measured",
+                "该轮同一对账快照",
+                "当前应核对的账载额",
+                140,
+                "人民币分"
+              ]
+            },
+            {
+              "id": "local:1",
+              "literal": [
+                "measured",
+                "该轮同一对账快照",
+                "当前应核对的凭证额",
+                139,
+                "人民币分"
+              ]
+            },
+            {
+              "id": "local:2",
+              "literal": [
+                "happens",
+                "此次手续费核对"
+              ]
+            },
+            {
+              "id": "local:3",
+              "literal": [
+                "instance_of",
+                "此次手续费核对",
+                "oewn-00654571-v"
+              ]
+            },
+            {
+              "id": "local:4",
+              "literal": [
+                "agent_of",
+                "本次受话执行者",
+                "此次手续费核对"
+              ]
+            },
+            {
+              "id": "local:5",
+              "literal": [
+                "patient_of",
+                "该快照的双方手续费明细",
+                "此次手续费核对"
+              ]
+            },
+            {
+              "id": "local:6",
+              "literal": [
+                "has_goal",
+                "此次手续费核对",
+                "确认该快照手续费明细是否相符"
+              ]
+            },
+            {
+              "id": "local:7",
+              "literal": [
+                "measured",
+                "此次手续费核对",
+                "本次差额后的下一轮排查的实际开始顺位",
+                2,
+                "顺位"
+              ]
+            }
+          ],
+          "replies": {
+            "when": {
+              "decoded": {
+                "version": 1,
+                "id": 2386554754,
+                "kind": "ack",
+                "fields": {
+                  "context": 8121,
+                  "state": "true",
+                  "value": {
+                    "state": "true",
+                    "support": [
+                      "local:0",
+                      "local:1"
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 66,
+              "original_speed_seconds": 32.34,
+              "sha256": "4b7499d2907f2d202d7f8644e43e7b44a1f81005ed5cd0ba1a0e31783c63009b"
+            },
+            "goal": {
+              "decoded": {
+                "version": 1,
+                "id": 2339300537,
+                "kind": "ack",
+                "fields": {
+                  "context": 8122,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "has_step",
+                        "本次差额后的下一轮排查",
+                        "此次手续费核对"
+                      ],
+                      [
+                        "measured",
+                        "此次手续费核对",
+                        "本次差额后的下一轮排查的实际开始顺位",
+                        1,
+                        "顺位"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 216,
+              "original_speed_seconds": 127.38,
+              "sha256": "141aa99631af6ab425808252afa6d6c39f6c6af29d70affb9d7d3b61a355b8d5"
+            },
+            "counter": {
+              "decoded": {
+                "version": 1,
+                "id": 2313393054,
+                "kind": "ack",
+                "fields": {
+                  "context": 8123,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown"
+                  }
+                }
+              },
+              "canonical_packet_bytes": 47,
+              "original_speed_seconds": 13.86,
+              "sha256": "19c9f9218c50dd438f2fa874828b142d6ead6736f45f5adea2d5dd1781750ee8"
+            },
+            "goal_counter": {
+              "decoded": {
+                "version": 1,
+                "id": 2704409291,
+                "kind": "ack",
+                "fields": {
+                  "context": 8124,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "has_step",
+                        "本次差额后的下一轮排查",
+                        "此次手续费核对"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 120,
+              "original_speed_seconds": 77.22,
+              "sha256": "4ea664a28e3bcd82bf2156800c10e9b4d4dcd4c9396229fa439c1cc6477f23fa"
+            }
+          },
+          "guard": "true",
+          "goal": "unknown"
+        },
+        "unrelated-phase-has-first-step": {
+          "facts": [
+            {
+              "id": "local:0",
+              "literal": [
+                "measured",
+                "该轮同一对账快照",
+                "当前应核对的账载额",
+                140,
+                "人民币分"
+              ]
+            },
+            {
+              "id": "local:1",
+              "literal": [
+                "measured",
+                "该轮同一对账快照",
+                "当前应核对的凭证额",
+                139,
+                "人民币分"
+              ]
+            },
+            {
+              "id": "local:2",
+              "literal": [
+                "happens",
+                "此次手续费核对"
+              ]
+            },
+            {
+              "id": "local:3",
+              "literal": [
+                "instance_of",
+                "此次手续费核对",
+                "oewn-00654571-v"
+              ]
+            },
+            {
+              "id": "local:4",
+              "literal": [
+                "agent_of",
+                "本次受话执行者",
+                "此次手续费核对"
+              ]
+            },
+            {
+              "id": "local:5",
+              "literal": [
+                "patient_of",
+                "该快照的双方手续费明细",
+                "此次手续费核对"
+              ]
+            },
+            {
+              "id": "local:6",
+              "literal": [
+                "has_goal",
+                "此次手续费核对",
+                "确认该快照手续费明细是否相符"
+              ]
+            },
+            {
+              "id": "local:7",
+              "literal": [
+                "has_step",
+                "本次差额后的下一轮排查",
+                "此次手续费核对"
+              ]
+            },
+            {
+              "id": "local:8",
+              "literal": [
+                "measured",
+                "此次手续费核对",
+                "本次差额后的下一轮排查的实际开始顺位",
+                1,
+                "顺位"
+              ]
+            },
+            {
+              "id": "local:9",
+              "literal": [
+                "has_step",
+                "另一次排查",
+                "另一项检查"
+              ]
+            },
+            {
+              "id": "local:10",
+              "literal": [
+                "happens",
+                "另一项检查"
+              ]
+            },
+            {
+              "id": "local:11",
+              "literal": [
+                "measured",
+                "另一项检查",
+                "本次差额后的下一轮排查的实际开始顺位",
+                1,
+                "顺位"
+              ]
+            }
+          ],
+          "replies": {
+            "when": {
+              "decoded": {
+                "version": 1,
+                "id": 1166640719,
+                "kind": "ack",
+                "fields": {
+                  "context": 8121,
+                  "state": "true",
+                  "value": {
+                    "state": "true",
+                    "support": [
+                      "local:0",
+                      "local:1"
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 66,
+              "original_speed_seconds": 32.34,
+              "sha256": "cde643dd194f7fc1f66da61588123b772d2716873f7d429d751b0b484f74d7e3"
+            },
+            "goal": {
+              "decoded": {
+                "version": 1,
+                "id": 3525889272,
+                "kind": "ack",
+                "fields": {
+                  "context": 8122,
+                  "state": "true",
+                  "value": {
+                    "state": "true",
+                    "support": [
+                      "local:2",
+                      "local:3",
+                      "local:4",
+                      "local:5",
+                      "local:6",
+                      "local:7",
+                      "local:8"
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 106,
+              "original_speed_seconds": 45.54,
+              "sha256": "dae20df1b5f18266f41198050308d0c9f837511bdb64b3dd612be103281d9b41"
+            },
+            "counter": {
+              "decoded": {
+                "version": 1,
+                "id": 1863936855,
+                "kind": "ack",
+                "fields": {
+                  "context": 8123,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown"
+                  }
+                }
+              },
+              "canonical_packet_bytes": 47,
+              "original_speed_seconds": 13.86,
+              "sha256": "46ecab5195010a659060f5b80b94d1d6f932b900418472ff29da0fa07ba32097"
+            },
+            "goal_counter": {
+              "decoded": {
+                "version": 1,
+                "id": 4281883521,
+                "kind": "ack",
+                "fields": {
+                  "context": 8124,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown"
+                  }
+                }
+              },
+              "canonical_packet_bytes": 47,
+              "original_speed_seconds": 13.86,
+              "sha256": "d7c996fcec9ac4139e94cb922e9b7a89799385532357d351921c758af1b5e533"
+            }
+          },
+          "guard": "true",
+          "goal": "true"
+        },
+        "same-action-first-only-in-another-phase": {
+          "facts": [
+            {
+              "id": "local:0",
+              "literal": [
+                "measured",
+                "该轮同一对账快照",
+                "当前应核对的账载额",
+                140,
+                "人民币分"
+              ]
+            },
+            {
+              "id": "local:1",
+              "literal": [
+                "measured",
+                "该轮同一对账快照",
+                "当前应核对的凭证额",
+                139,
+                "人民币分"
+              ]
+            },
+            {
+              "id": "local:2",
+              "literal": [
+                "happens",
+                "此次手续费核对"
+              ]
+            },
+            {
+              "id": "local:3",
+              "literal": [
+                "instance_of",
+                "此次手续费核对",
+                "oewn-00654571-v"
+              ]
+            },
+            {
+              "id": "local:4",
+              "literal": [
+                "agent_of",
+                "本次受话执行者",
+                "此次手续费核对"
+              ]
+            },
+            {
+              "id": "local:5",
+              "literal": [
+                "patient_of",
+                "该快照的双方手续费明细",
+                "此次手续费核对"
+              ]
+            },
+            {
+              "id": "local:6",
+              "literal": [
+                "has_goal",
+                "此次手续费核对",
+                "确认该快照手续费明细是否相符"
+              ]
+            },
+            {
+              "id": "local:7",
+              "literal": [
+                "has_step",
+                "本次差额后的下一轮排查",
+                "此次手续费核对"
+              ]
+            },
+            {
+              "id": "local:8",
+              "literal": [
+                "has_step",
+                "上一轮排查",
+                "此次手续费核对"
+              ]
+            },
+            {
+              "id": "local:9",
+              "literal": [
+                "measured",
+                "此次手续费核对",
+                "上一轮排查的实际开始顺位",
+                1,
+                "顺位"
+              ]
+            }
+          ],
+          "replies": {
+            "when": {
+              "decoded": {
+                "version": 1,
+                "id": 3159701804,
+                "kind": "ack",
+                "fields": {
+                  "context": 8121,
+                  "state": "true",
+                  "value": {
+                    "state": "true",
+                    "support": [
+                      "local:0",
+                      "local:1"
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 66,
+              "original_speed_seconds": 32.34,
+              "sha256": "5044642d32cb43cb996c769332b9a4633e4ee665bb9733949b647aebd8325692"
+            },
+            "goal": {
+              "decoded": {
+                "version": 1,
+                "id": 2657808038,
+                "kind": "ack",
+                "fields": {
+                  "context": 8122,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "measured",
+                        "此次手续费核对",
+                        "本次差额后的下一轮排查的实际开始顺位",
+                        1,
+                        "顺位"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 149,
+              "original_speed_seconds": 103.62,
+              "sha256": "edc2cfb035fe266156b3450b7e682465c68e8369edc36d692b4154d49d469c26"
+            },
+            "counter": {
+              "decoded": {
+                "version": 1,
+                "id": 275377100,
+                "kind": "ack",
+                "fields": {
+                  "context": 8123,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown"
+                  }
+                }
+              },
+              "canonical_packet_bytes": 47,
+              "original_speed_seconds": 13.86,
+              "sha256": "462967a1a2b698d47aa2a2756e07fbaf556bdb355ae629f22d836f7ef44ae563"
+            },
+            "goal_counter": {
+              "decoded": {
+                "version": 1,
+                "id": 1525240538,
+                "kind": "ack",
+                "fields": {
+                  "context": 8124,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown"
+                  }
+                }
+              },
+              "canonical_packet_bytes": 47,
+              "original_speed_seconds": 13.86,
+              "sha256": "1bf525d4305fbfe3cfbe1af9b5a1ca77d46b67eddbfe25d7d4ecc1bdb1353847"
+            }
+          },
+          "guard": "true",
+          "goal": "unknown"
+        },
+        "same-action-second-in-another-phase": {
+          "facts": [
+            {
+              "id": "local:0",
+              "literal": [
+                "measured",
+                "该轮同一对账快照",
+                "当前应核对的账载额",
+                140,
+                "人民币分"
+              ]
+            },
+            {
+              "id": "local:1",
+              "literal": [
+                "measured",
+                "该轮同一对账快照",
+                "当前应核对的凭证额",
+                139,
+                "人民币分"
+              ]
+            },
+            {
+              "id": "local:2",
+              "literal": [
+                "happens",
+                "此次手续费核对"
+              ]
+            },
+            {
+              "id": "local:3",
+              "literal": [
+                "instance_of",
+                "此次手续费核对",
+                "oewn-00654571-v"
+              ]
+            },
+            {
+              "id": "local:4",
+              "literal": [
+                "agent_of",
+                "本次受话执行者",
+                "此次手续费核对"
+              ]
+            },
+            {
+              "id": "local:5",
+              "literal": [
+                "patient_of",
+                "该快照的双方手续费明细",
+                "此次手续费核对"
+              ]
+            },
+            {
+              "id": "local:6",
+              "literal": [
+                "has_goal",
+                "此次手续费核对",
+                "确认该快照手续费明细是否相符"
+              ]
+            },
+            {
+              "id": "local:7",
+              "literal": [
+                "has_step",
+                "本次差额后的下一轮排查",
+                "此次手续费核对"
+              ]
+            },
+            {
+              "id": "local:8",
+              "literal": [
+                "measured",
+                "此次手续费核对",
+                "本次差额后的下一轮排查的实际开始顺位",
+                1,
+                "顺位"
+              ]
+            },
+            {
+              "id": "local:9",
+              "literal": [
+                "has_step",
+                "上一轮排查",
+                "此次手续费核对"
+              ]
+            },
+            {
+              "id": "local:10",
+              "literal": [
+                "measured",
+                "此次手续费核对",
+                "上一轮排查的实际开始顺位",
+                2,
+                "顺位"
+              ]
+            }
+          ],
+          "replies": {
+            "when": {
+              "decoded": {
+                "version": 1,
+                "id": 1278291917,
+                "kind": "ack",
+                "fields": {
+                  "context": 8121,
+                  "state": "true",
+                  "value": {
+                    "state": "true",
+                    "support": [
+                      "local:0",
+                      "local:1"
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 66,
+              "original_speed_seconds": 32.34,
+              "sha256": "59eb29a716b8233331a45a1f38dede4b73485999a29c6df3adf1b0fddba8110d"
+            },
+            "goal": {
+              "decoded": {
+                "version": 1,
+                "id": 1127558299,
+                "kind": "ack",
+                "fields": {
+                  "context": 8122,
+                  "state": "true",
+                  "value": {
+                    "state": "true",
+                    "support": [
+                      "local:2",
+                      "local:3",
+                      "local:4",
+                      "local:5",
+                      "local:6",
+                      "local:7",
+                      "local:8"
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 106,
+              "original_speed_seconds": 45.54,
+              "sha256": "014258bbb8e60f5978c7f589dcfd1ccbf054d0f75e679881cb413d5424701848"
+            },
+            "counter": {
+              "decoded": {
+                "version": 1,
+                "id": 2696958328,
+                "kind": "ack",
+                "fields": {
+                  "context": 8123,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown"
+                  }
+                }
+              },
+              "canonical_packet_bytes": 47,
+              "original_speed_seconds": 13.86,
+              "sha256": "76d2fdd7abb41bb7c1b8b25a6f9563736e2566d30923c912510139780ba1e444"
+            },
+            "goal_counter": {
+              "decoded": {
+                "version": 1,
+                "id": 3881624639,
+                "kind": "ack",
+                "fields": {
+                  "context": 8124,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown"
+                  }
+                }
+              },
+              "canonical_packet_bytes": 47,
+              "original_speed_seconds": 13.86,
+              "sha256": "a2c433e410c2253ff133b1de5f8f23f92c972a950fd42dc6a98e54765528c23c"
+            }
+          },
+          "guard": "true",
+          "goal": "true"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,325 @@
+{
+  "version": "0.2.0.dev78",
+  "date": "2026-12-02",
+  "seed": null,
+  "model": "offline AWLP dev77 reference engine",
+  "model_tokens": null,
+  "command": "With PYTHONPATH=runs/language-dev77/installed, python runs/language-dev78/verify_legacy.py",
+  "receiver_version": "0.2.0.dev77",
+  "exchanges": [
+    {
+      "id": "03-17",
+      "statement": {
+        "version": 1,
+        "id": 7802,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "assert",
+            "claim": [
+              "exists.open",
+              "?room",
+              [
+                "within_region",
+                "?room",
+                "所指医院围界"
+              ],
+              [
+                "instance_of",
+                "?room",
+                "pharmacy-premises@61f148d47aaafe961c1862a9"
+              ]
+            ]
+          },
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "question": {
+        "version": 1,
+        "id": 7803,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "exists.open",
+              "?room",
+              [
+                "within_region",
+                "?room",
+                "所指医院围界"
+              ],
+              [
+                "instance_of",
+                "?room",
+                "pharmacy-premises@61f148d47aaafe961c1862a9"
+              ]
+            ]
+          },
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "responses": {
+        "actual-witness-without-roster": {
+          "context": 7803,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "fact:0",
+              "fact:1"
+            ]
+          }
+        },
+        "two-witnesses-still-satisfy-exists": {
+          "context": 7803,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "fact:0",
+              "fact:1"
+            ]
+          }
+        },
+        "another-eligible-kind-of-premises": {
+          "context": 7803,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "fact:0",
+              "fact:1"
+            ]
+          }
+        },
+        "wrong-purpose-premises": {
+          "context": 7803,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        },
+        "type-and-location-on-different-objects": {
+          "context": 7803,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "instance_of",
+                "普通房间",
+                "pharmacy-premises@61f148d47aaafe961c1862a9"
+              ]
+            ]
+          }
+        },
+        "typed-but-adjacent": {
+          "context": 7803,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        },
+        "operated-at-another-location": {
+          "context": 7803,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        },
+        "other-definition-with-same-name": {
+          "context": 7803,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "instance_of",
+                "院内配药室",
+                "pharmacy-premises@61f148d47aaafe961c1862a9"
+              ]
+            ]
+          }
+        },
+        "empty-records-leave-open-existence-unknown": {
+          "context": 7803,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        },
+        "conflicted-witness-retains-positive-support": {
+          "context": 7803,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "fact:0",
+              "fact:1"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "10-17",
+      "statement": {
+        "version": 1,
+        "id": 7804,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "assert",
+            "claim": [
+              "exists.open",
+              "?room",
+              [
+                "within_region",
+                "?room",
+                "所指农场围界"
+              ],
+              [
+                "instance_of",
+                "?room",
+                "goods-storehouse@0462166f94aa47d82035443f"
+              ]
+            ]
+          },
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "question": {
+        "version": 1,
+        "id": 7805,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "exists.open",
+              "?room",
+              [
+                "within_region",
+                "?room",
+                "所指农场围界"
+              ],
+              [
+                "instance_of",
+                "?room",
+                "goods-storehouse@0462166f94aa47d82035443f"
+              ]
+            ]
+          },
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "responses": {
+        "actual-witness-without-roster": {
+          "context": 7805,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "fact:0",
+              "fact:1"
+            ]
+          }
+        },
+        "two-witnesses-still-satisfy-exists": {
+          "context": 7805,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "fact:0",
+              "fact:1"
+            ]
+          }
+        },
+        "another-eligible-kind-of-premises": {
+          "context": 7805,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "fact:0",
+              "fact:1"
+            ]
+          }
+        },
+        "wrong-purpose-premises": {
+          "context": 7805,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        },
+        "type-and-location-on-different-objects": {
+          "context": 7805,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "instance_of",
+                "普通房间",
+                "goods-storehouse@0462166f94aa47d82035443f"
+              ]
+            ]
+          }
+        },
+        "typed-but-adjacent": {
+          "context": 7805,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        },
+        "operated-at-another-location": {
+          "context": 7805,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        },
+        "other-definition-with-same-name": {
+          "context": 7805,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "instance_of",
+                "粮食存放屋",
+                "goods-storehouse@0462166f94aa47d82035443f"
+              ]
+            ]
+          }
+        },
+        "empty-records-leave-open-existence-unknown": {
+          "context": 7805,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        },
+        "conflicted-witness-retains-positive-support": {
+          "context": 7805,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "fact:0",
+              "fact:1"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

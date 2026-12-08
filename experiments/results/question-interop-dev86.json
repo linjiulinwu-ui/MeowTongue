@@ -1,0 +1,3694 @@
+{
+  "version": "0.2.0.dev86",
+  "date": "2026-12-04",
+  "seed": null,
+  "model": "offline AWLP dev77 reference engine",
+  "model_tokens": null,
+  "receiver_version": "0.2.0.dev77",
+  "command": "With PYTHONPATH=runs/language-dev77/installed, python runs/language-dev86/check_questions.py --legacy",
+  "sessions": {
+    "01-11": {
+      "question": {
+        "version": 1,
+        "id": 8601,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "exists",
+              {
+                "?event": "events"
+              },
+              [
+                "and",
+                [
+                  "agent_of",
+                  "?who",
+                  "?event"
+                ],
+                [
+                  "happens",
+                  "?event"
+                ],
+                [
+                  "instance_of",
+                  "?event",
+                  "从保管位置取出并带走"
+                ],
+                [
+                  "patient_of",
+                  "所指备用钥匙",
+                  "?event"
+                ],
+                [
+                  "changes_state",
+                  "?event",
+                  "所指备用钥匙",
+                  "备用钥匙保管位置",
+                  "实际带离保管位置"
+                ]
+              ]
+            ],
+            "bind": {
+              "?who": "people"
+            }
+          },
+          "x-awlp-domains": "fe9fc80500093ca0869c4f3c7553de44",
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "replies": {
+        "one-verified-actor": {
+          "version": 1,
+          "id": 948279725,
+          "kind": "ack",
+          "fields": {
+            "context": 8601,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1",
+                    "local-2",
+                    "local-3",
+                    "local-4",
+                    "local-5"
+                  ],
+                  "bind": {
+                    "?who": "甲"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "乙",
+                      "本次登记的移动事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "乙"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "丙",
+                      "本次登记的移动事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "丙"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "two-verified-actors": {
+          "version": 1,
+          "id": 3586153668,
+          "kind": "ack",
+          "fields": {
+            "context": 8601,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1",
+                    "local-2",
+                    "local-3",
+                    "local-4",
+                    "local-5"
+                  ],
+                  "bind": {
+                    "?who": "甲"
+                  }
+                },
+                {
+                  "state": "true",
+                  "support": [
+                    "local-2",
+                    "local-3",
+                    "local-4",
+                    "local-5",
+                    "local-6"
+                  ],
+                  "bind": {
+                    "?who": "乙"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "丙",
+                      "本次登记的移动事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "丙"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "contradictory-actor": {
+          "version": 1,
+          "id": 3787594454,
+          "kind": "ack",
+          "fields": {
+            "context": 8601,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "both",
+                  "support": [
+                    "local-1",
+                    "local-2",
+                    "local-3",
+                    "local-4",
+                    "local-5"
+                  ],
+                  "refute": [
+                    "local-6"
+                  ],
+                  "bind": {
+                    "?who": "甲"
+                  }
+                },
+                {
+                  "state": "true",
+                  "support": [
+                    "local-2",
+                    "local-3",
+                    "local-4",
+                    "local-5",
+                    "local-7"
+                  ],
+                  "bind": {
+                    "?who": "乙"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "丙",
+                      "本次登记的移动事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "丙"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "actor-explicitly-excluded": {
+          "version": 1,
+          "id": 1647104140,
+          "kind": "ack",
+          "fields": {
+            "context": 8601,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "false",
+                  "refute": [
+                    "local-5"
+                  ],
+                  "bind": {
+                    "?who": "甲"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "乙",
+                      "本次登记的移动事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "乙"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "丙",
+                      "本次登记的移动事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "丙"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "only-scheduled": {
+          "version": 1,
+          "id": 565348721,
+          "kind": "ack",
+          "fields": {
+            "context": 8601,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "happens",
+                      "本次登记的移动事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "甲"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "乙",
+                      "本次登记的移动事件"
+                    ],
+                    [
+                      "happens",
+                      "本次登记的移动事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "乙"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "丙",
+                      "本次登记的移动事件"
+                    ],
+                    [
+                      "happens",
+                      "本次登记的移动事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "丙"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "patient-is-not-the-actor": {
+          "version": 1,
+          "id": 3095209915,
+          "kind": "ack",
+          "fields": {
+            "context": 8601,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "甲",
+                      "本次登记的移动事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "甲"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "乙",
+                      "本次登记的移动事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "乙"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "丙",
+                      "本次登记的移动事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "丙"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "person-moved-a-different-item": {
+          "version": 1,
+          "id": 1939173296,
+          "kind": "ack",
+          "fields": {
+            "context": 8601,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "patient_of",
+                      "所指备用钥匙",
+                      "本次登记的移动事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "甲"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "乙",
+                      "本次登记的移动事件"
+                    ],
+                    [
+                      "patient_of",
+                      "所指备用钥匙",
+                      "本次登记的移动事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "乙"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "丙",
+                      "本次登记的移动事件"
+                    ],
+                    [
+                      "patient_of",
+                      "所指备用钥匙",
+                      "本次登记的移动事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "丙"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "movement-result-belongs-to-different-event": {
+          "version": 1,
+          "id": 239541218,
+          "kind": "ack",
+          "fields": {
+            "context": 8601,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "changes_state",
+                      "本次登记的移动事件",
+                      "所指备用钥匙",
+                      "备用钥匙保管位置",
+                      "实际带离保管位置"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "甲"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "乙",
+                      "本次登记的移动事件"
+                    ],
+                    [
+                      "changes_state",
+                      "本次登记的移动事件",
+                      "所指备用钥匙",
+                      "备用钥匙保管位置",
+                      "实际带离保管位置"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "乙"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "丙",
+                      "本次登记的移动事件"
+                    ],
+                    [
+                      "changes_state",
+                      "本次登记的移动事件",
+                      "所指备用钥匙",
+                      "备用钥匙保管位置",
+                      "实际带离保管位置"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "丙"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "different-destination": {
+          "version": 1,
+          "id": 68506718,
+          "kind": "ack",
+          "fields": {
+            "context": 8601,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "changes_state",
+                      "本次登记的移动事件",
+                      "所指备用钥匙",
+                      "备用钥匙保管位置",
+                      "实际带离保管位置"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "甲"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "乙",
+                      "本次登记的移动事件"
+                    ],
+                    [
+                      "changes_state",
+                      "本次登记的移动事件",
+                      "所指备用钥匙",
+                      "备用钥匙保管位置",
+                      "实际带离保管位置"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "乙"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "丙",
+                      "本次登记的移动事件"
+                    ],
+                    [
+                      "changes_state",
+                      "本次登记的移动事件",
+                      "所指备用钥匙",
+                      "备用钥匙保管位置",
+                      "实际带离保管位置"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "丙"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "actor-outside-agreed-roster": {
+          "version": 1,
+          "id": 149055789,
+          "kind": "ack",
+          "fields": {
+            "context": 8601,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "甲",
+                      "本次登记的移动事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "甲"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "乙",
+                      "本次登记的移动事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "乙"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "丙",
+                      "本次登记的移动事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "丙"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "no-recorded-evidence": {
+          "version": 1,
+          "id": 3334395244,
+          "kind": "ack",
+          "fields": {
+            "context": 8601,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "甲",
+                      "本次登记的移动事件"
+                    ],
+                    [
+                      "changes_state",
+                      "本次登记的移动事件",
+                      "所指备用钥匙",
+                      "备用钥匙保管位置",
+                      "实际带离保管位置"
+                    ],
+                    [
+                      "happens",
+                      "本次登记的移动事件"
+                    ],
+                    [
+                      "instance_of",
+                      "本次登记的移动事件",
+                      "从保管位置取出并带走"
+                    ],
+                    [
+                      "patient_of",
+                      "所指备用钥匙",
+                      "本次登记的移动事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "甲"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "乙",
+                      "本次登记的移动事件"
+                    ],
+                    [
+                      "changes_state",
+                      "本次登记的移动事件",
+                      "所指备用钥匙",
+                      "备用钥匙保管位置",
+                      "实际带离保管位置"
+                    ],
+                    [
+                      "happens",
+                      "本次登记的移动事件"
+                    ],
+                    [
+                      "instance_of",
+                      "本次登记的移动事件",
+                      "从保管位置取出并带走"
+                    ],
+                    [
+                      "patient_of",
+                      "所指备用钥匙",
+                      "本次登记的移动事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "乙"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "丙",
+                      "本次登记的移动事件"
+                    ],
+                    [
+                      "changes_state",
+                      "本次登记的移动事件",
+                      "所指备用钥匙",
+                      "备用钥匙保管位置",
+                      "实际带离保管位置"
+                    ],
+                    [
+                      "happens",
+                      "本次登记的移动事件"
+                    ],
+                    [
+                      "instance_of",
+                      "本次登记的移动事件",
+                      "从保管位置取出并带走"
+                    ],
+                    [
+                      "patient_of",
+                      "所指备用钥匙",
+                      "本次登记的移动事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "丙"
+                  }
+                }
+              ]
+            }
+          }
+        }
+      },
+      "mismatched_scope": {
+        "version": 1,
+        "id": 892569103,
+        "kind": "error",
+        "fields": {
+          "context": 8601,
+          "detail": "domain-mismatch"
+        }
+      }
+    },
+    "11-11": {
+      "question": {
+        "version": 1,
+        "id": 8602,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "exists",
+              {
+                "?event": "events"
+              },
+              [
+                "and",
+                [
+                  "agent_of",
+                  "?who",
+                  "?event"
+                ],
+                [
+                  "happens",
+                  "?event"
+                ],
+                [
+                  "instance_of",
+                  "?event",
+                  "oewn-01957669-v"
+                ],
+                [
+                  "patient_of",
+                  "所指地毯",
+                  "?event"
+                ],
+                [
+                  "changes_state",
+                  "?event",
+                  "所指地毯",
+                  "此前摆放位置",
+                  "所指客厅"
+                ]
+              ]
+            ],
+            "bind": {
+              "?who": "people"
+            }
+          },
+          "x-awlp-domains": "fe9fc80500093ca0869c4f3c7553de44",
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "replies": {
+        "one-verified-actor": {
+          "version": 1,
+          "id": 528230974,
+          "kind": "ack",
+          "fields": {
+            "context": 8602,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1",
+                    "local-2",
+                    "local-3",
+                    "local-4",
+                    "local-5"
+                  ],
+                  "bind": {
+                    "?who": "甲"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "乙",
+                      "本次登记的移动事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "乙"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "丙",
+                      "本次登记的移动事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "丙"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "two-verified-actors": {
+          "version": 1,
+          "id": 3060608468,
+          "kind": "ack",
+          "fields": {
+            "context": 8602,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1",
+                    "local-2",
+                    "local-3",
+                    "local-4",
+                    "local-5"
+                  ],
+                  "bind": {
+                    "?who": "甲"
+                  }
+                },
+                {
+                  "state": "true",
+                  "support": [
+                    "local-2",
+                    "local-3",
+                    "local-4",
+                    "local-5",
+                    "local-6"
+                  ],
+                  "bind": {
+                    "?who": "乙"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "丙",
+                      "本次登记的移动事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "丙"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "contradictory-actor": {
+          "version": 1,
+          "id": 295153196,
+          "kind": "ack",
+          "fields": {
+            "context": 8602,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "both",
+                  "support": [
+                    "local-1",
+                    "local-2",
+                    "local-3",
+                    "local-4",
+                    "local-5"
+                  ],
+                  "refute": [
+                    "local-6"
+                  ],
+                  "bind": {
+                    "?who": "甲"
+                  }
+                },
+                {
+                  "state": "true",
+                  "support": [
+                    "local-2",
+                    "local-3",
+                    "local-4",
+                    "local-5",
+                    "local-7"
+                  ],
+                  "bind": {
+                    "?who": "乙"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "丙",
+                      "本次登记的移动事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "丙"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "actor-explicitly-excluded": {
+          "version": 1,
+          "id": 1353858478,
+          "kind": "ack",
+          "fields": {
+            "context": 8602,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "false",
+                  "refute": [
+                    "local-5"
+                  ],
+                  "bind": {
+                    "?who": "甲"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "乙",
+                      "本次登记的移动事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "乙"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "丙",
+                      "本次登记的移动事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "丙"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "only-scheduled": {
+          "version": 1,
+          "id": 250063354,
+          "kind": "ack",
+          "fields": {
+            "context": 8602,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "happens",
+                      "本次登记的移动事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "甲"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "乙",
+                      "本次登记的移动事件"
+                    ],
+                    [
+                      "happens",
+                      "本次登记的移动事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "乙"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "丙",
+                      "本次登记的移动事件"
+                    ],
+                    [
+                      "happens",
+                      "本次登记的移动事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "丙"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "patient-is-not-the-actor": {
+          "version": 1,
+          "id": 1696834661,
+          "kind": "ack",
+          "fields": {
+            "context": 8602,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "甲",
+                      "本次登记的移动事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "甲"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "乙",
+                      "本次登记的移动事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "乙"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "丙",
+                      "本次登记的移动事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "丙"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "person-moved-a-different-item": {
+          "version": 1,
+          "id": 3361241552,
+          "kind": "ack",
+          "fields": {
+            "context": 8602,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "patient_of",
+                      "所指地毯",
+                      "本次登记的移动事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "甲"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "乙",
+                      "本次登记的移动事件"
+                    ],
+                    [
+                      "patient_of",
+                      "所指地毯",
+                      "本次登记的移动事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "乙"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "丙",
+                      "本次登记的移动事件"
+                    ],
+                    [
+                      "patient_of",
+                      "所指地毯",
+                      "本次登记的移动事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "丙"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "movement-result-belongs-to-different-event": {
+          "version": 1,
+          "id": 15127571,
+          "kind": "ack",
+          "fields": {
+            "context": 8602,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "changes_state",
+                      "本次登记的移动事件",
+                      "所指地毯",
+                      "此前摆放位置",
+                      "所指客厅"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "甲"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "乙",
+                      "本次登记的移动事件"
+                    ],
+                    [
+                      "changes_state",
+                      "本次登记的移动事件",
+                      "所指地毯",
+                      "此前摆放位置",
+                      "所指客厅"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "乙"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "丙",
+                      "本次登记的移动事件"
+                    ],
+                    [
+                      "changes_state",
+                      "本次登记的移动事件",
+                      "所指地毯",
+                      "此前摆放位置",
+                      "所指客厅"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "丙"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "different-destination": {
+          "version": 1,
+          "id": 1820559979,
+          "kind": "ack",
+          "fields": {
+            "context": 8602,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "changes_state",
+                      "本次登记的移动事件",
+                      "所指地毯",
+                      "此前摆放位置",
+                      "所指客厅"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "甲"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "乙",
+                      "本次登记的移动事件"
+                    ],
+                    [
+                      "changes_state",
+                      "本次登记的移动事件",
+                      "所指地毯",
+                      "此前摆放位置",
+                      "所指客厅"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "乙"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "丙",
+                      "本次登记的移动事件"
+                    ],
+                    [
+                      "changes_state",
+                      "本次登记的移动事件",
+                      "所指地毯",
+                      "此前摆放位置",
+                      "所指客厅"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "丙"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "actor-outside-agreed-roster": {
+          "version": 1,
+          "id": 2641587092,
+          "kind": "ack",
+          "fields": {
+            "context": 8602,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "甲",
+                      "本次登记的移动事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "甲"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "乙",
+                      "本次登记的移动事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "乙"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "丙",
+                      "本次登记的移动事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "丙"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "no-recorded-evidence": {
+          "version": 1,
+          "id": 55852421,
+          "kind": "ack",
+          "fields": {
+            "context": 8602,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "甲",
+                      "本次登记的移动事件"
+                    ],
+                    [
+                      "changes_state",
+                      "本次登记的移动事件",
+                      "所指地毯",
+                      "此前摆放位置",
+                      "所指客厅"
+                    ],
+                    [
+                      "happens",
+                      "本次登记的移动事件"
+                    ],
+                    [
+                      "instance_of",
+                      "本次登记的移动事件",
+                      "oewn-01957669-v"
+                    ],
+                    [
+                      "patient_of",
+                      "所指地毯",
+                      "本次登记的移动事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "甲"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "乙",
+                      "本次登记的移动事件"
+                    ],
+                    [
+                      "changes_state",
+                      "本次登记的移动事件",
+                      "所指地毯",
+                      "此前摆放位置",
+                      "所指客厅"
+                    ],
+                    [
+                      "happens",
+                      "本次登记的移动事件"
+                    ],
+                    [
+                      "instance_of",
+                      "本次登记的移动事件",
+                      "oewn-01957669-v"
+                    ],
+                    [
+                      "patient_of",
+                      "所指地毯",
+                      "本次登记的移动事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "乙"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "丙",
+                      "本次登记的移动事件"
+                    ],
+                    [
+                      "changes_state",
+                      "本次登记的移动事件",
+                      "所指地毯",
+                      "此前摆放位置",
+                      "所指客厅"
+                    ],
+                    [
+                      "happens",
+                      "本次登记的移动事件"
+                    ],
+                    [
+                      "instance_of",
+                      "本次登记的移动事件",
+                      "oewn-01957669-v"
+                    ],
+                    [
+                      "patient_of",
+                      "所指地毯",
+                      "本次登记的移动事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "丙"
+                  }
+                }
+              ]
+            }
+          }
+        }
+      },
+      "mismatched_scope": {
+        "version": 1,
+        "id": 2322127206,
+        "kind": "error",
+        "fields": {
+          "context": 8602,
+          "detail": "domain-mismatch"
+        }
+      }
+    },
+    "01-12": {
+      "question": {
+        "version": 1,
+        "id": 8603,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "and",
+              [
+                "version_of",
+                "这组人当前的集合通知中的本次集合排期",
+                "本次集合"
+              ],
+              [
+                "listed_in",
+                "这组人当前的集合通知中的本次集合排期",
+                "这组人当前的集合通知"
+              ],
+              [
+                "scheduled_for",
+                "这组人当前的集合通知中的本次集合排期",
+                "?when"
+              ],
+              [
+                "ge",
+                "?when",
+                1796227200
+              ],
+              [
+                "lt",
+                "?when",
+                1796313600
+              ]
+            ],
+            "bind": {
+              "?when": "times"
+            }
+          },
+          "x-awlp-domains": "99527884ffb5b1e55345b5cd43a13270",
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "replies": {
+        "one-scheduled-time": {
+          "version": 1,
+          "id": 2581185931,
+          "kind": "ack",
+          "fields": {
+            "context": 8603,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1",
+                    "local-2",
+                    "local-3"
+                  ],
+                  "bind": {
+                    "?when": 1796256000
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "scheduled_for",
+                      "这组人当前的集合通知中的本次集合排期",
+                      1796259600
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 1796259600
+                  }
+                },
+                {
+                  "state": "false",
+                  "refute": [],
+                  "bind": {
+                    "?when": 1796313600
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "two-unreconciled-scheduled-options": {
+          "version": 1,
+          "id": 3518613897,
+          "kind": "ack",
+          "fields": {
+            "context": 8603,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1",
+                    "local-2",
+                    "local-3"
+                  ],
+                  "bind": {
+                    "?when": 1796256000
+                  }
+                },
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1",
+                    "local-2",
+                    "local-4"
+                  ],
+                  "bind": {
+                    "?when": 1796259600
+                  }
+                },
+                {
+                  "state": "false",
+                  "refute": [],
+                  "bind": {
+                    "?when": 1796313600
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "one-time-disputed": {
+          "version": 1,
+          "id": 97220888,
+          "kind": "ack",
+          "fields": {
+            "context": 8603,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "both",
+                  "support": [
+                    "local-1",
+                    "local-2",
+                    "local-3"
+                  ],
+                  "refute": [
+                    "local-4"
+                  ],
+                  "bind": {
+                    "?when": 1796256000
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "scheduled_for",
+                      "这组人当前的集合通知中的本次集合排期",
+                      1796259600
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 1796259600
+                  }
+                },
+                {
+                  "state": "false",
+                  "refute": [],
+                  "bind": {
+                    "?when": 1796313600
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "only-time-revoked": {
+          "version": 1,
+          "id": 3039563906,
+          "kind": "ack",
+          "fields": {
+            "context": 8603,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "false",
+                  "refute": [
+                    "local-3"
+                  ],
+                  "bind": {
+                    "?when": 1796256000
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "scheduled_for",
+                      "这组人当前的集合通知中的本次集合排期",
+                      1796259600
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 1796259600
+                  }
+                },
+                {
+                  "state": "false",
+                  "refute": [],
+                  "bind": {
+                    "?when": 1796313600
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "actual-start-without-schedule": {
+          "version": 1,
+          "id": 4065090683,
+          "kind": "ack",
+          "fields": {
+            "context": 8603,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "scheduled_for",
+                      "这组人当前的集合通知中的本次集合排期",
+                      1796256000
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 1796256000
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "scheduled_for",
+                      "这组人当前的集合通知中的本次集合排期",
+                      1796259600
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 1796259600
+                  }
+                },
+                {
+                  "state": "false",
+                  "refute": [],
+                  "bind": {
+                    "?when": 1796313600
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "next-midnight": {
+          "version": 1,
+          "id": 4056225195,
+          "kind": "ack",
+          "fields": {
+            "context": 8603,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "scheduled_for",
+                      "这组人当前的集合通知中的本次集合排期",
+                      1796256000
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 1796256000
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "scheduled_for",
+                      "这组人当前的集合通知中的本次集合排期",
+                      1796259600
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 1796259600
+                  }
+                },
+                {
+                  "state": "false",
+                  "refute": [],
+                  "bind": {
+                    "?when": 1796313600
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "previous-timetable-with-active-row": {
+          "version": 1,
+          "id": 2023994880,
+          "kind": "ack",
+          "fields": {
+            "context": 8603,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "scheduled_for",
+                      "这组人当前的集合通知中的本次集合排期",
+                      1796256000
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 1796256000
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "scheduled_for",
+                      "这组人当前的集合通知中的本次集合排期",
+                      1796259600
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 1796259600
+                  }
+                },
+                {
+                  "state": "false",
+                  "refute": [],
+                  "bind": {
+                    "?when": 1796313600
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "other-trip-same-time": {
+          "version": 1,
+          "id": 1418750056,
+          "kind": "ack",
+          "fields": {
+            "context": 8603,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "scheduled_for",
+                      "这组人当前的集合通知中的本次集合排期",
+                      1796256000
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 1796256000
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "scheduled_for",
+                      "这组人当前的集合通知中的本次集合排期",
+                      1796259600
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 1796259600
+                  }
+                },
+                {
+                  "state": "false",
+                  "refute": [],
+                  "bind": {
+                    "?when": 1796313600
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "no-recorded-evidence": {
+          "version": 1,
+          "id": 1067038543,
+          "kind": "ack",
+          "fields": {
+            "context": 8603,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "listed_in",
+                      "这组人当前的集合通知中的本次集合排期",
+                      "这组人当前的集合通知"
+                    ],
+                    [
+                      "scheduled_for",
+                      "这组人当前的集合通知中的本次集合排期",
+                      1796256000
+                    ],
+                    [
+                      "version_of",
+                      "这组人当前的集合通知中的本次集合排期",
+                      "本次集合"
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 1796256000
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "listed_in",
+                      "这组人当前的集合通知中的本次集合排期",
+                      "这组人当前的集合通知"
+                    ],
+                    [
+                      "scheduled_for",
+                      "这组人当前的集合通知中的本次集合排期",
+                      1796259600
+                    ],
+                    [
+                      "version_of",
+                      "这组人当前的集合通知中的本次集合排期",
+                      "本次集合"
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 1796259600
+                  }
+                },
+                {
+                  "state": "false",
+                  "refute": [],
+                  "bind": {
+                    "?when": 1796313600
+                  }
+                }
+              ]
+            }
+          }
+        }
+      },
+      "mismatched_scope": {
+        "version": 1,
+        "id": 2914486512,
+        "kind": "error",
+        "fields": {
+          "context": 8603,
+          "detail": "domain-mismatch"
+        }
+      }
+    },
+    "02-12": {
+      "question": {
+        "version": 1,
+        "id": 8604,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "and",
+              [
+                "version_of",
+                "当前有效的轮渡班次表中的所指轮渡班次排期",
+                "所指轮渡班次"
+              ],
+              [
+                "listed_in",
+                "当前有效的轮渡班次表中的所指轮渡班次排期",
+                "当前有效的轮渡班次表"
+              ],
+              [
+                "scheduled_for",
+                "当前有效的轮渡班次表中的所指轮渡班次排期",
+                "?when"
+              ]
+            ],
+            "bind": {
+              "?when": "times"
+            }
+          },
+          "x-awlp-domains": "99527884ffb5b1e55345b5cd43a13270",
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "replies": {
+        "one-scheduled-time": {
+          "version": 1,
+          "id": 3304157625,
+          "kind": "ack",
+          "fields": {
+            "context": 8604,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1",
+                    "local-2",
+                    "local-3"
+                  ],
+                  "bind": {
+                    "?when": 1796256000
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "scheduled_for",
+                      "当前有效的轮渡班次表中的所指轮渡班次排期",
+                      1796259600
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 1796259600
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "scheduled_for",
+                      "当前有效的轮渡班次表中的所指轮渡班次排期",
+                      1796313600
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 1796313600
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "two-unreconciled-scheduled-options": {
+          "version": 1,
+          "id": 1732934431,
+          "kind": "ack",
+          "fields": {
+            "context": 8604,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1",
+                    "local-2",
+                    "local-3"
+                  ],
+                  "bind": {
+                    "?when": 1796256000
+                  }
+                },
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1",
+                    "local-2",
+                    "local-4"
+                  ],
+                  "bind": {
+                    "?when": 1796259600
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "scheduled_for",
+                      "当前有效的轮渡班次表中的所指轮渡班次排期",
+                      1796313600
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 1796313600
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "one-time-disputed": {
+          "version": 1,
+          "id": 2691236051,
+          "kind": "ack",
+          "fields": {
+            "context": 8604,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "both",
+                  "support": [
+                    "local-1",
+                    "local-2",
+                    "local-3"
+                  ],
+                  "refute": [
+                    "local-4"
+                  ],
+                  "bind": {
+                    "?when": 1796256000
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "scheduled_for",
+                      "当前有效的轮渡班次表中的所指轮渡班次排期",
+                      1796259600
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 1796259600
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "scheduled_for",
+                      "当前有效的轮渡班次表中的所指轮渡班次排期",
+                      1796313600
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 1796313600
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "only-time-revoked": {
+          "version": 1,
+          "id": 3555762909,
+          "kind": "ack",
+          "fields": {
+            "context": 8604,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "false",
+                  "refute": [
+                    "local-3"
+                  ],
+                  "bind": {
+                    "?when": 1796256000
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "scheduled_for",
+                      "当前有效的轮渡班次表中的所指轮渡班次排期",
+                      1796259600
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 1796259600
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "scheduled_for",
+                      "当前有效的轮渡班次表中的所指轮渡班次排期",
+                      1796313600
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 1796313600
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "actual-start-without-schedule": {
+          "version": 1,
+          "id": 2882309966,
+          "kind": "ack",
+          "fields": {
+            "context": 8604,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "scheduled_for",
+                      "当前有效的轮渡班次表中的所指轮渡班次排期",
+                      1796256000
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 1796256000
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "scheduled_for",
+                      "当前有效的轮渡班次表中的所指轮渡班次排期",
+                      1796259600
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 1796259600
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "scheduled_for",
+                      "当前有效的轮渡班次表中的所指轮渡班次排期",
+                      1796313600
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 1796313600
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "next-midnight": {
+          "version": 1,
+          "id": 2948081100,
+          "kind": "ack",
+          "fields": {
+            "context": 8604,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "scheduled_for",
+                      "当前有效的轮渡班次表中的所指轮渡班次排期",
+                      1796256000
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 1796256000
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "scheduled_for",
+                      "当前有效的轮渡班次表中的所指轮渡班次排期",
+                      1796259600
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 1796259600
+                  }
+                },
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1",
+                    "local-2",
+                    "local-3"
+                  ],
+                  "bind": {
+                    "?when": 1796313600
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "previous-timetable-with-active-row": {
+          "version": 1,
+          "id": 617924999,
+          "kind": "ack",
+          "fields": {
+            "context": 8604,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "scheduled_for",
+                      "当前有效的轮渡班次表中的所指轮渡班次排期",
+                      1796256000
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 1796256000
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "scheduled_for",
+                      "当前有效的轮渡班次表中的所指轮渡班次排期",
+                      1796259600
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 1796259600
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "scheduled_for",
+                      "当前有效的轮渡班次表中的所指轮渡班次排期",
+                      1796313600
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 1796313600
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "other-trip-same-time": {
+          "version": 1,
+          "id": 3222244245,
+          "kind": "ack",
+          "fields": {
+            "context": 8604,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "scheduled_for",
+                      "当前有效的轮渡班次表中的所指轮渡班次排期",
+                      1796256000
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 1796256000
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "scheduled_for",
+                      "当前有效的轮渡班次表中的所指轮渡班次排期",
+                      1796259600
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 1796259600
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "scheduled_for",
+                      "当前有效的轮渡班次表中的所指轮渡班次排期",
+                      1796313600
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 1796313600
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "no-recorded-evidence": {
+          "version": 1,
+          "id": 415609724,
+          "kind": "ack",
+          "fields": {
+            "context": 8604,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "listed_in",
+                      "当前有效的轮渡班次表中的所指轮渡班次排期",
+                      "当前有效的轮渡班次表"
+                    ],
+                    [
+                      "scheduled_for",
+                      "当前有效的轮渡班次表中的所指轮渡班次排期",
+                      1796256000
+                    ],
+                    [
+                      "version_of",
+                      "当前有效的轮渡班次表中的所指轮渡班次排期",
+                      "所指轮渡班次"
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 1796256000
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "listed_in",
+                      "当前有效的轮渡班次表中的所指轮渡班次排期",
+                      "当前有效的轮渡班次表"
+                    ],
+                    [
+                      "scheduled_for",
+                      "当前有效的轮渡班次表中的所指轮渡班次排期",
+                      1796259600
+                    ],
+                    [
+                      "version_of",
+                      "当前有效的轮渡班次表中的所指轮渡班次排期",
+                      "所指轮渡班次"
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 1796259600
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "listed_in",
+                      "当前有效的轮渡班次表中的所指轮渡班次排期",
+                      "当前有效的轮渡班次表"
+                    ],
+                    [
+                      "scheduled_for",
+                      "当前有效的轮渡班次表中的所指轮渡班次排期",
+                      1796313600
+                    ],
+                    [
+                      "version_of",
+                      "当前有效的轮渡班次表中的所指轮渡班次排期",
+                      "所指轮渡班次"
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 1796313600
+                  }
+                }
+              ]
+            }
+          }
+        }
+      },
+      "mismatched_scope": {
+        "version": 1,
+        "id": 1210126106,
+        "kind": "error",
+        "fields": {
+          "context": 8604,
+          "detail": "domain-mismatch"
+        }
+      }
+    },
+    "12-11": {
+      "question": {
+        "version": 1,
+        "id": 8605,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "exists",
+              {
+                "?creation": "events"
+              },
+              [
+                "and",
+                [
+                  "agent_of",
+                  "?who",
+                  "?creation"
+                ],
+                [
+                  "happens",
+                  "?creation"
+                ],
+                [
+                  "instance_of",
+                  "?creation",
+                  "oewn-01688794-v"
+                ],
+                [
+                  "result_of",
+                  "所指这张画",
+                  "?creation"
+                ]
+              ]
+            ],
+            "bind": {
+              "?who": "people"
+            }
+          },
+          "x-awlp-domains": "8cdb1187308f61e9ffcbd8caac8558b9",
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "replies": {
+        "one-artist": {
+          "version": 1,
+          "id": 1818562417,
+          "kind": "ack",
+          "fields": {
+            "context": 8605,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1",
+                    "local-2",
+                    "local-3",
+                    "local-4"
+                  ],
+                  "bind": {
+                    "?who": "甲"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "乙",
+                      "这张画的创作事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "乙"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "丙",
+                      "这张画的创作事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "丙"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "two-artists": {
+          "version": 1,
+          "id": 1326683774,
+          "kind": "ack",
+          "fields": {
+            "context": 8605,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1",
+                    "local-2",
+                    "local-3",
+                    "local-4"
+                  ],
+                  "bind": {
+                    "?who": "甲"
+                  }
+                },
+                {
+                  "state": "true",
+                  "support": [
+                    "local-2",
+                    "local-3",
+                    "local-4",
+                    "local-5"
+                  ],
+                  "bind": {
+                    "?who": "乙"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "丙",
+                      "这张画的创作事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "丙"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "artist-disputed": {
+          "version": 1,
+          "id": 2928248412,
+          "kind": "ack",
+          "fields": {
+            "context": 8605,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "both",
+                  "support": [
+                    "local-1",
+                    "local-2",
+                    "local-3",
+                    "local-4"
+                  ],
+                  "refute": [
+                    "local-5"
+                  ],
+                  "bind": {
+                    "?who": "甲"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "乙",
+                      "这张画的创作事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "乙"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "丙",
+                      "这张画的创作事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "丙"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "artist-excluded": {
+          "version": 1,
+          "id": 3965706110,
+          "kind": "ack",
+          "fields": {
+            "context": 8605,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "false",
+                  "refute": [
+                    "local-4"
+                  ],
+                  "bind": {
+                    "?who": "甲"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "乙",
+                      "这张画的创作事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "乙"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "丙",
+                      "这张画的创作事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "丙"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "owner-not-artist": {
+          "version": 1,
+          "id": 4197029503,
+          "kind": "ack",
+          "fields": {
+            "context": 8605,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "甲",
+                      "这张画的创作事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "甲"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "乙",
+                      "这张画的创作事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "乙"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "丙",
+                      "这张画的创作事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "丙"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "painted-another-picture": {
+          "version": 1,
+          "id": 216446459,
+          "kind": "ack",
+          "fields": {
+            "context": 8605,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "result_of",
+                      "所指这张画",
+                      "这张画的创作事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "甲"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "乙",
+                      "这张画的创作事件"
+                    ],
+                    [
+                      "result_of",
+                      "所指这张画",
+                      "这张画的创作事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "乙"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "丙",
+                      "这张画的创作事件"
+                    ],
+                    [
+                      "result_of",
+                      "所指这张画",
+                      "这张画的创作事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "丙"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "planned-painting": {
+          "version": 1,
+          "id": 3185377185,
+          "kind": "ack",
+          "fields": {
+            "context": 8605,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "happens",
+                      "这张画的创作事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "甲"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "乙",
+                      "这张画的创作事件"
+                    ],
+                    [
+                      "happens",
+                      "这张画的创作事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "乙"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "丙",
+                      "这张画的创作事件"
+                    ],
+                    [
+                      "happens",
+                      "这张画的创作事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "丙"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "restoration-instead-of-creation": {
+          "version": 1,
+          "id": 3628513519,
+          "kind": "ack",
+          "fields": {
+            "context": 8605,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "instance_of",
+                      "这张画的创作事件",
+                      "oewn-01688794-v"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "甲"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "乙",
+                      "这张画的创作事件"
+                    ],
+                    [
+                      "instance_of",
+                      "这张画的创作事件",
+                      "oewn-01688794-v"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "乙"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "丙",
+                      "这张画的创作事件"
+                    ],
+                    [
+                      "instance_of",
+                      "这张画的创作事件",
+                      "oewn-01688794-v"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "丙"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "no-recorded-evidence": {
+          "version": 1,
+          "id": 2756809174,
+          "kind": "ack",
+          "fields": {
+            "context": 8605,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "甲",
+                      "这张画的创作事件"
+                    ],
+                    [
+                      "happens",
+                      "这张画的创作事件"
+                    ],
+                    [
+                      "instance_of",
+                      "这张画的创作事件",
+                      "oewn-01688794-v"
+                    ],
+                    [
+                      "result_of",
+                      "所指这张画",
+                      "这张画的创作事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "甲"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "乙",
+                      "这张画的创作事件"
+                    ],
+                    [
+                      "happens",
+                      "这张画的创作事件"
+                    ],
+                    [
+                      "instance_of",
+                      "这张画的创作事件",
+                      "oewn-01688794-v"
+                    ],
+                    [
+                      "result_of",
+                      "所指这张画",
+                      "这张画的创作事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "乙"
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "丙",
+                      "这张画的创作事件"
+                    ],
+                    [
+                      "happens",
+                      "这张画的创作事件"
+                    ],
+                    [
+                      "instance_of",
+                      "这张画的创作事件",
+                      "oewn-01688794-v"
+                    ],
+                    [
+                      "result_of",
+                      "所指这张画",
+                      "这张画的创作事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?who": "丙"
+                  }
+                }
+              ]
+            }
+          }
+        }
+      },
+      "mismatched_scope": {
+        "version": 1,
+        "id": 1211371945,
+        "kind": "error",
+        "fields": {
+          "context": 8605,
+          "detail": "domain-mismatch"
+        }
+      }
+    },
+    "06-12": {
+      "question": {
+        "version": 1,
+        "id": 8606,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "exists",
+              {
+                "?collection": "events"
+              },
+              [
+                "and",
+                [
+                  "happens",
+                  "?collection"
+                ],
+                [
+                  "instance_of",
+                  "?collection",
+                  "实际采集样本"
+                ],
+                [
+                  "result_of",
+                  "所指样本",
+                  "?collection"
+                ],
+                [
+                  "occurs_at",
+                  "?collection",
+                  "?when"
+                ]
+              ]
+            ],
+            "bind": {
+              "?when": "times"
+            }
+          },
+          "x-awlp-domains": "47b784011c5d8befe41feb875a9aa457",
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "replies": {
+        "actual-time": {
+          "version": 1,
+          "id": 641886261,
+          "kind": "ack",
+          "fields": {
+            "context": 8606,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1",
+                    "local-2",
+                    "local-3",
+                    "local-4"
+                  ],
+                  "bind": {
+                    "?when": 100
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "occurs_at",
+                      "这份样本的实际采集事件",
+                      220
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 220
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "occurs_at",
+                      "这份样本的实际采集事件",
+                      320
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 320
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "unreconciled-records": {
+          "version": 1,
+          "id": 2215957142,
+          "kind": "ack",
+          "fields": {
+            "context": 8606,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1",
+                    "local-2",
+                    "local-3",
+                    "local-4"
+                  ],
+                  "bind": {
+                    "?when": 100
+                  }
+                },
+                {
+                  "state": "true",
+                  "support": [
+                    "local-1",
+                    "local-2",
+                    "local-3",
+                    "local-5"
+                  ],
+                  "bind": {
+                    "?when": 220
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "occurs_at",
+                      "这份样本的实际采集事件",
+                      320
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 320
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "time-disputed": {
+          "version": 1,
+          "id": 1732247539,
+          "kind": "ack",
+          "fields": {
+            "context": 8606,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "both",
+                  "support": [
+                    "local-1",
+                    "local-2",
+                    "local-3",
+                    "local-4"
+                  ],
+                  "refute": [
+                    "local-5"
+                  ],
+                  "bind": {
+                    "?when": 100
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "occurs_at",
+                      "这份样本的实际采集事件",
+                      220
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 220
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "occurs_at",
+                      "这份样本的实际采集事件",
+                      320
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 320
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "time-excluded": {
+          "version": 1,
+          "id": 2325060999,
+          "kind": "ack",
+          "fields": {
+            "context": 8606,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "false",
+                  "refute": [
+                    "local-4"
+                  ],
+                  "bind": {
+                    "?when": 100
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "occurs_at",
+                      "这份样本的实际采集事件",
+                      220
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 220
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "occurs_at",
+                      "这份样本的实际采集事件",
+                      320
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 320
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "logging-time": {
+          "version": 1,
+          "id": 4188099931,
+          "kind": "ack",
+          "fields": {
+            "context": 8606,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "occurs_at",
+                      "这份样本的实际采集事件",
+                      100
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 100
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "occurs_at",
+                      "这份样本的实际采集事件",
+                      220
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 220
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "occurs_at",
+                      "这份样本的实际采集事件",
+                      320
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 320
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "plan-only": {
+          "version": 1,
+          "id": 2616451187,
+          "kind": "ack",
+          "fields": {
+            "context": 8606,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "happens",
+                      "这份样本的实际采集事件"
+                    ],
+                    [
+                      "occurs_at",
+                      "这份样本的实际采集事件",
+                      100
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 100
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "happens",
+                      "这份样本的实际采集事件"
+                    ],
+                    [
+                      "occurs_at",
+                      "这份样本的实际采集事件",
+                      220
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 220
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "happens",
+                      "这份样本的实际采集事件"
+                    ],
+                    [
+                      "occurs_at",
+                      "这份样本的实际采集事件",
+                      320
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 320
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "other-sample": {
+          "version": 1,
+          "id": 3186627535,
+          "kind": "ack",
+          "fields": {
+            "context": 8606,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "result_of",
+                      "所指样本",
+                      "这份样本的实际采集事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 100
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "occurs_at",
+                      "这份样本的实际采集事件",
+                      220
+                    ],
+                    [
+                      "result_of",
+                      "所指样本",
+                      "这份样本的实际采集事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 220
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "occurs_at",
+                      "这份样本的实际采集事件",
+                      320
+                    ],
+                    [
+                      "result_of",
+                      "所指样本",
+                      "这份样本的实际采集事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 320
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "storage-event-time": {
+          "version": 1,
+          "id": 2305343655,
+          "kind": "ack",
+          "fields": {
+            "context": 8606,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "occurs_at",
+                      "这份样本的实际采集事件",
+                      100
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 100
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "occurs_at",
+                      "这份样本的实际采集事件",
+                      220
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 220
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "occurs_at",
+                      "这份样本的实际采集事件",
+                      320
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 320
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "no-recorded-evidence": {
+          "version": 1,
+          "id": 2230824461,
+          "kind": "ack",
+          "fields": {
+            "context": 8606,
+            "state": "bindings",
+            "value": {
+              "rows": [
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "happens",
+                      "这份样本的实际采集事件"
+                    ],
+                    [
+                      "instance_of",
+                      "这份样本的实际采集事件",
+                      "实际采集样本"
+                    ],
+                    [
+                      "occurs_at",
+                      "这份样本的实际采集事件",
+                      100
+                    ],
+                    [
+                      "result_of",
+                      "所指样本",
+                      "这份样本的实际采集事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 100
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "happens",
+                      "这份样本的实际采集事件"
+                    ],
+                    [
+                      "instance_of",
+                      "这份样本的实际采集事件",
+                      "实际采集样本"
+                    ],
+                    [
+                      "occurs_at",
+                      "这份样本的实际采集事件",
+                      220
+                    ],
+                    [
+                      "result_of",
+                      "所指样本",
+                      "这份样本的实际采集事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 220
+                  }
+                },
+                {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "happens",
+                      "这份样本的实际采集事件"
+                    ],
+                    [
+                      "instance_of",
+                      "这份样本的实际采集事件",
+                      "实际采集样本"
+                    ],
+                    [
+                      "occurs_at",
+                      "这份样本的实际采集事件",
+                      320
+                    ],
+                    [
+                      "result_of",
+                      "所指样本",
+                      "这份样本的实际采集事件"
+                    ]
+                  ],
+                  "bind": {
+                    "?when": 320
+                  }
+                }
+              ]
+            }
+          }
+        }
+      },
+      "mismatched_scope": {
+        "version": 1,
+        "id": 3533202868,
+        "kind": "error",
+        "fields": {
+          "context": 8606,
+          "detail": "domain-mismatch"
+        }
+      }
+    }
+  }
+}

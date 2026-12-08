@@ -1,0 +1,214 @@
+{
+  "carrier": "brief-meow",
+  "scenario": "definitions",
+  "compact_turns": true,
+  "compact_open": true,
+  "packed_replies": 2,
+  "relative_packed_replies": 2,
+  "reply_states": [
+    "ready",
+    "unknown",
+    "true",
+    "closed"
+  ],
+  "decoded_recorded_frames": 8,
+  "clarification_transmitted": false,
+  "events": [
+    {
+      "event": "send",
+      "message": {
+        "version": 1,
+        "id": 1666121656,
+        "kind": "hello",
+        "fields": {
+          "sender": "A",
+          "versions": [
+            2
+          ],
+          "action": "logic.dialogue/2",
+          "x-awlp-lexicon": "caacca3048ea884dff4054b36fffd64e",
+          "x-awlp-compact-open": 1,
+          "x-awlp-compact-turns": 1,
+          "x-awlp-domain-names": [
+            "items",
+            "places"
+          ],
+          "x-awlp-domains": "5b974bf67c6626a5efccec1e4b721f97"
+        }
+      }
+    },
+    {
+      "event": "reply",
+      "message": {
+        "version": 1,
+        "id": 1666121657,
+        "kind": "ack",
+        "fields": {
+          "x-awlp-lexicon": "caacca3048ea884dff4054b36fffd64e",
+          "x-awlp-compact-open": 1,
+          "x-awlp-compact-turns": 1,
+          "x-awlp-domain-names": [
+            "items",
+            "places"
+          ],
+          "x-awlp-domains": "5b974bf67c6626a5efccec1e4b721f97",
+          "state": "ready",
+          "context": 1666121656,
+          "x-awlp-session": 1666121656
+        }
+      }
+    },
+    {
+      "event": "send",
+      "message": {
+        "version": 1,
+        "id": 1666121658,
+        "kind": "request",
+        "fields": {
+          "context": 1666121657,
+          "x-awlp-session": 1666121656,
+          "action": "logic.dialogue.ask/1",
+          "value": {
+            "ask": [
+              "可交接",
+              "lab"
+            ],
+            "define": [
+              {
+                "name": "可进入",
+                "params": [
+                  "?place"
+                ],
+                "body": [
+                  "and",
+                  [
+                    "authorized",
+                    "?place"
+                  ],
+                  [
+                    "not",
+                    [
+                      "closed",
+                      "?place"
+                    ]
+                  ]
+                ]
+              },
+              {
+                "name": "可交接",
+                "params": [
+                  "?place"
+                ],
+                "body": [
+                  "and",
+                  [
+                    "可进入",
+                    "?place"
+                  ],
+                  [
+                    "exists",
+                    {
+                      "?item": "items"
+                    },
+                    [
+                      "located",
+                      "?item",
+                      "?place"
+                    ]
+                  ]
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "event": "reply",
+      "message": {
+        "version": 1,
+        "id": 1666121659,
+        "kind": "ack",
+        "fields": {
+          "context": 1666121658,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "authorized",
+                "lab"
+              ]
+            ]
+          },
+          "x-awlp-session": 1666121656
+        }
+      }
+    },
+    {
+      "event": "send",
+      "message": {
+        "version": 1,
+        "id": 1666121660,
+        "kind": "request",
+        "fields": {
+          "context": 1666121659,
+          "x-awlp-session": 1666121656,
+          "action": "logic.dialogue.supply/2",
+          "value": [
+            [
+              "authorized",
+              "lab"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "event": "reply",
+      "message": {
+        "version": 1,
+        "id": 1666121661,
+        "kind": "ack",
+        "fields": {
+          "context": 1666121660,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "f1",
+              "f2",
+              "premise:0"
+            ]
+          },
+          "x-awlp-session": 1666121656
+        }
+      }
+    },
+    {
+      "event": "send",
+      "message": {
+        "version": 1,
+        "id": 1666121662,
+        "kind": "close",
+        "fields": {
+          "context": 1666121661,
+          "x-awlp-session": 1666121656
+        }
+      }
+    },
+    {
+      "event": "reply",
+      "message": {
+        "version": 1,
+        "id": 1666121663,
+        "kind": "ack",
+        "fields": {
+          "context": 1666121662,
+          "x-awlp-session": 1666121656,
+          "state": "closed"
+        }
+      }
+    }
+  ]
+}

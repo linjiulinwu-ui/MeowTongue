@@ -1,0 +1,6997 @@
+{
+  "action_audit": {
+    "expected_states": {
+      "conflict": "both",
+      "did_not_happen": "false",
+      "nothing_known": "unknown",
+      "other_event_roles": "unknown",
+      "support": "true"
+    },
+    "sampled_wav": [
+      {
+        "canonical_packet_bytes": 245,
+        "evidence": {
+          "conflict": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "happens",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-02009962-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              },
+              {
+                "id": "e5",
+                "literal": [
+                  "not",
+                  [
+                    "happens",
+                    "事件甲"
+                  ]
+                ]
+              }
+            ],
+            "result": {
+              "refute": [
+                "e5"
+              ],
+              "state": "both",
+              "support": [
+                "e0",
+                "e1",
+                "e2",
+                "e3",
+                "e4"
+              ]
+            }
+          },
+          "did_not_happen": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "not",
+                  [
+                    "happens",
+                    "事件甲"
+                  ]
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-02009962-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              }
+            ],
+            "result": {
+              "refute": [
+                "e0"
+              ],
+              "state": "false"
+            }
+          },
+          "nothing_known": {
+            "facts": [],
+            "result": {
+              "need": [
+                [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ],
+                [
+                  "happens",
+                  "事件甲"
+                ],
+                [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-02009962-v"
+                ],
+                [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ],
+                [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              ],
+              "state": "unknown"
+            }
+          },
+          "other_event_roles": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "happens",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-02009962-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "另一次"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "located",
+                  "另一次",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "occurs_at",
+                  "另一次",
+                  1796175000
+                ]
+              }
+            ],
+            "result": {
+              "need": [
+                [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ],
+                [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ],
+                [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              ],
+              "state": "unknown"
+            }
+          },
+          "support": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "happens",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-02009962-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              }
+            ],
+            "result": {
+              "state": "true",
+              "support": [
+                "e0",
+                "e1",
+                "e2",
+                "e3",
+                "e4"
+              ]
+            }
+          }
+        },
+        "file": "action-001.wav",
+        "label": "抵达",
+        "model_tokens": null,
+        "packet": {
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "happens",
+                  "事件甲"
+                ],
+                [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-02009962-v"
+                ],
+                [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ],
+                [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ],
+                [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          },
+          "id": 1,
+          "kind": "request",
+          "version": 1
+        },
+        "seconds": 193.38,
+        "semantic_acts": 1,
+        "sha256": "008e4186575b420251ff2f0d146f43b06bcce52640de22ef25061305711a978f"
+      },
+      {
+        "canonical_packet_bytes": 245,
+        "evidence": {
+          "conflict": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "happens",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-02018405-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              },
+              {
+                "id": "e5",
+                "literal": [
+                  "not",
+                  [
+                    "happens",
+                    "事件甲"
+                  ]
+                ]
+              }
+            ],
+            "result": {
+              "refute": [
+                "e5"
+              ],
+              "state": "both",
+              "support": [
+                "e0",
+                "e1",
+                "e2",
+                "e3",
+                "e4"
+              ]
+            }
+          },
+          "did_not_happen": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "not",
+                  [
+                    "happens",
+                    "事件甲"
+                  ]
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-02018405-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              }
+            ],
+            "result": {
+              "refute": [
+                "e0"
+              ],
+              "state": "false"
+            }
+          },
+          "nothing_known": {
+            "facts": [],
+            "result": {
+              "need": [
+                [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ],
+                [
+                  "happens",
+                  "事件甲"
+                ],
+                [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-02018405-v"
+                ],
+                [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ],
+                [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              ],
+              "state": "unknown"
+            }
+          },
+          "other_event_roles": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "happens",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-02018405-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "另一次"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "located",
+                  "另一次",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "occurs_at",
+                  "另一次",
+                  1796175000
+                ]
+              }
+            ],
+            "result": {
+              "need": [
+                [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ],
+                [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ],
+                [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              ],
+              "state": "unknown"
+            }
+          },
+          "support": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "happens",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-02018405-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              }
+            ],
+            "result": {
+              "state": "true",
+              "support": [
+                "e0",
+                "e1",
+                "e2",
+                "e3",
+                "e4"
+              ]
+            }
+          }
+        },
+        "file": "action-005.wav",
+        "label": "起飞",
+        "model_tokens": null,
+        "packet": {
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "happens",
+                  "事件甲"
+                ],
+                [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-02018405-v"
+                ],
+                [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ],
+                [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ],
+                [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          },
+          "id": 5,
+          "kind": "request",
+          "version": 1
+        },
+        "seconds": 193.38,
+        "semantic_acts": 1,
+        "sha256": "3e38fb811ded6ba7c1ce6ccd136d0e3ba59c7e83f27dd43453227cb27df6d33b"
+      },
+      {
+        "canonical_packet_bytes": 245,
+        "evidence": {
+          "conflict": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "happens",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01930264-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              },
+              {
+                "id": "e5",
+                "literal": [
+                  "not",
+                  [
+                    "happens",
+                    "事件甲"
+                  ]
+                ]
+              }
+            ],
+            "result": {
+              "refute": [
+                "e5"
+              ],
+              "state": "both",
+              "support": [
+                "e0",
+                "e1",
+                "e2",
+                "e3",
+                "e4"
+              ]
+            }
+          },
+          "did_not_happen": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "not",
+                  [
+                    "happens",
+                    "事件甲"
+                  ]
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01930264-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              }
+            ],
+            "result": {
+              "refute": [
+                "e0"
+              ],
+              "state": "false"
+            }
+          },
+          "nothing_known": {
+            "facts": [],
+            "result": {
+              "need": [
+                [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ],
+                [
+                  "happens",
+                  "事件甲"
+                ],
+                [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01930264-v"
+                ],
+                [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ],
+                [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              ],
+              "state": "unknown"
+            }
+          },
+          "other_event_roles": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "happens",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01930264-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "另一次"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "located",
+                  "另一次",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "occurs_at",
+                  "另一次",
+                  1796175000
+                ]
+              }
+            ],
+            "result": {
+              "need": [
+                [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ],
+                [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ],
+                [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              ],
+              "state": "unknown"
+            }
+          },
+          "support": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "happens",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01930264-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              }
+            ],
+            "result": {
+              "state": "true",
+              "support": [
+                "e0",
+                "e1",
+                "e2",
+                "e3",
+                "e4"
+              ]
+            }
+          }
+        },
+        "file": "action-010.wav",
+        "label": "跑步",
+        "model_tokens": null,
+        "packet": {
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "happens",
+                  "事件甲"
+                ],
+                [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01930264-v"
+                ],
+                [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ],
+                [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ],
+                [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          },
+          "id": 10,
+          "kind": "request",
+          "version": 1
+        },
+        "seconds": 193.38,
+        "semantic_acts": 1,
+        "sha256": "c1761f569636a215316fe171b7c9b6b87e56b40bfe9009bb9a7e395604c545b9"
+      },
+      {
+        "canonical_packet_bytes": 245,
+        "evidence": {
+          "conflict": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "happens",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01548096-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              },
+              {
+                "id": "e5",
+                "literal": [
+                  "not",
+                  [
+                    "happens",
+                    "事件甲"
+                  ]
+                ]
+              }
+            ],
+            "result": {
+              "refute": [
+                "e5"
+              ],
+              "state": "both",
+              "support": [
+                "e0",
+                "e1",
+                "e2",
+                "e3",
+                "e4"
+              ]
+            }
+          },
+          "did_not_happen": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "not",
+                  [
+                    "happens",
+                    "事件甲"
+                  ]
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01548096-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              }
+            ],
+            "result": {
+              "refute": [
+                "e0"
+              ],
+              "state": "false"
+            }
+          },
+          "nothing_known": {
+            "facts": [],
+            "result": {
+              "need": [
+                [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ],
+                [
+                  "happens",
+                  "事件甲"
+                ],
+                [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01548096-v"
+                ],
+                [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ],
+                [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              ],
+              "state": "unknown"
+            }
+          },
+          "other_event_roles": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "happens",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01548096-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "另一次"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "located",
+                  "另一次",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "occurs_at",
+                  "另一次",
+                  1796175000
+                ]
+              }
+            ],
+            "result": {
+              "need": [
+                [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ],
+                [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ],
+                [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              ],
+              "state": "unknown"
+            }
+          },
+          "support": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "happens",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01548096-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              }
+            ],
+            "result": {
+              "state": "true",
+              "support": [
+                "e0",
+                "e1",
+                "e2",
+                "e3",
+                "e4"
+              ]
+            }
+          }
+        },
+        "file": "action-015.wav",
+        "label": "蹲下",
+        "model_tokens": null,
+        "packet": {
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "happens",
+                  "事件甲"
+                ],
+                [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01548096-v"
+                ],
+                [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ],
+                [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ],
+                [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          },
+          "id": 15,
+          "kind": "request",
+          "version": 1
+        },
+        "seconds": 193.38,
+        "semantic_acts": 1,
+        "sha256": "9cd51f8c725a5e1e2b9ff1f58aa15d1ca35a3273d03c640a15d2e5520a07d7b0"
+      },
+      {
+        "canonical_packet_bytes": 277,
+        "evidence": {
+          "conflict": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "happens",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01957669-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "patient_of",
+                  "对象甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e5",
+                "literal": [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              },
+              {
+                "id": "e6",
+                "literal": [
+                  "not",
+                  [
+                    "happens",
+                    "事件甲"
+                  ]
+                ]
+              }
+            ],
+            "result": {
+              "refute": [
+                "e6"
+              ],
+              "state": "both",
+              "support": [
+                "e0",
+                "e1",
+                "e2",
+                "e3",
+                "e4",
+                "e5"
+              ]
+            }
+          },
+          "did_not_happen": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "not",
+                  [
+                    "happens",
+                    "事件甲"
+                  ]
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01957669-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "patient_of",
+                  "对象甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e5",
+                "literal": [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              }
+            ],
+            "result": {
+              "refute": [
+                "e0"
+              ],
+              "state": "false"
+            }
+          },
+          "nothing_known": {
+            "facts": [],
+            "result": {
+              "need": [
+                [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ],
+                [
+                  "happens",
+                  "事件甲"
+                ],
+                [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01957669-v"
+                ],
+                [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ],
+                [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ],
+                [
+                  "patient_of",
+                  "对象甲",
+                  "事件甲"
+                ]
+              ],
+              "state": "unknown"
+            }
+          },
+          "other_event_roles": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "happens",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01957669-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "另一次"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "patient_of",
+                  "对象甲",
+                  "另一次"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "located",
+                  "另一次",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e5",
+                "literal": [
+                  "occurs_at",
+                  "另一次",
+                  1796175000
+                ]
+              }
+            ],
+            "result": {
+              "need": [
+                [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ],
+                [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ],
+                [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ],
+                [
+                  "patient_of",
+                  "对象甲",
+                  "事件甲"
+                ]
+              ],
+              "state": "unknown"
+            }
+          },
+          "support": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "happens",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01957669-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "patient_of",
+                  "对象甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e5",
+                "literal": [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              }
+            ],
+            "result": {
+              "state": "true",
+              "support": [
+                "e0",
+                "e1",
+                "e2",
+                "e3",
+                "e4",
+                "e5"
+              ]
+            }
+          }
+        },
+        "file": "action-020.wav",
+        "label": "搬运",
+        "model_tokens": null,
+        "packet": {
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "happens",
+                  "事件甲"
+                ],
+                [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01957669-v"
+                ],
+                [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ],
+                [
+                  "patient_of",
+                  "对象甲",
+                  "事件甲"
+                ],
+                [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ],
+                [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          },
+          "id": 20,
+          "kind": "request",
+          "version": 1
+        },
+        "seconds": 206.58,
+        "semantic_acts": 1,
+        "sha256": "774dfe4f5b89f2c9c3a6d4f8e205c0e9da64b96ec39c27d76d74ccc3c9a64a3d"
+      },
+      {
+        "canonical_packet_bytes": 277,
+        "evidence": {
+          "conflict": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "happens",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01483990-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "patient_of",
+                  "对象甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e5",
+                "literal": [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              },
+              {
+                "id": "e6",
+                "literal": [
+                  "not",
+                  [
+                    "happens",
+                    "事件甲"
+                  ]
+                ]
+              }
+            ],
+            "result": {
+              "refute": [
+                "e6"
+              ],
+              "state": "both",
+              "support": [
+                "e0",
+                "e1",
+                "e2",
+                "e3",
+                "e4",
+                "e5"
+              ]
+            }
+          },
+          "did_not_happen": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "not",
+                  [
+                    "happens",
+                    "事件甲"
+                  ]
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01483990-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "patient_of",
+                  "对象甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e5",
+                "literal": [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              }
+            ],
+            "result": {
+              "refute": [
+                "e0"
+              ],
+              "state": "false"
+            }
+          },
+          "nothing_known": {
+            "facts": [],
+            "result": {
+              "need": [
+                [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ],
+                [
+                  "happens",
+                  "事件甲"
+                ],
+                [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01483990-v"
+                ],
+                [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ],
+                [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ],
+                [
+                  "patient_of",
+                  "对象甲",
+                  "事件甲"
+                ]
+              ],
+              "state": "unknown"
+            }
+          },
+          "other_event_roles": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "happens",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01483990-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "另一次"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "patient_of",
+                  "对象甲",
+                  "另一次"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "located",
+                  "另一次",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e5",
+                "literal": [
+                  "occurs_at",
+                  "另一次",
+                  1796175000
+                ]
+              }
+            ],
+            "result": {
+              "need": [
+                [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ],
+                [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ],
+                [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ],
+                [
+                  "patient_of",
+                  "对象甲",
+                  "事件甲"
+                ]
+              ],
+              "state": "unknown"
+            }
+          },
+          "support": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "happens",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01483990-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "patient_of",
+                  "对象甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e5",
+                "literal": [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              }
+            ],
+            "result": {
+              "state": "true",
+              "support": [
+                "e0",
+                "e1",
+                "e2",
+                "e3",
+                "e4",
+                "e5"
+              ]
+            }
+          }
+        },
+        "file": "action-025.wav",
+        "label": "悬挂",
+        "model_tokens": null,
+        "packet": {
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "happens",
+                  "事件甲"
+                ],
+                [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01483990-v"
+                ],
+                [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ],
+                [
+                  "patient_of",
+                  "对象甲",
+                  "事件甲"
+                ],
+                [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ],
+                [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          },
+          "id": 25,
+          "kind": "request",
+          "version": 1
+        },
+        "seconds": 206.58,
+        "semantic_acts": 1,
+        "sha256": "66f99e681910531e57309b0556e86e6e18a7fac2cc91e374ea9fd0cc5085713d"
+      },
+      {
+        "canonical_packet_bytes": 245,
+        "evidence": {
+          "conflict": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "happens",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01144038-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              },
+              {
+                "id": "e5",
+                "literal": [
+                  "not",
+                  [
+                    "happens",
+                    "事件甲"
+                  ]
+                ]
+              }
+            ],
+            "result": {
+              "refute": [
+                "e5"
+              ],
+              "state": "both",
+              "support": [
+                "e0",
+                "e1",
+                "e2",
+                "e3",
+                "e4"
+              ]
+            }
+          },
+          "did_not_happen": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "not",
+                  [
+                    "happens",
+                    "事件甲"
+                  ]
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01144038-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              }
+            ],
+            "result": {
+              "refute": [
+                "e0"
+              ],
+              "state": "false"
+            }
+          },
+          "nothing_known": {
+            "facts": [],
+            "result": {
+              "need": [
+                [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ],
+                [
+                  "happens",
+                  "事件甲"
+                ],
+                [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01144038-v"
+                ],
+                [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ],
+                [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              ],
+              "state": "unknown"
+            }
+          },
+          "other_event_roles": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "happens",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01144038-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "另一次"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "located",
+                  "另一次",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "occurs_at",
+                  "另一次",
+                  1796175000
+                ]
+              }
+            ],
+            "result": {
+              "need": [
+                [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ],
+                [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ],
+                [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              ],
+              "state": "unknown"
+            }
+          },
+          "support": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "happens",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01144038-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              }
+            ],
+            "result": {
+              "state": "true",
+              "support": [
+                "e0",
+                "e1",
+                "e2",
+                "e3",
+                "e4"
+              ]
+            }
+          }
+        },
+        "file": "action-029.wav",
+        "label": "钓鱼",
+        "model_tokens": null,
+        "packet": {
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "happens",
+                  "事件甲"
+                ],
+                [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01144038-v"
+                ],
+                [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ],
+                [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ],
+                [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          },
+          "id": 29,
+          "kind": "request",
+          "version": 1
+        },
+        "seconds": 193.38,
+        "semantic_acts": 1,
+        "sha256": "60ca1acea348b699ca1f89e2a03587d71b2944a6debabe7f53e62c7c855b40e6"
+      },
+      {
+        "canonical_packet_bytes": 245,
+        "evidence": {
+          "conflict": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "happens",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01677786-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              },
+              {
+                "id": "e5",
+                "literal": [
+                  "not",
+                  [
+                    "happens",
+                    "事件甲"
+                  ]
+                ]
+              }
+            ],
+            "result": {
+              "refute": [
+                "e5"
+              ],
+              "state": "both",
+              "support": [
+                "e0",
+                "e1",
+                "e2",
+                "e3",
+                "e4"
+              ]
+            }
+          },
+          "did_not_happen": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "not",
+                  [
+                    "happens",
+                    "事件甲"
+                  ]
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01677786-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              }
+            ],
+            "result": {
+              "refute": [
+                "e0"
+              ],
+              "state": "false"
+            }
+          },
+          "nothing_known": {
+            "facts": [],
+            "result": {
+              "need": [
+                [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ],
+                [
+                  "happens",
+                  "事件甲"
+                ],
+                [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01677786-v"
+                ],
+                [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ],
+                [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              ],
+              "state": "unknown"
+            }
+          },
+          "other_event_roles": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "happens",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01677786-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "另一次"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "located",
+                  "另一次",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "occurs_at",
+                  "另一次",
+                  1796175000
+                ]
+              }
+            ],
+            "result": {
+              "need": [
+                [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ],
+                [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ],
+                [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              ],
+              "state": "unknown"
+            }
+          },
+          "support": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "happens",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01677786-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              }
+            ],
+            "result": {
+              "state": "true",
+              "support": [
+                "e0",
+                "e1",
+                "e2",
+                "e3",
+                "e4"
+              ]
+            }
+          }
+        },
+        "file": "action-034.wav",
+        "label": "纺织",
+        "model_tokens": null,
+        "packet": {
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "happens",
+                  "事件甲"
+                ],
+                [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01677786-v"
+                ],
+                [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ],
+                [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ],
+                [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          },
+          "id": 34,
+          "kind": "request",
+          "version": 1
+        },
+        "seconds": 193.38,
+        "semantic_acts": 1,
+        "sha256": "711c0e13a7b6c04f6ab89f54dada0327999be5cb4cba52eaf9761bf8d3184767"
+      },
+      {
+        "canonical_packet_bytes": 277,
+        "evidence": {
+          "conflict": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "happens",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01203727-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "patient_of",
+                  "对象甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e5",
+                "literal": [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              },
+              {
+                "id": "e6",
+                "literal": [
+                  "not",
+                  [
+                    "happens",
+                    "事件甲"
+                  ]
+                ]
+              }
+            ],
+            "result": {
+              "refute": [
+                "e6"
+              ],
+              "state": "both",
+              "support": [
+                "e0",
+                "e1",
+                "e2",
+                "e3",
+                "e4",
+                "e5"
+              ]
+            }
+          },
+          "did_not_happen": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "not",
+                  [
+                    "happens",
+                    "事件甲"
+                  ]
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01203727-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "patient_of",
+                  "对象甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e5",
+                "literal": [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              }
+            ],
+            "result": {
+              "refute": [
+                "e0"
+              ],
+              "state": "false"
+            }
+          },
+          "nothing_known": {
+            "facts": [],
+            "result": {
+              "need": [
+                [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ],
+                [
+                  "happens",
+                  "事件甲"
+                ],
+                [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01203727-v"
+                ],
+                [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ],
+                [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ],
+                [
+                  "patient_of",
+                  "对象甲",
+                  "事件甲"
+                ]
+              ],
+              "state": "unknown"
+            }
+          },
+          "other_event_roles": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "happens",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01203727-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "另一次"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "patient_of",
+                  "对象甲",
+                  "另一次"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "located",
+                  "另一次",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e5",
+                "literal": [
+                  "occurs_at",
+                  "另一次",
+                  1796175000
+                ]
+              }
+            ],
+            "result": {
+              "need": [
+                [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ],
+                [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ],
+                [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ],
+                [
+                  "patient_of",
+                  "对象甲",
+                  "事件甲"
+                ]
+              ],
+              "state": "unknown"
+            }
+          },
+          "support": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "happens",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01203727-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "patient_of",
+                  "对象甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e5",
+                "literal": [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              }
+            ],
+            "result": {
+              "state": "true",
+              "support": [
+                "e0",
+                "e1",
+                "e2",
+                "e3",
+                "e4",
+                "e5"
+              ]
+            }
+          }
+        },
+        "file": "action-039.wav",
+        "label": "咀嚼",
+        "model_tokens": null,
+        "packet": {
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "happens",
+                  "事件甲"
+                ],
+                [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01203727-v"
+                ],
+                [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ],
+                [
+                  "patient_of",
+                  "对象甲",
+                  "事件甲"
+                ],
+                [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ],
+                [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          },
+          "id": 39,
+          "kind": "request",
+          "version": 1
+        },
+        "seconds": 206.58,
+        "semantic_acts": 1,
+        "sha256": "bf250250e3a5d3ecb5c5f38fa9ea878c193000cd80aa066daa5edc35449476cb"
+      },
+      {
+        "canonical_packet_bytes": 277,
+        "evidence": {
+          "conflict": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "happens",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01172967-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "patient_of",
+                  "对象甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e5",
+                "literal": [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              },
+              {
+                "id": "e6",
+                "literal": [
+                  "not",
+                  [
+                    "happens",
+                    "事件甲"
+                  ]
+                ]
+              }
+            ],
+            "result": {
+              "refute": [
+                "e6"
+              ],
+              "state": "both",
+              "support": [
+                "e0",
+                "e1",
+                "e2",
+                "e3",
+                "e4",
+                "e5"
+              ]
+            }
+          },
+          "did_not_happen": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "not",
+                  [
+                    "happens",
+                    "事件甲"
+                  ]
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01172967-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "patient_of",
+                  "对象甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e5",
+                "literal": [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              }
+            ],
+            "result": {
+              "refute": [
+                "e0"
+              ],
+              "state": "false"
+            }
+          },
+          "nothing_known": {
+            "facts": [],
+            "result": {
+              "need": [
+                [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ],
+                [
+                  "happens",
+                  "事件甲"
+                ],
+                [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01172967-v"
+                ],
+                [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ],
+                [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ],
+                [
+                  "patient_of",
+                  "对象甲",
+                  "事件甲"
+                ]
+              ],
+              "state": "unknown"
+            }
+          },
+          "other_event_roles": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "happens",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01172967-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "另一次"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "patient_of",
+                  "对象甲",
+                  "另一次"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "located",
+                  "另一次",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e5",
+                "literal": [
+                  "occurs_at",
+                  "另一次",
+                  1796175000
+                ]
+              }
+            ],
+            "result": {
+              "need": [
+                [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ],
+                [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ],
+                [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ],
+                [
+                  "patient_of",
+                  "对象甲",
+                  "事件甲"
+                ]
+              ],
+              "state": "unknown"
+            }
+          },
+          "support": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "happens",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01172967-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "patient_of",
+                  "对象甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e5",
+                "literal": [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              }
+            ],
+            "result": {
+              "state": "true",
+              "support": [
+                "e0",
+                "e1",
+                "e2",
+                "e3",
+                "e4",
+                "e5"
+              ]
+            }
+          }
+        },
+        "file": "action-044.wav",
+        "label": "啜饮",
+        "model_tokens": null,
+        "packet": {
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "happens",
+                  "事件甲"
+                ],
+                [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01172967-v"
+                ],
+                [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ],
+                [
+                  "patient_of",
+                  "对象甲",
+                  "事件甲"
+                ],
+                [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ],
+                [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          },
+          "id": 44,
+          "kind": "request",
+          "version": 1
+        },
+        "seconds": 206.58,
+        "semantic_acts": 1,
+        "sha256": "a7d1b3480ac81c032a5136f2ed5ea5be700cd597ac37bea2f63ed2a8c710ebcb"
+      },
+      {
+        "canonical_packet_bytes": 277,
+        "evidence": {
+          "conflict": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "happens",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-00961859-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "patient_of",
+                  "对象甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e5",
+                "literal": [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              },
+              {
+                "id": "e6",
+                "literal": [
+                  "not",
+                  [
+                    "happens",
+                    "事件甲"
+                  ]
+                ]
+              }
+            ],
+            "result": {
+              "refute": [
+                "e6"
+              ],
+              "state": "both",
+              "support": [
+                "e0",
+                "e1",
+                "e2",
+                "e3",
+                "e4",
+                "e5"
+              ]
+            }
+          },
+          "did_not_happen": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "not",
+                  [
+                    "happens",
+                    "事件甲"
+                  ]
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-00961859-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "patient_of",
+                  "对象甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e5",
+                "literal": [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              }
+            ],
+            "result": {
+              "refute": [
+                "e0"
+              ],
+              "state": "false"
+            }
+          },
+          "nothing_known": {
+            "facts": [],
+            "result": {
+              "need": [
+                [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ],
+                [
+                  "happens",
+                  "事件甲"
+                ],
+                [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-00961859-v"
+                ],
+                [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ],
+                [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ],
+                [
+                  "patient_of",
+                  "对象甲",
+                  "事件甲"
+                ]
+              ],
+              "state": "unknown"
+            }
+          },
+          "other_event_roles": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "happens",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-00961859-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "另一次"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "patient_of",
+                  "对象甲",
+                  "另一次"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "located",
+                  "另一次",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e5",
+                "literal": [
+                  "occurs_at",
+                  "另一次",
+                  1796175000
+                ]
+              }
+            ],
+            "result": {
+              "need": [
+                [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ],
+                [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ],
+                [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ],
+                [
+                  "patient_of",
+                  "对象甲",
+                  "事件甲"
+                ]
+              ],
+              "state": "unknown"
+            }
+          },
+          "support": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "happens",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-00961859-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "patient_of",
+                  "对象甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e5",
+                "literal": [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              }
+            ],
+            "result": {
+              "state": "true",
+              "support": [
+                "e0",
+                "e1",
+                "e2",
+                "e3",
+                "e4",
+                "e5"
+              ]
+            }
+          }
+        },
+        "file": "action-049.wav",
+        "label": "翻译",
+        "model_tokens": null,
+        "packet": {
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "happens",
+                  "事件甲"
+                ],
+                [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-00961859-v"
+                ],
+                [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ],
+                [
+                  "patient_of",
+                  "对象甲",
+                  "事件甲"
+                ],
+                [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ],
+                [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          },
+          "id": 49,
+          "kind": "request",
+          "version": 1
+        },
+        "seconds": 206.58,
+        "semantic_acts": 1,
+        "sha256": "a02ee1d2e7ca4451fd3d3f9a9f7b7a2af62b2603f2a6fc35e31005754ebde802"
+      },
+      {
+        "canonical_packet_bytes": 277,
+        "evidence": {
+          "conflict": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "happens",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01740180-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "patient_of",
+                  "对象甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e5",
+                "literal": [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              },
+              {
+                "id": "e6",
+                "literal": [
+                  "not",
+                  [
+                    "happens",
+                    "事件甲"
+                  ]
+                ]
+              }
+            ],
+            "result": {
+              "refute": [
+                "e6"
+              ],
+              "state": "both",
+              "support": [
+                "e0",
+                "e1",
+                "e2",
+                "e3",
+                "e4",
+                "e5"
+              ]
+            }
+          },
+          "did_not_happen": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "not",
+                  [
+                    "happens",
+                    "事件甲"
+                  ]
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01740180-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "patient_of",
+                  "对象甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e5",
+                "literal": [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              }
+            ],
+            "result": {
+              "refute": [
+                "e0"
+              ],
+              "state": "false"
+            }
+          },
+          "nothing_known": {
+            "facts": [],
+            "result": {
+              "need": [
+                [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ],
+                [
+                  "happens",
+                  "事件甲"
+                ],
+                [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01740180-v"
+                ],
+                [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ],
+                [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ],
+                [
+                  "patient_of",
+                  "对象甲",
+                  "事件甲"
+                ]
+              ],
+              "state": "unknown"
+            }
+          },
+          "other_event_roles": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "happens",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01740180-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "另一次"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "patient_of",
+                  "对象甲",
+                  "另一次"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "located",
+                  "另一次",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e5",
+                "literal": [
+                  "occurs_at",
+                  "另一次",
+                  1796175000
+                ]
+              }
+            ],
+            "result": {
+              "need": [
+                [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ],
+                [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ],
+                [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ],
+                [
+                  "patient_of",
+                  "对象甲",
+                  "事件甲"
+                ]
+              ],
+              "state": "unknown"
+            }
+          },
+          "support": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "happens",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01740180-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "patient_of",
+                  "对象甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e5",
+                "literal": [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              }
+            ],
+            "result": {
+              "state": "true",
+              "support": [
+                "e0",
+                "e1",
+                "e2",
+                "e3",
+                "e4",
+                "e5"
+              ]
+            }
+          }
+        },
+        "file": "action-053.wav",
+        "label": "复印",
+        "model_tokens": null,
+        "packet": {
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "happens",
+                  "事件甲"
+                ],
+                [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01740180-v"
+                ],
+                [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ],
+                [
+                  "patient_of",
+                  "对象甲",
+                  "事件甲"
+                ],
+                [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ],
+                [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          },
+          "id": 53,
+          "kind": "request",
+          "version": 1
+        },
+        "seconds": 206.58,
+        "semantic_acts": 1,
+        "sha256": "4be2c1564d2b9db470e424d1da2c382dc2866f95fb4c1e564848a6d4b5d4bb28"
+      },
+      {
+        "canonical_packet_bytes": 245,
+        "evidence": {
+          "conflict": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "happens",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-00863593-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              },
+              {
+                "id": "e5",
+                "literal": [
+                  "not",
+                  [
+                    "happens",
+                    "事件甲"
+                  ]
+                ]
+              }
+            ],
+            "result": {
+              "refute": [
+                "e5"
+              ],
+              "state": "both",
+              "support": [
+                "e0",
+                "e1",
+                "e2",
+                "e3",
+                "e4"
+              ]
+            }
+          },
+          "did_not_happen": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "not",
+                  [
+                    "happens",
+                    "事件甲"
+                  ]
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-00863593-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              }
+            ],
+            "result": {
+              "refute": [
+                "e0"
+              ],
+              "state": "false"
+            }
+          },
+          "nothing_known": {
+            "facts": [],
+            "result": {
+              "need": [
+                [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ],
+                [
+                  "happens",
+                  "事件甲"
+                ],
+                [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-00863593-v"
+                ],
+                [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ],
+                [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              ],
+              "state": "unknown"
+            }
+          },
+          "other_event_roles": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "happens",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-00863593-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "另一次"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "located",
+                  "另一次",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "occurs_at",
+                  "另一次",
+                  1796175000
+                ]
+              }
+            ],
+            "result": {
+              "need": [
+                [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ],
+                [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ],
+                [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              ],
+              "state": "unknown"
+            }
+          },
+          "support": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "happens",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-00863593-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              }
+            ],
+            "result": {
+              "state": "true",
+              "support": [
+                "e0",
+                "e1",
+                "e2",
+                "e3",
+                "e4"
+              ]
+            }
+          }
+        },
+        "file": "action-058.wav",
+        "label": "鼓掌",
+        "model_tokens": null,
+        "packet": {
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "happens",
+                  "事件甲"
+                ],
+                [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-00863593-v"
+                ],
+                [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ],
+                [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ],
+                [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          },
+          "id": 58,
+          "kind": "request",
+          "version": 1
+        },
+        "seconds": 193.38,
+        "semantic_acts": 1,
+        "sha256": "ce02832cc0d5777b9467c6027ebc517c2cccf499bfe8da2b818206f72f0fdb24"
+      },
+      {
+        "canonical_packet_bytes": 277,
+        "evidence": {
+          "conflict": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "happens",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-02329178-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "patient_of",
+                  "对象甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e5",
+                "literal": [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              },
+              {
+                "id": "e6",
+                "literal": [
+                  "not",
+                  [
+                    "happens",
+                    "事件甲"
+                  ]
+                ]
+              }
+            ],
+            "result": {
+              "refute": [
+                "e6"
+              ],
+              "state": "both",
+              "support": [
+                "e0",
+                "e1",
+                "e2",
+                "e3",
+                "e4",
+                "e5"
+              ]
+            }
+          },
+          "did_not_happen": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "not",
+                  [
+                    "happens",
+                    "事件甲"
+                  ]
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-02329178-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "patient_of",
+                  "对象甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e5",
+                "literal": [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              }
+            ],
+            "result": {
+              "refute": [
+                "e0"
+              ],
+              "state": "false"
+            }
+          },
+          "nothing_known": {
+            "facts": [],
+            "result": {
+              "need": [
+                [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ],
+                [
+                  "happens",
+                  "事件甲"
+                ],
+                [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-02329178-v"
+                ],
+                [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ],
+                [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ],
+                [
+                  "patient_of",
+                  "对象甲",
+                  "事件甲"
+                ]
+              ],
+              "state": "unknown"
+            }
+          },
+          "other_event_roles": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "happens",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-02329178-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "另一次"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "patient_of",
+                  "对象甲",
+                  "另一次"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "located",
+                  "另一次",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e5",
+                "literal": [
+                  "occurs_at",
+                  "另一次",
+                  1796175000
+                ]
+              }
+            ],
+            "result": {
+              "need": [
+                [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ],
+                [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ],
+                [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ],
+                [
+                  "patient_of",
+                  "对象甲",
+                  "事件甲"
+                ]
+              ],
+              "state": "unknown"
+            }
+          },
+          "support": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "happens",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-02329178-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "patient_of",
+                  "对象甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e5",
+                "literal": [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              }
+            ],
+            "result": {
+              "state": "true",
+              "support": [
+                "e0",
+                "e1",
+                "e2",
+                "e3",
+                "e4",
+                "e5"
+              ]
+            }
+          }
+        },
+        "file": "action-063.wav",
+        "label": "借出",
+        "model_tokens": null,
+        "packet": {
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "happens",
+                  "事件甲"
+                ],
+                [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-02329178-v"
+                ],
+                [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ],
+                [
+                  "patient_of",
+                  "对象甲",
+                  "事件甲"
+                ],
+                [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ],
+                [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          },
+          "id": 63,
+          "kind": "request",
+          "version": 1
+        },
+        "seconds": 206.58,
+        "semantic_acts": 1,
+        "sha256": "1423fdc759a2623644166ab63e4d64ee498bf211d50998df5227dd7193eaa340"
+      },
+      {
+        "canonical_packet_bytes": 245,
+        "evidence": {
+          "conflict": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "happens",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-02253955-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              },
+              {
+                "id": "e5",
+                "literal": [
+                  "not",
+                  [
+                    "happens",
+                    "事件甲"
+                  ]
+                ]
+              }
+            ],
+            "result": {
+              "refute": [
+                "e5"
+              ],
+              "state": "both",
+              "support": [
+                "e0",
+                "e1",
+                "e2",
+                "e3",
+                "e4"
+              ]
+            }
+          },
+          "did_not_happen": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "not",
+                  [
+                    "happens",
+                    "事件甲"
+                  ]
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-02253955-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              }
+            ],
+            "result": {
+              "refute": [
+                "e0"
+              ],
+              "state": "false"
+            }
+          },
+          "nothing_known": {
+            "facts": [],
+            "result": {
+              "need": [
+                [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ],
+                [
+                  "happens",
+                  "事件甲"
+                ],
+                [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-02253955-v"
+                ],
+                [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ],
+                [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              ],
+              "state": "unknown"
+            }
+          },
+          "other_event_roles": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "happens",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-02253955-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "另一次"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "located",
+                  "另一次",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "occurs_at",
+                  "另一次",
+                  1796175000
+                ]
+              }
+            ],
+            "result": {
+              "need": [
+                [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ],
+                [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ],
+                [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              ],
+              "state": "unknown"
+            }
+          },
+          "support": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "happens",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-02253955-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              }
+            ],
+            "result": {
+              "state": "true",
+              "support": [
+                "e0",
+                "e1",
+                "e2",
+                "e3",
+                "e4"
+              ]
+            }
+          }
+        },
+        "file": "action-068.wav",
+        "label": "登录",
+        "model_tokens": null,
+        "packet": {
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "happens",
+                  "事件甲"
+                ],
+                [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-02253955-v"
+                ],
+                [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ],
+                [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ],
+                [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          },
+          "id": 68,
+          "kind": "request",
+          "version": 1
+        },
+        "seconds": 193.38,
+        "semantic_acts": 1,
+        "sha256": "f04710d9a44a45152c2e5f1dbd01673aa360af1aacb461fdaa8c7e33f33c8755"
+      },
+      {
+        "canonical_packet_bytes": 277,
+        "evidence": {
+          "conflict": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "happens",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01387292-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "patient_of",
+                  "对象甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e5",
+                "literal": [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              },
+              {
+                "id": "e6",
+                "literal": [
+                  "not",
+                  [
+                    "happens",
+                    "事件甲"
+                  ]
+                ]
+              }
+            ],
+            "result": {
+              "refute": [
+                "e6"
+              ],
+              "state": "both",
+              "support": [
+                "e0",
+                "e1",
+                "e2",
+                "e3",
+                "e4",
+                "e5"
+              ]
+            }
+          },
+          "did_not_happen": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "not",
+                  [
+                    "happens",
+                    "事件甲"
+                  ]
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01387292-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "patient_of",
+                  "对象甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e5",
+                "literal": [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              }
+            ],
+            "result": {
+              "refute": [
+                "e0"
+              ],
+              "state": "false"
+            }
+          },
+          "nothing_known": {
+            "facts": [],
+            "result": {
+              "need": [
+                [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ],
+                [
+                  "happens",
+                  "事件甲"
+                ],
+                [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01387292-v"
+                ],
+                [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ],
+                [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ],
+                [
+                  "patient_of",
+                  "对象甲",
+                  "事件甲"
+                ]
+              ],
+              "state": "unknown"
+            }
+          },
+          "other_event_roles": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "happens",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01387292-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "另一次"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "patient_of",
+                  "对象甲",
+                  "另一次"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "located",
+                  "另一次",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e5",
+                "literal": [
+                  "occurs_at",
+                  "另一次",
+                  1796175000
+                ]
+              }
+            ],
+            "result": {
+              "need": [
+                [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ],
+                [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ],
+                [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ],
+                [
+                  "patient_of",
+                  "对象甲",
+                  "事件甲"
+                ]
+              ],
+              "state": "unknown"
+            }
+          },
+          "support": {
+            "facts": [
+              {
+                "id": "e0",
+                "literal": [
+                  "happens",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e1",
+                "literal": [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01387292-v"
+                ]
+              },
+              {
+                "id": "e2",
+                "literal": [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e3",
+                "literal": [
+                  "patient_of",
+                  "对象甲",
+                  "事件甲"
+                ]
+              },
+              {
+                "id": "e4",
+                "literal": [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ]
+              },
+              {
+                "id": "e5",
+                "literal": [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              }
+            ],
+            "result": {
+              "state": "true",
+              "support": [
+                "e0",
+                "e1",
+                "e2",
+                "e3",
+                "e4",
+                "e5"
+              ]
+            }
+          }
+        },
+        "file": "action-073.wav",
+        "label": "归档",
+        "model_tokens": null,
+        "packet": {
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "happens",
+                  "事件甲"
+                ],
+                [
+                  "instance_of",
+                  "事件甲",
+                  "oewn-01387292-v"
+                ],
+                [
+                  "agent_of",
+                  "实施者甲",
+                  "事件甲"
+                ],
+                [
+                  "patient_of",
+                  "对象甲",
+                  "事件甲"
+                ],
+                [
+                  "located",
+                  "事件甲",
+                  "地点甲"
+                ],
+                [
+                  "occurs_at",
+                  "事件甲",
+                  1796175000
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          },
+          "id": 73,
+          "kind": "request",
+          "version": 1
+        },
+        "seconds": 206.58,
+        "semantic_acts": 1,
+        "sha256": "274e2fef1c0d7ecf1fb0a77485ffa0d8493a1ae78b3678376e3adfa4fe1e58b7"
+      }
+    ],
+    "terms": [
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "经移动到达目的地",
+        "label": "抵达",
+        "packet_sha256": "4efb8f7ad5f2c6d1460bf57a8e90e1e2f8fc498d8d9ce5adcdf60935809c5319",
+        "patient_required": false,
+        "sense": "oewn-02009962-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "从某个地方走开",
+        "label": "离开",
+        "packet_sha256": "c416de291e5239f60eba2bc00b30d1f069f51a786769a44161a3cc921eadb7f2",
+        "patient_required": false,
+        "sense": "oewn-02013448-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "返回自己的家",
+        "label": "回家",
+        "packet_sha256": "a02a0f3ee0ecd049fa7bcc018a64793e33db251e14c3e229163659a56911a637",
+        "patient_required": false,
+        "sense": "oewn-02009510-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "从载具下来",
+        "label": "下车",
+        "packet_sha256": "d65285158de98722961e4b9873608ca2a869155c3be18651b628de2bdeb16a59",
+        "patient_required": false,
+        "sense": "oewn-02019914-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "飞行器离开地面进入飞行",
+        "label": "起飞",
+        "packet_sha256": "e7acd5ed6cbf6519b6f7a4248182a28702c93127f9041c6332e37b87bd0ef3c9",
+        "patient_required": false,
+        "sense": "oewn-02018405-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "飞行器完成降落",
+        "label": "降落",
+        "packet_sha256": "8396b6ca8768d0be80a681cff599def3e3cabeb594f5b4519862f1a18edfd0b5",
+        "patient_required": false,
+        "sense": "oewn-01983716-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "将车辆驶入停车位置",
+        "label": "停车",
+        "packet_sha256": "cce10728cb5164d9f88738cd907025d68c83d2d9f2140621909423bcbc5f654a",
+        "patient_required": true,
+        "sense": "oewn-01938286-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "绕经迂回路线继续前往",
+        "label": "绕行",
+        "packet_sha256": "95f9bbe6f6c89a0576ba5cfc51c4d8fdf4c3990d1ec199f03cf4890e29e6f1a0",
+        "patient_required": false,
+        "sense": "oewn-02070131-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "用双脚迈步前进",
+        "label": "步行",
+        "packet_sha256": "b1229a3ac12e8da995e42c913420c3f9d0fd7e35226f3064c905c62bad534ee3",
+        "patient_required": false,
+        "sense": "oewn-01908923-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "快速交替迈步移动",
+        "label": "跑步",
+        "packet_sha256": "5cbec30dcc52cc2124c36e98d1fdaeb4fa9b07e1487370b08dd48ff6d8e41a6b",
+        "patient_required": false,
+        "sense": "oewn-01930264-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "贴近地面缓慢移动",
+        "label": "爬行",
+        "packet_sha256": "d2ff5fa7edbc6ee43ec5dffa243b3f4e2a3470594285febc148119b253756512",
+        "patient_required": false,
+        "sense": "oewn-01889838-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "在水里游动前进",
+        "label": "游泳",
+        "packet_sha256": "1bb8d4fa5e03d4a2e08fe109e5e5ced45662ea5a3c2545c033c3e4bb58ff1cf8",
+        "patient_required": false,
+        "sense": "oewn-01964770-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "在水面以下游动",
+        "label": "潜水",
+        "packet_sha256": "f160130dc4e4201d987f6f7f8453eb9b03e88565303015d2ab20dca944272cb1",
+        "patient_required": false,
+        "sense": "oewn-01966678-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "使用滑雪板前进",
+        "label": "滑雪",
+        "packet_sha256": "d389a632fdbf7fdec6744947b8a84d003ce50d8dd028b55fb7eb622be96397cc",
+        "patient_required": false,
+        "sense": "oewn-01942285-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "弯腿下蹲至接近脚跟",
+        "label": "蹲下",
+        "packet_sha256": "1593ed37f8993f6748d57a0cec978e28811091ab54d608be3d2717eaa66404d8",
+        "patient_required": false,
+        "sense": "oewn-01548096-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "保持身体直立",
+        "label": "站立",
+        "packet_sha256": "437a0979d370ee0a37161f4a17596e1a175e12e00d98c10f15b07f8df23e6c28",
+        "patient_required": false,
+        "sense": "oewn-01548893-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "把物体从低处提到高处",
+        "label": "提起",
+        "packet_sha256": "37d483ee44b8be65f244aa65828dbba69488045d4e171d42fe1985e154825872",
+        "patient_required": true,
+        "sense": "oewn-01978076-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "用双臂搂住对方",
+        "label": "拥抱",
+        "packet_sha256": "0ee610bdc5f4838260b8d1f89b53395b5d3b2d37ce0bb35134e560d00c427928",
+        "patient_required": true,
+        "sense": "oewn-01427110-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "将不再保留的物品丢弃",
+        "label": "扔掉",
+        "packet_sha256": "fac444033296cc249e4c8be00ffc63f829e792818c512276b7cb58edcac84db0",
+        "patient_required": true,
+        "sense": "oewn-02228837-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "将物件或人员从一处搬到另一处",
+        "label": "搬运",
+        "packet_sha256": "a4a45ef3168b9960f90b131ba0d4108b261576bd3ca0fd96834ef05a5ec14b0d",
+        "patient_required": true,
+        "sense": "oewn-01957669-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "把货物放到承载物或运载工具上",
+        "label": "装载",
+        "packet_sha256": "13b7f6c3be21bb2ccd1367c32423b7d4dff7869c8640cb90481f409293019652",
+        "patient_required": true,
+        "sense": "oewn-01614988-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "积存物品以备今后使用",
+        "label": "储藏",
+        "packet_sha256": "c5f978747839e7bc2fedf9784d5b05c49ef91601f6456b151c2f819497b5fe8b",
+        "patient_required": true,
+        "sense": "oewn-02310836-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "让门窗或类似开口闭合",
+        "label": "关上",
+        "packet_sha256": "5d0f452e1e797882e20d064357d0a4d697d850f31385dc8b80fbc89c8f5c342f",
+        "patient_required": true,
+        "sense": "oewn-01347791-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "通过拧转使连接处牢固或绷紧",
+        "label": "拧紧",
+        "packet_sha256": "d28d63e67387ffcf83d7f61d66ba7235395fa01c288674c5e6eaabb2159800c6",
+        "patient_required": true,
+        "sense": "oewn-01355509-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "把物件吊起来使它悬着",
+        "label": "悬挂",
+        "packet_sha256": "1aff3112d78011a08720eb6e2172e0af2a968750ca289830a9e91d1785c36595",
+        "patient_required": true,
+        "sense": "oewn-01483990-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "这里指为肥地而施用粪肥的动作",
+        "label": "施肥",
+        "packet_sha256": "774df1da69fd55aa6c89c65dbafcdb82cf630b4cb52e35e5c0b486faa16a508b",
+        "patient_required": false,
+        "sense": "oewn-02087334-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "把种子撒在地面或放入土壤让它生长",
+        "label": "播种",
+        "packet_sha256": "146bad85cbc1feadf2bd7ac6127659a5a6f71209eb74bc767bdf72595ca2c9ea",
+        "patient_required": true,
+        "sense": "oewn-01503512-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "养育动物使它继续生长",
+        "label": "饲养",
+        "packet_sha256": "1a4637942f068d73555f306077706b90b4c1c3403608e29ef1dbbce6d05a9449",
+        "patient_required": true,
+        "sense": "oewn-02658111-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "用鱼钩捕捞鱼",
+        "label": "钓鱼",
+        "packet_sha256": "3f5c6f09664090c9f3ac4f04217ce7d6ffdb18bf8415c8a5a108287641fd8a84",
+        "patient_required": false,
+        "sense": "oewn-01144038-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "用扫帚或类似方式清扫某处",
+        "label": "打扫",
+        "packet_sha256": "0b64a558ccd2d45d64f6a7734e33aab92f1ada5f9b9b5bb65ae545eda2708d4e",
+        "patient_required": true,
+        "sense": "oewn-01396368-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "处理物体表面使它泛出光泽",
+        "label": "抛光",
+        "packet_sha256": "42449cb9a81cdb33e901a940a5ee4d82b6e1ae4c4fccb0757dde5c00b07f8a42",
+        "patient_required": true,
+        "sense": "oewn-01248201-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "通过研压或摩擦把物料磨成细屑",
+        "label": "研磨",
+        "packet_sha256": "c944c5cc757fd805ae81f96507e47418fa9756fe6e3f56e4628715b471fd82b1",
+        "patient_required": true,
+        "sense": "oewn-00331892-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "通过敲击等动作使物体破成碎片",
+        "label": "打碎",
+        "packet_sha256": "22ddd1e37f26dd698c5d02efa73247ed8a883904a2c760cc04b2c2297ec90d21",
+        "patient_required": true,
+        "sense": "oewn-00336733-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "让纤维线互相交错制成织物",
+        "label": "纺织",
+        "packet_sha256": "194ad04e71fdfe5e7c410a4150192fd6f8fdf6af667cf11bf7cf06226ba5d66e",
+        "patient_required": false,
+        "sense": "oewn-01677786-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "在绳带上扎成一个结或一个花结",
+        "label": "打结",
+        "packet_sha256": "379ba2883c65f18d9115597c11e7c0934623fd6d8345402af1711c10daabb45f",
+        "patient_required": true,
+        "sense": "oewn-00141452-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "用水和清洁剂清洗物件",
+        "label": "洗涤",
+        "packet_sha256": "d454721ece961a799c7c0f93ffccae723926bfd63fed776cdf0ea31fa1b33776",
+        "patient_required": true,
+        "sense": "oewn-01538034-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "把液体加热到沸点",
+        "label": "煮沸",
+        "packet_sha256": "2e77405a33fbbe14d2ae2600819b5c09aa3e8e553c2a16d91b6d4c582bc14c31",
+        "patient_required": true,
+        "sense": "oewn-00372370-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "处置不用的旧物",
+        "label": "废弃",
+        "packet_sha256": "ff9f9c002fef94cd5fa19f4cfe0e29c0fa301bac91bada04db372634d8dce218",
+        "patient_required": true,
+        "sense": "oewn-02228020-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "用牙齿咬压和磨碎食物",
+        "label": "咀嚼",
+        "packet_sha256": "ede4101bd7c1afe78f58bb38719e918b8c6996636ea33a2e110fa086bbbd551a",
+        "patient_required": true,
+        "sense": "oewn-01203727-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "吃喝时让食物或饮品通过食管",
+        "label": "吞咽",
+        "packet_sha256": "d9f7eb074eb9923e8753719dd339c55b234a5cd9a1e6d51e63115e66c8215fe0",
+        "patient_required": true,
+        "sense": "oewn-01204494-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "突然有力地从呼吸道呼气",
+        "label": "咳嗽",
+        "packet_sha256": "fbb280af9337dcd744319fcb69c2b172cda9073b33ea3fa1d072b6baa508c3c8",
+        "patient_required": false,
+        "sense": "oewn-00005815-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "上下动头以表示赞同或确认",
+        "label": "点头",
+        "packet_sha256": "16bbdac38a8d64e8085e3670842f5a0e5ce3aa7fb6056304bca541b256b313c0",
+        "patient_required": false,
+        "sense": "oewn-00899973-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "让舌头划过物体表面",
+        "label": "舔舐",
+        "packet_sha256": "8b06ce9028f93d078c629df98576df72425bb8bca38b8ef0e684685e056fe37b",
+        "patient_required": true,
+        "sense": "oewn-01434809-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "一小口一小口地喝饮品",
+        "label": "啜饮",
+        "packet_sha256": "112416902854d159a77b959f55e59147b162d8e99a52aaac99f67e4e54ea31ab",
+        "patient_required": true,
+        "sense": "oewn-01172967-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "这里指发出笑声的动作",
+        "label": "大笑",
+        "packet_sha256": "16391eb056ebc470da59fb9764bf50a4c9529b8b8a67e89e61d23e897c67a29c",
+        "patient_required": false,
+        "sense": "oewn-00031813-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "出于伤心、疼痛等原因而流泪",
+        "label": "哭泣",
+        "packet_sha256": "a46cab8ded34aa4b2ce0ca8a8b22a38776e39269f5de8fc3068e060bb63e6392",
+        "patient_required": false,
+        "sense": "oewn-00065962-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "起身离开床铺",
+        "label": "起床",
+        "packet_sha256": "f4225e45f69678e6a4f8b5e99f58aa516f419b9721a3c9bdba3ad7c16368db63",
+        "patient_required": false,
+        "sense": "oewn-00018151-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "理解写下或印出的文字内容",
+        "label": "阅读",
+        "packet_sha256": "49ba5460d2462ec0c35fb225db7a800168c179b8d5e933addef642f73b778a70",
+        "patient_required": true,
+        "sense": "oewn-00626756-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "把原话的内容改用另一种语言表达",
+        "label": "翻译",
+        "packet_sha256": "2c41ee06b00aba5555f98affa2a82008aad3b20188d63926b74a0179d602bea3",
+        "patient_required": true,
+        "sense": "oewn-00961859-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "求出数目或数量",
+        "label": "计算",
+        "packet_sha256": "9549bc571720f7069fa6809f37a3a195810d9a6f7492820f206496953a8aaa8a",
+        "patient_required": true,
+        "sense": "oewn-00950103-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "对已有文本或材料作修改",
+        "label": "修订",
+        "packet_sha256": "1f0efc59364173488d0f0bf4993740bc36360f47fd17132f0362f4c081f57165",
+        "patient_required": true,
+        "sense": "oewn-00998373-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "通过印制复制内容",
+        "label": "印刷",
+        "packet_sha256": "3baf1beb0a7f193f9b785919b6c961195694c34268ffd83a9303ae021ecee54d",
+        "patient_required": true,
+        "sense": "oewn-01751753-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "通过静电复印方式复制文件",
+        "label": "复印",
+        "packet_sha256": "86d7f74486841310e0ed4cbb51ee89525f5266289c924005af7643ede400bab3",
+        "patient_required": true,
+        "sense": "oewn-01740180-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "这里指出于摄制而在胶片上记录影像",
+        "label": "拍摄",
+        "packet_sha256": "6ed5a4204837c180b2bcb3ea629691b37fbdd354c00b4f5bc036bf5f0309eacd",
+        "patient_required": true,
+        "sense": "oewn-01715824-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "通过说话对别人作出回应",
+        "label": "回答",
+        "packet_sha256": "d28caa03ce481ba90ba02b1512b447185b7b8b072cd79fe40c402c2438f9f28d",
+        "patient_required": false,
+        "sense": "oewn-00817348-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "在文件上写下自己的姓名作为署名",
+        "label": "签字",
+        "packet_sha256": "a7c08595a1734ba636d808d76733f0007689092ac66c4027d0f3a8dae89d197e",
+        "patient_required": true,
+        "sense": "oewn-00998530-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "仔细查看某个人或物",
+        "label": "检查",
+        "packet_sha256": "4172ce0aec65b691324d1ea2631aabfc2efb3e40c3617a28af75d1c88eb27043",
+        "patient_required": true,
+        "sense": "oewn-02169987-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "通常以双手拍击表达赞许",
+        "label": "鼓掌",
+        "packet_sha256": "dc9b07ebe5ac1770313267dc55bdbbe2402d03470006e1777fe71d06041d59e3",
+        "patient_required": false,
+        "sense": "oewn-00863593-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "承认自己的过错或做得不对之处",
+        "label": "道歉",
+        "packet_sha256": "7624b401522ffac1376d36df95544e90602d17a407da2bc42c13676cb388da96",
+        "patient_required": false,
+        "sense": "oewn-00894444-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "表达不满或不快",
+        "label": "抱怨",
+        "packet_sha256": "c49522fffc7970d9ca793d05016c795a70fc527df9cf8cfbbf8935c1ca6f224f",
+        "patient_required": false,
+        "sense": "oewn-00909100-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "把某事物的情况说清楚",
+        "label": "描述",
+        "packet_sha256": "fee1a3861a74ef3a603f731a2ac51fa7a42843f72b4377cdddac34119d2cdbd9",
+        "patient_required": true,
+        "sense": "oewn-00989103-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "把别人的物件拿来暂时使用",
+        "label": "借用",
+        "packet_sha256": "175e289c83c3df3bd53d32366caf4936ea2ccd64bee501ca797e641dd697994d",
+        "patient_required": true,
+        "sense": "oewn-02329022-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "把自己的物件交给别人临时使用",
+        "label": "借出",
+        "packet_sha256": "d400b9c90f5c7ca475cf97b3d887ccf138817c4633b9dde5c0669a1701c57d90",
+        "patient_required": true,
+        "sense": "oewn-02329178-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "把物件交回或带回给原来的一方",
+        "label": "归还",
+        "packet_sha256": "71a742d22c874919c174168c84b5cdb5f5c7d4dfa3c872996a605610a0ce1594",
+        "patient_required": true,
+        "sense": "oewn-02315462-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "正式交出文件或材料",
+        "label": "提交",
+        "packet_sha256": "f9cb0bb4070e059d909d7d7fedd3fde9dbfc3edf3aff40cb5612b4b2b61832cc",
+        "patient_required": true,
+        "sense": "oewn-02267560-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "把钱存进银行账户",
+        "label": "存款",
+        "packet_sha256": "dca68125e84ca0d1c5a47b6fee1bccbf9fc3c09dfa1e1768081d2dafb797059d",
+        "patient_required": true,
+        "sense": "oewn-02315835-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "擦除已经记录在数字或磁性介质中的信息",
+        "label": "删除",
+        "packet_sha256": "3addc9d33ef834dd4296dab1936385e6c7e13292d36c1b3754cc6e6b28aefa01",
+        "patient_required": true,
+        "sense": "oewn-01001860-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "进入计算机系统建立当前使用会话",
+        "label": "登录",
+        "packet_sha256": "16a30c4439caa40d8c45d59bea32def0761e636492533db416b33874e46368a2",
+        "patient_required": false,
+        "sense": "oewn-02253955-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "退出计算机系统的当前使用会话",
+        "label": "登出",
+        "packet_sha256": "7c6f570d1766070a44265701388c699c4e89dc936c8af7de00d9e7e0bd453433",
+        "patient_required": false,
+        "sense": "oewn-02254101-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "把文件或程序从端侧传到中央计算机",
+        "label": "上传",
+        "packet_sha256": "952ad922a613b07a20313552d64575943031f526e8c967f177e35e27c1d3fdb4",
+        "patient_required": true,
+        "sense": "oewn-02238680-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "把文件或程序从中央计算机传到本地",
+        "label": "下载",
+        "packet_sha256": "023fd4a2d20b4a36acc923aba7712001f48f89234d8f8cd42dac5f7194c1be2d",
+        "patient_required": true,
+        "sense": "oewn-02238486-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "将物件放置起来以便长期保存",
+        "label": "封存",
+        "packet_sha256": "2d7f3370d7d78d9ec2e09a98161e18fe30d7b4aadbb20909717e1c4fe22545d6",
+        "patient_required": true,
+        "sense": "oewn-02286486-v"
+      },
+      {
+        "cases": {
+          "conflict": "both",
+          "did_not_happen": "false",
+          "nothing_known": "unknown",
+          "other_event_roles": "unknown",
+          "support": "true"
+        },
+        "gloss": "将资料放进档案系统",
+        "label": "归档",
+        "packet_sha256": "f954951c4f62be09e6a3b3caebebe680209fddb464d098715ed62a40757522ca",
+        "patient_required": true,
+        "sense": "oewn-01387292-v"
+      }
+    ]
+  },
+  "base_count": 420,
+  "catalog_sha256": "5d7cc910d690d34325667bcefdff21f98dd0105c44b212d374badd44416eff85",
+  "command": [
+    "python",
+    "experiments/produce_cat_actions.py"
+  ],
+  "date": "2026-12-02",
+  "excluded_examples": {
+    "卸载": "对应词义是把电脑数据传往周边设备。",
+    "奔跑": "与跑步映射到同一动作义项。",
+    "慢跑": "对应词义是使骑乘对象以慢跑步态行进。",
+    "擦除": "与此版数字删除同义。",
+    "磨碎": "与研磨映射到同一动作义项。",
+    "苏醒": "对应词义是出生或开始存在。"
+  },
+  "logic_quality_gate": {
+    "audited_gates": [
+      10
+    ],
+    "denominator": 240,
+    "numerator": 37,
+    "pending_gates": [],
+    "percent": 15.416667,
+    "reached_gates": [
+      10
+    ]
+  },
+  "model": "local AWLP reference engine",
+  "noun_catalog_sha256": "0b4d0eee28e8ce291c35f259a576534693c42020ccb7bba3ca498ebf66843498",
+  "noun_report_sha256": "b4a9090ff66b86a48a12eaf9efa6a18d7d008ce84242a4e9a1758145768eb981",
+  "review_sha256": [
+    "7e69a62a474e21d6fe85824f6c54d2bc525a06ccd922b245d1fe6e9a4104b6f3"
+  ],
+  "reviewed_senses": [
+    {
+      "gloss": "经移动到达目的地",
+      "label": "抵达",
+      "roles": "agent",
+      "sense": "oewn-02009962-v"
+    },
+    {
+      "gloss": "从某个地方走开",
+      "label": "离开",
+      "roles": "agent",
+      "sense": "oewn-02013448-v"
+    },
+    {
+      "gloss": "返回自己的家",
+      "label": "回家",
+      "roles": "agent",
+      "sense": "oewn-02009510-v"
+    },
+    {
+      "gloss": "从载具下来",
+      "label": "下车",
+      "roles": "agent",
+      "sense": "oewn-02019914-v"
+    },
+    {
+      "gloss": "飞行器离开地面进入飞行",
+      "label": "起飞",
+      "roles": "agent",
+      "sense": "oewn-02018405-v"
+    },
+    {
+      "gloss": "飞行器完成降落",
+      "label": "降落",
+      "roles": "agent",
+      "sense": "oewn-01983716-v"
+    },
+    {
+      "gloss": "将车辆驶入停车位置",
+      "label": "停车",
+      "roles": "agent,patient",
+      "sense": "oewn-01938286-v"
+    },
+    {
+      "gloss": "绕经迂回路线继续前往",
+      "label": "绕行",
+      "roles": "agent",
+      "sense": "oewn-02070131-v"
+    },
+    {
+      "gloss": "用双脚迈步前进",
+      "label": "步行",
+      "roles": "agent",
+      "sense": "oewn-01908923-v"
+    },
+    {
+      "gloss": "快速交替迈步移动",
+      "label": "跑步",
+      "roles": "agent",
+      "sense": "oewn-01930264-v"
+    },
+    {
+      "gloss": "贴近地面缓慢移动",
+      "label": "爬行",
+      "roles": "agent",
+      "sense": "oewn-01889838-v"
+    },
+    {
+      "gloss": "在水里游动前进",
+      "label": "游泳",
+      "roles": "agent",
+      "sense": "oewn-01964770-v"
+    },
+    {
+      "gloss": "在水面以下游动",
+      "label": "潜水",
+      "roles": "agent",
+      "sense": "oewn-01966678-v"
+    },
+    {
+      "gloss": "使用滑雪板前进",
+      "label": "滑雪",
+      "roles": "agent",
+      "sense": "oewn-01942285-v"
+    },
+    {
+      "gloss": "弯腿下蹲至接近脚跟",
+      "label": "蹲下",
+      "roles": "agent",
+      "sense": "oewn-01548096-v"
+    },
+    {
+      "gloss": "保持身体直立",
+      "label": "站立",
+      "roles": "agent",
+      "sense": "oewn-01548893-v"
+    },
+    {
+      "gloss": "把物体从低处提到高处",
+      "label": "提起",
+      "roles": "agent,patient",
+      "sense": "oewn-01978076-v"
+    },
+    {
+      "gloss": "用双臂搂住对方",
+      "label": "拥抱",
+      "roles": "agent,patient",
+      "sense": "oewn-01427110-v"
+    },
+    {
+      "gloss": "将不再保留的物品丢弃",
+      "label": "扔掉",
+      "roles": "agent,patient",
+      "sense": "oewn-02228837-v"
+    },
+    {
+      "gloss": "将物件或人员从一处搬到另一处",
+      "label": "搬运",
+      "roles": "agent,patient",
+      "sense": "oewn-01957669-v"
+    },
+    {
+      "gloss": "把货物放到承载物或运载工具上",
+      "label": "装载",
+      "roles": "agent,patient",
+      "sense": "oewn-01614988-v"
+    },
+    {
+      "gloss": "积存物品以备今后使用",
+      "label": "储藏",
+      "roles": "agent,patient",
+      "sense": "oewn-02310836-v"
+    },
+    {
+      "gloss": "让门窗或类似开口闭合",
+      "label": "关上",
+      "roles": "agent,patient",
+      "sense": "oewn-01347791-v"
+    },
+    {
+      "gloss": "通过拧转使连接处牢固或绷紧",
+      "label": "拧紧",
+      "roles": "agent,patient",
+      "sense": "oewn-01355509-v"
+    },
+    {
+      "gloss": "把物件吊起来使它悬着",
+      "label": "悬挂",
+      "roles": "agent,patient",
+      "sense": "oewn-01483990-v"
+    },
+    {
+      "gloss": "这里指为肥地而施用粪肥的动作",
+      "label": "施肥",
+      "roles": "agent",
+      "sense": "oewn-02087334-v"
+    },
+    {
+      "gloss": "把种子撒在地面或放入土壤让它生长",
+      "label": "播种",
+      "roles": "agent,patient",
+      "sense": "oewn-01503512-v"
+    },
+    {
+      "gloss": "养育动物使它继续生长",
+      "label": "饲养",
+      "roles": "agent,patient",
+      "sense": "oewn-02658111-v"
+    },
+    {
+      "gloss": "用鱼钩捕捞鱼",
+      "label": "钓鱼",
+      "roles": "agent",
+      "sense": "oewn-01144038-v"
+    },
+    {
+      "gloss": "用扫帚或类似方式清扫某处",
+      "label": "打扫",
+      "roles": "agent,patient",
+      "sense": "oewn-01396368-v"
+    },
+    {
+      "gloss": "处理物体表面使它泛出光泽",
+      "label": "抛光",
+      "roles": "agent,patient",
+      "sense": "oewn-01248201-v"
+    },
+    {
+      "gloss": "通过研压或摩擦把物料磨成细屑",
+      "label": "研磨",
+      "roles": "agent,patient",
+      "sense": "oewn-00331892-v"
+    },
+    {
+      "gloss": "通过敲击等动作使物体破成碎片",
+      "label": "打碎",
+      "roles": "agent,patient",
+      "sense": "oewn-00336733-v"
+    },
+    {
+      "gloss": "让纤维线互相交错制成织物",
+      "label": "纺织",
+      "roles": "agent",
+      "sense": "oewn-01677786-v"
+    },
+    {
+      "gloss": "在绳带上扎成一个结或一个花结",
+      "label": "打结",
+      "roles": "agent,patient",
+      "sense": "oewn-00141452-v"
+    },
+    {
+      "gloss": "用水和清洁剂清洗物件",
+      "label": "洗涤",
+      "roles": "agent,patient",
+      "sense": "oewn-01538034-v"
+    },
+    {
+      "gloss": "把液体加热到沸点",
+      "label": "煮沸",
+      "roles": "agent,patient",
+      "sense": "oewn-00372370-v"
+    },
+    {
+      "gloss": "处置不用的旧物",
+      "label": "废弃",
+      "roles": "agent,patient",
+      "sense": "oewn-02228020-v"
+    },
+    {
+      "gloss": "用牙齿咬压和磨碎食物",
+      "label": "咀嚼",
+      "roles": "agent,patient",
+      "sense": "oewn-01203727-v"
+    },
+    {
+      "gloss": "吃喝时让食物或饮品通过食管",
+      "label": "吞咽",
+      "roles": "agent,patient",
+      "sense": "oewn-01204494-v"
+    },
+    {
+      "gloss": "突然有力地从呼吸道呼气",
+      "label": "咳嗽",
+      "roles": "agent",
+      "sense": "oewn-00005815-v"
+    },
+    {
+      "gloss": "上下动头以表示赞同或确认",
+      "label": "点头",
+      "roles": "agent",
+      "sense": "oewn-00899973-v"
+    },
+    {
+      "gloss": "让舌头划过物体表面",
+      "label": "舔舐",
+      "roles": "agent,patient",
+      "sense": "oewn-01434809-v"
+    },
+    {
+      "gloss": "一小口一小口地喝饮品",
+      "label": "啜饮",
+      "roles": "agent,patient",
+      "sense": "oewn-01172967-v"
+    },
+    {
+      "gloss": "这里指发出笑声的动作",
+      "label": "大笑",
+      "roles": "agent",
+      "sense": "oewn-00031813-v"
+    },
+    {
+      "gloss": "出于伤心、疼痛等原因而流泪",
+      "label": "哭泣",
+      "roles": "agent",
+      "sense": "oewn-00065962-v"
+    },
+    {
+      "gloss": "起身离开床铺",
+      "label": "起床",
+      "roles": "agent",
+      "sense": "oewn-00018151-v"
+    },
+    {
+      "gloss": "理解写下或印出的文字内容",
+      "label": "阅读",
+      "roles": "agent,patient",
+      "sense": "oewn-00626756-v"
+    },
+    {
+      "gloss": "把原话的内容改用另一种语言表达",
+      "label": "翻译",
+      "roles": "agent,patient",
+      "sense": "oewn-00961859-v"
+    },
+    {
+      "gloss": "求出数目或数量",
+      "label": "计算",
+      "roles": "agent,patient",
+      "sense": "oewn-00950103-v"
+    },
+    {
+      "gloss": "对已有文本或材料作修改",
+      "label": "修订",
+      "roles": "agent,patient",
+      "sense": "oewn-00998373-v"
+    },
+    {
+      "gloss": "通过印制复制内容",
+      "label": "印刷",
+      "roles": "agent,patient",
+      "sense": "oewn-01751753-v"
+    },
+    {
+      "gloss": "通过静电复印方式复制文件",
+      "label": "复印",
+      "roles": "agent,patient",
+      "sense": "oewn-01740180-v"
+    },
+    {
+      "gloss": "这里指出于摄制而在胶片上记录影像",
+      "label": "拍摄",
+      "roles": "agent,patient",
+      "sense": "oewn-01715824-v"
+    },
+    {
+      "gloss": "通过说话对别人作出回应",
+      "label": "回答",
+      "roles": "agent",
+      "sense": "oewn-00817348-v"
+    },
+    {
+      "gloss": "在文件上写下自己的姓名作为署名",
+      "label": "签字",
+      "roles": "agent,patient",
+      "sense": "oewn-00998530-v"
+    },
+    {
+      "gloss": "仔细查看某个人或物",
+      "label": "检查",
+      "roles": "agent,patient",
+      "sense": "oewn-02169987-v"
+    },
+    {
+      "gloss": "通常以双手拍击表达赞许",
+      "label": "鼓掌",
+      "roles": "agent",
+      "sense": "oewn-00863593-v"
+    },
+    {
+      "gloss": "承认自己的过错或做得不对之处",
+      "label": "道歉",
+      "roles": "agent",
+      "sense": "oewn-00894444-v"
+    },
+    {
+      "gloss": "表达不满或不快",
+      "label": "抱怨",
+      "roles": "agent",
+      "sense": "oewn-00909100-v"
+    },
+    {
+      "gloss": "把某事物的情况说清楚",
+      "label": "描述",
+      "roles": "agent,patient",
+      "sense": "oewn-00989103-v"
+    },
+    {
+      "gloss": "把别人的物件拿来暂时使用",
+      "label": "借用",
+      "roles": "agent,patient",
+      "sense": "oewn-02329022-v"
+    },
+    {
+      "gloss": "把自己的物件交给别人临时使用",
+      "label": "借出",
+      "roles": "agent,patient",
+      "sense": "oewn-02329178-v"
+    },
+    {
+      "gloss": "把物件交回或带回给原来的一方",
+      "label": "归还",
+      "roles": "agent,patient",
+      "sense": "oewn-02315462-v"
+    },
+    {
+      "gloss": "正式交出文件或材料",
+      "label": "提交",
+      "roles": "agent,patient",
+      "sense": "oewn-02267560-v"
+    },
+    {
+      "gloss": "把钱存进银行账户",
+      "label": "存款",
+      "roles": "agent,patient",
+      "sense": "oewn-02315835-v"
+    },
+    {
+      "gloss": "擦除已经记录在数字或磁性介质中的信息",
+      "label": "删除",
+      "roles": "agent,patient",
+      "sense": "oewn-01001860-v"
+    },
+    {
+      "gloss": "进入计算机系统建立当前使用会话",
+      "label": "登录",
+      "roles": "agent",
+      "sense": "oewn-02253955-v"
+    },
+    {
+      "gloss": "退出计算机系统的当前使用会话",
+      "label": "登出",
+      "roles": "agent",
+      "sense": "oewn-02254101-v"
+    },
+    {
+      "gloss": "把文件或程序从端侧传到中央计算机",
+      "label": "上传",
+      "roles": "agent,patient",
+      "sense": "oewn-02238680-v"
+    },
+    {
+      "gloss": "把文件或程序从中央计算机传到本地",
+      "label": "下载",
+      "roles": "agent,patient",
+      "sense": "oewn-02238486-v"
+    },
+    {
+      "gloss": "将物件放置起来以便长期保存",
+      "label": "封存",
+      "roles": "agent,patient",
+      "sense": "oewn-02286486-v"
+    },
+    {
+      "gloss": "将资料放进档案系统",
+      "label": "归档",
+      "roles": "agent,patient",
+      "sense": "oewn-01387292-v"
+    }
+  ],
+  "seed": null,
+  "source_notices": {
+    "Chinese Open Wordnet": {
+      "creators": [
+        "Francis Bond",
+        "Shan Wang"
+      ],
+      "notices": [
+        "COW-LICENSE",
+        "COW-citation.bib"
+      ],
+      "source": "https://github.com/omwn/omw-data/releases/download/v2.0/omw-cmn-2.0.tar.xz",
+      "version": "OMW 2.0"
+    },
+    "Open English WordNet": {
+      "creators": [
+        "Princeton WordNet",
+        "Open English WordNet Team"
+      ],
+      "edition": "2025",
+      "license": "https://github.com/globalwordnet/english-wordnet/blob/main/LICENSE.md",
+      "source": "https://en-word.net/downloads/english-wordnet-2025.xml.gz"
+    },
+    "changes": "AWLP filters normalized Chinese noun labels, deduplicates synonym sets, and records one direct parent.",
+    "source_archives": {
+      "english-wordnet-2025.xml.gz": "9ca6d1dcb75f822fdd66617f7d9da48142ace38dd544d6ad5e2feca1674ad3fe",
+      "omw-cmn-2.0.tar.xz": "7d07af60a6ced0cedc4ca114d0b60a796d3f138df0f3be21f6322e53d004e91c"
+    }
+  },
+  "version": "0.2.0.dev66",
+  "volume": {
+    "audited_gates": [],
+    "denominator": 69000,
+    "numerator": 493,
+    "pending_gates": [],
+    "percent": 0.714493,
+    "reached_gates": []
+  },
+  "wordnet_index_sha256": "671c664b9a27b120c5445faa64ddc9dd7140fb2e2cf6db528f187765b147a8c3"
+}

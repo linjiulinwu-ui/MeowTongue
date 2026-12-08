@@ -1,0 +1,356 @@
+{
+  "exchanges": [
+    {
+      "environment": {
+        "python": "3.13.7",
+        "os": "Windows"
+      },
+      "carrier": "short-meow",
+      "phrasing": {
+        "zh": "至少两间房安静且空闲吗？",
+        "en": "At least two rooms are quiet and free?"
+      },
+      "draft": {
+        "formula": "atleast(2, room, rooms, quiet(room) and not occupied(room))",
+        "given": [],
+        "bind": {}
+      },
+      "request": {
+        "version": 1,
+        "id": 701,
+        "kind": "request",
+        "fields": {
+          "action": "logic.lexical/1",
+          "value": {
+            "ask": [
+              "count.atleast",
+              2,
+              {
+                "?room": "rooms"
+              },
+              [
+                "and",
+                [
+                  "quiet",
+                  "?room"
+                ],
+                [
+                  "not",
+                  [
+                    "occupied",
+                    "?room"
+                  ]
+                ]
+              ]
+            ]
+          },
+          "x-awlp-lexicon": "b3458806f8cb4d09801217e47622c0eb"
+        }
+      },
+      "request_seconds": 66.67,
+      "cases": [
+        {
+          "name": "confirmed",
+          "reply": {
+            "version": 1,
+            "id": 3850915555,
+            "kind": "ack",
+            "fields": {
+              "context": 701,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "lounge-door",
+                  "lounge-meter",
+                  "studio-door",
+                  "studio-meter"
+                ]
+              }
+            }
+          },
+          "audio_seconds": 50.15
+        },
+        {
+          "name": "missing",
+          "reply": {
+            "version": 1,
+            "id": 1410385676,
+            "kind": "ack",
+            "fields": {
+              "context": 701,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "quiet",
+                    "lounge"
+                  ]
+                ]
+              }
+            }
+          },
+          "audio_seconds": 28.91
+        },
+        {
+          "name": "conflict",
+          "reply": {
+            "version": 1,
+            "id": 3094938765,
+            "kind": "ack",
+            "fields": {
+              "context": 701,
+              "state": "both",
+              "value": {
+                "state": "both",
+                "support": [
+                  "lounge-door",
+                  "lounge-meter",
+                  "studio-door",
+                  "studio-meter"
+                ],
+                "refute": [
+                  "lounge-event",
+                  "workshop-door"
+                ]
+              }
+            }
+          },
+          "audio_seconds": 64.31
+        },
+        {
+          "name": "refuted",
+          "reply": {
+            "version": 1,
+            "id": 713215274,
+            "kind": "ack",
+            "fields": {
+              "context": 701,
+              "state": "false",
+              "value": {
+                "state": "false",
+                "refute": [
+                  "lounge-event",
+                  "workshop-door"
+                ]
+              }
+            }
+          },
+          "audio_seconds": 38.35
+        }
+      ]
+    },
+    {
+      "environment": {
+        "python": "3.13.7",
+        "os": "Windows"
+      },
+      "carrier": "natural-meow",
+      "phrasing": {
+        "zh": "至少两间房安静且空闲吗？",
+        "en": "At least two rooms are quiet and free?"
+      },
+      "draft": {
+        "formula": "atleast(2, room, rooms, quiet(room) and not occupied(room))",
+        "given": [],
+        "bind": {}
+      },
+      "request": {
+        "version": 1,
+        "id": 701,
+        "kind": "request",
+        "fields": {
+          "action": "logic.lexical/1",
+          "value": {
+            "ask": [
+              "count.atleast",
+              2,
+              {
+                "?room": "rooms"
+              },
+              [
+                "and",
+                [
+                  "quiet",
+                  "?room"
+                ],
+                [
+                  "not",
+                  [
+                    "occupied",
+                    "?room"
+                  ]
+                ]
+              ]
+            ]
+          },
+          "x-awlp-lexicon": "b3458806f8cb4d09801217e47622c0eb"
+        }
+      },
+      "request_seconds": 178.54,
+      "cases": [
+        {
+          "name": "confirmed",
+          "reply": {
+            "version": 1,
+            "id": 17473228,
+            "kind": "ack",
+            "fields": {
+              "context": 701,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "lounge-door",
+                  "lounge-meter",
+                  "studio-door",
+                  "studio-meter"
+                ]
+              }
+            }
+          },
+          "audio_seconds": 134.3
+        },
+        {
+          "name": "missing",
+          "reply": {
+            "version": 1,
+            "id": 2612840783,
+            "kind": "ack",
+            "fields": {
+              "context": 701,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "quiet",
+                    "lounge"
+                  ]
+                ]
+              }
+            }
+          },
+          "audio_seconds": 77.42
+        },
+        {
+          "name": "conflict",
+          "reply": {
+            "version": 1,
+            "id": 1777051105,
+            "kind": "ack",
+            "fields": {
+              "context": 701,
+              "state": "both",
+              "value": {
+                "state": "both",
+                "support": [
+                  "lounge-door",
+                  "lounge-meter",
+                  "studio-door",
+                  "studio-meter"
+                ],
+                "refute": [
+                  "lounge-event",
+                  "workshop-door"
+                ]
+              }
+            }
+          },
+          "audio_seconds": 172.22
+        },
+        {
+          "name": "refuted",
+          "reply": {
+            "version": 1,
+            "id": 2282883766,
+            "kind": "ack",
+            "fields": {
+              "context": 701,
+              "state": "false",
+              "value": {
+                "state": "false",
+                "refute": [
+                  "lounge-event",
+                  "workshop-door"
+                ]
+              }
+            }
+          },
+          "audio_seconds": 102.7
+        }
+      ]
+    }
+  ],
+  "finite_domain_benchmark": {
+    "environment": {
+      "python": "3.13.7",
+      "os": "Windows"
+    },
+    "repeats": 9,
+    "rows": [
+      {
+        "members": 4,
+        "threshold": 2,
+        "boolean_terms": 6,
+        "count": {
+          "state": "true",
+          "median_evaluation_ms": 0.0235,
+          "canonical_frame_bytes": 74,
+          "short_meow_seconds": 33.63
+        },
+        "boolean": {
+          "state": "true",
+          "median_evaluation_ms": 0.0466,
+          "canonical_frame_bytes": 162,
+          "short_meow_seconds": 38.35
+        }
+      },
+      {
+        "members": 8,
+        "threshold": 4,
+        "boolean_terms": 70,
+        "count": {
+          "state": "true",
+          "median_evaluation_ms": 0.0299,
+          "canonical_frame_bytes": 74,
+          "short_meow_seconds": 33.63
+        },
+        "boolean": {
+          "state": "true",
+          "median_evaluation_ms": 0.7948,
+          "canonical_frame_bytes": 2628,
+          "short_meow_seconds": 196.47
+        }
+      },
+      {
+        "members": 12,
+        "threshold": 6,
+        "boolean_terms": 924,
+        "count": {
+          "state": "true",
+          "median_evaluation_ms": 0.0391,
+          "canonical_frame_bytes": 74,
+          "short_meow_seconds": 33.63
+        },
+        "boolean": {
+          "state": "true",
+          "median_evaluation_ms": 15.7346,
+          "canonical_frame_bytes": null
+        }
+      },
+      {
+        "members": 64,
+        "threshold": 32,
+        "boolean_terms": 1832624140942590534,
+        "count": {
+          "state": "true",
+          "median_evaluation_ms": 0.3029,
+          "canonical_frame_bytes": 74,
+          "short_meow_seconds": 33.63
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,7232 @@
+{
+  "version": "0.2.0.dev91",
+  "date": "2026-12-04",
+  "seed": null,
+  "model": "offline AWLP dev77 reference engine",
+  "model_tokens": null,
+  "receiver_version": "0.2.0.dev77",
+  "sessions": {
+    "01-13": {
+      "one-reason": {
+        "version": 1,
+        "id": 2705167568,
+        "kind": "ack",
+        "fields": {
+          "context": 9101,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "true",
+                "support": [
+                  "local-1",
+                  "local-2",
+                  "local-3",
+                  "local-4"
+                ],
+                "bind": {
+                  "?reason": "原门口不再开放"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这次更改集合点的决定",
+                    "西门有足够等候空间"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "西门有足够等候空间"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这次更改集合点的决定",
+                    "缩短全组步行距离"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "缩短全组步行距离"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "multiple-reasons": {
+        "version": 1,
+        "id": 2237409224,
+        "kind": "ack",
+        "fields": {
+          "context": 9101,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "true",
+                "support": [
+                  "local-1",
+                  "local-2",
+                  "local-3",
+                  "local-4"
+                ],
+                "bind": {
+                  "?reason": "原门口不再开放"
+                }
+              },
+              {
+                "state": "true",
+                "support": [
+                  "local-1",
+                  "local-2",
+                  "local-3",
+                  "local-5"
+                ],
+                "bind": {
+                  "?reason": "西门有足够等候空间"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这次更改集合点的决定",
+                    "缩短全组步行距离"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "缩短全组步行距离"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "contested-reason": {
+        "version": 1,
+        "id": 5597065,
+        "kind": "ack",
+        "fields": {
+          "context": 9101,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "both",
+                "support": [
+                  "local-1",
+                  "local-2",
+                  "local-3",
+                  "local-4"
+                ],
+                "refute": [
+                  "local-5"
+                ],
+                "bind": {
+                  "?reason": "原门口不再开放"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这次更改集合点的决定",
+                    "西门有足够等候空间"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "西门有足够等候空间"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这次更改集合点的决定",
+                    "缩短全组步行距离"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "缩短全组步行距离"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "explicitly-ruled-out": {
+        "version": 1,
+        "id": 3580102036,
+        "kind": "ack",
+        "fields": {
+          "context": 9101,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "false",
+                "refute": [
+                  "local-4"
+                ],
+                "bind": {
+                  "?reason": "原门口不再开放"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这次更改集合点的决定",
+                    "西门有足够等候空间"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "西门有足够等候空间"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这次更改集合点的决定",
+                    "缩短全组步行距离"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "缩短全组步行距离"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "mere-sequence-or-association": {
+        "version": 1,
+        "id": 3606979312,
+        "kind": "ack",
+        "fields": {
+          "context": 9101,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这次更改集合点的决定",
+                    "原门口不再开放"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "原门口不再开放"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这次更改集合点的决定",
+                    "西门有足够等候空间"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "西门有足够等候空间"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这次更改集合点的决定",
+                    "缩短全组步行距离"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "缩短全组步行距离"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "wrong-relation": {
+        "version": 1,
+        "id": 2060783245,
+        "kind": "ack",
+        "fields": {
+          "context": 9101,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这次更改集合点的决定",
+                    "原门口不再开放"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "原门口不再开放"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这次更改集合点的决定",
+                    "西门有足够等候空间"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "西门有足够等候空间"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这次更改集合点的决定",
+                    "缩短全组步行距离"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "缩短全组步行距离"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "wrong-target": {
+        "version": 1,
+        "id": 4273523389,
+        "kind": "ack",
+        "fields": {
+          "context": 9101,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这次更改集合点的决定",
+                    "原门口不再开放"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "原门口不再开放"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这次更改集合点的决定",
+                    "西门有足够等候空间"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "西门有足够等候空间"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这次更改集合点的决定",
+                    "缩短全组步行距离"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "缩短全组步行距离"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "missing-qualifier": {
+        "version": 1,
+        "id": 433940508,
+        "kind": "ack",
+        "fields": {
+          "context": 9101,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "changes_state",
+                    "这次更改集合点的决定",
+                    "集合地点",
+                    "双方已指认的旧地点",
+                    "西门"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "原门口不再开放"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "changes_state",
+                    "这次更改集合点的决定",
+                    "集合地点",
+                    "双方已指认的旧地点",
+                    "西门"
+                  ],
+                  [
+                    "derived_from",
+                    "这次更改集合点的决定",
+                    "西门有足够等候空间"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "西门有足够等候空间"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "changes_state",
+                    "这次更改集合点的决定",
+                    "集合地点",
+                    "双方已指认的旧地点",
+                    "西门"
+                  ],
+                  [
+                    "derived_from",
+                    "这次更改集合点的决定",
+                    "缩短全组步行距离"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "缩短全组步行距离"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "evidence-absent": {
+        "version": 1,
+        "id": 956200975,
+        "kind": "ack",
+        "fields": {
+          "context": 9101,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "changes_state",
+                    "这次更改集合点的决定",
+                    "集合地点",
+                    "双方已指认的旧地点",
+                    "西门"
+                  ],
+                  [
+                    "derived_from",
+                    "这次更改集合点的决定",
+                    "原门口不再开放"
+                  ],
+                  [
+                    "happens",
+                    "这次更改集合点的决定"
+                  ],
+                  [
+                    "listed_in",
+                    "这次更改集合点的决定",
+                    "当前有效集合通知"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "原门口不再开放"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "changes_state",
+                    "这次更改集合点的决定",
+                    "集合地点",
+                    "双方已指认的旧地点",
+                    "西门"
+                  ],
+                  [
+                    "derived_from",
+                    "这次更改集合点的决定",
+                    "西门有足够等候空间"
+                  ],
+                  [
+                    "happens",
+                    "这次更改集合点的决定"
+                  ],
+                  [
+                    "listed_in",
+                    "这次更改集合点的决定",
+                    "当前有效集合通知"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "西门有足够等候空间"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "changes_state",
+                    "这次更改集合点的决定",
+                    "集合地点",
+                    "双方已指认的旧地点",
+                    "西门"
+                  ],
+                  [
+                    "derived_from",
+                    "这次更改集合点的决定",
+                    "缩短全组步行距离"
+                  ],
+                  [
+                    "happens",
+                    "这次更改集合点的决定"
+                  ],
+                  [
+                    "listed_in",
+                    "这次更改集合点的决定",
+                    "当前有效集合通知"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "缩短全组步行距离"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "scope-refusal": {
+        "version": 1,
+        "id": 1830732225,
+        "kind": "error",
+        "fields": {
+          "context": 9101,
+          "detail": "domain-mismatch"
+        }
+      }
+    },
+    "02-13": {
+      "one-reason": {
+        "version": 1,
+        "id": 3939449023,
+        "kind": "ack",
+        "fields": {
+          "context": 9102,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "true",
+                "support": [
+                  "local-1",
+                  "local-2",
+                  "local-3",
+                  "local-4"
+                ],
+                "bind": {
+                  "?reason": "前后区间由不同班次承运"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "该段需要换车的判断",
+                    "原车辆临时退出服务"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "原车辆临时退出服务"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "该段需要换车的判断",
+                    "另一车型才获准进入后段线路"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "另一车型才获准进入后段线路"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "multiple-reasons": {
+        "version": 1,
+        "id": 260555768,
+        "kind": "ack",
+        "fields": {
+          "context": 9102,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "true",
+                "support": [
+                  "local-1",
+                  "local-2",
+                  "local-3",
+                  "local-4"
+                ],
+                "bind": {
+                  "?reason": "前后区间由不同班次承运"
+                }
+              },
+              {
+                "state": "true",
+                "support": [
+                  "local-1",
+                  "local-2",
+                  "local-3",
+                  "local-5"
+                ],
+                "bind": {
+                  "?reason": "原车辆临时退出服务"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "该段需要换车的判断",
+                    "另一车型才获准进入后段线路"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "另一车型才获准进入后段线路"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "contested-reason": {
+        "version": 1,
+        "id": 60896254,
+        "kind": "ack",
+        "fields": {
+          "context": 9102,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "both",
+                "support": [
+                  "local-1",
+                  "local-2",
+                  "local-3",
+                  "local-4"
+                ],
+                "refute": [
+                  "local-5"
+                ],
+                "bind": {
+                  "?reason": "前后区间由不同班次承运"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "该段需要换车的判断",
+                    "原车辆临时退出服务"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "原车辆临时退出服务"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "该段需要换车的判断",
+                    "另一车型才获准进入后段线路"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "另一车型才获准进入后段线路"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "explicitly-ruled-out": {
+        "version": 1,
+        "id": 4141245855,
+        "kind": "ack",
+        "fields": {
+          "context": 9102,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "false",
+                "refute": [
+                  "local-4"
+                ],
+                "bind": {
+                  "?reason": "前后区间由不同班次承运"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "该段需要换车的判断",
+                    "原车辆临时退出服务"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "原车辆临时退出服务"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "该段需要换车的判断",
+                    "另一车型才获准进入后段线路"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "另一车型才获准进入后段线路"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "mere-sequence-or-association": {
+        "version": 1,
+        "id": 3137764318,
+        "kind": "ack",
+        "fields": {
+          "context": 9102,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "该段需要换车的判断",
+                    "前后区间由不同班次承运"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "前后区间由不同班次承运"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "该段需要换车的判断",
+                    "原车辆临时退出服务"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "原车辆临时退出服务"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "该段需要换车的判断",
+                    "另一车型才获准进入后段线路"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "另一车型才获准进入后段线路"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "wrong-relation": {
+        "version": 1,
+        "id": 2478982997,
+        "kind": "ack",
+        "fields": {
+          "context": 9102,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "该段需要换车的判断",
+                    "前后区间由不同班次承运"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "前后区间由不同班次承运"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "该段需要换车的判断",
+                    "原车辆临时退出服务"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "原车辆临时退出服务"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "该段需要换车的判断",
+                    "另一车型才获准进入后段线路"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "另一车型才获准进入后段线路"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "wrong-target": {
+        "version": 1,
+        "id": 336732886,
+        "kind": "ack",
+        "fields": {
+          "context": 9102,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "该段需要换车的判断",
+                    "前后区间由不同班次承运"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "前后区间由不同班次承运"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "该段需要换车的判断",
+                    "原车辆临时退出服务"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "原车辆临时退出服务"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "该段需要换车的判断",
+                    "另一车型才获准进入后段线路"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "另一车型才获准进入后段线路"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "missing-qualifier": {
+        "version": 1,
+        "id": 3520357581,
+        "kind": "ack",
+        "fields": {
+          "context": 9102,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "describes",
+                    "该段需要换车的判断",
+                    "该区段的换车要求"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "前后区间由不同班次承运"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "该段需要换车的判断",
+                    "原车辆临时退出服务"
+                  ],
+                  [
+                    "describes",
+                    "该段需要换车的判断",
+                    "该区段的换车要求"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "原车辆临时退出服务"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "该段需要换车的判断",
+                    "另一车型才获准进入后段线路"
+                  ],
+                  [
+                    "describes",
+                    "该段需要换车的判断",
+                    "该区段的换车要求"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "另一车型才获准进入后段线路"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "evidence-absent": {
+        "version": 1,
+        "id": 1098276194,
+        "kind": "ack",
+        "fields": {
+          "context": 9102,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "该段需要换车的判断",
+                    "前后区间由不同班次承运"
+                  ],
+                  [
+                    "describes",
+                    "该段需要换车的判断",
+                    "该区段的换车要求"
+                  ],
+                  [
+                    "listed_in",
+                    "该段需要换车的判断",
+                    "当前行车方案"
+                  ],
+                  [
+                    "valid_for",
+                    "当前行车方案",
+                    "双方指认的行程区段"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "前后区间由不同班次承运"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "该段需要换车的判断",
+                    "原车辆临时退出服务"
+                  ],
+                  [
+                    "describes",
+                    "该段需要换车的判断",
+                    "该区段的换车要求"
+                  ],
+                  [
+                    "listed_in",
+                    "该段需要换车的判断",
+                    "当前行车方案"
+                  ],
+                  [
+                    "valid_for",
+                    "当前行车方案",
+                    "双方指认的行程区段"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "原车辆临时退出服务"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "该段需要换车的判断",
+                    "另一车型才获准进入后段线路"
+                  ],
+                  [
+                    "describes",
+                    "该段需要换车的判断",
+                    "该区段的换车要求"
+                  ],
+                  [
+                    "listed_in",
+                    "该段需要换车的判断",
+                    "当前行车方案"
+                  ],
+                  [
+                    "valid_for",
+                    "当前行车方案",
+                    "双方指认的行程区段"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "另一车型才获准进入后段线路"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "scope-refusal": {
+        "version": 1,
+        "id": 710542316,
+        "kind": "error",
+        "fields": {
+          "context": 9102,
+          "detail": "domain-mismatch"
+        }
+      }
+    },
+    "03-13": {
+      "one-reason": {
+        "version": 1,
+        "id": 3167401602,
+        "kind": "ack",
+        "fields": {
+          "context": 9103,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "true",
+                "support": [
+                  "local-1",
+                  "local-2",
+                  "local-3",
+                  "local-4"
+                ],
+                "bind": {
+                  "?reason": "需要先完成本次初诊分流"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "本次先挂全科的流程判断",
+                    "本次专科登记需要全科转介"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "本次专科登记需要全科转介"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "本次先挂全科的流程判断",
+                    "原约的门诊调整到后续时段"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "原约的门诊调整到后续时段"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "multiple-reasons": {
+        "version": 1,
+        "id": 3318892432,
+        "kind": "ack",
+        "fields": {
+          "context": 9103,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "true",
+                "support": [
+                  "local-1",
+                  "local-2",
+                  "local-3",
+                  "local-4"
+                ],
+                "bind": {
+                  "?reason": "需要先完成本次初诊分流"
+                }
+              },
+              {
+                "state": "true",
+                "support": [
+                  "local-1",
+                  "local-2",
+                  "local-3",
+                  "local-5"
+                ],
+                "bind": {
+                  "?reason": "本次专科登记需要全科转介"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "本次先挂全科的流程判断",
+                    "原约的门诊调整到后续时段"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "原约的门诊调整到后续时段"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "contested-reason": {
+        "version": 1,
+        "id": 3960719260,
+        "kind": "ack",
+        "fields": {
+          "context": 9103,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "both",
+                "support": [
+                  "local-1",
+                  "local-2",
+                  "local-3",
+                  "local-4"
+                ],
+                "refute": [
+                  "local-5"
+                ],
+                "bind": {
+                  "?reason": "需要先完成本次初诊分流"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "本次先挂全科的流程判断",
+                    "本次专科登记需要全科转介"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "本次专科登记需要全科转介"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "本次先挂全科的流程判断",
+                    "原约的门诊调整到后续时段"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "原约的门诊调整到后续时段"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "explicitly-ruled-out": {
+        "version": 1,
+        "id": 4142597850,
+        "kind": "ack",
+        "fields": {
+          "context": 9103,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "false",
+                "refute": [
+                  "local-4"
+                ],
+                "bind": {
+                  "?reason": "需要先完成本次初诊分流"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "本次先挂全科的流程判断",
+                    "本次专科登记需要全科转介"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "本次专科登记需要全科转介"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "本次先挂全科的流程判断",
+                    "原约的门诊调整到后续时段"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "原约的门诊调整到后续时段"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "mere-sequence-or-association": {
+        "version": 1,
+        "id": 1645819590,
+        "kind": "ack",
+        "fields": {
+          "context": 9103,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "本次先挂全科的流程判断",
+                    "需要先完成本次初诊分流"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "需要先完成本次初诊分流"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "本次先挂全科的流程判断",
+                    "本次专科登记需要全科转介"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "本次专科登记需要全科转介"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "本次先挂全科的流程判断",
+                    "原约的门诊调整到后续时段"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "原约的门诊调整到后续时段"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "wrong-relation": {
+        "version": 1,
+        "id": 1509396819,
+        "kind": "ack",
+        "fields": {
+          "context": 9103,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "本次先挂全科的流程判断",
+                    "需要先完成本次初诊分流"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "需要先完成本次初诊分流"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "本次先挂全科的流程判断",
+                    "本次专科登记需要全科转介"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "本次专科登记需要全科转介"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "本次先挂全科的流程判断",
+                    "原约的门诊调整到后续时段"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "原约的门诊调整到后续时段"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "wrong-target": {
+        "version": 1,
+        "id": 3496440236,
+        "kind": "ack",
+        "fields": {
+          "context": 9103,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "本次先挂全科的流程判断",
+                    "需要先完成本次初诊分流"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "需要先完成本次初诊分流"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "本次先挂全科的流程判断",
+                    "本次专科登记需要全科转介"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "本次专科登记需要全科转介"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "本次先挂全科的流程判断",
+                    "原约的门诊调整到后续时段"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "原约的门诊调整到后续时段"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "missing-qualifier": {
+        "version": 1,
+        "id": 1254014987,
+        "kind": "ack",
+        "fields": {
+          "context": 9103,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "before",
+                    "该方案中的挂全科步骤",
+                    "该方案中的后续挂号步骤"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "需要先完成本次初诊分流"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "before",
+                    "该方案中的挂全科步骤",
+                    "该方案中的后续挂号步骤"
+                  ],
+                  [
+                    "derived_from",
+                    "本次先挂全科的流程判断",
+                    "本次专科登记需要全科转介"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "本次专科登记需要全科转介"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "before",
+                    "该方案中的挂全科步骤",
+                    "该方案中的后续挂号步骤"
+                  ],
+                  [
+                    "derived_from",
+                    "本次先挂全科的流程判断",
+                    "原约的门诊调整到后续时段"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "原约的门诊调整到后续时段"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "evidence-absent": {
+        "version": 1,
+        "id": 1931779715,
+        "kind": "ack",
+        "fields": {
+          "context": 9103,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "before",
+                    "该方案中的挂全科步骤",
+                    "该方案中的后续挂号步骤"
+                  ],
+                  [
+                    "derived_from",
+                    "本次先挂全科的流程判断",
+                    "需要先完成本次初诊分流"
+                  ],
+                  [
+                    "listed_in",
+                    "本次先挂全科的流程判断",
+                    "当前就诊登记方案"
+                  ],
+                  [
+                    "valid_for",
+                    "当前就诊登记方案",
+                    "本次就诊"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "需要先完成本次初诊分流"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "before",
+                    "该方案中的挂全科步骤",
+                    "该方案中的后续挂号步骤"
+                  ],
+                  [
+                    "derived_from",
+                    "本次先挂全科的流程判断",
+                    "本次专科登记需要全科转介"
+                  ],
+                  [
+                    "listed_in",
+                    "本次先挂全科的流程判断",
+                    "当前就诊登记方案"
+                  ],
+                  [
+                    "valid_for",
+                    "当前就诊登记方案",
+                    "本次就诊"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "本次专科登记需要全科转介"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "before",
+                    "该方案中的挂全科步骤",
+                    "该方案中的后续挂号步骤"
+                  ],
+                  [
+                    "derived_from",
+                    "本次先挂全科的流程判断",
+                    "原约的门诊调整到后续时段"
+                  ],
+                  [
+                    "listed_in",
+                    "本次先挂全科的流程判断",
+                    "当前就诊登记方案"
+                  ],
+                  [
+                    "valid_for",
+                    "当前就诊登记方案",
+                    "本次就诊"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "原约的门诊调整到后续时段"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "scope-refusal": {
+        "version": 1,
+        "id": 326316971,
+        "kind": "error",
+        "fields": {
+          "context": 9103,
+          "detail": "domain-mismatch"
+        }
+      }
+    },
+    "04-13": {
+      "one-reason": {
+        "version": 1,
+        "id": 808737026,
+        "kind": "ack",
+        "fields": {
+          "context": 9104,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "true",
+                "support": [
+                  "local-1",
+                  "local-2",
+                  "local-3",
+                  "local-4",
+                  "local-6"
+                ],
+                "bind": {
+                  "?reason": "金额在不同环节舍入"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "两份凭证采用不同小数精度",
+                    "这两份对账单的一分钱差额"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "两份凭证采用不同小数精度"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "一项分摊记录补入一分钱",
+                    "这两份对账单的一分钱差额"
+                  ],
+                  [
+                    "happens",
+                    "一项分摊记录补入一分钱"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "一项分摊记录补入一分钱"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "multiple-reasons": {
+        "version": 1,
+        "id": 3984470101,
+        "kind": "ack",
+        "fields": {
+          "context": 9104,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "true",
+                "support": [
+                  "local-1",
+                  "local-2",
+                  "local-3",
+                  "local-4",
+                  "local-6"
+                ],
+                "bind": {
+                  "?reason": "金额在不同环节舍入"
+                }
+              },
+              {
+                "state": "true",
+                "support": [
+                  "local-1",
+                  "local-2",
+                  "local-3",
+                  "local-5",
+                  "local-7"
+                ],
+                "bind": {
+                  "?reason": "两份凭证采用不同小数精度"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "一项分摊记录补入一分钱",
+                    "这两份对账单的一分钱差额"
+                  ],
+                  [
+                    "happens",
+                    "一项分摊记录补入一分钱"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "一项分摊记录补入一分钱"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "contested-reason": {
+        "version": 1,
+        "id": 706094924,
+        "kind": "ack",
+        "fields": {
+          "context": 9104,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "both",
+                "support": [
+                  "local-1",
+                  "local-2",
+                  "local-3",
+                  "local-4",
+                  "local-6"
+                ],
+                "refute": [
+                  "local-7"
+                ],
+                "bind": {
+                  "?reason": "金额在不同环节舍入"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "两份凭证采用不同小数精度",
+                    "这两份对账单的一分钱差额"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "两份凭证采用不同小数精度"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "一项分摊记录补入一分钱",
+                    "这两份对账单的一分钱差额"
+                  ],
+                  [
+                    "happens",
+                    "一项分摊记录补入一分钱"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "一项分摊记录补入一分钱"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "explicitly-ruled-out": {
+        "version": 1,
+        "id": 1646008991,
+        "kind": "ack",
+        "fields": {
+          "context": 9104,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "false",
+                "refute": [
+                  "local-6"
+                ],
+                "bind": {
+                  "?reason": "金额在不同环节舍入"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "两份凭证采用不同小数精度",
+                    "这两份对账单的一分钱差额"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "两份凭证采用不同小数精度"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "一项分摊记录补入一分钱",
+                    "这两份对账单的一分钱差额"
+                  ],
+                  [
+                    "happens",
+                    "一项分摊记录补入一分钱"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "一项分摊记录补入一分钱"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "mere-sequence-or-association": {
+        "version": 1,
+        "id": 560507915,
+        "kind": "ack",
+        "fields": {
+          "context": 9104,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "金额在不同环节舍入",
+                    "这两份对账单的一分钱差额"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "金额在不同环节舍入"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "两份凭证采用不同小数精度",
+                    "这两份对账单的一分钱差额"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "两份凭证采用不同小数精度"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "一项分摊记录补入一分钱",
+                    "这两份对账单的一分钱差额"
+                  ],
+                  [
+                    "happens",
+                    "一项分摊记录补入一分钱"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "一项分摊记录补入一分钱"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "wrong-relation": {
+        "version": 1,
+        "id": 3366676261,
+        "kind": "ack",
+        "fields": {
+          "context": 9104,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "金额在不同环节舍入",
+                    "这两份对账单的一分钱差额"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "金额在不同环节舍入"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "两份凭证采用不同小数精度",
+                    "这两份对账单的一分钱差额"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "两份凭证采用不同小数精度"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "一项分摊记录补入一分钱",
+                    "这两份对账单的一分钱差额"
+                  ],
+                  [
+                    "happens",
+                    "一项分摊记录补入一分钱"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "一项分摊记录补入一分钱"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "wrong-target": {
+        "version": 1,
+        "id": 2362116837,
+        "kind": "ack",
+        "fields": {
+          "context": 9104,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "金额在不同环节舍入",
+                    "这两份对账单的一分钱差额"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "金额在不同环节舍入"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "两份凭证采用不同小数精度",
+                    "这两份对账单的一分钱差额"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "两份凭证采用不同小数精度"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "一项分摊记录补入一分钱",
+                    "这两份对账单的一分钱差额"
+                  ],
+                  [
+                    "happens",
+                    "一项分摊记录补入一分钱"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "一项分摊记录补入一分钱"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "missing-qualifier": {
+        "version": 1,
+        "id": 1370507767,
+        "kind": "ack",
+        "fields": {
+          "context": 9104,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "measured",
+                    "这两份对账单的一分钱差额",
+                    "按所指币种计的差额绝对值",
+                    1,
+                    "分"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "金额在不同环节舍入"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "两份凭证采用不同小数精度",
+                    "这两份对账单的一分钱差额"
+                  ],
+                  [
+                    "measured",
+                    "这两份对账单的一分钱差额",
+                    "按所指币种计的差额绝对值",
+                    1,
+                    "分"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "两份凭证采用不同小数精度"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "一项分摊记录补入一分钱",
+                    "这两份对账单的一分钱差额"
+                  ],
+                  [
+                    "happens",
+                    "一项分摊记录补入一分钱"
+                  ],
+                  [
+                    "measured",
+                    "这两份对账单的一分钱差额",
+                    "按所指币种计的差额绝对值",
+                    1,
+                    "分"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "一项分摊记录补入一分钱"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "evidence-absent": {
+        "version": 1,
+        "id": 4278957969,
+        "kind": "ack",
+        "fields": {
+          "context": 9104,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "金额在不同环节舍入",
+                    "这两份对账单的一分钱差额"
+                  ],
+                  [
+                    "happens",
+                    "这两份对账单的一分钱差额"
+                  ],
+                  [
+                    "happens",
+                    "金额在不同环节舍入"
+                  ],
+                  [
+                    "instance_of",
+                    "这两份对账单的一分钱差额",
+                    "所指两份正式对账单的核对结果"
+                  ],
+                  [
+                    "measured",
+                    "这两份对账单的一分钱差额",
+                    "按所指币种计的差额绝对值",
+                    1,
+                    "分"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "金额在不同环节舍入"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "两份凭证采用不同小数精度",
+                    "这两份对账单的一分钱差额"
+                  ],
+                  [
+                    "happens",
+                    "两份凭证采用不同小数精度"
+                  ],
+                  [
+                    "happens",
+                    "这两份对账单的一分钱差额"
+                  ],
+                  [
+                    "instance_of",
+                    "这两份对账单的一分钱差额",
+                    "所指两份正式对账单的核对结果"
+                  ],
+                  [
+                    "measured",
+                    "这两份对账单的一分钱差额",
+                    "按所指币种计的差额绝对值",
+                    1,
+                    "分"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "两份凭证采用不同小数精度"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "一项分摊记录补入一分钱",
+                    "这两份对账单的一分钱差额"
+                  ],
+                  [
+                    "happens",
+                    "一项分摊记录补入一分钱"
+                  ],
+                  [
+                    "happens",
+                    "这两份对账单的一分钱差额"
+                  ],
+                  [
+                    "instance_of",
+                    "这两份对账单的一分钱差额",
+                    "所指两份正式对账单的核对结果"
+                  ],
+                  [
+                    "measured",
+                    "这两份对账单的一分钱差额",
+                    "按所指币种计的差额绝对值",
+                    1,
+                    "分"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "一项分摊记录补入一分钱"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "cause-only-planned": {
+        "version": 1,
+        "id": 280776695,
+        "kind": "ack",
+        "fields": {
+          "context": 9104,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "happens",
+                    "金额在不同环节舍入"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "金额在不同环节舍入"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "两份凭证采用不同小数精度",
+                    "这两份对账单的一分钱差额"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "两份凭证采用不同小数精度"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "一项分摊记录补入一分钱",
+                    "这两份对账单的一分钱差额"
+                  ],
+                  [
+                    "happens",
+                    "一项分摊记录补入一分钱"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "一项分摊记录补入一分钱"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "scope-refusal": {
+        "version": 1,
+        "id": 4021969215,
+        "kind": "error",
+        "fields": {
+          "context": 9104,
+          "detail": "domain-mismatch"
+        }
+      }
+    },
+    "05-13": {
+      "one-reason": {
+        "version": 1,
+        "id": 203428410,
+        "kind": "ack",
+        "fields": {
+          "context": 9105,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "true",
+                "support": [
+                  "local-1",
+                  "local-2",
+                  "local-3",
+                  "local-4",
+                  "local-6"
+                ],
+                "bind": {
+                  "?reason": "发送方超时后重发"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "队列重复交付",
+                    "这份日志中的重复请求记录"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "队列重复交付"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "记录程序重复写入",
+                    "这份日志中的重复请求记录"
+                  ],
+                  [
+                    "happens",
+                    "记录程序重复写入"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "记录程序重复写入"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "multiple-reasons": {
+        "version": 1,
+        "id": 3725131348,
+        "kind": "ack",
+        "fields": {
+          "context": 9105,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "true",
+                "support": [
+                  "local-1",
+                  "local-2",
+                  "local-3",
+                  "local-4",
+                  "local-6"
+                ],
+                "bind": {
+                  "?reason": "发送方超时后重发"
+                }
+              },
+              {
+                "state": "true",
+                "support": [
+                  "local-1",
+                  "local-2",
+                  "local-3",
+                  "local-5",
+                  "local-7"
+                ],
+                "bind": {
+                  "?reason": "队列重复交付"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "记录程序重复写入",
+                    "这份日志中的重复请求记录"
+                  ],
+                  [
+                    "happens",
+                    "记录程序重复写入"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "记录程序重复写入"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "contested-reason": {
+        "version": 1,
+        "id": 769030556,
+        "kind": "ack",
+        "fields": {
+          "context": 9105,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "both",
+                "support": [
+                  "local-1",
+                  "local-2",
+                  "local-3",
+                  "local-4",
+                  "local-6"
+                ],
+                "refute": [
+                  "local-7"
+                ],
+                "bind": {
+                  "?reason": "发送方超时后重发"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "队列重复交付",
+                    "这份日志中的重复请求记录"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "队列重复交付"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "记录程序重复写入",
+                    "这份日志中的重复请求记录"
+                  ],
+                  [
+                    "happens",
+                    "记录程序重复写入"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "记录程序重复写入"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "explicitly-ruled-out": {
+        "version": 1,
+        "id": 1428964225,
+        "kind": "ack",
+        "fields": {
+          "context": 9105,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "false",
+                "refute": [
+                  "local-6"
+                ],
+                "bind": {
+                  "?reason": "发送方超时后重发"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "队列重复交付",
+                    "这份日志中的重复请求记录"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "队列重复交付"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "记录程序重复写入",
+                    "这份日志中的重复请求记录"
+                  ],
+                  [
+                    "happens",
+                    "记录程序重复写入"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "记录程序重复写入"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "mere-sequence-or-association": {
+        "version": 1,
+        "id": 1409921102,
+        "kind": "ack",
+        "fields": {
+          "context": 9105,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "发送方超时后重发",
+                    "这份日志中的重复请求记录"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "发送方超时后重发"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "队列重复交付",
+                    "这份日志中的重复请求记录"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "队列重复交付"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "记录程序重复写入",
+                    "这份日志中的重复请求记录"
+                  ],
+                  [
+                    "happens",
+                    "记录程序重复写入"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "记录程序重复写入"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "wrong-relation": {
+        "version": 1,
+        "id": 1942193730,
+        "kind": "ack",
+        "fields": {
+          "context": 9105,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "发送方超时后重发",
+                    "这份日志中的重复请求记录"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "发送方超时后重发"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "队列重复交付",
+                    "这份日志中的重复请求记录"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "队列重复交付"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "记录程序重复写入",
+                    "这份日志中的重复请求记录"
+                  ],
+                  [
+                    "happens",
+                    "记录程序重复写入"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "记录程序重复写入"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "wrong-target": {
+        "version": 1,
+        "id": 2176053996,
+        "kind": "ack",
+        "fields": {
+          "context": 9105,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "发送方超时后重发",
+                    "这份日志中的重复请求记录"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "发送方超时后重发"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "队列重复交付",
+                    "这份日志中的重复请求记录"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "队列重复交付"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "记录程序重复写入",
+                    "这份日志中的重复请求记录"
+                  ],
+                  [
+                    "happens",
+                    "记录程序重复写入"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "记录程序重复写入"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "missing-qualifier": {
+        "version": 1,
+        "id": 3151082083,
+        "kind": "ack",
+        "fields": {
+          "context": 9105,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "instance_of",
+                    "这份日志中的重复请求记录",
+                    "同一请求标识的多条记录"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "发送方超时后重发"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "队列重复交付",
+                    "这份日志中的重复请求记录"
+                  ],
+                  [
+                    "instance_of",
+                    "这份日志中的重复请求记录",
+                    "同一请求标识的多条记录"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "队列重复交付"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "记录程序重复写入",
+                    "这份日志中的重复请求记录"
+                  ],
+                  [
+                    "happens",
+                    "记录程序重复写入"
+                  ],
+                  [
+                    "instance_of",
+                    "这份日志中的重复请求记录",
+                    "同一请求标识的多条记录"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "记录程序重复写入"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "evidence-absent": {
+        "version": 1,
+        "id": 1630940380,
+        "kind": "ack",
+        "fields": {
+          "context": 9105,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "发送方超时后重发",
+                    "这份日志中的重复请求记录"
+                  ],
+                  [
+                    "happens",
+                    "发送方超时后重发"
+                  ],
+                  [
+                    "happens",
+                    "这份日志中的重复请求记录"
+                  ],
+                  [
+                    "instance_of",
+                    "这份日志中的重复请求记录",
+                    "同一请求标识的多条记录"
+                  ],
+                  [
+                    "listed_in",
+                    "这份日志中的重复请求记录",
+                    "当前指认的实际日志"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "发送方超时后重发"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "队列重复交付",
+                    "这份日志中的重复请求记录"
+                  ],
+                  [
+                    "happens",
+                    "这份日志中的重复请求记录"
+                  ],
+                  [
+                    "happens",
+                    "队列重复交付"
+                  ],
+                  [
+                    "instance_of",
+                    "这份日志中的重复请求记录",
+                    "同一请求标识的多条记录"
+                  ],
+                  [
+                    "listed_in",
+                    "这份日志中的重复请求记录",
+                    "当前指认的实际日志"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "队列重复交付"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "记录程序重复写入",
+                    "这份日志中的重复请求记录"
+                  ],
+                  [
+                    "happens",
+                    "记录程序重复写入"
+                  ],
+                  [
+                    "happens",
+                    "这份日志中的重复请求记录"
+                  ],
+                  [
+                    "instance_of",
+                    "这份日志中的重复请求记录",
+                    "同一请求标识的多条记录"
+                  ],
+                  [
+                    "listed_in",
+                    "这份日志中的重复请求记录",
+                    "当前指认的实际日志"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "记录程序重复写入"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "cause-only-planned": {
+        "version": 1,
+        "id": 7779812,
+        "kind": "ack",
+        "fields": {
+          "context": 9105,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "happens",
+                    "发送方超时后重发"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "发送方超时后重发"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "队列重复交付",
+                    "这份日志中的重复请求记录"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "队列重复交付"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "记录程序重复写入",
+                    "这份日志中的重复请求记录"
+                  ],
+                  [
+                    "happens",
+                    "记录程序重复写入"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "记录程序重复写入"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "scope-refusal": {
+        "version": 1,
+        "id": 569173121,
+        "kind": "error",
+        "fields": {
+          "context": 9105,
+          "detail": "domain-mismatch"
+        }
+      }
+    },
+    "06-13": {
+      "one-reason": {
+        "version": 1,
+        "id": 1674431990,
+        "kind": "ack",
+        "fields": {
+          "context": 9106,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "true",
+                "support": [
+                  "local-1",
+                  "local-2",
+                  "local-3",
+                  "local-4",
+                  "local-5",
+                  "local-6"
+                ],
+                "bind": {
+                  "?reason": "两点数值超出传感器量程"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "第三组剔除两点的复核结论",
+                    "测量标记来自校准失败的时段"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "测量标记来自校准失败的时段"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "第三组剔除两点的复核结论",
+                    "原记录存在重复采样标识"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "原记录存在重复采样标识"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "multiple-reasons": {
+        "version": 1,
+        "id": 1892896798,
+        "kind": "ack",
+        "fields": {
+          "context": 9106,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "true",
+                "support": [
+                  "local-1",
+                  "local-2",
+                  "local-3",
+                  "local-4",
+                  "local-5",
+                  "local-6"
+                ],
+                "bind": {
+                  "?reason": "两点数值超出传感器量程"
+                }
+              },
+              {
+                "state": "true",
+                "support": [
+                  "local-1",
+                  "local-2",
+                  "local-3",
+                  "local-4",
+                  "local-5",
+                  "local-7"
+                ],
+                "bind": {
+                  "?reason": "测量标记来自校准失败的时段"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "第三组剔除两点的复核结论",
+                    "原记录存在重复采样标识"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "原记录存在重复采样标识"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "contested-reason": {
+        "version": 1,
+        "id": 4190507987,
+        "kind": "ack",
+        "fields": {
+          "context": 9106,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "both",
+                "support": [
+                  "local-1",
+                  "local-2",
+                  "local-3",
+                  "local-4",
+                  "local-5",
+                  "local-6"
+                ],
+                "refute": [
+                  "local-7"
+                ],
+                "bind": {
+                  "?reason": "两点数值超出传感器量程"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "第三组剔除两点的复核结论",
+                    "测量标记来自校准失败的时段"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "测量标记来自校准失败的时段"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "第三组剔除两点的复核结论",
+                    "原记录存在重复采样标识"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "原记录存在重复采样标识"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "explicitly-ruled-out": {
+        "version": 1,
+        "id": 1047345190,
+        "kind": "ack",
+        "fields": {
+          "context": 9106,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "false",
+                "refute": [
+                  "local-6"
+                ],
+                "bind": {
+                  "?reason": "两点数值超出传感器量程"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "第三组剔除两点的复核结论",
+                    "测量标记来自校准失败的时段"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "测量标记来自校准失败的时段"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "第三组剔除两点的复核结论",
+                    "原记录存在重复采样标识"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "原记录存在重复采样标识"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "mere-sequence-or-association": {
+        "version": 1,
+        "id": 1132048231,
+        "kind": "ack",
+        "fields": {
+          "context": 9106,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "第三组剔除两点的复核结论",
+                    "两点数值超出传感器量程"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "两点数值超出传感器量程"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "第三组剔除两点的复核结论",
+                    "测量标记来自校准失败的时段"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "测量标记来自校准失败的时段"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "第三组剔除两点的复核结论",
+                    "原记录存在重复采样标识"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "原记录存在重复采样标识"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "wrong-relation": {
+        "version": 1,
+        "id": 2916587853,
+        "kind": "ack",
+        "fields": {
+          "context": 9106,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "第三组剔除两点的复核结论",
+                    "两点数值超出传感器量程"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "两点数值超出传感器量程"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "第三组剔除两点的复核结论",
+                    "测量标记来自校准失败的时段"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "测量标记来自校准失败的时段"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "第三组剔除两点的复核结论",
+                    "原记录存在重复采样标识"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "原记录存在重复采样标识"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "wrong-target": {
+        "version": 1,
+        "id": 2626661861,
+        "kind": "ack",
+        "fields": {
+          "context": 9106,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "第三组剔除两点的复核结论",
+                    "两点数值超出传感器量程"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "两点数值超出传感器量程"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "第三组剔除两点的复核结论",
+                    "测量标记来自校准失败的时段"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "测量标记来自校准失败的时段"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "第三组剔除两点的复核结论",
+                    "原记录存在重复采样标识"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "原记录存在重复采样标识"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "missing-qualifier": {
+        "version": 1,
+        "id": 879083087,
+        "kind": "ack",
+        "fields": {
+          "context": 9106,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "describes",
+                    "第三组剔除两点的复核结论",
+                    "第三组当前数据批次"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "两点数值超出传感器量程"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "第三组剔除两点的复核结论",
+                    "测量标记来自校准失败的时段"
+                  ],
+                  [
+                    "describes",
+                    "第三组剔除两点的复核结论",
+                    "第三组当前数据批次"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "测量标记来自校准失败的时段"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "第三组剔除两点的复核结论",
+                    "原记录存在重复采样标识"
+                  ],
+                  [
+                    "describes",
+                    "第三组剔除两点的复核结论",
+                    "第三组当前数据批次"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "原记录存在重复采样标识"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "evidence-absent": {
+        "version": 1,
+        "id": 3130381330,
+        "kind": "ack",
+        "fields": {
+          "context": 9106,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "第三组剔除两点的复核结论",
+                    "两点数值超出传感器量程"
+                  ],
+                  [
+                    "describes",
+                    "第三组剔除两点的复核结论",
+                    "第三组当前数据批次"
+                  ],
+                  [
+                    "excluded_from",
+                    "第三组数据点1",
+                    "第三组当前数据批次"
+                  ],
+                  [
+                    "excluded_from",
+                    "第三组数据点2",
+                    "第三组当前数据批次"
+                  ],
+                  [
+                    "excluded_from",
+                    "第三组数据点3",
+                    "第三组当前数据批次"
+                  ],
+                  [
+                    "listed_in",
+                    "第三组剔除两点的复核结论",
+                    "第三组正式筛选记录"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "两点数值超出传感器量程"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "第三组剔除两点的复核结论",
+                    "测量标记来自校准失败的时段"
+                  ],
+                  [
+                    "describes",
+                    "第三组剔除两点的复核结论",
+                    "第三组当前数据批次"
+                  ],
+                  [
+                    "excluded_from",
+                    "第三组数据点1",
+                    "第三组当前数据批次"
+                  ],
+                  [
+                    "excluded_from",
+                    "第三组数据点2",
+                    "第三组当前数据批次"
+                  ],
+                  [
+                    "excluded_from",
+                    "第三组数据点3",
+                    "第三组当前数据批次"
+                  ],
+                  [
+                    "listed_in",
+                    "第三组剔除两点的复核结论",
+                    "第三组正式筛选记录"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "测量标记来自校准失败的时段"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "第三组剔除两点的复核结论",
+                    "原记录存在重复采样标识"
+                  ],
+                  [
+                    "describes",
+                    "第三组剔除两点的复核结论",
+                    "第三组当前数据批次"
+                  ],
+                  [
+                    "excluded_from",
+                    "第三组数据点1",
+                    "第三组当前数据批次"
+                  ],
+                  [
+                    "excluded_from",
+                    "第三组数据点2",
+                    "第三组当前数据批次"
+                  ],
+                  [
+                    "excluded_from",
+                    "第三组数据点3",
+                    "第三组当前数据批次"
+                  ],
+                  [
+                    "listed_in",
+                    "第三组剔除两点的复核结论",
+                    "第三组正式筛选记录"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "原记录存在重复采样标识"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "incomplete-roster-evidence": {
+        "version": 1,
+        "id": 50021116,
+        "kind": "ack",
+        "fields": {
+          "context": 9106,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "excluded_from",
+                    "第三组数据点3",
+                    "第三组当前数据批次"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "两点数值超出传感器量程"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "第三组剔除两点的复核结论",
+                    "测量标记来自校准失败的时段"
+                  ],
+                  [
+                    "excluded_from",
+                    "第三组数据点3",
+                    "第三组当前数据批次"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "测量标记来自校准失败的时段"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "第三组剔除两点的复核结论",
+                    "原记录存在重复采样标识"
+                  ],
+                  [
+                    "excluded_from",
+                    "第三组数据点3",
+                    "第三组当前数据批次"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "原记录存在重复采样标识"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "scope-refusal": {
+        "version": 1,
+        "id": 4276961157,
+        "kind": "error",
+        "fields": {
+          "context": 9106,
+          "detail": "domain-mismatch"
+        }
+      }
+    },
+    "07-13": {
+      "one-reason": {
+        "version": 1,
+        "id": 4071408336,
+        "kind": "ack",
+        "fields": {
+          "context": 9107,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "true",
+                "support": [
+                  "local-1",
+                  "local-2",
+                  "local-3"
+                ],
+                "bind": {
+                  "?reason": "下料需要达到指定锅温"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这份做法先预热锅的要求",
+                    "需要使锅中原有脂料先融化"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "需要使锅中原有脂料先融化"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这份做法先预热锅的要求",
+                    "需要先去除锅里残留水分"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "需要先去除锅里残留水分"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "multiple-reasons": {
+        "version": 1,
+        "id": 35223215,
+        "kind": "ack",
+        "fields": {
+          "context": 9107,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "true",
+                "support": [
+                  "local-1",
+                  "local-2",
+                  "local-3"
+                ],
+                "bind": {
+                  "?reason": "下料需要达到指定锅温"
+                }
+              },
+              {
+                "state": "true",
+                "support": [
+                  "local-1",
+                  "local-2",
+                  "local-4"
+                ],
+                "bind": {
+                  "?reason": "需要使锅中原有脂料先融化"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这份做法先预热锅的要求",
+                    "需要先去除锅里残留水分"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "需要先去除锅里残留水分"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "contested-reason": {
+        "version": 1,
+        "id": 83863612,
+        "kind": "ack",
+        "fields": {
+          "context": 9107,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "both",
+                "support": [
+                  "local-1",
+                  "local-2",
+                  "local-3"
+                ],
+                "refute": [
+                  "local-4"
+                ],
+                "bind": {
+                  "?reason": "下料需要达到指定锅温"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这份做法先预热锅的要求",
+                    "需要使锅中原有脂料先融化"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "需要使锅中原有脂料先融化"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这份做法先预热锅的要求",
+                    "需要先去除锅里残留水分"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "需要先去除锅里残留水分"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "explicitly-ruled-out": {
+        "version": 1,
+        "id": 2021945760,
+        "kind": "ack",
+        "fields": {
+          "context": 9107,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "false",
+                "refute": [
+                  "local-3"
+                ],
+                "bind": {
+                  "?reason": "下料需要达到指定锅温"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这份做法先预热锅的要求",
+                    "需要使锅中原有脂料先融化"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "需要使锅中原有脂料先融化"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这份做法先预热锅的要求",
+                    "需要先去除锅里残留水分"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "需要先去除锅里残留水分"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "mere-sequence-or-association": {
+        "version": 1,
+        "id": 2685708409,
+        "kind": "ack",
+        "fields": {
+          "context": 9107,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这份做法先预热锅的要求",
+                    "下料需要达到指定锅温"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "下料需要达到指定锅温"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这份做法先预热锅的要求",
+                    "需要使锅中原有脂料先融化"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "需要使锅中原有脂料先融化"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这份做法先预热锅的要求",
+                    "需要先去除锅里残留水分"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "需要先去除锅里残留水分"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "wrong-relation": {
+        "version": 1,
+        "id": 1348362433,
+        "kind": "ack",
+        "fields": {
+          "context": 9107,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这份做法先预热锅的要求",
+                    "下料需要达到指定锅温"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "下料需要达到指定锅温"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这份做法先预热锅的要求",
+                    "需要使锅中原有脂料先融化"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "需要使锅中原有脂料先融化"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这份做法先预热锅的要求",
+                    "需要先去除锅里残留水分"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "需要先去除锅里残留水分"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "wrong-target": {
+        "version": 1,
+        "id": 4214299006,
+        "kind": "ack",
+        "fields": {
+          "context": 9107,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这份做法先预热锅的要求",
+                    "下料需要达到指定锅温"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "下料需要达到指定锅温"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这份做法先预热锅的要求",
+                    "需要使锅中原有脂料先融化"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "需要使锅中原有脂料先融化"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这份做法先预热锅的要求",
+                    "需要先去除锅里残留水分"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "需要先去除锅里残留水分"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "missing-qualifier": {
+        "version": 1,
+        "id": 623677624,
+        "kind": "ack",
+        "fields": {
+          "context": 9107,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "before",
+                    "该菜谱的热锅步骤",
+                    "该菜谱的下料步骤"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "下料需要达到指定锅温"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "before",
+                    "该菜谱的热锅步骤",
+                    "该菜谱的下料步骤"
+                  ],
+                  [
+                    "derived_from",
+                    "这份做法先预热锅的要求",
+                    "需要使锅中原有脂料先融化"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "需要使锅中原有脂料先融化"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "before",
+                    "该菜谱的热锅步骤",
+                    "该菜谱的下料步骤"
+                  ],
+                  [
+                    "derived_from",
+                    "这份做法先预热锅的要求",
+                    "需要先去除锅里残留水分"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "需要先去除锅里残留水分"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "evidence-absent": {
+        "version": 1,
+        "id": 2417777046,
+        "kind": "ack",
+        "fields": {
+          "context": 9107,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "before",
+                    "该菜谱的热锅步骤",
+                    "该菜谱的下料步骤"
+                  ],
+                  [
+                    "derived_from",
+                    "这份做法先预热锅的要求",
+                    "下料需要达到指定锅温"
+                  ],
+                  [
+                    "listed_in",
+                    "这份做法先预热锅的要求",
+                    "双方指认的现行菜谱"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "下料需要达到指定锅温"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "before",
+                    "该菜谱的热锅步骤",
+                    "该菜谱的下料步骤"
+                  ],
+                  [
+                    "derived_from",
+                    "这份做法先预热锅的要求",
+                    "需要使锅中原有脂料先融化"
+                  ],
+                  [
+                    "listed_in",
+                    "这份做法先预热锅的要求",
+                    "双方指认的现行菜谱"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "需要使锅中原有脂料先融化"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "before",
+                    "该菜谱的热锅步骤",
+                    "该菜谱的下料步骤"
+                  ],
+                  [
+                    "derived_from",
+                    "这份做法先预热锅的要求",
+                    "需要先去除锅里残留水分"
+                  ],
+                  [
+                    "listed_in",
+                    "这份做法先预热锅的要求",
+                    "双方指认的现行菜谱"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "需要先去除锅里残留水分"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "scope-refusal": {
+        "version": 1,
+        "id": 573780523,
+        "kind": "error",
+        "fields": {
+          "context": 9107,
+          "detail": "domain-mismatch"
+        }
+      }
+    },
+    "08-13": {
+      "one-reason": {
+        "version": 1,
+        "id": 3486985361,
+        "kind": "ack",
+        "fields": {
+          "context": 9108,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "true",
+                "support": [
+                  "local-1",
+                  "local-2",
+                  "local-3",
+                  "local-4"
+                ],
+                "bind": {
+                  "?reason": "两个并列子问只完成一个"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这份答案的半分评分结论",
+                    "结论正确但未给所需过程"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "结论正确但未给所需过程"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这份答案的半分评分结论",
+                    "引用了题目明确排除的数据"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "引用了题目明确排除的数据"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "multiple-reasons": {
+        "version": 1,
+        "id": 2757291531,
+        "kind": "ack",
+        "fields": {
+          "context": 9108,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "true",
+                "support": [
+                  "local-1",
+                  "local-2",
+                  "local-3",
+                  "local-4"
+                ],
+                "bind": {
+                  "?reason": "两个并列子问只完成一个"
+                }
+              },
+              {
+                "state": "true",
+                "support": [
+                  "local-1",
+                  "local-2",
+                  "local-3",
+                  "local-5"
+                ],
+                "bind": {
+                  "?reason": "结论正确但未给所需过程"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这份答案的半分评分结论",
+                    "引用了题目明确排除的数据"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "引用了题目明确排除的数据"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "contested-reason": {
+        "version": 1,
+        "id": 2725157867,
+        "kind": "ack",
+        "fields": {
+          "context": 9108,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "both",
+                "support": [
+                  "local-1",
+                  "local-2",
+                  "local-3",
+                  "local-4"
+                ],
+                "refute": [
+                  "local-5"
+                ],
+                "bind": {
+                  "?reason": "两个并列子问只完成一个"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这份答案的半分评分结论",
+                    "结论正确但未给所需过程"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "结论正确但未给所需过程"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这份答案的半分评分结论",
+                    "引用了题目明确排除的数据"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "引用了题目明确排除的数据"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "explicitly-ruled-out": {
+        "version": 1,
+        "id": 1912552533,
+        "kind": "ack",
+        "fields": {
+          "context": 9108,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "false",
+                "refute": [
+                  "local-4"
+                ],
+                "bind": {
+                  "?reason": "两个并列子问只完成一个"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这份答案的半分评分结论",
+                    "结论正确但未给所需过程"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "结论正确但未给所需过程"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这份答案的半分评分结论",
+                    "引用了题目明确排除的数据"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "引用了题目明确排除的数据"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "mere-sequence-or-association": {
+        "version": 1,
+        "id": 2927483965,
+        "kind": "ack",
+        "fields": {
+          "context": 9108,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这份答案的半分评分结论",
+                    "两个并列子问只完成一个"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "两个并列子问只完成一个"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这份答案的半分评分结论",
+                    "结论正确但未给所需过程"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "结论正确但未给所需过程"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这份答案的半分评分结论",
+                    "引用了题目明确排除的数据"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "引用了题目明确排除的数据"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "wrong-relation": {
+        "version": 1,
+        "id": 4226918348,
+        "kind": "ack",
+        "fields": {
+          "context": 9108,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这份答案的半分评分结论",
+                    "两个并列子问只完成一个"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "两个并列子问只完成一个"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这份答案的半分评分结论",
+                    "结论正确但未给所需过程"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "结论正确但未给所需过程"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这份答案的半分评分结论",
+                    "引用了题目明确排除的数据"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "引用了题目明确排除的数据"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "wrong-target": {
+        "version": 1,
+        "id": 4106546112,
+        "kind": "ack",
+        "fields": {
+          "context": 9108,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这份答案的半分评分结论",
+                    "两个并列子问只完成一个"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "两个并列子问只完成一个"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这份答案的半分评分结论",
+                    "结论正确但未给所需过程"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "结论正确但未给所需过程"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这份答案的半分评分结论",
+                    "引用了题目明确排除的数据"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "引用了题目明确排除的数据"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "missing-qualifier": {
+        "version": 1,
+        "id": 3045686361,
+        "kind": "ack",
+        "fields": {
+          "context": 9108,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "measured",
+                    "这份答案的半分评分结论",
+                    "实得分占本题满分",
+                    50,
+                    "百分比"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "两个并列子问只完成一个"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这份答案的半分评分结论",
+                    "结论正确但未给所需过程"
+                  ],
+                  [
+                    "measured",
+                    "这份答案的半分评分结论",
+                    "实得分占本题满分",
+                    50,
+                    "百分比"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "结论正确但未给所需过程"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这份答案的半分评分结论",
+                    "引用了题目明确排除的数据"
+                  ],
+                  [
+                    "measured",
+                    "这份答案的半分评分结论",
+                    "实得分占本题满分",
+                    50,
+                    "百分比"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "引用了题目明确排除的数据"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "evidence-absent": {
+        "version": 1,
+        "id": 3649075232,
+        "kind": "ack",
+        "fields": {
+          "context": 9108,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这份答案的半分评分结论",
+                    "两个并列子问只完成一个"
+                  ],
+                  [
+                    "describes",
+                    "这份答案的半分评分结论",
+                    "双方指认的答案版本"
+                  ],
+                  [
+                    "listed_in",
+                    "这份答案的半分评分结论",
+                    "当前正式评分记录"
+                  ],
+                  [
+                    "measured",
+                    "这份答案的半分评分结论",
+                    "实得分占本题满分",
+                    50,
+                    "百分比"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "两个并列子问只完成一个"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这份答案的半分评分结论",
+                    "结论正确但未给所需过程"
+                  ],
+                  [
+                    "describes",
+                    "这份答案的半分评分结论",
+                    "双方指认的答案版本"
+                  ],
+                  [
+                    "listed_in",
+                    "这份答案的半分评分结论",
+                    "当前正式评分记录"
+                  ],
+                  [
+                    "measured",
+                    "这份答案的半分评分结论",
+                    "实得分占本题满分",
+                    50,
+                    "百分比"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "结论正确但未给所需过程"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这份答案的半分评分结论",
+                    "引用了题目明确排除的数据"
+                  ],
+                  [
+                    "describes",
+                    "这份答案的半分评分结论",
+                    "双方指认的答案版本"
+                  ],
+                  [
+                    "listed_in",
+                    "这份答案的半分评分结论",
+                    "当前正式评分记录"
+                  ],
+                  [
+                    "measured",
+                    "这份答案的半分评分结论",
+                    "实得分占本题满分",
+                    50,
+                    "百分比"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "引用了题目明确排除的数据"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "scope-refusal": {
+        "version": 1,
+        "id": 1260238344,
+        "kind": "error",
+        "fields": {
+          "context": 9108,
+          "detail": "domain-mismatch"
+        }
+      }
+    },
+    "09-13": {
+      "one-reason": {
+        "version": 1,
+        "id": 3161576854,
+        "kind": "ack",
+        "fields": {
+          "context": 9109,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "true",
+                "support": [
+                  "local-1",
+                  "local-2",
+                  "local-3",
+                  "local-4"
+                ],
+                "bind": {
+                  "?reason": "适用条款列该责任为不可豁免类别"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这项责任不得免除的适用结论",
+                    "本事项缺少规则要求的先决批准"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "本事项缺少规则要求的先决批准"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这项责任不得免除的适用结论",
+                    "责任处理方不具备获准的权限"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "责任处理方不具备获准的权限"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "multiple-reasons": {
+        "version": 1,
+        "id": 2702115196,
+        "kind": "ack",
+        "fields": {
+          "context": 9109,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "true",
+                "support": [
+                  "local-1",
+                  "local-2",
+                  "local-3",
+                  "local-4"
+                ],
+                "bind": {
+                  "?reason": "适用条款列该责任为不可豁免类别"
+                }
+              },
+              {
+                "state": "true",
+                "support": [
+                  "local-1",
+                  "local-2",
+                  "local-3",
+                  "local-5"
+                ],
+                "bind": {
+                  "?reason": "本事项缺少规则要求的先决批准"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这项责任不得免除的适用结论",
+                    "责任处理方不具备获准的权限"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "责任处理方不具备获准的权限"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "contested-reason": {
+        "version": 1,
+        "id": 555600904,
+        "kind": "ack",
+        "fields": {
+          "context": 9109,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "both",
+                "support": [
+                  "local-1",
+                  "local-2",
+                  "local-3",
+                  "local-4"
+                ],
+                "refute": [
+                  "local-5"
+                ],
+                "bind": {
+                  "?reason": "适用条款列该责任为不可豁免类别"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这项责任不得免除的适用结论",
+                    "本事项缺少规则要求的先决批准"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "本事项缺少规则要求的先决批准"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这项责任不得免除的适用结论",
+                    "责任处理方不具备获准的权限"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "责任处理方不具备获准的权限"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "explicitly-ruled-out": {
+        "version": 1,
+        "id": 1472293276,
+        "kind": "ack",
+        "fields": {
+          "context": 9109,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "false",
+                "refute": [
+                  "local-4"
+                ],
+                "bind": {
+                  "?reason": "适用条款列该责任为不可豁免类别"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这项责任不得免除的适用结论",
+                    "本事项缺少规则要求的先决批准"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "本事项缺少规则要求的先决批准"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这项责任不得免除的适用结论",
+                    "责任处理方不具备获准的权限"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "责任处理方不具备获准的权限"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "mere-sequence-or-association": {
+        "version": 1,
+        "id": 2266082009,
+        "kind": "ack",
+        "fields": {
+          "context": 9109,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这项责任不得免除的适用结论",
+                    "适用条款列该责任为不可豁免类别"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "适用条款列该责任为不可豁免类别"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这项责任不得免除的适用结论",
+                    "本事项缺少规则要求的先决批准"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "本事项缺少规则要求的先决批准"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这项责任不得免除的适用结论",
+                    "责任处理方不具备获准的权限"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "责任处理方不具备获准的权限"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "wrong-relation": {
+        "version": 1,
+        "id": 20698427,
+        "kind": "ack",
+        "fields": {
+          "context": 9109,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这项责任不得免除的适用结论",
+                    "适用条款列该责任为不可豁免类别"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "适用条款列该责任为不可豁免类别"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这项责任不得免除的适用结论",
+                    "本事项缺少规则要求的先决批准"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "本事项缺少规则要求的先决批准"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这项责任不得免除的适用结论",
+                    "责任处理方不具备获准的权限"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "责任处理方不具备获准的权限"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "wrong-target": {
+        "version": 1,
+        "id": 627359933,
+        "kind": "ack",
+        "fields": {
+          "context": 9109,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这项责任不得免除的适用结论",
+                    "适用条款列该责任为不可豁免类别"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "适用条款列该责任为不可豁免类别"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这项责任不得免除的适用结论",
+                    "本事项缺少规则要求的先决批准"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "本事项缺少规则要求的先决批准"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这项责任不得免除的适用结论",
+                    "责任处理方不具备获准的权限"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "责任处理方不具备获准的权限"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "missing-qualifier": {
+        "version": 1,
+        "id": 176106885,
+        "kind": "ack",
+        "fields": {
+          "context": 9109,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "forbidden",
+                    "当前事项的责任处理方",
+                    "免除责任",
+                    "这项责任"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "适用条款列该责任为不可豁免类别"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这项责任不得免除的适用结论",
+                    "本事项缺少规则要求的先决批准"
+                  ],
+                  [
+                    "forbidden",
+                    "当前事项的责任处理方",
+                    "免除责任",
+                    "这项责任"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "本事项缺少规则要求的先决批准"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这项责任不得免除的适用结论",
+                    "责任处理方不具备获准的权限"
+                  ],
+                  [
+                    "forbidden",
+                    "当前事项的责任处理方",
+                    "免除责任",
+                    "这项责任"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "责任处理方不具备获准的权限"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "evidence-absent": {
+        "version": 1,
+        "id": 2281801145,
+        "kind": "ack",
+        "fields": {
+          "context": 9109,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这项责任不得免除的适用结论",
+                    "适用条款列该责任为不可豁免类别"
+                  ],
+                  [
+                    "forbidden",
+                    "当前事项的责任处理方",
+                    "免除责任",
+                    "这项责任"
+                  ],
+                  [
+                    "listed_in",
+                    "这项责任不得免除的适用结论",
+                    "本事项当前适用规定"
+                  ],
+                  [
+                    "valid_for",
+                    "本事项当前适用规定",
+                    "这项责任"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "适用条款列该责任为不可豁免类别"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这项责任不得免除的适用结论",
+                    "本事项缺少规则要求的先决批准"
+                  ],
+                  [
+                    "forbidden",
+                    "当前事项的责任处理方",
+                    "免除责任",
+                    "这项责任"
+                  ],
+                  [
+                    "listed_in",
+                    "这项责任不得免除的适用结论",
+                    "本事项当前适用规定"
+                  ],
+                  [
+                    "valid_for",
+                    "本事项当前适用规定",
+                    "这项责任"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "本事项缺少规则要求的先决批准"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "derived_from",
+                    "这项责任不得免除的适用结论",
+                    "责任处理方不具备获准的权限"
+                  ],
+                  [
+                    "forbidden",
+                    "当前事项的责任处理方",
+                    "免除责任",
+                    "这项责任"
+                  ],
+                  [
+                    "listed_in",
+                    "这项责任不得免除的适用结论",
+                    "本事项当前适用规定"
+                  ],
+                  [
+                    "valid_for",
+                    "本事项当前适用规定",
+                    "这项责任"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "责任处理方不具备获准的权限"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "scope-refusal": {
+        "version": 1,
+        "id": 1716454297,
+        "kind": "error",
+        "fields": {
+          "context": 9109,
+          "detail": "domain-mismatch"
+        }
+      }
+    },
+    "10-13": {
+      "one-reason": {
+        "version": 1,
+        "id": 2069597532,
+        "kind": "ack",
+        "fields": {
+          "context": 9110,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "true",
+                "support": [
+                  "local-1",
+                  "local-2",
+                  "local-3",
+                  "local-4",
+                  "local-5",
+                  "local-6",
+                  "local-8"
+                ],
+                "bind": {
+                  "?reason": "低洼地表积水导致植株失去支撑"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "低洼幼苗根部土壤更松散",
+                    "本次观察中的低洼幼苗倒伏"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "低洼幼苗根部土壤更松散"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "低洼地块遭受集中水流冲刷",
+                    "本次观察中的低洼幼苗倒伏"
+                  ],
+                  [
+                    "happens",
+                    "低洼地块遭受集中水流冲刷"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "低洼地块遭受集中水流冲刷"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "multiple-reasons": {
+        "version": 1,
+        "id": 3663065335,
+        "kind": "ack",
+        "fields": {
+          "context": 9110,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "true",
+                "support": [
+                  "local-1",
+                  "local-2",
+                  "local-3",
+                  "local-4",
+                  "local-5",
+                  "local-6",
+                  "local-8"
+                ],
+                "bind": {
+                  "?reason": "低洼地表积水导致植株失去支撑"
+                }
+              },
+              {
+                "state": "true",
+                "support": [
+                  "local-1",
+                  "local-2",
+                  "local-3",
+                  "local-4",
+                  "local-5",
+                  "local-7",
+                  "local-9"
+                ],
+                "bind": {
+                  "?reason": "低洼幼苗根部土壤更松散"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "低洼地块遭受集中水流冲刷",
+                    "本次观察中的低洼幼苗倒伏"
+                  ],
+                  [
+                    "happens",
+                    "低洼地块遭受集中水流冲刷"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "低洼地块遭受集中水流冲刷"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "contested-reason": {
+        "version": 1,
+        "id": 2618951219,
+        "kind": "ack",
+        "fields": {
+          "context": 9110,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "both",
+                "support": [
+                  "local-1",
+                  "local-2",
+                  "local-3",
+                  "local-4",
+                  "local-5",
+                  "local-6",
+                  "local-8"
+                ],
+                "refute": [
+                  "local-9"
+                ],
+                "bind": {
+                  "?reason": "低洼地表积水导致植株失去支撑"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "低洼幼苗根部土壤更松散",
+                    "本次观察中的低洼幼苗倒伏"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "低洼幼苗根部土壤更松散"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "低洼地块遭受集中水流冲刷",
+                    "本次观察中的低洼幼苗倒伏"
+                  ],
+                  [
+                    "happens",
+                    "低洼地块遭受集中水流冲刷"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "低洼地块遭受集中水流冲刷"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "explicitly-ruled-out": {
+        "version": 1,
+        "id": 2127322739,
+        "kind": "ack",
+        "fields": {
+          "context": 9110,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "false",
+                "refute": [
+                  "local-8"
+                ],
+                "bind": {
+                  "?reason": "低洼地表积水导致植株失去支撑"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "低洼幼苗根部土壤更松散",
+                    "本次观察中的低洼幼苗倒伏"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "低洼幼苗根部土壤更松散"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "低洼地块遭受集中水流冲刷",
+                    "本次观察中的低洼幼苗倒伏"
+                  ],
+                  [
+                    "happens",
+                    "低洼地块遭受集中水流冲刷"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "低洼地块遭受集中水流冲刷"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "mere-sequence-or-association": {
+        "version": 1,
+        "id": 718152798,
+        "kind": "ack",
+        "fields": {
+          "context": 9110,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "低洼地表积水导致植株失去支撑",
+                    "本次观察中的低洼幼苗倒伏"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "低洼地表积水导致植株失去支撑"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "低洼幼苗根部土壤更松散",
+                    "本次观察中的低洼幼苗倒伏"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "低洼幼苗根部土壤更松散"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "低洼地块遭受集中水流冲刷",
+                    "本次观察中的低洼幼苗倒伏"
+                  ],
+                  [
+                    "happens",
+                    "低洼地块遭受集中水流冲刷"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "低洼地块遭受集中水流冲刷"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "wrong-relation": {
+        "version": 1,
+        "id": 3039735107,
+        "kind": "ack",
+        "fields": {
+          "context": 9110,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "低洼地表积水导致植株失去支撑",
+                    "本次观察中的低洼幼苗倒伏"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "低洼地表积水导致植株失去支撑"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "低洼幼苗根部土壤更松散",
+                    "本次观察中的低洼幼苗倒伏"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "低洼幼苗根部土壤更松散"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "低洼地块遭受集中水流冲刷",
+                    "本次观察中的低洼幼苗倒伏"
+                  ],
+                  [
+                    "happens",
+                    "低洼地块遭受集中水流冲刷"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "低洼地块遭受集中水流冲刷"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "wrong-target": {
+        "version": 1,
+        "id": 905996110,
+        "kind": "ack",
+        "fields": {
+          "context": 9110,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "低洼地表积水导致植株失去支撑",
+                    "本次观察中的低洼幼苗倒伏"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "低洼地表积水导致植株失去支撑"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "低洼幼苗根部土壤更松散",
+                    "本次观察中的低洼幼苗倒伏"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "低洼幼苗根部土壤更松散"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "低洼地块遭受集中水流冲刷",
+                    "本次观察中的低洼幼苗倒伏"
+                  ],
+                  [
+                    "happens",
+                    "低洼地块遭受集中水流冲刷"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "低洼地块遭受集中水流冲刷"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "missing-qualifier": {
+        "version": 1,
+        "id": 779259689,
+        "kind": "ack",
+        "fields": {
+          "context": 9110,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "listed_in",
+                    "本次观察中的低洼幼苗倒伏",
+                    "同批幼苗巡视报告"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "低洼地表积水导致植株失去支撑"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "低洼幼苗根部土壤更松散",
+                    "本次观察中的低洼幼苗倒伏"
+                  ],
+                  [
+                    "listed_in",
+                    "本次观察中的低洼幼苗倒伏",
+                    "同批幼苗巡视报告"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "低洼幼苗根部土壤更松散"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "低洼地块遭受集中水流冲刷",
+                    "本次观察中的低洼幼苗倒伏"
+                  ],
+                  [
+                    "happens",
+                    "低洼地块遭受集中水流冲刷"
+                  ],
+                  [
+                    "listed_in",
+                    "本次观察中的低洼幼苗倒伏",
+                    "同批幼苗巡视报告"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "低洼地块遭受集中水流冲刷"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "evidence-absent": {
+        "version": 1,
+        "id": 3514883612,
+        "kind": "ack",
+        "fields": {
+          "context": 9110,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "低洼地表积水导致植株失去支撑",
+                    "本次观察中的低洼幼苗倒伏"
+                  ],
+                  [
+                    "contains",
+                    "本次高处样区乙",
+                    "本次观察确认的倒伏幼苗"
+                  ],
+                  [
+                    "contains",
+                    "本次高处样区甲",
+                    "本次观察确认的倒伏幼苗"
+                  ],
+                  [
+                    "happens",
+                    "低洼地表积水导致植株失去支撑"
+                  ],
+                  [
+                    "happens",
+                    "本次观察中的低洼幼苗倒伏"
+                  ],
+                  [
+                    "listed_in",
+                    "本次观察中的低洼幼苗倒伏",
+                    "同批幼苗巡视报告"
+                  ],
+                  [
+                    "located",
+                    "本次观察中的低洼幼苗倒伏",
+                    "这次观察的低洼样区"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "低洼地表积水导致植株失去支撑"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "低洼幼苗根部土壤更松散",
+                    "本次观察中的低洼幼苗倒伏"
+                  ],
+                  [
+                    "contains",
+                    "本次高处样区乙",
+                    "本次观察确认的倒伏幼苗"
+                  ],
+                  [
+                    "contains",
+                    "本次高处样区甲",
+                    "本次观察确认的倒伏幼苗"
+                  ],
+                  [
+                    "happens",
+                    "低洼幼苗根部土壤更松散"
+                  ],
+                  [
+                    "happens",
+                    "本次观察中的低洼幼苗倒伏"
+                  ],
+                  [
+                    "listed_in",
+                    "本次观察中的低洼幼苗倒伏",
+                    "同批幼苗巡视报告"
+                  ],
+                  [
+                    "located",
+                    "本次观察中的低洼幼苗倒伏",
+                    "这次观察的低洼样区"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "低洼幼苗根部土壤更松散"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "低洼地块遭受集中水流冲刷",
+                    "本次观察中的低洼幼苗倒伏"
+                  ],
+                  [
+                    "contains",
+                    "本次高处样区乙",
+                    "本次观察确认的倒伏幼苗"
+                  ],
+                  [
+                    "contains",
+                    "本次高处样区甲",
+                    "本次观察确认的倒伏幼苗"
+                  ],
+                  [
+                    "happens",
+                    "低洼地块遭受集中水流冲刷"
+                  ],
+                  [
+                    "happens",
+                    "本次观察中的低洼幼苗倒伏"
+                  ],
+                  [
+                    "listed_in",
+                    "本次观察中的低洼幼苗倒伏",
+                    "同批幼苗巡视报告"
+                  ],
+                  [
+                    "located",
+                    "本次观察中的低洼幼苗倒伏",
+                    "这次观察的低洼样区"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "低洼地块遭受集中水流冲刷"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "cause-only-planned": {
+        "version": 1,
+        "id": 4097156345,
+        "kind": "ack",
+        "fields": {
+          "context": 9110,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "happens",
+                    "低洼地表积水导致植株失去支撑"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "低洼地表积水导致植株失去支撑"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "低洼幼苗根部土壤更松散",
+                    "本次观察中的低洼幼苗倒伏"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "低洼幼苗根部土壤更松散"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "低洼地块遭受集中水流冲刷",
+                    "本次观察中的低洼幼苗倒伏"
+                  ],
+                  [
+                    "happens",
+                    "低洼地块遭受集中水流冲刷"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "低洼地块遭受集中水流冲刷"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "incomplete-roster-evidence": {
+        "version": 1,
+        "id": 1407922903,
+        "kind": "ack",
+        "fields": {
+          "context": 9110,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "contains",
+                    "本次高处样区乙",
+                    "本次观察确认的倒伏幼苗"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "低洼地表积水导致植株失去支撑"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "低洼幼苗根部土壤更松散",
+                    "本次观察中的低洼幼苗倒伏"
+                  ],
+                  [
+                    "contains",
+                    "本次高处样区乙",
+                    "本次观察确认的倒伏幼苗"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "低洼幼苗根部土壤更松散"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "低洼地块遭受集中水流冲刷",
+                    "本次观察中的低洼幼苗倒伏"
+                  ],
+                  [
+                    "contains",
+                    "本次高处样区乙",
+                    "本次观察确认的倒伏幼苗"
+                  ],
+                  [
+                    "happens",
+                    "低洼地块遭受集中水流冲刷"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "低洼地块遭受集中水流冲刷"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "scope-refusal": {
+        "version": 1,
+        "id": 1073275128,
+        "kind": "error",
+        "fields": {
+          "context": 9110,
+          "detail": "domain-mismatch"
+        }
+      }
+    },
+    "11-13": {
+      "one-reason": {
+        "version": 1,
+        "id": 3987446878,
+        "kind": "ack",
+        "fields": {
+          "context": 9111,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "true",
+                "support": [
+                  "local-1",
+                  "local-2",
+                  "local-3",
+                  "local-4",
+                  "local-5",
+                  "local-6",
+                  "local-8"
+                ],
+                "bind": {
+                  "?reason": "油层清洗时未完全脱离"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "清洗用具转回油脂",
+                    "该杯洗后仍然有油的现象"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "清洗用具转回油脂"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "清洗完成后发生油污接触",
+                    "该杯洗后仍然有油的现象"
+                  ],
+                  [
+                    "happens",
+                    "清洗完成后发生油污接触"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "清洗完成后发生油污接触"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "multiple-reasons": {
+        "version": 1,
+        "id": 1739778976,
+        "kind": "ack",
+        "fields": {
+          "context": 9111,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "true",
+                "support": [
+                  "local-1",
+                  "local-2",
+                  "local-3",
+                  "local-4",
+                  "local-5",
+                  "local-6",
+                  "local-8"
+                ],
+                "bind": {
+                  "?reason": "油层清洗时未完全脱离"
+                }
+              },
+              {
+                "state": "true",
+                "support": [
+                  "local-1",
+                  "local-2",
+                  "local-3",
+                  "local-4",
+                  "local-5",
+                  "local-7",
+                  "local-9"
+                ],
+                "bind": {
+                  "?reason": "清洗用具转回油脂"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "清洗完成后发生油污接触",
+                    "该杯洗后仍然有油的现象"
+                  ],
+                  [
+                    "happens",
+                    "清洗完成后发生油污接触"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "清洗完成后发生油污接触"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "contested-reason": {
+        "version": 1,
+        "id": 2167932460,
+        "kind": "ack",
+        "fields": {
+          "context": 9111,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "both",
+                "support": [
+                  "local-1",
+                  "local-2",
+                  "local-3",
+                  "local-4",
+                  "local-5",
+                  "local-6",
+                  "local-8"
+                ],
+                "refute": [
+                  "local-9"
+                ],
+                "bind": {
+                  "?reason": "油层清洗时未完全脱离"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "清洗用具转回油脂",
+                    "该杯洗后仍然有油的现象"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "清洗用具转回油脂"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "清洗完成后发生油污接触",
+                    "该杯洗后仍然有油的现象"
+                  ],
+                  [
+                    "happens",
+                    "清洗完成后发生油污接触"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "清洗完成后发生油污接触"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "explicitly-ruled-out": {
+        "version": 1,
+        "id": 3210146512,
+        "kind": "ack",
+        "fields": {
+          "context": 9111,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "false",
+                "refute": [
+                  "local-8"
+                ],
+                "bind": {
+                  "?reason": "油层清洗时未完全脱离"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "清洗用具转回油脂",
+                    "该杯洗后仍然有油的现象"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "清洗用具转回油脂"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "清洗完成后发生油污接触",
+                    "该杯洗后仍然有油的现象"
+                  ],
+                  [
+                    "happens",
+                    "清洗完成后发生油污接触"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "清洗完成后发生油污接触"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "mere-sequence-or-association": {
+        "version": 1,
+        "id": 1655529771,
+        "kind": "ack",
+        "fields": {
+          "context": 9111,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "油层清洗时未完全脱离",
+                    "该杯洗后仍然有油的现象"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "油层清洗时未完全脱离"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "清洗用具转回油脂",
+                    "该杯洗后仍然有油的现象"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "清洗用具转回油脂"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "清洗完成后发生油污接触",
+                    "该杯洗后仍然有油的现象"
+                  ],
+                  [
+                    "happens",
+                    "清洗完成后发生油污接触"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "清洗完成后发生油污接触"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "wrong-relation": {
+        "version": 1,
+        "id": 1394196500,
+        "kind": "ack",
+        "fields": {
+          "context": 9111,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "油层清洗时未完全脱离",
+                    "该杯洗后仍然有油的现象"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "油层清洗时未完全脱离"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "清洗用具转回油脂",
+                    "该杯洗后仍然有油的现象"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "清洗用具转回油脂"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "清洗完成后发生油污接触",
+                    "该杯洗后仍然有油的现象"
+                  ],
+                  [
+                    "happens",
+                    "清洗完成后发生油污接触"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "清洗完成后发生油污接触"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "wrong-target": {
+        "version": 1,
+        "id": 2571426093,
+        "kind": "ack",
+        "fields": {
+          "context": 9111,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "油层清洗时未完全脱离",
+                    "该杯洗后仍然有油的现象"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "油层清洗时未完全脱离"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "清洗用具转回油脂",
+                    "该杯洗后仍然有油的现象"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "清洗用具转回油脂"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "清洗完成后发生油污接触",
+                    "该杯洗后仍然有油的现象"
+                  ],
+                  [
+                    "happens",
+                    "清洗完成后发生油污接触"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "清洗完成后发生油污接触"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "missing-qualifier": {
+        "version": 1,
+        "id": 1770399579,
+        "kind": "ack",
+        "fields": {
+          "context": 9111,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "covered_by",
+                    "所指杯子",
+                    "洗后观察到的油迹"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "油层清洗时未完全脱离"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "清洗用具转回油脂",
+                    "该杯洗后仍然有油的现象"
+                  ],
+                  [
+                    "covered_by",
+                    "所指杯子",
+                    "洗后观察到的油迹"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "清洗用具转回油脂"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "清洗完成后发生油污接触",
+                    "该杯洗后仍然有油的现象"
+                  ],
+                  [
+                    "covered_by",
+                    "所指杯子",
+                    "洗后观察到的油迹"
+                  ],
+                  [
+                    "happens",
+                    "清洗完成后发生油污接触"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "清洗完成后发生油污接触"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "evidence-absent": {
+        "version": 1,
+        "id": 2237327147,
+        "kind": "ack",
+        "fields": {
+          "context": 9111,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "before",
+                    "这次清洗",
+                    "该杯洗后仍然有油的现象"
+                  ],
+                  [
+                    "causes",
+                    "油层清洗时未完全脱离",
+                    "该杯洗后仍然有油的现象"
+                  ],
+                  [
+                    "covered_by",
+                    "所指杯子",
+                    "洗后观察到的油迹"
+                  ],
+                  [
+                    "happens",
+                    "油层清洗时未完全脱离"
+                  ],
+                  [
+                    "happens",
+                    "该杯洗后仍然有油的现象"
+                  ],
+                  [
+                    "happens",
+                    "这次清洗"
+                  ],
+                  [
+                    "patient_of",
+                    "所指杯子",
+                    "这次清洗"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "油层清洗时未完全脱离"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "before",
+                    "这次清洗",
+                    "该杯洗后仍然有油的现象"
+                  ],
+                  [
+                    "causes",
+                    "清洗用具转回油脂",
+                    "该杯洗后仍然有油的现象"
+                  ],
+                  [
+                    "covered_by",
+                    "所指杯子",
+                    "洗后观察到的油迹"
+                  ],
+                  [
+                    "happens",
+                    "清洗用具转回油脂"
+                  ],
+                  [
+                    "happens",
+                    "该杯洗后仍然有油的现象"
+                  ],
+                  [
+                    "happens",
+                    "这次清洗"
+                  ],
+                  [
+                    "patient_of",
+                    "所指杯子",
+                    "这次清洗"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "清洗用具转回油脂"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "before",
+                    "这次清洗",
+                    "该杯洗后仍然有油的现象"
+                  ],
+                  [
+                    "causes",
+                    "清洗完成后发生油污接触",
+                    "该杯洗后仍然有油的现象"
+                  ],
+                  [
+                    "covered_by",
+                    "所指杯子",
+                    "洗后观察到的油迹"
+                  ],
+                  [
+                    "happens",
+                    "清洗完成后发生油污接触"
+                  ],
+                  [
+                    "happens",
+                    "该杯洗后仍然有油的现象"
+                  ],
+                  [
+                    "happens",
+                    "这次清洗"
+                  ],
+                  [
+                    "patient_of",
+                    "所指杯子",
+                    "这次清洗"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "清洗完成后发生油污接触"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "cause-only-planned": {
+        "version": 1,
+        "id": 3783048100,
+        "kind": "ack",
+        "fields": {
+          "context": 9111,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "happens",
+                    "油层清洗时未完全脱离"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "油层清洗时未完全脱离"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "清洗用具转回油脂",
+                    "该杯洗后仍然有油的现象"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "清洗用具转回油脂"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "清洗完成后发生油污接触",
+                    "该杯洗后仍然有油的现象"
+                  ],
+                  [
+                    "happens",
+                    "清洗完成后发生油污接触"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "清洗完成后发生油污接触"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "scope-refusal": {
+        "version": 1,
+        "id": 3081246998,
+        "kind": "error",
+        "fields": {
+          "context": 9111,
+          "detail": "domain-mismatch"
+        }
+      }
+    },
+    "12-13": {
+      "one-reason": {
+        "version": 1,
+        "id": 3809986510,
+        "kind": "ack",
+        "fields": {
+          "context": 9112,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "true",
+                "support": [
+                  "local-1",
+                  "local-2",
+                  "local-3",
+                  "local-4",
+                  "local-5",
+                  "local-6",
+                  "local-7",
+                  "local-9"
+                ],
+                "bind": {
+                  "?reason": "夜间窗外出现活动"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "夜间固定喂食提醒",
+                    "受话人家猫的夜间叫声"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "夜间固定喂食提醒"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "作息改变使夜间活动增多",
+                    "受话人家猫的夜间叫声"
+                  ],
+                  [
+                    "happens",
+                    "作息改变使夜间活动增多"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "作息改变使夜间活动增多"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "multiple-reasons": {
+        "version": 1,
+        "id": 1047406195,
+        "kind": "ack",
+        "fields": {
+          "context": 9112,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "true",
+                "support": [
+                  "local-1",
+                  "local-2",
+                  "local-3",
+                  "local-4",
+                  "local-5",
+                  "local-6",
+                  "local-7",
+                  "local-9"
+                ],
+                "bind": {
+                  "?reason": "夜间窗外出现活动"
+                }
+              },
+              {
+                "state": "true",
+                "support": [
+                  "local-1",
+                  "local-10",
+                  "local-2",
+                  "local-3",
+                  "local-4",
+                  "local-5",
+                  "local-6",
+                  "local-8"
+                ],
+                "bind": {
+                  "?reason": "夜间固定喂食提醒"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "作息改变使夜间活动增多",
+                    "受话人家猫的夜间叫声"
+                  ],
+                  [
+                    "happens",
+                    "作息改变使夜间活动增多"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "作息改变使夜间活动增多"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "contested-reason": {
+        "version": 1,
+        "id": 223756341,
+        "kind": "ack",
+        "fields": {
+          "context": 9112,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "both",
+                "support": [
+                  "local-1",
+                  "local-2",
+                  "local-3",
+                  "local-4",
+                  "local-5",
+                  "local-6",
+                  "local-7",
+                  "local-9"
+                ],
+                "refute": [
+                  "local-10"
+                ],
+                "bind": {
+                  "?reason": "夜间窗外出现活动"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "夜间固定喂食提醒",
+                    "受话人家猫的夜间叫声"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "夜间固定喂食提醒"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "作息改变使夜间活动增多",
+                    "受话人家猫的夜间叫声"
+                  ],
+                  [
+                    "happens",
+                    "作息改变使夜间活动增多"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "作息改变使夜间活动增多"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "explicitly-ruled-out": {
+        "version": 1,
+        "id": 3412614971,
+        "kind": "ack",
+        "fields": {
+          "context": 9112,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "false",
+                "refute": [
+                  "local-9"
+                ],
+                "bind": {
+                  "?reason": "夜间窗外出现活动"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "夜间固定喂食提醒",
+                    "受话人家猫的夜间叫声"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "夜间固定喂食提醒"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "作息改变使夜间活动增多",
+                    "受话人家猫的夜间叫声"
+                  ],
+                  [
+                    "happens",
+                    "作息改变使夜间活动增多"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "作息改变使夜间活动增多"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "mere-sequence-or-association": {
+        "version": 1,
+        "id": 231773823,
+        "kind": "ack",
+        "fields": {
+          "context": 9112,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "夜间窗外出现活动",
+                    "受话人家猫的夜间叫声"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "夜间窗外出现活动"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "夜间固定喂食提醒",
+                    "受话人家猫的夜间叫声"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "夜间固定喂食提醒"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "作息改变使夜间活动增多",
+                    "受话人家猫的夜间叫声"
+                  ],
+                  [
+                    "happens",
+                    "作息改变使夜间活动增多"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "作息改变使夜间活动增多"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "wrong-relation": {
+        "version": 1,
+        "id": 3704900374,
+        "kind": "ack",
+        "fields": {
+          "context": 9112,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "夜间窗外出现活动",
+                    "受话人家猫的夜间叫声"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "夜间窗外出现活动"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "夜间固定喂食提醒",
+                    "受话人家猫的夜间叫声"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "夜间固定喂食提醒"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "作息改变使夜间活动增多",
+                    "受话人家猫的夜间叫声"
+                  ],
+                  [
+                    "happens",
+                    "作息改变使夜间活动增多"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "作息改变使夜间活动增多"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "wrong-target": {
+        "version": 1,
+        "id": 4049875210,
+        "kind": "ack",
+        "fields": {
+          "context": 9112,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "夜间窗外出现活动",
+                    "受话人家猫的夜间叫声"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "夜间窗外出现活动"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "夜间固定喂食提醒",
+                    "受话人家猫的夜间叫声"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "夜间固定喂食提醒"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "作息改变使夜间活动增多",
+                    "受话人家猫的夜间叫声"
+                  ],
+                  [
+                    "happens",
+                    "作息改变使夜间活动增多"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "作息改变使夜间活动增多"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "missing-qualifier": {
+        "version": 1,
+        "id": 2141261864,
+        "kind": "ack",
+        "fields": {
+          "context": 9112,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "instance_of",
+                    "受话人家猫的夜间叫声",
+                    "实际猫叫事件"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "夜间窗外出现活动"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "夜间固定喂食提醒",
+                    "受话人家猫的夜间叫声"
+                  ],
+                  [
+                    "instance_of",
+                    "受话人家猫的夜间叫声",
+                    "实际猫叫事件"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "夜间固定喂食提醒"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "作息改变使夜间活动增多",
+                    "受话人家猫的夜间叫声"
+                  ],
+                  [
+                    "happens",
+                    "作息改变使夜间活动增多"
+                  ],
+                  [
+                    "instance_of",
+                    "受话人家猫的夜间叫声",
+                    "实际猫叫事件"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "作息改变使夜间活动增多"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "evidence-absent": {
+        "version": 1,
+        "id": 1358150815,
+        "kind": "ack",
+        "fields": {
+          "context": 9112,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "agent_of",
+                    "受话人家的所指猫",
+                    "受话人家猫的夜间叫声"
+                  ],
+                  [
+                    "causes",
+                    "夜间窗外出现活动",
+                    "受话人家猫的夜间叫声"
+                  ],
+                  [
+                    "during",
+                    "受话人家猫的夜间叫声",
+                    "观察日程中的夜间"
+                  ],
+                  [
+                    "happens",
+                    "受话人家猫的夜间叫声"
+                  ],
+                  [
+                    "happens",
+                    "夜间窗外出现活动"
+                  ],
+                  [
+                    "happens",
+                    "该猫在上午观察窗的候选发声"
+                  ],
+                  [
+                    "happens",
+                    "该猫在下午观察窗的候选发声"
+                  ],
+                  [
+                    "instance_of",
+                    "受话人家猫的夜间叫声",
+                    "实际猫叫事件"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "夜间窗外出现活动"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "agent_of",
+                    "受话人家的所指猫",
+                    "受话人家猫的夜间叫声"
+                  ],
+                  [
+                    "causes",
+                    "夜间固定喂食提醒",
+                    "受话人家猫的夜间叫声"
+                  ],
+                  [
+                    "during",
+                    "受话人家猫的夜间叫声",
+                    "观察日程中的夜间"
+                  ],
+                  [
+                    "happens",
+                    "受话人家猫的夜间叫声"
+                  ],
+                  [
+                    "happens",
+                    "夜间固定喂食提醒"
+                  ],
+                  [
+                    "happens",
+                    "该猫在上午观察窗的候选发声"
+                  ],
+                  [
+                    "happens",
+                    "该猫在下午观察窗的候选发声"
+                  ],
+                  [
+                    "instance_of",
+                    "受话人家猫的夜间叫声",
+                    "实际猫叫事件"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "夜间固定喂食提醒"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "agent_of",
+                    "受话人家的所指猫",
+                    "受话人家猫的夜间叫声"
+                  ],
+                  [
+                    "causes",
+                    "作息改变使夜间活动增多",
+                    "受话人家猫的夜间叫声"
+                  ],
+                  [
+                    "during",
+                    "受话人家猫的夜间叫声",
+                    "观察日程中的夜间"
+                  ],
+                  [
+                    "happens",
+                    "作息改变使夜间活动增多"
+                  ],
+                  [
+                    "happens",
+                    "受话人家猫的夜间叫声"
+                  ],
+                  [
+                    "happens",
+                    "该猫在上午观察窗的候选发声"
+                  ],
+                  [
+                    "happens",
+                    "该猫在下午观察窗的候选发声"
+                  ],
+                  [
+                    "instance_of",
+                    "受话人家猫的夜间叫声",
+                    "实际猫叫事件"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "作息改变使夜间活动增多"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "cause-only-planned": {
+        "version": 1,
+        "id": 297634635,
+        "kind": "ack",
+        "fields": {
+          "context": 9112,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "happens",
+                    "夜间窗外出现活动"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "夜间窗外出现活动"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "夜间固定喂食提醒",
+                    "受话人家猫的夜间叫声"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "夜间固定喂食提醒"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "作息改变使夜间活动增多",
+                    "受话人家猫的夜间叫声"
+                  ],
+                  [
+                    "happens",
+                    "作息改变使夜间活动增多"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "作息改变使夜间活动增多"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "incomplete-roster-evidence": {
+        "version": 1,
+        "id": 1913497153,
+        "kind": "ack",
+        "fields": {
+          "context": 9112,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "happens",
+                    "该猫在下午观察窗的候选发声"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "夜间窗外出现活动"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "夜间固定喂食提醒",
+                    "受话人家猫的夜间叫声"
+                  ],
+                  [
+                    "happens",
+                    "该猫在下午观察窗的候选发声"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "夜间固定喂食提醒"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "causes",
+                    "作息改变使夜间活动增多",
+                    "受话人家猫的夜间叫声"
+                  ],
+                  [
+                    "happens",
+                    "作息改变使夜间活动增多"
+                  ],
+                  [
+                    "happens",
+                    "该猫在下午观察窗的候选发声"
+                  ]
+                ],
+                "bind": {
+                  "?reason": "作息改变使夜间活动增多"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "scope-refusal": {
+        "version": 1,
+        "id": 2158706618,
+        "kind": "error",
+        "fields": {
+          "context": 9112,
+          "detail": "domain-mismatch"
+        }
+      }
+    }
+  },
+  "command": "With PYTHONPATH=runs/language-dev77/installed, python runs/language-dev91/verify_reason.py --legacy"
+}

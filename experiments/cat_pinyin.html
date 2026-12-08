@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>猫猫小字典 · 发音册</title>
+<style>
+  @font-face { font-family: Cat; src: url('data:font/otf;base64,__FONT__'); }
+  * { box-sizing: border-box; }
+  body { margin: 0; color: #321d18; background: #f7edd9; font: 16px/1.55 "Microsoft YaHei", sans-serif; }
+  main { width: min(820px, 92vw); margin: 44px auto; }
+  h1, h2 { font-family: "Songti SC", SimSun, serif; }
+  h1 { font-size: clamp(32px, 8vw, 64px); margin: 0; color: #922f24; }
+  p { margin-top: 0; }
+  button, input { font: inherit; padding: .4rem .7rem; color: inherit; border: 1px solid #9d6652; border-radius: 4px; background: #fff9ed; }
+  button { cursor: pointer; }
+  button:hover { background: #f0d5b8; }
+  input, audio { width: 100%; margin: .4rem 0; }
+  #inventory { display: flex; flex-wrap: wrap; gap: .35rem; }
+  #results { list-style: none; padding: 0; }
+  li { border-top: 1px solid #bb9d80; padding: .5rem 0; display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: .65rem; }
+  .glyph { font: 2rem Cat; min-width: 2rem; }
+  small { display: block; overflow-wrap: anywhere; }
+  #player { position: sticky; top: 0; background: #f7edd9; padding: .4rem 0; border-bottom: 2px solid #922f24; }
+  #download { color: #922f24; }
+</style>
+<main>
+  <h1>猫猫小字典 · 发音册</h1>
+  <p>3,000 个字 · 91 个组合词</p>
+  <div id="player">
+    <span id="current">点一个音节或字条试听</span>
+    <audio controls aria-label="猫声播放器"></audio>
+    <a id="download" hidden>下载当前 WAV</a>
+  </div>
+  <h2>猫声拼音</h2>
+  <p>八组原速猫叫各有短读和全读，带「~」的是全读。每个字读三个音节，组合词按字连读。</p>
+  <div id="inventory"></div>
+  <h2>查字和词</h2>
+  <input id="query" type="search" aria-label="查字和词" placeholder="输入中文义项、字号、猫字或拼音">
+  <p id="count" role="status"></p>
+  <ul id="results"></ul>
+  <button id="more" hidden>显示更多</button>
+</main>
+<script>
+const {rows, clips, rate, gaps} = __DATA__;
+const voices = Object.fromEntries(Object.entries(clips).map(([key, value]) =>
+  [key, Uint8Array.from(atob(value), character => character.charCodeAt(0))]));
+const player = document.querySelector('audio');
+const download = document.querySelector('#download');
+let url;
+function makeWav(reading) {
+  const chunks = reading.split(' ').flatMap((word, group) =>
+    word.split('-').flatMap((part, index) =>
+      index || group ? [new Uint8Array(gaps[index ? 0 : 1]), voices[part]] : [voices[part]]));
+  const size = chunks.reduce((sum, chunk) => sum + chunk.length, 0);
+  const header = new DataView(new ArrayBuffer(44));
+  const tag = (offset, value) => [...value].forEach((c, i) => header.setUint8(offset + i, c.charCodeAt(0)));
+  tag(0, 'RIFF'); tag(8, 'WAVE'); tag(12, 'fmt '); tag(36, 'data');
+  [[4, size + 36], [16, 16], [24, rate], [28, rate * 2], [40, size]]
+    .forEach(([offset, value]) => header.setUint32(offset, value, true));
+  [[20, 1], [22, 1], [32, 2], [34, 16]]
+    .forEach(([offset, value]) => header.setUint16(offset, value, true));
+  return new Blob([header.buffer, ...chunks], {type: 'audio/wav'});
+}
+function play(label, reading) {
+  const next = URL.createObjectURL(makeWav(reading));
+  player.src = next;
+  download.href = next;
+  download.download = reading.replaceAll(' ', '_') + '.wav';
+  download.hidden = false;
+  document.querySelector('#current').textContent = label;
+  if (url) URL.revokeObjectURL(url);
+  url = next;
+  player.play().catch(() => {});
+}
+function button(label, action) {
+  const element = document.createElement('button');
+  element.textContent = label;
+  element.onclick = action;
+  return element;
+}
+const inventory = document.querySelector('#inventory');
+Object.keys(voices).forEach(reading => inventory.append(button(reading, () => play(reading, reading))));
+const query = document.querySelector('#query');
+const results = document.querySelector('#results');
+const more = document.querySelector('#more');
+let limit = 40;
+function search() {
+  const q = query.value.trim().toLowerCase();
+  const matches = rows.filter(([glyph, label, id, reading]) =>
+    label.includes(q) || glyph.includes(q) || id === q || reading.includes(q));
+  document.querySelector('#count').textContent = `找到 ${matches.length} 条`;
+  results.replaceChildren(...matches.slice(0, limit).map(([glyph, label, id, reading, seconds]) => {
+    const item = document.createElement('li');
+    const sign = document.createElement('span');
+    sign.className = 'glyph';
+    sign.textContent = glyph;
+    const text = document.createElement('div');
+    text.textContent = id ? id + ' · ' + label : label;
+    const caption = document.createElement('small');
+    caption.textContent = reading + ' · ' + seconds.toFixed(2) + ' 秒';
+    text.append(caption);
+    item.append(sign, text, button('试听', () => play(label + ' · ' + reading, reading)));
+    return item;
+  }));
+  more.hidden = matches.length <= limit;
+}
+query.oninput = () => { limit = 40; search(); };
+more.onclick = () => { limit += 40; search(); };
+search();
+</script>

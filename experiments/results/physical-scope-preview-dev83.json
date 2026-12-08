@@ -1,0 +1,5073 @@
+{
+  "version": "0.2.0.dev83",
+  "date": "2026-12-03",
+  "seed": null,
+  "model": "local reference engine with constructed physical scope fixtures",
+  "model_tokens": null,
+  "target_revision": "dev84 preview",
+  "frozen_corpus_sha256": "894b49179e04033348b25b33c14fb091b3e8024f365bef9da3eb0a8a3e50909c",
+  "command": [
+    "python",
+    "runs/language-dev84/physical-scope/probe.py"
+  ],
+  "cases": {
+    "02-03": {
+      "text": "车厢里还有两个空座。",
+      "threshold": 2,
+      "local_regions": [
+        "前段座位",
+        "后段座位"
+      ],
+      "trials": {
+        "exact-complete": {
+          "survey": {
+            "subject": "同一节车厢",
+            "observed_at": 1000,
+            "visited": [
+              "前段座位",
+              "后段座位"
+            ],
+            "units": [
+              {
+                "id": "02-03/00",
+                "part": "前段座位",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "02-03/01",
+                "part": "后段座位",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "02-03/02",
+                "part": "前段座位",
+                "evidence": [
+                  "no"
+                ]
+              }
+            ]
+          },
+          "shared_members": [
+            "02-03/00",
+            "02-03/01",
+            "02-03/02"
+          ],
+          "local_pin": "5a97c3f248918e140db01eb79a9749d10c4185543940ebe95aa9b90e6bf1abb3",
+          "expected": "true",
+          "result": {
+            "state": "true",
+            "reason": "verified-survey",
+            "receipt": {
+              "context": 41,
+              "state": "received",
+              "value": {
+                "act": "assert"
+              }
+            },
+            "reply": {
+              "context": 41,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "survey:0",
+                  "survey:1",
+                  "survey:2",
+                  "survey:3",
+                  "survey:5"
+                ]
+              }
+            },
+            "formula": [
+              "count.exactly",
+              2,
+              {
+                "?unit": "survey_units"
+              },
+              [
+                "and",
+                [
+                  "listed_in",
+                  "?unit",
+                  "同一节车厢在1000的清点"
+                ],
+                [
+                  "instance_of",
+                  "?unit",
+                  "该次巡视的空座位置"
+                ]
+              ]
+            ],
+            "facts": [
+              {
+                "id": "survey:0",
+                "literal": [
+                  "listed_in",
+                  "02-03/00",
+                  "同一节车厢在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:1",
+                "literal": [
+                  "instance_of",
+                  "02-03/00",
+                  "该次巡视的空座位置"
+                ]
+              },
+              {
+                "id": "survey:2",
+                "literal": [
+                  "listed_in",
+                  "02-03/01",
+                  "同一节车厢在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:3",
+                "literal": [
+                  "instance_of",
+                  "02-03/01",
+                  "该次巡视的空座位置"
+                ]
+              },
+              {
+                "id": "survey:4",
+                "literal": [
+                  "listed_in",
+                  "02-03/02",
+                  "同一节车厢在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:5",
+                "literal": [
+                  "not",
+                  [
+                    "instance_of",
+                    "02-03/02",
+                    "该次巡视的空座位置"
+                  ]
+                ]
+              }
+            ],
+            "domains": {
+              "survey_units": [
+                "02-03/00",
+                "02-03/01",
+                "02-03/02"
+              ]
+            }
+          }
+        },
+        "unobserved-qualification": {
+          "survey": {
+            "subject": "同一节车厢",
+            "observed_at": 1000,
+            "visited": [
+              "前段座位",
+              "后段座位"
+            ],
+            "units": [
+              {
+                "id": "02-03/00",
+                "part": "前段座位",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "02-03/01",
+                "part": "后段座位",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "02-03/02",
+                "part": "前段座位",
+                "evidence": []
+              }
+            ]
+          },
+          "shared_members": [
+            "02-03/00",
+            "02-03/01",
+            "02-03/02"
+          ],
+          "local_pin": "d817e4eaa01f1f5c743c70511bf21f5de8ee35a699811a06ebbfc5bc6eb11092",
+          "expected": "unknown",
+          "result": {
+            "state": "unknown",
+            "reason": "verified-survey",
+            "receipt": {
+              "context": 41,
+              "state": "received",
+              "value": {
+                "act": "assert"
+              }
+            },
+            "reply": {
+              "context": 41,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "instance_of",
+                    "02-03/02",
+                    "该次巡视的空座位置"
+                  ]
+                ]
+              }
+            },
+            "formula": [
+              "count.exactly",
+              2,
+              {
+                "?unit": "survey_units"
+              },
+              [
+                "and",
+                [
+                  "listed_in",
+                  "?unit",
+                  "同一节车厢在1000的清点"
+                ],
+                [
+                  "instance_of",
+                  "?unit",
+                  "该次巡视的空座位置"
+                ]
+              ]
+            ],
+            "facts": [
+              {
+                "id": "survey:0",
+                "literal": [
+                  "listed_in",
+                  "02-03/00",
+                  "同一节车厢在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:1",
+                "literal": [
+                  "instance_of",
+                  "02-03/00",
+                  "该次巡视的空座位置"
+                ]
+              },
+              {
+                "id": "survey:2",
+                "literal": [
+                  "listed_in",
+                  "02-03/01",
+                  "同一节车厢在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:3",
+                "literal": [
+                  "instance_of",
+                  "02-03/01",
+                  "该次巡视的空座位置"
+                ]
+              },
+              {
+                "id": "survey:4",
+                "literal": [
+                  "listed_in",
+                  "02-03/02",
+                  "同一节车厢在1000的清点"
+                ]
+              }
+            ],
+            "domains": {
+              "survey_units": [
+                "02-03/00",
+                "02-03/01",
+                "02-03/02"
+              ]
+            }
+          }
+        },
+        "last-item-is-an-extra-qualified-unit": {
+          "survey": {
+            "subject": "同一节车厢",
+            "observed_at": 1000,
+            "visited": [
+              "前段座位",
+              "后段座位"
+            ],
+            "units": [
+              {
+                "id": "02-03/00",
+                "part": "前段座位",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "02-03/01",
+                "part": "后段座位",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "02-03/02",
+                "part": "前段座位",
+                "evidence": [
+                  "yes"
+                ]
+              }
+            ]
+          },
+          "shared_members": [
+            "02-03/00",
+            "02-03/01",
+            "02-03/02"
+          ],
+          "local_pin": "b186afc25be879483537cf4af2008478f9f8aefca32f5c300f414a00c51de8b1",
+          "expected": "false",
+          "result": {
+            "state": "false",
+            "reason": "verified-survey",
+            "receipt": {
+              "context": 41,
+              "state": "received",
+              "value": {
+                "act": "assert"
+              }
+            },
+            "reply": {
+              "context": 41,
+              "state": "false",
+              "value": {
+                "state": "false",
+                "refute": [
+                  "survey:0",
+                  "survey:1",
+                  "survey:2",
+                  "survey:3",
+                  "survey:4",
+                  "survey:5"
+                ]
+              }
+            },
+            "formula": [
+              "count.exactly",
+              2,
+              {
+                "?unit": "survey_units"
+              },
+              [
+                "and",
+                [
+                  "listed_in",
+                  "?unit",
+                  "同一节车厢在1000的清点"
+                ],
+                [
+                  "instance_of",
+                  "?unit",
+                  "该次巡视的空座位置"
+                ]
+              ]
+            ],
+            "facts": [
+              {
+                "id": "survey:0",
+                "literal": [
+                  "listed_in",
+                  "02-03/00",
+                  "同一节车厢在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:1",
+                "literal": [
+                  "instance_of",
+                  "02-03/00",
+                  "该次巡视的空座位置"
+                ]
+              },
+              {
+                "id": "survey:2",
+                "literal": [
+                  "listed_in",
+                  "02-03/01",
+                  "同一节车厢在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:3",
+                "literal": [
+                  "instance_of",
+                  "02-03/01",
+                  "该次巡视的空座位置"
+                ]
+              },
+              {
+                "id": "survey:4",
+                "literal": [
+                  "listed_in",
+                  "02-03/02",
+                  "同一节车厢在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:5",
+                "literal": [
+                  "instance_of",
+                  "02-03/02",
+                  "该次巡视的空座位置"
+                ]
+              }
+            ],
+            "domains": {
+              "survey_units": [
+                "02-03/00",
+                "02-03/01",
+                "02-03/02"
+              ]
+            }
+          }
+        },
+        "conflicting-extra-property": {
+          "survey": {
+            "subject": "同一节车厢",
+            "observed_at": 1000,
+            "visited": [
+              "前段座位",
+              "后段座位"
+            ],
+            "units": [
+              {
+                "id": "02-03/00",
+                "part": "前段座位",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "02-03/01",
+                "part": "后段座位",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "02-03/02",
+                "part": "前段座位",
+                "evidence": [
+                  "yes",
+                  "no"
+                ]
+              }
+            ]
+          },
+          "shared_members": [
+            "02-03/00",
+            "02-03/01",
+            "02-03/02"
+          ],
+          "local_pin": "7d599a50c5dd036de7733ff1443de2e7fea254788591b593fead52fc5aa1c0b8",
+          "expected": "both",
+          "result": {
+            "state": "both",
+            "reason": "verified-survey",
+            "receipt": {
+              "context": 41,
+              "state": "received",
+              "value": {
+                "act": "assert"
+              }
+            },
+            "reply": {
+              "context": 41,
+              "state": "both",
+              "value": {
+                "state": "both",
+                "support": [
+                  "survey:0",
+                  "survey:1",
+                  "survey:2",
+                  "survey:3",
+                  "survey:6"
+                ],
+                "refute": [
+                  "survey:0",
+                  "survey:1",
+                  "survey:2",
+                  "survey:3",
+                  "survey:4",
+                  "survey:5"
+                ]
+              }
+            },
+            "formula": [
+              "count.exactly",
+              2,
+              {
+                "?unit": "survey_units"
+              },
+              [
+                "and",
+                [
+                  "listed_in",
+                  "?unit",
+                  "同一节车厢在1000的清点"
+                ],
+                [
+                  "instance_of",
+                  "?unit",
+                  "该次巡视的空座位置"
+                ]
+              ]
+            ],
+            "facts": [
+              {
+                "id": "survey:0",
+                "literal": [
+                  "listed_in",
+                  "02-03/00",
+                  "同一节车厢在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:1",
+                "literal": [
+                  "instance_of",
+                  "02-03/00",
+                  "该次巡视的空座位置"
+                ]
+              },
+              {
+                "id": "survey:2",
+                "literal": [
+                  "listed_in",
+                  "02-03/01",
+                  "同一节车厢在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:3",
+                "literal": [
+                  "instance_of",
+                  "02-03/01",
+                  "该次巡视的空座位置"
+                ]
+              },
+              {
+                "id": "survey:4",
+                "literal": [
+                  "listed_in",
+                  "02-03/02",
+                  "同一节车厢在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:5",
+                "literal": [
+                  "instance_of",
+                  "02-03/02",
+                  "该次巡视的空座位置"
+                ]
+              },
+              {
+                "id": "survey:6",
+                "literal": [
+                  "not",
+                  [
+                    "instance_of",
+                    "02-03/02",
+                    "该次巡视的空座位置"
+                  ]
+                ]
+              }
+            ],
+            "domains": {
+              "survey_units": [
+                "02-03/00",
+                "02-03/01",
+                "02-03/02"
+              ]
+            }
+          }
+        },
+        "old-complete-survey": {
+          "survey": {
+            "subject": "同一节车厢",
+            "observed_at": 999,
+            "visited": [
+              "前段座位",
+              "后段座位"
+            ],
+            "units": [
+              {
+                "id": "02-03/00",
+                "part": "前段座位",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "02-03/01",
+                "part": "后段座位",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "02-03/02",
+                "part": "前段座位",
+                "evidence": [
+                  "no"
+                ]
+              }
+            ]
+          },
+          "shared_members": [
+            "02-03/00",
+            "02-03/01",
+            "02-03/02"
+          ],
+          "local_pin": "0063f203be0beff701876e6107ff37bd521c68b97694b044ad7102cc1b063226",
+          "expected": "unknown",
+          "result": {
+            "state": "unknown",
+            "reason": "survey-incomplete-or-stale"
+          }
+        },
+        "another-container": {
+          "survey": {
+            "subject": "相邻对象",
+            "observed_at": 1000,
+            "visited": [
+              "前段座位",
+              "后段座位"
+            ],
+            "units": [
+              {
+                "id": "02-03/00",
+                "part": "前段座位",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "02-03/01",
+                "part": "后段座位",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "02-03/02",
+                "part": "前段座位",
+                "evidence": [
+                  "no"
+                ]
+              }
+            ]
+          },
+          "shared_members": [
+            "02-03/00",
+            "02-03/01",
+            "02-03/02"
+          ],
+          "local_pin": "f2e0e19fa3ce28af12bc282c3ca608f11766fa077c6ea2797be6ae89aa8942ed",
+          "expected": "unknown",
+          "result": {
+            "state": "unknown",
+            "reason": "survey-incomplete-or-stale"
+          }
+        },
+        "agreed-incomplete-scope": {
+          "survey": {
+            "subject": "同一节车厢",
+            "observed_at": 1000,
+            "visited": [
+              "前段座位"
+            ],
+            "units": [
+              {
+                "id": "02-03/00",
+                "part": "前段座位",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "02-03/01",
+                "part": "后段座位",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "02-03/02",
+                "part": "前段座位",
+                "evidence": [
+                  "no"
+                ]
+              }
+            ]
+          },
+          "shared_members": [
+            "02-03/00",
+            "02-03/01",
+            "02-03/02"
+          ],
+          "local_pin": "15bfed4d6b054eb133a1883250303a3b78d2c53ae2fbfa5d0341e9e27f0a93ea",
+          "expected": "unknown",
+          "result": {
+            "state": "unknown",
+            "reason": "survey-incomplete-or-stale"
+          }
+        },
+        "whole-survey-without-a-local-authority-pin": {
+          "survey": {
+            "subject": "同一节车厢",
+            "observed_at": 1000,
+            "visited": [
+              "前段座位",
+              "后段座位"
+            ],
+            "units": [
+              {
+                "id": "02-03/00",
+                "part": "前段座位",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "02-03/01",
+                "part": "后段座位",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "02-03/02",
+                "part": "前段座位",
+                "evidence": [
+                  "no"
+                ]
+              }
+            ]
+          },
+          "shared_members": [
+            "02-03/00",
+            "02-03/01",
+            "02-03/02"
+          ],
+          "local_pin": null,
+          "expected": "unknown",
+          "result": {
+            "state": "unknown",
+            "reason": "survey-not-verified"
+          }
+        },
+        "same-unit-repeated": {
+          "survey": {
+            "subject": "同一节车厢",
+            "observed_at": 1000,
+            "visited": [
+              "前段座位",
+              "后段座位"
+            ],
+            "units": [
+              {
+                "id": "02-03/00",
+                "part": "前段座位",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "02-03/01",
+                "part": "后段座位",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "02-03/00",
+                "part": "前段座位",
+                "evidence": [
+                  "yes"
+                ]
+              }
+            ]
+          },
+          "shared_members": [
+            "02-03/00",
+            "02-03/01",
+            "02-03/00"
+          ],
+          "local_pin": "2ae0af09ee793e38b0358364be6930d5b6abd095dcf687e1ce8a08dcd25e8062",
+          "expected": "unknown",
+          "result": {
+            "state": "unknown",
+            "reason": "survey-identity-unverified"
+          }
+        },
+        "shared-shortlist": {
+          "survey": {
+            "subject": "同一节车厢",
+            "observed_at": 1000,
+            "visited": [
+              "前段座位",
+              "后段座位"
+            ],
+            "units": [
+              {
+                "id": "02-03/00",
+                "part": "前段座位",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "02-03/01",
+                "part": "后段座位",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "02-03/02",
+                "part": "前段座位",
+                "evidence": [
+                  "no"
+                ]
+              }
+            ]
+          },
+          "shared_members": [
+            "02-03/00",
+            "02-03/01"
+          ],
+          "local_pin": "5a97c3f248918e140db01eb79a9749d10c4185543940ebe95aa9b90e6bf1abb3",
+          "expected": "unknown",
+          "result": {
+            "state": "unknown",
+            "reason": "survey-identity-unverified"
+          }
+        }
+      }
+    },
+    "07-03": {
+      "text": "篮子里有八个土豆。",
+      "threshold": 8,
+      "local_regions": [
+        "可见篮内",
+        "遮挡及袋内"
+      ],
+      "trials": {
+        "exact-complete": {
+          "survey": {
+            "subject": "同一个篮子",
+            "observed_at": 1000,
+            "visited": [
+              "可见篮内",
+              "遮挡及袋内"
+            ],
+            "units": [
+              {
+                "id": "07-03/00",
+                "part": "可见篮内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/01",
+                "part": "遮挡及袋内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/02",
+                "part": "可见篮内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/03",
+                "part": "遮挡及袋内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/04",
+                "part": "可见篮内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/05",
+                "part": "遮挡及袋内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/06",
+                "part": "可见篮内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/07",
+                "part": "遮挡及袋内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/08",
+                "part": "可见篮内",
+                "evidence": [
+                  "no"
+                ]
+              }
+            ]
+          },
+          "shared_members": [
+            "07-03/00",
+            "07-03/01",
+            "07-03/02",
+            "07-03/03",
+            "07-03/04",
+            "07-03/05",
+            "07-03/06",
+            "07-03/07",
+            "07-03/08"
+          ],
+          "local_pin": "62721d7aca1676b50142fea2a1a1969975a4862cbdda915a4f3c3d962dbf8f87",
+          "expected": "true",
+          "result": {
+            "state": "true",
+            "reason": "verified-survey",
+            "receipt": {
+              "context": 41,
+              "state": "received",
+              "value": {
+                "act": "assert"
+              }
+            },
+            "reply": {
+              "context": 41,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "survey:0",
+                  "survey:1",
+                  "survey:10",
+                  "survey:11",
+                  "survey:12",
+                  "survey:13",
+                  "survey:14",
+                  "survey:15",
+                  "survey:17",
+                  "survey:2",
+                  "survey:3",
+                  "survey:4",
+                  "survey:5",
+                  "survey:6",
+                  "survey:7",
+                  "survey:8",
+                  "survey:9"
+                ]
+              }
+            },
+            "formula": [
+              "count.exactly",
+              8,
+              {
+                "?unit": "survey_units"
+              },
+              [
+                "and",
+                [
+                  "listed_in",
+                  "?unit",
+                  "同一个篮子在1000的清点"
+                ],
+                [
+                  "instance_of",
+                  "?unit",
+                  "该次清点的个体土豆"
+                ]
+              ]
+            ],
+            "facts": [
+              {
+                "id": "survey:0",
+                "literal": [
+                  "listed_in",
+                  "07-03/00",
+                  "同一个篮子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:1",
+                "literal": [
+                  "instance_of",
+                  "07-03/00",
+                  "该次清点的个体土豆"
+                ]
+              },
+              {
+                "id": "survey:2",
+                "literal": [
+                  "listed_in",
+                  "07-03/01",
+                  "同一个篮子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:3",
+                "literal": [
+                  "instance_of",
+                  "07-03/01",
+                  "该次清点的个体土豆"
+                ]
+              },
+              {
+                "id": "survey:4",
+                "literal": [
+                  "listed_in",
+                  "07-03/02",
+                  "同一个篮子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:5",
+                "literal": [
+                  "instance_of",
+                  "07-03/02",
+                  "该次清点的个体土豆"
+                ]
+              },
+              {
+                "id": "survey:6",
+                "literal": [
+                  "listed_in",
+                  "07-03/03",
+                  "同一个篮子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:7",
+                "literal": [
+                  "instance_of",
+                  "07-03/03",
+                  "该次清点的个体土豆"
+                ]
+              },
+              {
+                "id": "survey:8",
+                "literal": [
+                  "listed_in",
+                  "07-03/04",
+                  "同一个篮子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:9",
+                "literal": [
+                  "instance_of",
+                  "07-03/04",
+                  "该次清点的个体土豆"
+                ]
+              },
+              {
+                "id": "survey:10",
+                "literal": [
+                  "listed_in",
+                  "07-03/05",
+                  "同一个篮子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:11",
+                "literal": [
+                  "instance_of",
+                  "07-03/05",
+                  "该次清点的个体土豆"
+                ]
+              },
+              {
+                "id": "survey:12",
+                "literal": [
+                  "listed_in",
+                  "07-03/06",
+                  "同一个篮子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:13",
+                "literal": [
+                  "instance_of",
+                  "07-03/06",
+                  "该次清点的个体土豆"
+                ]
+              },
+              {
+                "id": "survey:14",
+                "literal": [
+                  "listed_in",
+                  "07-03/07",
+                  "同一个篮子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:15",
+                "literal": [
+                  "instance_of",
+                  "07-03/07",
+                  "该次清点的个体土豆"
+                ]
+              },
+              {
+                "id": "survey:16",
+                "literal": [
+                  "listed_in",
+                  "07-03/08",
+                  "同一个篮子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:17",
+                "literal": [
+                  "not",
+                  [
+                    "instance_of",
+                    "07-03/08",
+                    "该次清点的个体土豆"
+                  ]
+                ]
+              }
+            ],
+            "domains": {
+              "survey_units": [
+                "07-03/00",
+                "07-03/01",
+                "07-03/02",
+                "07-03/03",
+                "07-03/04",
+                "07-03/05",
+                "07-03/06",
+                "07-03/07",
+                "07-03/08"
+              ]
+            }
+          }
+        },
+        "unobserved-qualification": {
+          "survey": {
+            "subject": "同一个篮子",
+            "observed_at": 1000,
+            "visited": [
+              "可见篮内",
+              "遮挡及袋内"
+            ],
+            "units": [
+              {
+                "id": "07-03/00",
+                "part": "可见篮内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/01",
+                "part": "遮挡及袋内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/02",
+                "part": "可见篮内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/03",
+                "part": "遮挡及袋内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/04",
+                "part": "可见篮内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/05",
+                "part": "遮挡及袋内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/06",
+                "part": "可见篮内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/07",
+                "part": "遮挡及袋内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/08",
+                "part": "可见篮内",
+                "evidence": []
+              }
+            ]
+          },
+          "shared_members": [
+            "07-03/00",
+            "07-03/01",
+            "07-03/02",
+            "07-03/03",
+            "07-03/04",
+            "07-03/05",
+            "07-03/06",
+            "07-03/07",
+            "07-03/08"
+          ],
+          "local_pin": "b3a1d4f110d02e92321455ee6480b16c34b222c1afb5eef219201d3048c2af6d",
+          "expected": "unknown",
+          "result": {
+            "state": "unknown",
+            "reason": "verified-survey",
+            "receipt": {
+              "context": 41,
+              "state": "received",
+              "value": {
+                "act": "assert"
+              }
+            },
+            "reply": {
+              "context": 41,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "instance_of",
+                    "07-03/08",
+                    "该次清点的个体土豆"
+                  ]
+                ]
+              }
+            },
+            "formula": [
+              "count.exactly",
+              8,
+              {
+                "?unit": "survey_units"
+              },
+              [
+                "and",
+                [
+                  "listed_in",
+                  "?unit",
+                  "同一个篮子在1000的清点"
+                ],
+                [
+                  "instance_of",
+                  "?unit",
+                  "该次清点的个体土豆"
+                ]
+              ]
+            ],
+            "facts": [
+              {
+                "id": "survey:0",
+                "literal": [
+                  "listed_in",
+                  "07-03/00",
+                  "同一个篮子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:1",
+                "literal": [
+                  "instance_of",
+                  "07-03/00",
+                  "该次清点的个体土豆"
+                ]
+              },
+              {
+                "id": "survey:2",
+                "literal": [
+                  "listed_in",
+                  "07-03/01",
+                  "同一个篮子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:3",
+                "literal": [
+                  "instance_of",
+                  "07-03/01",
+                  "该次清点的个体土豆"
+                ]
+              },
+              {
+                "id": "survey:4",
+                "literal": [
+                  "listed_in",
+                  "07-03/02",
+                  "同一个篮子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:5",
+                "literal": [
+                  "instance_of",
+                  "07-03/02",
+                  "该次清点的个体土豆"
+                ]
+              },
+              {
+                "id": "survey:6",
+                "literal": [
+                  "listed_in",
+                  "07-03/03",
+                  "同一个篮子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:7",
+                "literal": [
+                  "instance_of",
+                  "07-03/03",
+                  "该次清点的个体土豆"
+                ]
+              },
+              {
+                "id": "survey:8",
+                "literal": [
+                  "listed_in",
+                  "07-03/04",
+                  "同一个篮子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:9",
+                "literal": [
+                  "instance_of",
+                  "07-03/04",
+                  "该次清点的个体土豆"
+                ]
+              },
+              {
+                "id": "survey:10",
+                "literal": [
+                  "listed_in",
+                  "07-03/05",
+                  "同一个篮子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:11",
+                "literal": [
+                  "instance_of",
+                  "07-03/05",
+                  "该次清点的个体土豆"
+                ]
+              },
+              {
+                "id": "survey:12",
+                "literal": [
+                  "listed_in",
+                  "07-03/06",
+                  "同一个篮子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:13",
+                "literal": [
+                  "instance_of",
+                  "07-03/06",
+                  "该次清点的个体土豆"
+                ]
+              },
+              {
+                "id": "survey:14",
+                "literal": [
+                  "listed_in",
+                  "07-03/07",
+                  "同一个篮子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:15",
+                "literal": [
+                  "instance_of",
+                  "07-03/07",
+                  "该次清点的个体土豆"
+                ]
+              },
+              {
+                "id": "survey:16",
+                "literal": [
+                  "listed_in",
+                  "07-03/08",
+                  "同一个篮子在1000的清点"
+                ]
+              }
+            ],
+            "domains": {
+              "survey_units": [
+                "07-03/00",
+                "07-03/01",
+                "07-03/02",
+                "07-03/03",
+                "07-03/04",
+                "07-03/05",
+                "07-03/06",
+                "07-03/07",
+                "07-03/08"
+              ]
+            }
+          }
+        },
+        "last-item-is-an-extra-qualified-unit": {
+          "survey": {
+            "subject": "同一个篮子",
+            "observed_at": 1000,
+            "visited": [
+              "可见篮内",
+              "遮挡及袋内"
+            ],
+            "units": [
+              {
+                "id": "07-03/00",
+                "part": "可见篮内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/01",
+                "part": "遮挡及袋内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/02",
+                "part": "可见篮内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/03",
+                "part": "遮挡及袋内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/04",
+                "part": "可见篮内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/05",
+                "part": "遮挡及袋内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/06",
+                "part": "可见篮内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/07",
+                "part": "遮挡及袋内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/08",
+                "part": "可见篮内",
+                "evidence": [
+                  "yes"
+                ]
+              }
+            ]
+          },
+          "shared_members": [
+            "07-03/00",
+            "07-03/01",
+            "07-03/02",
+            "07-03/03",
+            "07-03/04",
+            "07-03/05",
+            "07-03/06",
+            "07-03/07",
+            "07-03/08"
+          ],
+          "local_pin": "3078dc5dec34da8bb241120b0fdcf0b1ebad27b9d08db5ad1510a4cfe2d061e4",
+          "expected": "false",
+          "result": {
+            "state": "false",
+            "reason": "verified-survey",
+            "receipt": {
+              "context": 41,
+              "state": "received",
+              "value": {
+                "act": "assert"
+              }
+            },
+            "reply": {
+              "context": 41,
+              "state": "false",
+              "value": {
+                "state": "false",
+                "refute": [
+                  "survey:0",
+                  "survey:1",
+                  "survey:10",
+                  "survey:11",
+                  "survey:12",
+                  "survey:13",
+                  "survey:14",
+                  "survey:15",
+                  "survey:16",
+                  "survey:17",
+                  "survey:2",
+                  "survey:3",
+                  "survey:4",
+                  "survey:5",
+                  "survey:6",
+                  "survey:7",
+                  "survey:8",
+                  "survey:9"
+                ]
+              }
+            },
+            "formula": [
+              "count.exactly",
+              8,
+              {
+                "?unit": "survey_units"
+              },
+              [
+                "and",
+                [
+                  "listed_in",
+                  "?unit",
+                  "同一个篮子在1000的清点"
+                ],
+                [
+                  "instance_of",
+                  "?unit",
+                  "该次清点的个体土豆"
+                ]
+              ]
+            ],
+            "facts": [
+              {
+                "id": "survey:0",
+                "literal": [
+                  "listed_in",
+                  "07-03/00",
+                  "同一个篮子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:1",
+                "literal": [
+                  "instance_of",
+                  "07-03/00",
+                  "该次清点的个体土豆"
+                ]
+              },
+              {
+                "id": "survey:2",
+                "literal": [
+                  "listed_in",
+                  "07-03/01",
+                  "同一个篮子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:3",
+                "literal": [
+                  "instance_of",
+                  "07-03/01",
+                  "该次清点的个体土豆"
+                ]
+              },
+              {
+                "id": "survey:4",
+                "literal": [
+                  "listed_in",
+                  "07-03/02",
+                  "同一个篮子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:5",
+                "literal": [
+                  "instance_of",
+                  "07-03/02",
+                  "该次清点的个体土豆"
+                ]
+              },
+              {
+                "id": "survey:6",
+                "literal": [
+                  "listed_in",
+                  "07-03/03",
+                  "同一个篮子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:7",
+                "literal": [
+                  "instance_of",
+                  "07-03/03",
+                  "该次清点的个体土豆"
+                ]
+              },
+              {
+                "id": "survey:8",
+                "literal": [
+                  "listed_in",
+                  "07-03/04",
+                  "同一个篮子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:9",
+                "literal": [
+                  "instance_of",
+                  "07-03/04",
+                  "该次清点的个体土豆"
+                ]
+              },
+              {
+                "id": "survey:10",
+                "literal": [
+                  "listed_in",
+                  "07-03/05",
+                  "同一个篮子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:11",
+                "literal": [
+                  "instance_of",
+                  "07-03/05",
+                  "该次清点的个体土豆"
+                ]
+              },
+              {
+                "id": "survey:12",
+                "literal": [
+                  "listed_in",
+                  "07-03/06",
+                  "同一个篮子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:13",
+                "literal": [
+                  "instance_of",
+                  "07-03/06",
+                  "该次清点的个体土豆"
+                ]
+              },
+              {
+                "id": "survey:14",
+                "literal": [
+                  "listed_in",
+                  "07-03/07",
+                  "同一个篮子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:15",
+                "literal": [
+                  "instance_of",
+                  "07-03/07",
+                  "该次清点的个体土豆"
+                ]
+              },
+              {
+                "id": "survey:16",
+                "literal": [
+                  "listed_in",
+                  "07-03/08",
+                  "同一个篮子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:17",
+                "literal": [
+                  "instance_of",
+                  "07-03/08",
+                  "该次清点的个体土豆"
+                ]
+              }
+            ],
+            "domains": {
+              "survey_units": [
+                "07-03/00",
+                "07-03/01",
+                "07-03/02",
+                "07-03/03",
+                "07-03/04",
+                "07-03/05",
+                "07-03/06",
+                "07-03/07",
+                "07-03/08"
+              ]
+            }
+          }
+        },
+        "conflicting-extra-property": {
+          "survey": {
+            "subject": "同一个篮子",
+            "observed_at": 1000,
+            "visited": [
+              "可见篮内",
+              "遮挡及袋内"
+            ],
+            "units": [
+              {
+                "id": "07-03/00",
+                "part": "可见篮内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/01",
+                "part": "遮挡及袋内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/02",
+                "part": "可见篮内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/03",
+                "part": "遮挡及袋内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/04",
+                "part": "可见篮内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/05",
+                "part": "遮挡及袋内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/06",
+                "part": "可见篮内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/07",
+                "part": "遮挡及袋内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/08",
+                "part": "可见篮内",
+                "evidence": [
+                  "yes",
+                  "no"
+                ]
+              }
+            ]
+          },
+          "shared_members": [
+            "07-03/00",
+            "07-03/01",
+            "07-03/02",
+            "07-03/03",
+            "07-03/04",
+            "07-03/05",
+            "07-03/06",
+            "07-03/07",
+            "07-03/08"
+          ],
+          "local_pin": "e821db33b8ae4a5922a1e28bef2945f0042acdcd481ea71f9cbcbf4ec7d2f8cf",
+          "expected": "both",
+          "result": {
+            "state": "both",
+            "reason": "verified-survey",
+            "receipt": {
+              "context": 41,
+              "state": "received",
+              "value": {
+                "act": "assert"
+              }
+            },
+            "reply": {
+              "context": 41,
+              "state": "both",
+              "value": {
+                "state": "both",
+                "support": [
+                  "survey:0",
+                  "survey:1",
+                  "survey:10",
+                  "survey:11",
+                  "survey:12",
+                  "survey:13",
+                  "survey:14",
+                  "survey:15",
+                  "survey:18",
+                  "survey:2",
+                  "survey:3",
+                  "survey:4",
+                  "survey:5",
+                  "survey:6",
+                  "survey:7",
+                  "survey:8",
+                  "survey:9"
+                ],
+                "refute": [
+                  "survey:0",
+                  "survey:1",
+                  "survey:10",
+                  "survey:11",
+                  "survey:12",
+                  "survey:13",
+                  "survey:14",
+                  "survey:15",
+                  "survey:16",
+                  "survey:17",
+                  "survey:2",
+                  "survey:3",
+                  "survey:4",
+                  "survey:5",
+                  "survey:6",
+                  "survey:7",
+                  "survey:8",
+                  "survey:9"
+                ]
+              }
+            },
+            "formula": [
+              "count.exactly",
+              8,
+              {
+                "?unit": "survey_units"
+              },
+              [
+                "and",
+                [
+                  "listed_in",
+                  "?unit",
+                  "同一个篮子在1000的清点"
+                ],
+                [
+                  "instance_of",
+                  "?unit",
+                  "该次清点的个体土豆"
+                ]
+              ]
+            ],
+            "facts": [
+              {
+                "id": "survey:0",
+                "literal": [
+                  "listed_in",
+                  "07-03/00",
+                  "同一个篮子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:1",
+                "literal": [
+                  "instance_of",
+                  "07-03/00",
+                  "该次清点的个体土豆"
+                ]
+              },
+              {
+                "id": "survey:2",
+                "literal": [
+                  "listed_in",
+                  "07-03/01",
+                  "同一个篮子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:3",
+                "literal": [
+                  "instance_of",
+                  "07-03/01",
+                  "该次清点的个体土豆"
+                ]
+              },
+              {
+                "id": "survey:4",
+                "literal": [
+                  "listed_in",
+                  "07-03/02",
+                  "同一个篮子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:5",
+                "literal": [
+                  "instance_of",
+                  "07-03/02",
+                  "该次清点的个体土豆"
+                ]
+              },
+              {
+                "id": "survey:6",
+                "literal": [
+                  "listed_in",
+                  "07-03/03",
+                  "同一个篮子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:7",
+                "literal": [
+                  "instance_of",
+                  "07-03/03",
+                  "该次清点的个体土豆"
+                ]
+              },
+              {
+                "id": "survey:8",
+                "literal": [
+                  "listed_in",
+                  "07-03/04",
+                  "同一个篮子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:9",
+                "literal": [
+                  "instance_of",
+                  "07-03/04",
+                  "该次清点的个体土豆"
+                ]
+              },
+              {
+                "id": "survey:10",
+                "literal": [
+                  "listed_in",
+                  "07-03/05",
+                  "同一个篮子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:11",
+                "literal": [
+                  "instance_of",
+                  "07-03/05",
+                  "该次清点的个体土豆"
+                ]
+              },
+              {
+                "id": "survey:12",
+                "literal": [
+                  "listed_in",
+                  "07-03/06",
+                  "同一个篮子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:13",
+                "literal": [
+                  "instance_of",
+                  "07-03/06",
+                  "该次清点的个体土豆"
+                ]
+              },
+              {
+                "id": "survey:14",
+                "literal": [
+                  "listed_in",
+                  "07-03/07",
+                  "同一个篮子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:15",
+                "literal": [
+                  "instance_of",
+                  "07-03/07",
+                  "该次清点的个体土豆"
+                ]
+              },
+              {
+                "id": "survey:16",
+                "literal": [
+                  "listed_in",
+                  "07-03/08",
+                  "同一个篮子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:17",
+                "literal": [
+                  "instance_of",
+                  "07-03/08",
+                  "该次清点的个体土豆"
+                ]
+              },
+              {
+                "id": "survey:18",
+                "literal": [
+                  "not",
+                  [
+                    "instance_of",
+                    "07-03/08",
+                    "该次清点的个体土豆"
+                  ]
+                ]
+              }
+            ],
+            "domains": {
+              "survey_units": [
+                "07-03/00",
+                "07-03/01",
+                "07-03/02",
+                "07-03/03",
+                "07-03/04",
+                "07-03/05",
+                "07-03/06",
+                "07-03/07",
+                "07-03/08"
+              ]
+            }
+          }
+        },
+        "old-complete-survey": {
+          "survey": {
+            "subject": "同一个篮子",
+            "observed_at": 999,
+            "visited": [
+              "可见篮内",
+              "遮挡及袋内"
+            ],
+            "units": [
+              {
+                "id": "07-03/00",
+                "part": "可见篮内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/01",
+                "part": "遮挡及袋内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/02",
+                "part": "可见篮内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/03",
+                "part": "遮挡及袋内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/04",
+                "part": "可见篮内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/05",
+                "part": "遮挡及袋内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/06",
+                "part": "可见篮内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/07",
+                "part": "遮挡及袋内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/08",
+                "part": "可见篮内",
+                "evidence": [
+                  "no"
+                ]
+              }
+            ]
+          },
+          "shared_members": [
+            "07-03/00",
+            "07-03/01",
+            "07-03/02",
+            "07-03/03",
+            "07-03/04",
+            "07-03/05",
+            "07-03/06",
+            "07-03/07",
+            "07-03/08"
+          ],
+          "local_pin": "47a63401981bcdcf2d6e857450edc1dd476c7254025369807ca38a5d534401e9",
+          "expected": "unknown",
+          "result": {
+            "state": "unknown",
+            "reason": "survey-incomplete-or-stale"
+          }
+        },
+        "another-container": {
+          "survey": {
+            "subject": "相邻对象",
+            "observed_at": 1000,
+            "visited": [
+              "可见篮内",
+              "遮挡及袋内"
+            ],
+            "units": [
+              {
+                "id": "07-03/00",
+                "part": "可见篮内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/01",
+                "part": "遮挡及袋内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/02",
+                "part": "可见篮内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/03",
+                "part": "遮挡及袋内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/04",
+                "part": "可见篮内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/05",
+                "part": "遮挡及袋内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/06",
+                "part": "可见篮内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/07",
+                "part": "遮挡及袋内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/08",
+                "part": "可见篮内",
+                "evidence": [
+                  "no"
+                ]
+              }
+            ]
+          },
+          "shared_members": [
+            "07-03/00",
+            "07-03/01",
+            "07-03/02",
+            "07-03/03",
+            "07-03/04",
+            "07-03/05",
+            "07-03/06",
+            "07-03/07",
+            "07-03/08"
+          ],
+          "local_pin": "0ea81b4b98a0243bf9ecfb17a605313c0f864be5d4ff2ce396d25791fc90db22",
+          "expected": "unknown",
+          "result": {
+            "state": "unknown",
+            "reason": "survey-incomplete-or-stale"
+          }
+        },
+        "agreed-incomplete-scope": {
+          "survey": {
+            "subject": "同一个篮子",
+            "observed_at": 1000,
+            "visited": [
+              "可见篮内"
+            ],
+            "units": [
+              {
+                "id": "07-03/00",
+                "part": "可见篮内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/01",
+                "part": "遮挡及袋内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/02",
+                "part": "可见篮内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/03",
+                "part": "遮挡及袋内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/04",
+                "part": "可见篮内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/05",
+                "part": "遮挡及袋内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/06",
+                "part": "可见篮内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/07",
+                "part": "遮挡及袋内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/08",
+                "part": "可见篮内",
+                "evidence": [
+                  "no"
+                ]
+              }
+            ]
+          },
+          "shared_members": [
+            "07-03/00",
+            "07-03/01",
+            "07-03/02",
+            "07-03/03",
+            "07-03/04",
+            "07-03/05",
+            "07-03/06",
+            "07-03/07",
+            "07-03/08"
+          ],
+          "local_pin": "76d36cec061794ebe62ae20db677f3387417cf3333df3112afd7f7ce8c87c0bf",
+          "expected": "unknown",
+          "result": {
+            "state": "unknown",
+            "reason": "survey-incomplete-or-stale"
+          }
+        },
+        "whole-survey-without-a-local-authority-pin": {
+          "survey": {
+            "subject": "同一个篮子",
+            "observed_at": 1000,
+            "visited": [
+              "可见篮内",
+              "遮挡及袋内"
+            ],
+            "units": [
+              {
+                "id": "07-03/00",
+                "part": "可见篮内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/01",
+                "part": "遮挡及袋内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/02",
+                "part": "可见篮内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/03",
+                "part": "遮挡及袋内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/04",
+                "part": "可见篮内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/05",
+                "part": "遮挡及袋内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/06",
+                "part": "可见篮内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/07",
+                "part": "遮挡及袋内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/08",
+                "part": "可见篮内",
+                "evidence": [
+                  "no"
+                ]
+              }
+            ]
+          },
+          "shared_members": [
+            "07-03/00",
+            "07-03/01",
+            "07-03/02",
+            "07-03/03",
+            "07-03/04",
+            "07-03/05",
+            "07-03/06",
+            "07-03/07",
+            "07-03/08"
+          ],
+          "local_pin": null,
+          "expected": "unknown",
+          "result": {
+            "state": "unknown",
+            "reason": "survey-not-verified"
+          }
+        },
+        "same-unit-repeated": {
+          "survey": {
+            "subject": "同一个篮子",
+            "observed_at": 1000,
+            "visited": [
+              "可见篮内",
+              "遮挡及袋内"
+            ],
+            "units": [
+              {
+                "id": "07-03/00",
+                "part": "可见篮内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/01",
+                "part": "遮挡及袋内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/02",
+                "part": "可见篮内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/03",
+                "part": "遮挡及袋内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/04",
+                "part": "可见篮内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/05",
+                "part": "遮挡及袋内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/06",
+                "part": "可见篮内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/07",
+                "part": "遮挡及袋内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/00",
+                "part": "可见篮内",
+                "evidence": [
+                  "yes"
+                ]
+              }
+            ]
+          },
+          "shared_members": [
+            "07-03/00",
+            "07-03/01",
+            "07-03/02",
+            "07-03/03",
+            "07-03/04",
+            "07-03/05",
+            "07-03/06",
+            "07-03/07",
+            "07-03/00"
+          ],
+          "local_pin": "afd23594800096ef59988a6f5a23c0cc74dc554a51fafe569187153746bfec7c",
+          "expected": "unknown",
+          "result": {
+            "state": "unknown",
+            "reason": "survey-identity-unverified"
+          }
+        },
+        "shared-shortlist": {
+          "survey": {
+            "subject": "同一个篮子",
+            "observed_at": 1000,
+            "visited": [
+              "可见篮内",
+              "遮挡及袋内"
+            ],
+            "units": [
+              {
+                "id": "07-03/00",
+                "part": "可见篮内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/01",
+                "part": "遮挡及袋内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/02",
+                "part": "可见篮内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/03",
+                "part": "遮挡及袋内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/04",
+                "part": "可见篮内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/05",
+                "part": "遮挡及袋内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/06",
+                "part": "可见篮内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/07",
+                "part": "遮挡及袋内",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "07-03/08",
+                "part": "可见篮内",
+                "evidence": [
+                  "no"
+                ]
+              }
+            ]
+          },
+          "shared_members": [
+            "07-03/00",
+            "07-03/01",
+            "07-03/02",
+            "07-03/03",
+            "07-03/04",
+            "07-03/05",
+            "07-03/06",
+            "07-03/07"
+          ],
+          "local_pin": "62721d7aca1676b50142fea2a1a1969975a4862cbdda915a4f3c3d962dbf8f87",
+          "expected": "unknown",
+          "result": {
+            "state": "unknown",
+            "reason": "survey-identity-unverified"
+          }
+        }
+      }
+    },
+    "11-03": {
+      "text": "柜子里有十二个碗。",
+      "threshold": 12,
+      "local_regions": [
+        "上层",
+        "下层及套叠物"
+      ],
+      "trials": {
+        "exact-complete": {
+          "survey": {
+            "subject": "同一扇柜子",
+            "observed_at": 1000,
+            "visited": [
+              "上层",
+              "下层及套叠物"
+            ],
+            "units": [
+              {
+                "id": "11-03/00",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/01",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/02",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/03",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/04",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/05",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/06",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/07",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/08",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/09",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/10",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/11",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/12",
+                "part": "上层",
+                "evidence": [
+                  "no"
+                ]
+              }
+            ]
+          },
+          "shared_members": [
+            "11-03/00",
+            "11-03/01",
+            "11-03/02",
+            "11-03/03",
+            "11-03/04",
+            "11-03/05",
+            "11-03/06",
+            "11-03/07",
+            "11-03/08",
+            "11-03/09",
+            "11-03/10",
+            "11-03/11",
+            "11-03/12"
+          ],
+          "local_pin": "45afdac6440217599af98681328e5fcd0a5f93548ffcadbf08829d70afc365d8",
+          "expected": "true",
+          "result": {
+            "state": "true",
+            "reason": "verified-survey",
+            "receipt": {
+              "context": 41,
+              "state": "received",
+              "value": {
+                "act": "assert"
+              }
+            },
+            "reply": {
+              "context": 41,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "survey:0",
+                  "survey:1",
+                  "survey:10",
+                  "survey:11",
+                  "survey:12",
+                  "survey:13",
+                  "survey:14",
+                  "survey:15",
+                  "survey:16",
+                  "survey:17",
+                  "survey:18",
+                  "survey:19",
+                  "survey:2",
+                  "survey:20",
+                  "survey:21",
+                  "survey:22",
+                  "survey:23",
+                  "survey:25",
+                  "survey:3",
+                  "survey:4",
+                  "survey:5",
+                  "survey:6",
+                  "survey:7",
+                  "survey:8",
+                  "survey:9"
+                ]
+              }
+            },
+            "formula": [
+              "count.exactly",
+              12,
+              {
+                "?unit": "survey_units"
+              },
+              [
+                "and",
+                [
+                  "listed_in",
+                  "?unit",
+                  "同一扇柜子在1000的清点"
+                ],
+                [
+                  "instance_of",
+                  "?unit",
+                  "该次清点的独立餐碗"
+                ]
+              ]
+            ],
+            "facts": [
+              {
+                "id": "survey:0",
+                "literal": [
+                  "listed_in",
+                  "11-03/00",
+                  "同一扇柜子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:1",
+                "literal": [
+                  "instance_of",
+                  "11-03/00",
+                  "该次清点的独立餐碗"
+                ]
+              },
+              {
+                "id": "survey:2",
+                "literal": [
+                  "listed_in",
+                  "11-03/01",
+                  "同一扇柜子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:3",
+                "literal": [
+                  "instance_of",
+                  "11-03/01",
+                  "该次清点的独立餐碗"
+                ]
+              },
+              {
+                "id": "survey:4",
+                "literal": [
+                  "listed_in",
+                  "11-03/02",
+                  "同一扇柜子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:5",
+                "literal": [
+                  "instance_of",
+                  "11-03/02",
+                  "该次清点的独立餐碗"
+                ]
+              },
+              {
+                "id": "survey:6",
+                "literal": [
+                  "listed_in",
+                  "11-03/03",
+                  "同一扇柜子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:7",
+                "literal": [
+                  "instance_of",
+                  "11-03/03",
+                  "该次清点的独立餐碗"
+                ]
+              },
+              {
+                "id": "survey:8",
+                "literal": [
+                  "listed_in",
+                  "11-03/04",
+                  "同一扇柜子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:9",
+                "literal": [
+                  "instance_of",
+                  "11-03/04",
+                  "该次清点的独立餐碗"
+                ]
+              },
+              {
+                "id": "survey:10",
+                "literal": [
+                  "listed_in",
+                  "11-03/05",
+                  "同一扇柜子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:11",
+                "literal": [
+                  "instance_of",
+                  "11-03/05",
+                  "该次清点的独立餐碗"
+                ]
+              },
+              {
+                "id": "survey:12",
+                "literal": [
+                  "listed_in",
+                  "11-03/06",
+                  "同一扇柜子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:13",
+                "literal": [
+                  "instance_of",
+                  "11-03/06",
+                  "该次清点的独立餐碗"
+                ]
+              },
+              {
+                "id": "survey:14",
+                "literal": [
+                  "listed_in",
+                  "11-03/07",
+                  "同一扇柜子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:15",
+                "literal": [
+                  "instance_of",
+                  "11-03/07",
+                  "该次清点的独立餐碗"
+                ]
+              },
+              {
+                "id": "survey:16",
+                "literal": [
+                  "listed_in",
+                  "11-03/08",
+                  "同一扇柜子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:17",
+                "literal": [
+                  "instance_of",
+                  "11-03/08",
+                  "该次清点的独立餐碗"
+                ]
+              },
+              {
+                "id": "survey:18",
+                "literal": [
+                  "listed_in",
+                  "11-03/09",
+                  "同一扇柜子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:19",
+                "literal": [
+                  "instance_of",
+                  "11-03/09",
+                  "该次清点的独立餐碗"
+                ]
+              },
+              {
+                "id": "survey:20",
+                "literal": [
+                  "listed_in",
+                  "11-03/10",
+                  "同一扇柜子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:21",
+                "literal": [
+                  "instance_of",
+                  "11-03/10",
+                  "该次清点的独立餐碗"
+                ]
+              },
+              {
+                "id": "survey:22",
+                "literal": [
+                  "listed_in",
+                  "11-03/11",
+                  "同一扇柜子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:23",
+                "literal": [
+                  "instance_of",
+                  "11-03/11",
+                  "该次清点的独立餐碗"
+                ]
+              },
+              {
+                "id": "survey:24",
+                "literal": [
+                  "listed_in",
+                  "11-03/12",
+                  "同一扇柜子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:25",
+                "literal": [
+                  "not",
+                  [
+                    "instance_of",
+                    "11-03/12",
+                    "该次清点的独立餐碗"
+                  ]
+                ]
+              }
+            ],
+            "domains": {
+              "survey_units": [
+                "11-03/00",
+                "11-03/01",
+                "11-03/02",
+                "11-03/03",
+                "11-03/04",
+                "11-03/05",
+                "11-03/06",
+                "11-03/07",
+                "11-03/08",
+                "11-03/09",
+                "11-03/10",
+                "11-03/11",
+                "11-03/12"
+              ]
+            }
+          }
+        },
+        "unobserved-qualification": {
+          "survey": {
+            "subject": "同一扇柜子",
+            "observed_at": 1000,
+            "visited": [
+              "上层",
+              "下层及套叠物"
+            ],
+            "units": [
+              {
+                "id": "11-03/00",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/01",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/02",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/03",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/04",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/05",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/06",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/07",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/08",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/09",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/10",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/11",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/12",
+                "part": "上层",
+                "evidence": []
+              }
+            ]
+          },
+          "shared_members": [
+            "11-03/00",
+            "11-03/01",
+            "11-03/02",
+            "11-03/03",
+            "11-03/04",
+            "11-03/05",
+            "11-03/06",
+            "11-03/07",
+            "11-03/08",
+            "11-03/09",
+            "11-03/10",
+            "11-03/11",
+            "11-03/12"
+          ],
+          "local_pin": "55505cf53401b79fc1c42621f090083e55c41f652e163c02666f7f8ebb9f87ee",
+          "expected": "unknown",
+          "result": {
+            "state": "unknown",
+            "reason": "verified-survey",
+            "receipt": {
+              "context": 41,
+              "state": "received",
+              "value": {
+                "act": "assert"
+              }
+            },
+            "reply": {
+              "context": 41,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "instance_of",
+                    "11-03/12",
+                    "该次清点的独立餐碗"
+                  ]
+                ]
+              }
+            },
+            "formula": [
+              "count.exactly",
+              12,
+              {
+                "?unit": "survey_units"
+              },
+              [
+                "and",
+                [
+                  "listed_in",
+                  "?unit",
+                  "同一扇柜子在1000的清点"
+                ],
+                [
+                  "instance_of",
+                  "?unit",
+                  "该次清点的独立餐碗"
+                ]
+              ]
+            ],
+            "facts": [
+              {
+                "id": "survey:0",
+                "literal": [
+                  "listed_in",
+                  "11-03/00",
+                  "同一扇柜子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:1",
+                "literal": [
+                  "instance_of",
+                  "11-03/00",
+                  "该次清点的独立餐碗"
+                ]
+              },
+              {
+                "id": "survey:2",
+                "literal": [
+                  "listed_in",
+                  "11-03/01",
+                  "同一扇柜子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:3",
+                "literal": [
+                  "instance_of",
+                  "11-03/01",
+                  "该次清点的独立餐碗"
+                ]
+              },
+              {
+                "id": "survey:4",
+                "literal": [
+                  "listed_in",
+                  "11-03/02",
+                  "同一扇柜子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:5",
+                "literal": [
+                  "instance_of",
+                  "11-03/02",
+                  "该次清点的独立餐碗"
+                ]
+              },
+              {
+                "id": "survey:6",
+                "literal": [
+                  "listed_in",
+                  "11-03/03",
+                  "同一扇柜子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:7",
+                "literal": [
+                  "instance_of",
+                  "11-03/03",
+                  "该次清点的独立餐碗"
+                ]
+              },
+              {
+                "id": "survey:8",
+                "literal": [
+                  "listed_in",
+                  "11-03/04",
+                  "同一扇柜子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:9",
+                "literal": [
+                  "instance_of",
+                  "11-03/04",
+                  "该次清点的独立餐碗"
+                ]
+              },
+              {
+                "id": "survey:10",
+                "literal": [
+                  "listed_in",
+                  "11-03/05",
+                  "同一扇柜子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:11",
+                "literal": [
+                  "instance_of",
+                  "11-03/05",
+                  "该次清点的独立餐碗"
+                ]
+              },
+              {
+                "id": "survey:12",
+                "literal": [
+                  "listed_in",
+                  "11-03/06",
+                  "同一扇柜子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:13",
+                "literal": [
+                  "instance_of",
+                  "11-03/06",
+                  "该次清点的独立餐碗"
+                ]
+              },
+              {
+                "id": "survey:14",
+                "literal": [
+                  "listed_in",
+                  "11-03/07",
+                  "同一扇柜子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:15",
+                "literal": [
+                  "instance_of",
+                  "11-03/07",
+                  "该次清点的独立餐碗"
+                ]
+              },
+              {
+                "id": "survey:16",
+                "literal": [
+                  "listed_in",
+                  "11-03/08",
+                  "同一扇柜子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:17",
+                "literal": [
+                  "instance_of",
+                  "11-03/08",
+                  "该次清点的独立餐碗"
+                ]
+              },
+              {
+                "id": "survey:18",
+                "literal": [
+                  "listed_in",
+                  "11-03/09",
+                  "同一扇柜子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:19",
+                "literal": [
+                  "instance_of",
+                  "11-03/09",
+                  "该次清点的独立餐碗"
+                ]
+              },
+              {
+                "id": "survey:20",
+                "literal": [
+                  "listed_in",
+                  "11-03/10",
+                  "同一扇柜子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:21",
+                "literal": [
+                  "instance_of",
+                  "11-03/10",
+                  "该次清点的独立餐碗"
+                ]
+              },
+              {
+                "id": "survey:22",
+                "literal": [
+                  "listed_in",
+                  "11-03/11",
+                  "同一扇柜子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:23",
+                "literal": [
+                  "instance_of",
+                  "11-03/11",
+                  "该次清点的独立餐碗"
+                ]
+              },
+              {
+                "id": "survey:24",
+                "literal": [
+                  "listed_in",
+                  "11-03/12",
+                  "同一扇柜子在1000的清点"
+                ]
+              }
+            ],
+            "domains": {
+              "survey_units": [
+                "11-03/00",
+                "11-03/01",
+                "11-03/02",
+                "11-03/03",
+                "11-03/04",
+                "11-03/05",
+                "11-03/06",
+                "11-03/07",
+                "11-03/08",
+                "11-03/09",
+                "11-03/10",
+                "11-03/11",
+                "11-03/12"
+              ]
+            }
+          }
+        },
+        "last-item-is-an-extra-qualified-unit": {
+          "survey": {
+            "subject": "同一扇柜子",
+            "observed_at": 1000,
+            "visited": [
+              "上层",
+              "下层及套叠物"
+            ],
+            "units": [
+              {
+                "id": "11-03/00",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/01",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/02",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/03",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/04",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/05",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/06",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/07",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/08",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/09",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/10",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/11",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/12",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              }
+            ]
+          },
+          "shared_members": [
+            "11-03/00",
+            "11-03/01",
+            "11-03/02",
+            "11-03/03",
+            "11-03/04",
+            "11-03/05",
+            "11-03/06",
+            "11-03/07",
+            "11-03/08",
+            "11-03/09",
+            "11-03/10",
+            "11-03/11",
+            "11-03/12"
+          ],
+          "local_pin": "4f655ce5a278a3ec67b652df798ed1449987fa54fb11e002ada3bb6003968318",
+          "expected": "false",
+          "result": {
+            "state": "false",
+            "reason": "verified-survey",
+            "receipt": {
+              "context": 41,
+              "state": "received",
+              "value": {
+                "act": "assert"
+              }
+            },
+            "reply": {
+              "context": 41,
+              "state": "false",
+              "value": {
+                "state": "false",
+                "refute": [
+                  "survey:0",
+                  "survey:1",
+                  "survey:10",
+                  "survey:11",
+                  "survey:12",
+                  "survey:13",
+                  "survey:14",
+                  "survey:15",
+                  "survey:16",
+                  "survey:17",
+                  "survey:18",
+                  "survey:19",
+                  "survey:2",
+                  "survey:20",
+                  "survey:21",
+                  "survey:22",
+                  "survey:23",
+                  "survey:24",
+                  "survey:25",
+                  "survey:3",
+                  "survey:4",
+                  "survey:5",
+                  "survey:6",
+                  "survey:7",
+                  "survey:8",
+                  "survey:9"
+                ]
+              }
+            },
+            "formula": [
+              "count.exactly",
+              12,
+              {
+                "?unit": "survey_units"
+              },
+              [
+                "and",
+                [
+                  "listed_in",
+                  "?unit",
+                  "同一扇柜子在1000的清点"
+                ],
+                [
+                  "instance_of",
+                  "?unit",
+                  "该次清点的独立餐碗"
+                ]
+              ]
+            ],
+            "facts": [
+              {
+                "id": "survey:0",
+                "literal": [
+                  "listed_in",
+                  "11-03/00",
+                  "同一扇柜子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:1",
+                "literal": [
+                  "instance_of",
+                  "11-03/00",
+                  "该次清点的独立餐碗"
+                ]
+              },
+              {
+                "id": "survey:2",
+                "literal": [
+                  "listed_in",
+                  "11-03/01",
+                  "同一扇柜子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:3",
+                "literal": [
+                  "instance_of",
+                  "11-03/01",
+                  "该次清点的独立餐碗"
+                ]
+              },
+              {
+                "id": "survey:4",
+                "literal": [
+                  "listed_in",
+                  "11-03/02",
+                  "同一扇柜子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:5",
+                "literal": [
+                  "instance_of",
+                  "11-03/02",
+                  "该次清点的独立餐碗"
+                ]
+              },
+              {
+                "id": "survey:6",
+                "literal": [
+                  "listed_in",
+                  "11-03/03",
+                  "同一扇柜子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:7",
+                "literal": [
+                  "instance_of",
+                  "11-03/03",
+                  "该次清点的独立餐碗"
+                ]
+              },
+              {
+                "id": "survey:8",
+                "literal": [
+                  "listed_in",
+                  "11-03/04",
+                  "同一扇柜子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:9",
+                "literal": [
+                  "instance_of",
+                  "11-03/04",
+                  "该次清点的独立餐碗"
+                ]
+              },
+              {
+                "id": "survey:10",
+                "literal": [
+                  "listed_in",
+                  "11-03/05",
+                  "同一扇柜子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:11",
+                "literal": [
+                  "instance_of",
+                  "11-03/05",
+                  "该次清点的独立餐碗"
+                ]
+              },
+              {
+                "id": "survey:12",
+                "literal": [
+                  "listed_in",
+                  "11-03/06",
+                  "同一扇柜子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:13",
+                "literal": [
+                  "instance_of",
+                  "11-03/06",
+                  "该次清点的独立餐碗"
+                ]
+              },
+              {
+                "id": "survey:14",
+                "literal": [
+                  "listed_in",
+                  "11-03/07",
+                  "同一扇柜子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:15",
+                "literal": [
+                  "instance_of",
+                  "11-03/07",
+                  "该次清点的独立餐碗"
+                ]
+              },
+              {
+                "id": "survey:16",
+                "literal": [
+                  "listed_in",
+                  "11-03/08",
+                  "同一扇柜子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:17",
+                "literal": [
+                  "instance_of",
+                  "11-03/08",
+                  "该次清点的独立餐碗"
+                ]
+              },
+              {
+                "id": "survey:18",
+                "literal": [
+                  "listed_in",
+                  "11-03/09",
+                  "同一扇柜子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:19",
+                "literal": [
+                  "instance_of",
+                  "11-03/09",
+                  "该次清点的独立餐碗"
+                ]
+              },
+              {
+                "id": "survey:20",
+                "literal": [
+                  "listed_in",
+                  "11-03/10",
+                  "同一扇柜子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:21",
+                "literal": [
+                  "instance_of",
+                  "11-03/10",
+                  "该次清点的独立餐碗"
+                ]
+              },
+              {
+                "id": "survey:22",
+                "literal": [
+                  "listed_in",
+                  "11-03/11",
+                  "同一扇柜子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:23",
+                "literal": [
+                  "instance_of",
+                  "11-03/11",
+                  "该次清点的独立餐碗"
+                ]
+              },
+              {
+                "id": "survey:24",
+                "literal": [
+                  "listed_in",
+                  "11-03/12",
+                  "同一扇柜子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:25",
+                "literal": [
+                  "instance_of",
+                  "11-03/12",
+                  "该次清点的独立餐碗"
+                ]
+              }
+            ],
+            "domains": {
+              "survey_units": [
+                "11-03/00",
+                "11-03/01",
+                "11-03/02",
+                "11-03/03",
+                "11-03/04",
+                "11-03/05",
+                "11-03/06",
+                "11-03/07",
+                "11-03/08",
+                "11-03/09",
+                "11-03/10",
+                "11-03/11",
+                "11-03/12"
+              ]
+            }
+          }
+        },
+        "conflicting-extra-property": {
+          "survey": {
+            "subject": "同一扇柜子",
+            "observed_at": 1000,
+            "visited": [
+              "上层",
+              "下层及套叠物"
+            ],
+            "units": [
+              {
+                "id": "11-03/00",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/01",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/02",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/03",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/04",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/05",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/06",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/07",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/08",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/09",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/10",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/11",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/12",
+                "part": "上层",
+                "evidence": [
+                  "yes",
+                  "no"
+                ]
+              }
+            ]
+          },
+          "shared_members": [
+            "11-03/00",
+            "11-03/01",
+            "11-03/02",
+            "11-03/03",
+            "11-03/04",
+            "11-03/05",
+            "11-03/06",
+            "11-03/07",
+            "11-03/08",
+            "11-03/09",
+            "11-03/10",
+            "11-03/11",
+            "11-03/12"
+          ],
+          "local_pin": "00381bd2535c88e791d17fabc830f82c0725917c215d4ed6814c8c62dffed94c",
+          "expected": "both",
+          "result": {
+            "state": "both",
+            "reason": "verified-survey",
+            "receipt": {
+              "context": 41,
+              "state": "received",
+              "value": {
+                "act": "assert"
+              }
+            },
+            "reply": {
+              "context": 41,
+              "state": "both",
+              "value": {
+                "state": "both",
+                "support": [
+                  "survey:0",
+                  "survey:1",
+                  "survey:10",
+                  "survey:11",
+                  "survey:12",
+                  "survey:13",
+                  "survey:14",
+                  "survey:15",
+                  "survey:16",
+                  "survey:17",
+                  "survey:18",
+                  "survey:19",
+                  "survey:2",
+                  "survey:20",
+                  "survey:21",
+                  "survey:22",
+                  "survey:23",
+                  "survey:26",
+                  "survey:3",
+                  "survey:4",
+                  "survey:5",
+                  "survey:6",
+                  "survey:7",
+                  "survey:8",
+                  "survey:9"
+                ],
+                "refute": [
+                  "survey:0",
+                  "survey:1",
+                  "survey:10",
+                  "survey:11",
+                  "survey:12",
+                  "survey:13",
+                  "survey:14",
+                  "survey:15",
+                  "survey:16",
+                  "survey:17",
+                  "survey:18",
+                  "survey:19",
+                  "survey:2",
+                  "survey:20",
+                  "survey:21",
+                  "survey:22",
+                  "survey:23",
+                  "survey:24",
+                  "survey:25",
+                  "survey:3",
+                  "survey:4",
+                  "survey:5",
+                  "survey:6",
+                  "survey:7",
+                  "survey:8",
+                  "survey:9"
+                ]
+              }
+            },
+            "formula": [
+              "count.exactly",
+              12,
+              {
+                "?unit": "survey_units"
+              },
+              [
+                "and",
+                [
+                  "listed_in",
+                  "?unit",
+                  "同一扇柜子在1000的清点"
+                ],
+                [
+                  "instance_of",
+                  "?unit",
+                  "该次清点的独立餐碗"
+                ]
+              ]
+            ],
+            "facts": [
+              {
+                "id": "survey:0",
+                "literal": [
+                  "listed_in",
+                  "11-03/00",
+                  "同一扇柜子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:1",
+                "literal": [
+                  "instance_of",
+                  "11-03/00",
+                  "该次清点的独立餐碗"
+                ]
+              },
+              {
+                "id": "survey:2",
+                "literal": [
+                  "listed_in",
+                  "11-03/01",
+                  "同一扇柜子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:3",
+                "literal": [
+                  "instance_of",
+                  "11-03/01",
+                  "该次清点的独立餐碗"
+                ]
+              },
+              {
+                "id": "survey:4",
+                "literal": [
+                  "listed_in",
+                  "11-03/02",
+                  "同一扇柜子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:5",
+                "literal": [
+                  "instance_of",
+                  "11-03/02",
+                  "该次清点的独立餐碗"
+                ]
+              },
+              {
+                "id": "survey:6",
+                "literal": [
+                  "listed_in",
+                  "11-03/03",
+                  "同一扇柜子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:7",
+                "literal": [
+                  "instance_of",
+                  "11-03/03",
+                  "该次清点的独立餐碗"
+                ]
+              },
+              {
+                "id": "survey:8",
+                "literal": [
+                  "listed_in",
+                  "11-03/04",
+                  "同一扇柜子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:9",
+                "literal": [
+                  "instance_of",
+                  "11-03/04",
+                  "该次清点的独立餐碗"
+                ]
+              },
+              {
+                "id": "survey:10",
+                "literal": [
+                  "listed_in",
+                  "11-03/05",
+                  "同一扇柜子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:11",
+                "literal": [
+                  "instance_of",
+                  "11-03/05",
+                  "该次清点的独立餐碗"
+                ]
+              },
+              {
+                "id": "survey:12",
+                "literal": [
+                  "listed_in",
+                  "11-03/06",
+                  "同一扇柜子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:13",
+                "literal": [
+                  "instance_of",
+                  "11-03/06",
+                  "该次清点的独立餐碗"
+                ]
+              },
+              {
+                "id": "survey:14",
+                "literal": [
+                  "listed_in",
+                  "11-03/07",
+                  "同一扇柜子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:15",
+                "literal": [
+                  "instance_of",
+                  "11-03/07",
+                  "该次清点的独立餐碗"
+                ]
+              },
+              {
+                "id": "survey:16",
+                "literal": [
+                  "listed_in",
+                  "11-03/08",
+                  "同一扇柜子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:17",
+                "literal": [
+                  "instance_of",
+                  "11-03/08",
+                  "该次清点的独立餐碗"
+                ]
+              },
+              {
+                "id": "survey:18",
+                "literal": [
+                  "listed_in",
+                  "11-03/09",
+                  "同一扇柜子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:19",
+                "literal": [
+                  "instance_of",
+                  "11-03/09",
+                  "该次清点的独立餐碗"
+                ]
+              },
+              {
+                "id": "survey:20",
+                "literal": [
+                  "listed_in",
+                  "11-03/10",
+                  "同一扇柜子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:21",
+                "literal": [
+                  "instance_of",
+                  "11-03/10",
+                  "该次清点的独立餐碗"
+                ]
+              },
+              {
+                "id": "survey:22",
+                "literal": [
+                  "listed_in",
+                  "11-03/11",
+                  "同一扇柜子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:23",
+                "literal": [
+                  "instance_of",
+                  "11-03/11",
+                  "该次清点的独立餐碗"
+                ]
+              },
+              {
+                "id": "survey:24",
+                "literal": [
+                  "listed_in",
+                  "11-03/12",
+                  "同一扇柜子在1000的清点"
+                ]
+              },
+              {
+                "id": "survey:25",
+                "literal": [
+                  "instance_of",
+                  "11-03/12",
+                  "该次清点的独立餐碗"
+                ]
+              },
+              {
+                "id": "survey:26",
+                "literal": [
+                  "not",
+                  [
+                    "instance_of",
+                    "11-03/12",
+                    "该次清点的独立餐碗"
+                  ]
+                ]
+              }
+            ],
+            "domains": {
+              "survey_units": [
+                "11-03/00",
+                "11-03/01",
+                "11-03/02",
+                "11-03/03",
+                "11-03/04",
+                "11-03/05",
+                "11-03/06",
+                "11-03/07",
+                "11-03/08",
+                "11-03/09",
+                "11-03/10",
+                "11-03/11",
+                "11-03/12"
+              ]
+            }
+          }
+        },
+        "old-complete-survey": {
+          "survey": {
+            "subject": "同一扇柜子",
+            "observed_at": 999,
+            "visited": [
+              "上层",
+              "下层及套叠物"
+            ],
+            "units": [
+              {
+                "id": "11-03/00",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/01",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/02",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/03",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/04",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/05",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/06",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/07",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/08",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/09",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/10",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/11",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/12",
+                "part": "上层",
+                "evidence": [
+                  "no"
+                ]
+              }
+            ]
+          },
+          "shared_members": [
+            "11-03/00",
+            "11-03/01",
+            "11-03/02",
+            "11-03/03",
+            "11-03/04",
+            "11-03/05",
+            "11-03/06",
+            "11-03/07",
+            "11-03/08",
+            "11-03/09",
+            "11-03/10",
+            "11-03/11",
+            "11-03/12"
+          ],
+          "local_pin": "00eb3bef5a1db0d3641d114fecfcc3817a9b78eee8b51a64edec4739dd1fdf7a",
+          "expected": "unknown",
+          "result": {
+            "state": "unknown",
+            "reason": "survey-incomplete-or-stale"
+          }
+        },
+        "another-container": {
+          "survey": {
+            "subject": "相邻对象",
+            "observed_at": 1000,
+            "visited": [
+              "上层",
+              "下层及套叠物"
+            ],
+            "units": [
+              {
+                "id": "11-03/00",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/01",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/02",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/03",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/04",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/05",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/06",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/07",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/08",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/09",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/10",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/11",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/12",
+                "part": "上层",
+                "evidence": [
+                  "no"
+                ]
+              }
+            ]
+          },
+          "shared_members": [
+            "11-03/00",
+            "11-03/01",
+            "11-03/02",
+            "11-03/03",
+            "11-03/04",
+            "11-03/05",
+            "11-03/06",
+            "11-03/07",
+            "11-03/08",
+            "11-03/09",
+            "11-03/10",
+            "11-03/11",
+            "11-03/12"
+          ],
+          "local_pin": "dca75d1e9a2efb3bedfbfa54e47eaa9357a8a8b68f535611a45a9d0a917e67c4",
+          "expected": "unknown",
+          "result": {
+            "state": "unknown",
+            "reason": "survey-incomplete-or-stale"
+          }
+        },
+        "agreed-incomplete-scope": {
+          "survey": {
+            "subject": "同一扇柜子",
+            "observed_at": 1000,
+            "visited": [
+              "上层"
+            ],
+            "units": [
+              {
+                "id": "11-03/00",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/01",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/02",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/03",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/04",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/05",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/06",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/07",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/08",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/09",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/10",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/11",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/12",
+                "part": "上层",
+                "evidence": [
+                  "no"
+                ]
+              }
+            ]
+          },
+          "shared_members": [
+            "11-03/00",
+            "11-03/01",
+            "11-03/02",
+            "11-03/03",
+            "11-03/04",
+            "11-03/05",
+            "11-03/06",
+            "11-03/07",
+            "11-03/08",
+            "11-03/09",
+            "11-03/10",
+            "11-03/11",
+            "11-03/12"
+          ],
+          "local_pin": "24461cab7227b32a6613da00f8fad3980f4548f613c9e42ab66a9fb45ef1bea2",
+          "expected": "unknown",
+          "result": {
+            "state": "unknown",
+            "reason": "survey-incomplete-or-stale"
+          }
+        },
+        "whole-survey-without-a-local-authority-pin": {
+          "survey": {
+            "subject": "同一扇柜子",
+            "observed_at": 1000,
+            "visited": [
+              "上层",
+              "下层及套叠物"
+            ],
+            "units": [
+              {
+                "id": "11-03/00",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/01",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/02",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/03",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/04",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/05",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/06",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/07",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/08",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/09",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/10",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/11",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/12",
+                "part": "上层",
+                "evidence": [
+                  "no"
+                ]
+              }
+            ]
+          },
+          "shared_members": [
+            "11-03/00",
+            "11-03/01",
+            "11-03/02",
+            "11-03/03",
+            "11-03/04",
+            "11-03/05",
+            "11-03/06",
+            "11-03/07",
+            "11-03/08",
+            "11-03/09",
+            "11-03/10",
+            "11-03/11",
+            "11-03/12"
+          ],
+          "local_pin": null,
+          "expected": "unknown",
+          "result": {
+            "state": "unknown",
+            "reason": "survey-not-verified"
+          }
+        },
+        "same-unit-repeated": {
+          "survey": {
+            "subject": "同一扇柜子",
+            "observed_at": 1000,
+            "visited": [
+              "上层",
+              "下层及套叠物"
+            ],
+            "units": [
+              {
+                "id": "11-03/00",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/01",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/02",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/03",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/04",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/05",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/06",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/07",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/08",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/09",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/10",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/11",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/00",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              }
+            ]
+          },
+          "shared_members": [
+            "11-03/00",
+            "11-03/01",
+            "11-03/02",
+            "11-03/03",
+            "11-03/04",
+            "11-03/05",
+            "11-03/06",
+            "11-03/07",
+            "11-03/08",
+            "11-03/09",
+            "11-03/10",
+            "11-03/11",
+            "11-03/00"
+          ],
+          "local_pin": "83a2ca6ec648bf467e42d1d28461f28dbd31e8aa4555a24bfda2130c968b2302",
+          "expected": "unknown",
+          "result": {
+            "state": "unknown",
+            "reason": "survey-identity-unverified"
+          }
+        },
+        "shared-shortlist": {
+          "survey": {
+            "subject": "同一扇柜子",
+            "observed_at": 1000,
+            "visited": [
+              "上层",
+              "下层及套叠物"
+            ],
+            "units": [
+              {
+                "id": "11-03/00",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/01",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/02",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/03",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/04",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/05",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/06",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/07",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/08",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/09",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/10",
+                "part": "上层",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/11",
+                "part": "下层及套叠物",
+                "evidence": [
+                  "yes"
+                ]
+              },
+              {
+                "id": "11-03/12",
+                "part": "上层",
+                "evidence": [
+                  "no"
+                ]
+              }
+            ]
+          },
+          "shared_members": [
+            "11-03/00",
+            "11-03/01",
+            "11-03/02",
+            "11-03/03",
+            "11-03/04",
+            "11-03/05",
+            "11-03/06",
+            "11-03/07",
+            "11-03/08",
+            "11-03/09",
+            "11-03/10",
+            "11-03/11"
+          ],
+          "local_pin": "45afdac6440217599af98681328e5fcd0a5f93548ffcadbf08829d70afc365d8",
+          "expected": "unknown",
+          "result": {
+            "state": "unknown",
+            "reason": "survey-identity-unverified"
+          }
+        }
+      }
+    }
+  }
+}

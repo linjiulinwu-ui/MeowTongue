@@ -1,0 +1,160 @@
+{
+  "positive": {
+    "frames": [
+      {
+        "id": 2868228388,
+        "kind": "hello",
+        "carrier": "short-meow",
+        "baseline_seconds": 28.91,
+        "indexed_seconds": 17.11
+      },
+      {
+        "id": 2896613770,
+        "kind": "ack",
+        "carrier": "short-meow",
+        "baseline_seconds": 35.99,
+        "indexed_seconds": 19.47
+      },
+      {
+        "id": 1470564514,
+        "kind": "request",
+        "carrier": "short-meow",
+        "baseline_seconds": 61.95,
+        "indexed_seconds": 43.07
+      },
+      {
+        "id": 1115305485,
+        "kind": "ack",
+        "carrier": "short-meow",
+        "baseline_seconds": 38.35,
+        "indexed_seconds": 31.27
+      },
+      {
+        "id": 2823929178,
+        "kind": "request",
+        "carrier": "protected-meow",
+        "baseline_seconds": 46.61,
+        "indexed_seconds": 34.81
+      },
+      {
+        "id": 1396681303,
+        "kind": "ack",
+        "carrier": "protected-meow",
+        "baseline_seconds": 58.41,
+        "indexed_seconds": 37.17
+      },
+      {
+        "id": 268018076,
+        "kind": "close",
+        "carrier": "short-meow",
+        "baseline_seconds": 21.83,
+        "indexed_seconds": 21.83
+      },
+      {
+        "id": 1958327101,
+        "kind": "ack",
+        "carrier": "short-meow",
+        "baseline_seconds": 21.83,
+        "indexed_seconds": 21.83
+      }
+    ],
+    "baseline_seconds": 313.88,
+    "indexed_seconds": 226.56
+  },
+  "negative": {
+    "frames": [
+      {
+        "id": 2451839443,
+        "kind": "hello",
+        "carrier": "short-meow",
+        "baseline_seconds": 28.91,
+        "indexed_seconds": 17.11
+      },
+      {
+        "id": 3528676731,
+        "kind": "ack",
+        "carrier": "short-meow",
+        "baseline_seconds": 35.99,
+        "indexed_seconds": 19.47
+      },
+      {
+        "id": 1632057257,
+        "kind": "request",
+        "carrier": "short-meow",
+        "baseline_seconds": 61.95,
+        "indexed_seconds": 43.07
+      },
+      {
+        "id": 2706271377,
+        "kind": "ack",
+        "carrier": "short-meow",
+        "baseline_seconds": 38.35,
+        "indexed_seconds": 31.27
+      },
+      {
+        "id": 2916172416,
+        "kind": "request",
+        "carrier": "protected-meow",
+        "baseline_seconds": 51.33,
+        "indexed_seconds": 37.17
+      },
+      {
+        "id": 3025589801,
+        "kind": "ack",
+        "carrier": "protected-meow",
+        "baseline_seconds": 39.53,
+        "indexed_seconds": 34.81
+      },
+      {
+        "id": 1458578102,
+        "kind": "close",
+        "carrier": "short-meow",
+        "baseline_seconds": 21.83,
+        "indexed_seconds": 21.83
+      },
+      {
+        "id": 326422803,
+        "kind": "ack",
+        "carrier": "short-meow",
+        "baseline_seconds": 21.83,
+        "indexed_seconds": 21.83
+      }
+    ],
+    "baseline_seconds": 299.72,
+    "indexed_seconds": 226.56
+  },
+  "wordnet": {
+    "frames": [
+      {
+        "id": 23,
+        "kind": "request",
+        "carrier": "short-meow",
+        "baseline_seconds": 45.43,
+        "indexed_seconds": 24.19
+      },
+      {
+        "id": 3003800360,
+        "kind": "ack",
+        "carrier": "short-meow",
+        "baseline_seconds": 38.35,
+        "indexed_seconds": 38.35
+      },
+      {
+        "id": 24,
+        "kind": "request",
+        "carrier": "short-meow",
+        "baseline_seconds": 45.43,
+        "indexed_seconds": 24.19
+      },
+      {
+        "id": 1518970641,
+        "kind": "ack",
+        "carrier": "short-meow",
+        "baseline_seconds": 38.35,
+        "indexed_seconds": 28.91
+      }
+    ],
+    "baseline_seconds": 167.56,
+    "indexed_seconds": 115.64
+  }
+}

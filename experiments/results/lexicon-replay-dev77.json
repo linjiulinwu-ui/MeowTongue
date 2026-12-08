@@ -1,0 +1,60 @@
+{
+  "version": "0.2.0.dev77",
+  "date": "2026-12-02",
+  "seed": null,
+  "model": "local AWLP reference engine",
+  "command": [
+    "python",
+    "runs/language-dev77/verify_replay.py"
+  ],
+  "volume": {
+    "numerator": 11033,
+    "denominator": 69000,
+    "percent": 15.989855,
+    "reached_gates": [
+      10
+    ],
+    "audited_gates": [
+      10
+    ],
+    "pending_gates": []
+  },
+  "logic_quality_gate": {
+    "numerator": 46,
+    "denominator": 240,
+    "percent": 19.166667,
+    "reached_gates": [
+      10
+    ],
+    "audited_gates": [
+      10
+    ],
+    "pending_gates": []
+  },
+  "prior_nouns_preserved": 9134,
+  "prior_actions_preserved": 683,
+  "reviewed_shards": {
+    "count_by_shard": {
+      "nature": 511,
+      "tools": 297,
+      "actions": 198
+    },
+    "entry_count": 11033,
+    "source_sha256": {
+      "nature": "62845ab4f86496d70452ceca82d8dbc220ba54c8202831facbf56a212a0a90b9",
+      "tools": "1607b29758dbee80731a343c065af4725066e13da2dc89f6aeeb57f46c733df0",
+      "actions": "25f2d1ece6c0194b47d9e604aa0dfe3ef0c28411b3ddcd42cef5c9c489858033"
+    },
+    "checks": {
+      "canonical labels": 11033,
+      "source sense IDs": 10823,
+      "reviewed definitions": 10823,
+      "source definitions (n)": 9942,
+      "source definitions (v)": 881
+    }
+  },
+  "reproduced_evidence_evaluations": 54115,
+  "reproduced_sampled_wav_hashes": 40,
+  "audio_trials": 68,
+  "compound_demo_sha256": "ba7284494e49e30f15d780889f29a5ba4ad78684132be252f2e36b01e57b5dd6"
+}

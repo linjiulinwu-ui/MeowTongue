@@ -1,0 +1,196 @@
+{
+  "version": "0.2.0.dev56",
+  "python": "3.13.7",
+  "platform": "Windows",
+  "protocol": "open.chat/3",
+  "carrier": "brief-meow",
+  "seed": 20261127,
+  "definition": {
+    "name": "pet_0971b7c",
+    "params": [],
+    "body": [
+      "oewn_kind_of",
+      "oewn-02124272-n",
+      "oewn-01864419-n"
+    ]
+  },
+  "wordnet": {
+    "concepts": 107519,
+    "lemmas": 127311,
+    "lemma_concept_pairs": 185129,
+    "hypernym_edges": 88075,
+    "languages": {
+      "en": {
+        "concepts": 107519,
+        "lemmas": 127311,
+        "lemma_concept_pairs": 185129
+      },
+      "cmn-Hans": {
+        "concepts": 38878,
+        "lemmas": 58020,
+        "lemma_concept_pairs": 75943
+      },
+      "es": {
+        "concepts": 67827,
+        "lemmas": 70167,
+        "lemma_concept_pairs": 124081
+      },
+      "ja": {
+        "concepts": 50818,
+        "lemmas": 86098,
+        "lemma_concept_pairs": 150500
+      }
+    }
+  },
+  "policy": "scripted local HTTP-interface substitute",
+  "cases": {
+    "unknown": {
+      "receiver_wordnet": false,
+      "history": [
+        {
+          "speaker": "self",
+          "act": {
+            "act": "define",
+            "define": [
+              {
+                "name": "pet_0971b7c",
+                "params": [],
+                "body": [
+                  "oewn_kind_of",
+                  "oewn-02124272-n",
+                  "oewn-01864419-n"
+                ]
+              }
+            ]
+          },
+          "outcome": {
+            "state": "definition-checked",
+            "value": {
+              "act": "define",
+              "definition_digest": "d559e998cb61698495cffa91e7149ec628ae3e424399dd70b82f6afc49fea89d"
+            }
+          }
+        },
+        {
+          "speaker": "peer",
+          "act": {
+            "act": "clarify",
+            "detail": "Which shared term should I check?"
+          },
+          "outcome": {
+            "state": "received",
+            "value": {
+              "act": "clarify"
+            }
+          }
+        },
+        {
+          "speaker": "self",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "pet_0971b7c"
+            ]
+          },
+          "outcome": {
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "oewn_kind_of",
+                  "oewn-02124272-n",
+                  "oewn-01864419-n"
+                ]
+              ]
+            }
+          }
+        }
+      ],
+      "audio": {
+        "a_to_b": {
+          "frames": 5,
+          "seconds": 161.7
+        },
+        "b_to_a": {
+          "frames": 5,
+          "seconds": 151.14
+        }
+      }
+    },
+    "true": {
+      "receiver_wordnet": true,
+      "history": [
+        {
+          "speaker": "self",
+          "act": {
+            "act": "define",
+            "define": [
+              {
+                "name": "pet_0971b7c",
+                "params": [],
+                "body": [
+                  "oewn_kind_of",
+                  "oewn-02124272-n",
+                  "oewn-01864419-n"
+                ]
+              }
+            ]
+          },
+          "outcome": {
+            "state": "definition-checked",
+            "value": {
+              "act": "define",
+              "definition_digest": "d559e998cb61698495cffa91e7149ec628ae3e424399dd70b82f6afc49fea89d"
+            }
+          }
+        },
+        {
+          "speaker": "peer",
+          "act": {
+            "act": "clarify",
+            "detail": "Which shared term should I check?"
+          },
+          "outcome": {
+            "state": "received",
+            "value": {
+              "act": "clarify"
+            }
+          }
+        },
+        {
+          "speaker": "self",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "pet_0971b7c"
+            ]
+          },
+          "outcome": {
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "oewn2025:oewn-01864419-n",
+                "oewn2025:oewn-01889397-n",
+                "oewn2025:oewn-02077948-n",
+                "oewn2025:oewn-02123649-n",
+                "oewn2025:oewn-02124272-n"
+              ]
+            }
+          }
+        }
+      ],
+      "audio": {
+        "a_to_b": {
+          "frames": 5,
+          "seconds": 161.7
+        },
+        "b_to_a": {
+          "frames": 5,
+          "seconds": 164.34
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "domains": {
+    "places": ["hub", "lab", "east_lab", "junction"]
+  },
+  "facts": [
+    {"id": "private-location", "literal": ["located", "sample", "lab"]},
+    {"id": "not-hub", "literal": ["not", ["located", "sample", "hub"]]},
+    {"id": "not-east", "literal": ["not", ["located", "sample", "east_lab"]]},
+    {"id": "not-corridor", "literal": ["not", ["located", "sample", "junction"]]},
+    {"id": "private-open", "literal": ["not", ["closed", "lab"]]}
+  ],
+  "rules": [
+    {
+      "id": "private-route",
+      "vars": {},
+      "if": ["and", ["authorized", "lab"], ["located", "folder", "lab"], ["not", ["closed", "lab"]]],
+      "then": ["reachable", "hub", "lab"]
+    }
+  ]
+}

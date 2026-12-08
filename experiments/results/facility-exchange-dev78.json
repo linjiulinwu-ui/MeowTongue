@@ -1,0 +1,1077 @@
+{
+  "version": "0.2.0.dev78",
+  "date": "2026-12-02",
+  "seed": null,
+  "model": "local AWLP reference engine",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "examples/language/facility_exchange_demo.py"
+  ],
+  "semantic_acts": {
+    "statements": 2,
+    "evidence_replies": 20
+  },
+  "exchanges": [
+    {
+      "id": "03-17",
+      "text": "医院里有一间药房。",
+      "agreement": {
+        "location": "所指医院围界",
+        "category": {
+          "label": "药房",
+          "definition": "专门调配、发放或供应药品的可识别实体处所。包括医院配药室与专设售药处所。单纯库存点、临时存药的普通房间和只做诊疗的房间不属于本类。"
+        },
+        "category_id": "pharmacy-premises@61f148d47aaafe961c1862a9",
+        "containment": "真实处所必须处于两端已指认的实际地点围界内。附近、有访问权、同一所有者或异地经营不能代替物理在内。",
+        "quantity": "一间引入一个实体处所见证。至少有一间就能支持，现场可以有更多处所，双方无需完整名册。"
+      },
+      "primary": {
+        "decoded": {
+          "version": 1,
+          "id": 7802,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "assert",
+              "claim": [
+                "exists.open",
+                "?room",
+                [
+                  "within_region",
+                  "?room",
+                  "所指医院围界"
+                ],
+                [
+                  "instance_of",
+                  "?room",
+                  "pharmacy-premises@61f148d47aaafe961c1862a9"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 223,
+        "original_speed_seconds": 198.66,
+        "sha256": "eb22c4b89cc21576bdd8c84c154375105c033b15017f5b6f2d9d968b35928900"
+      },
+      "domains": {},
+      "assertion_receipt": {
+        "decoded": {
+          "version": 1,
+          "id": 3764557265,
+          "kind": "ack",
+          "fields": {
+            "context": 7802,
+            "value": {
+              "act": "assert"
+            },
+            "state": "received"
+          }
+        },
+        "canonical_packet_bytes": 45,
+        "original_speed_seconds": 40.26,
+        "sha256": "29c2c17386c49bd06737685d25fa334c7f5e827c9496e9d02a0d693280d1b91c"
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 7803,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "exists.open",
+                "?room",
+                [
+                  "within_region",
+                  "?room",
+                  "所指医院围界"
+                ],
+                [
+                  "instance_of",
+                  "?room",
+                  "pharmacy-premises@61f148d47aaafe961c1862a9"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 218,
+        "original_speed_seconds": 190.74,
+        "sha256": "8b2d12402d9def4dd7fcced8b364f12a3a1947c188a27e9315a042abec32a08b"
+      },
+      "trials": {
+        "actual-witness-without-roster": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "within_region",
+                "院内配药室",
+                "所指医院围界"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "院内配药室",
+                "pharmacy-premises@61f148d47aaafe961c1862a9"
+              ]
+            }
+          ],
+          "decision": "true",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 3413442725,
+              "kind": "ack",
+              "fields": {
+                "context": 7803,
+                "state": "true",
+                "value": {
+                  "state": "true",
+                  "support": [
+                    "fact:0",
+                    "fact:1"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 64,
+            "original_speed_seconds": 32.34,
+            "sha256": "597043a8820f407c0da1107a1643cce0740abb9fc5ea159c5a68df1e063ded6b"
+          }
+        },
+        "two-witnesses-still-satisfy-exists": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "within_region",
+                "院内配药室",
+                "所指医院围界"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "院内配药室",
+                "pharmacy-premises@61f148d47aaafe961c1862a9"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "within_region",
+                "专设售药处",
+                "所指医院围界"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "instance_of",
+                "专设售药处",
+                "pharmacy-premises@61f148d47aaafe961c1862a9"
+              ]
+            }
+          ],
+          "decision": "true",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 1174570380,
+              "kind": "ack",
+              "fields": {
+                "context": 7803,
+                "state": "true",
+                "value": {
+                  "state": "true",
+                  "support": [
+                    "fact:0",
+                    "fact:1"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 64,
+            "original_speed_seconds": 32.34,
+            "sha256": "82b7b579ddd2634b0bf4abe234e86857f175857cc108e9a41537a47ad47bffb6"
+          }
+        },
+        "another-eligible-kind-of-premises": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "within_region",
+                "专设售药处",
+                "所指医院围界"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "专设售药处",
+                "pharmacy-premises@61f148d47aaafe961c1862a9"
+              ]
+            }
+          ],
+          "decision": "true",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 1554862655,
+              "kind": "ack",
+              "fields": {
+                "context": 7803,
+                "state": "true",
+                "value": {
+                  "state": "true",
+                  "support": [
+                    "fact:0",
+                    "fact:1"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 64,
+            "original_speed_seconds": 32.34,
+            "sha256": "7ebf69766eda105661b3be4989912ad5b3a9ea2e3c82f3006115d99e25b6d389"
+          }
+        },
+        "wrong-purpose-premises": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "within_region",
+                "药品仓储点",
+                "所指医院围界"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "not",
+                [
+                  "instance_of",
+                  "药品仓储点",
+                  "pharmacy-premises@61f148d47aaafe961c1862a9"
+                ]
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 2429453561,
+              "kind": "ack",
+              "fields": {
+                "context": 7803,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown"
+                }
+              }
+            },
+            "canonical_packet_bytes": 47,
+            "original_speed_seconds": 13.86,
+            "sha256": "621f4b07e439a96b409e548a4d7ca90e453f3c91093fadce750e2077601fa565"
+          }
+        },
+        "type-and-location-on-different-objects": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "within_region",
+                "普通房间",
+                "所指医院围界"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "院内配药室",
+                "pharmacy-premises@61f148d47aaafe961c1862a9"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 2313577027,
+              "kind": "ack",
+              "fields": {
+                "context": 7803,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "instance_of",
+                      "普通房间",
+                      "pharmacy-premises@61f148d47aaafe961c1862a9"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 123,
+            "original_speed_seconds": 79.86,
+            "sha256": "c0c78295ed14a1dfae8729711cd30f0dc852de4fd6b872ba782bacf4d83efddb"
+          }
+        },
+        "typed-but-adjacent": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "near",
+                "院内配药室",
+                "所指医院围界"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "院内配药室",
+                "pharmacy-premises@61f148d47aaafe961c1862a9"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "not",
+                [
+                  "within_region",
+                  "院内配药室",
+                  "所指医院围界"
+                ]
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 2281472118,
+              "kind": "ack",
+              "fields": {
+                "context": 7803,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown"
+                }
+              }
+            },
+            "canonical_packet_bytes": 47,
+            "original_speed_seconds": 13.86,
+            "sha256": "2beaba47317c50cc27dcf6e494dd82e0adaa28ae42e4b7be0ead9930c25ca4ec"
+          }
+        },
+        "operated-at-another-location": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "within_region",
+                "院内配药室",
+                "异地围界"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "院内配药室",
+                "pharmacy-premises@61f148d47aaafe961c1862a9"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 1615439221,
+              "kind": "ack",
+              "fields": {
+                "context": 7803,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown"
+                }
+              }
+            },
+            "canonical_packet_bytes": 47,
+            "original_speed_seconds": 13.86,
+            "sha256": "9ba74dee221a96e2a993fe45f94f0abc14ad4118fa714a3dc7a329472af98084"
+          }
+        },
+        "other-definition-with-same-name": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "within_region",
+                "院内配药室",
+                "所指医院围界"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "院内配药室",
+                "pharmacy-premises@c26ae43107116118d8d5fbe1"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 396936811,
+              "kind": "ack",
+              "fields": {
+                "context": 7803,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "instance_of",
+                      "院内配药室",
+                      "pharmacy-premises@61f148d47aaafe961c1862a9"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 126,
+            "original_speed_seconds": 82.5,
+            "sha256": "a8c5f081b5d09515c6199944babc38216a94f6db463dc6be430f82565482ae81"
+          }
+        },
+        "empty-records-leave-open-existence-unknown": {
+          "receiver_facts": [],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 2347716369,
+              "kind": "ack",
+              "fields": {
+                "context": 7803,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown"
+                }
+              }
+            },
+            "canonical_packet_bytes": 47,
+            "original_speed_seconds": 13.86,
+            "sha256": "7e03901b1be1300a87559b13a0ab84d1f5bf1a4095c0b6a505e4685782bf34f0"
+          }
+        },
+        "conflicted-witness-retains-positive-support": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "within_region",
+                "院内配药室",
+                "所指医院围界"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "院内配药室",
+                "pharmacy-premises@61f148d47aaafe961c1862a9"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "not",
+                [
+                  "within_region",
+                  "院内配药室",
+                  "所指医院围界"
+                ]
+              ]
+            }
+          ],
+          "decision": "true",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 2868557933,
+              "kind": "ack",
+              "fields": {
+                "context": 7803,
+                "state": "true",
+                "value": {
+                  "state": "true",
+                  "support": [
+                    "fact:0",
+                    "fact:1"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 64,
+            "original_speed_seconds": 32.34,
+            "sha256": "c01f72857d3050b54ac96fce8131c4f0505851164e8d489c807fdf23542ca6c1"
+          }
+        }
+      }
+    },
+    {
+      "id": "10-17",
+      "text": "农场里有一间仓库。",
+      "agreement": {
+        "location": "所指农场围界",
+        "category": {
+          "label": "仓库",
+          "definition": "以储存物资为专门用途的可识别房间或建筑。包括专门存放种子、粮食、饲料或农具的处所。普通容器、偶尔放物资的工作间、仅用来饲养牲畜的棚和露天堆场不属于本类。"
+        },
+        "category_id": "goods-storehouse@0462166f94aa47d82035443f",
+        "containment": "真实处所必须处于两端已指认的实际地点围界内。附近、有访问权、同一所有者或异地经营不能代替物理在内。",
+        "quantity": "一间引入一个实体处所见证。至少有一间就能支持，现场可以有更多处所，双方无需完整名册。"
+      },
+      "primary": {
+        "decoded": {
+          "version": 1,
+          "id": 7804,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "assert",
+              "claim": [
+                "exists.open",
+                "?room",
+                [
+                  "within_region",
+                  "?room",
+                  "所指农场围界"
+                ],
+                [
+                  "instance_of",
+                  "?room",
+                  "goods-storehouse@0462166f94aa47d82035443f"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 222,
+        "original_speed_seconds": 196.02,
+        "sha256": "76d0b91a547c58d54983c8f9c8d2122b08b871525c9b16b57915cd0a12df22e6"
+      },
+      "domains": {},
+      "assertion_receipt": {
+        "decoded": {
+          "version": 1,
+          "id": 1744824601,
+          "kind": "ack",
+          "fields": {
+            "context": 7804,
+            "value": {
+              "act": "assert"
+            },
+            "state": "received"
+          }
+        },
+        "canonical_packet_bytes": 45,
+        "original_speed_seconds": 40.26,
+        "sha256": "0a37325ab73d33497fb2eb1ddeaa5ec102125b82003820fc5928ee552a9e9316"
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 7805,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "exists.open",
+                "?room",
+                [
+                  "within_region",
+                  "?room",
+                  "所指农场围界"
+                ],
+                [
+                  "instance_of",
+                  "?room",
+                  "goods-storehouse@0462166f94aa47d82035443f"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 217,
+        "original_speed_seconds": 190.74,
+        "sha256": "529e7d8547ba8e51b25b5dbbc3edcb00d043cb2435392ac849087afaf0a36ef7"
+      },
+      "trials": {
+        "actual-witness-without-roster": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "within_region",
+                "粮食存放屋",
+                "所指农场围界"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "粮食存放屋",
+                "goods-storehouse@0462166f94aa47d82035443f"
+              ]
+            }
+          ],
+          "decision": "true",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 590434851,
+              "kind": "ack",
+              "fields": {
+                "context": 7805,
+                "state": "true",
+                "value": {
+                  "state": "true",
+                  "support": [
+                    "fact:0",
+                    "fact:1"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 64,
+            "original_speed_seconds": 32.34,
+            "sha256": "8e9a59d7c4304867e8078778046ca7ccbef5418dc6b67001e5a664f4c6f08855"
+          }
+        },
+        "two-witnesses-still-satisfy-exists": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "within_region",
+                "粮食存放屋",
+                "所指农场围界"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "粮食存放屋",
+                "goods-storehouse@0462166f94aa47d82035443f"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "within_region",
+                "农具仓库",
+                "所指农场围界"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "instance_of",
+                "农具仓库",
+                "goods-storehouse@0462166f94aa47d82035443f"
+              ]
+            }
+          ],
+          "decision": "true",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 3329976587,
+              "kind": "ack",
+              "fields": {
+                "context": 7805,
+                "state": "true",
+                "value": {
+                  "state": "true",
+                  "support": [
+                    "fact:0",
+                    "fact:1"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 64,
+            "original_speed_seconds": 32.34,
+            "sha256": "b68a8375f56e33f3163eccda1f313c9d02b7e9d9b54d0f2349d0d311213a53f1"
+          }
+        },
+        "another-eligible-kind-of-premises": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "within_region",
+                "农具仓库",
+                "所指农场围界"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "农具仓库",
+                "goods-storehouse@0462166f94aa47d82035443f"
+              ]
+            }
+          ],
+          "decision": "true",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 1800817223,
+              "kind": "ack",
+              "fields": {
+                "context": 7805,
+                "state": "true",
+                "value": {
+                  "state": "true",
+                  "support": [
+                    "fact:0",
+                    "fact:1"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 64,
+            "original_speed_seconds": 32.34,
+            "sha256": "87c80441380bcf35d4133c2ce401e9e4d8cbc0e629ff5b332c0dee77f348a9a5"
+          }
+        },
+        "wrong-purpose-premises": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "within_region",
+                "牲畜棚",
+                "所指农场围界"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "not",
+                [
+                  "instance_of",
+                  "牲畜棚",
+                  "goods-storehouse@0462166f94aa47d82035443f"
+                ]
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 4241941869,
+              "kind": "ack",
+              "fields": {
+                "context": 7805,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown"
+                }
+              }
+            },
+            "canonical_packet_bytes": 47,
+            "original_speed_seconds": 13.86,
+            "sha256": "4818b64aa2b5779b6dead4d8930c6a26a1ffbcd6dcf5967c64ce8edccec6092c"
+          }
+        },
+        "type-and-location-on-different-objects": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "within_region",
+                "普通房间",
+                "所指农场围界"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "粮食存放屋",
+                "goods-storehouse@0462166f94aa47d82035443f"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 2457937748,
+              "kind": "ack",
+              "fields": {
+                "context": 7805,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "instance_of",
+                      "普通房间",
+                      "goods-storehouse@0462166f94aa47d82035443f"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 122,
+            "original_speed_seconds": 77.22,
+            "sha256": "986ea834c3a90444ae48f48f1bfe2bfafd268122e4d7870bc60394298bc81975"
+          }
+        },
+        "typed-but-adjacent": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "near",
+                "粮食存放屋",
+                "所指农场围界"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "粮食存放屋",
+                "goods-storehouse@0462166f94aa47d82035443f"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "not",
+                [
+                  "within_region",
+                  "粮食存放屋",
+                  "所指农场围界"
+                ]
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 1141939511,
+              "kind": "ack",
+              "fields": {
+                "context": 7805,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown"
+                }
+              }
+            },
+            "canonical_packet_bytes": 47,
+            "original_speed_seconds": 13.86,
+            "sha256": "a6827d7b0148f3a18818b2cf04ccf0f7c6dc688b7836ffc2222967ac30465bfb"
+          }
+        },
+        "operated-at-another-location": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "within_region",
+                "粮食存放屋",
+                "异地围界"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "粮食存放屋",
+                "goods-storehouse@0462166f94aa47d82035443f"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 3855192802,
+              "kind": "ack",
+              "fields": {
+                "context": 7805,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown"
+                }
+              }
+            },
+            "canonical_packet_bytes": 47,
+            "original_speed_seconds": 13.86,
+            "sha256": "391649581e9dbf8e9b984162c64b5939927a5814029a33640150cae3943f9843"
+          }
+        },
+        "other-definition-with-same-name": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "within_region",
+                "粮食存放屋",
+                "所指农场围界"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "粮食存放屋",
+                "goods-storehouse@91915c41e914ec4c7b0baf8f"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 2330789766,
+              "kind": "ack",
+              "fields": {
+                "context": 7805,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "instance_of",
+                      "粮食存放屋",
+                      "goods-storehouse@0462166f94aa47d82035443f"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 125,
+            "original_speed_seconds": 79.86,
+            "sha256": "59a651301e0c5af379bd89a5731e77d8f38d4f88429a6cc0c9d19e1ff5c98ebf"
+          }
+        },
+        "empty-records-leave-open-existence-unknown": {
+          "receiver_facts": [],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 1100031567,
+              "kind": "ack",
+              "fields": {
+                "context": 7805,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown"
+                }
+              }
+            },
+            "canonical_packet_bytes": 47,
+            "original_speed_seconds": 13.86,
+            "sha256": "6176ba9f870ebbc72b06bbdc483e47a0b778dc410d81b8bb095e1adee5f009de"
+          }
+        },
+        "conflicted-witness-retains-positive-support": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "within_region",
+                "粮食存放屋",
+                "所指农场围界"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "粮食存放屋",
+                "goods-storehouse@0462166f94aa47d82035443f"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "not",
+                [
+                  "within_region",
+                  "粮食存放屋",
+                  "所指农场围界"
+                ]
+              ]
+            }
+          ],
+          "decision": "true",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 2790090409,
+              "kind": "ack",
+              "fields": {
+                "context": 7805,
+                "state": "true",
+                "value": {
+                  "state": "true",
+                  "support": [
+                    "fact:0",
+                    "fact:1"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 64,
+            "original_speed_seconds": 32.34,
+            "sha256": "36503fdc8ae6e463939bf7181e3cac556f6784bd432ac277b53cc49a93669c60"
+          }
+        }
+      }
+    }
+  ]
+}

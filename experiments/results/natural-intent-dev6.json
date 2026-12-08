@@ -1,0 +1,91 @@
+{
+  "backend": "offline",
+  "clarification": {
+    "source": "能从调度中心到实验室吗？",
+    "lexicon": "caacca3048ea884dff4054b36fffd64e",
+    "status": "clarify",
+    "question": "你指的是哪一个？",
+    "options": [
+      {
+        "id": "east_lab",
+        "names": [
+          "实验室",
+          "东实验室",
+          "the lab",
+          "the east lab",
+          "east lab"
+        ]
+      },
+      {
+        "id": "lab",
+        "names": [
+          "实验室",
+          "西实验室",
+          "the lab",
+          "the west lab",
+          "west lab"
+        ]
+      }
+    ]
+  },
+  "clarification_emitted_audio": false,
+  "reviewed": {
+    "source": "能从调度中心到西实验室，并且西实验室没有关闭吗？",
+    "lexicon": "caacca3048ea884dff4054b36fffd64e",
+    "status": "ready",
+    "draft": {
+      "formula": "(reachable(start=\"hub\", destination=\"lab\")) and (not closed(place=\"lab\"))",
+      "given": [],
+      "bind": {}
+    }
+  },
+  "received": {
+    "version": 1,
+    "id": 41,
+    "kind": "request",
+    "fields": {
+      "action": "logic.lexical/1",
+      "value": {
+        "ask": [
+          "and",
+          [
+            "reachable",
+            "hub",
+            "lab"
+          ],
+          [
+            "not",
+            [
+              "closed",
+              "lab"
+            ]
+          ]
+        ]
+      },
+      "x-awlp-lexicon": "caacca3048ea884dff4054b36fffd64e"
+    }
+  },
+  "answer": {
+    "version": 1,
+    "id": 1598174222,
+    "kind": "ack",
+    "fields": {
+      "context": 41,
+      "state": "true",
+      "value": {
+        "state": "true",
+        "support": [
+          "f1",
+          "f2",
+          "f3",
+          "r1",
+          "r2"
+        ]
+      }
+    }
+  },
+  "seconds": {
+    "question": 52.51,
+    "answer": 26.55
+  }
+}

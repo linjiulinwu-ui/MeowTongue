@@ -1,0 +1,59 @@
+{
+  "version": "0.2.0.dev106",
+  "date": "2026-12-04",
+  "seed": null,
+  "model": "local source screening with OpenCC, pending review",
+  "model_tokens": null,
+  "commands": [
+    [
+      "python",
+      "experiments/produce_cat_words.py",
+      "--screen",
+      "4570",
+      "--work",
+      "runs/language-dev106/next-volume-screen"
+    ],
+    [
+      "python",
+      "runs/language-dev106/filter_volume_screen.py"
+    ]
+  ],
+  "current_volume": 20913,
+  "next_boundary": 27600,
+  "boundary_gap": 6687,
+  "screened_mapped_nouns": 4570,
+  "candidate_queue_size": 4368,
+  "rejected_by_check": {
+    "previous_editorial_hold": 202
+  },
+  "admitted_fixed_entries": 0,
+  "candidate_shortfall_at_full_admission": 2319,
+  "remaining_translation_source_candidates": {
+    "v": 315,
+    "n": 5061
+  },
+  "translation_source_sha256": "3fa8d8af352a748442fb133a75dfb48ef35317a8f0a9f41ff43b99ff77d57557",
+  "queue_sha256": "3620d6c1aae76bd3316384d2a81cd6c1703f3ab113275a4a8255b9839e93dd87",
+  "source_sha256": "335e76f604fbee825fb5aa222ffbdab88d827d1f335abbbfe294c769bc9d339f",
+  "inventory_and_history_sha256": {
+    "language-nouns-dev106.json": "4f06410148bce8eb7b65cbe5b820236ef49b503f81d44c6a774f7d9d66591ab8",
+    "language-progress-dev106.json": "2f79ac9c745adcf5793b0a9ba732251b183ec7e0cb953b1f6320a6f25d774926",
+    "lexicon-admission-dev101.json": "c55a8f1e6d5598184e69d06787dc139834ef1518d63c8d0a4af2943d9f0712d6",
+    "lexicon-admission-dev102.json": "1bb497bf477ddd89bb59241cfac50b7bd4544c9fd4c51baea0cfd650b9f00248",
+    "lexicon-admission-dev103.json": "69b1c594569a2de50f0803c0f989158ece0f264d0c1ea449b542f29a0bf75e4a",
+    "lexicon-admission-dev78.json": "e887adb6ca3fff114bc9b29b09f1362ed50b3ba523f9c7cad421aa308a2036f2",
+    "lexicon-admission-dev79.json": "cbebce3484b5f8ce0285c25a0755445b83d7c2bd0b09599f20b1b214d3016e4d",
+    "lexicon-admission-dev80.json": "2ffb4fc68ad5fee13abaaf98d81621c5ca865381509349dcbe7bbc12ffd8011d",
+    "lexicon-admission-dev81.json": "10a99f567412aeea3b5d5fd78247ab95e7a5b7b46811562a625cfb6054cc9743",
+    "lexicon-admission-dev82.json": "dc244731e416e990d7bc3db22c259f6dcb149edcebea74654f84f9cba77be177",
+    "lexicon-admission-dev83.json": "9311c7666927571ce96df59d6ea357ad1b607f100ec620c9d090bcf44040a446",
+    "lexicon-admission-dev84.json": "7c9384c851cc2ad2829d81eca76df3bced2cf0e46c414729bb3910a0d942e449",
+    "lexicon-admission-dev85.json": "86dc24d9bedc9821e88706e28d5c216842f88086d996dfd68306edb2adb038d1",
+    "lexicon-admission-dev88.json": "a88a46af82d5ea640204e5384e9580df98e5db8ff0a58ef191dfd2e71f49c325",
+    "lexicon-admission-dev90.json": "293162b0de1cb7e3fe58a09a044e2c32018b4271649a6c8cf8db4ba24cc3a58a",
+    "lexicon-admission-dev92.json": "9327d78cc73f6c93cd0338333959860d0aac42dac6a571f659207792b4f832e5",
+    "lexicon-admission-dev95.json": "08de8b95e4697d4ece2f581880d47de0cde8e6d561574070f21fe272c0424532",
+    "lexicon-admission-dev97.json": "ca9270730014a32e594aa29462cecefdb83b801b6897062aa2a4643d2be9387e",
+    "lexicon-admission-dev99.json": "068db4de9181b2fe4604718ab7f340bea72c8756bc47ce43bb1f20b5b53ebfa2"
+  }
+}

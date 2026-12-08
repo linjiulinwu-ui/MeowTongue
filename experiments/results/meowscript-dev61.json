@@ -1,0 +1,348 @@
+{
+  "version": "0.2.0.dev61",
+  "script": "awlp.meowscript/1",
+  "date": "2026-12-02",
+  "command": [
+    "python",
+    "experiments/verify_meowscript.py"
+  ],
+  "python": "3.13.7",
+  "seed": null,
+  "model": "deterministic local rule engine",
+  "wire_format": "existing AWLP frame",
+  "lexicon_fingerprint": "b33b0d0704e951475ba749e2621bcaf8",
+  "signs": 234,
+  "relations": 133,
+  "round_trips": [
+    {
+      "original": {
+        "act": "assert",
+        "claim": [
+          "located",
+          "小猫",
+          "窝"
+        ]
+      },
+      "written": "",
+      "restored": {
+        "act": "assert",
+        "claim": [
+          "located",
+          "小猫",
+          "窝"
+        ]
+      },
+      "frame_sha256": "896099af75e5289fcc15e3d227dd1f4adfa2ac715c3a7a2927ac0cd00b6889bc",
+      "glyph_count": 11,
+      "reply_state": "received"
+    },
+    {
+      "original": {
+        "act": "ask",
+        "ask": [
+          "not",
+          [
+            "wet",
+            "窝"
+          ]
+        ]
+      },
+      "written": "",
+      "restored": {
+        "act": "ask",
+        "ask": [
+          "not",
+          [
+            "wet",
+            "窝"
+          ]
+        ]
+      },
+      "frame_sha256": "a0a378eb7289a13ab1f71227a01db5df7ba21eb4a2fbac50fa7b7d3d57fd2d4b",
+      "glyph_count": 13,
+      "reply_state": "true"
+    },
+    {
+      "original": {
+        "act": "request",
+        "goal": [
+          "located",
+          "小猫",
+          "窝"
+        ],
+        "when": [
+          "weather_at",
+          "雨",
+          "庭院"
+        ]
+      },
+      "written": "",
+      "restored": {
+        "act": "request",
+        "goal": [
+          "located",
+          "小猫",
+          "窝"
+        ],
+        "when": [
+          "weather_at",
+          "雨",
+          "庭院"
+        ]
+      },
+      "frame_sha256": "1271585d637976a36d86ebdb6c2d987526a942ac1fa7df5cc18a41dd6064aeaf",
+      "glyph_count": 17,
+      "reply_state": "received"
+    },
+    {
+      "original": {
+        "act": "define",
+        "define": [
+          {
+            "name": "回窝约定",
+            "params": [
+              "?猫"
+            ],
+            "body": [
+              "implies",
+              [
+                "weather_at",
+                "雨",
+                "庭院"
+              ],
+              [
+                "located",
+                "?猫",
+                "窝"
+              ]
+            ]
+          }
+        ]
+      },
+      "written": "",
+      "restored": {
+        "act": "define",
+        "define": [
+          {
+            "body": [
+              "implies",
+              [
+                "weather_at",
+                "雨",
+                "庭院"
+              ],
+              [
+                "located",
+                "?猫",
+                "窝"
+              ]
+            ],
+            "name": "回窝约定",
+            "params": [
+              "?猫"
+            ]
+          }
+        ]
+      },
+      "frame_sha256": "407a1fbde0ef908529a52c1c08803bc67a5ec89af45a6e5ce015bc125f741812",
+      "glyph_count": 30,
+      "reply_state": "definition-checked"
+    },
+    {
+      "original": {
+        "act": "ask",
+        "ask": [
+          "forall",
+          {
+            "?猫": "猫们"
+          },
+          [
+            "回窝约定",
+            "?猫"
+          ]
+        ]
+      },
+      "written": "",
+      "restored": {
+        "act": "ask",
+        "ask": [
+          "forall",
+          {
+            "?猫": "猫们"
+          },
+          [
+            "回窝约定",
+            "?猫"
+          ]
+        ]
+      },
+      "frame_sha256": "7aa99908d5fa77abd4f57f88302c31ef4a7ccf0ac4ef948b7443df22af131750",
+      "glyph_count": 17,
+      "reply_state": "true"
+    },
+    {
+      "original": {
+        "act": "report",
+        "claim": [
+          "located",
+          "小猫",
+          "窝"
+        ],
+        "source": "铃铛日志"
+      },
+      "written": "",
+      "restored": {
+        "act": "report",
+        "claim": [
+          "located",
+          "小猫",
+          "窝"
+        ],
+        "source": "铃铛日志"
+      },
+      "frame_sha256": "2c263df9973a7ca03598c4afcefec00e95272846bec3f57ca15b94a2e694491c",
+      "glyph_count": 38,
+      "reply_state": "received"
+    },
+    {
+      "original": {
+        "act": "challenge",
+        "claim": [
+          "located",
+          "小猫",
+          "窝"
+        ]
+      },
+      "written": "",
+      "restored": {
+        "act": "challenge",
+        "claim": [
+          "located",
+          "小猫",
+          "窝"
+        ]
+      },
+      "frame_sha256": "5575062bab0d495586494a08207c7b4ba5e064a056ddf7ce439939b8f482233b",
+      "glyph_count": 11,
+      "reply_state": "received"
+    },
+    {
+      "original": {
+        "act": "correct",
+        "claim": [
+          "located",
+          "小猫",
+          "窝"
+        ]
+      },
+      "written": "",
+      "restored": {
+        "act": "correct",
+        "claim": [
+          "located",
+          "小猫",
+          "窝"
+        ]
+      },
+      "frame_sha256": "062061d81f59d95cef6a843c59c089de10fefaa462395369f1e4a7b3dd5ff9f7",
+      "glyph_count": 11,
+      "reply_state": "received"
+    },
+    {
+      "original": {
+        "act": "clarify",
+        "detail": "你指的是哪一只小猫？"
+      },
+      "written": "",
+      "restored": {
+        "act": "clarify",
+        "detail": "你指的是哪一只小猫？"
+      },
+      "frame_sha256": "6cfd2f0cf39e867934bd3e735640596e8a1a933a0e25e10698d247bc7456bbeb",
+      "glyph_count": 68,
+      "reply_state": "received"
+    },
+    {
+      "original": {
+        "act": "propose",
+        "goal": [
+          "located",
+          "小猫",
+          "窝"
+        ],
+        "when": [
+          "wet",
+          "庭院"
+        ]
+      },
+      "written": "",
+      "restored": {
+        "act": "propose",
+        "goal": [
+          "located",
+          "小猫",
+          "窝"
+        ],
+        "when": [
+          "wet",
+          "庭院"
+        ]
+      },
+      "frame_sha256": "a53a05210c15fa4fdf753b15c7319e274678a90195bef653bdc5e823d13a2f3e",
+      "glyph_count": 16,
+      "reply_state": "received"
+    }
+  ],
+  "wav_exchange": {
+    "carrier": "brief-meow",
+    "audio": {
+      "question.wav": {
+        "samples": 2296800,
+        "rate_hz": 24000,
+        "seconds": 95.7,
+        "sha256": "1eaf556a3009fb88e89ef312f9d254603b591a549b0bcc9b4070c732e9a3d602"
+      },
+      "answer.wav": {
+        "samples": 586080,
+        "rate_hz": 24000,
+        "seconds": 24.42,
+        "sha256": "2de997d63785d56af7ba6625f140c0ce729328ae0255123de96112aeea17f55b"
+      }
+    },
+    "decoded_question": {
+      "version": 1,
+      "id": 20,
+      "kind": "request",
+      "fields": {
+        "action": "open.language/1",
+        "value": {
+          "act": "ask",
+          "ask": [
+            "not",
+            [
+              "wet",
+              "窝"
+            ]
+          ]
+        },
+        "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+      }
+    },
+    "decoded_answer": {
+      "version": 1,
+      "id": 21,
+      "kind": "ack",
+      "fields": {
+        "context": 20,
+        "state": "true",
+        "value": {
+          "state": "true",
+          "support": [
+            "observed_dry"
+          ]
+        }
+      }
+    },
+    "written_answer": ""
+  }
+}

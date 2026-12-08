@@ -1,0 +1,44 @@
+{
+  "version": "0.2.0.dev101",
+  "date": "2026-12-04",
+  "seed": null,
+  "model": "local OpenCC traditional-to-simplified spelling comparison",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "runs/language-dev101/screen_aliases.py"
+  ],
+  "preset": "t2s",
+  "initial_review_sha256": "1bd3add54b5a840acc04d457fa392339e9ee1c17f0ff227fc4750f3b81d48edd",
+  "prior_entries": 18916,
+  "candidates": 732,
+  "pairs": [
+    {
+      "candidate": "oewn-00901115-v",
+      "label": "行屈膝礼",
+      "old": {
+        "label": "行屈膝礼",
+        "sense": "oewn-02044394-v"
+      },
+      "reason": "行屈膝礼已有固定动作。"
+    },
+    {
+      "candidate": "oewn-00685589-v",
+      "label": "信以为真",
+      "old": {
+        "label": "信以为真",
+        "sense": "oewn-00688348-v"
+      },
+      "reason": "信以为真已有固定动作。"
+    },
+    {
+      "candidate": "oewn-00743542-v",
+      "label": "说个不停",
+      "old": {
+        "label": "说个不停",
+        "sense": "oewn-00965904-v"
+      },
+      "reason": "说个不停已有固定动作。"
+    }
+  ]
+}

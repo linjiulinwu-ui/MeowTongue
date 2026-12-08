@@ -1,0 +1,75 @@
+{
+  "version": "0.2.0.dev92",
+  "date": "2026-12-04",
+  "seed": null,
+  "model": "local AWLP reference engine",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "runs/language-dev92/verify_replay.py"
+  ],
+  "volume": {
+    "numerator": 18034,
+    "denominator": 69000,
+    "percent": 26.136232,
+    "reached_gates": [
+      10,
+      20
+    ],
+    "audited_gates": [
+      10,
+      20
+    ],
+    "pending_gates": []
+  },
+  "logic_quality_gate": {
+    "numerator": 96,
+    "denominator": 240,
+    "percent": 40.0,
+    "reached_gates": [
+      10,
+      20,
+      30,
+      40
+    ],
+    "audited_gates": [
+      10,
+      20,
+      30,
+      40
+    ],
+    "pending_gates": []
+  },
+  "previous_counts_preserved": {
+    "nouns": 14834,
+    "actions": 2704
+  },
+  "retained_checkpoints": [
+    10,
+    20
+  ],
+  "reproduced_evidence_evaluations": 89120,
+  "reproduced_sampled_wav_hashes": 40,
+  "editorial": {
+    "candidates": 314,
+    "accepted_by_shard": {
+      "mapped-everyday": 223,
+      "translated-actions": 63
+    },
+    "held": 28,
+    "editorial_holds": 28,
+    "targeted_context_utf8_bytes": 253187,
+    "old_catalog_pairs_checked": 1256,
+    "within_batch_close_pairs": 35,
+    "full_context_utf8_bytes": 3650624,
+    "byte_reduction_percent": 93.06455553899826
+  },
+  "compound_acoustic_reply_states": {
+    "supported": "true",
+    "solvent-and-solute-reversed": "unknown",
+    "only-a-plan": "unknown",
+    "wrong-cup": "unknown",
+    "action-refuted": "false",
+    "action-disputed": "both"
+  }
+}

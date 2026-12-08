@@ -1,0 +1,24 @@
+{
+  "version": "0.2.0.dev102",
+  "date": "2026-12-04",
+  "seed": null,
+  "model": "local OpenCC traditional-to-simplified spelling comparison",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "runs/language-dev102/verify_spellings.py"
+  ],
+  "dependencies": {
+    "opencc-python-reimplemented": "0.1.7"
+  },
+  "preset": "t2s",
+  "inputs_sha256": {
+    "lexicon-admission-dev102.json": "1bb497bf477ddd89bb59241cfac50b7bd4544c9fd4c51baea0cfd650b9f00248",
+    "language-nouns-dev102.json": "87ad478540a6bbbb7363ea5945b53e3dea1663735364bfcba0a6a9e3ab5fefeb",
+    "language-progress-dev102.json": "3d3cbc5d0f893fe4a49dee7c08695d2f2cdaec023041e2ee49b0bc341e780c29"
+  },
+  "compared_entries": 20700,
+  "checked_new_senses": 1082,
+  "new_entry_collisions": [],
+  "all_inventory_collisions": []
+}

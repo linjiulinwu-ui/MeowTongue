@@ -1,0 +1,12 @@
+{
+  "act": "ask",
+  "define": [
+    {
+      "name": "干燥锁",
+      "params": ["?cover", "?operator", "?device"],
+      "body": ["and", ["wet", "?cover"], ["not", ["authorized", "?operator", "start", "?device"]]]
+    }
+  ],
+  "ask": ["干燥锁", "cover_A", "operator_A", "press_A"],
+  "with": [["not", ["authorized", "operator_A", "start", "press_A"]]]
+}

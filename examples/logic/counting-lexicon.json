@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "name": "counting_demo",
+  "revision": 1,
+  "words": {
+    "quiet": {"roles": ["room"], "aliases": ["安静"], "meaning": "The room is currently quiet."},
+    "occupied": {"roles": ["room"], "aliases": ["占用"], "meaning": "Someone is currently using this room."},
+    "ready": {"roles": ["device"], "aliases": ["就绪"], "meaning": "The device is ready for use."}
+  }
+}

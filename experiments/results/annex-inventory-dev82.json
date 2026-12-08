@@ -1,0 +1,1066 @@
+{
+  "version": "0.2.0.dev82",
+  "command": [
+    "python",
+    "experiments/annex_inventory.py"
+  ],
+  "model": "local AWLP reference engine with fictional issuance archives",
+  "model_tokens": null,
+  "seed": null,
+  "date": "2026-12-02",
+  "corpus_sha256": "894b49179e04033348b25b33c14fb091b3e8024f365bef9da3eb0a8a3e50909c",
+  "sentence": {
+    "id": "09-03",
+    "domain": "法律条款",
+    "kind": "数量与计数",
+    "text": "本协议包含十份附件。",
+    "source": "本次盲建任务场景"
+  },
+  "issued_version": "A9协议正式v4",
+  "ask": [
+    "count.exactly",
+    10,
+    {
+      "?annex": "annexes"
+    },
+    [
+      "and",
+      [
+        "part_of",
+        "?annex",
+        "A9协议正式v4"
+      ],
+      [
+        "instance_of",
+        "?annex",
+        "正式纳入的协议附件单元"
+      ]
+    ]
+  ],
+  "scope": "locally pinned exhaustive annex index for one formally issued version",
+  "trials": {
+    "ten-issued": {
+      "members": [
+        "A9-v4/附件-01",
+        "A9-v4/附件-02",
+        "A9-v4/附件-03",
+        "A9-v4/附件-04",
+        "A9-v4/附件-05",
+        "A9-v4/附件-06",
+        "A9-v4/附件-07",
+        "A9-v4/附件-08",
+        "A9-v4/附件-09",
+        "A9-v4/附件-10"
+      ],
+      "candidate": "{\"incorporated_annex_ids\": [\"A9-v4/附件-01\", \"A9-v4/附件-02\", \"A9-v4/附件-03\", \"A9-v4/附件-04\", \"A9-v4/附件-05\", \"A9-v4/附件-06\", \"A9-v4/附件-07\", \"A9-v4/附件-08\", \"A9-v4/附件-09\", \"A9-v4/附件-10\"], \"issued_version\": \"A9协议正式v4\"}",
+      "local_pins": {
+        "A9协议正式v4": "b28d9aaf6e4f9c31a0feb30484031b56eea3aabe431a329f9add15e1e90c6d19"
+      },
+      "expected": "true",
+      "result": {
+        "state": "true",
+        "reason": "issued-registry",
+        "facts": [
+          {
+            "id": "issued-registry:1",
+            "literal": [
+              "part_of",
+              "A9-v4/附件-01",
+              "A9协议正式v4"
+            ]
+          },
+          {
+            "id": "issued-registry:2",
+            "literal": [
+              "instance_of",
+              "A9-v4/附件-01",
+              "正式纳入的协议附件单元"
+            ]
+          },
+          {
+            "id": "issued-registry:3",
+            "literal": [
+              "part_of",
+              "A9-v4/附件-02",
+              "A9协议正式v4"
+            ]
+          },
+          {
+            "id": "issued-registry:4",
+            "literal": [
+              "instance_of",
+              "A9-v4/附件-02",
+              "正式纳入的协议附件单元"
+            ]
+          },
+          {
+            "id": "issued-registry:5",
+            "literal": [
+              "part_of",
+              "A9-v4/附件-03",
+              "A9协议正式v4"
+            ]
+          },
+          {
+            "id": "issued-registry:6",
+            "literal": [
+              "instance_of",
+              "A9-v4/附件-03",
+              "正式纳入的协议附件单元"
+            ]
+          },
+          {
+            "id": "issued-registry:7",
+            "literal": [
+              "part_of",
+              "A9-v4/附件-04",
+              "A9协议正式v4"
+            ]
+          },
+          {
+            "id": "issued-registry:8",
+            "literal": [
+              "instance_of",
+              "A9-v4/附件-04",
+              "正式纳入的协议附件单元"
+            ]
+          },
+          {
+            "id": "issued-registry:9",
+            "literal": [
+              "part_of",
+              "A9-v4/附件-05",
+              "A9协议正式v4"
+            ]
+          },
+          {
+            "id": "issued-registry:10",
+            "literal": [
+              "instance_of",
+              "A9-v4/附件-05",
+              "正式纳入的协议附件单元"
+            ]
+          },
+          {
+            "id": "issued-registry:11",
+            "literal": [
+              "part_of",
+              "A9-v4/附件-06",
+              "A9协议正式v4"
+            ]
+          },
+          {
+            "id": "issued-registry:12",
+            "literal": [
+              "instance_of",
+              "A9-v4/附件-06",
+              "正式纳入的协议附件单元"
+            ]
+          },
+          {
+            "id": "issued-registry:13",
+            "literal": [
+              "part_of",
+              "A9-v4/附件-07",
+              "A9协议正式v4"
+            ]
+          },
+          {
+            "id": "issued-registry:14",
+            "literal": [
+              "instance_of",
+              "A9-v4/附件-07",
+              "正式纳入的协议附件单元"
+            ]
+          },
+          {
+            "id": "issued-registry:15",
+            "literal": [
+              "part_of",
+              "A9-v4/附件-08",
+              "A9协议正式v4"
+            ]
+          },
+          {
+            "id": "issued-registry:16",
+            "literal": [
+              "instance_of",
+              "A9-v4/附件-08",
+              "正式纳入的协议附件单元"
+            ]
+          },
+          {
+            "id": "issued-registry:17",
+            "literal": [
+              "part_of",
+              "A9-v4/附件-09",
+              "A9协议正式v4"
+            ]
+          },
+          {
+            "id": "issued-registry:18",
+            "literal": [
+              "instance_of",
+              "A9-v4/附件-09",
+              "正式纳入的协议附件单元"
+            ]
+          },
+          {
+            "id": "issued-registry:19",
+            "literal": [
+              "part_of",
+              "A9-v4/附件-10",
+              "A9协议正式v4"
+            ]
+          },
+          {
+            "id": "issued-registry:20",
+            "literal": [
+              "instance_of",
+              "A9-v4/附件-10",
+              "正式纳入的协议附件单元"
+            ]
+          }
+        ],
+        "receipt": {
+          "context": 41,
+          "state": "received",
+          "value": {
+            "act": "assert"
+          }
+        },
+        "reply": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "issued-registry:1",
+              "issued-registry:10",
+              "issued-registry:11",
+              "issued-registry:12",
+              "issued-registry:13",
+              "issued-registry:14",
+              "issued-registry:15",
+              "issued-registry:16",
+              "issued-registry:17",
+              "issued-registry:18",
+              "issued-registry:19",
+              "issued-registry:2",
+              "issued-registry:20",
+              "issued-registry:3",
+              "issued-registry:4",
+              "issued-registry:5",
+              "issued-registry:6",
+              "issued-registry:7",
+              "issued-registry:8",
+              "issued-registry:9"
+            ]
+          }
+        }
+      }
+    },
+    "nine-issued": {
+      "members": [
+        "A9-v4/附件-01",
+        "A9-v4/附件-02",
+        "A9-v4/附件-03",
+        "A9-v4/附件-04",
+        "A9-v4/附件-05",
+        "A9-v4/附件-06",
+        "A9-v4/附件-07",
+        "A9-v4/附件-08",
+        "A9-v4/附件-09"
+      ],
+      "candidate": "{\"incorporated_annex_ids\": [\"A9-v4/附件-01\", \"A9-v4/附件-02\", \"A9-v4/附件-03\", \"A9-v4/附件-04\", \"A9-v4/附件-05\", \"A9-v4/附件-06\", \"A9-v4/附件-07\", \"A9-v4/附件-08\", \"A9-v4/附件-09\"], \"issued_version\": \"A9协议正式v4\"}",
+      "local_pins": {
+        "A9协议正式v4": "5efcf478e86fa5cac89040d8a725b32a958bce65cdb46c0b542f69b44a61f65b"
+      },
+      "expected": "false",
+      "result": {
+        "state": "false",
+        "reason": "issued-registry",
+        "facts": [
+          {
+            "id": "issued-registry:1",
+            "literal": [
+              "part_of",
+              "A9-v4/附件-01",
+              "A9协议正式v4"
+            ]
+          },
+          {
+            "id": "issued-registry:2",
+            "literal": [
+              "instance_of",
+              "A9-v4/附件-01",
+              "正式纳入的协议附件单元"
+            ]
+          },
+          {
+            "id": "issued-registry:3",
+            "literal": [
+              "part_of",
+              "A9-v4/附件-02",
+              "A9协议正式v4"
+            ]
+          },
+          {
+            "id": "issued-registry:4",
+            "literal": [
+              "instance_of",
+              "A9-v4/附件-02",
+              "正式纳入的协议附件单元"
+            ]
+          },
+          {
+            "id": "issued-registry:5",
+            "literal": [
+              "part_of",
+              "A9-v4/附件-03",
+              "A9协议正式v4"
+            ]
+          },
+          {
+            "id": "issued-registry:6",
+            "literal": [
+              "instance_of",
+              "A9-v4/附件-03",
+              "正式纳入的协议附件单元"
+            ]
+          },
+          {
+            "id": "issued-registry:7",
+            "literal": [
+              "part_of",
+              "A9-v4/附件-04",
+              "A9协议正式v4"
+            ]
+          },
+          {
+            "id": "issued-registry:8",
+            "literal": [
+              "instance_of",
+              "A9-v4/附件-04",
+              "正式纳入的协议附件单元"
+            ]
+          },
+          {
+            "id": "issued-registry:9",
+            "literal": [
+              "part_of",
+              "A9-v4/附件-05",
+              "A9协议正式v4"
+            ]
+          },
+          {
+            "id": "issued-registry:10",
+            "literal": [
+              "instance_of",
+              "A9-v4/附件-05",
+              "正式纳入的协议附件单元"
+            ]
+          },
+          {
+            "id": "issued-registry:11",
+            "literal": [
+              "part_of",
+              "A9-v4/附件-06",
+              "A9协议正式v4"
+            ]
+          },
+          {
+            "id": "issued-registry:12",
+            "literal": [
+              "instance_of",
+              "A9-v4/附件-06",
+              "正式纳入的协议附件单元"
+            ]
+          },
+          {
+            "id": "issued-registry:13",
+            "literal": [
+              "part_of",
+              "A9-v4/附件-07",
+              "A9协议正式v4"
+            ]
+          },
+          {
+            "id": "issued-registry:14",
+            "literal": [
+              "instance_of",
+              "A9-v4/附件-07",
+              "正式纳入的协议附件单元"
+            ]
+          },
+          {
+            "id": "issued-registry:15",
+            "literal": [
+              "part_of",
+              "A9-v4/附件-08",
+              "A9协议正式v4"
+            ]
+          },
+          {
+            "id": "issued-registry:16",
+            "literal": [
+              "instance_of",
+              "A9-v4/附件-08",
+              "正式纳入的协议附件单元"
+            ]
+          },
+          {
+            "id": "issued-registry:17",
+            "literal": [
+              "part_of",
+              "A9-v4/附件-09",
+              "A9协议正式v4"
+            ]
+          },
+          {
+            "id": "issued-registry:18",
+            "literal": [
+              "instance_of",
+              "A9-v4/附件-09",
+              "正式纳入的协议附件单元"
+            ]
+          }
+        ],
+        "receipt": {
+          "context": 41,
+          "state": "received",
+          "value": {
+            "act": "assert"
+          }
+        },
+        "reply": {
+          "context": 41,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": []
+          }
+        }
+      }
+    },
+    "eleven-issued": {
+      "members": [
+        "A9-v4/附件-01",
+        "A9-v4/附件-02",
+        "A9-v4/附件-03",
+        "A9-v4/附件-04",
+        "A9-v4/附件-05",
+        "A9-v4/附件-06",
+        "A9-v4/附件-07",
+        "A9-v4/附件-08",
+        "A9-v4/附件-09",
+        "A9-v4/附件-10",
+        "A9-v4/附件-11"
+      ],
+      "candidate": "{\"incorporated_annex_ids\": [\"A9-v4/附件-01\", \"A9-v4/附件-02\", \"A9-v4/附件-03\", \"A9-v4/附件-04\", \"A9-v4/附件-05\", \"A9-v4/附件-06\", \"A9-v4/附件-07\", \"A9-v4/附件-08\", \"A9-v4/附件-09\", \"A9-v4/附件-10\", \"A9-v4/附件-11\"], \"issued_version\": \"A9协议正式v4\"}",
+      "local_pins": {
+        "A9协议正式v4": "bdfb8cd500d64f513efa420461b69d3791d752c755fe35110166d4d724e919f6"
+      },
+      "expected": "false",
+      "result": {
+        "state": "false",
+        "reason": "issued-registry",
+        "facts": [
+          {
+            "id": "issued-registry:1",
+            "literal": [
+              "part_of",
+              "A9-v4/附件-01",
+              "A9协议正式v4"
+            ]
+          },
+          {
+            "id": "issued-registry:2",
+            "literal": [
+              "instance_of",
+              "A9-v4/附件-01",
+              "正式纳入的协议附件单元"
+            ]
+          },
+          {
+            "id": "issued-registry:3",
+            "literal": [
+              "part_of",
+              "A9-v4/附件-02",
+              "A9协议正式v4"
+            ]
+          },
+          {
+            "id": "issued-registry:4",
+            "literal": [
+              "instance_of",
+              "A9-v4/附件-02",
+              "正式纳入的协议附件单元"
+            ]
+          },
+          {
+            "id": "issued-registry:5",
+            "literal": [
+              "part_of",
+              "A9-v4/附件-03",
+              "A9协议正式v4"
+            ]
+          },
+          {
+            "id": "issued-registry:6",
+            "literal": [
+              "instance_of",
+              "A9-v4/附件-03",
+              "正式纳入的协议附件单元"
+            ]
+          },
+          {
+            "id": "issued-registry:7",
+            "literal": [
+              "part_of",
+              "A9-v4/附件-04",
+              "A9协议正式v4"
+            ]
+          },
+          {
+            "id": "issued-registry:8",
+            "literal": [
+              "instance_of",
+              "A9-v4/附件-04",
+              "正式纳入的协议附件单元"
+            ]
+          },
+          {
+            "id": "issued-registry:9",
+            "literal": [
+              "part_of",
+              "A9-v4/附件-05",
+              "A9协议正式v4"
+            ]
+          },
+          {
+            "id": "issued-registry:10",
+            "literal": [
+              "instance_of",
+              "A9-v4/附件-05",
+              "正式纳入的协议附件单元"
+            ]
+          },
+          {
+            "id": "issued-registry:11",
+            "literal": [
+              "part_of",
+              "A9-v4/附件-06",
+              "A9协议正式v4"
+            ]
+          },
+          {
+            "id": "issued-registry:12",
+            "literal": [
+              "instance_of",
+              "A9-v4/附件-06",
+              "正式纳入的协议附件单元"
+            ]
+          },
+          {
+            "id": "issued-registry:13",
+            "literal": [
+              "part_of",
+              "A9-v4/附件-07",
+              "A9协议正式v4"
+            ]
+          },
+          {
+            "id": "issued-registry:14",
+            "literal": [
+              "instance_of",
+              "A9-v4/附件-07",
+              "正式纳入的协议附件单元"
+            ]
+          },
+          {
+            "id": "issued-registry:15",
+            "literal": [
+              "part_of",
+              "A9-v4/附件-08",
+              "A9协议正式v4"
+            ]
+          },
+          {
+            "id": "issued-registry:16",
+            "literal": [
+              "instance_of",
+              "A9-v4/附件-08",
+              "正式纳入的协议附件单元"
+            ]
+          },
+          {
+            "id": "issued-registry:17",
+            "literal": [
+              "part_of",
+              "A9-v4/附件-09",
+              "A9协议正式v4"
+            ]
+          },
+          {
+            "id": "issued-registry:18",
+            "literal": [
+              "instance_of",
+              "A9-v4/附件-09",
+              "正式纳入的协议附件单元"
+            ]
+          },
+          {
+            "id": "issued-registry:19",
+            "literal": [
+              "part_of",
+              "A9-v4/附件-10",
+              "A9协议正式v4"
+            ]
+          },
+          {
+            "id": "issued-registry:20",
+            "literal": [
+              "instance_of",
+              "A9-v4/附件-10",
+              "正式纳入的协议附件单元"
+            ]
+          },
+          {
+            "id": "issued-registry:21",
+            "literal": [
+              "part_of",
+              "A9-v4/附件-11",
+              "A9协议正式v4"
+            ]
+          },
+          {
+            "id": "issued-registry:22",
+            "literal": [
+              "instance_of",
+              "A9-v4/附件-11",
+              "正式纳入的协议附件单元"
+            ]
+          }
+        ],
+        "receipt": {
+          "context": 41,
+          "state": "received",
+          "value": {
+            "act": "assert"
+          }
+        },
+        "reply": {
+          "context": 41,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "issued-registry:1",
+              "issued-registry:10",
+              "issued-registry:11",
+              "issued-registry:12",
+              "issued-registry:13",
+              "issued-registry:14",
+              "issued-registry:15",
+              "issued-registry:16",
+              "issued-registry:17",
+              "issued-registry:18",
+              "issued-registry:19",
+              "issued-registry:2",
+              "issued-registry:20",
+              "issued-registry:21",
+              "issued-registry:22",
+              "issued-registry:3",
+              "issued-registry:4",
+              "issued-registry:5",
+              "issued-registry:6",
+              "issued-registry:7",
+              "issued-registry:8",
+              "issued-registry:9"
+            ]
+          }
+        }
+      }
+    },
+    "same-members-different-order": {
+      "members": [
+        "A9-v4/附件-10",
+        "A9-v4/附件-09",
+        "A9-v4/附件-08",
+        "A9-v4/附件-07",
+        "A9-v4/附件-06",
+        "A9-v4/附件-05",
+        "A9-v4/附件-04",
+        "A9-v4/附件-03",
+        "A9-v4/附件-02",
+        "A9-v4/附件-01"
+      ],
+      "candidate": "{\"incorporated_annex_ids\": [\"A9-v4/附件-01\", \"A9-v4/附件-02\", \"A9-v4/附件-03\", \"A9-v4/附件-04\", \"A9-v4/附件-05\", \"A9-v4/附件-06\", \"A9-v4/附件-07\", \"A9-v4/附件-08\", \"A9-v4/附件-09\", \"A9-v4/附件-10\"], \"issued_version\": \"A9协议正式v4\"}",
+      "local_pins": {
+        "A9协议正式v4": "b28d9aaf6e4f9c31a0feb30484031b56eea3aabe431a329f9add15e1e90c6d19"
+      },
+      "expected": "true",
+      "result": {
+        "state": "true",
+        "reason": "issued-registry",
+        "facts": [
+          {
+            "id": "issued-registry:1",
+            "literal": [
+              "part_of",
+              "A9-v4/附件-01",
+              "A9协议正式v4"
+            ]
+          },
+          {
+            "id": "issued-registry:2",
+            "literal": [
+              "instance_of",
+              "A9-v4/附件-01",
+              "正式纳入的协议附件单元"
+            ]
+          },
+          {
+            "id": "issued-registry:3",
+            "literal": [
+              "part_of",
+              "A9-v4/附件-02",
+              "A9协议正式v4"
+            ]
+          },
+          {
+            "id": "issued-registry:4",
+            "literal": [
+              "instance_of",
+              "A9-v4/附件-02",
+              "正式纳入的协议附件单元"
+            ]
+          },
+          {
+            "id": "issued-registry:5",
+            "literal": [
+              "part_of",
+              "A9-v4/附件-03",
+              "A9协议正式v4"
+            ]
+          },
+          {
+            "id": "issued-registry:6",
+            "literal": [
+              "instance_of",
+              "A9-v4/附件-03",
+              "正式纳入的协议附件单元"
+            ]
+          },
+          {
+            "id": "issued-registry:7",
+            "literal": [
+              "part_of",
+              "A9-v4/附件-04",
+              "A9协议正式v4"
+            ]
+          },
+          {
+            "id": "issued-registry:8",
+            "literal": [
+              "instance_of",
+              "A9-v4/附件-04",
+              "正式纳入的协议附件单元"
+            ]
+          },
+          {
+            "id": "issued-registry:9",
+            "literal": [
+              "part_of",
+              "A9-v4/附件-05",
+              "A9协议正式v4"
+            ]
+          },
+          {
+            "id": "issued-registry:10",
+            "literal": [
+              "instance_of",
+              "A9-v4/附件-05",
+              "正式纳入的协议附件单元"
+            ]
+          },
+          {
+            "id": "issued-registry:11",
+            "literal": [
+              "part_of",
+              "A9-v4/附件-06",
+              "A9协议正式v4"
+            ]
+          },
+          {
+            "id": "issued-registry:12",
+            "literal": [
+              "instance_of",
+              "A9-v4/附件-06",
+              "正式纳入的协议附件单元"
+            ]
+          },
+          {
+            "id": "issued-registry:13",
+            "literal": [
+              "part_of",
+              "A9-v4/附件-07",
+              "A9协议正式v4"
+            ]
+          },
+          {
+            "id": "issued-registry:14",
+            "literal": [
+              "instance_of",
+              "A9-v4/附件-07",
+              "正式纳入的协议附件单元"
+            ]
+          },
+          {
+            "id": "issued-registry:15",
+            "literal": [
+              "part_of",
+              "A9-v4/附件-08",
+              "A9协议正式v4"
+            ]
+          },
+          {
+            "id": "issued-registry:16",
+            "literal": [
+              "instance_of",
+              "A9-v4/附件-08",
+              "正式纳入的协议附件单元"
+            ]
+          },
+          {
+            "id": "issued-registry:17",
+            "literal": [
+              "part_of",
+              "A9-v4/附件-09",
+              "A9协议正式v4"
+            ]
+          },
+          {
+            "id": "issued-registry:18",
+            "literal": [
+              "instance_of",
+              "A9-v4/附件-09",
+              "正式纳入的协议附件单元"
+            ]
+          },
+          {
+            "id": "issued-registry:19",
+            "literal": [
+              "part_of",
+              "A9-v4/附件-10",
+              "A9协议正式v4"
+            ]
+          },
+          {
+            "id": "issued-registry:20",
+            "literal": [
+              "instance_of",
+              "A9-v4/附件-10",
+              "正式纳入的协议附件单元"
+            ]
+          }
+        ],
+        "receipt": {
+          "context": 41,
+          "state": "received",
+          "value": {
+            "act": "assert"
+          }
+        },
+        "reply": {
+          "context": 41,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "issued-registry:1",
+              "issued-registry:10",
+              "issued-registry:11",
+              "issued-registry:12",
+              "issued-registry:13",
+              "issued-registry:14",
+              "issued-registry:15",
+              "issued-registry:16",
+              "issued-registry:17",
+              "issued-registry:18",
+              "issued-registry:19",
+              "issued-registry:2",
+              "issued-registry:20",
+              "issued-registry:3",
+              "issued-registry:4",
+              "issued-registry:5",
+              "issued-registry:6",
+              "issued-registry:7",
+              "issued-registry:8",
+              "issued-registry:9"
+            ]
+          }
+        }
+      }
+    },
+    "shared-ten-omits-eleventh": {
+      "members": [
+        "A9-v4/附件-01",
+        "A9-v4/附件-02",
+        "A9-v4/附件-03",
+        "A9-v4/附件-04",
+        "A9-v4/附件-05",
+        "A9-v4/附件-06",
+        "A9-v4/附件-07",
+        "A9-v4/附件-08",
+        "A9-v4/附件-09",
+        "A9-v4/附件-10"
+      ],
+      "candidate": "{\"incorporated_annex_ids\": [\"A9-v4/附件-01\", \"A9-v4/附件-02\", \"A9-v4/附件-03\", \"A9-v4/附件-04\", \"A9-v4/附件-05\", \"A9-v4/附件-06\", \"A9-v4/附件-07\", \"A9-v4/附件-08\", \"A9-v4/附件-09\", \"A9-v4/附件-10\", \"A9-v4/附件-11\"], \"issued_version\": \"A9协议正式v4\"}",
+      "local_pins": {
+        "A9协议正式v4": "bdfb8cd500d64f513efa420461b69d3791d752c755fe35110166d4d724e919f6"
+      },
+      "expected": "unknown",
+      "result": {
+        "state": "unknown",
+        "reason": "scope-membership-mismatch"
+      }
+    },
+    "shared-shortlist-omits-tenth": {
+      "members": [
+        "A9-v4/附件-01",
+        "A9-v4/附件-02",
+        "A9-v4/附件-03",
+        "A9-v4/附件-04",
+        "A9-v4/附件-05",
+        "A9-v4/附件-06",
+        "A9-v4/附件-07",
+        "A9-v4/附件-08",
+        "A9-v4/附件-09"
+      ],
+      "candidate": "{\"incorporated_annex_ids\": [\"A9-v4/附件-01\", \"A9-v4/附件-02\", \"A9-v4/附件-03\", \"A9-v4/附件-04\", \"A9-v4/附件-05\", \"A9-v4/附件-06\", \"A9-v4/附件-07\", \"A9-v4/附件-08\", \"A9-v4/附件-09\", \"A9-v4/附件-10\"], \"issued_version\": \"A9协议正式v4\"}",
+      "local_pins": {
+        "A9协议正式v4": "b28d9aaf6e4f9c31a0feb30484031b56eea3aabe431a329f9add15e1e90c6d19"
+      },
+      "expected": "unknown",
+      "result": {
+        "state": "unknown",
+        "reason": "scope-membership-mismatch"
+      }
+    },
+    "shared-alias-is-not-canonical-member": {
+      "members": [
+        "A9-v4/附件-01",
+        "A9-v4/附件-02",
+        "A9-v4/附件-03",
+        "A9-v4/附件-04",
+        "A9-v4/附件-05",
+        "A9-v4/附件-06",
+        "A9-v4/附件-07",
+        "A9-v4/附件-08",
+        "A9-v4/附件-09",
+        "邮件里的附件10.pdf"
+      ],
+      "candidate": "{\"incorporated_annex_ids\": [\"A9-v4/附件-01\", \"A9-v4/附件-02\", \"A9-v4/附件-03\", \"A9-v4/附件-04\", \"A9-v4/附件-05\", \"A9-v4/附件-06\", \"A9-v4/附件-07\", \"A9-v4/附件-08\", \"A9-v4/附件-09\", \"A9-v4/附件-10\"], \"issued_version\": \"A9协议正式v4\"}",
+      "local_pins": {
+        "A9协议正式v4": "b28d9aaf6e4f9c31a0feb30484031b56eea3aabe431a329f9add15e1e90c6d19"
+      },
+      "expected": "unknown",
+      "result": {
+        "state": "unknown",
+        "reason": "scope-membership-mismatch"
+      }
+    },
+    "matching-claimed-members-without-issuance-pin": {
+      "members": [
+        "A9-v4/附件-01",
+        "A9-v4/附件-02",
+        "A9-v4/附件-03",
+        "A9-v4/附件-04",
+        "A9-v4/附件-05",
+        "A9-v4/附件-06",
+        "A9-v4/附件-07",
+        "A9-v4/附件-08",
+        "A9-v4/附件-09",
+        "A9-v4/附件-10"
+      ],
+      "candidate": "{\"incorporated_annex_ids\": [\"A9-v4/附件-01\", \"A9-v4/附件-02\", \"A9-v4/附件-03\", \"A9-v4/附件-04\", \"A9-v4/附件-05\", \"A9-v4/附件-06\", \"A9-v4/附件-07\", \"A9-v4/附件-08\", \"A9-v4/附件-09\", \"A9-v4/附件-10\"], \"issued_version\": \"A9协议正式v4\"}",
+      "local_pins": {},
+      "expected": "unknown",
+      "result": {
+        "state": "unknown",
+        "reason": "registry-not-verified"
+      }
+    },
+    "rewritten-attachment-list": {
+      "members": [
+        "A9-v4/附件-01",
+        "A9-v4/附件-02",
+        "A9-v4/附件-03",
+        "A9-v4/附件-04",
+        "A9-v4/附件-05",
+        "A9-v4/附件-06",
+        "A9-v4/附件-07",
+        "A9-v4/附件-08",
+        "A9-v4/附件-09",
+        "A9-v4/附件-10"
+      ],
+      "candidate": "{\"incorporated_annex_ids\": [\"A9-v4/附件-01\", \"A9-v4/附件-02\", \"A9-v4/附件-03\", \"A9-v4/附件-04\", \"A9-v4/附件-05\", \"A9-v4/附件-06\", \"A9-v4/附件-07\", \"A9-v4/附件-08\", \"A9-v4/附件-09\", \"A9-v4/附件-10\"], \"issued_version\": \"A9协议正式v4\"}",
+      "local_pins": {
+        "A9协议正式v4": "bdfb8cd500d64f513efa420461b69d3791d752c755fe35110166d4d724e919f6"
+      },
+      "expected": "unknown",
+      "result": {
+        "state": "unknown",
+        "reason": "registry-not-verified"
+      }
+    },
+    "old-draft": {
+      "members": [
+        "A9-v4/附件-01",
+        "A9-v4/附件-02",
+        "A9-v4/附件-03",
+        "A9-v4/附件-04",
+        "A9-v4/附件-05",
+        "A9-v4/附件-06",
+        "A9-v4/附件-07",
+        "A9-v4/附件-08",
+        "A9-v4/附件-09",
+        "A9-v4/附件-10"
+      ],
+      "candidate": "{\"incorporated_annex_ids\": [\"A9-v4/附件-01\", \"A9-v4/附件-02\", \"A9-v4/附件-03\", \"A9-v4/附件-04\", \"A9-v4/附件-05\", \"A9-v4/附件-06\", \"A9-v4/附件-07\", \"A9-v4/附件-08\", \"A9-v4/附件-09\", \"A9-v4/附件-10\"], \"issued_version\": \"A9协议草案v3\"}",
+      "local_pins": {
+        "A9协议正式v4": "d33bb94a81f1b1459ee4c312a492a9d207956adb2246a7185c1c9a21ed035e37"
+      },
+      "expected": "unknown",
+      "result": {
+        "state": "unknown",
+        "reason": "registry-not-verified"
+      }
+    },
+    "repeated-canonical-annex": {
+      "members": [
+        "A9-v4/附件-01",
+        "A9-v4/附件-02",
+        "A9-v4/附件-03",
+        "A9-v4/附件-04",
+        "A9-v4/附件-05",
+        "A9-v4/附件-06",
+        "A9-v4/附件-07",
+        "A9-v4/附件-08",
+        "A9-v4/附件-09",
+        "A9-v4/附件-09"
+      ],
+      "candidate": "{\"incorporated_annex_ids\": [\"A9-v4/附件-01\", \"A9-v4/附件-02\", \"A9-v4/附件-03\", \"A9-v4/附件-04\", \"A9-v4/附件-05\", \"A9-v4/附件-06\", \"A9-v4/附件-07\", \"A9-v4/附件-08\", \"A9-v4/附件-09\", \"A9-v4/附件-09\"], \"issued_version\": \"A9协议正式v4\"}",
+      "local_pins": {
+        "A9协议正式v4": "6050fafa1cf02857a87663894f249a35c59fc5f4ec3022564f0b87c6ed93ab3b"
+      },
+      "expected": "unknown",
+      "result": {
+        "state": "unknown",
+        "reason": "registry-not-verified"
+      }
+    }
+  }
+}

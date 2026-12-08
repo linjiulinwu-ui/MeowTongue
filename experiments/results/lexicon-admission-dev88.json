@@ -1,0 +1,2048 @@
+{
+  "version": "0.2.0.dev88",
+  "date": "2026-12-04",
+  "seed": null,
+  "model": "pinned reference index",
+  "command": [
+    "python",
+    "experiments/admit_lexical_batch.py",
+    "runs/language-dev88/batch.json",
+    "--accept"
+  ],
+  "previous": 17371,
+  "next_gate": 20700,
+  "entry_count": 17493,
+  "checks": {
+    "canonical labels": 17493,
+    "source sense IDs": 17283,
+    "reviewed definitions": 17283,
+    "source definitions (n)": 14644,
+    "source definitions (v)": 2639
+  },
+  "counts_by_shard": {
+    "translated-editorial": 82,
+    "translated-actions": 40
+  },
+  "source_sha256": {
+    "translated-editorial": "ae77c1780e3af04bd090dbaea3c74d3b5e07026799a1380d49f994e708a10d38",
+    "translated-actions": "bd5cdea78a5c0aeee6c816f5d8686bd12be24aee441b5ac3c6eabbc8742e82e3"
+  },
+  "selected": [
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "纸护封",
+        "sense": "oewn-07262988-n",
+        "gloss": "罩在书封外的可取下纸质外套，通常印有图文",
+        "source_lemma": "book jacket",
+        "source_definition": "a paper jacket for a book; a jacket on which promotional information is usually printed",
+        "source_parent": "oewn-03595493-n",
+        "source_parent_definition": "an outer wrapping or casing",
+        "contrast": "硬封面是书装的一部分，取下会改变装订"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "书籍评介",
+        "sense": "oewn-06422298-n",
+        "gloss": "以一本书为对象的评论文章，常评近期出版物",
+        "source_lemma": "book review",
+        "source_definition": "a critical review of a book (usually a recently published book)",
+        "source_parent": "oewn-06422034-n",
+        "source_parent_definition": "an essay or article that gives a critical evaluation (as of a book or play)",
+        "contrast": "出版社仅列作者页数的目录没有评价"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "装书作坊",
+        "sense": "oewn-02874133-n",
+        "gloss": "进行纸页装订及书封加工的手工作场",
+        "source_lemma": "bookbindery",
+        "source_definition": "a bookbinder's workshop; a place for binding books",
+        "source_parent": "oewn-04610439-n",
+        "source_parent_definition": "small workplace where handcrafts or manufacturing are done",
+        "contrast": "只售已装订成书的店不承担制作工序"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "词句索引",
+        "sense": "oewn-06504031-n",
+        "gloss": "逐一列出书中主要词语及其紧邻上下文的检索汇编",
+        "source_lemma": "concordance",
+        "source_definition": "an index of all main words in a book along with their immediate contexts",
+        "source_parent": "oewn-06503777-n",
+        "source_parent_definition": "an alphabetical listing of names and topics along with page numbers where they are discussed",
+        "contrast": "主题索引可只列页码，不附词语上下文"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "复核签名",
+        "sense": "oewn-06416663-n",
+        "gloss": "给已经签过名的文件添加一处表示核验的签名",
+        "source_lemma": "countersign",
+        "source_definition": "a second confirming signature endorsing a document already signed",
+        "source_parent": "oewn-06416225-n",
+        "source_parent_definition": "your name written in your own handwriting",
+        "contrast": "最初在空白文件上签名没有核验前签"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "君王礼宝",
+        "sense": "oewn-03143992-n",
+        "gloss": "君王礼仪饰物中具有高价值的珠宝",
+        "source_lemma": "crown jewel",
+        "source_definition": "a precious stone that is a valuable part of a sovereign's regalia",
+        "source_parent": "oewn-03601980-n",
+        "source_parent_definition": "a precious or semiprecious stone incorporated into a piece of jewelry",
+        "contrast": "私人首饰盒里的宝石没有该礼仪归属"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "教导式沟通",
+        "sense": "oewn-06612774-n",
+        "gloss": "旨在或适合传授知识、做法或道理的沟通",
+        "source_lemma": "didacticism",
+        "source_definition": "communication that is suitable for or intended to be instructive",
+        "source_parent": "oewn-00033319-n",
+        "source_parent_definition": "something that is communicated by or to or between people or groups",
+        "contrast": "相约见面的通知没有教导内容"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "群发套函",
+        "sense": "oewn-06637972-n",
+        "gloss": "以同一文本成批印制寄给多位收件人的信函",
+        "source_lemma": "form letter",
+        "source_definition": "a letter that is printed in multiple copies and mailed to a list of recipients",
+        "source_parent": "oewn-06636668-n",
+        "source_parent_definition": "a written message addressed to a person or organization",
+        "contrast": "手写寄给一人的答谢信没有成批套用"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "薄韧印书纸",
+        "sense": "oewn-14993980-n",
+        "gloss": "用于精印书籍的薄而坚韧且不透印纸张",
+        "source_lemma": "india paper",
+        "source_definition": "a thin tough opaque paper used in fine books",
+        "source_parent": "oewn-14998823-n",
+        "source_parent_definition": "a material made of cellulose pulp derived mainly from wood or rags or certain grasses",
+        "contrast": "半透明描图纸用于透视底稿"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "连载一辑",
+        "sense": "oewn-06403409-n",
+        "gloss": "已分期刊行的作品中的一期内容",
+        "source_lemma": "installment",
+        "source_definition": "a part of a published serial",
+        "source_parent": "oewn-06399623-n",
+        "source_parent_definition": "the words of something written",
+        "contrast": "把一本完整单行本分成若干章节并未分期刊行"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "谱线纸",
+        "sense": "oewn-14981291-n",
+        "gloss": "已有供手写乐谱使用的规则线条的纸",
+        "source_lemma": "music paper",
+        "source_definition": "paper with lines appropriate for writing music",
+        "source_parent": "oewn-14998823-n",
+        "source_parent_definition": "a material made of cellulose pulp derived mainly from wood or rags or certain grasses",
+        "contrast": "普通横格练习本的线条不构成谱线"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "协商过程",
+        "sense": "oewn-01268857-n",
+        "gloss": "参与方商谈并力求就事项达成一致的过程",
+        "source_lemma": "negotiation",
+        "source_definition": "the activity or business of negotiating an agreement; coming to terms",
+        "source_parent": "oewn-00408356-n",
+        "source_parent_definition": "any specific behavior",
+        "contrast": "协议文本记录结果，本身并不表示商谈活动"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "修订新版",
+        "sense": "oewn-06281194-n",
+        "gloss": "已改动或更新并重新上市的一版出版物",
+        "source_lemma": "new edition",
+        "source_definition": "a publication (such as a book) that has been modified or updated and offered again for sale",
+        "source_parent": "oewn-06601855-n",
+        "source_parent_definition": "a copy of a printed work offered for distribution",
+        "contrast": "内容原样再次印制的重印本没有修订"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "公开抗议信",
+        "sense": "oewn-06638108-n",
+        "gloss": "以一人为收信对象，同时面向公众表达抗议的信",
+        "source_lemma": "open letter",
+        "source_definition": "a letter of protest; addressed to one person but intended for the general public",
+        "source_parent": "oewn-06636668-n",
+        "source_parent_definition": "a written message addressed to a person or organization",
+        "contrast": "私下投诉信没有公开用途"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "仪表盘照灯",
+        "sense": "oewn-03888558-n",
+        "gloss": "为仪器或车辆的显示面板提供照明的灯",
+        "source_lemma": "panel light",
+        "source_definition": "a light to illuminate an instrument panel",
+        "source_parent": "oewn-03670692-n",
+        "source_parent_definition": "any device serving as a source of illumination",
+        "contrast": "车辆前照灯照路面而非仪表盘"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "造纸手艺",
+        "sense": "oewn-00610691-n",
+        "gloss": "制作纸张的工艺或技艺",
+        "source_lemma": "papermaking",
+        "source_definition": "the craft of making paper",
+        "source_parent": "oewn-00607485-n",
+        "source_parent_definition": "the skilled practice of a practical occupation",
+        "contrast": "把现成纸张订成书不生产纸张"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "外语会话册",
+        "sense": "oewn-06428095-n",
+        "gloss": "把常用外语表达与译文并列编成的便查书",
+        "source_lemma": "phrase book",
+        "source_definition": "a book containing common expressions in a foreign language along with their translations",
+        "source_parent": "oewn-06422547-n",
+        "source_parent_definition": "a written work or composition that has been published (printed on pages bound together)",
+        "contrast": "语法教材可能系统讲结构而不收便查成句"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "薄塑料袋",
+        "sense": "oewn-03964521-n",
+        "gloss": "用薄塑料制成的软袋",
+        "source_lemma": "plastic bag",
+        "source_definition": "a bag made of thin plastic material",
+        "source_parent": "oewn-02776042-n",
+        "source_parent_definition": "a flexible container with a single opening",
+        "contrast": "布袋的材料是织物"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "祷告文集",
+        "sense": "oewn-06428589-n",
+        "gloss": "汇集祷告词的书",
+        "source_lemma": "prayer book",
+        "source_definition": "a book containing prayers",
+        "source_parent": "oewn-06422547-n",
+        "source_parent_definition": "a written work or composition that has been published (printed on pages bound together)",
+        "contrast": "宗教历史书内容主题并非祷文"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "公开信息传播",
+        "sense": "oewn-01104341-n",
+        "gloss": "使信息转为公众普遍可知的传播活动",
+        "source_lemma": "publication",
+        "source_definition": "the communication of something to the public; making information generally known",
+        "source_parent": "oewn-00033319-n",
+        "source_parent_definition": "something that is communicated by or to or between people or groups",
+        "contrast": "在两名同事之间交换未公开草稿并未面向公众"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "简餐点饮",
+        "sense": "oewn-07590069-n",
+        "gloss": "作为简餐供应的小食和饮料",
+        "source_lemma": "refreshment",
+        "source_definition": "snacks and drinks served as a light meal",
+        "source_parent": "oewn-07592939-n",
+        "source_parent_definition": "a light informal meal",
+        "contrast": "完整正式宴席包括一顿正餐"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "预订凭约",
+        "sense": "oewn-07192432-n",
+        "gloss": "证明或承诺已提前订留住宿的记录",
+        "source_lemma": "reservation",
+        "source_definition": "the written record or promise of an arrangement by which accommodations are secured in advance",
+        "source_parent": "oewn-06783066-n",
+        "source_parent_definition": "the statement (oral or written) of an exchange of promises",
+        "contrast": "旅游地介绍没有保证住宿已订留"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "演员右台",
+        "sense": "oewn-08642872-n",
+        "gloss": "演员面向观众时位于其右手边的舞台区域",
+        "source_lemma": "right stage",
+        "source_definition": "the part of the stage on the actor's right as the actor faces the audience",
+        "source_parent": "oewn-08642648-n",
+        "source_parent_definition": "location near or direction toward the right side; i.e. the side to the south when a person or object faces east",
+        "contrast": "观众面向舞台时的右边方向相反"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "联署来信",
+        "sense": "oewn-06638472-n",
+        "gloss": "由多名写信人共同签署的信件",
+        "source_lemma": "round robin",
+        "source_definition": "a letter signed by a number of people",
+        "source_parent": "oewn-06636668-n",
+        "source_parent_definition": "a written message addressed to a person or organization",
+        "contrast": "一人签名而多人只被抄送的信未联署"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "经稿誊写室",
+        "sense": "oewn-04162950-n",
+        "gloss": "修院中专供撰写和誊抄手稿的房间",
+        "source_lemma": "scriptorium",
+        "source_definition": "a room in a monastery that is set aside for writing or copying manuscripts",
+        "source_parent": "oewn-04112987-n",
+        "source_parent_definition": "an area within a building enclosed by walls and floor and ceiling",
+        "contrast": "陈列书籍的展厅不设该撰写用途"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "君主署名",
+        "sense": "oewn-06417232-n",
+        "gloss": "出现在正式文件中的君主亲笔签名",
+        "source_lemma": "sign manual",
+        "source_definition": "the signature of a sovereign on an official document",
+        "source_parent": "oewn-06416225-n",
+        "source_parent_definition": "your name written in your own handwriting",
+        "contrast": "掌印人盖一个章没有君主署名"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "社会子单位",
+        "sense": "oewn-08206589-n",
+        "gloss": "看作较大社会群体组成单元的组织",
+        "source_lemma": "social unit",
+        "source_definition": "an organization regarded as part of a larger social group",
+        "source_parent": "oewn-08024893-n",
+        "source_parent_definition": "a group of people who work together",
+        "contrast": "只说明有几个陌生人同车无法把它们视为单位"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "丰实一餐",
+        "sense": "oewn-07589128-n",
+        "gloss": "分量充足且有营养的一顿饭",
+        "source_lemma": "square meal",
+        "source_definition": "a substantial and nourishing meal",
+        "source_parent": "oewn-07589261-n",
+        "source_parent_definition": "the food served and eaten at one time",
+        "contrast": "只喝一杯茶不能充当此类餐食"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "分部子段",
+        "sense": "oewn-04355626-n",
+        "gloss": "已经划出的部分内部又划出的一部分",
+        "source_lemma": "subdivision",
+        "source_definition": "a section of a section; a part of a part; i.e., a part of something already divided",
+        "source_parent": "oewn-04172050-n",
+        "source_parent_definition": "one of several parts or pieces that fit with others to constitute a whole object",
+        "contrast": "整份材料第一次分成甲乙两部时还未指出其内部子段"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "股价长纸带",
+        "sense": "oewn-15000882-n",
+        "gloss": "连续细长并印出股票报价的记录纸带",
+        "source_lemma": "ticker tape",
+        "source_definition": "a continuous thin ribbon of paper on which stock quotes are written",
+        "source_parent": "oewn-14998823-n",
+        "source_parent_definition": "a material made of cellulose pulp derived mainly from wood or rags or certain grasses",
+        "contrast": "计算器的普通收据纸不用于报价"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "可撕票本",
+        "sense": "oewn-06425910-n",
+        "gloss": "装订成册且可逐张撕出使用的票",
+        "source_lemma": "ticket book",
+        "source_definition": "a book of tickets that can be torn out and used",
+        "source_parent": "oewn-06425532-n",
+        "source_parent_definition": "a small book usually having a paper cover",
+        "contrast": "盖章存根册的内页未设计为撕下使用的票"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "家具软包工",
+        "sense": "oewn-10760139-n",
+        "gloss": "为家具做填衬并包覆布皮等面料的匠人",
+        "source_lemma": "upholsterer",
+        "source_definition": "a craftsman who upholsters furniture",
+        "source_parent": "oewn-09994178-n",
+        "source_parent_definition": "a skilled worker who practices some trade or handicraft",
+        "contrast": "仅做裸木骨架的木工没有包覆软垫"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "弃用纸张",
+        "sense": "oewn-15118620-n",
+        "gloss": "已经使用后弃置的纸张",
+        "source_lemma": "waste paper",
+        "source_definition": "paper discarded after use",
+        "source_parent": "oewn-14998823-n",
+        "source_parent_definition": "a material made of cellulose pulp derived mainly from wood or rags or certain grasses",
+        "contrast": "待售、尚未使用的印刷原纸没有弃用"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "金属丝剪",
+        "sense": "oewn-04602155-n",
+        "gloss": "用锋口剪断线材的工具",
+        "source_lemma": "wire cutter",
+        "source_definition": "an edge tool used in cutting wire",
+        "source_parent": "oewn-03269943-n",
+        "source_parent_definition": "any cutting tool with a sharp cutting edge (as a chisel or knife or plane or gouge)",
+        "contrast": "抓持器可夹住线但没有用于剪断的锋口"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "座椅书写板",
+        "sense": "oewn-04615340-n",
+        "gloss": "教学座椅上加宽成书写平面的扶手部分",
+        "source_lemma": "writing arm",
+        "source_definition": "an arm of a tablet-armed chair; widened to provide a writing surface",
+        "source_parent": "oewn-02740665-n",
+        "source_parent_definition": "the part of an armchair or sofa that supports the elbow and forearm of a seated person",
+        "contrast": "普通扶手只承托手臂"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "擦面火柴册",
+        "sense": "oewn-04134081-n",
+        "gloss": "成小册并只在专用擦面点燃的纸火柴",
+        "source_lemma": "book matches",
+        "source_definition": "a paper match that strikes only on a specially prepared surface",
+        "source_parent": "oewn-03733928-n",
+        "source_parent_definition": "lighter consisting of a thin piece of wood or cardboard tipped with combustible chemical; ignites with friction",
+        "contrast": "独立散装木梗火柴没有纸册结构"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "信息归道管理",
+        "sense": "oewn-01144840-n",
+        "gloss": "借指定沟通渠道组织和管理事项",
+        "source_lemma": "canalisation",
+        "source_definition": "management through specified channels of communication",
+        "source_parent": "oewn-01135602-n",
+        "source_parent_definition": "the act of managing something",
+        "contrast": "按材料尺寸分类未管理沟通路径"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "个案背景记录",
+        "sense": "oewn-06526871-n",
+        "gloss": "对所研究或照护的人或群体的背景所作详细记载",
+        "source_lemma": "case history",
+        "source_definition": "detailed record of the background of a person or group under study or treatment",
+        "source_parent": "oewn-06526084-n",
+        "source_parent_definition": "a record or narrative description of past events",
+        "contrast": "门口签到只记录进出时间"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "城市中部",
+        "sense": "oewn-08541617-n",
+        "gloss": "城市范围内部处于中央的区域",
+        "source_lemma": "central city",
+        "source_definition": "the central part of a city",
+        "source_parent": "oewn-08540894-n",
+        "source_parent_definition": "an area that is approximately central within some larger region",
+        "contrast": "外围郊区不在城市中部"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "递传链信",
+        "sense": "oewn-06638246-n",
+        "gloss": "让收到信的人继续转寄给多人的信件",
+        "source_lemma": "chain letter",
+        "source_definition": "a letter that is sent successively to several people",
+        "source_parent": "oewn-06636668-n",
+        "source_parent_definition": "a written message addressed to a person or organization",
+        "contrast": "发件人一次同时寄给多人并不发生逐手转寄"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "续接正文",
+        "sense": "oewn-06411146-n",
+        "gloss": "加在作品中用来继续原有内容的一段文字",
+        "source_lemma": "continuation",
+        "source_definition": "a part added to a book or play that continues and extends it",
+        "source_parent": "oewn-06411274-n",
+        "source_parent_definition": "textual matter that is added onto a publication; usually at the end",
+        "contrast": "用于解释出处的脚注没有延续正文"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "随件说明信",
+        "sense": "oewn-06637323-n",
+        "gloss": "和其他资料一同寄送并为资料补充说明的信",
+        "source_lemma": "cover letter",
+        "source_definition": "a letter sent along with other documents to provide additional information",
+        "source_parent": "oewn-06636668-n",
+        "source_parent_definition": "a written message addressed to a person or organization",
+        "contrast": "独立的邀请信没有随附资料"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "敌意来信",
+        "sense": "oewn-06637474-n",
+        "gloss": "带有敌意的来信，常见情形是匿名前来",
+        "source_lemma": "crank letter",
+        "source_definition": "a hostile (usually anonymous) letter",
+        "source_parent": "oewn-06636668-n",
+        "source_parent_definition": "a written message addressed to a person or organization",
+        "contrast": "不署名但只礼貌致谢的信没有敌意"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "网络用机文化",
+        "sense": "oewn-06204471-n",
+        "gloss": "因使用计算机沟通、娱乐或经商形成的文化",
+        "source_lemma": "cyberculture",
+        "source_definition": "the culture that emerges from the use of computers for communication and entertainment and business",
+        "source_parent": "oewn-06204144-n",
+        "source_parent_definition": "the attitudes and behavior that are characteristic of a particular social group or organization",
+        "contrast": "单个电脑设备的技术规格不描述群体行为"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "纸媒转印术",
+        "sense": "oewn-00937268-n",
+        "gloss": "把在特制纸上的图样转到木、玻璃或金属表面的工艺",
+        "source_lemma": "decalcomania",
+        "source_definition": "the art of transferring designs from specially prepared paper to a wood or glass or metal surface",
+        "source_parent": "oewn-00935235-n",
+        "source_parent_definition": "the creation of beautiful or significant things",
+        "contrast": "直接在玻璃画图未通过纸转印"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "磁偏角测具",
+        "sense": "oewn-03173599-n",
+        "gloss": "测量地磁方向与真北方向偏角的仪器",
+        "source_lemma": "declinometer",
+        "source_definition": "an instrument for measuring magnetic declination",
+        "source_parent": "oewn-03739416-n",
+        "source_parent_definition": "instrument that shows the extent or amount or quantity or degree of something",
+        "contrast": "普通指南针只指出磁针方向"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "佐甜点酒",
+        "sense": "oewn-07912262-n",
+        "gloss": "常和甜点同饮或餐后饮用的无泡甜酒",
+        "source_lemma": "dessert wine",
+        "source_definition": "still sweet wine often served with dessert or after a meal",
+        "source_parent": "oewn-07907701-n",
+        "source_parent_definition": "fermented juice (of grapes especially)",
+        "contrast": "餐前无糖起泡酒没有这种风格和用途"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "音色效果器",
+        "sense": "oewn-92425047-n",
+        "gloss": "电子改变乐器或其他音频源听感的设备",
+        "source_lemma": "effects unit",
+        "source_definition": "an electronic device that alters how a musical instrument or other audio source sounds.",
+        "source_parent": "oewn-03282682-n",
+        "source_parent_definition": "a device that accomplishes its purpose electronically",
+        "contrast": "仅把原声逐样本存档的录音设备不产生效果"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "家用纪事圣经",
+        "sense": "oewn-06459953-n",
+        "gloss": "设页记录家中出生、婚姻等事情的大本圣经",
+        "source_lemma": "family Bible",
+        "source_definition": "a large Bible with pages to record marriages and births",
+        "source_parent": "oewn-06443410-n",
+        "source_parent_definition": "the sacred writings of the Christian religions",
+        "contrast": "没有家庭登记页的袖珍版缺少这个特点"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "玻璃裁刀",
+        "sense": "oewn-03443704-n",
+        "gloss": "用来对玻璃按线划割和裁断的工具",
+        "source_lemma": "glass cutter",
+        "source_definition": "a tool for cutting glass",
+        "source_parent": "oewn-03158739-n",
+        "source_parent_definition": "a cutting implement; a tool for cutting",
+        "contrast": "剪裁织物的剪刀不用于玻璃"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "常检不良飞机",
+        "sense": "oewn-03495885-n",
+        "gloss": "维护记录一贯欠佳的飞机",
+        "source_lemma": "hangar queen",
+        "source_definition": "an airplane with a bad maintenance record",
+        "source_parent": "oewn-02694015-n",
+        "source_parent_definition": "an aircraft that has a fixed wing and is powered by propellers or jets",
+        "contrast": "只作静态展示可并无维护不良记录"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "书内绘图",
+        "sense": "oewn-03774932-n",
+        "gloss": "编入书籍的手绘图或画作，常见于彩饰手稿",
+        "source_lemma": "illumination",
+        "source_definition": "painting or drawing included in a book (especially in illuminated medieval manuscripts)",
+        "source_parent": "oewn-03882197-n",
+        "source_parent_definition": "graphic art consisting of an artistic composition made by applying paints to a surface",
+        "contrast": "正文排印的书名文字不属于绘图"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "石蕊指示纸",
+        "sense": "oewn-14965780-n",
+        "gloss": "用石蕊处理而能指示酸碱的试纸",
+        "source_lemma": "litmus paper",
+        "source_definition": "unsized paper treated with litmus for use as an acid-base indicator",
+        "source_parent": "oewn-14998823-n",
+        "source_parent_definition": "a material made of cellulose pulp derived mainly from wood or rags or certain grasses",
+        "contrast": "只查看湿干的纸不具有酸碱指示用途"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "地幔深层",
+        "sense": "oewn-09366849-n",
+        "gloss": "地幔中处于较深处的区域",
+        "source_lemma": "lower mantle",
+        "source_definition": "the deeper part of the mantle",
+        "source_parent": "oewn-08609236-n",
+        "source_parent_definition": "a relatively thin sheetlike expanse or region lying over or under another",
+        "contrast": "地幔上部属于另一深度范围"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "文本起首行",
+        "sense": "oewn-06281708-n",
+        "gloss": "一段文字书写作品中的第一行",
+        "source_lemma": "opening line",
+        "source_definition": "the first line of a piece of writing (as a newspaper story)",
+        "source_parent": "oewn-07025650-n",
+        "source_parent_definition": "text consisting of a row of words written across a page or computer screen",
+        "contrast": "第一段可能由多行组成"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "成张裁纸器",
+        "sense": "oewn-03892637-n",
+        "gloss": "把一张张纸裁为指定尺寸的工具",
+        "source_lemma": "paper cutter",
+        "source_definition": "a cutting implement for cutting sheets of paper to the desired size",
+        "source_parent": "oewn-03159112-n",
+        "source_parent_definition": "a tool used for cutting or slicing",
+        "contrast": "碎纸机撕碎而不裁成所需整张"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "摞纸对齐机",
+        "sense": "oewn-92461731-n",
+        "gloss": "用于使一叠参差纸张边缘对齐的设备",
+        "source_lemma": "paper jogger",
+        "source_definition": "a machine used for aligning uneven stacks of paper.",
+        "source_parent": "oewn-03705309-n",
+        "source_parent_definition": "any mechanical or electrical device that transmits or modifies energy to perform or assist in the performance of human tasks",
+        "contrast": "装订机主要连接多页，不以理齐纸缘为主"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "胡椒棕肉汁",
+        "sense": "oewn-07855288-n",
+        "gloss": "有浓胡椒味、含炒蔬菜和肉料的棕色佐汁",
+        "source_lemma": "pepper sauce",
+        "source_definition": "for venison: brown sauce with sauteed vegetables and trimmings and marinade and plenty of pepper",
+        "source_parent": "oewn-07845388-n",
+        "source_parent_definition": "flavorful relish or dressing or topping served as an accompaniment to food",
+        "contrast": "干胡椒粉本身还不是配制的肉汁"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "碎椒牛排",
+        "sense": "oewn-07893937-n",
+        "gloss": "外裹碎胡椒并配调制酱汁的一道牛排",
+        "source_lemma": "pepper steak",
+        "source_definition": "steak covered with crushed peppercorns pan-broiled and served with brandy-and-butter sauce",
+        "source_parent": "oewn-07572999-n",
+        "source_parent_definition": "a particular item of prepared food",
+        "contrast": "只有盐和香草的薄煎肉没有碎胡椒覆盖"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "远程传声网",
+        "sense": "oewn-04409881-n",
+        "gloss": "将声音从一处传到相隔很远地点的通讯系统",
+        "source_lemma": "phone system",
+        "source_definition": "a communication system that transmits sound between distant points",
+        "source_parent": "oewn-03082291-n",
+        "source_parent_definition": "a system for communicating",
+        "contrast": "只传报码的文字网不传声"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "图画读本",
+        "sense": "oewn-03937889-n",
+        "gloss": "以图片为主要内容组成的书",
+        "source_lemma": "picture book",
+        "source_definition": "a book consisting chiefly of pictures",
+        "source_parent": "oewn-02873453-n",
+        "source_parent_definition": "physical objects consisting of a number of pages bound together",
+        "contrast": "主要是文字、只插一两幅示意图的书不属此类"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "篇首论题引介",
+        "sense": "oewn-06409913-n",
+        "gloss": "书或论著起首用来预介绍论题的一段讨论",
+        "source_lemma": "prolegomenon",
+        "source_definition": "a preliminary discussion inserted at the beginning of a book or treatise",
+        "source_parent": "oewn-06408573-n",
+        "source_parent_definition": "the first section of a communication",
+        "contrast": "末尾的出版事项列表没有篇首引入作用"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "测距器",
+        "sense": "oewn-04060620-n",
+        "gloss": "用光学、声学或电子方式找出目标距离的仪器",
+        "source_lemma": "range finder",
+        "source_definition": "a measuring instrument (acoustic or optical or electronic) for finding the distance of an object",
+        "source_parent": "oewn-03739416-n",
+        "source_parent_definition": "instrument that shows the extent or amount or quantity or degree of something",
+        "contrast": "测速器只测速度，不直接测距离"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "登记证明件",
+        "sense": "oewn-06491045-n",
+        "gloss": "用来证明某项登记已完成的文书",
+        "source_lemma": "registration",
+        "source_definition": "a document certifying an act of registering",
+        "source_parent": "oewn-06483016-n",
+        "source_parent_definition": "a document attesting to the truth of certain stated facts",
+        "contrast": "登记申请表不能证明登记已完成"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "胶片感光测具",
+        "sense": "oewn-04179668-n",
+        "gloss": "通过一系列曝光量测试胶片感光特性的仪器",
+        "source_lemma": "sensitometer",
+        "source_definition": "a measuring instrument for measuring the light sensitivity of film over a range of exposures",
+        "source_parent": "oewn-03739416-n",
+        "source_parent_definition": "instrument that shows the extent or amount or quantity or degree of something",
+        "contrast": "照度计可以测场景光照但不测胶片特性"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "石板书写笔",
+        "sense": "oewn-04241869-n",
+        "gloss": "以软石片或皂石制成，能在石板上书写的笔",
+        "source_lemma": "slate pencil",
+        "source_definition": "a pencil of soft slate (or soapstone) used for writing on a slate",
+        "source_parent": "oewn-03914323-n",
+        "source_parent_definition": "a thin cylindrical pointed writing implement; a rod of marking substance encased in wood",
+        "contrast": "墨水笔用墨迹书写而不以软石留痕"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "定价组合餐单",
+        "sense": "oewn-06509322-n",
+        "gloss": "按固定价格供应一整餐、可选范围有限的菜单",
+        "source_lemma": "table d'hote",
+        "source_definition": "a menu offering a complete meal with limited choices at a fixed price",
+        "source_parent": "oewn-06504930-n",
+        "source_parent_definition": "a list of dishes available at a restaurant",
+        "contrast": "逐道菜各自标价的菜牌不预定整餐价格"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "留史时光匣",
+        "sense": "oewn-04444126-n",
+        "gloss": "封存当时记录并预期由后人发现的容器",
+        "source_lemma": "time capsule",
+        "source_definition": "container for preserving historical records to be discovered at some future time",
+        "source_parent": "oewn-03099154-n",
+        "source_parent_definition": "any object that can be used to hold things (especially a large metal boxlike object of standardized dimensions that can be loaded from one form of transport to another)",
+        "contrast": "当天可反复开启且只暂存资料的收纳盒目的不同"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "地幔上部",
+        "sense": "oewn-09489887-n",
+        "gloss": "地幔中处于较浅深度的区域",
+        "source_lemma": "upper mantle",
+        "source_definition": "the upper part of the mantle",
+        "source_parent": "oewn-08609236-n",
+        "source_parent_definition": "a relatively thin sheetlike expanse or region lying over or under another",
+        "contrast": "地幔深层低于该区域"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "莲头洒水壶",
+        "sense": "oewn-04567578-n",
+        "gloss": "有把手和带孔出水头、用来给植物洒水的壶",
+        "source_lemma": "watering can",
+        "source_definition": "a container with a handle and a spout with a perforated nozzle; used to sprinkle water over plants",
+        "source_parent": "oewn-03099154-n",
+        "source_parent_definition": "any object that can be used to hold things (especially a large metal boxlike object of standardized dimensions that can be loaded from one form of transport to another)",
+        "contrast": "直嘴水壶把水集中冲出，不由多孔头分散"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "世界最好纪录",
+        "sense": "oewn-00064379-n",
+        "gloss": "某一事项在全世界达到的最佳纪录",
+        "source_lemma": "world record",
+        "source_definition": "the best record in the whole world",
+        "source_parent": "oewn-00063834-n",
+        "source_parent_definition": "an extreme attainment; the best (or worst) performance ever attested (as in a sport)",
+        "contrast": "个人最佳不一定是世界纪录"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "便携书写匣",
+        "sense": "oewn-04615793-n",
+        "gloss": "能收纳书写用品且展开可供书写的便携箱",
+        "source_lemma": "writing desk",
+        "source_definition": "a portable case containing writing materials and having a writing surface",
+        "source_parent": "oewn-02978156-n",
+        "source_parent_definition": "a portable container for carrying several objects",
+        "contrast": "固定在屋内的书桌不能作为手提用具"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "午后茶点餐",
+        "sense": "oewn-07591075-n",
+        "gloss": "在下午较晚时供茶与点心或三明治的一次小餐",
+        "source_lemma": "afternoon tea",
+        "source_definition": "a light midafternoon meal of tea and sandwiches or cakes",
+        "source_parent": "oewn-07589261-n",
+        "source_parent_definition": "the food served and eaten at one time",
+        "contrast": "饭后只喝一口茶不组成茶点餐"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "仅题名扉页",
+        "sense": "oewn-06268349-n",
+        "gloss": "书内较前位置只展示书名、不列其余出版信息的一页",
+        "source_lemma": "bastard title",
+        "source_definition": "a first page of some books displaying only the title of the book",
+        "source_parent": "oewn-06267274-n",
+        "source_parent_definition": "one side of one leaf (of a book or magazine or newspaper or letter etc.) or the written or pictorial matter it contains",
+        "contrast": "正式题名页通常还载有作者或出版方"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "事实查阅书",
+        "sense": "oewn-06429241-n",
+        "gloss": "用来查证权威事实的参考类图书",
+        "source_lemma": "book of facts",
+        "source_definition": "a book to which you can refer for authoritative facts",
+        "source_parent": "oewn-06422547-n",
+        "source_parent_definition": "a written work or composition that has been published (printed on pages bound together)",
+        "contrast": "连载虚构故事簿不以提供事实查证为用途"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "敞口废纸篓",
+        "sense": "oewn-04562986-n",
+        "gloss": "上方无盖、用于收放废纸和其他垃圾的容器",
+        "source_lemma": "circular file",
+        "source_definition": "a container with an open top; for discarded paper and other rubbish",
+        "source_parent": "oewn-03099154-n",
+        "source_parent_definition": "any object that can be used to hold things (especially a large metal boxlike object of standardized dimensions that can be loaded from one form of transport to another)",
+        "contrast": "带锁的文件收纳柜职责不同"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "计算机使用者",
+        "sense": "oewn-09970753-n",
+        "gloss": "借助计算机处理工作、娱乐、通信或商务的人",
+        "source_lemma": "computer user",
+        "source_definition": "a person who uses computers for work or entertainment or communication or business",
+        "source_parent": "oewn-09786620-n",
+        "source_parent_definition": "a person who acts and gets things done",
+        "contrast": "仅提供计算机而从来不使用的人缺少使用行为"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "班尼蛋餐",
+        "sense": "oewn-07882844-n",
+        "gloss": "把配料和水波蛋搭在烤英式松饼上，浇以荷兰汁的菜点",
+        "source_lemma": "eggs Benedict",
+        "source_definition": "toasted English muffin topped with ham and a poached egg (or an oyster) and hollandaise sauce",
+        "source_parent": "oewn-07572999-n",
+        "source_parent_definition": "a particular item of prepared food",
+        "contrast": "不加面饼和浇汁的单独水波蛋不是这道菜点"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "餐前小菜",
+        "sense": "oewn-07597842-n",
+        "gloss": "在主菜前先端上的小份菜点",
+        "source_lemma": "hors d'oeuvre",
+        "source_definition": "a dish served as an appetizer before the main meal",
+        "source_parent": "oewn-07596911-n",
+        "source_parent_definition": "food or drink to stimulate the appetite (usually served before a meal or as the first course)",
+        "contrast": "餐后甜点在进食次序上不同"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "家用熨压机",
+        "sense": "oewn-92463021-n",
+        "gloss": "用于以干压或蒸汽压平衣物的家用机器",
+        "source_lemma": "ironing press",
+        "source_definition": "a home appliance used for dry or steam pressing of clothes.",
+        "source_parent": "oewn-03533443-n",
+        "source_parent_definition": "an appliance that does a particular job in the home",
+        "contrast": "挂衣架靠支撑衣物，不压熨"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "调稀芥末酱",
+        "sense": "oewn-07854881-n",
+        "gloss": "以醋和植物油调稀芥末并添糖料和香料的调味酱",
+        "source_lemma": "mustard sauce",
+        "source_definition": "sauce of prepared mustard thinned with vinegar and vegetable oil with sugar and seasonings",
+        "source_parent": "oewn-07845388-n",
+        "source_parent_definition": "flavorful relish or dressing or topping served as an accompaniment to food",
+        "contrast": "纯芥末粉未加入液体调制"
+      }
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "抛物线画规",
+        "sense": "oewn-92458999-n",
+        "gloss": "从前用于绘出抛物线的制图用具",
+        "source_lemma": "parabolograph",
+        "source_definition": "An outdated instrument for drawing parabolas.",
+        "source_parent": "oewn-03235863-n",
+        "source_parent_definition": "an instrument used by a draftsman in making drawings",
+        "contrast": "圆规用固定半径画圆弧，轨迹不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "预先告警",
+        "sense": "oewn-00872604-v",
+        "roles": "agent,patient",
+        "gloss": "在危险或意外尚未发生时先向对方发出警告",
+        "source_lemma": "forewarn",
+        "source_definition": "warn in advance or beforehand; give an early warning",
+        "source_parent": "oewn-00871877-v",
+        "source_parent_definition": "notify of danger, potential harm, or risk",
+        "contrast": "事后通报不会预先告知"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "依对排齐",
+        "sense": "oewn-01467847-v",
+        "roles": "agent,patient",
+        "gloss": "把若干物项按每两件一组排好",
+        "source_lemma": "geminate",
+        "source_definition": "arrange in pairs",
+        "source_parent": "oewn-01466592-v",
+        "source_parent_definition": "put into a proper or systematic order",
+        "contrast": "把每件物项各复制一份不表示排好"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "筹排活动",
+        "sense": "oewn-00680201-v",
+        "roles": "agent,patient",
+        "gloss": "为相关活动或事件预先作出安排",
+        "source_lemma": "schedule",
+        "source_definition": "plan for an activity or event",
+        "source_parent": "oewn-00706456-v",
+        "source_parent_definition": "make plans for something",
+        "contrast": "回顾已结束活动的经过没有作出安排"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "仓促移动",
+        "sense": "oewn-01890327-v",
+        "roles": "agent",
+        "gloss": "匆忙地从一处移向另一处",
+        "source_lemma": "scramble",
+        "source_definition": "to move hurriedly",
+        "source_parent": "oewn-01839438-v",
+        "source_parent_definition": "change location; move, travel, or proceed, also metaphorically",
+        "contrast": "快步闲逛可以迅速而没有匆忙情形"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "排出顺序",
+        "sense": "oewn-00662242-v",
+        "roles": "agent,patient",
+        "gloss": "将对象布置成具有明确先后的序列",
+        "source_lemma": "sequence",
+        "source_definition": "arrange in a sequence",
+        "source_parent": "oewn-00659723-v",
+        "source_parent_definition": "assign a rank or rating to",
+        "contrast": "按颜色分堆可以没有各组的先后"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "暂歇工",
+        "sense": "oewn-02417080-v",
+        "roles": "agent",
+        "gloss": "从工作中暂时抽出时间并停做手头工作",
+        "source_lemma": "take off",
+        "source_definition": "take time off from work; stop working temporarily",
+        "source_parent": "oewn-00780320-v",
+        "source_parent_definition": "make a break in",
+        "contrast": "正式结束任职没有继续工作的预期"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "踏水滑板滑行",
+        "sense": "oewn-01946713-v",
+        "roles": "agent",
+        "gloss": "乘在用于水面滑行的板上移动",
+        "source_lemma": "aquaplane",
+        "source_definition": "ride on an aquaplane",
+        "source_parent": "oewn-01946577-v",
+        "source_parent_definition": "travel on the surface of water",
+        "contrast": "在岸上踩轮板没有水面滑行"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "轮胎水漂",
+        "sense": "oewn-01960371-v",
+        "roles": "agent",
+        "gloss": "车辆轮胎浮在薄水层上并和路面失去接触",
+        "source_lemma": "aquaplane",
+        "source_definition": "rise up onto a thin film of water between the tires and road so that there is no more contact with the road",
+        "source_parent": "oewn-01946577-v",
+        "source_parent_definition": "travel on the surface of water",
+        "contrast": "在浅水中行驶但车胎仍贴地没有浮起"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "访查想法",
+        "sense": "oewn-00810733-v",
+        "roles": "agent,patient",
+        "gloss": "试着问清某人的意见及打算",
+        "source_lemma": "check out",
+        "source_definition": "try to learn someone's opinions and intentions",
+        "source_parent": "oewn-00786670-v",
+        "source_parent_definition": "pose a question",
+        "contrast": "只询问对方名字没有探听想法及意向"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "划定适用界线",
+        "sense": "oewn-00702474-v",
+        "roles": "agent,patient",
+        "gloss": "确定某事的适用范围或边界",
+        "source_lemma": "determine",
+        "source_definition": "fix in scope; fix the boundaries of",
+        "source_parent": "oewn-02617665-v",
+        "source_parent_definition": "determine the essential quality of",
+        "contrast": "宣布执行某事并未决定范围"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "受引力靠拢",
+        "sense": "oewn-01839222-v",
+        "roles": "agent",
+        "gloss": "由于引力牵引而发生移动",
+        "source_lemma": "gravitate",
+        "source_definition": "move due to the pull of gravitation",
+        "source_parent": "oewn-01835473-v",
+        "source_parent_definition": "move so as to change position, perform a nontranslational motion",
+        "contrast": "用绳拉物体时移动由外加拉力造成"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "拉向后方",
+        "sense": "oewn-01451646-v",
+        "roles": "agent,patient",
+        "gloss": "施加拉力把对象拖向后面",
+        "source_lemma": "pull back",
+        "source_definition": "move to a rearward position; pull towards the back",
+        "source_parent": "oewn-01450719-v",
+        "source_parent_definition": "cause to move by pulling",
+        "contrast": "把对象推向前面方向及方式皆不同"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "隔时再呈现",
+        "sense": "oewn-00526107-v",
+        "roles": "agent,patient",
+        "gloss": "在一段间隔之后重新具有某种形式、性质或样态",
+        "source_lemma": "re-assume",
+        "source_definition": "take on again, as after a time lapse",
+        "source_parent": "oewn-00525762-v",
+        "source_parent_definition": "take on a certain form, attribute, or aspect",
+        "contrast": "一直保持原状没有经过间隔后重新取得"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "挤叠塌合",
+        "sense": "oewn-01597703-v",
+        "roles": "agent,patient",
+        "gloss": "挤压对象使原有结构内缩或塌合",
+        "source_lemma": "telescope",
+        "source_definition": "crush together or collapse",
+        "source_parent": "oewn-01596858-v",
+        "source_parent_definition": "to compress with violence, out of natural shape or condition",
+        "contrast": "只把硬物并排靠近没有结构塌合"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "融合成整体",
+        "sense": "oewn-01464634-v",
+        "roles": "agent,patient",
+        "gloss": "把原先分开的事物合入同一整体",
+        "source_lemma": "amalgamate",
+        "source_definition": "to bring or combine together or with something else",
+        "source_parent": "oewn-00126072-v",
+        "source_parent_definition": "cause to change; make different; cause a transformation",
+        "contrast": "把几样物件一同陈列仍可各自独立"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "预先安排妥",
+        "sense": "oewn-01652332-v",
+        "roles": "agent,patient",
+        "gloss": "在事情开始之前安排好相应事项",
+        "source_lemma": "prearrange",
+        "source_definition": "arrange beforehand",
+        "source_parent": "oewn-01709988-v",
+        "source_parent_definition": "adapt for performance in a different way",
+        "contrast": "当事中临时处理并非提前办妥"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "从组选取",
+        "sense": "oewn-00681158-v",
+        "roles": "agent,patient",
+        "gloss": "从一组候选中作出选择",
+        "source_lemma": "single out",
+        "source_definition": "select from a group",
+        "source_parent": "oewn-00676526-v",
+        "source_parent_definition": "pick out, select, or choose from a number of alternatives",
+        "contrast": "直接保留原清单而未作任何选择"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "恳切祈求",
+        "sense": "oewn-00760932-v",
+        "roles": "agent,patient",
+        "gloss": "谦恭或诚恳地提出所求",
+        "source_lemma": "supplicate",
+        "source_definition": "ask for humbly or earnestly, as in prayer",
+        "source_parent": "oewn-00754770-v",
+        "source_parent_definition": "express the need or desire for",
+        "contrast": "平淡陈述个人偏好没有祈求对方"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "按字母序排",
+        "sense": "oewn-00280009-v",
+        "roles": "agent,patient",
+        "gloss": "把对象按照所采用字母表的顺序排列",
+        "source_lemma": "alphabetise",
+        "source_definition": "arrange in alphabetical order",
+        "source_parent": "oewn-01466592-v",
+        "source_parent_definition": "put into a proper or systematic order",
+        "contrast": "按时间先后排序不用字母位置"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "统筹设计细节",
+        "sense": "oewn-00712244-v",
+        "roles": "agent,patient",
+        "gloss": "计划并监督某项行动的展开和各处细节",
+        "source_lemma": "choreograph",
+        "source_definition": "plan and oversee the development and details of",
+        "source_parent": "oewn-00711834-v",
+        "source_parent_definition": "plan and direct (a complex undertaking)",
+        "contrast": "只提建议但不计划和监督未承担统筹"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "向他人请教",
+        "sense": "oewn-00879090-v",
+        "roles": "agent,patient",
+        "gloss": "向另一人寻求或听取意见和劝告",
+        "source_lemma": "confer with",
+        "source_definition": "get or ask advice from",
+        "source_parent": "oewn-00899241-v",
+        "source_parent_definition": "address a question to and expect an answer from",
+        "contrast": "转述早已听到的新闻没有请教"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "降低级别强度",
+        "sense": "oewn-00291502-v",
+        "roles": "agent,patient",
+        "gloss": "使事态的强度、范围或层级降低",
+        "source_lemma": "de-escalate",
+        "source_definition": "reduce the level or intensity or size or scope of",
+        "source_parent": "oewn-00442400-v",
+        "source_parent_definition": "make become smaller",
+        "contrast": "仅改写描述而事态范围仍一样不属于降低"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "无计划闲忙",
+        "sense": "oewn-01475976-v",
+        "roles": "agent",
+        "gloss": "漫无安排地做些事情或闲混时间",
+        "source_lemma": "mess around",
+        "source_definition": "do random, unplanned work or activities or spend time idly",
+        "source_parent": "oewn-02418610-v",
+        "source_parent_definition": "exert oneself by doing mental or physical work for a purpose or out of necessity; work",
+        "contrast": "依清单完成任务有明确计划"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "事前反复考虑",
+        "sense": "oewn-00705839-v",
+        "roles": "agent,patient",
+        "gloss": "在进行某种行为之前先盘算或仔细考虑它",
+        "source_lemma": "premeditate",
+        "source_definition": "consider, ponder, or plan (an action) beforehand",
+        "source_parent": "oewn-00814706-v",
+        "source_parent_definition": "think about carefully; weigh",
+        "contrast": "完成之后总结得失是事后反思"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "供给渡过一段",
+        "sense": "oewn-02224514-v",
+        "roles": "agent,patient",
+        "gloss": "为对方提供经济支持，使其能撑过一段时间",
+        "source_lemma": "see through",
+        "source_definition": "support financially through a period of time",
+        "source_parent": "oewn-02223876-v",
+        "source_parent_definition": "support materially or financially",
+        "contrast": "口头加油没有经济供给"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "同步校准",
+        "sense": "oewn-00465741-v",
+        "roles": "agent,patient",
+        "gloss": "使不同对象指示同样的时间或保持同样速率",
+        "source_lemma": "synchronise",
+        "source_definition": "cause to indicate the same time or rate",
+        "source_parent": "oewn-00465234-v",
+        "source_parent_definition": "place in a line or arrange so as to be parallel or straight",
+        "contrast": "把钟表外壳沿直线摆齐没有同步"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "排为同期事件",
+        "sense": "oewn-00737871-v",
+        "roles": "agent,patient",
+        "gloss": "安排或描述若干事件，使其在同一时期出现",
+        "source_lemma": "contemporise",
+        "source_definition": "arrange or represent events so that they co-occur",
+        "source_parent": "oewn-00737576-v",
+        "source_parent_definition": "arrange thoughts, ideas, temporal events",
+        "contrast": "仅把多件事按先后记下未使它们同期"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "穿过地带",
+        "sense": "oewn-01919358-v",
+        "roles": "agent,patient",
+        "gloss": "从一处行经某地带并通向另一处",
+        "source_lemma": "move through",
+        "source_definition": "make a passage or journey from one place to another",
+        "source_parent": "oewn-02054081-v",
+        "source_parent_definition": "go across or through",
+        "contrast": "停在地带入口未穿行"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "不由自主移动",
+        "sense": "oewn-00010047-v",
+        "roles": "agent",
+        "gloss": "在不受自己控制的情况下发生移动",
+        "source_lemma": "move involuntarily",
+        "source_definition": "move in an uncontrolled manner",
+        "source_parent": "oewn-01835473-v",
+        "source_parent_definition": "move so as to change position, perform a nontranslational motion",
+        "contrast": "按自己意图举手具有主动控制"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "来回移动",
+        "sense": "oewn-01880523-v",
+        "roles": "agent",
+        "gloss": "先向一个方向移动，再朝相反方向移动",
+        "source_lemma": "move back and forth",
+        "source_definition": "move in one direction and then into the opposite direction",
+        "source_parent": "oewn-01835473-v",
+        "source_parent_definition": "move so as to change position, perform a nontranslational motion",
+        "contrast": "持续朝单一方向行进不属来回"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "抱有远大目标",
+        "sense": "oewn-00707283-v",
+        "roles": "agent",
+        "gloss": "有希望达到相当高的目标或计划",
+        "source_lemma": "aim",
+        "source_definition": "have an ambitious plan or a lofty goal",
+        "source_parent": "oewn-00706993-v",
+        "source_parent_definition": "have the will and intention to carry out some action",
+        "contrast": "只说明临时买一件东西没有远大志向"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "引向谈话方向",
+        "sense": "oewn-01028984-v",
+        "roles": "agent,patient",
+        "gloss": "使谈论沿想要的方向推进",
+        "source_lemma": "aim",
+        "source_definition": "move into a desired direction of discourse",
+        "source_parent": "oewn-00957180-v",
+        "source_parent_definition": "mean or intend to express or convey",
+        "contrast": "实际把物件指向房间一角不是谈论引导"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "用胶涂填",
+        "sense": "oewn-01366722-v",
+        "roles": "agent,patient",
+        "gloss": "用胶或类似胶的东西覆盖、填入或涂抹物件",
+        "source_lemma": "gum",
+        "source_definition": "cover, fill, fix or smear with or as if with gum",
+        "source_parent": "oewn-01366351-v",
+        "source_parent_definition": "coat, cover or smear a surface with",
+        "contrast": "在缝隙填无黏性的干沙并不是以胶处理"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "击使移位",
+        "sense": "oewn-01407698-v",
+        "roles": "agent,patient",
+        "gloss": "通过打击使目标发生位置变化",
+        "source_lemma": "hit",
+        "source_definition": "cause to move by striking",
+        "source_parent": "oewn-01514338-v",
+        "source_parent_definition": "cause to move forward with force",
+        "contrast": "击中但目标仍未移动没有击使移位"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "详绘方案",
+        "sense": "oewn-01759993-v",
+        "roles": "agent,patient",
+        "gloss": "细致地规划、勾划或安排一项方案",
+        "source_lemma": "map",
+        "source_definition": "plan, delineate, or arrange in detail",
+        "source_parent": "oewn-01641910-v",
+        "source_parent_definition": "make or work out a plan for; devise",
+        "contrast": "只想了大致方向没有细部安排"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "合成电信号",
+        "sense": "oewn-00557270-v",
+        "roles": "agent,patient",
+        "gloss": "把多个电子信号混合成一个输出",
+        "source_lemma": "mix",
+        "source_definition": "combine (electronic signals)",
+        "source_parent": "oewn-00193830-v",
+        "source_parent_definition": "put or add together",
+        "contrast": "混匀面粉处理的是物料而非电子信号"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "逐口进食饮",
+        "sense": "oewn-01208079-v",
+        "roles": "agent,patient",
+        "gloss": "以小口饮用或小匙舀入口中，逐少量摄入食物或饮品",
+        "source_lemma": "sup",
+        "source_definition": "take solid or liquid food into the mouth a little at a time either by drinking or by eating with a spoon",
+        "source_parent": "oewn-01159300-v",
+        "source_parent_definition": "serve oneself to, or consume regularly",
+        "contrast": "一口吞下整块食物没有逐少量摄入"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "猛拽使动",
+        "sense": "oewn-01455867-v",
+        "roles": "agent,patient",
+        "gloss": "用力拖拉，使事物挪动或改变位置",
+        "source_lemma": "tug",
+        "source_definition": "move by pulling hard",
+        "source_parent": "oewn-01854282-v",
+        "source_parent_definition": "cause to move or shift into a new position or place, both in a concrete and in an abstract sense",
+        "contrast": "只是触碰绳子而不拉动对象未发生猛拽"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "左右摇摆",
+        "sense": "oewn-01902585-v",
+        "roles": "agent,patient",
+        "gloss": "让某物向左右两边摇动",
+        "source_lemma": "wag",
+        "source_definition": "move from side to side",
+        "source_parent": "oewn-01902275-v",
+        "source_parent_definition": "move to and fro",
+        "contrast": "只做竖直升降没有左右摇动"
+      }
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "擦整以迎检",
+        "sense": "oewn-01536503-v",
+        "roles": "agent,patient",
+        "gloss": "为了接受检查而把区域或物品清洁整理",
+        "source_lemma": "G.I.",
+        "source_definition": "clean in preparation for inspection",
+        "source_parent": "oewn-01536230-v",
+        "source_parent_definition": "clean and tidy up the house",
+        "contrast": "随时做的普通扫除未必有迎检目的"
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "部分义务分包约",
+        "sense": "oewn-06536758-n",
+        "gloss": "把原合同某些义务转交给另一方的合同",
+        "source_lemma": "subcontract",
+        "source_definition": "a contract assigning to another party some obligations of a prior contract",
+        "source_parent": "oewn-06532935-n",
+        "source_parent_definition": "a binding agreement between two or more persons that is enforceable by law",
+        "contrast": "直接购买零件并未把原合同职责交给供应方"
+      },
+      "reason": "expected a canonical Chinese noun of two to six characters"
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "金属成形刀具",
+        "sense": "oewn-04191643-n",
+        "gloss": "用来加工金属形状的机具刀具",
+        "source_lemma": "shaping tool",
+        "source_definition": "a tool for shaping metal",
+        "source_parent": "oewn-04459089-n",
+        "source_parent_definition": "an implement used in the practice of a vocation",
+        "contrast": "软尺只测量形状，未进行加工"
+      },
+      "reason": "原义与已有金属成形模的器具范围重叠，刀具限定缺少源义支持。"
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "买物提袋",
+        "sense": "oewn-04211127-n",
+        "gloss": "购物后携带所购货品的纸制或塑制袋",
+        "source_lemma": "shopping bag",
+        "source_definition": "a bag made of plastic or strong paper (often with handles); used to transport goods after shopping",
+        "source_parent": "oewn-02776042-n",
+        "source_parent_definition": "a flexible container with a single opening",
+        "contrast": "用来在烤炉中烘食物的袋并非购物携带用"
+      },
+      "reason": "已有购物提袋涵盖相同用途与材质。"
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "热风滚筒干衣机",
+        "sense": "oewn-04504021-n",
+        "gloss": "在滚筒旋转过程中用热空气烘干湿衣物的机器",
+        "source_lemma": "tumble drier",
+        "source_definition": "a clothes dryer that spins wet clothes inside a cylinder with heated air",
+        "source_parent": "oewn-03054640-n",
+        "source_parent_definition": "a dryer that dries clothes wet from washing",
+        "contrast": "只脱水不烘干的转桶没有热风干衣功能"
+      },
+      "reason": "expected a canonical Chinese noun of two to six characters"
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "手绘简式印刷字母",
+        "sense": "oewn-06852687-n",
+        "gloss": "用手绘出而造型简洁的印刷体字母",
+        "source_lemma": "block capital",
+        "source_definition": "a plain hand-drawn letter",
+        "source_parent": "oewn-06841868-n",
+        "source_parent_definition": "the conventional characters of the alphabet used to represent speech",
+        "contrast": "绘有藤蔓装饰的字母形状并不简洁"
+      },
+      "reason": "expected a canonical Chinese noun of two to six characters"
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "有序印排字符表",
+        "sense": "oewn-06500717-n",
+        "gloss": "为书写或印刷选用并有顺序的一组字符",
+        "source_lemma": "character set",
+        "source_definition": "an ordered list of characters that are used together in writing or printing",
+        "source_parent": "oewn-06492991-n",
+        "source_parent_definition": "a database containing an ordered array of items (names or topics)",
+        "contrast": "某字的读音表不定义印排使用的全套字符"
+      },
+      "reason": "expected a canonical Chinese noun of two to six characters"
+    },
+    {
+      "shard": "translated-editorial",
+      "kind": "n",
+      "row": {
+        "label": "过夜随身包",
+        "sense": "oewn-03870909-n",
+        "gloss": "装一晚出行所需换洗衣物和用品的小旅行袋",
+        "source_lemma": "overnight bag",
+        "source_definition": "a small traveling bag to carry clothing and accessories for staying overnight",
+        "source_parent": "oewn-02776843-n",
+        "source_parent_definition": "a portable rectangular container for carrying clothes",
+        "contrast": "专门托运长途衣物的大行李箱不以过夜轻行为用途"
+      },
+      "reason": "与周末旅行箱仅在载物容器与旅行天数措辞上略有区别，适用范围待核。"
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "调节幅度或时率",
+        "sense": "oewn-00300122-v",
+        "roles": "agent,patient",
+        "gloss": "按需要调整对象的时间、量、程度或速率",
+        "source_lemma": "modulate",
+        "source_definition": "fix or adjust the time, amount, degree, or rate of",
+        "source_parent": "oewn-00296959-v",
+        "source_parent_definition": "alter or regulate so as to achieve accuracy or conform to a standard",
+        "contrast": "一开始按固定值设定后从不改变没有进行调节"
+      },
+      "reason": "expected a canonical Chinese action word of two to six characters"
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "向后退离",
+        "sense": "oewn-01908113-v",
+        "roles": "agent",
+        "gloss": "向后移动并离开原来所在或接近的位置",
+        "source_lemma": "fall back",
+        "source_definition": "move back and away from",
+        "source_parent": "oewn-01998474-v",
+        "source_parent_definition": "pull back or move away or backward",
+        "contrast": "在原地转身没有后移离开"
+      },
+      "reason": "与已有后退在当前动作参数下难以稳定区分。"
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "发生于其间",
+        "sense": "oewn-00341638-v",
+        "roles": "agent",
+        "gloss": "某事件插在其他事件或指定时间点之间发生",
+        "source_lemma": "intervene",
+        "source_definition": "occur between other event or between certain points of time",
+        "source_parent": "oewn-00340744-v",
+        "source_parent_definition": "come to pass",
+        "contrast": "只是在两件事都结束后发生不处于其间"
+      },
+      "reason": "发生于其间: the translated entry already has an existing Chinese mapping or label"
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "规律摆动",
+        "sense": "oewn-01882056-v",
+        "roles": "agent",
+        "gloss": "以规律节奏向两边或前后往复摆动",
+        "source_lemma": "oscillate",
+        "source_definition": "move or swing from side to side regularly",
+        "source_parent": "oewn-01881348-v",
+        "source_parent_definition": "move or walk in a swinging or swaying manner",
+        "contrast": "偶尔被风推偏一次没有规律往复"
+      },
+      "reason": "已有规律交替摆动，当前释义差别依赖于动作对象的附加属性。"
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "改变排列",
+        "sense": "oewn-00279050-v",
+        "roles": "agent,patient",
+        "gloss": "把原有物项重新排成另一种顺序或布局",
+        "source_lemma": "rearrange",
+        "source_definition": "put into a new order or arrangement",
+        "source_parent": "oewn-01466592-v",
+        "source_parent_definition": "put into a proper or systematic order",
+        "contrast": "检查旧顺序而未挪动不属重新安排"
+      },
+      "reason": "已有改变次序。布局变化的扩展义仍需单独复核。"
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "排成连续序列",
+        "sense": "oewn-00279845-v",
+        "roles": "agent,patient",
+        "gloss": "把各项安排成依次排列的连续序列",
+        "source_lemma": "serialise",
+        "source_definition": "arrange serially",
+        "source_parent": "oewn-01466592-v",
+        "source_parent_definition": "put into a proper or systematic order",
+        "contrast": "分成互不排序的若干组不成连续序列"
+      },
+      "reason": "与本批排出顺序同为按先后布列，源义未给出可检验的差别。"
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "按规则布列",
+        "sense": "oewn-01506762-v",
+        "roles": "agent,patient",
+        "gloss": "把一批物件有系统地分布排好",
+        "source_lemma": "distribute",
+        "source_definition": "to arrange in a systematic order",
+        "source_parent": "oewn-01466592-v",
+        "source_parent_definition": "put into a proper or systematic order",
+        "contrast": "随手抛撒没有依据规则安排"
+      },
+      "reason": "已有排列的原义已包含按系统排序。"
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "更换系统或方针",
+        "sense": "oewn-00381684-v",
+        "roles": "agent,patient",
+        "gloss": "由已有制度、系统或计划换成另一套",
+        "source_lemma": "change over",
+        "source_definition": "change from one system to another or to a new plan or policy",
+        "source_parent": "oewn-00126072-v",
+        "source_parent_definition": "cause to change; make different; cause a transformation",
+        "contrast": "同一制度中只微调数字仍未换用另一套"
+      },
+      "reason": "expected a canonical Chinese action word of two to six characters"
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "用海绵擦净",
+        "sense": "oewn-01253359-v",
+        "roles": "agent,patient",
+        "gloss": "用海绵摩擦以清除表面污物",
+        "source_lemma": "sponge down",
+        "source_definition": "clean with a sponge, by rubbing",
+        "source_parent": "oewn-01252288-v",
+        "source_parent_definition": "move over something with pressure",
+        "contrast": "浸泡但不用海绵擦不属于这个清洁动作"
+      },
+      "reason": "已有用海绵擦包含清洁用途。"
+    },
+    {
+      "shard": "translated-actions",
+      "kind": "v",
+      "row": {
+        "label": "使固定不动",
+        "sense": "oewn-00487934-v",
+        "roles": "agent,patient",
+        "gloss": "让物体稳固、固定或停留原位",
+        "source_lemma": "fix",
+        "source_definition": "make fixed, stable or stationary",
+        "source_parent": "oewn-01299048-v",
+        "source_parent_definition": "cause to be attached",
+        "contrast": "仅靠平稳托住而仍能被手晃动没有使它固定"
+      },
+      "reason": "已有固定表达相同结果。"
+    }
+  ],
+  "deferred_at_boundary": []
+}

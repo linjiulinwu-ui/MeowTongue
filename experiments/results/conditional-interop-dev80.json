@@ -1,0 +1,1402 @@
+{
+  "version": "0.2.0.dev80",
+  "date": "2026-12-02",
+  "seed": null,
+  "model": "offline AWLP dev77 reference engine",
+  "model_tokens": null,
+  "command": "With PYTHONPATH=runs/language-dev77/installed, python runs/language-dev80/verify_legacy.py",
+  "receiver_version": "0.2.0.dev77",
+  "semantic_acts": {
+    "requests": 3,
+    "evidence_replies": 52
+  },
+  "exchanges": [
+    {
+      "id": "06-04",
+      "packets": {
+        "request": {
+          "version": 1,
+          "id": 8010,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "request",
+              "goal": [
+                "excluded_from",
+                "所指样本",
+                "此次试验"
+              ],
+              "when": [
+                "and",
+                [
+                  "patient_of",
+                  "所指样本",
+                  "该样本本次贮存测温"
+                ],
+                [
+                  "exists.open",
+                  "?value",
+                  [
+                    "measured",
+                    "该样本本次贮存测温",
+                    "贮存温度",
+                    "?value",
+                    "百分之一摄氏度"
+                  ],
+                  [
+                    "gt",
+                    "?value",
+                    400
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "when": {
+          "version": 1,
+          "id": 8011,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "patient_of",
+                  "所指样本",
+                  "该样本本次贮存测温"
+                ],
+                [
+                  "exists.open",
+                  "?value",
+                  [
+                    "measured",
+                    "该样本本次贮存测温",
+                    "贮存温度",
+                    "?value",
+                    "百分之一摄氏度"
+                  ],
+                  [
+                    "gt",
+                    "?value",
+                    400
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "goal": {
+          "version": 1,
+          "id": 8012,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "excluded_from",
+                "所指样本",
+                "此次试验"
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "counter": {
+          "version": 1,
+          "id": 8013,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "patient_of",
+                  "所指样本",
+                  "该样本本次贮存测温"
+                ],
+                [
+                  "exists.open",
+                  "?value",
+                  [
+                    "measured",
+                    "该样本本次贮存测温",
+                    "贮存温度",
+                    "?value",
+                    "百分之一摄氏度"
+                  ],
+                  [
+                    "le",
+                    "?value",
+                    400
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        }
+      },
+      "receipt": {
+        "context": 8010,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      },
+      "replies": {
+        "above-and-excluded": {
+          "when": {
+            "context": 8011,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "local:0",
+                "local:1"
+              ]
+            }
+          },
+          "goal": {
+            "context": 8012,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "local:2"
+              ]
+            }
+          },
+          "counter": {
+            "context": 8013,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          }
+        },
+        "exactly-four": {
+          "when": {
+            "context": 8011,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          },
+          "goal": {
+            "context": 8012,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "excluded_from",
+                  "所指样本",
+                  "此次试验"
+                ]
+              ]
+            }
+          },
+          "counter": {
+            "context": 8013,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "local:0",
+                "local:1"
+              ]
+            }
+          }
+        },
+        "contradictory-observations": {
+          "when": {
+            "context": 8011,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "local:0",
+                "local:1"
+              ]
+            }
+          },
+          "goal": {
+            "context": 8012,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "excluded_from",
+                  "所指样本",
+                  "此次试验"
+                ]
+              ]
+            }
+          },
+          "counter": {
+            "context": 8013,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "local:0",
+                "local:2"
+              ]
+            }
+          }
+        },
+        "measured-another-sample": {
+          "when": {
+            "context": 8011,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "patient_of",
+                  "所指样本",
+                  "该样本本次贮存测温"
+                ]
+              ]
+            }
+          },
+          "goal": {
+            "context": 8012,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "excluded_from",
+                  "所指样本",
+                  "此次试验"
+                ]
+              ]
+            }
+          },
+          "counter": {
+            "context": 8013,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "patient_of",
+                  "所指样本",
+                  "该样本本次贮存测温"
+                ]
+              ]
+            }
+          }
+        },
+        "different-unit": {
+          "when": {
+            "context": 8011,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          },
+          "goal": {
+            "context": 8012,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "excluded_from",
+                  "所指样本",
+                  "此次试验"
+                ]
+              ]
+            }
+          },
+          "counter": {
+            "context": 8013,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          }
+        },
+        "estimate-only": {
+          "when": {
+            "context": 8011,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          },
+          "goal": {
+            "context": 8012,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "excluded_from",
+                  "所指样本",
+                  "此次试验"
+                ]
+              ]
+            }
+          },
+          "counter": {
+            "context": 8013,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          }
+        },
+        "wrong-experiment": {
+          "when": {
+            "context": 8011,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "local:0",
+                "local:1"
+              ]
+            }
+          },
+          "goal": {
+            "context": 8012,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "excluded_from",
+                  "所指样本",
+                  "此次试验"
+                ]
+              ]
+            }
+          },
+          "counter": {
+            "context": 8013,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          }
+        },
+        "guard-known-goal-denied": {
+          "when": {
+            "context": 8011,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "local:0",
+                "local:1"
+              ]
+            }
+          },
+          "goal": {
+            "context": 8012,
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "local:2"
+              ]
+            }
+          },
+          "counter": {
+            "context": 8013,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "10-04",
+      "packets": {
+        "request": {
+          "version": 1,
+          "id": 8020,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "request",
+              "goal": [
+                "and",
+                [
+                  "happens",
+                  "此次盖膜"
+                ],
+                [
+                  "instance_of",
+                  "此次盖膜",
+                  "oewn-01335412-v"
+                ],
+                [
+                  "agent_of",
+                  "受话执行者",
+                  "此次盖膜"
+                ],
+                [
+                  "patient_of",
+                  "所指幼苗",
+                  "此次盖膜"
+                ],
+                [
+                  "instrument_of",
+                  "所指薄膜",
+                  "此次盖膜"
+                ],
+                [
+                  "covered_by",
+                  "所指幼苗",
+                  "所指薄膜"
+                ],
+                [
+                  "result_of",
+                  "所指幼苗由所指薄膜覆盖的状态",
+                  "此次盖膜"
+                ]
+              ],
+              "when": [
+                "and",
+                [
+                  "happens",
+                  "本苗床这次降霜"
+                ],
+                [
+                  "instance_of",
+                  "本苗床这次降霜",
+                  "实际降霜事件"
+                ],
+                [
+                  "located",
+                  "本苗床这次降霜",
+                  "所指苗床"
+                ],
+                [
+                  "exists.open",
+                  "?t",
+                  [
+                    "occurs_at",
+                    "本苗床这次降霜",
+                    "?t"
+                  ],
+                  [
+                    "and",
+                    [
+                      "ge",
+                      "?t",
+                      1796248800
+                    ],
+                    [
+                      "lt",
+                      "?t",
+                      1796270400
+                    ]
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "when": {
+          "version": 1,
+          "id": 8021,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "happens",
+                  "本苗床这次降霜"
+                ],
+                [
+                  "instance_of",
+                  "本苗床这次降霜",
+                  "实际降霜事件"
+                ],
+                [
+                  "located",
+                  "本苗床这次降霜",
+                  "所指苗床"
+                ],
+                [
+                  "exists.open",
+                  "?t",
+                  [
+                    "occurs_at",
+                    "本苗床这次降霜",
+                    "?t"
+                  ],
+                  [
+                    "and",
+                    [
+                      "ge",
+                      "?t",
+                      1796248800
+                    ],
+                    [
+                      "lt",
+                      "?t",
+                      1796270400
+                    ]
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "goal": {
+          "version": 1,
+          "id": 8022,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "happens",
+                  "此次盖膜"
+                ],
+                [
+                  "instance_of",
+                  "此次盖膜",
+                  "oewn-01335412-v"
+                ],
+                [
+                  "agent_of",
+                  "受话执行者",
+                  "此次盖膜"
+                ],
+                [
+                  "patient_of",
+                  "所指幼苗",
+                  "此次盖膜"
+                ],
+                [
+                  "instrument_of",
+                  "所指薄膜",
+                  "此次盖膜"
+                ],
+                [
+                  "covered_by",
+                  "所指幼苗",
+                  "所指薄膜"
+                ],
+                [
+                  "result_of",
+                  "所指幼苗由所指薄膜覆盖的状态",
+                  "此次盖膜"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        }
+      },
+      "receipt": {
+        "context": 8020,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      },
+      "replies": {
+        "morning-start-and-correct-cover": {
+          "when": {
+            "context": 8021,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "local:0",
+                "local:1",
+                "local:2",
+                "local:3"
+              ]
+            }
+          },
+          "goal": {
+            "context": 8022,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "local:10",
+                "local:4",
+                "local:5",
+                "local:6",
+                "local:7",
+                "local:8",
+                "local:9"
+              ]
+            }
+          }
+        },
+        "noon-boundary": {
+          "when": {
+            "context": 8021,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          },
+          "goal": {
+            "context": 8022,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "agent_of",
+                  "受话执行者",
+                  "此次盖膜"
+                ],
+                [
+                  "covered_by",
+                  "所指幼苗",
+                  "所指薄膜"
+                ],
+                [
+                  "happens",
+                  "此次盖膜"
+                ],
+                [
+                  "instance_of",
+                  "此次盖膜",
+                  "oewn-01335412-v"
+                ],
+                [
+                  "instrument_of",
+                  "所指薄膜",
+                  "此次盖膜"
+                ],
+                [
+                  "patient_of",
+                  "所指幼苗",
+                  "此次盖膜"
+                ],
+                [
+                  "result_of",
+                  "所指幼苗由所指薄膜覆盖的状态",
+                  "此次盖膜"
+                ]
+              ]
+            }
+          }
+        },
+        "wrong-day": {
+          "when": {
+            "context": 8021,
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          },
+          "goal": {
+            "context": 8022,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "agent_of",
+                  "受话执行者",
+                  "此次盖膜"
+                ],
+                [
+                  "covered_by",
+                  "所指幼苗",
+                  "所指薄膜"
+                ],
+                [
+                  "happens",
+                  "此次盖膜"
+                ],
+                [
+                  "instance_of",
+                  "此次盖膜",
+                  "oewn-01335412-v"
+                ],
+                [
+                  "instrument_of",
+                  "所指薄膜",
+                  "此次盖膜"
+                ],
+                [
+                  "patient_of",
+                  "所指幼苗",
+                  "此次盖膜"
+                ],
+                [
+                  "result_of",
+                  "所指幼苗由所指薄膜覆盖的状态",
+                  "此次盖膜"
+                ]
+              ]
+            }
+          }
+        },
+        "forecast-is-not-observation": {
+          "when": {
+            "context": 8021,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "happens",
+                  "本苗床这次降霜"
+                ]
+              ]
+            }
+          },
+          "goal": {
+            "context": 8022,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "agent_of",
+                  "受话执行者",
+                  "此次盖膜"
+                ],
+                [
+                  "covered_by",
+                  "所指幼苗",
+                  "所指薄膜"
+                ],
+                [
+                  "happens",
+                  "此次盖膜"
+                ],
+                [
+                  "instance_of",
+                  "此次盖膜",
+                  "oewn-01335412-v"
+                ],
+                [
+                  "instrument_of",
+                  "所指薄膜",
+                  "此次盖膜"
+                ],
+                [
+                  "patient_of",
+                  "所指幼苗",
+                  "此次盖膜"
+                ],
+                [
+                  "result_of",
+                  "所指幼苗由所指薄膜覆盖的状态",
+                  "此次盖膜"
+                ]
+              ]
+            }
+          }
+        },
+        "another-bed": {
+          "when": {
+            "context": 8021,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "located",
+                  "本苗床这次降霜",
+                  "所指苗床"
+                ]
+              ]
+            }
+          },
+          "goal": {
+            "context": 8022,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "agent_of",
+                  "受话执行者",
+                  "此次盖膜"
+                ],
+                [
+                  "covered_by",
+                  "所指幼苗",
+                  "所指薄膜"
+                ],
+                [
+                  "happens",
+                  "此次盖膜"
+                ],
+                [
+                  "instance_of",
+                  "此次盖膜",
+                  "oewn-01335412-v"
+                ],
+                [
+                  "instrument_of",
+                  "所指薄膜",
+                  "此次盖膜"
+                ],
+                [
+                  "patient_of",
+                  "所指幼苗",
+                  "此次盖膜"
+                ],
+                [
+                  "result_of",
+                  "所指幼苗由所指薄膜覆盖的状态",
+                  "此次盖膜"
+                ]
+              ]
+            }
+          }
+        },
+        "wrong-cover-material": {
+          "when": {
+            "context": 8021,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "local:0",
+                "local:1",
+                "local:2",
+                "local:3"
+              ]
+            }
+          },
+          "goal": {
+            "context": 8022,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "covered_by",
+                  "所指幼苗",
+                  "所指薄膜"
+                ],
+                [
+                  "instrument_of",
+                  "所指薄膜",
+                  "此次盖膜"
+                ],
+                [
+                  "result_of",
+                  "所指幼苗由所指薄膜覆盖的状态",
+                  "此次盖膜"
+                ]
+              ]
+            }
+          }
+        },
+        "another-event-produced-covering": {
+          "when": {
+            "context": 8021,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "local:0",
+                "local:1",
+                "local:2",
+                "local:3"
+              ]
+            }
+          },
+          "goal": {
+            "context": 8022,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "result_of",
+                  "所指幼苗由所指薄膜覆盖的状态",
+                  "此次盖膜"
+                ]
+              ]
+            }
+          }
+        },
+        "explicit-no-frost": {
+          "when": {
+            "context": 8021,
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "local:0"
+              ]
+            }
+          },
+          "goal": {
+            "context": 8022,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "agent_of",
+                  "受话执行者",
+                  "此次盖膜"
+                ],
+                [
+                  "covered_by",
+                  "所指幼苗",
+                  "所指薄膜"
+                ],
+                [
+                  "happens",
+                  "此次盖膜"
+                ],
+                [
+                  "instance_of",
+                  "此次盖膜",
+                  "oewn-01335412-v"
+                ],
+                [
+                  "instrument_of",
+                  "所指薄膜",
+                  "此次盖膜"
+                ],
+                [
+                  "patient_of",
+                  "所指幼苗",
+                  "此次盖膜"
+                ],
+                [
+                  "result_of",
+                  "所指幼苗由所指薄膜覆盖的状态",
+                  "此次盖膜"
+                ]
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "02-04",
+      "packets": {
+        "request": {
+          "version": 1,
+          "id": 8030,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "request",
+              "goal": [
+                "and",
+                [
+                  "has_step",
+                  "双方所指行程",
+                  "旅客乘出租车"
+                ],
+                [
+                  "excluded_from",
+                  "此次末班班次",
+                  "双方所指行程"
+                ],
+                [
+                  "alternative_to",
+                  "旅客乘出租车",
+                  "此次末班班次"
+                ],
+                [
+                  "happens",
+                  "旅客乘出租车"
+                ],
+                [
+                  "instance_of",
+                  "旅客乘出租车",
+                  "出租车乘坐事件"
+                ],
+                [
+                  "agent_of",
+                  "所指乘客",
+                  "旅客乘出租车"
+                ],
+                [
+                  "instrument_of",
+                  "此趟出租车",
+                  "旅客乘出租车"
+                ]
+              ],
+              "when": [
+                "and",
+                [
+                  "happens",
+                  "此班次停运"
+                ],
+                [
+                  "instance_of",
+                  "此班次停运",
+                  "实际停运事件"
+                ],
+                [
+                  "patient_of",
+                  "此次末班班次",
+                  "此班次停运"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "when": {
+          "version": 1,
+          "id": 8031,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "happens",
+                  "此班次停运"
+                ],
+                [
+                  "instance_of",
+                  "此班次停运",
+                  "实际停运事件"
+                ],
+                [
+                  "patient_of",
+                  "此次末班班次",
+                  "此班次停运"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "goal": {
+          "version": 1,
+          "id": 8032,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "has_step",
+                  "双方所指行程",
+                  "旅客乘出租车"
+                ],
+                [
+                  "excluded_from",
+                  "此次末班班次",
+                  "双方所指行程"
+                ],
+                [
+                  "alternative_to",
+                  "旅客乘出租车",
+                  "此次末班班次"
+                ],
+                [
+                  "happens",
+                  "旅客乘出租车"
+                ],
+                [
+                  "instance_of",
+                  "旅客乘出租车",
+                  "出租车乘坐事件"
+                ],
+                [
+                  "agent_of",
+                  "所指乘客",
+                  "旅客乘出租车"
+                ],
+                [
+                  "instrument_of",
+                  "此趟出租车",
+                  "旅客乘出租车"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        }
+      },
+      "receipt": {
+        "context": 8030,
+        "state": "received",
+        "value": {
+          "act": "request"
+        }
+      },
+      "replies": {
+        "canceled-and-taxi-replacement": {
+          "when": {
+            "context": 8031,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "local:0",
+                "local:1",
+                "local:2"
+              ]
+            }
+          },
+          "goal": {
+            "context": 8032,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "local:3",
+                "local:4",
+                "local:5",
+                "local:6",
+                "local:7",
+                "local:8",
+                "local:9"
+              ]
+            }
+          }
+        },
+        "missed-operating-bus": {
+          "when": {
+            "context": 8031,
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "local:0"
+              ]
+            }
+          },
+          "goal": {
+            "context": 8032,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "agent_of",
+                  "所指乘客",
+                  "旅客乘出租车"
+                ],
+                [
+                  "alternative_to",
+                  "旅客乘出租车",
+                  "此次末班班次"
+                ],
+                [
+                  "excluded_from",
+                  "此次末班班次",
+                  "双方所指行程"
+                ],
+                [
+                  "happens",
+                  "旅客乘出租车"
+                ],
+                [
+                  "has_step",
+                  "双方所指行程",
+                  "旅客乘出租车"
+                ],
+                [
+                  "instance_of",
+                  "旅客乘出租车",
+                  "出租车乘坐事件"
+                ],
+                [
+                  "instrument_of",
+                  "此趟出租车",
+                  "旅客乘出租车"
+                ]
+              ]
+            }
+          }
+        },
+        "different-service-is-canceled": {
+          "when": {
+            "context": 8031,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "patient_of",
+                  "此次末班班次",
+                  "此班次停运"
+                ]
+              ]
+            }
+          },
+          "goal": {
+            "context": 8032,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "agent_of",
+                  "所指乘客",
+                  "旅客乘出租车"
+                ],
+                [
+                  "alternative_to",
+                  "旅客乘出租车",
+                  "此次末班班次"
+                ],
+                [
+                  "excluded_from",
+                  "此次末班班次",
+                  "双方所指行程"
+                ],
+                [
+                  "happens",
+                  "旅客乘出租车"
+                ],
+                [
+                  "has_step",
+                  "双方所指行程",
+                  "旅客乘出租车"
+                ],
+                [
+                  "instance_of",
+                  "旅客乘出租车",
+                  "出租车乘坐事件"
+                ],
+                [
+                  "instrument_of",
+                  "此趟出租车",
+                  "旅客乘出租车"
+                ]
+              ]
+            }
+          }
+        },
+        "only-booked-a-taxi": {
+          "when": {
+            "context": 8031,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "local:0",
+                "local:1",
+                "local:2"
+              ]
+            }
+          },
+          "goal": {
+            "context": 8032,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "agent_of",
+                  "所指乘客",
+                  "旅客乘出租车"
+                ],
+                [
+                  "happens",
+                  "旅客乘出租车"
+                ],
+                [
+                  "instance_of",
+                  "旅客乘出租车",
+                  "出租车乘坐事件"
+                ],
+                [
+                  "instrument_of",
+                  "此趟出租车",
+                  "旅客乘出租车"
+                ]
+              ]
+            }
+          }
+        },
+        "replacement-in-another-trip": {
+          "when": {
+            "context": 8031,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "local:0",
+                "local:1",
+                "local:2"
+              ]
+            }
+          },
+          "goal": {
+            "context": 8032,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "has_step",
+                  "双方所指行程",
+                  "旅客乘出租车"
+                ]
+              ]
+            }
+          }
+        },
+        "old-bus-leg-still-present": {
+          "when": {
+            "context": 8031,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "local:0",
+                "local:1",
+                "local:2"
+              ]
+            }
+          },
+          "goal": {
+            "context": 8032,
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "local:4"
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
+}

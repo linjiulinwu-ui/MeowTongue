@@ -1,0 +1,207 @@
+{
+  "version": "0.2.0.dev102",
+  "date": "2026-12-04",
+  "seed": null,
+  "model": "installed AWLP dev77 reference receiver",
+  "receiver_version": "0.2.0.dev77",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "runs/language-dev102/verify_boundary_voice.py"
+  ],
+  "pythonpath": "runs/language-dev77/installed",
+  "checkpoint_report_sha256": "3d3cbc5d0f893fe4a49dee7c08695d2f2cdaec023041e2ee49b0bc341e780c29",
+  "voice": {
+    "canonical_packet_bytes": 212,
+    "case": "conflicting outcome",
+    "file": "checkpoint-30.wav",
+    "model_tokens": null,
+    "original_speed_seconds": 174.9,
+    "received": {
+      "refute": [
+        "fact:1",
+        "fact:3"
+      ],
+      "state": "both",
+      "support": [
+        "fact:0",
+        "fact:2"
+      ]
+    },
+    "semantic_acts": 1,
+    "wav_sha256": "03f67d2842a36b2dc42c1f42aac8c5b5505ab6117fca41a1fdeeb9a70a6af68c"
+  },
+  "recovered_query": {
+    "version": 1,
+    "id": 75,
+    "kind": "request",
+    "fields": {
+      "action": "open.language/1",
+      "value": {
+        "act": "ask",
+        "ask": [
+          "exists",
+          {
+            "?item": "items"
+          },
+          [
+            "and",
+            [
+              "available",
+              "?item"
+            ],
+            [
+              "not",
+              [
+                "ready",
+                "?item",
+                "出库"
+              ]
+            ]
+          ]
+        ]
+      },
+      "x-awlp-domains": "673ac28943bf8bb04b39d2fedb07490d",
+      "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+    }
+  },
+  "replies": {
+    "same-item required": {
+      "version": 1,
+      "id": 3863510488,
+      "kind": "ack",
+      "fields": {
+        "context": 72,
+        "state": "unknown",
+        "value": {
+          "state": "unknown",
+          "need": [
+            [
+              "available",
+              "乙"
+            ],
+            [
+              "ready",
+              "甲",
+              "出库"
+            ]
+          ]
+        }
+      }
+    },
+    "missing outcome": {
+      "version": 1,
+      "id": 370010549,
+      "kind": "ack",
+      "fields": {
+        "context": 73,
+        "state": "unknown",
+        "value": {
+          "state": "unknown",
+          "need": [
+            [
+              "available",
+              "乙"
+            ],
+            [
+              "ready",
+              "乙",
+              "出库"
+            ],
+            [
+              "ready",
+              "甲",
+              "出库"
+            ]
+          ]
+        }
+      }
+    },
+    "explicit counterexample": {
+      "version": 1,
+      "id": 183783803,
+      "kind": "ack",
+      "fields": {
+        "context": 74,
+        "state": "true",
+        "value": {
+          "state": "true",
+          "support": [
+            "fact:0",
+            "fact:1"
+          ]
+        }
+      }
+    },
+    "conflicting outcome": {
+      "version": 1,
+      "id": 3952186716,
+      "kind": "ack",
+      "fields": {
+        "context": 75,
+        "state": "both",
+        "value": {
+          "state": "both",
+          "support": [
+            "fact:0",
+            "fact:2"
+          ],
+          "refute": [
+            "fact:1",
+            "fact:3"
+          ]
+        }
+      }
+    },
+    "complete negative check": {
+      "version": 1,
+      "id": 2597574281,
+      "kind": "ack",
+      "fields": {
+        "context": 76,
+        "state": "false",
+        "value": {
+          "state": "false",
+          "refute": [
+            "fact:1",
+            "fact:2"
+          ]
+        }
+      }
+    },
+    "missing count member": {
+      "version": 1,
+      "id": 5903088,
+      "kind": "ack",
+      "fields": {
+        "context": 77,
+        "state": "unknown",
+        "value": {
+          "state": "unknown",
+          "need": [
+            [
+              "available",
+              "乙"
+            ]
+          ]
+        }
+      }
+    },
+    "explicit nonmember": {
+      "version": 1,
+      "id": 553418616,
+      "kind": "ack",
+      "fields": {
+        "context": 78,
+        "state": "true",
+        "value": {
+          "state": "true",
+          "support": [
+            "fact:0",
+            "fact:1"
+          ]
+        }
+      }
+    }
+  }
+}

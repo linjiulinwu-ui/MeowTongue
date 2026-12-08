@@ -1,0 +1,797 @@
+{
+  "version": "0.2.0.dev75",
+  "date": "2026-12-02",
+  "seed": null,
+  "model": "local AWLP reference engine",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "examples/language/qualified_exchange_demo.py"
+  ],
+  "catalog_sha256": "8ea1b0511934dd7c0ff958b264ad45ea5c2e189fd32b1f05cc72d91feecfbb52",
+  "semantic_acts": {
+    "qualified_questions": 2,
+    "frozen_request": 1,
+    "goal_check": 1
+  },
+  "qualification": {
+    "source_label": "指针",
+    "entries": {
+      "clock": {
+        "label": "钟表指针",
+        "sense": "oewn-03487606-n",
+        "query": {
+          "decoded": {
+            "version": 1,
+            "id": 751,
+            "kind": "request",
+            "fields": {
+              "action": "open.language/1",
+              "value": {
+                "act": "ask",
+                "ask": [
+                  "exists.open",
+                  "?w",
+                  [
+                    "contains",
+                    "修理台",
+                    "?w"
+                  ],
+                  [
+                    "instance_of",
+                    "?w",
+                    "oewn-03487606-n"
+                  ]
+                ]
+              },
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          },
+          "canonical_packet_bytes": 167,
+          "original_speed_seconds": 148.5,
+          "sha256": "0624681fd2a1b34558ce2c2224074adfe3713e56f55e8aabc7a1092bc548476c"
+        },
+        "peer_worlds": {
+          "clock": {
+            "facts": [
+              {
+                "id": "located-on-bench",
+                "literal": [
+                  "contains",
+                  "修理台",
+                  "零件甲"
+                ]
+              },
+              {
+                "id": "observed-clock",
+                "literal": [
+                  "instance_of",
+                  "零件甲",
+                  "oewn-03487606-n"
+                ]
+              }
+            ],
+            "reply": {
+              "decoded": {
+                "version": 1,
+                "id": 2598711746,
+                "kind": "ack",
+                "fields": {
+                  "context": 751,
+                  "state": "true",
+                  "value": {
+                    "state": "true",
+                    "support": [
+                      "located-on-bench",
+                      "observed-clock"
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 82,
+              "original_speed_seconds": 48.18,
+              "sha256": "3bf2050791031daa74febb0acd13aa48f89f8d3b09864cef72b86e690c49270c"
+            }
+          },
+          "gauge": {
+            "facts": [
+              {
+                "id": "located-on-bench",
+                "literal": [
+                  "contains",
+                  "修理台",
+                  "零件甲"
+                ]
+              },
+              {
+                "id": "observed-gauge",
+                "literal": [
+                  "instance_of",
+                  "零件甲",
+                  "oewn-03821934-n"
+                ]
+              }
+            ],
+            "reply": {
+              "decoded": {
+                "version": 1,
+                "id": 1482294922,
+                "kind": "ack",
+                "fields": {
+                  "context": 751,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "instance_of",
+                        "零件甲",
+                        "oewn-03487606-n"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 92,
+              "original_speed_seconds": 45.54,
+              "sha256": "075065476ee1978a6fe1c3ec68e6298824a4ce15e3500a70a162d3d39fc1cf2a"
+            }
+          }
+        }
+      },
+      "gauge": {
+        "label": "仪表指针",
+        "sense": "oewn-03821934-n",
+        "query": {
+          "decoded": {
+            "version": 1,
+            "id": 752,
+            "kind": "request",
+            "fields": {
+              "action": "open.language/1",
+              "value": {
+                "act": "ask",
+                "ask": [
+                  "exists.open",
+                  "?w",
+                  [
+                    "contains",
+                    "修理台",
+                    "?w"
+                  ],
+                  [
+                    "instance_of",
+                    "?w",
+                    "oewn-03821934-n"
+                  ]
+                ]
+              },
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          },
+          "canonical_packet_bytes": 167,
+          "original_speed_seconds": 148.5,
+          "sha256": "2d179104f2c68e46e0b6d1d186d00b31465d9048e67b3f06c7bdfc3e0256af3d"
+        },
+        "peer_worlds": {
+          "clock": {
+            "facts": [
+              {
+                "id": "located-on-bench",
+                "literal": [
+                  "contains",
+                  "修理台",
+                  "零件甲"
+                ]
+              },
+              {
+                "id": "observed-clock",
+                "literal": [
+                  "instance_of",
+                  "零件甲",
+                  "oewn-03487606-n"
+                ]
+              }
+            ],
+            "reply": {
+              "decoded": {
+                "version": 1,
+                "id": 221767971,
+                "kind": "ack",
+                "fields": {
+                  "context": 752,
+                  "state": "unknown",
+                  "value": {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "instance_of",
+                        "零件甲",
+                        "oewn-03821934-n"
+                      ]
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 92,
+              "original_speed_seconds": 45.54,
+              "sha256": "6b1890a2d35df71e6b0b5cc577da107ee6785c88ca083e487f93647c5bed30a8"
+            }
+          },
+          "gauge": {
+            "facts": [
+              {
+                "id": "located-on-bench",
+                "literal": [
+                  "contains",
+                  "修理台",
+                  "零件甲"
+                ]
+              },
+              {
+                "id": "observed-gauge",
+                "literal": [
+                  "instance_of",
+                  "零件甲",
+                  "oewn-03821934-n"
+                ]
+              }
+            ],
+            "reply": {
+              "decoded": {
+                "version": 1,
+                "id": 1058511204,
+                "kind": "ack",
+                "fields": {
+                  "context": 752,
+                  "state": "true",
+                  "value": {
+                    "state": "true",
+                    "support": [
+                      "located-on-bench",
+                      "observed-gauge"
+                    ]
+                  }
+                }
+              },
+              "canonical_packet_bytes": 82,
+              "original_speed_seconds": 48.18,
+              "sha256": "e62aed4d48933c090153161ee031d43930764773ef931daafd1957b31f6fbb9a"
+            }
+          }
+        }
+      }
+    }
+  },
+  "request": {
+    "id": "07-08",
+    "text": "请把葱切碎。",
+    "action_source": {
+      "id": "oewn-01563365-v",
+      "part_of_speech": "v",
+      "definition": "cut into small pieces"
+    },
+    "role_binding": {
+      "受话方": "request recipient"
+    },
+    "recordings": {
+      "request": {
+        "decoded": {
+          "version": 1,
+          "id": 753,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "request",
+              "goal": [
+                "and",
+                [
+                  "happens",
+                  "切碎葱的任务事件"
+                ],
+                [
+                  "instance_of",
+                  "切碎葱的任务事件",
+                  "oewn-01563365-v"
+                ],
+                [
+                  "agent_of",
+                  "受话方",
+                  "切碎葱的任务事件"
+                ],
+                [
+                  "patient_of",
+                  "葱",
+                  "切碎葱的任务事件"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 280,
+        "original_speed_seconds": 193.38,
+        "sha256": "c7b7a1bec20938e21b72ac28d0cea1ee2f650e3b0ecefe8179156e1e853247bf"
+      },
+      "goal-check": {
+        "decoded": {
+          "version": 1,
+          "id": 754,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "happens",
+                  "切碎葱的任务事件"
+                ],
+                [
+                  "instance_of",
+                  "切碎葱的任务事件",
+                  "oewn-01563365-v"
+                ],
+                [
+                  "agent_of",
+                  "受话方",
+                  "切碎葱的任务事件"
+                ],
+                [
+                  "patient_of",
+                  "葱",
+                  "切碎葱的任务事件"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 275,
+        "original_speed_seconds": 185.46,
+        "sha256": "174497fe02b70427fbf7b6b79b4d1337b2d9a70ef67b272a3e40ad24366db0e4"
+      }
+    },
+    "request_receipt": {
+      "decoded": {
+        "version": 1,
+        "id": 58932908,
+        "kind": "ack",
+        "fields": {
+          "context": 753,
+          "value": {
+            "act": "request"
+          },
+          "state": "received"
+        }
+      },
+      "canonical_packet_bytes": 46,
+      "original_speed_seconds": 42.9,
+      "sha256": "64d13c85b32e5c824eb04905bcf4a47004c380bd37ed055ee85345a3d44f34ff"
+    },
+    "trials": {
+      "requested-action-completed": {
+        "facts": [
+          {
+            "id": "fact:0",
+            "literal": [
+              "happens",
+              "切碎葱的任务事件"
+            ]
+          },
+          {
+            "id": "fact:1",
+            "literal": [
+              "instance_of",
+              "切碎葱的任务事件",
+              "oewn-01563365-v"
+            ]
+          },
+          {
+            "id": "fact:2",
+            "literal": [
+              "agent_of",
+              "受话方",
+              "切碎葱的任务事件"
+            ]
+          },
+          {
+            "id": "fact:3",
+            "literal": [
+              "patient_of",
+              "葱",
+              "切碎葱的任务事件"
+            ]
+          }
+        ],
+        "reply": {
+          "decoded": {
+            "version": 1,
+            "id": 3588083077,
+            "kind": "ack",
+            "fields": {
+              "context": 754,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "fact:0",
+                  "fact:1",
+                  "fact:2",
+                  "fact:3"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 78,
+          "original_speed_seconds": 37.62,
+          "sha256": "18bbf4c1aa187c120996ea30cf0263262eabf27498329a637c8e82d512a6fa8b"
+        }
+      },
+      "wrong-patient": {
+        "facts": [
+          {
+            "id": "fact:0",
+            "literal": [
+              "happens",
+              "切碎葱的任务事件"
+            ]
+          },
+          {
+            "id": "fact:1",
+            "literal": [
+              "instance_of",
+              "切碎葱的任务事件",
+              "oewn-01563365-v"
+            ]
+          },
+          {
+            "id": "fact:2",
+            "literal": [
+              "agent_of",
+              "受话方",
+              "切碎葱的任务事件"
+            ]
+          },
+          {
+            "id": "fact:3",
+            "literal": [
+              "patient_of",
+              "蒜",
+              "切碎葱的任务事件"
+            ]
+          },
+          {
+            "id": "fact:4",
+            "literal": [
+              "not",
+              [
+                "patient_of",
+                "葱",
+                "切碎葱的任务事件"
+              ]
+            ]
+          }
+        ],
+        "reply": {
+          "decoded": {
+            "version": 1,
+            "id": 2101317270,
+            "kind": "ack",
+            "fields": {
+              "context": 754,
+              "state": "false",
+              "value": {
+                "state": "false",
+                "refute": [
+                  "fact:4"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 58,
+          "original_speed_seconds": 24.42,
+          "sha256": "733148cadffd0a192e6f3e9a6493fbbb6e56045e2a22475898b3fdd94ff5ae90"
+        }
+      },
+      "different-actor": {
+        "facts": [
+          {
+            "id": "fact:0",
+            "literal": [
+              "happens",
+              "切碎葱的任务事件"
+            ]
+          },
+          {
+            "id": "fact:1",
+            "literal": [
+              "instance_of",
+              "切碎葱的任务事件",
+              "oewn-01563365-v"
+            ]
+          },
+          {
+            "id": "fact:2",
+            "literal": [
+              "patient_of",
+              "葱",
+              "切碎葱的任务事件"
+            ]
+          },
+          {
+            "id": "fact:3",
+            "literal": [
+              "agent_of",
+              "旁人",
+              "切碎葱的任务事件"
+            ]
+          },
+          {
+            "id": "fact:4",
+            "literal": [
+              "not",
+              [
+                "agent_of",
+                "受话方",
+                "切碎葱的任务事件"
+              ]
+            ]
+          }
+        ],
+        "reply": {
+          "decoded": {
+            "version": 1,
+            "id": 3268685413,
+            "kind": "ack",
+            "fields": {
+              "context": 754,
+              "state": "false",
+              "value": {
+                "state": "false",
+                "refute": [
+                  "fact:4"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 58,
+          "original_speed_seconds": 24.42,
+          "sha256": "6371eed66991d20f4283404736c1539306dd75bf7537a76c5f917572da8dabb0"
+        }
+      },
+      "coarse-cut": {
+        "facts": [
+          {
+            "id": "fact:0",
+            "literal": [
+              "happens",
+              "切碎葱的任务事件"
+            ]
+          },
+          {
+            "id": "fact:1",
+            "literal": [
+              "not",
+              [
+                "instance_of",
+                "切碎葱的任务事件",
+                "oewn-01563365-v"
+              ]
+            ]
+          },
+          {
+            "id": "fact:2",
+            "literal": [
+              "agent_of",
+              "受话方",
+              "切碎葱的任务事件"
+            ]
+          },
+          {
+            "id": "fact:3",
+            "literal": [
+              "patient_of",
+              "葱",
+              "切碎葱的任务事件"
+            ]
+          }
+        ],
+        "reply": {
+          "decoded": {
+            "version": 1,
+            "id": 1526390779,
+            "kind": "ack",
+            "fields": {
+              "context": 754,
+              "state": "false",
+              "value": {
+                "state": "false",
+                "refute": [
+                  "fact:1"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 58,
+          "original_speed_seconds": 24.42,
+          "sha256": "953d43aabf5b650425798057b67327c6dae6756c177dae5c3024c59688eabbed"
+        }
+      },
+      "chopped-different-event": {
+        "facts": [
+          {
+            "id": "fact:0",
+            "literal": [
+              "happens",
+              "切碎葱的任务事件"
+            ]
+          },
+          {
+            "id": "fact:1",
+            "literal": [
+              "instance_of",
+              "另一次切碎",
+              "oewn-01563365-v"
+            ]
+          },
+          {
+            "id": "fact:2",
+            "literal": [
+              "agent_of",
+              "受话方",
+              "切碎葱的任务事件"
+            ]
+          },
+          {
+            "id": "fact:3",
+            "literal": [
+              "patient_of",
+              "葱",
+              "切碎葱的任务事件"
+            ]
+          }
+        ],
+        "reply": {
+          "decoded": {
+            "version": 1,
+            "id": 31028430,
+            "kind": "ack",
+            "fields": {
+              "context": 754,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "instance_of",
+                    "切碎葱的任务事件",
+                    "oewn-01563365-v"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 107,
+          "original_speed_seconds": 58.74,
+          "sha256": "82024d9e19c80173d902a8b390a306e278d85b2f157489776d5f1c26f84bf536"
+        }
+      },
+      "conflicting-cut-detail": {
+        "facts": [
+          {
+            "id": "fact:0",
+            "literal": [
+              "happens",
+              "切碎葱的任务事件"
+            ]
+          },
+          {
+            "id": "fact:1",
+            "literal": [
+              "instance_of",
+              "切碎葱的任务事件",
+              "oewn-01563365-v"
+            ]
+          },
+          {
+            "id": "fact:2",
+            "literal": [
+              "not",
+              [
+                "instance_of",
+                "切碎葱的任务事件",
+                "oewn-01563365-v"
+              ]
+            ]
+          },
+          {
+            "id": "fact:3",
+            "literal": [
+              "agent_of",
+              "受话方",
+              "切碎葱的任务事件"
+            ]
+          },
+          {
+            "id": "fact:4",
+            "literal": [
+              "patient_of",
+              "葱",
+              "切碎葱的任务事件"
+            ]
+          }
+        ],
+        "reply": {
+          "decoded": {
+            "version": 1,
+            "id": 3359616175,
+            "kind": "ack",
+            "fields": {
+              "context": 754,
+              "state": "both",
+              "value": {
+                "state": "both",
+                "support": [
+                  "fact:0",
+                  "fact:1",
+                  "fact:3",
+                  "fact:4"
+                ],
+                "refute": [
+                  "fact:2"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 93,
+          "original_speed_seconds": 42.9,
+          "sha256": "58e3537af19e1ef512cfdffba5771983a5d7639d2ace7c83b9270c6859e1bf19"
+        }
+      },
+      "no-execution-recorded": {
+        "facts": [],
+        "reply": {
+          "decoded": {
+            "version": 1,
+            "id": 1041358478,
+            "kind": "ack",
+            "fields": {
+              "context": 754,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "agent_of",
+                    "受话方",
+                    "切碎葱的任务事件"
+                  ],
+                  [
+                    "happens",
+                    "切碎葱的任务事件"
+                  ],
+                  [
+                    "instance_of",
+                    "切碎葱的任务事件",
+                    "oewn-01563365-v"
+                  ],
+                  [
+                    "patient_of",
+                    "葱",
+                    "切碎葱的任务事件"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 227,
+          "original_speed_seconds": 111.54,
+          "sha256": "15e4808862c28f548e390e247ea1135781e4cbef24befbf96cce2c688c1f73b5"
+        }
+      }
+    }
+  }
+}

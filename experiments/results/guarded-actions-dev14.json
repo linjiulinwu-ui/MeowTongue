@@ -1,0 +1,326 @@
+{
+  "environment": {
+    "python": "3.13.7",
+    "platform": "Windows"
+  },
+  "reproduce": [
+    "python examples/actions/demo.py",
+    "python examples/actions/demo.py --carrier natural-meow"
+  ],
+  "exchanges": [
+    {
+      "carrier": "short-meow",
+      "request": {
+        "version": 1,
+        "id": 430,
+        "kind": "request",
+        "fields": {
+          "action": "logic.perform/1",
+          "value": {
+            "do": "room.reserve/1",
+            "args": {
+              "room": "studio",
+              "hour": 17
+            },
+            "when": [
+              "and",
+              [
+                "quiet",
+                "studio"
+              ],
+              [
+                "not",
+                [
+                  "occupied",
+                  "studio"
+                ]
+              ]
+            ]
+          }
+        }
+      },
+      "request_seconds": 61.95,
+      "generic_request_seconds": 94.99,
+      "cases": {
+        "open": {
+          "reply": {
+            "version": 1,
+            "id": 3180372919,
+            "kind": "ack",
+            "fields": {
+              "context": 430,
+              "value": {
+                "hour": 17,
+                "reservation": 430,
+                "room": "studio"
+              },
+              "state": "applied"
+            }
+          },
+          "calendar": [
+            [
+              "studio",
+              17,
+              430
+            ]
+          ],
+          "seconds": 52.51
+        },
+        "replay": {
+          "reply": {
+            "version": 1,
+            "id": 3180372919,
+            "kind": "ack",
+            "fields": {
+              "context": 430,
+              "value": {
+                "hour": 17,
+                "reservation": 430,
+                "room": "studio"
+              },
+              "state": "applied"
+            }
+          },
+          "calendar": [
+            [
+              "studio",
+              17,
+              430
+            ]
+          ],
+          "seconds": 52.51
+        },
+        "conflicting": {
+          "reply": {
+            "version": 1,
+            "id": 1678051654,
+            "kind": "ack",
+            "fields": {
+              "context": 430,
+              "value": {
+                "check": "requested",
+                "evidence": {
+                  "refute": [
+                    "event-log"
+                  ],
+                  "state": "both",
+                  "support": [
+                    "door-counter",
+                    "noise-meter"
+                  ]
+                }
+              },
+              "state": "blocked"
+            }
+          },
+          "calendar": [],
+          "seconds": 97.35
+        },
+        "missing": {
+          "reply": {
+            "version": 1,
+            "id": 3858586187,
+            "kind": "ack",
+            "fields": {
+              "context": 430,
+              "value": {
+                "check": "requested",
+                "evidence": {
+                  "need": [
+                    [
+                      "quiet",
+                      "studio"
+                    ]
+                  ],
+                  "state": "unknown"
+                }
+              },
+              "state": "blocked"
+            }
+          },
+          "calendar": [],
+          "seconds": 73.75
+        },
+        "denied": {
+          "reply": {
+            "version": 1,
+            "id": 1805301047,
+            "kind": "ack",
+            "fields": {
+              "context": 430,
+              "value": {
+                "check": "local",
+                "evidence": {
+                  "refute": [
+                    "maintenance-policy"
+                  ],
+                  "state": "false"
+                }
+              },
+              "state": "blocked"
+            }
+          },
+          "calendar": [],
+          "seconds": 76.11
+        }
+      }
+    },
+    {
+      "carrier": "natural-meow",
+      "request": {
+        "version": 1,
+        "id": 430,
+        "kind": "request",
+        "fields": {
+          "action": "logic.perform/1",
+          "value": {
+            "do": "room.reserve/1",
+            "args": {
+              "room": "studio",
+              "hour": 17
+            },
+            "when": [
+              "and",
+              [
+                "quiet",
+                "studio"
+              ],
+              [
+                "not",
+                [
+                  "occupied",
+                  "studio"
+                ]
+              ]
+            ]
+          }
+        }
+      },
+      "request_seconds": 165.9,
+      "generic_request_seconds": 254.38,
+      "cases": {
+        "open": {
+          "reply": {
+            "version": 1,
+            "id": 783221098,
+            "kind": "ack",
+            "fields": {
+              "context": 430,
+              "value": {
+                "hour": 17,
+                "reservation": 430,
+                "room": "studio"
+              },
+              "state": "applied"
+            }
+          },
+          "calendar": [
+            [
+              "studio",
+              17,
+              430
+            ]
+          ],
+          "seconds": 140.62
+        },
+        "replay": {
+          "reply": {
+            "version": 1,
+            "id": 783221098,
+            "kind": "ack",
+            "fields": {
+              "context": 430,
+              "value": {
+                "hour": 17,
+                "reservation": 430,
+                "room": "studio"
+              },
+              "state": "applied"
+            }
+          },
+          "calendar": [
+            [
+              "studio",
+              17,
+              430
+            ]
+          ],
+          "seconds": 140.62
+        },
+        "conflicting": {
+          "reply": {
+            "version": 1,
+            "id": 2033797651,
+            "kind": "ack",
+            "fields": {
+              "context": 430,
+              "value": {
+                "check": "requested",
+                "evidence": {
+                  "refute": [
+                    "event-log"
+                  ],
+                  "state": "both",
+                  "support": [
+                    "door-counter",
+                    "noise-meter"
+                  ]
+                }
+              },
+              "state": "blocked"
+            }
+          },
+          "calendar": [],
+          "seconds": 260.7
+        },
+        "missing": {
+          "reply": {
+            "version": 1,
+            "id": 147050904,
+            "kind": "ack",
+            "fields": {
+              "context": 430,
+              "value": {
+                "check": "requested",
+                "evidence": {
+                  "need": [
+                    [
+                      "quiet",
+                      "studio"
+                    ]
+                  ],
+                  "state": "unknown"
+                }
+              },
+              "state": "blocked"
+            }
+          },
+          "calendar": [],
+          "seconds": 197.5
+        },
+        "denied": {
+          "reply": {
+            "version": 1,
+            "id": 3245944390,
+            "kind": "ack",
+            "fields": {
+              "context": 430,
+              "value": {
+                "check": "local",
+                "evidence": {
+                  "refute": [
+                    "maintenance-policy"
+                  ],
+                  "state": "false"
+                }
+              },
+              "state": "blocked"
+            }
+          },
+          "calendar": [],
+          "seconds": 203.82
+        }
+      }
+    }
+  ]
+}

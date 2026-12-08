@@ -1,0 +1,11210 @@
+{
+  "version": "0.2.0.dev103",
+  "date": "2026-12-04",
+  "seed": null,
+  "model": "local reference replay and OpenCC",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "runs/language-dev103/verify_carry.py"
+  ],
+  "volume": {
+    "numerator": 20913,
+    "denominator": 69000,
+    "percent": 30.308696,
+    "reached_gates": [
+      10,
+      20,
+      30
+    ],
+    "audited_gates": [
+      10,
+      20,
+      30
+    ],
+    "pending_gates": []
+  },
+  "logic_quality_gate": {
+    "numerator": 192,
+    "denominator": 240,
+    "percent": 80.0,
+    "reached_gates": [
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80
+    ],
+    "audited_gates": [
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80
+    ],
+    "pending_gates": []
+  },
+  "retained_checkpoints": [
+    10,
+    20,
+    30
+  ],
+  "reproduced_evidence_evaluations": 103515,
+  "reproduced_sampled_wav_hashes": 40,
+  "checked_spellings": 20913,
+  "simplified_spelling_collisions": [],
+  "spelling_dependency": {
+    "opencc-python-reimplemented": "0.1.7"
+  },
+  "wordnet_index_sha256": {
+    "nouns": [
+      "671c664b9a27b120c5445faa64ddc9dd7140fb2e2cf6db528f187765b147a8c3",
+      "390f25cea687c62fb7dc347d53b4c475c1664807570610dba02e480425477b9a"
+    ],
+    "actions": [
+      "671c664b9a27b120c5445faa64ddc9dd7140fb2e2cf6db528f187765b147a8c3",
+      "390f25cea687c62fb7dc347d53b4c475c1664807570610dba02e480425477b9a"
+    ]
+  },
+  "source_packet_sha256": "4d9c8f7288d481285907b89d639fd54e50d2b168845359a574767bcff2aec8bf",
+  "reference_pairs": [
+    {
+      "candidate": [
+        "oewn-13848945-n",
+        "翼展自重比"
+      ],
+      "reference": [
+        "oewn-13849058-n",
+        "翼加载"
+      ],
+      "priority": 0.93578
+    },
+    {
+      "candidate": [
+        "oewn-03013287-n",
+        "迷人的好运"
+      ],
+      "reference": [
+        "oewn-03537260-n",
+        "不祥之物"
+      ],
+      "priority": 0.931507
+    },
+    {
+      "candidate": [
+        "oewn-02035695-n",
+        "短喙半蹼鹬"
+      ],
+      "reference": [
+        "oewn-02033650-n",
+        "山鹬"
+      ],
+      "priority": 0.928571
+    },
+    {
+      "candidate": [
+        "oewn-02102081-n",
+        "卷毛寻猎犬"
+      ],
+      "reference": [
+        "oewn-02101919-n",
+        "直毛猎狗"
+      ],
+      "priority": 0.923858
+    },
+    {
+      "candidate": [
+        "oewn-03171719-n",
+        "死人的面模"
+      ],
+      "reference": [
+        "oewn-03668658-n",
+        "活人面模"
+      ],
+      "priority": 0.886364
+    },
+    {
+      "candidate": [
+        "oewn-13848945-n",
+        "翼展自重比"
+      ],
+      "reference": [
+        "oewn-13848827-n",
+        "动力自重比"
+      ],
+      "priority": 0.875
+    },
+    {
+      "candidate": [
+        "oewn-13861319-n",
+        "监护者义务"
+      ],
+      "reference": [
+        "oewn-13860224-n",
+        "护患关系"
+      ],
+      "priority": 0.872483
+    },
+    {
+      "candidate": [
+        "oewn-03241915-n",
+        "统一的服装"
+      ],
+      "reference": [
+        "oewn-03066018-n",
+        "小礼服"
+      ],
+      "priority": 0.849315
+    },
+    {
+      "candidate": [
+        "oewn-02298522-n",
+        "后勋绶夜蛾"
+      ],
+      "reference": [
+        "oewn-02298673-n",
+        "杨裳夜蛾"
+      ],
+      "priority": 0.836364
+    },
+    {
+      "candidate": [
+        "oewn-13458783-n",
+        "基础代谢率"
+      ],
+      "reference": [
+        "oewn-13458926-n",
+        "基础代谢"
+      ],
+      "priority": 0.831624
+    },
+    {
+      "candidate": [
+        "oewn-12890238-n",
+        "石蚕属植物"
+      ],
+      "reference": [
+        "oewn-12813775-n",
+        "虎耳草属植物"
+      ],
+      "priority": 0.827586
+    },
+    {
+      "candidate": [
+        "oewn-15274610-n",
+        "周年纪念日"
+      ],
+      "reference": [
+        "oewn-15275123-n",
+        "周年纪念"
+      ],
+      "priority": 0.826263
+    },
+    {
+      "candidate": [
+        "oewn-13786779-n",
+        "满口袋的量"
+      ],
+      "reference": [
+        "oewn-13788873-n",
+        "满杯"
+      ],
+      "priority": 0.819672
+    },
+    {
+      "candidate": [
+        "oewn-02427132-n",
+        "大旋角羚羊"
+      ],
+      "reference": [
+        "oewn-02427235-n",
+        "小旋角羚羊"
+      ],
+      "priority": 0.809524
+    },
+    {
+      "candidate": [
+        "oewn-07811981-n",
+        "大西洋鲑鱼"
+      ],
+      "reference": [
+        "oewn-02538168-n",
+        "大西洋鲑"
+      ],
+      "priority": 0.803419
+    },
+    {
+      "candidate": [
+        "oewn-12778690-n",
+        "矮光滑冬青"
+      ],
+      "reference": [
+        "oewn-12778218-n",
+        "光滑冬青"
+      ],
+      "priority": 0.8022
+    },
+    {
+      "candidate": [
+        "oewn-14456467-n",
+        "君王的身分"
+      ],
+      "reference": [
+        "oewn-14456341-n",
+        "伯爵爵位"
+      ],
+      "priority": 0.8
+    },
+    {
+      "candidate": [
+        "oewn-13401177-n",
+        "商业信用证"
+      ],
+      "reference": [
+        "oewn-13400792-n",
+        "商业信贷"
+      ],
+      "priority": 0.8
+    },
+    {
+      "candidate": [
+        "oewn-02274222-n",
+        "缨尾目昆虫"
+      ],
+      "reference": [
+        "oewn-02272663-n",
+        "缨尾亚目昆虫"
+      ],
+      "priority": 0.797543
+    },
+    {
+      "candidate": [
+        "oewn-06635607-n",
+        "航空邮政的"
+      ],
+      "reference": [
+        "oewn-06275465-n",
+        "航空邮政"
+      ],
+      "priority": 0.788889
+    },
+    {
+      "candidate": [
+        "oewn-02857998-n",
+        "女式灯笼裤"
+      ],
+      "reference": [
+        "oewn-02841101-n",
+        "比基尼短裤"
+      ],
+      "priority": 0.782609
+    },
+    {
+      "candidate": [
+        "oewn-13843484-n",
+        "脸的宽长比"
+      ],
+      "reference": [
+        "oewn-13843038-n",
+        "头指数"
+      ],
+      "priority": 0.781457
+    },
+    {
+      "candidate": [
+        "oewn-13787037-n",
+        "独轮推车量"
+      ],
+      "reference": [
+        "oewn-13788873-n",
+        "满杯"
+      ],
+      "priority": 0.78125
+    },
+    {
+      "candidate": [
+        "oewn-15275701-n",
+        "银婚纪念日"
+      ],
+      "reference": [
+        "oewn-15275391-n",
+        "银婚纪念"
+      ],
+      "priority": 0.777778
+    },
+    {
+      "candidate": [
+        "oewn-12842875-n",
+        "翅茎补血草"
+      ],
+      "reference": [
+        "oewn-12830386-n",
+        "花葱"
+      ],
+      "priority": 0.768
+    },
+    {
+      "candidate": [
+        "oewn-14602337-n",
+        "父亲的身份"
+      ],
+      "reference": [
+        "oewn-14449119-n",
+        "女性身份"
+      ],
+      "priority": 0.766667
+    },
+    {
+      "candidate": [
+        "oewn-13206032-n",
+        "硬羊齿植物"
+      ],
+      "reference": [
+        "oewn-12855558-n",
+        "水叶属植物"
+      ],
+      "priority": 0.764045
+    },
+    {
+      "candidate": [
+        "oewn-13786779-n",
+        "满口袋的量"
+      ],
+      "reference": [
+        "oewn-13789685-n",
+        "满脑袋"
+      ],
+      "priority": 0.756098
+    },
+    {
+      "candidate": [
+        "oewn-12890238-n",
+        "石蚕属植物"
+      ],
+      "reference": [
+        "oewn-12844477-n",
+        "旋花属植物"
+      ],
+      "priority": 0.755556
+    },
+    {
+      "candidate": [
+        "oewn-02476913-n",
+        "爪哇猿人属"
+      ],
+      "reference": [
+        "oewn-02476351-n",
+        "爪哇猿人"
+      ],
+      "priority": 0.754589
+    },
+    {
+      "candidate": [
+        "oewn-13699002-n",
+        "比利时法郎"
+      ],
+      "reference": [
+        "oewn-13699214-n",
+        "布隆迪法郎"
+      ],
+      "priority": 0.753247
+    },
+    {
+      "candidate": [
+        "oewn-13700250-n",
+        "卢森堡法郎"
+      ],
+      "reference": [
+        "oewn-13699214-n",
+        "布隆迪法郎"
+      ],
+      "priority": 0.75
+    },
+    {
+      "candidate": [
+        "oewn-12408810-n",
+        "野生紫罗兰"
+      ],
+      "reference": [
+        "oewn-12471904-n",
+        "冰河百合"
+      ],
+      "priority": 0.75
+    },
+    {
+      "candidate": [
+        "oewn-08851439-n",
+        "澳大利亚州"
+      ],
+      "reference": [
+        "oewn-09710675-n",
+        "澳大利亚人"
+      ],
+      "priority": 0.746024
+    },
+    {
+      "candidate": [
+        "oewn-14602337-n",
+        "父亲的身份"
+      ],
+      "reference": [
+        "oewn-14503072-n",
+        "物主身份"
+      ],
+      "priority": 0.741935
+    },
+    {
+      "candidate": [
+        "oewn-13700250-n",
+        "卢森堡法郎"
+      ],
+      "reference": [
+        "oewn-13699797-n",
+        "吉布提法郎"
+      ],
+      "priority": 0.740741
+    },
+    {
+      "candidate": [
+        "oewn-13905042-n",
+        "等边六边形"
+      ],
+      "reference": [
+        "oewn-13903361-n",
+        "不等边三角形"
+      ],
+      "priority": 0.738095
+    },
+    {
+      "candidate": [
+        "oewn-02383913-n",
+        "灰兔褐色马"
+      ],
+      "reference": [
+        "oewn-02384016-n",
+        "灰色马"
+      ],
+      "priority": 0.736986
+    },
+    {
+      "candidate": [
+        "oewn-13206032-n",
+        "硬羊齿植物"
+      ],
+      "reference": [
+        "oewn-13193821-n",
+        "水龙骨属植物"
+      ],
+      "priority": 0.735632
+    },
+    {
+      "candidate": [
+        "oewn-03170009-n",
+        "日间夏令营"
+      ],
+      "reference": [
+        "oewn-02949049-n",
+        "夏令营"
+      ],
+      "priority": 0.735099
+    },
+    {
+      "candidate": [
+        "oewn-02038707-n",
+        "澳洲长脚鹬"
+      ],
+      "reference": [
+        "oewn-02037315-n",
+        "长脚鹬"
+      ],
+      "priority": 0.733333
+    },
+    {
+      "candidate": [
+        "oewn-02712124-n",
+        "去象散透镜"
+      ],
+      "reference": [
+        "oewn-02711960-n",
+        "去像散透镜"
+      ],
+      "priority": 0.728276
+    },
+    {
+      "candidate": [
+        "oewn-02476913-n",
+        "爪哇猿人属"
+      ],
+      "reference": [
+        "oewn-02476185-n",
+        "猿人属"
+      ],
+      "priority": 0.726829
+    },
+    {
+      "candidate": [
+        "oewn-13792010-n",
+        "满满一铲子"
+      ],
+      "reference": [
+        "oewn-13788873-n",
+        "满杯"
+      ],
+      "priority": 0.724138
+    },
+    {
+      "candidate": [
+        "oewn-12890238-n",
+        "石蚕属植物"
+      ],
+      "reference": [
+        "oewn-12885305-n",
+        "鼠尾草属植物"
+      ],
+      "priority": 0.72381
+    },
+    {
+      "candidate": [
+        "oewn-02391387-n",
+        "红棕色的马"
+      ],
+      "reference": [
+        "oewn-02391569-n",
+        "红棕马"
+      ],
+      "priority": 0.720482
+    },
+    {
+      "candidate": [
+        "oewn-15254671-n",
+        "第三祷告时"
+      ],
+      "reference": [
+        "oewn-15254473-n",
+        "晨祷"
+      ],
+      "priority": 0.72
+    },
+    {
+      "candidate": [
+        "oewn-13699002-n",
+        "比利时法郎"
+      ],
+      "reference": [
+        "oewn-13700921-n",
+        "瑞士法郎"
+      ],
+      "priority": 0.716049
+    },
+    {
+      "candidate": [
+        "oewn-02096080-n",
+        "斯塔福德狗"
+      ],
+      "reference": [
+        "oewn-02095908-n",
+        "斯塔福郡狗"
+      ],
+      "priority": 0.713239
+    },
+    {
+      "candidate": [
+        "oewn-13700250-n",
+        "卢森堡法郎"
+      ],
+      "reference": [
+        "oewn-13700694-n",
+        "卢旺达法郎"
+      ],
+      "priority": 0.708861
+    },
+    {
+      "candidate": [
+        "oewn-07814704-n",
+        "美洲胡瓜鱼"
+      ],
+      "reference": [
+        "oewn-01988438-n",
+        "美洲螯虾"
+      ],
+      "priority": 0.708333
+    },
+    {
+      "candidate": [
+        "oewn-08851439-n",
+        "澳大利亚州"
+      ],
+      "reference": [
+        "oewn-02098946-n",
+        "澳大利亚㹴"
+      ],
+      "priority": 0.703492
+    },
+    {
+      "candidate": [
+        "oewn-13988398-n",
+        "同部族婚姻"
+      ],
+      "reference": [
+        "oewn-13988623-n",
+        "异族结婚"
+      ],
+      "priority": 0.702381
+    },
+    {
+      "candidate": [
+        "oewn-02274222-n",
+        "缨尾目昆虫"
+      ],
+      "reference": [
+        "oewn-02166415-n",
+        "原尾目昆虫"
+      ],
+      "priority": 0.69988
+    },
+    {
+      "candidate": [
+        "oewn-03226243-n",
+        "防雨工作服"
+      ],
+      "reference": [
+        "oewn-03609749-n",
+        "工作茄克"
+      ],
+      "priority": 0.698795
+    },
+    {
+      "candidate": [
+        "oewn-03345408-n",
+        "过滤嘴香烟"
+      ],
+      "reference": [
+        "oewn-03345251-n",
+        "过滤嘴"
+      ],
+      "priority": 0.690909
+    },
+    {
+      "candidate": [
+        "oewn-12655190-n",
+        "欧洲苹果树"
+      ],
+      "reference": [
+        "oewn-12655747-n",
+        "欧洲野苹果"
+      ],
+      "priority": 0.690877
+    },
+    {
+      "candidate": [
+        "oewn-12962674-n",
+        "欧洲防风草"
+      ],
+      "reference": [
+        "oewn-12962296-n",
+        "欧防风"
+      ],
+      "priority": 0.687912
+    },
+    {
+      "candidate": [
+        "oewn-04495252-n",
+        "胜利纪念品"
+      ],
+      "reference": [
+        "oewn-03698943-n",
+        "爱情纪念品"
+      ],
+      "priority": 0.685714
+    },
+    {
+      "candidate": [
+        "oewn-04495252-n",
+        "胜利纪念品"
+      ],
+      "reference": [
+        "oewn-03615483-n",
+        "纪念品"
+      ],
+      "priority": 0.683582
+    },
+    {
+      "candidate": [
+        "oewn-14406849-n",
+        "电脑恐惧症"
+      ],
+      "reference": [
+        "oewn-14404821-n",
+        "恐惧症"
+      ],
+      "priority": 0.680556
+    },
+    {
+      "candidate": [
+        "oewn-15310840-n",
+        "婴儿死亡率"
+      ],
+      "reference": [
+        "oewn-15302104-n",
+        "死亡率"
+      ],
+      "priority": 0.674627
+    },
+    {
+      "candidate": [
+        "oewn-12699309-n",
+        "金叶接骨木"
+      ],
+      "reference": [
+        "oewn-12698985-n",
+        "接骨木"
+      ],
+      "priority": 0.67395
+    },
+    {
+      "candidate": [
+        "oewn-13357219-n",
+        "累积优先股"
+      ],
+      "reference": [
+        "oewn-13356989-n",
+        "优先股"
+      ],
+      "priority": 0.671508
+    },
+    {
+      "candidate": [
+        "oewn-12655190-n",
+        "欧洲苹果树"
+      ],
+      "reference": [
+        "oewn-12654399-n",
+        "苹果树"
+      ],
+      "priority": 0.669492
+    },
+    {
+      "candidate": [
+        "oewn-15216068-n",
+        "诸圣日前夕"
+      ],
+      "reference": [
+        "oewn-15219894-n",
+        "诸圣日"
+      ],
+      "priority": 0.669333
+    },
+    {
+      "candidate": [
+        "oewn-02108818-n",
+        "博得牧羊犬"
+      ],
+      "reference": [
+        "oewn-02107175-n",
+        "牧羊犬"
+      ],
+      "priority": 0.668085
+    },
+    {
+      "candidate": [
+        "oewn-13458783-n",
+        "基础代谢率"
+      ],
+      "reference": [
+        "oewn-15305419-n",
+        "代谢率"
+      ],
+      "priority": 0.667647
+    },
+    {
+      "candidate": [
+        "oewn-13700250-n",
+        "卢森堡法郎"
+      ],
+      "reference": [
+        "oewn-13700921-n",
+        "瑞士法郎"
+      ],
+      "priority": 0.666667
+    },
+    {
+      "candidate": [
+        "oewn-13786779-n",
+        "满口袋的量"
+      ],
+      "reference": [
+        "oewn-13790483-n",
+        "满口"
+      ],
+      "priority": 0.666667
+    },
+    {
+      "candidate": [
+        "oewn-02383913-n",
+        "灰兔褐色马"
+      ],
+      "reference": [
+        "oewn-02391678-n",
+        "栗色马"
+      ],
+      "priority": 0.666667
+    },
+    {
+      "candidate": [
+        "oewn-15216662-n",
+        "耶稣受难节"
+      ],
+      "reference": [
+        "oewn-15206279-n",
+        "圣周"
+      ],
+      "priority": 0.666667
+    },
+    {
+      "candidate": [
+        "oewn-14123852-n",
+        "视觉失认症"
+      ],
+      "reference": [
+        "oewn-14123415-n",
+        "认识不能"
+      ],
+      "priority": 0.666667
+    },
+    {
+      "candidate": [
+        "oewn-08568030-n",
+        "大主教之职"
+      ],
+      "reference": [
+        "oewn-08568437-n",
+        "大主教区"
+      ],
+      "priority": 0.66484
+    },
+    {
+      "candidate": [
+        "oewn-03226346-n",
+        "超小型赛车"
+      ],
+      "reference": [
+        "oewn-03448967-n",
+        "小型竞赛汽车"
+      ],
+      "priority": 0.664171
+    },
+    {
+      "candidate": [
+        "oewn-03539956-n",
+        "电动吸尘器"
+      ],
+      "reference": [
+        "oewn-04525118-n",
+        "吸尘器"
+      ],
+      "priority": 0.664
+    },
+    {
+      "candidate": [
+        "oewn-02107814-n",
+        "玛伦牧羊犬"
+      ],
+      "reference": [
+        "oewn-02107175-n",
+        "牧羊犬"
+      ],
+      "priority": 0.663717
+    },
+    {
+      "candidate": [
+        "oewn-15301009-n",
+        "向心加速度"
+      ],
+      "reference": [
+        "oewn-15300837-n",
+        "加速度"
+      ],
+      "priority": 0.661538
+    },
+    {
+      "candidate": [
+        "oewn-13423702-n",
+        "税款留置权"
+      ],
+      "reference": [
+        "oewn-13422186-n",
+        "留置权"
+      ],
+      "priority": 0.660819
+    },
+    {
+      "candidate": [
+        "oewn-09813991-n",
+        "漫画制作者"
+      ],
+      "reference": [
+        "oewn-10311977-n",
+        "制作者"
+      ],
+      "priority": 0.660759
+    },
+    {
+      "candidate": [
+        "oewn-13777482-n",
+        "格式化容量"
+      ],
+      "reference": [
+        "oewn-06649331-n",
+        "格式化"
+      ],
+      "priority": 0.659801
+    },
+    {
+      "candidate": [
+        "oewn-13787037-n",
+        "独轮推车量"
+      ],
+      "reference": [
+        "oewn-02800454-n",
+        "独轮车"
+      ],
+      "priority": 0.658252
+    },
+    {
+      "candidate": [
+        "oewn-09813991-n",
+        "漫画制作者"
+      ],
+      "reference": [
+        "oewn-00910103-n",
+        "卡通制作"
+      ],
+      "priority": 0.657895
+    },
+    {
+      "candidate": [
+        "oewn-06123958-n",
+        "空气动力学"
+      ],
+      "reference": [
+        "oewn-11442228-n",
+        "气动力"
+      ],
+      "priority": 0.656853
+    },
+    {
+      "candidate": [
+        "oewn-13035639-n",
+        "肥脚环柄菇"
+      ],
+      "reference": [
+        "oewn-13034294-n",
+        "环柄菇"
+      ],
+      "priority": 0.655319
+    },
+    {
+      "candidate": [
+        "oewn-13401177-n",
+        "商业信用证"
+      ],
+      "reference": [
+        "oewn-13400926-n",
+        "信用证"
+      ],
+      "priority": 0.654902
+    },
+    {
+      "candidate": [
+        "oewn-03364131-n",
+        "闪光灯电池"
+      ],
+      "reference": [
+        "oewn-03363018-n",
+        "闪光灯"
+      ],
+      "priority": 0.654839
+    },
+    {
+      "candidate": [
+        "oewn-13316206-n",
+        "受益人年金"
+      ],
+      "reference": [
+        "oewn-09869529-n",
+        "受益人"
+      ],
+      "priority": 0.653543
+    },
+    {
+      "candidate": [
+        "oewn-13287371-n",
+        "研究员基金"
+      ],
+      "reference": [
+        "oewn-10542669-n",
+        "研究员"
+      ],
+      "priority": 0.653521
+    },
+    {
+      "candidate": [
+        "oewn-13423143-n",
+        "土地留置权"
+      ],
+      "reference": [
+        "oewn-13422186-n",
+        "留置权"
+      ],
+      "priority": 0.651613
+    },
+    {
+      "candidate": [
+        "oewn-13843484-n",
+        "脸的宽长比"
+      ],
+      "reference": [
+        "oewn-13842756-n",
+        "宽高比"
+      ],
+      "priority": 0.651163
+    },
+    {
+      "candidate": [
+        "oewn-02088998-n",
+        "玩具猎鹬犬"
+      ],
+      "reference": [
+        "oewn-02089698-n",
+        "玩具梗犬"
+      ],
+      "priority": 0.649123
+    },
+    {
+      "candidate": [
+        "oewn-13035169-n",
+        "美洲环柄菇"
+      ],
+      "reference": [
+        "oewn-13034294-n",
+        "环柄菇"
+      ],
+      "priority": 0.647525
+    },
+    {
+      "candidate": [
+        "oewn-02109202-n",
+        "罗特韦尔狗"
+      ],
+      "reference": [
+        "oewn-13741051-n",
+        "罗特尔"
+      ],
+      "priority": 0.6475
+    },
+    {
+      "candidate": [
+        "oewn-08568030-n",
+        "大主教之职"
+      ],
+      "reference": [
+        "oewn-09826498-n",
+        "大主教"
+      ],
+      "priority": 0.646753
+    },
+    {
+      "candidate": [
+        "oewn-12479055-n",
+        "葡萄麝香兰"
+      ],
+      "reference": [
+        "oewn-12481202-n",
+        "麝香兰"
+      ],
+      "priority": 0.643439
+    },
+    {
+      "candidate": [
+        "oewn-13397599-n",
+        "银行信用卡"
+      ],
+      "reference": [
+        "oewn-13397185-n",
+        "信用卡"
+      ],
+      "priority": 0.641379
+    },
+    {
+      "candidate": [
+        "oewn-13035169-n",
+        "美洲环柄菇"
+      ],
+      "reference": [
+        "oewn-13035501-n",
+        "细环柄菇"
+      ],
+      "priority": 0.64065
+    },
+    {
+      "candidate": [
+        "oewn-02429678-n",
+        "普通大羚羊"
+      ],
+      "reference": [
+        "oewn-02393886-n",
+        "普通斑马"
+      ],
+      "priority": 0.639175
+    },
+    {
+      "candidate": [
+        "oewn-02427132-n",
+        "大旋角羚羊"
+      ],
+      "reference": [
+        "oewn-02423782-n",
+        "旋角羚"
+      ],
+      "priority": 0.6375
+    },
+    {
+      "candidate": [
+        "oewn-02673854-n",
+        "存储器存取"
+      ],
+      "reference": [
+        "oewn-03749767-n",
+        "存储器"
+      ],
+      "priority": 0.636
+    },
+    {
+      "candidate": [
+        "oewn-13373880-n",
+        "贷款担保物"
+      ],
+      "reference": [
+        "oewn-13309007-n",
+        "担保物权"
+      ],
+      "priority": 0.635088
+    },
+    {
+      "candidate": [
+        "oewn-03206213-n",
+        "吃饭的铃声"
+      ],
+      "reference": [
+        "oewn-03171617-n",
+        "丧钟"
+      ],
+      "priority": 0.634146
+    },
+    {
+      "candidate": [
+        "oewn-13035639-n",
+        "肥脚环柄菇"
+      ],
+      "reference": [
+        "oewn-13035501-n",
+        "细环柄菇"
+      ],
+      "priority": 0.633333
+    },
+    {
+      "candidate": [
+        "oewn-13656797-n",
+        "放射性单位"
+      ],
+      "reference": [
+        "oewn-13624548-n",
+        "线性单位"
+      ],
+      "priority": 0.631579
+    },
+    {
+      "candidate": [
+        "oewn-02108818-n",
+        "博得牧羊犬"
+      ],
+      "reference": [
+        "oewn-02108507-n",
+        "设得兰牧羊犬"
+      ],
+      "priority": 0.63118
+    },
+    {
+      "candidate": [
+        "oewn-03011684-n",
+        "烧制木炭炉"
+      ],
+      "reference": [
+        "oewn-04287625-n",
+        "易挥发液燃炉"
+      ],
+      "priority": 0.630435
+    },
+    {
+      "candidate": [
+        "oewn-15275502-n",
+        "结婚纪念日"
+      ],
+      "reference": [
+        "oewn-15275123-n",
+        "周年纪念"
+      ],
+      "priority": 0.629921
+    },
+    {
+      "candidate": [
+        "oewn-15299060-n",
+        "暂时的休息"
+      ],
+      "reference": [
+        "oewn-03697705-n",
+        "休息便服"
+      ],
+      "priority": 0.62963
+    },
+    {
+      "candidate": [
+        "oewn-02454206-n",
+        "虚构的动物"
+      ],
+      "reference": [
+        "oewn-09610740-n",
+        "虚构人物"
+      ],
+      "priority": 0.629108
+    },
+    {
+      "candidate": [
+        "oewn-02306688-n",
+        "玉米天蚕蛾"
+      ],
+      "reference": [
+        "oewn-02307084-n",
+        "多音大蚕蛾"
+      ],
+      "priority": 0.628319
+    },
+    {
+      "candidate": [
+        "oewn-13656797-n",
+        "放射性单位"
+      ],
+      "reference": [
+        "oewn-14659177-n",
+        "放射性氯"
+      ],
+      "priority": 0.628249
+    },
+    {
+      "candidate": [
+        "oewn-13728034-n",
+        "奥地利先令"
+      ],
+      "reference": [
+        "oewn-09711000-n",
+        "奥地利人"
+      ],
+      "priority": 0.62807
+    },
+    {
+      "candidate": [
+        "oewn-12811190-n",
+        "溲疏属植物"
+      ],
+      "reference": [
+        "oewn-11948821-n",
+        "蒿属植物"
+      ],
+      "priority": 0.626719
+    },
+    {
+      "candidate": [
+        "oewn-02476741-n",
+        "爪哇梭罗人"
+      ],
+      "reference": [
+        "oewn-02476351-n",
+        "爪哇猿人"
+      ],
+      "priority": 0.625641
+    },
+    {
+      "candidate": [
+        "oewn-13656797-n",
+        "放射性单位"
+      ],
+      "reference": [
+        "oewn-13661287-n",
+        "亮度单位"
+      ],
+      "priority": 0.625
+    },
+    {
+      "candidate": [
+        "oewn-13728034-n",
+        "奥地利先令"
+      ],
+      "reference": [
+        "oewn-13729451-n",
+        "乌干达先令"
+      ],
+      "priority": 0.625
+    },
+    {
+      "candidate": [
+        "oewn-12623023-n",
+        "绒毛属植物"
+      ],
+      "reference": [
+        "oewn-12875802-n",
+        "薄荷属植物"
+      ],
+      "priority": 0.622517
+    },
+    {
+      "candidate": [
+        "oewn-13958433-n",
+        "无隐私状态"
+      ],
+      "reference": [
+        "oewn-13948583-n",
+        "无声状态"
+      ],
+      "priority": 0.620462
+    },
+    {
+      "candidate": [
+        "oewn-13244486-n",
+        "地刷子石松"
+      ],
+      "reference": [
+        "oewn-13244608-n",
+        "玉柏石松"
+      ],
+      "priority": 0.62037
+    },
+    {
+      "candidate": [
+        "oewn-03011781-n",
+        "猪肉熟食店"
+      ],
+      "reference": [
+        "oewn-04118508-n",
+        "烤肉专营店"
+      ],
+      "priority": 0.62
+    },
+    {
+      "candidate": [
+        "oewn-07811981-n",
+        "大西洋鲑鱼"
+      ],
+      "reference": [
+        "oewn-02534903-n",
+        "大西洋鲱"
+      ],
+      "priority": 0.619239
+    },
+    {
+      "candidate": [
+        "oewn-13728034-n",
+        "奥地利先令"
+      ],
+      "reference": [
+        "oewn-13728969-n",
+        "索马里先令"
+      ],
+      "priority": 0.618557
+    },
+    {
+      "candidate": [
+        "oewn-15275502-n",
+        "结婚纪念日"
+      ],
+      "reference": [
+        "oewn-15275391-n",
+        "银婚纪念"
+      ],
+      "priority": 0.617054
+    },
+    {
+      "candidate": [
+        "oewn-02109202-n",
+        "罗特韦尔狗"
+      ],
+      "reference": [
+        "oewn-02409723-n",
+        "短角牛"
+      ],
+      "priority": 0.615385
+    },
+    {
+      "candidate": [
+        "oewn-15297015-n",
+        "耽搁的时间"
+      ],
+      "reference": [
+        "oewn-15158573-n",
+        "持续时间"
+      ],
+      "priority": 0.615385
+    },
+    {
+      "candidate": [
+        "oewn-06123958-n",
+        "空气动力学"
+      ],
+      "reference": [
+        "oewn-06106058-n",
+        "航天动力学"
+      ],
+      "priority": 0.614634
+    },
+    {
+      "candidate": [
+        "oewn-03483344-n",
+        "照相雕刻术"
+      ],
+      "reference": [
+        "oewn-03447212-n",
+        "雕刻艺术"
+      ],
+      "priority": 0.613333
+    },
+    {
+      "candidate": [
+        "oewn-13728034-n",
+        "奥地利先令"
+      ],
+      "reference": [
+        "oewn-13729211-n",
+        "坦桑尼亚先令"
+      ],
+      "priority": 0.612245
+    },
+    {
+      "candidate": [
+        "oewn-13792010-n",
+        "满满一铲子"
+      ],
+      "reference": [
+        "oewn-13790483-n",
+        "满口"
+      ],
+      "priority": 0.611111
+    },
+    {
+      "candidate": [
+        "oewn-03170009-n",
+        "日间夏令营"
+      ],
+      "reference": [
+        "oewn-11452269-n",
+        "海风"
+      ],
+      "priority": 0.610169
+    },
+    {
+      "candidate": [
+        "oewn-02859205-n",
+        "蓝色的衣服"
+      ],
+      "reference": [
+        "oewn-03461130-n",
+        "灰色衣服"
+      ],
+      "priority": 0.609524
+    },
+    {
+      "candidate": [
+        "oewn-02628895-n",
+        "大西洋马鲛"
+      ],
+      "reference": [
+        "oewn-02538168-n",
+        "大西洋鲑"
+      ],
+      "priority": 0.602469
+    },
+    {
+      "candidate": [
+        "oewn-12962674-n",
+        "欧洲防风草"
+      ],
+      "reference": [
+        "oewn-12962785-n",
+        "野防风草"
+      ],
+      "priority": 0.602369
+    },
+    {
+      "candidate": [
+        "oewn-12408810-n",
+        "野生紫罗兰"
+      ],
+      "reference": [
+        "oewn-12911445-n",
+        "美洲婆婆纳"
+      ],
+      "priority": 0.601036
+    },
+    {
+      "candidate": [
+        "oewn-15275802-n",
+        "金婚纪念日"
+      ],
+      "reference": [
+        "oewn-15275391-n",
+        "银婚纪念"
+      ],
+      "priority": 0.6
+    },
+    {
+      "candidate": [
+        "oewn-12623023-n",
+        "绒毛属植物"
+      ],
+      "reference": [
+        "oewn-11891216-n",
+        "庭荠属植物"
+      ],
+      "priority": 0.599728
+    },
+    {
+      "candidate": [
+        "oewn-00791866-n",
+        "收购的企图"
+      ],
+      "reference": [
+        "oewn-00791567-n",
+        "收购"
+      ],
+      "priority": 0.596491
+    },
+    {
+      "candidate": [
+        "oewn-13035169-n",
+        "美洲环柄菇"
+      ],
+      "reference": [
+        "oewn-13034524-n",
+        "高环柄菇"
+      ],
+      "priority": 0.596491
+    },
+    {
+      "candidate": [
+        "oewn-02429678-n",
+        "普通大羚羊"
+      ],
+      "reference": [
+        "oewn-02429829-n",
+        "德氏大羚羊"
+      ],
+      "priority": 0.595888
+    },
+    {
+      "candidate": [
+        "oewn-15301009-n",
+        "向心加速度"
+      ],
+      "reference": [
+        "oewn-15309376-n",
+        "径向速度"
+      ],
+      "priority": 0.595305
+    },
+    {
+      "candidate": [
+        "oewn-15217725-n",
+        "天主之母节"
+      ],
+      "reference": [
+        "oewn-15254204-n",
+        "祈祷时间"
+      ],
+      "priority": 0.594595
+    },
+    {
+      "candidate": [
+        "oewn-13413645-n",
+        "银鹰徽金币"
+      ],
+      "reference": [
+        "oewn-13413861-n",
+        "基尼"
+      ],
+      "priority": 0.594059
+    },
+    {
+      "candidate": [
+        "oewn-14649475-n",
+        "稀土属元素"
+      ],
+      "reference": [
+        "oewn-14649636-n",
+        "金属元素"
+      ],
+      "priority": 0.593245
+    },
+    {
+      "candidate": [
+        "oewn-13699002-n",
+        "比利时法郎"
+      ],
+      "reference": [
+        "oewn-02330661-n",
+        "比利时兔"
+      ],
+      "priority": 0.592982
+    },
+    {
+      "candidate": [
+        "oewn-14602337-n",
+        "父亲的身份"
+      ],
+      "reference": [
+        "oewn-14020738-n",
+        "奴隶身份"
+      ],
+      "priority": 0.592593
+    },
+    {
+      "candidate": [
+        "oewn-12890238-n",
+        "石蚕属植物"
+      ],
+      "reference": [
+        "oewn-12330866-n",
+        "丁香属植物"
+      ],
+      "priority": 0.592593
+    },
+    {
+      "candidate": [
+        "oewn-13035639-n",
+        "肥脚环柄菇"
+      ],
+      "reference": [
+        "oewn-13034524-n",
+        "高环柄菇"
+      ],
+      "priority": 0.59187
+    },
+    {
+      "candidate": [
+        "oewn-13375784-n",
+        "可操作资本"
+      ],
+      "reference": [
+        "oewn-13443407-n",
+        "业务预算"
+      ],
+      "priority": 0.591093
+    },
+    {
+      "candidate": [
+        "oewn-06123958-n",
+        "空气动力学"
+      ],
+      "reference": [
+        "oewn-06091898-n",
+        "血流动力学"
+      ],
+      "priority": 0.59068
+    },
+    {
+      "candidate": [
+        "oewn-03196245-n",
+        "衬衫的胸襟"
+      ],
+      "reference": [
+        "oewn-04205058-n",
+        "衬衫前襟"
+      ],
+      "priority": 0.590476
+    },
+    {
+      "candidate": [
+        "oewn-02099950-n",
+        "苏格兰种狗"
+      ],
+      "reference": [
+        "oewn-03444555-n",
+        "苏格兰帽"
+      ],
+      "priority": 0.589671
+    },
+    {
+      "candidate": [
+        "oewn-14456467-n",
+        "君王的身分"
+      ],
+      "reference": [
+        "oewn-00590035-n",
+        "学徒的身分"
+      ],
+      "priority": 0.587463
+    },
+    {
+      "candidate": [
+        "oewn-12623023-n",
+        "绒毛属植物"
+      ],
+      "reference": [
+        "oewn-12844477-n",
+        "旋花属植物"
+      ],
+      "priority": 0.587407
+    },
+    {
+      "candidate": [
+        "oewn-13305379-n",
+        "适当的报酬"
+      ],
+      "reference": [
+        "oewn-02957776-n",
+        "便帽"
+      ],
+      "priority": 0.585366
+    },
+    {
+      "candidate": [
+        "oewn-02673854-n",
+        "存储器存取"
+      ],
+      "reference": [
+        "oewn-02679659-n",
+        "声存储器"
+      ],
+      "priority": 0.584946
+    },
+    {
+      "candidate": [
+        "oewn-15156686-n",
+        "大西洋时间"
+      ],
+      "reference": [
+        "oewn-02525353-n",
+        "大西洋鳕"
+      ],
+      "priority": 0.584661
+    },
+    {
+      "candidate": [
+        "oewn-13331880-n",
+        "商业减免税"
+      ],
+      "reference": [
+        "oewn-13395937-n",
+        "商业贷款"
+      ],
+      "priority": 0.58427
+    },
+    {
+      "candidate": [
+        "oewn-02088998-n",
+        "玩具猎鹬犬"
+      ],
+      "reference": [
+        "oewn-02116276-n",
+        "玩具贵宾犬"
+      ],
+      "priority": 0.581961
+    },
+    {
+      "candidate": [
+        "oewn-14230308-n",
+        "虹膜后粘连"
+      ],
+      "reference": [
+        "oewn-14341370-n",
+        "虹膜肿"
+      ],
+      "priority": 0.57971
+    },
+    {
+      "candidate": [
+        "oewn-02102364-n",
+        "纽芬兰拾獚"
+      ],
+      "reference": [
+        "oewn-02113929-n",
+        "纽芬兰犬"
+      ],
+      "priority": 0.579416
+    },
+    {
+      "candidate": [
+        "oewn-15156686-n",
+        "大西洋时间"
+      ],
+      "reference": [
+        "oewn-02534903-n",
+        "大西洋鲱"
+      ],
+      "priority": 0.579048
+    },
+    {
+      "candidate": [
+        "oewn-12811190-n",
+        "溲疏属植物"
+      ],
+      "reference": [
+        "oewn-12328273-n",
+        "女贞属植物"
+      ],
+      "priority": 0.579035
+    },
+    {
+      "candidate": [
+        "oewn-12699309-n",
+        "金叶接骨木"
+      ],
+      "reference": [
+        "oewn-12699962-n",
+        "西洋接骨木"
+      ],
+      "priority": 0.578578
+    },
+    {
+      "candidate": [
+        "oewn-03019710-n",
+        "明暗对照法"
+      ],
+      "reference": [
+        "oewn-14844026-n",
+        "同质异形体"
+      ],
+      "priority": 0.577181
+    },
+    {
+      "candidate": [
+        "oewn-13423702-n",
+        "税款留置权"
+      ],
+      "reference": [
+        "oewn-13422783-n",
+        "全面留置权"
+      ],
+      "priority": 0.577175
+    },
+    {
+      "candidate": [
+        "oewn-15270193-n",
+        "极小的瞬间"
+      ],
+      "reference": [
+        "oewn-02841003-n",
+        "比基尼"
+      ],
+      "priority": 0.576923
+    },
+    {
+      "candidate": [
+        "oewn-13244486-n",
+        "地刷子石松"
+      ],
+      "reference": [
+        "oewn-13243883-n",
+        "高山石松"
+      ],
+      "priority": 0.573991
+    },
+    {
+      "candidate": [
+        "oewn-02306688-n",
+        "玉米天蚕蛾"
+      ],
+      "reference": [
+        "oewn-02305621-n",
+        "月形天蚕蛾"
+      ],
+      "priority": 0.573458
+    },
+    {
+      "candidate": [
+        "oewn-07811981-n",
+        "大西洋鲑鱼"
+      ],
+      "reference": [
+        "oewn-02050629-n",
+        "大西洋海鹦"
+      ],
+      "priority": 0.572308
+    },
+    {
+      "candidate": [
+        "oewn-13905042-n",
+        "等边六边形"
+      ],
+      "reference": [
+        "oewn-13905370-n",
+        "十边形"
+      ],
+      "priority": 0.571429
+    },
+    {
+      "candidate": [
+        "oewn-03483344-n",
+        "照相雕刻术"
+      ],
+      "reference": [
+        "oewn-03447411-n",
+        "宝石雕刻术"
+      ],
+      "priority": 0.569412
+    },
+    {
+      "candidate": [
+        "oewn-13472035-n",
+        "计算机操作"
+      ],
+      "reference": [
+        "oewn-03924602-n",
+        "个人计算机"
+      ],
+      "priority": 0.569412
+    },
+    {
+      "candidate": [
+        "oewn-13958433-n",
+        "无隐私状态"
+      ],
+      "reference": [
+        "oewn-14039746-n",
+        "思考状态"
+      ],
+      "priority": 0.567568
+    },
+    {
+      "candidate": [
+        "oewn-02997543-n",
+        "活动防浪板"
+      ],
+      "reference": [
+        "oewn-03163842-n",
+        "活动披水板"
+      ],
+      "priority": 0.565714
+    },
+    {
+      "candidate": [
+        "oewn-02035695-n",
+        "短喙半蹼鹬"
+      ],
+      "reference": [
+        "oewn-02033491-n",
+        "半蹼白翅鹬"
+      ],
+      "priority": 0.564956
+    },
+    {
+      "candidate": [
+        "oewn-14123852-n",
+        "视觉失认症"
+      ],
+      "reference": [
+        "oewn-05662207-n",
+        "视觉"
+      ],
+      "priority": 0.564074
+    },
+    {
+      "candidate": [
+        "oewn-14230204-n",
+        "虹膜前粘连"
+      ],
+      "reference": [
+        "oewn-14341370-n",
+        "虹膜肿"
+      ],
+      "priority": 0.56338
+    },
+    {
+      "candidate": [
+        "oewn-03038845-n",
+        "圆形马戏场"
+      ],
+      "reference": [
+        "oewn-02707808-n",
+        "椭圆形剧场"
+      ],
+      "priority": 0.563249
+    },
+    {
+      "candidate": [
+        "oewn-02108818-n",
+        "博得牧羊犬"
+      ],
+      "reference": [
+        "oewn-02107903-n",
+        "伯瑞牧羊犬"
+      ],
+      "priority": 0.561818
+    },
+    {
+      "candidate": [
+        "oewn-02628895-n",
+        "大西洋马鲛"
+      ],
+      "reference": [
+        "oewn-02607584-n",
+        "大西洋白鲳"
+      ],
+      "priority": 0.561633
+    },
+    {
+      "candidate": [
+        "oewn-14318750-n",
+        "裂开的状态"
+      ],
+      "reference": [
+        "oewn-13991755-n",
+        "失业状态"
+      ],
+      "priority": 0.560976
+    },
+    {
+      "candidate": [
+        "oewn-02449276-n",
+        "白背獾臭鼬"
+      ],
+      "reference": [
+        "oewn-02449652-n",
+        "东部斑臭鼬"
+      ],
+      "priority": 0.559524
+    },
+    {
+      "candidate": [
+        "oewn-02252932-n",
+        "胭脂红昆虫"
+      ],
+      "reference": [
+        "oewn-15011584-n",
+        "胭脂虫红"
+      ],
+      "priority": 0.55942
+    },
+    {
+      "candidate": [
+        "oewn-12623023-n",
+        "绒毛属植物"
+      ],
+      "reference": [
+        "oewn-12856972-n",
+        "喜林草属植物"
+      ],
+      "priority": 0.55914
+    },
+    {
+      "candidate": [
+        "oewn-02673854-n",
+        "存储器存取"
+      ],
+      "reference": [
+        "oewn-13583336-n",
+        "存储"
+      ],
+      "priority": 0.558838
+    },
+    {
+      "candidate": [
+        "oewn-15248139-n",
+        "春分或秋分"
+      ],
+      "reference": [
+        "oewn-15246614-n",
+        "至日"
+      ],
+      "priority": 0.557522
+    },
+    {
+      "candidate": [
+        "oewn-00799022-n",
+        "耐力的考验"
+      ],
+      "reference": [
+        "oewn-05755440-n",
+        "严峻的考验"
+      ],
+      "priority": 0.55619
+    },
+    {
+      "candidate": [
+        "oewn-14316073-n",
+        "粉碎性骨折"
+      ],
+      "reference": [
+        "oewn-14316854-n",
+        "劳损性骨折"
+      ],
+      "priority": 0.554797
+    },
+    {
+      "candidate": [
+        "oewn-03088689-n",
+        "计算机制图"
+      ],
+      "reference": [
+        "oewn-03201008-n",
+        "数字计算机"
+      ],
+      "priority": 0.554627
+    },
+    {
+      "candidate": [
+        "oewn-02274222-n",
+        "缨尾目昆虫"
+      ],
+      "reference": [
+        "oewn-02276676-n",
+        "鳞翅目昆虫"
+      ],
+      "priority": 0.554576
+    },
+    {
+      "candidate": [
+        "oewn-03088689-n",
+        "计算机制图"
+      ],
+      "reference": [
+        "oewn-03089375-n",
+        "计算机网络"
+      ],
+      "priority": 0.554074
+    },
+    {
+      "candidate": [
+        "oewn-03088689-n",
+        "计算机制图"
+      ],
+      "reference": [
+        "oewn-03088462-n",
+        "计算机电路"
+      ],
+      "priority": 0.553786
+    },
+    {
+      "candidate": [
+        "oewn-03226243-n",
+        "防雨工作服"
+      ],
+      "reference": [
+        "oewn-03126548-n",
+        "罩身工作服"
+      ],
+      "priority": 0.552727
+    },
+    {
+      "candidate": [
+        "oewn-13388085-n",
+        "聚藏的钱财"
+      ],
+      "reference": [
+        "oewn-03068353-n",
+        "保险箱"
+      ],
+      "priority": 0.552632
+    },
+    {
+      "candidate": [
+        "oewn-13472035-n",
+        "计算机操作"
+      ],
+      "reference": [
+        "oewn-03775759-n",
+        "小型计算机"
+      ],
+      "priority": 0.552381
+    },
+    {
+      "candidate": [
+        "oewn-03367485-n",
+        "柔软的织物"
+      ],
+      "reference": [
+        "oewn-15039412-n",
+        "柔软的羊皮"
+      ],
+      "priority": 0.552258
+    },
+    {
+      "candidate": [
+        "oewn-15275502-n",
+        "结婚纪念日"
+      ],
+      "reference": [
+        "oewn-15214673-n",
+        "国旗纪念日"
+      ],
+      "priority": 0.551942
+    },
+    {
+      "candidate": [
+        "oewn-13322522-n",
+        "图书馆罚款"
+      ],
+      "reference": [
+        "oewn-03661417-n",
+        "流通图书馆"
+      ],
+      "priority": 0.551795
+    },
+    {
+      "candidate": [
+        "oewn-14230204-n",
+        "虹膜前粘连"
+      ],
+      "reference": [
+        "oewn-14351918-n",
+        "角膜痛"
+      ],
+      "priority": 0.551724
+    },
+    {
+      "candidate": [
+        "oewn-12599664-n",
+        "豇豆的果实"
+      ],
+      "reference": [
+        "oewn-12641307-n",
+        "玫瑰果实"
+      ],
+      "priority": 0.551724
+    },
+    {
+      "candidate": [
+        "oewn-14316073-n",
+        "粉碎性骨折"
+      ],
+      "reference": [
+        "oewn-14316190-n",
+        "完全性骨折"
+      ],
+      "priority": 0.551579
+    },
+    {
+      "candidate": [
+        "oewn-13425707-n",
+        "成本分类账"
+      ],
+      "reference": [
+        "oewn-13426052-n",
+        "明细分类账"
+      ],
+      "priority": 0.551111
+    },
+    {
+      "candidate": [
+        "oewn-03163997-n",
+        "银板照相法"
+      ],
+      "reference": [
+        "oewn-13487373-n",
+        "数字照相法"
+      ],
+      "priority": 0.550909
+    },
+    {
+      "candidate": [
+        "oewn-13472035-n",
+        "计算机操作"
+      ],
+      "reference": [
+        "oewn-03088462-n",
+        "计算机电路"
+      ],
+      "priority": 0.55037
+    },
+    {
+      "candidate": [
+        "oewn-07811981-n",
+        "大西洋鲑鱼"
+      ],
+      "reference": [
+        "oewn-02607584-n",
+        "大西洋白鲳"
+      ],
+      "priority": 0.55013
+    },
+    {
+      "candidate": [
+        "oewn-03196245-n",
+        "衬衫的胸襟"
+      ],
+      "reference": [
+        "oewn-02879326-n",
+        "衣服的胸襟"
+      ],
+      "priority": 0.549565
+    },
+    {
+      "candidate": [
+        "oewn-12789979-n",
+        "红花娑罗果"
+      ],
+      "reference": [
+        "oewn-12920731-n",
+        "红花曼陀罗"
+      ],
+      "priority": 0.549091
+    },
+    {
+      "candidate": [
+        "oewn-15210982-n",
+        "圣母领报日"
+      ],
+      "reference": [
+        "oewn-15211516-n",
+        "圣烛节"
+      ],
+      "priority": 0.548523
+    },
+    {
+      "candidate": [
+        "oewn-13443718-n",
+        "日常零用钱"
+      ],
+      "reference": [
+        "oewn-13443584-n",
+        "小额备用金"
+      ],
+      "priority": 0.546875
+    },
+    {
+      "candidate": [
+        "oewn-12479055-n",
+        "葡萄麝香兰"
+      ],
+      "reference": [
+        "oewn-12481614-n",
+        "丛毛麝香兰"
+      ],
+      "priority": 0.545421
+    },
+    {
+      "candidate": [
+        "oewn-13423143-n",
+        "土地留置权"
+      ],
+      "reference": [
+        "oewn-13423382-n",
+        "劳动留置权"
+      ],
+      "priority": 0.544982
+    },
+    {
+      "candidate": [
+        "oewn-02456242-n",
+        "贫齿类动物"
+      ],
+      "reference": [
+        "oewn-02455739-n",
+        "厚皮类动物"
+      ],
+      "priority": 0.544975
+    },
+    {
+      "candidate": [
+        "oewn-15274610-n",
+        "周年纪念日"
+      ],
+      "reference": [
+        "oewn-15246392-n",
+        "圣徒纪念日"
+      ],
+      "priority": 0.544865
+    },
+    {
+      "candidate": [
+        "oewn-13096801-n",
+        "紫绒丝膜菌"
+      ],
+      "reference": [
+        "oewn-13096032-n",
+        "尖顶丝膜菌"
+      ],
+      "priority": 0.544706
+    },
+    {
+      "candidate": [
+        "oewn-14317619-n",
+        "闭合性骨折"
+      ],
+      "reference": [
+        "oewn-14316190-n",
+        "完全性骨折"
+      ],
+      "priority": 0.544407
+    },
+    {
+      "candidate": [
+        "oewn-02096406-n",
+        "博德猎狐犬"
+      ],
+      "reference": [
+        "oewn-02092625-n",
+        "英国猎狐犬"
+      ],
+      "priority": 0.544234
+    },
+    {
+      "candidate": [
+        "oewn-15275502-n",
+        "结婚纪念日"
+      ],
+      "reference": [
+        "oewn-15246392-n",
+        "圣徒纪念日"
+      ],
+      "priority": 0.544151
+    },
+    {
+      "candidate": [
+        "oewn-12811190-n",
+        "溲疏属植物"
+      ],
+      "reference": [
+        "oewn-11891216-n",
+        "庭荠属植物"
+      ],
+      "priority": 0.543598
+    },
+    {
+      "candidate": [
+        "oewn-13436720-n",
+        "旅馆订菜单"
+      ],
+      "reference": [
+        "oewn-03547513-n",
+        "旅馆"
+      ],
+      "priority": 0.543049
+    },
+    {
+      "candidate": [
+        "oewn-13423143-n",
+        "土地留置权"
+      ],
+      "reference": [
+        "oewn-13422783-n",
+        "全面留置权"
+      ],
+      "priority": 0.542992
+    },
+    {
+      "candidate": [
+        "oewn-15307088-n",
+        "每分钟转数"
+      ],
+      "reference": [
+        "oewn-15259561-n",
+        "分钟"
+      ],
+      "priority": 0.542857
+    },
+    {
+      "candidate": [
+        "oewn-14444989-n",
+        "紧密的结合"
+      ],
+      "reference": [
+        "oewn-13953278-n",
+        "相识"
+      ],
+      "priority": 0.542857
+    },
+    {
+      "candidate": [
+        "oewn-07814704-n",
+        "美洲胡瓜鱼"
+      ],
+      "reference": [
+        "oewn-01649443-n",
+        "美洲蟾蜍"
+      ],
+      "priority": 0.542857
+    },
+    {
+      "candidate": [
+        "oewn-02456242-n",
+        "贫齿类动物"
+      ],
+      "reference": [
+        "oewn-01972367-n",
+        "八足类动物"
+      ],
+      "priority": 0.541935
+    },
+    {
+      "candidate": [
+        "oewn-14406849-n",
+        "电脑恐惧症"
+      ],
+      "reference": [
+        "oewn-14406657-n",
+        "幽闭恐惧症"
+      ],
+      "priority": 0.541538
+    },
+    {
+      "candidate": [
+        "oewn-12842875-n",
+        "翅茎补血草"
+      ],
+      "reference": [
+        "oewn-12839726-n",
+        "倒提壶"
+      ],
+      "priority": 0.540984
+    },
+    {
+      "candidate": [
+        "oewn-03240499-n",
+        "松紧带袋子"
+      ],
+      "reference": [
+        "oewn-02776042-n",
+        "袋子"
+      ],
+      "priority": 0.540659
+    },
+    {
+      "candidate": [
+        "oewn-15274610-n",
+        "周年纪念日"
+      ],
+      "reference": [
+        "oewn-15212454-n",
+        "总统纪念日"
+      ],
+      "priority": 0.540606
+    },
+    {
+      "candidate": [
+        "oewn-14317619-n",
+        "闭合性骨折"
+      ],
+      "reference": [
+        "oewn-14316854-n",
+        "劳损性骨折"
+      ],
+      "priority": 0.540274
+    },
+    {
+      "candidate": [
+        "oewn-13472035-n",
+        "计算机操作"
+      ],
+      "reference": [
+        "oewn-03089375-n",
+        "计算机网络"
+      ],
+      "priority": 0.540177
+    },
+    {
+      "candidate": [
+        "oewn-06635607-n",
+        "航空邮政的"
+      ],
+      "reference": [
+        "oewn-06275051-n",
+        "邮政"
+      ],
+      "priority": 0.539617
+    },
+    {
+      "candidate": [
+        "oewn-13313413-n",
+        "战败国赔款"
+      ],
+      "reference": [
+        "oewn-13313636-n",
+        "赔款"
+      ],
+      "priority": 0.539586
+    },
+    {
+      "candidate": [
+        "oewn-13812061-n",
+        "指数表达式"
+      ],
+      "reference": [
+        "oewn-07095665-n",
+        "英式英语表达"
+      ],
+      "priority": 0.539326
+    },
+    {
+      "candidate": [
+        "oewn-02456242-n",
+        "贫齿类动物"
+      ],
+      "reference": [
+        "oewn-02373458-n",
+        "有蹄类动物"
+      ],
+      "priority": 0.539259
+    },
+    {
+      "candidate": [
+        "oewn-12599664-n",
+        "豇豆的果实"
+      ],
+      "reference": [
+        "oewn-13155706-n",
+        "果实"
+      ],
+      "priority": 0.539194
+    },
+    {
+      "candidate": [
+        "oewn-13920070-n",
+        "边部或侧面"
+      ],
+      "reference": [
+        "oewn-03597960-n",
+        "侧柱"
+      ],
+      "priority": 0.53913
+    },
+    {
+      "candidate": [
+        "oewn-12760726-n",
+        "美洲槲寄生"
+      ],
+      "reference": [
+        "oewn-13864614-n",
+        "寄生"
+      ],
+      "priority": 0.538961
+    },
+    {
+      "candidate": [
+        "oewn-15274610-n",
+        "周年纪念日"
+      ],
+      "reference": [
+        "oewn-15214673-n",
+        "国旗纪念日"
+      ],
+      "priority": 0.538333
+    },
+    {
+      "candidate": [
+        "oewn-15275802-n",
+        "金婚纪念日"
+      ],
+      "reference": [
+        "oewn-15246392-n",
+        "圣徒纪念日"
+      ],
+      "priority": 0.538182
+    },
+    {
+      "candidate": [
+        "oewn-15275701-n",
+        "银婚纪念日"
+      ],
+      "reference": [
+        "oewn-15246392-n",
+        "圣徒纪念日"
+      ],
+      "priority": 0.538182
+    },
+    {
+      "candidate": [
+        "oewn-15297015-n",
+        "耽搁的时间"
+      ],
+      "reference": [
+        "oewn-15298392-n",
+        "漫长的时间"
+      ],
+      "priority": 0.537831
+    },
+    {
+      "candidate": [
+        "oewn-03019710-n",
+        "明暗对照法"
+      ],
+      "reference": [
+        "oewn-05849159-n",
+        "版本"
+      ],
+      "priority": 0.537313
+    },
+    {
+      "candidate": [
+        "oewn-02408344-n",
+        "无角的红牛"
+      ],
+      "reference": [
+        "oewn-02409185-n",
+        "瑞士褐牛"
+      ],
+      "priority": 0.537037
+    },
+    {
+      "candidate": [
+        "oewn-15270193-n",
+        "极小的瞬间"
+      ],
+      "reference": [
+        "oewn-15321597-n",
+        "其时"
+      ],
+      "priority": 0.536585
+    },
+    {
+      "candidate": [
+        "oewn-02456242-n",
+        "贫齿类动物"
+      ],
+      "reference": [
+        "oewn-02078579-n",
+        "鳍足类动物"
+      ],
+      "priority": 0.536311
+    },
+    {
+      "candidate": [
+        "oewn-02096406-n",
+        "博德猎狐犬"
+      ],
+      "reference": [
+        "oewn-02092377-n",
+        "美国猎狐犬"
+      ],
+      "priority": 0.535738
+    },
+    {
+      "candidate": [
+        "oewn-02969824-n",
+        "行李传送带"
+      ],
+      "reference": [
+        "oewn-02777635-n",
+        "行李"
+      ],
+      "priority": 0.535714
+    },
+    {
+      "candidate": [
+        "oewn-15299060-n",
+        "暂时的休息"
+      ],
+      "reference": [
+        "oewn-15295994-n",
+        "暂时的停顿"
+      ],
+      "priority": 0.535319
+    },
+    {
+      "candidate": [
+        "oewn-13569553-n",
+        "通货再膨胀"
+      ],
+      "reference": [
+        "oewn-13394134-n",
+        "通货"
+      ],
+      "priority": 0.535192
+    },
+    {
+      "candidate": [
+        "oewn-12811190-n",
+        "溲疏属植物"
+      ],
+      "reference": [
+        "oewn-12487232-n",
+        "棋盘花属植物"
+      ],
+      "priority": 0.534955
+    },
+    {
+      "candidate": [
+        "oewn-02098541-n",
+        "锡利哈姆犬"
+      ],
+      "reference": [
+        "oewn-02097373-n",
+        "曼彻斯特狗"
+      ],
+      "priority": 0.534884
+    },
+    {
+      "candidate": [
+        "oewn-15301009-n",
+        "向心加速度"
+      ],
+      "reference": [
+        "oewn-13621225-n",
+        "加速度单位"
+      ],
+      "priority": 0.534545
+    },
+    {
+      "candidate": [
+        "oewn-15275802-n",
+        "金婚纪念日"
+      ],
+      "reference": [
+        "oewn-15214673-n",
+        "国旗纪念日"
+      ],
+      "priority": 0.534545
+    },
+    {
+      "candidate": [
+        "oewn-15275701-n",
+        "银婚纪念日"
+      ],
+      "reference": [
+        "oewn-15214673-n",
+        "国旗纪念日"
+      ],
+      "priority": 0.534545
+    },
+    {
+      "candidate": [
+        "oewn-12468086-n",
+        "星星郁金香"
+      ],
+      "reference": [
+        "oewn-12475298-n",
+        "屋傍郁金香"
+      ],
+      "priority": 0.534355
+    },
+    {
+      "candidate": [
+        "oewn-15217725-n",
+        "天主之母节"
+      ],
+      "reference": [
+        "oewn-15206391-n",
+        "圣年"
+      ],
+      "priority": 0.533333
+    },
+    {
+      "candidate": [
+        "oewn-03535506-n",
+        "等面积投影"
+      ],
+      "reference": [
+        "oewn-03095312-n",
+        "圆锥投影"
+      ],
+      "priority": 0.53202
+    },
+    {
+      "candidate": [
+        "oewn-13423702-n",
+        "税款留置权"
+      ],
+      "reference": [
+        "oewn-13423382-n",
+        "劳动留置权"
+      ],
+      "priority": 0.532
+    },
+    {
+      "candidate": [
+        "oewn-13357219-n",
+        "累积优先股"
+      ],
+      "reference": [
+        "oewn-00372821-n",
+        "累积"
+      ],
+      "priority": 0.531868
+    },
+    {
+      "candidate": [
+        "oewn-12810314-n",
+        "卡彭特灌木"
+      ],
+      "reference": [
+        "oewn-13133423-n",
+        "灌木"
+      ],
+      "priority": 0.531561
+    },
+    {
+      "candidate": [
+        "oewn-13801119-n",
+        "收割的宽度"
+      ],
+      "reference": [
+        "oewn-05143415-n",
+        "宽度"
+      ],
+      "priority": 0.530827
+    },
+    {
+      "candidate": [
+        "oewn-03367485-n",
+        "柔软的织物"
+      ],
+      "reference": [
+        "oewn-03453640-n",
+        "轻而薄的织物"
+      ],
+      "priority": 0.530703
+    },
+    {
+      "candidate": [
+        "oewn-02408344-n",
+        "无角的红牛"
+      ],
+      "reference": [
+        "oewn-02409084-n",
+        "艾尔夏牛"
+      ],
+      "priority": 0.530612
+    },
+    {
+      "candidate": [
+        "oewn-02038707-n",
+        "澳洲长脚鹬"
+      ],
+      "reference": [
+        "oewn-02037625-n",
+        "黑颈长脚鹬"
+      ],
+      "priority": 0.530251
+    },
+    {
+      "candidate": [
+        "oewn-03206213-n",
+        "吃饭的铃声"
+      ],
+      "reference": [
+        "oewn-03349151-n",
+        "火警铃"
+      ],
+      "priority": 0.53012
+    },
+    {
+      "candidate": [
+        "oewn-13920070-n",
+        "边部或侧面"
+      ],
+      "reference": [
+        "oewn-08631047-n",
+        "外部"
+      ],
+      "priority": 0.53012
+    },
+    {
+      "candidate": [
+        "oewn-02038707-n",
+        "澳洲长脚鹬"
+      ],
+      "reference": [
+        "oewn-02038056-n",
+        "白头长脚鹬"
+      ],
+      "priority": 0.528241
+    },
+    {
+      "candidate": [
+        "oewn-03088689-n",
+        "计算机制图"
+      ],
+      "reference": [
+        "oewn-03775759-n",
+        "小型计算机"
+      ],
+      "priority": 0.528
+    },
+    {
+      "candidate": [
+        "oewn-13291929-n",
+        "政治性捐款"
+      ],
+      "reference": [
+        "oewn-13862918-n",
+        "政治"
+      ],
+      "priority": 0.527565
+    },
+    {
+      "candidate": [
+        "oewn-13458783-n",
+        "基础代谢率"
+      ],
+      "reference": [
+        "oewn-13535517-n",
+        "代谢"
+      ],
+      "priority": 0.527073
+    },
+    {
+      "candidate": [
+        "oewn-02628481-n",
+        "卡瓦拉马鲛"
+      ],
+      "reference": [
+        "oewn-02628719-n",
+        "椭斑马鲛"
+      ],
+      "priority": 0.526829
+    },
+    {
+      "candidate": [
+        "oewn-03591044-n",
+        "烫过的衣服"
+      ],
+      "reference": [
+        "oewn-03492725-n",
+        "用旧的衣服"
+      ],
+      "priority": 0.526667
+    },
+    {
+      "candidate": [
+        "oewn-02099950-n",
+        "苏格兰种狗"
+      ],
+      "reference": [
+        "oewn-03624191-n",
+        "苏格兰教堂"
+      ],
+      "priority": 0.526602
+    },
+    {
+      "candidate": [
+        "oewn-13594702-n",
+        "视频数字化"
+      ],
+      "reference": [
+        "oewn-13619480-n",
+        "频数"
+      ],
+      "priority": 0.526587
+    },
+    {
+      "candidate": [
+        "oewn-15307406-n",
+        "奈奎斯特率"
+      ],
+      "reference": [
+        "oewn-15307250-n",
+        "取样率"
+      ],
+      "priority": 0.526316
+    },
+    {
+      "candidate": [
+        "oewn-14523537-n",
+        "蓬乱的头发"
+      ],
+      "reference": [
+        "oewn-13564058-n",
+        "秃发"
+      ],
+      "priority": 0.526316
+    },
+    {
+      "candidate": [
+        "oewn-12686420-n",
+        "砧草拉拉藤"
+      ],
+      "reference": [
+        "oewn-13172752-n",
+        "蜥尾草"
+      ],
+      "priority": 0.525773
+    },
+    {
+      "candidate": [
+        "oewn-00441583-n",
+        "背越式跳高"
+      ],
+      "reference": [
+        "oewn-00441449-n",
+        "跳高"
+      ],
+      "priority": 0.525714
+    },
+    {
+      "candidate": [
+        "oewn-15304947-n",
+        "每小时公里"
+      ],
+      "reference": [
+        "oewn-13681796-n",
+        "公里"
+      ],
+      "priority": 0.525117
+    },
+    {
+      "candidate": [
+        "oewn-02107814-n",
+        "玛伦牧羊犬"
+      ],
+      "reference": [
+        "oewn-02107903-n",
+        "伯瑞牧羊犬"
+      ],
+      "priority": 0.52507
+    },
+    {
+      "candidate": [
+        "oewn-15275802-n",
+        "金婚纪念日"
+      ],
+      "reference": [
+        "oewn-15212454-n",
+        "总统纪念日"
+      ],
+      "priority": 0.524037
+    },
+    {
+      "candidate": [
+        "oewn-15275701-n",
+        "银婚纪念日"
+      ],
+      "reference": [
+        "oewn-15212454-n",
+        "总统纪念日"
+      ],
+      "priority": 0.524037
+    },
+    {
+      "candidate": [
+        "oewn-13971047-n",
+        "合适的位置"
+      ],
+      "reference": [
+        "oewn-13974847-n",
+        "次要位置"
+      ],
+      "priority": 0.52381
+    },
+    {
+      "candidate": [
+        "oewn-14230204-n",
+        "虹膜前粘连"
+      ],
+      "reference": [
+        "oewn-14280067-n",
+        "角膜病"
+      ],
+      "priority": 0.523077
+    },
+    {
+      "candidate": [
+        "oewn-02408344-n",
+        "无角的红牛"
+      ],
+      "reference": [
+        "oewn-02409723-n",
+        "短角牛"
+      ],
+      "priority": 0.522727
+    },
+    {
+      "candidate": [
+        "oewn-03542895-n",
+        "算命天宫图"
+      ],
+      "reference": [
+        "oewn-09837221-n",
+        "占星家"
+      ],
+      "priority": 0.522727
+    },
+    {
+      "candidate": [
+        "oewn-03206213-n",
+        "吃饭的铃声"
+      ],
+      "reference": [
+        "oewn-03206579-n",
+        "餐巾"
+      ],
+      "priority": 0.521739
+    },
+    {
+      "candidate": [
+        "oewn-02306688-n",
+        "玉米天蚕蛾"
+      ],
+      "reference": [
+        "oewn-02302825-n",
+        "蚕蛾"
+      ],
+      "priority": 0.521659
+    },
+    {
+      "candidate": [
+        "oewn-13244486-n",
+        "地刷子石松"
+      ],
+      "reference": [
+        "oewn-02911542-n",
+        "刷子"
+      ],
+      "priority": 0.521511
+    },
+    {
+      "candidate": [
+        "oewn-02274222-n",
+        "缨尾目昆虫"
+      ],
+      "reference": [
+        "oewn-02235603-n",
+        "网翅目昆虫"
+      ],
+      "priority": 0.521379
+    },
+    {
+      "candidate": [
+        "oewn-15156686-n",
+        "大西洋时间"
+      ],
+      "reference": [
+        "oewn-02050629-n",
+        "大西洋海鹦"
+      ],
+      "priority": 0.521315
+    },
+    {
+      "candidate": [
+        "oewn-02107814-n",
+        "玛伦牧羊犬"
+      ],
+      "reference": [
+        "oewn-02107534-n",
+        "比利时牧羊犬"
+      ],
+      "priority": 0.520808
+    },
+    {
+      "candidate": [
+        "oewn-13812061-n",
+        "指数表达式"
+      ],
+      "reference": [
+        "oewn-13873264-n",
+        "指数"
+      ],
+      "priority": 0.520779
+    },
+    {
+      "candidate": [
+        "oewn-15304320-n",
+        "通货膨胀率"
+      ],
+      "reference": [
+        "oewn-13394134-n",
+        "通货"
+      ],
+      "priority": 0.520106
+    },
+    {
+      "candidate": [
+        "oewn-13321048-n",
+        "象征性付款"
+      ],
+      "reference": [
+        "oewn-13317112-n",
+        "象征性租金"
+      ],
+      "priority": 0.52
+    },
+    {
+      "candidate": [
+        "oewn-03196245-n",
+        "衬衫的胸襟"
+      ],
+      "reference": [
+        "oewn-04204434-n",
+        "衬衫"
+      ],
+      "priority": 0.519953
+    },
+    {
+      "candidate": [
+        "oewn-13988228-n",
+        "普通法婚姻"
+      ],
+      "reference": [
+        "oewn-13988864-n",
+        "权宜婚姻"
+      ],
+      "priority": 0.519685
+    },
+    {
+      "candidate": [
+        "oewn-15267530-n",
+        "圣神降临周"
+      ],
+      "reference": [
+        "oewn-15206279-n",
+        "圣周"
+      ],
+      "priority": 0.519279
+    },
+    {
+      "candidate": [
+        "oewn-13920070-n",
+        "边部或侧面"
+      ],
+      "reference": [
+        "oewn-03645770-n",
+        "犁侧板"
+      ],
+      "priority": 0.519231
+    },
+    {
+      "candidate": [
+        "oewn-15015777-n",
+        "橙黄色染料"
+      ],
+      "reference": [
+        "oewn-15009942-n",
+        "染料"
+      ],
+      "priority": 0.518404
+    },
+    {
+      "candidate": [
+        "oewn-14388524-n",
+        "眼中线状物"
+      ],
+      "reference": [
+        "oewn-13894606-n",
+        "中线"
+      ],
+      "priority": 0.51816
+    },
+    {
+      "candidate": [
+        "oewn-02476913-n",
+        "爪哇猿人属"
+      ],
+      "reference": [
+        "oewn-02476614-n",
+        "北京猿人属"
+      ],
+      "priority": 0.517931
+    },
+    {
+      "candidate": [
+        "oewn-12686420-n",
+        "砧草拉拉藤"
+      ],
+      "reference": [
+        "oewn-12928431-n",
+        "花烟草"
+      ],
+      "priority": 0.516854
+    },
+    {
+      "candidate": [
+        "oewn-07645306-n",
+        "苹果馅蛋糕"
+      ],
+      "reference": [
+        "oewn-07644479-n",
+        "蛋糕"
+      ],
+      "priority": 0.516844
+    },
+    {
+      "candidate": [
+        "oewn-15310398-n",
+        "每分钟计数"
+      ],
+      "reference": [
+        "oewn-15259561-n",
+        "分钟"
+      ],
+      "priority": 0.51581
+    },
+    {
+      "candidate": [
+        "oewn-14317619-n",
+        "闭合性骨折"
+      ],
+      "reference": [
+        "oewn-14124251-n",
+        "闭合"
+      ],
+      "priority": 0.515764
+    },
+    {
+      "candidate": [
+        "oewn-13401177-n",
+        "商业信用证"
+      ],
+      "reference": [
+        "oewn-04876319-n",
+        "信用"
+      ],
+      "priority": 0.515679
+    },
+    {
+      "candidate": [
+        "oewn-03425711-n",
+        "卫戍部队帽"
+      ],
+      "reference": [
+        "oewn-03477919-n",
+        "无袖制服"
+      ],
+      "priority": 0.515625
+    },
+    {
+      "candidate": [
+        "oewn-13958433-n",
+        "无隐私状态"
+      ],
+      "reference": [
+        "oewn-14035782-n",
+        "僵持状态"
+      ],
+      "priority": 0.515464
+    },
+    {
+      "candidate": [
+        "oewn-03038845-n",
+        "圆形马戏场"
+      ],
+      "reference": [
+        "oewn-13888104-n",
+        "圆形"
+      ],
+      "priority": 0.515421
+    },
+    {
+      "candidate": [
+        "oewn-02859205-n",
+        "蓝色的衣服"
+      ],
+      "reference": [
+        "oewn-03492725-n",
+        "用旧的衣服"
+      ],
+      "priority": 0.515294
+    },
+    {
+      "candidate": [
+        "oewn-12686420-n",
+        "砧草拉拉藤"
+      ],
+      "reference": [
+        "oewn-12686032-n",
+        "香车叶草"
+      ],
+      "priority": 0.51505
+    },
+    {
+      "candidate": [
+        "oewn-12747117-n",
+        "板球拍柳木"
+      ],
+      "reference": [
+        "oewn-03136618-n",
+        "板球"
+      ],
+      "priority": 0.514875
+    },
+    {
+      "candidate": [
+        "oewn-02135118-n",
+        "叙利亚棕熊"
+      ],
+      "reference": [
+        "oewn-02134788-n",
+        "棕熊"
+      ],
+      "priority": 0.514286
+    },
+    {
+      "candidate": [
+        "oewn-14298907-n",
+        "砂石性蹄裂"
+      ],
+      "reference": [
+        "oewn-14299163-n",
+        "马蹄裂"
+      ],
+      "priority": 0.514286
+    },
+    {
+      "candidate": [
+        "oewn-14649475-n",
+        "稀土属元素"
+      ],
+      "reference": [
+        "oewn-14651551-n",
+        "超锕系元素"
+      ],
+      "priority": 0.514286
+    },
+    {
+      "candidate": [
+        "oewn-13397599-n",
+        "银行信用卡"
+      ],
+      "reference": [
+        "oewn-04876319-n",
+        "信用"
+      ],
+      "priority": 0.514286
+    },
+    {
+      "candidate": [
+        "oewn-09813991-n",
+        "漫画制作者"
+      ],
+      "reference": [
+        "oewn-06793517-n",
+        "漫画"
+      ],
+      "priority": 0.51378
+    },
+    {
+      "candidate": [
+        "oewn-14318750-n",
+        "裂开的状态"
+      ],
+      "reference": [
+        "oewn-14059391-n",
+        "屈曲状态"
+      ],
+      "priority": 0.513514
+    },
+    {
+      "candidate": [
+        "oewn-15304947-n",
+        "每小时公里"
+      ],
+      "reference": [
+        "oewn-15252642-n",
+        "小时"
+      ],
+      "priority": 0.512527
+    },
+    {
+      "candidate": [
+        "oewn-09702363-n",
+        "穆拉比特人"
+      ],
+      "reference": [
+        "oewn-13646708-n",
+        "比特"
+      ],
+      "priority": 0.51188
+    },
+    {
+      "candidate": [
+        "oewn-02628481-n",
+        "卡瓦拉马鲛"
+      ],
+      "reference": [
+        "oewn-13674279-n",
+        "瓦拉"
+      ],
+      "priority": 0.511777
+    },
+    {
+      "candidate": [
+        "oewn-02859205-n",
+        "蓝色的衣服"
+      ],
+      "reference": [
+        "oewn-04976072-n",
+        "蓝色"
+      ],
+      "priority": 0.511688
+    },
+    {
+      "candidate": [
+        "oewn-15311128-n",
+        "每分钟字数"
+      ],
+      "reference": [
+        "oewn-15259561-n",
+        "分钟"
+      ],
+      "priority": 0.51138
+    },
+    {
+      "candidate": [
+        "oewn-14121940-n",
+        "运动性失语"
+      ],
+      "reference": [
+        "oewn-14121829-n",
+        "完全性失语"
+      ],
+      "priority": 0.511068
+    },
+    {
+      "candidate": [
+        "oewn-12819226-n",
+        "紫叶珊瑚钟"
+      ],
+      "reference": [
+        "oewn-14847206-n",
+        "珊瑚"
+      ],
+      "priority": 0.510476
+    },
+    {
+      "candidate": [
+        "oewn-13786779-n",
+        "满口袋的量"
+      ],
+      "reference": [
+        "oewn-03978882-n",
+        "口袋"
+      ],
+      "priority": 0.50989
+    },
+    {
+      "candidate": [
+        "oewn-02628895-n",
+        "大西洋马鲛"
+      ],
+      "reference": [
+        "oewn-02629101-n",
+        "东太平洋马鲛"
+      ],
+      "priority": 0.509407
+    },
+    {
+      "candidate": [
+        "oewn-13905042-n",
+        "等边六边形"
+      ],
+      "reference": [
+        "oewn-13903832-n",
+        "平行四边形"
+      ],
+      "priority": 0.508772
+    },
+    {
+      "candidate": [
+        "oewn-14406849-n",
+        "电脑恐惧症"
+      ],
+      "reference": [
+        "oewn-03086983-n",
+        "电脑"
+      ],
+      "priority": 0.508756
+    },
+    {
+      "candidate": [
+        "oewn-13345934-n",
+        "按重量收费"
+      ],
+      "reference": [
+        "oewn-05034009-n",
+        "重量"
+      ],
+      "priority": 0.508123
+    },
+    {
+      "candidate": [
+        "oewn-03051784-n",
+        "景泰蓝瓷器"
+      ],
+      "reference": [
+        "oewn-03021863-n",
+        "瓷器"
+      ],
+      "priority": 0.507143
+    },
+    {
+      "candidate": [
+        "oewn-00649330-n",
+        "碱量测定法"
+      ],
+      "reference": [
+        "oewn-00793188-n",
+        "测定"
+      ],
+      "priority": 0.506807
+    },
+    {
+      "candidate": [
+        "oewn-13738791-n",
+        "金衡制单位"
+      ],
+      "reference": [
+        "oewn-13738595-n",
+        "金衡"
+      ],
+      "priority": 0.505551
+    },
+    {
+      "candidate": [
+        "oewn-13373880-n",
+        "贷款担保物"
+      ],
+      "reference": [
+        "oewn-13395937-n",
+        "商业贷款"
+      ],
+      "priority": 0.505495
+    },
+    {
+      "candidate": [
+        "oewn-13294573-n",
+        "可免除项目"
+      ],
+      "reference": [
+        "oewn-00797381-n",
+        "项目"
+      ],
+      "priority": 0.504695
+    },
+    {
+      "candidate": [
+        "oewn-02108818-n",
+        "博得牧羊犬"
+      ],
+      "reference": [
+        "oewn-02107534-n",
+        "比利时牧羊犬"
+      ],
+      "priority": 0.504288
+    },
+    {
+      "candidate": [
+        "oewn-12468086-n",
+        "星星郁金香"
+      ],
+      "reference": [
+        "oewn-12475454-n",
+        "达尔文郁金香"
+      ],
+      "priority": 0.503969
+    },
+    {
+      "candidate": [
+        "oewn-03367485-n",
+        "柔软的织物"
+      ],
+      "reference": [
+        "oewn-03540827-n",
+        "方平织物"
+      ],
+      "priority": 0.503937
+    },
+    {
+      "candidate": [
+        "oewn-03535506-n",
+        "等面积投影"
+      ],
+      "reference": [
+        "oewn-05135784-n",
+        "面积"
+      ],
+      "priority": 0.503552
+    },
+    {
+      "candidate": [
+        "oewn-14473638-n",
+        "缺少矿物质"
+      ],
+      "reference": [
+        "oewn-14686753-n",
+        "矿物"
+      ],
+      "priority": 0.503552
+    },
+    {
+      "candidate": [
+        "oewn-02673854-n",
+        "存储器存取"
+      ],
+      "reference": [
+        "oewn-02766311-n",
+        "辅助存储器"
+      ],
+      "priority": 0.503529
+    },
+    {
+      "candidate": [
+        "oewn-02628895-n",
+        "大西洋马鲛"
+      ],
+      "reference": [
+        "oewn-02628719-n",
+        "椭斑马鲛"
+      ],
+      "priority": 0.503145
+    },
+    {
+      "candidate": [
+        "oewn-15219574-n",
+        "圣约瑟夫日"
+      ],
+      "reference": [
+        "oewn-15219894-n",
+        "诸圣日"
+      ],
+      "priority": 0.503067
+    },
+    {
+      "candidate": [
+        "oewn-02298522-n",
+        "后勋绶夜蛾"
+      ],
+      "reference": [
+        "oewn-02297716-n",
+        "夜蛾"
+      ],
+      "priority": 0.502857
+    },
+    {
+      "candidate": [
+        "oewn-15156686-n",
+        "大西洋时间"
+      ],
+      "reference": [
+        "oewn-02633245-n",
+        "大西洋旗鱼"
+      ],
+      "priority": 0.502798
+    },
+    {
+      "candidate": [
+        "oewn-02252932-n",
+        "胭脂红昆虫"
+      ],
+      "reference": [
+        "oewn-02162607-n",
+        "昆虫"
+      ],
+      "priority": 0.502041
+    },
+    {
+      "candidate": [
+        "oewn-13699002-n",
+        "比利时法郎"
+      ],
+      "reference": [
+        "oewn-02107534-n",
+        "比利时牧羊犬"
+      ],
+      "priority": 0.50101
+    },
+    {
+      "candidate": [
+        "oewn-15015777-n",
+        "橙黄色染料"
+      ],
+      "reference": [
+        "oewn-04972356-n",
+        "橙色"
+      ],
+      "priority": 0.500779
+    },
+    {
+      "candidate": [
+        "oewn-13413645-n",
+        "银鹰徽金币"
+      ],
+      "reference": [
+        "oewn-13392933-n",
+        "金币"
+      ],
+      "priority": 0.500386
+    },
+    {
+      "candidate": [
+        "oewn-02096406-n",
+        "博德猎狐犬"
+      ],
+      "reference": [
+        "oewn-02097966-n",
+        "硬毛猎狐梗"
+      ],
+      "priority": 0.5
+    },
+    {
+      "candidate": [
+        "oewn-03171719-n",
+        "死人的面模"
+      ],
+      "reference": [
+        "oewn-09569105-n",
+        "幽魂"
+      ],
+      "priority": 0.5
+    },
+    {
+      "candidate": [
+        "oewn-02969824-n",
+        "行李传送带"
+      ],
+      "reference": [
+        "oewn-03701391-n",
+        "行李舱"
+      ],
+      "priority": 0.49927
+    },
+    {
+      "candidate": [
+        "oewn-12699309-n",
+        "金叶接骨木"
+      ],
+      "reference": [
+        "oewn-12700354-n",
+        "红果接骨木"
+      ],
+      "priority": 0.4992
+    },
+    {
+      "candidate": [
+        "oewn-07645306-n",
+        "苹果馅蛋糕"
+      ],
+      "reference": [
+        "oewn-07940606-n",
+        "苹果汁"
+      ],
+      "priority": 0.498246
+    },
+    {
+      "candidate": [
+        "oewn-07645306-n",
+        "苹果馅蛋糕"
+      ],
+      "reference": [
+        "oewn-07641783-n",
+        "苹果饼"
+      ],
+      "priority": 0.496842
+    },
+    {
+      "candidate": [
+        "oewn-13053378-n",
+        "肋状皱盘菌"
+      ],
+      "reference": [
+        "oewn-13049371-n",
+        "盘菌"
+      ],
+      "priority": 0.496094
+    },
+    {
+      "candidate": [
+        "oewn-07814704-n",
+        "美洲胡瓜鱼"
+      ],
+      "reference": [
+        "oewn-12659725-n",
+        "美洲李"
+      ],
+      "priority": 0.495775
+    },
+    {
+      "candidate": [
+        "oewn-07814704-n",
+        "美洲胡瓜鱼"
+      ],
+      "reference": [
+        "oewn-02533268-n",
+        "美洲鲥"
+      ],
+      "priority": 0.495726
+    },
+    {
+      "candidate": [
+        "oewn-13096801-n",
+        "紫绒丝膜菌"
+      ],
+      "reference": [
+        "oewn-13094739-n",
+        "丝膜"
+      ],
+      "priority": 0.495604
+    },
+    {
+      "candidate": [
+        "oewn-12468086-n",
+        "星星郁金香"
+      ],
+      "reference": [
+        "oewn-12475061-n",
+        "克鲁西郁金香"
+      ],
+      "priority": 0.495139
+    },
+    {
+      "candidate": [
+        "oewn-14539858-n",
+        "贫困的区域"
+      ],
+      "reference": [
+        "oewn-08648560-n",
+        "区域"
+      ],
+      "priority": 0.495132
+    },
+    {
+      "candidate": [
+        "oewn-03011684-n",
+        "烧制木炭炉"
+      ],
+      "reference": [
+        "oewn-02905715-n",
+        "煤饼"
+      ],
+      "priority": 0.494624
+    },
+    {
+      "candidate": [
+        "oewn-02099950-n",
+        "苏格兰种狗"
+      ],
+      "reference": [
+        "oewn-04394182-n",
+        "苏格兰毛便帽"
+      ],
+      "priority": 0.494483
+    },
+    {
+      "candidate": [
+        "oewn-03226243-n",
+        "防雨工作服"
+      ],
+      "reference": [
+        "oewn-03635674-n",
+        "实验室工作服"
+      ],
+      "priority": 0.494379
+    },
+    {
+      "candidate": [
+        "oewn-12699309-n",
+        "金叶接骨木"
+      ],
+      "reference": [
+        "oewn-03449771-n",
+        "金叶"
+      ],
+      "priority": 0.494286
+    },
+    {
+      "candidate": [
+        "oewn-13848945-n",
+        "翼展自重比"
+      ],
+      "reference": [
+        "oewn-10675033-n",
+        "空乘"
+      ],
+      "priority": 0.493827
+    },
+    {
+      "candidate": [
+        "oewn-13357219-n",
+        "累积优先股"
+      ],
+      "reference": [
+        "oewn-13973020-n",
+        "优先"
+      ],
+      "priority": 0.49381
+    },
+    {
+      "candidate": [
+        "oewn-13436917-n",
+        "膳宿包定制"
+      ],
+      "reference": [
+        "oewn-03205892-n",
+        "饭桌"
+      ],
+      "priority": 0.493506
+    },
+    {
+      "candidate": [
+        "oewn-02391387-n",
+        "红棕色的马"
+      ],
+      "reference": [
+        "oewn-04128436-n",
+        "红棕土纺布"
+      ],
+      "priority": 0.493151
+    },
+    {
+      "candidate": [
+        "oewn-03199496-n",
+        "均匀散射灯"
+      ],
+      "reference": [
+        "oewn-04174407-n",
+        "匀播机"
+      ],
+      "priority": 0.492308
+    },
+    {
+      "candidate": [
+        "oewn-12655190-n",
+        "欧洲苹果树"
+      ],
+      "reference": [
+        "oewn-12672582-n",
+        "果树"
+      ],
+      "priority": 0.492308
+    },
+    {
+      "candidate": [
+        "oewn-03591044-n",
+        "烫过的衣服"
+      ],
+      "reference": [
+        "oewn-03653533-n",
+        "要洗的衣物"
+      ],
+      "priority": 0.491803
+    },
+    {
+      "candidate": [
+        "oewn-13840948-n",
+        "病床住用率"
+      ],
+      "reference": [
+        "oewn-03546094-n",
+        "病床"
+      ],
+      "priority": 0.491789
+    },
+    {
+      "candidate": [
+        "oewn-02088998-n",
+        "玩具猎鹬犬"
+      ],
+      "reference": [
+        "oewn-03971038-n",
+        "玩具"
+      ],
+      "priority": 0.491626
+    },
+    {
+      "candidate": [
+        "oewn-03729144-n",
+        "铁路调车场"
+      ],
+      "reference": [
+        "oewn-03029324-n",
+        "拆车场"
+      ],
+      "priority": 0.491057
+    },
+    {
+      "candidate": [
+        "oewn-13316206-n",
+        "受益人年金"
+      ],
+      "reference": [
+        "oewn-13315526-n",
+        "年金"
+      ],
+      "priority": 0.490909
+    },
+    {
+      "candidate": [
+        "oewn-14230308-n",
+        "虹膜后粘连"
+      ],
+      "reference": [
+        "oewn-14371398-n",
+        "虹膜炎"
+      ],
+      "priority": 0.490323
+    },
+    {
+      "candidate": [
+        "oewn-02112463-n",
+        "拉雪橇的狗"
+      ],
+      "reference": [
+        "oewn-02864187-n",
+        "大雪橇"
+      ],
+      "priority": 0.488496
+    },
+    {
+      "candidate": [
+        "oewn-13313413-n",
+        "战败国赔款"
+      ],
+      "reference": [
+        "oewn-03466051-n",
+        "杂货"
+      ],
+      "priority": 0.487805
+    },
+    {
+      "candidate": [
+        "oewn-14230204-n",
+        "虹膜前粘连"
+      ],
+      "reference": [
+        "oewn-14371398-n",
+        "虹膜炎"
+      ],
+      "priority": 0.4875
+    },
+    {
+      "candidate": [
+        "oewn-12789979-n",
+        "红花娑罗果"
+      ],
+      "reference": [
+        "oewn-12588455-n",
+        "红花槐"
+      ],
+      "priority": 0.487417
+    },
+    {
+      "candidate": [
+        "oewn-03542895-n",
+        "算命天宫图"
+      ],
+      "reference": [
+        "oewn-03962433-n",
+        "穹幕天象馆"
+      ],
+      "priority": 0.487047
+    },
+    {
+      "candidate": [
+        "oewn-02096406-n",
+        "博德猎狐犬"
+      ],
+      "reference": [
+        "oewn-02097864-n",
+        "短毛猎狐㹴"
+      ],
+      "priority": 0.486486
+    },
+    {
+      "candidate": [
+        "oewn-02038707-n",
+        "澳洲长脚鹬"
+      ],
+      "reference": [
+        "oewn-02030689-n",
+        "红脚鹬"
+      ],
+      "priority": 0.486207
+    },
+    {
+      "candidate": [
+        "oewn-02135118-n",
+        "叙利亚棕熊"
+      ],
+      "reference": [
+        "oewn-02135440-n",
+        "科迪亚克棕熊"
+      ],
+      "priority": 0.485746
+    },
+    {
+      "candidate": [
+        "oewn-00791866-n",
+        "收购的企图"
+      ],
+      "reference": [
+        "oewn-00788541-n",
+        "企图获得"
+      ],
+      "priority": 0.485714
+    },
+    {
+      "candidate": [
+        "oewn-02449276-n",
+        "白背獾臭鼬"
+      ],
+      "reference": [
+        "oewn-02448983-n",
+        "冠臭鼬"
+      ],
+      "priority": 0.485714
+    },
+    {
+      "candidate": [
+        "oewn-03011781-n",
+        "猪肉熟食店"
+      ],
+      "reference": [
+        "oewn-07684447-n",
+        "猪肉"
+      ],
+      "priority": 0.485312
+    },
+    {
+      "candidate": [
+        "oewn-12819226-n",
+        "紫叶珊瑚钟"
+      ],
+      "reference": [
+        "oewn-12557573-n",
+        "珊瑚藤"
+      ],
+      "priority": 0.484974
+    },
+    {
+      "candidate": [
+        "oewn-13792010-n",
+        "满满一铲子"
+      ],
+      "reference": [
+        "oewn-03060478-n",
+        "煤铲"
+      ],
+      "priority": 0.483871
+    },
+    {
+      "candidate": [
+        "oewn-02337380-n",
+        "澳洲的窜鼠"
+      ],
+      "reference": [
+        "oewn-01816589-n",
+        "澳洲斑鸠"
+      ],
+      "priority": 0.483871
+    },
+    {
+      "candidate": [
+        "oewn-02107814-n",
+        "玛伦牧羊犬"
+      ],
+      "reference": [
+        "oewn-02108507-n",
+        "设得兰牧羊犬"
+      ],
+      "priority": 0.482381
+    },
+    {
+      "candidate": [
+        "oewn-02449276-n",
+        "白背獾臭鼬"
+      ],
+      "reference": [
+        "oewn-02448346-n",
+        "臭鼬"
+      ],
+      "priority": 0.481733
+    },
+    {
+      "candidate": [
+        "oewn-02263073-n",
+        "啮虫目书虱"
+      ],
+      "reference": [
+        "oewn-02263515-n",
+        "啮虫科昆虫"
+      ],
+      "priority": 0.481675
+    },
+    {
+      "candidate": [
+        "oewn-13801119-n",
+        "收割的宽度"
+      ],
+      "reference": [
+        "oewn-13781698-n",
+        "收割量"
+      ],
+      "priority": 0.481416
+    },
+    {
+      "candidate": [
+        "oewn-14473638-n",
+        "缺少矿物质"
+      ],
+      "reference": [
+        "oewn-14606715-n",
+        "反物质"
+      ],
+      "priority": 0.480423
+    },
+    {
+      "candidate": [
+        "oewn-15270946-n",
+        "最适当时机"
+      ],
+      "reference": [
+        "oewn-14508648-n",
+        "时机"
+      ],
+      "priority": 0.480399
+    },
+    {
+      "candidate": [
+        "oewn-02429678-n",
+        "普通大羚羊"
+      ],
+      "reference": [
+        "oewn-02063222-n",
+        "普通鹱"
+      ],
+      "priority": 0.478689
+    },
+    {
+      "candidate": [
+        "oewn-14602337-n",
+        "父亲的身份"
+      ],
+      "reference": [
+        "oewn-15214817-n",
+        "父亲节"
+      ],
+      "priority": 0.478431
+    },
+    {
+      "candidate": [
+        "oewn-12810314-n",
+        "卡彭特灌木"
+      ],
+      "reference": [
+        "oewn-12528328-n",
+        "红灌木"
+      ],
+      "priority": 0.478333
+    },
+    {
+      "candidate": [
+        "oewn-03170009-n",
+        "日间夏令营"
+      ],
+      "reference": [
+        "oewn-11464134-n",
+        "日光"
+      ],
+      "priority": 0.478261
+    },
+    {
+      "candidate": [
+        "oewn-13905042-n",
+        "等边六边形"
+      ],
+      "reference": [
+        "oewn-13888765-n",
+        "多边形"
+      ],
+      "priority": 0.478161
+    },
+    {
+      "candidate": [
+        "oewn-06635607-n",
+        "航空邮政的"
+      ],
+      "reference": [
+        "oewn-03715833-n",
+        "邮政车"
+      ],
+      "priority": 0.478161
+    },
+    {
+      "candidate": [
+        "oewn-02429678-n",
+        "普通大羚羊"
+      ],
+      "reference": [
+        "oewn-14785985-n",
+        "羚羊皮"
+      ],
+      "priority": 0.477778
+    },
+    {
+      "candidate": [
+        "oewn-02449276-n",
+        "白背獾臭鼬"
+      ],
+      "reference": [
+        "oewn-02448837-n",
+        "缟臭鼬"
+      ],
+      "priority": 0.477698
+    },
+    {
+      "candidate": [
+        "oewn-13738791-n",
+        "金衡制单位"
+      ],
+      "reference": [
+        "oewn-13636317-n",
+        "干衡制"
+      ],
+      "priority": 0.47767
+    },
+    {
+      "candidate": [
+        "oewn-12655190-n",
+        "欧洲苹果树"
+      ],
+      "reference": [
+        "oewn-12656716-n",
+        "花苹果"
+      ],
+      "priority": 0.477253
+    },
+    {
+      "candidate": [
+        "oewn-02969824-n",
+        "行李传送带"
+      ],
+      "reference": [
+        "oewn-03701635-n",
+        "行李架"
+      ],
+      "priority": 0.477143
+    },
+    {
+      "candidate": [
+        "oewn-03199496-n",
+        "均匀散射灯"
+      ],
+      "reference": [
+        "oewn-03661810-n",
+        "透镜"
+      ],
+      "priority": 0.476821
+    },
+    {
+      "candidate": [
+        "oewn-02263073-n",
+        "啮虫目书虱"
+      ],
+      "reference": [
+        "oewn-02264071-n",
+        "家书虱"
+      ],
+      "priority": 0.47619
+    },
+    {
+      "candidate": [
+        "oewn-02298522-n",
+        "后勋绶夜蛾"
+      ],
+      "reference": [
+        "oewn-02298928-n",
+        "翎夜蛾"
+      ],
+      "priority": 0.476074
+    },
+    {
+      "candidate": [
+        "oewn-03240499-n",
+        "松紧带袋子"
+      ],
+      "reference": [
+        "oewn-03650012-n",
+        "松紧线"
+      ],
+      "priority": 0.475912
+    },
+    {
+      "candidate": [
+        "oewn-12778690-n",
+        "矮光滑冬青"
+      ],
+      "reference": [
+        "oewn-12778859-n",
+        "代茶冬青"
+      ],
+      "priority": 0.475676
+    },
+    {
+      "candidate": [
+        "oewn-13373880-n",
+        "贷款担保物"
+      ],
+      "reference": [
+        "oewn-13420448-n",
+        "通知贷款"
+      ],
+      "priority": 0.475
+    },
+    {
+      "candidate": [
+        "oewn-12842875-n",
+        "翅茎补血草"
+      ],
+      "reference": [
+        "oewn-12733386-n",
+        "白鲜"
+      ],
+      "priority": 0.47482
+    },
+    {
+      "candidate": [
+        "oewn-12962674-n",
+        "欧洲防风草"
+      ],
+      "reference": [
+        "oewn-02666915-n",
+        "欧洲鳎"
+      ],
+      "priority": 0.474576
+    },
+    {
+      "candidate": [
+        "oewn-14348629-n",
+        "耶稣的受难"
+      ],
+      "reference": [
+        "oewn-14500926-n",
+        "遭难"
+      ],
+      "priority": 0.474227
+    },
+    {
+      "candidate": [
+        "oewn-15306289-n",
+        "桡动脉脉搏"
+      ],
+      "reference": [
+        "oewn-14282111-n",
+        "动脉炎"
+      ],
+      "priority": 0.473239
+    },
+    {
+      "candidate": [
+        "oewn-09813991-n",
+        "漫画制作者"
+      ],
+      "reference": [
+        "oewn-09655706-n",
+        "工作者"
+      ],
+      "priority": 0.472727
+    },
+    {
+      "candidate": [
+        "oewn-15301009-n",
+        "向心加速度"
+      ],
+      "reference": [
+        "oewn-02673565-n",
+        "加速计"
+      ],
+      "priority": 0.472222
+    },
+    {
+      "candidate": [
+        "oewn-13287371-n",
+        "研究员基金"
+      ],
+      "reference": [
+        "oewn-00893825-n",
+        "研究班"
+      ],
+      "priority": 0.470748
+    },
+    {
+      "candidate": [
+        "oewn-13401177-n",
+        "商业信用证"
+      ],
+      "reference": [
+        "oewn-13859040-n",
+        "商业关系"
+      ],
+      "priority": 0.470588
+    },
+    {
+      "candidate": [
+        "oewn-15270946-n",
+        "最适当时机"
+      ],
+      "reference": [
+        "oewn-06684229-n",
+        "忠告"
+      ],
+      "priority": 0.470588
+    },
+    {
+      "candidate": [
+        "oewn-13861319-n",
+        "监护者义务"
+      ],
+      "reference": [
+        "oewn-04677049-n",
+        "过错"
+      ],
+      "priority": 0.470588
+    },
+    {
+      "candidate": [
+        "oewn-02102364-n",
+        "纽芬兰拾獚"
+      ],
+      "reference": [
+        "oewn-02105132-n",
+        "苏塞克斯猎獚"
+      ],
+      "priority": 0.470588
+    },
+    {
+      "candidate": [
+        "oewn-03729144-n",
+        "铁路调车场"
+      ],
+      "reference": [
+        "oewn-13800883-n",
+        "停车场"
+      ],
+      "priority": 0.470588
+    },
+    {
+      "candidate": [
+        "oewn-02098541-n",
+        "锡利哈姆犬"
+      ],
+      "reference": [
+        "oewn-02098379-n",
+        "威尔士㹴"
+      ],
+      "priority": 0.470588
+    },
+    {
+      "candidate": [
+        "oewn-13284156-n",
+        "长嗣继承权"
+      ],
+      "reference": [
+        "oewn-10188177-n",
+        "继承人"
+      ],
+      "priority": 0.47027
+    },
+    {
+      "candidate": [
+        "oewn-03240499-n",
+        "松紧带袋子"
+      ],
+      "reference": [
+        "oewn-04459799-n",
+        "工具携带袋"
+      ],
+      "priority": 0.469136
+    },
+    {
+      "candidate": [
+        "oewn-13738791-n",
+        "金衡制单位"
+      ],
+      "reference": [
+        "oewn-13738026-n",
+        "常衡制"
+      ],
+      "priority": 0.469091
+    },
+    {
+      "candidate": [
+        "oewn-03367485-n",
+        "柔软的织物"
+      ],
+      "reference": [
+        "oewn-02668615-n",
+        "毛织物"
+      ],
+      "priority": 0.468571
+    },
+    {
+      "candidate": [
+        "oewn-12577569-n",
+        "菜豆的一种"
+      ],
+      "reference": [
+        "oewn-12578500-n",
+        "壳豆"
+      ],
+      "priority": 0.468085
+    },
+    {
+      "candidate": [
+        "oewn-15210982-n",
+        "圣母领报日"
+      ],
+      "reference": [
+        "oewn-03638632-n",
+        "圣母堂"
+      ],
+      "priority": 0.467327
+    },
+    {
+      "candidate": [
+        "oewn-03241915-n",
+        "统一的服装"
+      ],
+      "reference": [
+        "oewn-08083153-n",
+        "服装业"
+      ],
+      "priority": 0.466667
+    },
+    {
+      "candidate": [
+        "oewn-12778690-n",
+        "矮光滑冬青"
+      ],
+      "reference": [
+        "oewn-12292949-n",
+        "冬青栎"
+      ],
+      "priority": 0.466351
+    },
+    {
+      "candidate": [
+        "oewn-02712124-n",
+        "去象散透镜"
+      ],
+      "reference": [
+        "oewn-03220040-n",
+        "凹透镜"
+      ],
+      "priority": 0.466165
+    },
+    {
+      "candidate": [
+        "oewn-13124509-n",
+        "树木状植物"
+      ],
+      "reference": [
+        "oewn-06076105-n",
+        "植物学"
+      ],
+      "priority": 0.465116
+    },
+    {
+      "candidate": [
+        "oewn-02388328-n",
+        "泥腿子赛马"
+      ],
+      "reference": [
+        "oewn-02387393-n",
+        "越野障碍赛马"
+      ],
+      "priority": 0.465116
+    },
+    {
+      "candidate": [
+        "oewn-02298522-n",
+        "后勋绶夜蛾"
+      ],
+      "reference": [
+        "oewn-02299264-n",
+        "实夜蛾"
+      ],
+      "priority": 0.464151
+    },
+    {
+      "candidate": [
+        "oewn-12577569-n",
+        "菜豆的一种"
+      ],
+      "reference": [
+        "oewn-07742772-n",
+        "菜豆籽"
+      ],
+      "priority": 0.463905
+    },
+    {
+      "candidate": [
+        "oewn-13287371-n",
+        "研究员基金"
+      ],
+      "reference": [
+        "oewn-08423443-n",
+        "基金会"
+      ],
+      "priority": 0.463636
+    },
+    {
+      "candidate": [
+        "oewn-02163730-n",
+        "短命的东西"
+      ],
+      "reference": [
+        "oewn-02777507-n",
+        "小东西"
+      ],
+      "priority": 0.463333
+    },
+    {
+      "candidate": [
+        "oewn-12810314-n",
+        "卡彭特灌木"
+      ],
+      "reference": [
+        "oewn-13140762-n",
+        "花灌木"
+      ],
+      "priority": 0.462585
+    },
+    {
+      "candidate": [
+        "oewn-02476741-n",
+        "爪哇梭罗人"
+      ],
+      "reference": [
+        "oewn-02475938-n",
+        "直立人"
+      ],
+      "priority": 0.462585
+    },
+    {
+      "candidate": [
+        "oewn-02002421-n",
+        "有爪动物门"
+      ],
+      "reference": [
+        "oewn-02373777-n",
+        "有爪类"
+      ],
+      "priority": 0.462284
+    },
+    {
+      "candidate": [
+        "oewn-15267530-n",
+        "圣神降临周"
+      ],
+      "reference": [
+        "oewn-15189026-n",
+        "星期一"
+      ],
+      "priority": 0.461538
+    },
+    {
+      "candidate": [
+        "oewn-14473638-n",
+        "缺少矿物质"
+      ],
+      "reference": [
+        "oewn-06130720-n",
+        "矿物学"
+      ],
+      "priority": 0.461538
+    },
+    {
+      "candidate": [
+        "oewn-02628481-n",
+        "卡瓦拉马鲛"
+      ],
+      "reference": [
+        "oewn-02626797-n",
+        "马鲛鱼"
+      ],
+      "priority": 0.460976
+    },
+    {
+      "candidate": [
+        "oewn-13391388-n",
+        "评价准备金"
+      ],
+      "reference": [
+        "oewn-13330021-n",
+        "税金"
+      ],
+      "priority": 0.460784
+    },
+    {
+      "candidate": [
+        "oewn-01000456-n",
+        "角度的测量"
+      ],
+      "reference": [
+        "oewn-03741128-n",
+        "测量杆"
+      ],
+      "priority": 0.46069
+    },
+    {
+      "candidate": [
+        "oewn-14298907-n",
+        "砂石性蹄裂"
+      ],
+      "reference": [
+        "oewn-14809999-n",
+        "褐砂石"
+      ],
+      "priority": 0.460377
+    },
+    {
+      "candidate": [
+        "oewn-13988228-n",
+        "普通法婚姻"
+      ],
+      "reference": [
+        "oewn-13837242-n",
+        "婚姻关系"
+      ],
+      "priority": 0.460317
+    },
+    {
+      "candidate": [
+        "oewn-03539956-n",
+        "电动吸尘器"
+      ],
+      "reference": [
+        "oewn-03273701-n",
+        "电动车"
+      ],
+      "priority": 0.46
+    },
+    {
+      "candidate": [
+        "oewn-13891452-n",
+        "双弧形线条"
+      ],
+      "reference": [
+        "oewn-03702999-n",
+        "弧形窗"
+      ],
+      "priority": 0.459701
+    },
+    {
+      "candidate": [
+        "oewn-12810314-n",
+        "卡彭特灌木"
+      ],
+      "reference": [
+        "oewn-13139466-n",
+        "矮灌木"
+      ],
+      "priority": 0.459259
+    },
+    {
+      "candidate": [
+        "oewn-13305379-n",
+        "适当的报酬"
+      ],
+      "reference": [
+        "oewn-13302499-n",
+        "报酬率"
+      ],
+      "priority": 0.459259
+    },
+    {
+      "candidate": [
+        "oewn-13777482-n",
+        "格式化容量"
+      ],
+      "reference": [
+        "oewn-13583336-n",
+        "存储"
+      ],
+      "priority": 0.459016
+    },
+    {
+      "candidate": [
+        "oewn-03011781-n",
+        "猪肉熟食店"
+      ],
+      "reference": [
+        "oewn-03094080-n",
+        "甜食店"
+      ],
+      "priority": 0.459016
+    },
+    {
+      "candidate": [
+        "oewn-15307088-n",
+        "每分钟转数"
+      ],
+      "reference": [
+        "oewn-15232226-n",
+        "下弦月"
+      ],
+      "priority": 0.458333
+    },
+    {
+      "candidate": [
+        "oewn-15217725-n",
+        "天主之母节"
+      ],
+      "reference": [
+        "oewn-15218106-n",
+        "割礼节"
+      ],
+      "priority": 0.457831
+    },
+    {
+      "candidate": [
+        "oewn-13321048-n",
+        "象征性付款"
+      ],
+      "reference": [
+        "oewn-13397064-n",
+        "预付款"
+      ],
+      "priority": 0.457778
+    },
+    {
+      "candidate": [
+        "oewn-12760726-n",
+        "美洲槲寄生"
+      ],
+      "reference": [
+        "oewn-12659725-n",
+        "美洲李"
+      ],
+      "priority": 0.457692
+    },
+    {
+      "candidate": [
+        "oewn-02712124-n",
+        "去象散透镜"
+      ],
+      "reference": [
+        "oewn-03104422-n",
+        "凸透镜"
+      ],
+      "priority": 0.457627
+    },
+    {
+      "candidate": [
+        "oewn-13520596-n",
+        "螺旋性膨胀"
+      ],
+      "reference": [
+        "oewn-13900424-n",
+        "螺旋角"
+      ],
+      "priority": 0.457447
+    },
+    {
+      "candidate": [
+        "oewn-02088998-n",
+        "玩具猎鹬犬"
+      ],
+      "reference": [
+        "oewn-03224065-n",
+        "玩具屋"
+      ],
+      "priority": 0.457143
+    },
+    {
+      "candidate": [
+        "oewn-15218743-n",
+        "圣母升天节"
+      ],
+      "reference": [
+        "oewn-03638632-n",
+        "圣母堂"
+      ],
+      "priority": 0.456652
+    },
+    {
+      "candidate": [
+        "oewn-12577569-n",
+        "菜豆的一种"
+      ],
+      "reference": [
+        "oewn-02185294-n",
+        "菜豆象"
+      ],
+      "priority": 0.456471
+    },
+    {
+      "candidate": [
+        "oewn-14649475-n",
+        "稀土属元素"
+      ],
+      "reference": [
+        "oewn-14866873-n",
+        "气元素"
+      ],
+      "priority": 0.456311
+    },
+    {
+      "candidate": [
+        "oewn-13397599-n",
+        "银行信用卡"
+      ],
+      "reference": [
+        "oewn-13400926-n",
+        "信用证"
+      ],
+      "priority": 0.455758
+    },
+    {
+      "candidate": [
+        "oewn-04495252-n",
+        "胜利纪念品"
+      ],
+      "reference": [
+        "oewn-10802616-n",
+        "胜利者"
+      ],
+      "priority": 0.455556
+    },
+    {
+      "candidate": [
+        "oewn-12709664-n",
+        "芹叶太阳花"
+      ],
+      "reference": [
+        "oewn-07835872-n",
+        "欧芹叶"
+      ],
+      "priority": 0.455556
+    },
+    {
+      "candidate": [
+        "oewn-14317619-n",
+        "闭合性骨折"
+      ],
+      "reference": [
+        "oewn-14593089-n",
+        "杂合性"
+      ],
+      "priority": 0.455263
+    },
+    {
+      "candidate": [
+        "oewn-13282279-n",
+        "未实现收入"
+      ],
+      "reference": [
+        "oewn-13277590-n",
+        "总收入"
+      ],
+      "priority": 0.454857
+    },
+    {
+      "candidate": [
+        "oewn-03226243-n",
+        "防雨工作服"
+      ],
+      "reference": [
+        "oewn-03363854-n",
+        "防雨板"
+      ],
+      "priority": 0.454701
+    },
+    {
+      "candidate": [
+        "oewn-14865940-n",
+        "呼吸的空气"
+      ],
+      "reference": [
+        "oewn-02693129-n",
+        "空气软管"
+      ],
+      "priority": 0.454545
+    },
+    {
+      "candidate": [
+        "oewn-15311128-n",
+        "每分钟字数"
+      ],
+      "reference": [
+        "oewn-13635023-n",
+        "英亩"
+      ],
+      "priority": 0.454545
+    },
+    {
+      "candidate": [
+        "oewn-15216662-n",
+        "耶稣受难节"
+      ],
+      "reference": [
+        "oewn-01032065-n",
+        "守夜"
+      ],
+      "priority": 0.454545
+    },
+    {
+      "candidate": [
+        "oewn-14121940-n",
+        "运动性失语"
+      ],
+      "reference": [
+        "oewn-14121056-n",
+        "失语症"
+      ],
+      "priority": 0.454545
+    },
+    {
+      "candidate": [
+        "oewn-13841041-n",
+        "酒店入住率"
+      ],
+      "reference": [
+        "oewn-02895740-n",
+        "啤酒店"
+      ],
+      "priority": 0.454167
+    },
+    {
+      "candidate": [
+        "oewn-15254671-n",
+        "第三祷告时"
+      ],
+      "reference": [
+        "oewn-15217571-n",
+        "祷告日"
+      ],
+      "priority": 0.454135
+    },
+    {
+      "candidate": [
+        "oewn-02252932-n",
+        "胭脂红昆虫"
+      ],
+      "reference": [
+        "oewn-06081825-n",
+        "昆虫学"
+      ],
+      "priority": 0.454054
+    },
+    {
+      "candidate": [
+        "oewn-03038845-n",
+        "圆形马戏场"
+      ],
+      "reference": [
+        "oewn-03039237-n",
+        "马戏篷"
+      ],
+      "priority": 0.453988
+    },
+    {
+      "candidate": [
+        "oewn-02098541-n",
+        "锡利哈姆犬"
+      ],
+      "reference": [
+        "oewn-02098222-n",
+        "湖区矮犬"
+      ],
+      "priority": 0.453988
+    },
+    {
+      "candidate": [
+        "oewn-14388524-n",
+        "眼中线状物"
+      ],
+      "reference": [
+        "oewn-03301407-n",
+        "盾状物"
+      ],
+      "priority": 0.453731
+    },
+    {
+      "candidate": [
+        "oewn-13053378-n",
+        "肋状皱盘菌"
+      ],
+      "reference": [
+        "oewn-13050520-n",
+        "橙黄网孢盘菌"
+      ],
+      "priority": 0.453674
+    },
+    {
+      "candidate": [
+        "oewn-15310398-n",
+        "每分钟计数"
+      ],
+      "reference": [
+        "oewn-03122997-n",
+        "计数管"
+      ],
+      "priority": 0.453659
+    },
+    {
+      "candidate": [
+        "oewn-13294073-n",
+        "感恩的供品"
+      ],
+      "reference": [
+        "oewn-02701103-n",
+        "施舍盘"
+      ],
+      "priority": 0.453608
+    },
+    {
+      "candidate": [
+        "oewn-02096080-n",
+        "斯塔福德狗"
+      ],
+      "reference": [
+        "oewn-03061826-n",
+        "紧身短上衣"
+      ],
+      "priority": 0.453608
+    },
+    {
+      "candidate": [
+        "oewn-15307088-n",
+        "每分钟转数"
+      ],
+      "reference": [
+        "oewn-15232098-n",
+        "上弦"
+      ],
+      "priority": 0.453608
+    },
+    {
+      "candidate": [
+        "oewn-07678863-n",
+        "牛的臀骨肉"
+      ],
+      "reference": [
+        "oewn-14265038-n",
+        "骨肉瘤"
+      ],
+      "priority": 0.453147
+    },
+    {
+      "candidate": [
+        "oewn-12760726-n",
+        "美洲槲寄生"
+      ],
+      "reference": [
+        "oewn-02450393-n",
+        "美洲獾"
+      ],
+      "priority": 0.45298
+    },
+    {
+      "candidate": [
+        "oewn-14121940-n",
+        "运动性失语"
+      ],
+      "reference": [
+        "oewn-04778150-n",
+        "波动性"
+      ],
+      "priority": 0.452893
+    },
+    {
+      "candidate": [
+        "oewn-03240499-n",
+        "松紧带袋子"
+      ],
+      "reference": [
+        "oewn-03415989-n",
+        "高帮松紧鞋"
+      ],
+      "priority": 0.45283
+    },
+    {
+      "candidate": [
+        "oewn-14552814-n",
+        "外交豁免权"
+      ],
+      "reference": [
+        "oewn-03311152-n",
+        "输出品"
+      ],
+      "priority": 0.452381
+    },
+    {
+      "candidate": [
+        "oewn-02156461-n",
+        "掘土的动物"
+      ],
+      "reference": [
+        "oewn-08010371-n",
+        "动物组"
+      ],
+      "priority": 0.452174
+    },
+    {
+      "candidate": [
+        "oewn-12479055-n",
+        "葡萄麝香兰"
+      ],
+      "reference": [
+        "oewn-04988293-n",
+        "麝香气"
+      ],
+      "priority": 0.451724
+    },
+    {
+      "candidate": [
+        "oewn-13846180-n",
+        "输出输入比"
+      ],
+      "reference": [
+        "oewn-03311152-n",
+        "输出品"
+      ],
+      "priority": 0.451724
+    },
+    {
+      "candidate": [
+        "oewn-02337380-n",
+        "澳洲的窜鼠"
+      ],
+      "reference": [
+        "oewn-02384396-n",
+        "澳洲野马"
+      ],
+      "priority": 0.451613
+    },
+    {
+      "candidate": [
+        "oewn-02306688-n",
+        "玉米天蚕蛾"
+      ],
+      "reference": [
+        "oewn-02305111-n",
+        "大蚕蛾"
+      ],
+      "priority": 0.451351
+    },
+    {
+      "candidate": [
+        "oewn-03011684-n",
+        "烧制木炭炉"
+      ],
+      "reference": [
+        "oewn-03011559-n",
+        "木炭画"
+      ],
+      "priority": 0.450575
+    },
+    {
+      "candidate": [
+        "oewn-13413645-n",
+        "银鹰徽金币"
+      ],
+      "reference": [
+        "oewn-13413959-n",
+        "法寻"
+      ],
+      "priority": 0.45045
+    },
+    {
+      "candidate": [
+        "oewn-02156461-n",
+        "掘土的动物"
+      ],
+      "reference": [
+        "oewn-02078579-n",
+        "鳍足类动物"
+      ],
+      "priority": 0.45
+    },
+    {
+      "candidate": [
+        "oewn-14552814-n",
+        "外交豁免权"
+      ],
+      "reference": [
+        "oewn-10033672-n",
+        "外交官"
+      ],
+      "priority": 0.45
+    },
+    {
+      "candidate": [
+        "oewn-03226346-n",
+        "超小型赛车"
+      ],
+      "reference": [
+        "oewn-02769797-n",
+        "小型钢琴"
+      ],
+      "priority": 0.45
+    },
+    {
+      "candidate": [
+        "oewn-03452975-n",
+        "戈尔迪之结"
+      ],
+      "reference": [
+        "oewn-13619651-n",
+        "古戈尔"
+      ],
+      "priority": 0.449612
+    },
+    {
+      "candidate": [
+        "oewn-14523925-n",
+        "组织的破坏"
+      ],
+      "reference": [
+        "oewn-14782027-n",
+        "骨组织"
+      ],
+      "priority": 0.449558
+    },
+    {
+      "candidate": [
+        "oewn-14388524-n",
+        "眼中线状物"
+      ],
+      "reference": [
+        "oewn-02828000-n",
+        "钟状物"
+      ],
+      "priority": 0.44918
+    },
+    {
+      "candidate": [
+        "oewn-03722426-n",
+        "大型曼陀琳"
+      ],
+      "reference": [
+        "oewn-03722505-n",
+        "曼陀林"
+      ],
+      "priority": 0.44898
+    },
+    {
+      "candidate": [
+        "oewn-02098541-n",
+        "锡利哈姆犬"
+      ],
+      "reference": [
+        "oewn-02098946-n",
+        "澳大利亚㹴"
+      ],
+      "priority": 0.44898
+    },
+    {
+      "candidate": [
+        "oewn-02337380-n",
+        "澳洲的窜鼠"
+      ],
+      "reference": [
+        "oewn-12914554-n",
+        "澳洲茄"
+      ],
+      "priority": 0.448649
+    },
+    {
+      "candidate": [
+        "oewn-00799022-n",
+        "耐力的考验"
+      ],
+      "reference": [
+        "oewn-08426087-n",
+        "远征队"
+      ],
+      "priority": 0.448598
+    },
+    {
+      "candidate": [
+        "oewn-02481506-n",
+        "原康修尔猿"
+      ],
+      "reference": [
+        "oewn-02483486-n",
+        "大猩猩"
+      ],
+      "priority": 0.448
+    },
+    {
+      "candidate": [
+        "oewn-02857998-n",
+        "女式灯笼裤"
+      ],
+      "reference": [
+        "oewn-02545886-n",
+        "灯笼鱼"
+      ],
+      "priority": 0.448
+    },
+    {
+      "candidate": [
+        "oewn-02002421-n",
+        "有爪动物门"
+      ],
+      "reference": [
+        "oewn-14811690-n",
+        "动物脂"
+      ],
+      "priority": 0.447727
+    },
+    {
+      "candidate": [
+        "oewn-15299060-n",
+        "暂时的休息"
+      ],
+      "reference": [
+        "oewn-15162842-n",
+        "休息日"
+      ],
+      "priority": 0.446753
+    },
+    {
+      "candidate": [
+        "oewn-14298907-n",
+        "砂石性蹄裂"
+      ],
+      "reference": [
+        "oewn-14724755-n",
+        "粗砂石"
+      ],
+      "priority": 0.446602
+    },
+    {
+      "candidate": [
+        "oewn-02712124-n",
+        "去象散透镜"
+      ],
+      "reference": [
+        "oewn-03338656-n",
+        "场透镜"
+      ],
+      "priority": 0.446281
+    },
+    {
+      "candidate": [
+        "oewn-12962674-n",
+        "欧洲防风草"
+      ],
+      "reference": [
+        "oewn-03555077-n",
+        "防风灯"
+      ],
+      "priority": 0.445783
+    },
+    {
+      "candidate": [
+        "oewn-15306547-n",
+        "投资回报率"
+      ],
+      "reference": [
+        "oewn-13354252-n",
+        "投资额"
+      ],
+      "priority": 0.44549
+    },
+    {
+      "candidate": [
+        "oewn-13423143-n",
+        "土地留置权"
+      ],
+      "reference": [
+        "oewn-14019309-n",
+        "处置权"
+      ],
+      "priority": 0.44507
+    },
+    {
+      "candidate": [
+        "oewn-02112463-n",
+        "拉雪橇的狗"
+      ],
+      "reference": [
+        "oewn-03701079-n",
+        "仰卧小雪橇"
+      ],
+      "priority": 0.444444
+    },
+    {
+      "candidate": [
+        "oewn-01000456-n",
+        "角度的测量"
+      ],
+      "reference": [
+        "oewn-03131578-n",
+        "颅测量器"
+      ],
+      "priority": 0.444444
+    },
+    {
+      "candidate": [
+        "oewn-13413645-n",
+        "银鹰徽金币"
+      ],
+      "reference": [
+        "oewn-13414150-n",
+        "金路易"
+      ],
+      "priority": 0.444444
+    },
+    {
+      "candidate": [
+        "oewn-06635607-n",
+        "航空邮政的"
+      ],
+      "reference": [
+        "oewn-03716583-n",
+        "邮政列车"
+      ],
+      "priority": 0.443691
+    },
+    {
+      "candidate": [
+        "oewn-02427132-n",
+        "大旋角羚羊"
+      ],
+      "reference": [
+        "oewn-13900424-n",
+        "螺旋角"
+      ],
+      "priority": 0.443478
+    },
+    {
+      "candidate": [
+        "oewn-02263073-n",
+        "啮虫目书虱"
+      ],
+      "reference": [
+        "oewn-02167116-n",
+        "甲虫"
+      ],
+      "priority": 0.443299
+    },
+    {
+      "candidate": [
+        "oewn-03483344-n",
+        "照相雕刻术"
+      ],
+      "reference": [
+        "oewn-02925845-n",
+        "雕刻刀"
+      ],
+      "priority": 0.443243
+    },
+    {
+      "candidate": [
+        "oewn-13656797-n",
+        "放射性单位"
+      ],
+      "reference": [
+        "oewn-14564057-n",
+        "放射防护"
+      ],
+      "priority": 0.443227
+    },
+    {
+      "candidate": [
+        "oewn-03535506-n",
+        "等面积投影"
+      ],
+      "reference": [
+        "oewn-03725934-n",
+        "地图投影"
+      ],
+      "priority": 0.442934
+    },
+    {
+      "candidate": [
+        "oewn-14318750-n",
+        "裂开的状态"
+      ],
+      "reference": [
+        "oewn-14025764-n",
+        "平衡状态"
+      ],
+      "priority": 0.442828
+    },
+    {
+      "candidate": [
+        "oewn-13105239-n",
+        "无脉管生物"
+      ],
+      "reference": [
+        "oewn-06056059-n",
+        "脉管学"
+      ],
+      "priority": 0.442767
+    },
+    {
+      "candidate": [
+        "oewn-13958433-n",
+        "无隐私状态"
+      ],
+      "reference": [
+        "oewn-14025764-n",
+        "平衡状态"
+      ],
+      "priority": 0.442512
+    },
+    {
+      "candidate": [
+        "oewn-02102364-n",
+        "纽芬兰拾獚"
+      ],
+      "reference": [
+        "oewn-02126569-n",
+        "缅甸猫"
+      ],
+      "priority": 0.44186
+    },
+    {
+      "candidate": [
+        "oewn-13840948-n",
+        "病床住用率"
+      ],
+      "reference": [
+        "oewn-02703861-n",
+        "救生车"
+      ],
+      "priority": 0.441558
+    },
+    {
+      "candidate": [
+        "oewn-15219574-n",
+        "圣约瑟夫日"
+      ],
+      "reference": [
+        "oewn-15218106-n",
+        "割礼节"
+      ],
+      "priority": 0.441315
+    },
+    {
+      "candidate": [
+        "oewn-14865940-n",
+        "呼吸的空气"
+      ],
+      "reference": [
+        "oewn-14392813-n",
+        "呼吸暂停"
+      ],
+      "priority": 0.44127
+    },
+    {
+      "candidate": [
+        "oewn-15306289-n",
+        "桡动脉脉搏"
+      ],
+      "reference": [
+        "oewn-14282264-n",
+        "动脉周炎"
+      ],
+      "priority": 0.440949
+    },
+    {
+      "candidate": [
+        "oewn-14318750-n",
+        "裂开的状态"
+      ],
+      "reference": [
+        "oewn-13985834-n",
+        "死亡状态"
+      ],
+      "priority": 0.440889
+    },
+    {
+      "candidate": [
+        "oewn-13124509-n",
+        "树木状植物"
+      ],
+      "reference": [
+        "oewn-02736080-n",
+        "树木园"
+      ],
+      "priority": 0.440741
+    },
+    {
+      "candidate": [
+        "oewn-03591044-n",
+        "烫过的衣服"
+      ],
+      "reference": [
+        "oewn-03461130-n",
+        "灰色衣服"
+      ],
+      "priority": 0.440662
+    },
+    {
+      "candidate": [
+        "oewn-13124509-n",
+        "树木状植物"
+      ],
+      "reference": [
+        "oewn-00919445-n",
+        "树木栽培"
+      ],
+      "priority": 0.440556
+    },
+    {
+      "candidate": [
+        "oewn-07645306-n",
+        "苹果馅蛋糕"
+      ],
+      "reference": [
+        "oewn-07647849-n",
+        "天使蛋糕"
+      ],
+      "priority": 0.440556
+    },
+    {
+      "candidate": [
+        "oewn-06123958-n",
+        "空气动力学"
+      ],
+      "reference": [
+        "oewn-06107201-n",
+        "天体力学"
+      ],
+      "priority": 0.440404
+    },
+    {
+      "candidate": [
+        "oewn-13321048-n",
+        "象征性付款"
+      ],
+      "reference": [
+        "oewn-13322737-n",
+        "分期付款"
+      ],
+      "priority": 0.440301
+    },
+    {
+      "candidate": [
+        "oewn-03196245-n",
+        "衬衫的胸襟"
+      ],
+      "reference": [
+        "oewn-03243582-n",
+        "晚礼服衬衫"
+      ],
+      "priority": 0.440252
+    },
+    {
+      "candidate": [
+        "oewn-15270193-n",
+        "极小的瞬间"
+      ],
+      "reference": [
+        "oewn-11522915-n",
+        "阵雨"
+      ],
+      "priority": 0.44
+    },
+    {
+      "candidate": [
+        "oewn-14539858-n",
+        "贫困的区域"
+      ],
+      "reference": [
+        "oewn-13314269-n",
+        "贫困线"
+      ],
+      "priority": 0.44
+    },
+    {
+      "candidate": [
+        "oewn-02383913-n",
+        "灰兔褐色马"
+      ],
+      "reference": [
+        "oewn-14867810-n",
+        "褐色颜料"
+      ],
+      "priority": 0.439556
+    },
+    {
+      "candidate": [
+        "oewn-03226346-n",
+        "超小型赛车"
+      ],
+      "reference": [
+        "oewn-00361427-n",
+        "小型化"
+      ],
+      "priority": 0.439344
+    },
+    {
+      "candidate": [
+        "oewn-03539956-n",
+        "电动吸尘器"
+      ],
+      "reference": [
+        "oewn-03795479-n",
+        "电动机"
+      ],
+      "priority": 0.439286
+    },
+    {
+      "candidate": [
+        "oewn-13749057-n",
+        "英国热单位"
+      ],
+      "reference": [
+        "oewn-13733091-n",
+        "痛单位"
+      ],
+      "priority": 0.43913
+    },
+    {
+      "candidate": [
+        "oewn-03163997-n",
+        "银板照相法"
+      ],
+      "reference": [
+        "oewn-02636307-n",
+        "银板鱼"
+      ],
+      "priority": 0.438974
+    },
+    {
+      "candidate": [
+        "oewn-13206032-n",
+        "硬羊齿植物"
+      ],
+      "reference": [
+        "oewn-02323822-n",
+        "海羊齿"
+      ],
+      "priority": 0.43871
+    },
+    {
+      "candidate": [
+        "oewn-13520596-n",
+        "螺旋性膨胀"
+      ],
+      "reference": [
+        "oewn-03070033-n",
+        "螺旋管"
+      ],
+      "priority": 0.438621
+    },
+    {
+      "candidate": [
+        "oewn-02156461-n",
+        "掘土的动物"
+      ],
+      "reference": [
+        "oewn-01770302-n",
+        "节肢动物"
+      ],
+      "priority": 0.438413
+    },
+    {
+      "candidate": [
+        "oewn-13321048-n",
+        "象征性付款"
+      ],
+      "reference": [
+        "oewn-13302298-n",
+        "定期付款"
+      ],
+      "priority": 0.438314
+    },
+    {
+      "candidate": [
+        "oewn-12599664-n",
+        "豇豆的果实"
+      ],
+      "reference": [
+        "oewn-02199548-n",
+        "苹果实蝇"
+      ],
+      "priority": 0.437908
+    },
+    {
+      "candidate": [
+        "oewn-13861319-n",
+        "监护者义务"
+      ],
+      "reference": [
+        "oewn-10786688-n",
+        "被监护人"
+      ],
+      "priority": 0.437825
+    },
+    {
+      "candidate": [
+        "oewn-13035639-n",
+        "肥脚环柄菇"
+      ],
+      "reference": [
+        "oewn-13040595-n",
+        "灰光柄菇"
+      ],
+      "priority": 0.437825
+    },
+    {
+      "candidate": [
+        "oewn-03535506-n",
+        "等面积投影"
+      ],
+      "reference": [
+        "oewn-03094893-n",
+        "正形投影"
+      ],
+      "priority": 0.437718
+    },
+    {
+      "candidate": [
+        "oewn-02969824-n",
+        "行李传送带"
+      ],
+      "reference": [
+        "oewn-03492616-n",
+        "手提行李"
+      ],
+      "priority": 0.437607
+    },
+    {
+      "candidate": [
+        "oewn-13294073-n",
+        "感恩的供品"
+      ],
+      "reference": [
+        "oewn-15225951-n",
+        "感恩节"
+      ],
+      "priority": 0.436735
+    },
+    {
+      "candidate": [
+        "oewn-13035169-n",
+        "美洲环柄菇"
+      ],
+      "reference": [
+        "oewn-13040595-n",
+        "灰光柄菇"
+      ],
+      "priority": 0.436637
+    },
+    {
+      "candidate": [
+        "oewn-14016515-n",
+        "地方选择权"
+      ],
+      "reference": [
+        "oewn-13335958-n",
+        "地方税"
+      ],
+      "priority": 0.436111
+    },
+    {
+      "candidate": [
+        "oewn-13284156-n",
+        "长嗣继承权"
+      ],
+      "reference": [
+        "oewn-13283812-n",
+        "继承财产"
+      ],
+      "priority": 0.436029
+    },
+    {
+      "candidate": [
+        "oewn-14563920-n",
+        "罗马的和平"
+      ],
+      "reference": [
+        "oewn-07959922-n",
+        "古代人"
+      ],
+      "priority": 0.436019
+    },
+    {
+      "candidate": [
+        "oewn-02002421-n",
+        "有爪动物门"
+      ],
+      "reference": [
+        "oewn-06092831-n",
+        "动物学"
+      ],
+      "priority": 0.435979
+    },
+    {
+      "candidate": [
+        "oewn-13053378-n",
+        "肋状皱盘菌"
+      ],
+      "reference": [
+        "oewn-13005459-n",
+        "肉盘菌"
+      ],
+      "priority": 0.435798
+    },
+    {
+      "candidate": [
+        "oewn-02099950-n",
+        "苏格兰种狗"
+      ],
+      "reference": [
+        "oewn-02087513-n",
+        "杂种狗"
+      ],
+      "priority": 0.435772
+    },
+    {
+      "candidate": [
+        "oewn-08568030-n",
+        "大主教之职"
+      ],
+      "reference": [
+        "oewn-14539418-n",
+        "教省"
+      ],
+      "priority": 0.435754
+    },
+    {
+      "candidate": [
+        "oewn-02035695-n",
+        "短喙半蹼鹬"
+      ],
+      "reference": [
+        "oewn-02041120-n",
+        "威尔逊瓣蹼鹬"
+      ],
+      "priority": 0.435644
+    },
+    {
+      "candidate": [
+        "oewn-00791866-n",
+        "收购的企图"
+      ],
+      "reference": [
+        "oewn-00792608-n",
+        "善意收购"
+      ],
+      "priority": 0.435556
+    },
+    {
+      "candidate": [
+        "oewn-13375784-n",
+        "可操作资本"
+      ],
+      "reference": [
+        "oewn-13333351-n",
+        "资本税"
+      ],
+      "priority": 0.435556
+    },
+    {
+      "candidate": [
+        "oewn-13206032-n",
+        "硬羊齿植物"
+      ],
+      "reference": [
+        "oewn-13187236-n",
+        "蕨类植物"
+      ],
+      "priority": 0.435556
+    },
+    {
+      "candidate": [
+        "oewn-14388524-n",
+        "眼中线状物"
+      ],
+      "reference": [
+        "oewn-13179410-n",
+        "线状叶"
+      ],
+      "priority": 0.434951
+    },
+    {
+      "candidate": [
+        "oewn-13801119-n",
+        "收割的宽度"
+      ],
+      "reference": [
+        "oewn-03502017-n",
+        "收割机"
+      ],
+      "priority": 0.434921
+    },
+    {
+      "candidate": [
+        "oewn-08568030-n",
+        "大主教之职"
+      ],
+      "reference": [
+        "oewn-00590254-n",
+        "代理人之职"
+      ],
+      "priority": 0.434783
+    },
+    {
+      "candidate": [
+        "oewn-14523537-n",
+        "蓬乱的头发"
+      ],
+      "reference": [
+        "oewn-00360648-n",
+        "理发"
+      ],
+      "priority": 0.434783
+    },
+    {
+      "candidate": [
+        "oewn-14523537-n",
+        "蓬乱的头发"
+      ],
+      "reference": [
+        "oewn-05265220-n",
+        "卷发"
+      ],
+      "priority": 0.434783
+    },
+    {
+      "candidate": [
+        "oewn-03364131-n",
+        "闪光灯电池"
+      ],
+      "reference": [
+        "oewn-03671564-n",
+        "电灯电路"
+      ],
+      "priority": 0.434127
+    },
+    {
+      "candidate": [
+        "oewn-15304320-n",
+        "通货膨胀率"
+      ],
+      "reference": [
+        "oewn-14087115-n",
+        "膨胀延伸"
+      ],
+      "priority": 0.433987
+    },
+    {
+      "candidate": [
+        "oewn-13291929-n",
+        "政治性捐款"
+      ],
+      "reference": [
+        "oewn-14538946-n",
+        "政治舞台"
+      ],
+      "priority": 0.433522
+    },
+    {
+      "candidate": [
+        "oewn-00802486-n",
+        "失败的事业"
+      ],
+      "reference": [
+        "oewn-06620162-n",
+        "荒谬的事"
+      ],
+      "priority": 0.433333
+    },
+    {
+      "candidate": [
+        "oewn-02454206-n",
+        "虚构的动物"
+      ],
+      "reference": [
+        "oewn-08010371-n",
+        "动物组"
+      ],
+      "priority": 0.433333
+    },
+    {
+      "candidate": [
+        "oewn-13331880-n",
+        "商业减免税"
+      ],
+      "reference": [
+        "oewn-13859040-n",
+        "商业关系"
+      ],
+      "priority": 0.432975
+    },
+    {
+      "candidate": [
+        "oewn-13749057-n",
+        "英国热单位"
+      ],
+      "reference": [
+        "oewn-13738983-n",
+        "药剂单位"
+      ],
+      "priority": 0.432776
+    },
+    {
+      "candidate": [
+        "oewn-13105239-n",
+        "无脉管生物"
+      ],
+      "reference": [
+        "oewn-06047178-n",
+        "生物学"
+      ],
+      "priority": 0.432727
+    },
+    {
+      "candidate": [
+        "oewn-15216662-n",
+        "耶稣受难节"
+      ],
+      "reference": [
+        "oewn-15216422-n",
+        "复活节季"
+      ],
+      "priority": 0.432432
+    },
+    {
+      "candidate": [
+        "oewn-13423702-n",
+        "税款留置权"
+      ],
+      "reference": [
+        "oewn-14019309-n",
+        "处置权"
+      ],
+      "priority": 0.432353
+    },
+    {
+      "candidate": [
+        "oewn-15217887-n",
+        "耶稣升天节"
+      ],
+      "reference": [
+        "oewn-15217571-n",
+        "祷告日"
+      ],
+      "priority": 0.432161
+    },
+    {
+      "candidate": [
+        "oewn-13356823-n",
+        "无面值股票"
+      ],
+      "reference": [
+        "oewn-13263137-n",
+        "股票期权"
+      ],
+      "priority": 0.432099
+    },
+    {
+      "candidate": [
+        "oewn-13425707-n",
+        "成本分类账"
+      ],
+      "reference": [
+        "oewn-13323797-n",
+        "生产成本"
+      ],
+      "priority": 0.431891
+    },
+    {
+      "candidate": [
+        "oewn-13388085-n",
+        "聚藏的钱财"
+      ],
+      "reference": [
+        "oewn-13434189-n",
+        "少量的钱"
+      ],
+      "priority": 0.431746
+    },
+    {
+      "candidate": [
+        "oewn-04495252-n",
+        "胜利纪念品"
+      ],
+      "reference": [
+        "oewn-03749393-n",
+        "纪念碑"
+      ],
+      "priority": 0.431461
+    },
+    {
+      "candidate": [
+        "oewn-02859205-n",
+        "蓝色的衣服"
+      ],
+      "reference": [
+        "oewn-02859293-n",
+        "蓝色筹码"
+      ],
+      "priority": 0.431027
+    },
+    {
+      "candidate": [
+        "oewn-15210125-n",
+        "流动的圣节"
+      ],
+      "reference": [
+        "oewn-06582696-n",
+        "活动的程序"
+      ],
+      "priority": 0.430769
+    },
+    {
+      "candidate": [
+        "oewn-03591044-n",
+        "烫过的衣服"
+      ],
+      "reference": [
+        "oewn-03409064-n",
+        "毛皮衣服"
+      ],
+      "priority": 0.430556
+    },
+    {
+      "candidate": [
+        "oewn-14406849-n",
+        "电脑恐惧症"
+      ],
+      "reference": [
+        "oewn-14408007-n",
+        "死亡恐惧"
+      ],
+      "priority": 0.430556
+    },
+    {
+      "candidate": [
+        "oewn-02102081-n",
+        "卷毛寻猎犬"
+      ],
+      "reference": [
+        "oewn-02088434-n",
+        "日本猎犬"
+      ],
+      "priority": 0.429782
+    },
+    {
+      "candidate": [
+        "oewn-01000456-n",
+        "角度的测量"
+      ],
+      "reference": [
+        "oewn-06106207-n",
+        "天体测量学"
+      ],
+      "priority": 0.42963
+    },
+    {
+      "candidate": [
+        "oewn-03226346-n",
+        "超小型赛车"
+      ],
+      "reference": [
+        "oewn-04043919-n",
+        "竞速赛车"
+      ],
+      "priority": 0.42963
+    },
+    {
+      "candidate": [
+        "oewn-02454206-n",
+        "虚构的动物"
+      ],
+      "reference": [
+        "oewn-14811690-n",
+        "动物脂"
+      ],
+      "priority": 0.429474
+    },
+    {
+      "candidate": [
+        "oewn-13356823-n",
+        "无面值股票"
+      ],
+      "reference": [
+        "oewn-13429429-n",
+        "股票股息"
+      ],
+      "priority": 0.429402
+    },
+    {
+      "candidate": [
+        "oewn-03399652-n",
+        "法式弯后跟"
+      ],
+      "reference": [
+        "oewn-03516570-n",
+        "鞋后跟"
+      ],
+      "priority": 0.429333
+    },
+    {
+      "candidate": [
+        "oewn-13436720-n",
+        "旅馆订菜单"
+      ],
+      "reference": [
+        "oewn-03548040-n",
+        "旅馆客房"
+      ],
+      "priority": 0.42924
+    },
+    {
+      "candidate": [
+        "oewn-14563920-n",
+        "罗马的和平"
+      ],
+      "reference": [
+        "oewn-15318470-n",
+        "和平时期"
+      ],
+      "priority": 0.429156
+    },
+    {
+      "candidate": [
+        "oewn-02002421-n",
+        "有爪动物门"
+      ],
+      "reference": [
+        "oewn-08010371-n",
+        "动物组"
+      ],
+      "priority": 0.429091
+    },
+    {
+      "candidate": [
+        "oewn-02337380-n",
+        "澳洲的窜鼠"
+      ],
+      "reference": [
+        "oewn-12612112-n",
+        "澳洲蒲葵"
+      ],
+      "priority": 0.429025
+    },
+    {
+      "candidate": [
+        "oewn-12599664-n",
+        "豇豆的果实"
+      ],
+      "reference": [
+        "oewn-12599786-n",
+        "长豇豆"
+      ],
+      "priority": 0.428571
+    },
+    {
+      "candidate": [
+        "oewn-00791866-n",
+        "收购的企图"
+      ],
+      "reference": [
+        "oewn-00792478-n",
+        "恶意收购"
+      ],
+      "priority": 0.428283
+    },
+    {
+      "candidate": [
+        "oewn-15310840-n",
+        "婴儿死亡率"
+      ],
+      "reference": [
+        "oewn-14408007-n",
+        "死亡恐惧"
+      ],
+      "priority": 0.428283
+    },
+    {
+      "candidate": [
+        "oewn-15307088-n",
+        "每分钟转数"
+      ],
+      "reference": [
+        "oewn-13658468-n",
+        "安培分钟"
+      ],
+      "priority": 0.428283
+    },
+    {
+      "candidate": [
+        "oewn-13569553-n",
+        "通货再膨胀"
+      ],
+      "reference": [
+        "oewn-13609828-n",
+        "膨胀系数"
+      ],
+      "priority": 0.428283
+    },
+    {
+      "candidate": [
+        "oewn-13105239-n",
+        "无脉管生物"
+      ],
+      "reference": [
+        "oewn-08516532-n",
+        "生物圈"
+      ],
+      "priority": 0.428235
+    },
+    {
+      "candidate": [
+        "oewn-13520596-n",
+        "螺旋性膨胀"
+      ],
+      "reference": [
+        "oewn-13609828-n",
+        "膨胀系数"
+      ],
+      "priority": 0.427628
+    },
+    {
+      "candidate": [
+        "oewn-15297015-n",
+        "耽搁的时间"
+      ],
+      "reference": [
+        "oewn-15205381-n",
+        "时间点"
+      ],
+      "priority": 0.427586
+    },
+    {
+      "candidate": [
+        "oewn-14552814-n",
+        "外交豁免权"
+      ],
+      "reference": [
+        "oewn-03208643-n",
+        "外交邮袋"
+      ],
+      "priority": 0.427304
+    },
+    {
+      "candidate": [
+        "oewn-13263382-n",
+        "卖出选择权"
+      ],
+      "reference": [
+        "oewn-04176498-n",
+        "选择开关"
+      ],
+      "priority": 0.427197
+    },
+    {
+      "candidate": [
+        "oewn-12479055-n",
+        "葡萄麝香兰"
+      ],
+      "reference": [
+        "oewn-07776129-n",
+        "麝香葡萄"
+      ],
+      "priority": 0.4271
+    },
+    {
+      "candidate": [
+        "oewn-02427132-n",
+        "大旋角羚羊"
+      ],
+      "reference": [
+        "oewn-02432102-n",
+        "叉角羚"
+      ],
+      "priority": 0.426923
+    },
+    {
+      "candidate": [
+        "oewn-12747117-n",
+        "板球拍柳木"
+      ],
+      "reference": [
+        "oewn-02775705-n",
+        "羽毛球拍"
+      ],
+      "priority": 0.426742
+    },
+    {
+      "candidate": [
+        "oewn-13294073-n",
+        "感恩的供品"
+      ],
+      "reference": [
+        "oewn-07087487-n",
+        "古语"
+      ],
+      "priority": 0.426667
+    },
+    {
+      "candidate": [
+        "oewn-13124509-n",
+        "树木状植物"
+      ],
+      "reference": [
+        "oewn-06084278-n",
+        "古树木学"
+      ],
+      "priority": 0.426389
+    },
+    {
+      "candidate": [
+        "oewn-15304947-n",
+        "每小时公里"
+      ],
+      "reference": [
+        "oewn-13646496-n",
+        "立方公里"
+      ],
+      "priority": 0.426287
+    },
+    {
+      "candidate": [
+        "oewn-03722426-n",
+        "大型曼陀琳"
+      ],
+      "reference": [
+        "oewn-03600602-n",
+        "大型酒瓶"
+      ],
+      "priority": 0.426144
+    },
+    {
+      "candidate": [
+        "oewn-02454206-n",
+        "虚构的动物"
+      ],
+      "reference": [
+        "oewn-06092831-n",
+        "动物学"
+      ],
+      "priority": 0.425926
+    },
+    {
+      "candidate": [
+        "oewn-13988228-n",
+        "普通法婚姻"
+      ],
+      "reference": [
+        "oewn-13989870-n",
+        "开放婚姻"
+      ],
+      "priority": 0.425367
+    },
+    {
+      "candidate": [
+        "oewn-12778690-n",
+        "矮光滑冬青"
+      ],
+      "reference": [
+        "oewn-12778063-n",
+        "美洲冬青"
+      ],
+      "priority": 0.425017
+    },
+    {
+      "candidate": [
+        "oewn-13288839-n",
+        "受训者津贴"
+      ],
+      "reference": [
+        "oewn-13301919-n",
+        "罢工津贴"
+      ],
+      "priority": 0.424786
+    },
+    {
+      "candidate": [
+        "oewn-13425707-n",
+        "成本分类账"
+      ],
+      "reference": [
+        "oewn-00353604-n",
+        "降低成本"
+      ],
+      "priority": 0.424521
+    },
+    {
+      "candidate": [
+        "oewn-14649475-n",
+        "稀土属元素"
+      ],
+      "reference": [
+        "oewn-14648369-n",
+        "超铀元素"
+      ],
+      "priority": 0.424455
+    },
+    {
+      "candidate": [
+        "oewn-13375784-n",
+        "可操作资本"
+      ],
+      "reference": [
+        "oewn-13299298-n",
+        "资本支出"
+      ],
+      "priority": 0.424373
+    },
+    {
+      "candidate": [
+        "oewn-03729144-n",
+        "铁路调车场"
+      ],
+      "reference": [
+        "oewn-03664448-n",
+        "铁路道口"
+      ],
+      "priority": 0.424345
+    },
+    {
+      "candidate": [
+        "oewn-15297015-n",
+        "耽搁的时间"
+      ],
+      "reference": [
+        "oewn-15267766-n",
+        "长时间"
+      ],
+      "priority": 0.424242
+    },
+    {
+      "candidate": [
+        "oewn-13988398-n",
+        "同部族婚姻"
+      ],
+      "reference": [
+        "oewn-13988864-n",
+        "权宜婚姻"
+      ],
+      "priority": 0.424024
+    },
+    {
+      "candidate": [
+        "oewn-13288839-n",
+        "受训者津贴"
+      ],
+      "reference": [
+        "oewn-13318873-n",
+        "患病津贴"
+      ],
+      "priority": 0.423773
+    },
+    {
+      "candidate": [
+        "oewn-13282279-n",
+        "未实现收入"
+      ],
+      "reference": [
+        "oewn-13280258-n",
+        "个人收入"
+      ],
+      "priority": 0.42348
+    },
+    {
+      "candidate": [
+        "oewn-13357219-n",
+        "累积优先股"
+      ],
+      "reference": [
+        "oewn-13364789-n",
+        "累积赌注"
+      ],
+      "priority": 0.423297
+    },
+    {
+      "candidate": [
+        "oewn-13443718-n",
+        "日常零用钱"
+      ],
+      "reference": [
+        "oewn-13280098-n",
+        "现金流"
+      ],
+      "priority": 0.423077
+    },
+    {
+      "candidate": [
+        "oewn-15304320-n",
+        "通货膨胀率"
+      ],
+      "reference": [
+        "oewn-13609828-n",
+        "膨胀系数"
+      ],
+      "priority": 0.422541
+    },
+    {
+      "candidate": [
+        "oewn-15270946-n",
+        "最适当时机"
+      ],
+      "reference": [
+        "oewn-15299849-n",
+        "租期"
+      ],
+      "priority": 0.422535
+    },
+    {
+      "candidate": [
+        "oewn-13812061-n",
+        "指数表达式"
+      ],
+      "reference": [
+        "oewn-13811963-n",
+        "指数曲线"
+      ],
+      "priority": 0.422222
+    },
+    {
+      "candidate": [
+        "oewn-15015777-n",
+        "橙黄色染料"
+      ],
+      "reference": [
+        "oewn-14779164-n",
+        "苯胺染料"
+      ],
+      "priority": 0.422222
+    },
+    {
+      "candidate": [
+        "oewn-02997543-n",
+        "活动防浪板"
+      ],
+      "reference": [
+        "oewn-03324521-n",
+        "活动假牙"
+      ],
+      "priority": 0.422222
+    },
+    {
+      "candidate": [
+        "oewn-14523537-n",
+        "蓬乱的头发"
+      ],
+      "reference": [
+        "oewn-13496408-n",
+        "头发脱落"
+      ],
+      "priority": 0.422222
+    },
+    {
+      "candidate": [
+        "oewn-13397599-n",
+        "银行信用卡"
+      ],
+      "reference": [
+        "oewn-13404612-n",
+        "银行本票"
+      ],
+      "priority": 0.422222
+    },
+    {
+      "candidate": [
+        "oewn-13244486-n",
+        "地刷子石松"
+      ],
+      "reference": [
+        "oewn-13244741-n",
+        "狐尾石松"
+      ],
+      "priority": 0.421721
+    },
+    {
+      "candidate": [
+        "oewn-08851439-n",
+        "澳大利亚州"
+      ],
+      "reference": [
+        "oewn-02211763-n",
+        "意大利蜂"
+      ],
+      "priority": 0.421611
+    },
+    {
+      "candidate": [
+        "oewn-14865940-n",
+        "呼吸的空气"
+      ],
+      "reference": [
+        "oewn-14866548-n",
+        "压缩空气"
+      ],
+      "priority": 0.421575
+    },
+    {
+      "candidate": [
+        "oewn-13316206-n",
+        "受益人年金"
+      ],
+      "reference": [
+        "oewn-13316048-n",
+        "普通年金"
+      ],
+      "priority": 0.42149
+    },
+    {
+      "candidate": [
+        "oewn-02156461-n",
+        "掘土的动物"
+      ],
+      "reference": [
+        "oewn-02065083-n",
+        "鲸目动物"
+      ],
+      "priority": 0.421053
+    },
+    {
+      "candidate": [
+        "oewn-12789979-n",
+        "红花娑罗果"
+      ],
+      "reference": [
+        "oewn-12819670-n",
+        "红花矾根"
+      ],
+      "priority": 0.420915
+    },
+    {
+      "candidate": [
+        "oewn-03163997-n",
+        "银板照相法"
+      ],
+      "reference": [
+        "oewn-13566585-n",
+        "射线照相"
+      ],
+      "priority": 0.420707
+    },
+    {
+      "candidate": [
+        "oewn-13594702-n",
+        "视频数字化"
+      ],
+      "reference": [
+        "oewn-03202021-n",
+        "数字表"
+      ],
+      "priority": 0.42069
+    },
+    {
+      "candidate": [
+        "oewn-15310840-n",
+        "婴儿死亡率"
+      ],
+      "reference": [
+        "oewn-13985834-n",
+        "死亡状态"
+      ],
+      "priority": 0.420672
+    },
+    {
+      "candidate": [
+        "oewn-12686420-n",
+        "砧草拉拉藤"
+      ],
+      "reference": [
+        "oewn-12848030-n",
+        "茑萝"
+      ],
+      "priority": 0.420601
+    },
+    {
+      "candidate": [
+        "oewn-02543888-n",
+        "细鳞胡瓜鱼"
+      ],
+      "reference": [
+        "oewn-02584113-n",
+        "细鳞圆鲹"
+      ],
+      "priority": 0.420596
+    },
+    {
+      "candidate": [
+        "oewn-14563920-n",
+        "罗马的和平"
+      ],
+      "reference": [
+        "oewn-13677032-n",
+        "罗马英里"
+      ],
+      "priority": 0.420261
+    },
+    {
+      "candidate": [
+        "oewn-05833569-n",
+        "确认的事物"
+      ],
+      "reference": [
+        "oewn-05863039-n",
+        "绝对事物"
+      ],
+      "priority": 0.420202
+    },
+    {
+      "candidate": [
+        "oewn-13282279-n",
+        "未实现收入"
+      ],
+      "reference": [
+        "oewn-13280991-n",
+        "租金收入"
+      ],
+      "priority": 0.420072
+    },
+    {
+      "candidate": [
+        "oewn-13328392-n",
+        "资产持有费"
+      ],
+      "reference": [
+        "oewn-13374171-n",
+        "有形资产"
+      ],
+      "priority": 0.420072
+    },
+    {
+      "candidate": [
+        "oewn-13315426-n",
+        "牧师的俸禄"
+      ],
+      "reference": [
+        "oewn-03724474-n",
+        "牧师住宅"
+      ],
+      "priority": 0.419841
+    },
+    {
+      "candidate": [
+        "oewn-13316206-n",
+        "受益人年金"
+      ],
+      "reference": [
+        "oewn-13315786-n",
+        "期初年金"
+      ],
+      "priority": 0.419385
+    },
+    {
+      "candidate": [
+        "oewn-13425707-n",
+        "成本分类账"
+      ],
+      "reference": [
+        "oewn-13356023-n",
+        "分类股票"
+      ],
+      "priority": 0.41897
+    },
+    {
+      "candidate": [
+        "oewn-13738791-n",
+        "金衡制单位"
+      ],
+      "reference": [
+        "oewn-13598747-n",
+        "度量衡制"
+      ],
+      "priority": 0.418922
+    },
+    {
+      "candidate": [
+        "oewn-03019710-n",
+        "明暗对照法"
+      ],
+      "reference": [
+        "oewn-13822479-n",
+        "对照关系"
+      ],
+      "priority": 0.418847
+    },
+    {
+      "candidate": [
+        "oewn-13322522-n",
+        "图书馆罚款"
+      ],
+      "reference": [
+        "oewn-02874675-n",
+        "流动图书车"
+      ],
+      "priority": 0.418605
+    },
+    {
+      "candidate": [
+        "oewn-02389505-n",
+        "拖货车的马"
+      ],
+      "reference": [
+        "oewn-04527465-n",
+        "厢式货车"
+      ],
+      "priority": 0.418413
+    },
+    {
+      "candidate": [
+        "oewn-06709754-n",
+        "登台读经文"
+      ],
+      "reference": [
+        "oewn-15222137-n",
+        "诵经节"
+      ],
+      "priority": 0.41841
+    },
+    {
+      "candidate": [
+        "oewn-13841041-n",
+        "酒店入住率"
+      ],
+      "reference": [
+        "oewn-02699024-n",
+        "麦芽酒店"
+      ],
+      "priority": 0.418301
+    },
+    {
+      "candidate": [
+        "oewn-02112463-n",
+        "拉雪橇的狗"
+      ],
+      "reference": [
+        "oewn-04244041-n",
+        "雪橇用铃"
+      ],
+      "priority": 0.418056
+    },
+    {
+      "candidate": [
+        "oewn-13569553-n",
+        "通货再膨胀"
+      ],
+      "reference": [
+        "oewn-07442551-n",
+        "突减"
+      ],
+      "priority": 0.41791
+    },
+    {
+      "candidate": [
+        "oewn-13845695-n",
+        "赌注的比率"
+      ],
+      "reference": [
+        "oewn-13390647-n",
+        "全部赌注"
+      ],
+      "priority": 0.417691
+    },
+    {
+      "candidate": [
+        "oewn-13840948-n",
+        "病床住用率"
+      ],
+      "reference": [
+        "oewn-02949964-n",
+        "拖挂房车"
+      ],
+      "priority": 0.417582
+    },
+    {
+      "candidate": [
+        "oewn-13328392-n",
+        "资产持有费"
+      ],
+      "reference": [
+        "oewn-13354062-n",
+        "速动资产"
+      ],
+      "priority": 0.417527
+    },
+    {
+      "candidate": [
+        "oewn-15218743-n",
+        "圣母升天节"
+      ],
+      "reference": [
+        "oewn-09782772-n",
+        "侍僧"
+      ],
+      "priority": 0.417526
+    },
+    {
+      "candidate": [
+        "oewn-14444989-n",
+        "紧密的结合"
+      ],
+      "reference": [
+        "oewn-03233670-n",
+        "鸽尾结合"
+      ],
+      "priority": 0.41746
+    },
+    {
+      "candidate": [
+        "oewn-13777482-n",
+        "格式化容量"
+      ],
+      "reference": [
+        "oewn-13777193-n",
+        "最大容量"
+      ],
+      "priority": 0.417411
+    },
+    {
+      "candidate": [
+        "oewn-03206213-n",
+        "吃饭的铃声"
+      ],
+      "reference": [
+        "oewn-15190684-n",
+        "吃饭时间"
+      ],
+      "priority": 0.417374
+    },
+    {
+      "candidate": [
+        "oewn-05833569-n",
+        "确认的事物"
+      ],
+      "reference": [
+        "oewn-13805633-n",
+        "相反事物"
+      ],
+      "priority": 0.417247
+    },
+    {
+      "candidate": [
+        "oewn-12819226-n",
+        "紫叶珊瑚钟"
+      ],
+      "reference": [
+        "oewn-12548243-n",
+        "珊瑚刺桐"
+      ],
+      "priority": 0.417094
+    },
+    {
+      "candidate": [
+        "oewn-12469205-n",
+        "犹他州州花"
+      ],
+      "reference": [
+        "oewn-12468396-n",
+        "沙漠蝴蝶百合"
+      ],
+      "priority": 0.416887
+    },
+    {
+      "candidate": [
+        "oewn-03483344-n",
+        "照相雕刻术"
+      ],
+      "reference": [
+        "oewn-03460299-n",
+        "雕刻工具"
+      ],
+      "priority": 0.416667
+    },
+    {
+      "candidate": [
+        "oewn-14853640-n",
+        "红糖的一种"
+      ],
+      "reference": [
+        "oewn-13819959-n",
+        "人的一致"
+      ],
+      "priority": 0.416021
+    },
+    {
+      "candidate": [
+        "oewn-12469205-n",
+        "犹他州州花"
+      ],
+      "reference": [
+        "oewn-12468641-n",
+        "黄花丽百合"
+      ],
+      "priority": 0.415512
+    },
+    {
+      "candidate": [
+        "oewn-08851439-n",
+        "澳大利亚州"
+      ],
+      "reference": [
+        "oewn-12963332-n",
+        "意大利芹"
+      ],
+      "priority": 0.415326
+    },
+    {
+      "candidate": [
+        "oewn-15217725-n",
+        "天主之母节"
+      ],
+      "reference": [
+        "oewn-06237584-n",
+        "反天主教"
+      ],
+      "priority": 0.41513
+    },
+    {
+      "candidate": [
+        "oewn-13388085-n",
+        "聚藏的钱财"
+      ],
+      "reference": [
+        "oewn-02936846-n",
+        "锁柜"
+      ],
+      "priority": 0.415094
+    },
+    {
+      "candidate": [
+        "oewn-13988398-n",
+        "同部族婚姻"
+      ],
+      "reference": [
+        "oewn-13989870-n",
+        "开放婚姻"
+      ],
+      "priority": 0.414739
+    },
+    {
+      "candidate": [
+        "oewn-13305379-n",
+        "适当的报酬"
+      ],
+      "reference": [
+        "oewn-03117520-n",
+        "紧身褡"
+      ],
+      "priority": 0.413793
+    },
+    {
+      "candidate": [
+        "oewn-13520596-n",
+        "螺旋性膨胀"
+      ],
+      "reference": [
+        "oewn-14087115-n",
+        "膨胀延伸"
+      ],
+      "priority": 0.413387
+    },
+    {
+      "candidate": [
+        "oewn-13787037-n",
+        "独轮推车量"
+      ],
+      "reference": [
+        "oewn-04211393-n",
+        "购物推车"
+      ],
+      "priority": 0.413288
+    },
+    {
+      "candidate": [
+        "oewn-03038845-n",
+        "圆形马戏场"
+      ],
+      "reference": [
+        "oewn-04119673-n",
+        "圆形大厅"
+      ],
+      "priority": 0.413156
+    },
+    {
+      "candidate": [
+        "oewn-00441583-n",
+        "背越式跳高"
+      ],
+      "reference": [
+        "oewn-00439665-n",
+        "剪式跳法"
+      ],
+      "priority": 0.413056
+    },
+    {
+      "candidate": [
+        "oewn-03722426-n",
+        "大型曼陀琳"
+      ],
+      "reference": [
+        "oewn-02766609-n",
+        "大型鸟舍"
+      ],
+      "priority": 0.412698
+    },
+    {
+      "candidate": [
+        "oewn-00802486-n",
+        "失败的事业"
+      ],
+      "reference": [
+        "oewn-13363707-n",
+        "投机事业"
+      ],
+      "priority": 0.412222
+    },
+    {
+      "candidate": [
+        "oewn-15304947-n",
+        "每小时公里"
+      ],
+      "reference": [
+        "oewn-13658603-n",
+        "安培小时"
+      ],
+      "priority": 0.411806
+    },
+    {
+      "candidate": [
+        "oewn-14523925-n",
+        "组织的破坏"
+      ],
+      "reference": [
+        "oewn-14018501-n",
+        "诗的破格"
+      ],
+      "priority": 0.411806
+    },
+    {
+      "candidate": [
+        "oewn-13841041-n",
+        "酒店入住率"
+      ],
+      "reference": [
+        "oewn-08658106-n",
+        "度假酒店"
+      ],
+      "priority": 0.411696
+    },
+    {
+      "candidate": [
+        "oewn-02388328-n",
+        "泥腿子赛马"
+      ],
+      "reference": [
+        "oewn-10242847-n",
+        "赛马骑师"
+      ],
+      "priority": 0.41147
+    },
+    {
+      "candidate": [
+        "oewn-03542895-n",
+        "算命天宫图"
+      ],
+      "reference": [
+        "oewn-06762308-n",
+        "占星"
+      ],
+      "priority": 0.411429
+    },
+    {
+      "candidate": [
+        "oewn-12842875-n",
+        "翅茎补血草"
+      ],
+      "reference": [
+        "oewn-12912773-n",
+        "小婆婆纳"
+      ],
+      "priority": 0.411429
+    },
+    {
+      "candidate": [
+        "oewn-13294573-n",
+        "可免除项目"
+      ],
+      "reference": [
+        "oewn-00797013-n",
+        "试点项目"
+      ],
+      "priority": 0.41137
+    },
+    {
+      "candidate": [
+        "oewn-13812061-n",
+        "指数表达式"
+      ],
+      "reference": [
+        "oewn-07095931-n",
+        "语言表达"
+      ],
+      "priority": 0.41103
+    },
+    {
+      "candidate": [
+        "oewn-06709754-n",
+        "登台读经文"
+      ],
+      "reference": [
+        "oewn-14461591-n",
+        "名气"
+      ],
+      "priority": 0.410959
+    },
+    {
+      "candidate": [
+        "oewn-12408810-n",
+        "野生紫罗兰"
+      ],
+      "reference": [
+        "oewn-12738404-n",
+        "野生芒果"
+      ],
+      "priority": 0.41094
+    },
+    {
+      "candidate": [
+        "oewn-12972925-n",
+        "阔边假脉蕨"
+      ],
+      "reference": [
+        "oewn-12972595-n",
+        "膜蕨"
+      ],
+      "priority": 0.410853
+    },
+    {
+      "candidate": [
+        "oewn-13436720-n",
+        "旅馆订菜单"
+      ],
+      "reference": [
+        "oewn-03794031-n",
+        "汽车旅馆"
+      ],
+      "priority": 0.410728
+    },
+    {
+      "candidate": [
+        "oewn-13845695-n",
+        "赌注的比率"
+      ],
+      "reference": [
+        "oewn-13364789-n",
+        "累积赌注"
+      ],
+      "priority": 0.409956
+    },
+    {
+      "candidate": [
+        "oewn-14121940-n",
+        "运动性失语"
+      ],
+      "reference": [
+        "oewn-00464307-n",
+        "运动比赛"
+      ],
+      "priority": 0.409924
+    },
+    {
+      "candidate": [
+        "oewn-13845695-n",
+        "赌注的比率"
+      ],
+      "reference": [
+        "oewn-00804869-n",
+        "提高赌注"
+      ],
+      "priority": 0.40961
+    },
+    {
+      "candidate": [
+        "oewn-02163730-n",
+        "短命的东西"
+      ],
+      "reference": [
+        "oewn-14485263-n",
+        "所有东西"
+      ],
+      "priority": 0.409524
+    },
+    {
+      "candidate": [
+        "oewn-02997543-n",
+        "活动防浪板"
+      ],
+      "reference": [
+        "oewn-14037222-n",
+        "活动中止"
+      ],
+      "priority": 0.409402
+    },
+    {
+      "candidate": [
+        "oewn-13971047-n",
+        "合适的位置"
+      ],
+      "reference": [
+        "oewn-02813405-n",
+        "击球位置"
+      ],
+      "priority": 0.408889
+    },
+    {
+      "candidate": [
+        "oewn-12747117-n",
+        "板球拍柳木"
+      ],
+      "reference": [
+        "oewn-03136912-n",
+        "板球设备"
+      ],
+      "priority": 0.408889
+    },
+    {
+      "candidate": [
+        "oewn-02389505-n",
+        "拖货车的马"
+      ],
+      "reference": [
+        "oewn-03398748-n",
+        "铁路货车"
+      ],
+      "priority": 0.408497
+    },
+    {
+      "candidate": [
+        "oewn-14456467-n",
+        "君王的身分"
+      ],
+      "reference": [
+        "oewn-03143992-n",
+        "君王礼宝"
+      ],
+      "priority": 0.408386
+    },
+    {
+      "candidate": [
+        "oewn-13331880-n",
+        "商业减免税"
+      ],
+      "reference": [
+        "oewn-13400792-n",
+        "商业信贷"
+      ],
+      "priority": 0.408187
+    },
+    {
+      "candidate": [
+        "oewn-02102081-n",
+        "卷毛寻猎犬"
+      ],
+      "reference": [
+        "oewn-02105625-n",
+        "爱尔兰水猎犬"
+      ],
+      "priority": 0.408163
+    },
+    {
+      "candidate": [
+        "oewn-14871273-n",
+        "第五种要素"
+      ],
+      "reference": [
+        "oewn-04037322-n",
+        "测星象限仪"
+      ],
+      "priority": 0.408163
+    },
+    {
+      "candidate": [
+        "oewn-00649330-n",
+        "碱量测定法"
+      ],
+      "reference": [
+        "oewn-01000924-n",
+        "听力测定"
+      ],
+      "priority": 0.407168
+    },
+    {
+      "candidate": [
+        "oewn-13294073-n",
+        "感恩的供品"
+      ],
+      "reference": [
+        "oewn-00259697-n",
+        "整改"
+      ],
+      "priority": 0.40708
+    },
+    {
+      "candidate": [
+        "oewn-13777482-n",
+        "格式化容量"
+      ],
+      "reference": [
+        "oewn-15312309-n",
+        "信道容量"
+      ],
+      "priority": 0.407071
+    },
+    {
+      "candidate": [
+        "oewn-13315426-n",
+        "牧师的俸禄"
+      ],
+      "reference": [
+        "oewn-10003102-n",
+        "教区牧师"
+      ],
+      "priority": 0.406619
+    },
+    {
+      "candidate": [
+        "oewn-13988398-n",
+        "同部族婚姻"
+      ],
+      "reference": [
+        "oewn-13837242-n",
+        "婚姻关系"
+      ],
+      "priority": 0.406465
+    },
+    {
+      "candidate": [
+        "oewn-14016515-n",
+        "地方选择权"
+      ],
+      "reference": [
+        "oewn-13359672-n",
+        "地方债券"
+      ],
+      "priority": 0.406465
+    },
+    {
+      "candidate": [
+        "oewn-15254671-n",
+        "第三祷告时"
+      ],
+      "reference": [
+        "oewn-06428589-n",
+        "祷告文集"
+      ],
+      "priority": 0.406349
+    },
+    {
+      "candidate": [
+        "oewn-14473638-n",
+        "缺少矿物质"
+      ],
+      "reference": [
+        "oewn-14698139-n",
+        "矿物颜料"
+      ],
+      "priority": 0.405976
+    },
+    {
+      "candidate": [
+        "oewn-02111567-n",
+        "法国叭喇狗"
+      ],
+      "reference": [
+        "oewn-03399485-n",
+        "法国式门"
+      ],
+      "priority": 0.405905
+    },
+    {
+      "candidate": [
+        "oewn-03171719-n",
+        "死人的面模"
+      ],
+      "reference": [
+        "oewn-13819959-n",
+        "人的一致"
+      ],
+      "priority": 0.404994
+    },
+    {
+      "candidate": [
+        "oewn-14871273-n",
+        "第五种要素"
+      ],
+      "reference": [
+        "oewn-06107201-n",
+        "天体力学"
+      ],
+      "priority": 0.404858
+    },
+    {
+      "candidate": [
+        "oewn-13328392-n",
+        "资产持有费"
+      ],
+      "reference": [
+        "oewn-13353685-n",
+        "无形资产"
+      ],
+      "priority": 0.404831
+    },
+    {
+      "candidate": [
+        "oewn-15310398-n",
+        "每分钟计数"
+      ],
+      "reference": [
+        "oewn-13658468-n",
+        "安培分钟"
+      ],
+      "priority": 0.404678
+    },
+    {
+      "candidate": [
+        "oewn-13263382-n",
+        "卖出选择权"
+      ],
+      "reference": [
+        "oewn-13584949-n",
+        "自然选择"
+      ],
+      "priority": 0.404612
+    },
+    {
+      "candidate": [
+        "oewn-13971047-n",
+        "合适的位置"
+      ],
+      "reference": [
+        "oewn-13758337-n",
+        "小数"
+      ],
+      "priority": 0.404255
+    },
+    {
+      "candidate": [
+        "oewn-00799022-n",
+        "耐力的考验"
+      ],
+      "reference": [
+        "oewn-02486953-n",
+        "猴子"
+      ],
+      "priority": 0.404255
+    },
+    {
+      "candidate": [
+        "oewn-15210982-n",
+        "圣母领报日"
+      ],
+      "reference": [
+        "oewn-15210672-n",
+        "圣马丁节"
+      ],
+      "priority": 0.40404
+    },
+    {
+      "candidate": [
+        "oewn-13263308-n",
+        "购买选择权"
+      ],
+      "reference": [
+        "oewn-04176498-n",
+        "选择开关"
+      ],
+      "priority": 0.40404
+    },
+    {
+      "candidate": [
+        "oewn-03013287-n",
+        "迷人的好运"
+      ],
+      "reference": [
+        "oewn-13819959-n",
+        "人的一致"
+      ],
+      "priority": 0.403748
+    },
+    {
+      "candidate": [
+        "oewn-15306547-n",
+        "投资回报率"
+      ],
+      "reference": [
+        "oewn-00397317-n",
+        "收回投资"
+      ],
+      "priority": 0.403618
+    },
+    {
+      "candidate": [
+        "oewn-02476913-n",
+        "爪哇猿人属"
+      ],
+      "reference": [
+        "oewn-02408092-n",
+        "爪哇野牛"
+      ],
+      "priority": 0.40308
+    },
+    {
+      "candidate": [
+        "oewn-13356823-n",
+        "无面值股票"
+      ],
+      "reference": [
+        "oewn-13357948-n",
+        "热门股票"
+      ],
+      "priority": 0.402963
+    },
+    {
+      "candidate": [
+        "oewn-14016515-n",
+        "地方选择权"
+      ],
+      "reference": [
+        "oewn-14016695-n",
+        "地方自治"
+      ],
+      "priority": 0.402949
+    },
+    {
+      "candidate": [
+        "oewn-13749057-n",
+        "英国热单位"
+      ],
+      "reference": [
+        "oewn-13629841-n",
+        "温度单位"
+      ],
+      "priority": 0.402256
+    },
+    {
+      "candidate": [
+        "oewn-13288839-n",
+        "受训者津贴"
+      ],
+      "reference": [
+        "oewn-13321734-n",
+        "少量津贴"
+      ],
+      "priority": 0.402067
+    },
+    {
+      "candidate": [
+        "oewn-14123852-n",
+        "视觉失认症"
+      ],
+      "reference": [
+        "oewn-14576394-n",
+        "视觉障碍"
+      ],
+      "priority": 0.401871
+    },
+    {
+      "candidate": [
+        "oewn-12760726-n",
+        "美洲槲寄生"
+      ],
+      "reference": [
+        "oewn-13141205-n",
+        "寄生植物"
+      ],
+      "priority": 0.401457
+    },
+    {
+      "candidate": [
+        "oewn-13263308-n",
+        "购买选择权"
+      ],
+      "reference": [
+        "oewn-13584949-n",
+        "自然选择"
+      ],
+      "priority": 0.40127
+    },
+    {
+      "candidate": [
+        "oewn-15310840-n",
+        "婴儿死亡率"
+      ],
+      "reference": [
+        "oewn-14564166-n",
+        "死亡原因"
+      ],
+      "priority": 0.401125
+    },
+    {
+      "candidate": [
+        "oewn-02476741-n",
+        "爪哇梭罗人"
+      ],
+      "reference": [
+        "oewn-02408092-n",
+        "爪哇野牛"
+      ],
+      "priority": 0.400839
+    },
+    {
+      "candidate": [
+        "oewn-02389505-n",
+        "拖货车的马"
+      ],
+      "reference": [
+        "oewn-03873920-n",
+        "牛拉货车"
+      ],
+      "priority": 0.4
+    },
+    {
+      "candidate": [
+        "oewn-02857998-n",
+        "女式灯笼裤"
+      ],
+      "reference": [
+        "oewn-03455174-n",
+        "女式礼服"
+      ],
+      "priority": 0.4
+    },
+    {
+      "candidate": [
+        "oewn-03011781-n",
+        "猪肉熟食店"
+      ],
+      "reference": [
+        "oewn-07693338-n",
+        "猪肉香肠"
+      ],
+      "priority": 0.4
+    },
+    {
+      "candidate": [
+        "oewn-14348629-n",
+        "耶稣的受难"
+      ],
+      "reference": [
+        "oewn-03144382-n",
+        "荆棘王冠"
+      ],
+      "priority": 0.4
+    },
+    {
+      "candidate": [
+        "oewn-00441583-n",
+        "背越式跳高"
+      ],
+      "reference": [
+        "oewn-03507186-n",
+        "头带"
+      ],
+      "priority": 0.4
+    },
+    {
+      "candidate": [
+        "oewn-02111567-n",
+        "法国叭喇狗"
+      ],
+      "reference": [
+        "oewn-12870928-n",
+        "法国薰衣草"
+      ],
+      "priority": 0.399487
+    },
+    {
+      "candidate": [
+        "oewn-13988228-n",
+        "普通法婚姻"
+      ],
+      "reference": [
+        "oewn-13987093-n",
+        "婚姻状况"
+      ],
+      "priority": 0.399306
+    },
+    {
+      "candidate": [
+        "oewn-15306289-n",
+        "桡动脉脉搏"
+      ],
+      "reference": [
+        "oewn-14366043-n",
+        "动脉内膜炎"
+      ],
+      "priority": 0.399121
+    },
+    {
+      "candidate": [
+        "oewn-12577569-n",
+        "菜豆的一种"
+      ],
+      "reference": [
+        "oewn-12579185-n",
+        "宽叶菜豆"
+      ],
+      "priority": 0.399034
+    },
+    {
+      "candidate": [
+        "oewn-13443718-n",
+        "日常零用钱"
+      ],
+      "reference": [
+        "oewn-00416111-n",
+        "日常事务"
+      ],
+      "priority": 0.398929
+    },
+    {
+      "candidate": [
+        "oewn-13291929-n",
+        "政治性捐款"
+      ],
+      "reference": [
+        "oewn-14024698-n",
+        "政治独立"
+      ],
+      "priority": 0.398693
+    },
+    {
+      "candidate": [
+        "oewn-13356823-n",
+        "无面值股票"
+      ],
+      "reference": [
+        "oewn-13356023-n",
+        "分类股票"
+      ],
+      "priority": 0.398336
+    },
+    {
+      "candidate": [
+        "oewn-13282279-n",
+        "未实现收入"
+      ],
+      "reference": [
+        "oewn-13282678-n",
+        "政府收入"
+      ],
+      "priority": 0.39794
+    },
+    {
+      "candidate": [
+        "oewn-13458783-n",
+        "基础代谢率"
+      ],
+      "reference": [
+        "oewn-14107984-n",
+        "代谢异常"
+      ],
+      "priority": 0.397863
+    },
+    {
+      "candidate": [
+        "oewn-02102081-n",
+        "卷毛寻猎犬"
+      ],
+      "reference": [
+        "oewn-02105458-n",
+        "美国水猎犬"
+      ],
+      "priority": 0.397612
+    },
+    {
+      "candidate": [
+        "oewn-13315426-n",
+        "牧师的俸禄"
+      ],
+      "reference": [
+        "oewn-03011048-n",
+        "牧师会教堂"
+      ],
+      "priority": 0.397612
+    },
+    {
+      "candidate": [
+        "oewn-13290706-n",
+        "解约退还金"
+      ],
+      "reference": [
+        "oewn-13308563-n",
+        "保险利益"
+      ],
+      "priority": 0.397516
+    },
+    {
+      "candidate": [
+        "oewn-02096080-n",
+        "斯塔福德狗"
+      ],
+      "reference": [
+        "oewn-02114541-n",
+        "萨莫耶德狗"
+      ],
+      "priority": 0.397037
+    },
+    {
+      "candidate": [
+        "oewn-07678863-n",
+        "牛的臀骨肉"
+      ],
+      "reference": [
+        "oewn-07674287-n",
+        "背腰肉"
+      ],
+      "priority": 0.396947
+    },
+    {
+      "candidate": [
+        "oewn-13373880-n",
+        "贷款担保物"
+      ],
+      "reference": [
+        "oewn-13421197-n",
+        "汽车贷款"
+      ],
+      "priority": 0.396935
+    },
+    {
+      "candidate": [
+        "oewn-02111567-n",
+        "法国叭喇狗"
+      ],
+      "reference": [
+        "oewn-03400092-n",
+        "法国磨光漆"
+      ],
+      "priority": 0.395758
+    },
+    {
+      "candidate": [
+        "oewn-13920070-n",
+        "边部或侧面"
+      ],
+      "reference": [
+        "oewn-05143415-n",
+        "宽度"
+      ],
+      "priority": 0.395349
+    },
+    {
+      "candidate": [
+        "oewn-01000456-n",
+        "角度的测量"
+      ],
+      "reference": [
+        "oewn-01000546-n",
+        "人体测量学"
+      ],
+      "priority": 0.395248
+    },
+    {
+      "candidate": [
+        "oewn-02252932-n",
+        "胭脂红昆虫"
+      ],
+      "reference": [
+        "oewn-02251020-n",
+        "蚧总科昆虫"
+      ],
+      "priority": 0.395
+    },
+    {
+      "candidate": [
+        "oewn-13315426-n",
+        "牧师的俸禄"
+      ],
+      "reference": [
+        "oewn-03444272-n",
+        "牧师公馆"
+      ],
+      "priority": 0.394841
+    },
+    {
+      "candidate": [
+        "oewn-13287371-n",
+        "研究员基金"
+      ],
+      "reference": [
+        "oewn-06007534-n",
+        "异率研究"
+      ],
+      "priority": 0.393853
+    },
+    {
+      "candidate": [
+        "oewn-03364131-n",
+        "闪光灯电池"
+      ],
+      "reference": [
+        "oewn-02964661-n",
+        "车用蓄电池"
+      ],
+      "priority": 0.393846
+    },
+    {
+      "candidate": [
+        "oewn-02102364-n",
+        "纽芬兰拾獚"
+      ],
+      "reference": [
+        "oewn-13710552-n",
+        "芬兰马克"
+      ],
+      "priority": 0.393816
+    },
+    {
+      "candidate": [
+        "oewn-03019710-n",
+        "明暗对照法"
+      ],
+      "reference": [
+        "oewn-00375485-n",
+        "增强明暗度"
+      ],
+      "priority": 0.393529
+    },
+    {
+      "candidate": [
+        "oewn-03170009-n",
+        "日间夏令营"
+      ],
+      "reference": [
+        "oewn-03170132-n",
+        "日间托儿所"
+      ],
+      "priority": 0.393239
+    },
+    {
+      "candidate": [
+        "oewn-02389505-n",
+        "拖货车的马"
+      ],
+      "reference": [
+        "oewn-02390928-n",
+        "小跑步的马"
+      ],
+      "priority": 0.393077
+    },
+    {
+      "candidate": [
+        "oewn-13846180-n",
+        "输出输入比"
+      ],
+      "reference": [
+        "oewn-04003632-n",
+        "动力输出器"
+      ],
+      "priority": 0.392906
+    },
+    {
+      "candidate": [
+        "oewn-02383913-n",
+        "灰兔褐色马"
+      ],
+      "reference": [
+        "oewn-07852053-n",
+        "褐色酱汁"
+      ],
+      "priority": 0.392642
+    },
+    {
+      "candidate": [
+        "oewn-14539858-n",
+        "贫困的区域"
+      ],
+      "reference": [
+        "oewn-03204915-n",
+        "用餐区域"
+      ],
+      "priority": 0.392642
+    },
+    {
+      "candidate": [
+        "oewn-12972925-n",
+        "阔边假脉蕨"
+      ],
+      "reference": [
+        "oewn-13216901-n",
+        "冷蕨"
+      ],
+      "priority": 0.392593
+    },
+    {
+      "candidate": [
+        "oewn-03539956-n",
+        "电动吸尘器"
+      ],
+      "reference": [
+        "oewn-03279176-n",
+        "电动牙刷"
+      ],
+      "priority": 0.392253
+    },
+    {
+      "candidate": [
+        "oewn-13284156-n",
+        "长嗣继承权"
+      ],
+      "reference": [
+        "oewn-13284274-n",
+        "幼子继承制"
+      ],
+      "priority": 0.39205
+    },
+    {
+      "candidate": [
+        "oewn-02112463-n",
+        "拉雪橇的狗"
+      ],
+      "reference": [
+        "oewn-03222901-n",
+        "狗拖的雪橇"
+      ],
+      "priority": 0.391642
+    },
+    {
+      "candidate": [
+        "oewn-12789979-n",
+        "红花娑罗果"
+      ],
+      "reference": [
+        "oewn-12905805-n",
+        "红花钓钟柳"
+      ],
+      "priority": 0.391053
+    },
+    {
+      "candidate": [
+        "oewn-14853640-n",
+        "红糖的一种"
+      ],
+      "reference": [
+        "oewn-03367905-n",
+        "楼梯的一段"
+      ],
+      "priority": 0.391028
+    },
+    {
+      "candidate": [
+        "oewn-13053378-n",
+        "肋状皱盘菌"
+      ],
+      "reference": [
+        "oewn-04094238-n",
+        "肋状支架"
+      ],
+      "priority": 0.390756
+    },
+    {
+      "candidate": [
+        "oewn-02035695-n",
+        "短喙半蹼鹬"
+      ],
+      "reference": [
+        "oewn-02040795-n",
+        "北方瓣蹼鹬"
+      ],
+      "priority": 0.390423
+    },
+    {
+      "candidate": [
+        "oewn-13787037-n",
+        "独轮推车量"
+      ],
+      "reference": [
+        "oewn-04183129-n",
+        "送餐手推车"
+      ],
+      "priority": 0.389841
+    },
+    {
+      "candidate": [
+        "oewn-13594702-n",
+        "视频数字化"
+      ],
+      "reference": [
+        "oewn-03202130-n",
+        "数字转换器"
+      ],
+      "priority": 0.388966
+    },
+    {
+      "candidate": [
+        "oewn-13105239-n",
+        "无脉管生物"
+      ],
+      "reference": [
+        "oewn-13547313-n",
+        "生物进程"
+      ],
+      "priority": 0.388889
+    },
+    {
+      "candidate": [
+        "oewn-12469205-n",
+        "犹他州州花"
+      ],
+      "reference": [
+        "oewn-12555130-n",
+        "犹他甜苕子"
+      ],
+      "priority": 0.38875
+    },
+    {
+      "candidate": [
+        "oewn-05833569-n",
+        "确认的事物"
+      ],
+      "reference": [
+        "oewn-06620162-n",
+        "荒谬的事"
+      ],
+      "priority": 0.388432
+    },
+    {
+      "candidate": [
+        "oewn-00802486-n",
+        "失败的事业"
+      ],
+      "reference": [
+        "oewn-07316568-n",
+        "严重的事故"
+      ],
+      "priority": 0.388376
+    },
+    {
+      "candidate": [
+        "oewn-02857998-n",
+        "女式灯笼裤"
+      ],
+      "reference": [
+        "oewn-03829921-n",
+        "女式宽睡裙"
+      ],
+      "priority": 0.388376
+    },
+    {
+      "candidate": [
+        "oewn-14016515-n",
+        "地方选择权"
+      ],
+      "reference": [
+        "oewn-04176498-n",
+        "选择开关"
+      ],
+      "priority": 0.388304
+    },
+    {
+      "candidate": [
+        "oewn-15299060-n",
+        "暂时的休息"
+      ],
+      "reference": [
+        "oewn-15297777-n",
+        "幕间休息"
+      ],
+      "priority": 0.387814
+    },
+    {
+      "candidate": [
+        "oewn-12709664-n",
+        "芹叶太阳花"
+      ],
+      "reference": [
+        "oewn-07832815-n",
+        "细叶芹叶"
+      ],
+      "priority": 0.387556
+    },
+    {
+      "candidate": [
+        "oewn-15254671-n",
+        "第三祷告时"
+      ],
+      "reference": [
+        "oewn-04008729-n",
+        "祷告跪凳"
+      ],
+      "priority": 0.387302
+    },
+    {
+      "candidate": [
+        "oewn-12408810-n",
+        "野生紫罗兰"
+      ],
+      "reference": [
+        "oewn-12659317-n",
+        "野生李树"
+      ],
+      "priority": 0.387239
+    },
+    {
+      "candidate": [
+        "oewn-12819226-n",
+        "紫叶珊瑚钟"
+      ],
+      "reference": [
+        "oewn-12381652-n",
+        "珊瑚秋海棠"
+      ],
+      "priority": 0.386977
+    },
+    {
+      "candidate": [
+        "oewn-13322522-n",
+        "图书馆罚款"
+      ],
+      "reference": [
+        "oewn-13613801-n",
+        "流通数"
+      ],
+      "priority": 0.386667
+    },
+    {
+      "candidate": [
+        "oewn-13291929-n",
+        "政治性捐款"
+      ],
+      "reference": [
+        "oewn-06687536-n",
+        "政治宣传"
+      ],
+      "priority": 0.386495
+    },
+    {
+      "candidate": [
+        "oewn-02997543-n",
+        "活动防浪板"
+      ],
+      "reference": [
+        "oewn-00428985-n",
+        "庆祝活动"
+      ],
+      "priority": 0.386325
+    },
+    {
+      "candidate": [
+        "oewn-15210125-n",
+        "流动的圣节"
+      ],
+      "reference": [
+        "oewn-06091898-n",
+        "血流动力学"
+      ],
+      "priority": 0.385823
+    },
+    {
+      "candidate": [
+        "oewn-14865940-n",
+        "呼吸的空气"
+      ],
+      "reference": [
+        "oewn-03481966-n",
+        "最小的空铅"
+      ],
+      "priority": 0.385574
+    },
+    {
+      "candidate": [
+        "oewn-02388328-n",
+        "泥腿子赛马"
+      ],
+      "reference": [
+        "oewn-03257890-n",
+        "铺道板"
+      ],
+      "priority": 0.385542
+    },
+    {
+      "candidate": [
+        "oewn-03399652-n",
+        "法式弯后跟"
+      ],
+      "reference": [
+        "oewn-04246893-n",
+        "后跟绑带鞋"
+      ],
+      "priority": 0.385217
+    },
+    {
+      "candidate": [
+        "oewn-02163730-n",
+        "短命的东西"
+      ],
+      "reference": [
+        "oewn-13229200-n",
+        "薄叶翠蕨"
+      ],
+      "priority": 0.384615
+    },
+    {
+      "candidate": [
+        "oewn-15311128-n",
+        "每分钟字数"
+      ],
+      "reference": [
+        "oewn-13658468-n",
+        "安培分钟"
+      ],
+      "priority": 0.383556
+    },
+    {
+      "candidate": [
+        "oewn-13331880-n",
+        "商业减免税"
+      ],
+      "reference": [
+        "oewn-13436022-n",
+        "商业票据"
+      ],
+      "priority": 0.382984
+    },
+    {
+      "candidate": [
+        "oewn-15248139-n",
+        "春分或秋分"
+      ],
+      "reference": [
+        "oewn-11536368-n",
+        "曙暮光"
+      ],
+      "priority": 0.382114
+    },
+    {
+      "candidate": [
+        "oewn-00649330-n",
+        "碱量测定法"
+      ],
+      "reference": [
+        "oewn-02680290-n",
+        "光能测定仪"
+      ],
+      "priority": 0.382
+    },
+    {
+      "candidate": [
+        "oewn-03399652-n",
+        "法式弯后跟"
+      ],
+      "reference": [
+        "oewn-03805893-n",
+        "法式小风笛"
+      ],
+      "priority": 0.381905
+    },
+    {
+      "candidate": [
+        "oewn-03364131-n",
+        "闪光灯电池"
+      ],
+      "reference": [
+        "oewn-03363572-n",
+        "闪光照相机"
+      ],
+      "priority": 0.381538
+    },
+    {
+      "candidate": [
+        "oewn-14523925-n",
+        "组织的破坏"
+      ],
+      "reference": [
+        "oewn-13116444-n",
+        "植物组织"
+      ],
+      "priority": 0.381197
+    },
+    {
+      "candidate": [
+        "oewn-02481506-n",
+        "原康修尔猿"
+      ],
+      "reference": [
+        "oewn-02483126-n",
+        "猩猩"
+      ],
+      "priority": 0.380952
+    },
+    {
+      "candidate": [
+        "oewn-13792010-n",
+        "满满一铲子"
+      ],
+      "reference": [
+        "oewn-03493686-n",
+        "手铲"
+      ],
+      "priority": 0.380952
+    },
+    {
+      "candidate": [
+        "oewn-03542895-n",
+        "算命天宫图"
+      ],
+      "reference": [
+        "oewn-15270640-n",
+        "时节"
+      ],
+      "priority": 0.380952
+    },
+    {
+      "candidate": [
+        "oewn-13569553-n",
+        "通货再膨胀"
+      ],
+      "reference": [
+        "oewn-14087115-n",
+        "膨胀延伸"
+      ],
+      "priority": 0.380908
+    },
+    {
+      "candidate": [
+        "oewn-13749057-n",
+        "英国热单位"
+      ],
+      "reference": [
+        "oewn-13406253-n",
+        "英国货币"
+      ],
+      "priority": 0.380452
+    },
+    {
+      "candidate": [
+        "oewn-03399652-n",
+        "法式弯后跟"
+      ],
+      "reference": [
+        "oewn-03906011-n",
+        "法式点心店"
+      ],
+      "priority": 0.38
+    },
+    {
+      "candidate": [
+        "oewn-13328392-n",
+        "资产持有费"
+      ],
+      "reference": [
+        "oewn-13425137-n",
+        "资产负债表"
+      ],
+      "priority": 0.379813
+    },
+    {
+      "candidate": [
+        "oewn-13436917-n",
+        "膳宿包定制"
+      ],
+      "reference": [
+        "oewn-03625099-n",
+        "厨房"
+      ],
+      "priority": 0.379747
+    },
+    {
+      "candidate": [
+        "oewn-12468086-n",
+        "星星郁金香"
+      ],
+      "reference": [
+        "oewn-12815127-n",
+        "星星虎耳草"
+      ],
+      "priority": 0.379041
+    },
+    {
+      "candidate": [
+        "oewn-12972925-n",
+        "阔边假脉蕨"
+      ],
+      "reference": [
+        "oewn-13221884-n",
+        "革叶蕨"
+      ],
+      "priority": 0.379032
+    },
+    {
+      "candidate": [
+        "oewn-13288839-n",
+        "受训者津贴"
+      ],
+      "reference": [
+        "oewn-13295387-n",
+        "生活费津贴"
+      ],
+      "priority": 0.37812
+    },
+    {
+      "candidate": [
+        "oewn-13388085-n",
+        "聚藏的钱财"
+      ],
+      "reference": [
+        "oewn-02743066-n",
+        "运钞车"
+      ],
+      "priority": 0.377049
+    },
+    {
+      "candidate": [
+        "oewn-12469205-n",
+        "犹他州州花"
+      ],
+      "reference": [
+        "oewn-12468866-n",
+        "大果丽百合"
+      ],
+      "priority": 0.376874
+    },
+    {
+      "candidate": [
+        "oewn-13345934-n",
+        "按重量收费"
+      ],
+      "reference": [
+        "oewn-04508313-n",
+        "收费高速公路"
+      ],
+      "priority": 0.376471
+    },
+    {
+      "candidate": [
+        "oewn-15272221-n",
+        "朝生暮死者"
+      ],
+      "reference": [
+        "oewn-11573691-n",
+        "多年生植物"
+      ],
+      "priority": 0.376471
+    },
+    {
+      "candidate": [
+        "oewn-02391387-n",
+        "红棕色的马"
+      ],
+      "reference": [
+        "oewn-03076060-n",
+        "彩色的徽章"
+      ],
+      "priority": 0.375385
+    },
+    {
+      "candidate": [
+        "oewn-03722426-n",
+        "大型曼陀琳"
+      ],
+      "reference": [
+        "oewn-12920731-n",
+        "红花曼陀罗"
+      ],
+      "priority": 0.375319
+    },
+    {
+      "candidate": [
+        "oewn-14444989-n",
+        "紧密的结合"
+      ],
+      "reference": [
+        "oewn-14755314-n",
+        "结合蛋白质"
+      ],
+      "priority": 0.375172
+    },
+    {
+      "candidate": [
+        "oewn-03241915-n",
+        "统一的服装"
+      ],
+      "reference": [
+        "oewn-03268041-n",
+        "教会服装"
+      ],
+      "priority": 0.375068
+    },
+    {
+      "candidate": [
+        "oewn-09702363-n",
+        "穆拉比特人"
+      ],
+      "reference": [
+        "oewn-14796168-n",
+        "巴比特合金"
+      ],
+      "priority": 0.375061
+    },
+    {
+      "candidate": [
+        "oewn-13443718-n",
+        "日常零用钱"
+      ],
+      "reference": [
+        "oewn-02803952-n",
+        "日常必须品"
+      ],
+      "priority": 0.3744
+    },
+    {
+      "candidate": [
+        "oewn-05833569-n",
+        "确认的事物"
+      ],
+      "reference": [
+        "oewn-07316568-n",
+        "严重的事故"
+      ],
+      "priority": 0.374194
+    },
+    {
+      "candidate": [
+        "oewn-13345934-n",
+        "按重量收费"
+      ],
+      "reference": [
+        "oewn-04456561-n",
+        "道路收费亭"
+      ],
+      "priority": 0.373846
+    },
+    {
+      "candidate": [
+        "oewn-00649330-n",
+        "碱量测定法"
+      ],
+      "reference": [
+        "oewn-03146856-n",
+        "冰点测定器"
+      ],
+      "priority": 0.373846
+    },
+    {
+      "candidate": [
+        "oewn-03163997-n",
+        "银板照相法"
+      ],
+      "reference": [
+        "oewn-02699702-n",
+        "平板照准仪"
+      ],
+      "priority": 0.373846
+    },
+    {
+      "candidate": [
+        "oewn-02263073-n",
+        "啮虫目书虱"
+      ],
+      "reference": [
+        "oewn-02154716-n",
+        "前翼"
+      ],
+      "priority": 0.373333
+    },
+    {
+      "candidate": [
+        "oewn-03199496-n",
+        "均匀散射灯"
+      ],
+      "reference": [
+        "oewn-11493360-n",
+        "灯光"
+      ],
+      "priority": 0.373333
+    },
+    {
+      "candidate": [
+        "oewn-09702363-n",
+        "穆拉比特人"
+      ],
+      "reference": [
+        "oewn-02477709-n",
+        "尼安德特人"
+      ],
+      "priority": 0.373097
+    },
+    {
+      "candidate": [
+        "oewn-03345408-n",
+        "过滤嘴香烟"
+      ],
+      "reference": [
+        "oewn-02691132-n",
+        "空气过滤器"
+      ],
+      "priority": 0.372747
+    },
+    {
+      "candidate": [
+        "oewn-02476741-n",
+        "爪哇梭罗人"
+      ],
+      "reference": [
+        "oewn-02509414-n",
+        "嵌齿象"
+      ],
+      "priority": 0.372671
+    },
+    {
+      "candidate": [
+        "oewn-12747117-n",
+        "板球拍柳木"
+      ],
+      "reference": [
+        "oewn-04299552-n",
+        "长柄壁球拍"
+      ],
+      "priority": 0.372459
+    },
+    {
+      "candidate": [
+        "oewn-15306289-n",
+        "桡动脉脉搏"
+      ],
+      "reference": [
+        "oewn-02747428-n",
+        "动脉造影照片"
+      ],
+      "priority": 0.371134
+    },
+    {
+      "candidate": [
+        "oewn-15210982-n",
+        "圣母领报日"
+      ],
+      "reference": [
+        "oewn-15246392-n",
+        "圣徒纪念日"
+      ],
+      "priority": 0.370867
+    },
+    {
+      "candidate": [
+        "oewn-03755928-n",
+        "约柜之金盖"
+      ],
+      "reference": [
+        "oewn-13029075-n",
+        "金盖环锈伞"
+      ],
+      "priority": 0.370847
+    },
+    {
+      "candidate": [
+        "oewn-15248139-n",
+        "春分或秋分"
+      ],
+      "reference": [
+        "oewn-08515307-n",
+        "升交点"
+      ],
+      "priority": 0.37037
+    },
+    {
+      "candidate": [
+        "oewn-14298907-n",
+        "砂石性蹄裂"
+      ],
+      "reference": [
+        "oewn-02161769-n",
+        "马蹄"
+      ],
+      "priority": 0.37037
+    },
+    {
+      "candidate": [
+        "oewn-15210125-n",
+        "流动的圣节"
+      ],
+      "reference": [
+        "oewn-03031188-n",
+        "流动炊事车"
+      ],
+      "priority": 0.369231
+    },
+    {
+      "candidate": [
+        "oewn-15307406-n",
+        "奈奎斯特率"
+      ],
+      "reference": [
+        "oewn-13685667-n",
+        "奥斯特拉尔"
+      ],
+      "priority": 0.369123
+    },
+    {
+      "candidate": [
+        "oewn-14444989-n",
+        "紧密的结合"
+      ],
+      "reference": [
+        "oewn-07040667-n",
+        "和声的结构"
+      ],
+      "priority": 0.369057
+    },
+    {
+      "candidate": [
+        "oewn-13375784-n",
+        "可操作资本"
+      ],
+      "reference": [
+        "oewn-08381070-n",
+        "资本主义"
+      ],
+      "priority": 0.369017
+    },
+    {
+      "candidate": [
+        "oewn-07678863-n",
+        "牛的臀骨肉"
+      ],
+      "reference": [
+        "oewn-07680515-n",
+        "肉干"
+      ],
+      "priority": 0.368932
+    },
+    {
+      "candidate": [
+        "oewn-13436720-n",
+        "旅馆订菜单"
+      ],
+      "reference": [
+        "oewn-03367069-n",
+        "破旧的旅馆"
+      ],
+      "priority": 0.368889
+    },
+    {
+      "candidate": [
+        "oewn-03241915-n",
+        "统一的服装"
+      ],
+      "reference": [
+        "oewn-03345868-n",
+        "华丽的服饰"
+      ],
+      "priority": 0.366753
+    },
+    {
+      "candidate": [
+        "oewn-15307406-n",
+        "奈奎斯特率"
+      ],
+      "reference": [
+        "oewn-07680124-n",
+        "帕斯特拉米"
+      ],
+      "priority": 0.366575
+    },
+    {
+      "candidate": [
+        "oewn-02543888-n",
+        "细鳞胡瓜鱼"
+      ],
+      "reference": [
+        "oewn-14697830-n",
+        "细鳞白云母"
+      ],
+      "priority": 0.366154
+    },
+    {
+      "candidate": [
+        "oewn-01898376-n",
+        "禽兽的外皮"
+      ],
+      "reference": [
+        "oewn-02316012-n",
+        "帚虫"
+      ],
+      "priority": 0.365591
+    },
+    {
+      "candidate": [
+        "oewn-02109202-n",
+        "罗特韦尔狗"
+      ],
+      "reference": [
+        "oewn-02099408-n",
+        "髯狗"
+      ],
+      "priority": 0.364407
+    },
+    {
+      "candidate": [
+        "oewn-03729144-n",
+        "铁路调车场"
+      ],
+      "reference": [
+        "oewn-04224613-n",
+        "铁路信号楼"
+      ],
+      "priority": 0.363836
+    },
+    {
+      "candidate": [
+        "oewn-13436917-n",
+        "膳宿包定制"
+      ],
+      "reference": [
+        "oewn-04392166-n",
+        "量身定制服"
+      ],
+      "priority": 0.36375
+    },
+    {
+      "candidate": [
+        "oewn-02481506-n",
+        "原康修尔猿"
+      ],
+      "reference": [
+        "oewn-02485993-n",
+        "长臂猿"
+      ],
+      "priority": 0.363636
+    },
+    {
+      "candidate": [
+        "oewn-15267530-n",
+        "圣神降临周"
+      ],
+      "reference": [
+        "oewn-14071791-n",
+        "早产"
+      ],
+      "priority": 0.363636
+    },
+    {
+      "candidate": [
+        "oewn-14853640-n",
+        "红糖的一种"
+      ],
+      "reference": [
+        "oewn-13994512-n",
+        "意见的一致"
+      ],
+      "priority": 0.363011
+    },
+    {
+      "candidate": [
+        "oewn-14523925-n",
+        "组织的破坏"
+      ],
+      "reference": [
+        "oewn-10573883-n",
+        "破坏罢工者"
+      ],
+      "priority": 0.362857
+    },
+    {
+      "candidate": [
+        "oewn-13594702-n",
+        "视频数字化"
+      ],
+      "reference": [
+        "oewn-90007811-n",
+        "照片序列视频"
+      ],
+      "priority": 0.362784
+    },
+    {
+      "candidate": [
+        "oewn-15310398-n",
+        "每分钟计数"
+      ],
+      "reference": [
+        "oewn-13613308-n",
+        "血细胞计数"
+      ],
+      "priority": 0.362105
+    },
+    {
+      "candidate": [
+        "oewn-14563920-n",
+        "罗马的和平"
+      ],
+      "reference": [
+        "oewn-07031325-n",
+        "罗马滑稽尾剧"
+      ],
+      "priority": 0.361678
+    },
+    {
+      "candidate": [
+        "oewn-13322522-n",
+        "图书馆罚款"
+      ],
+      "reference": [
+        "oewn-13418616-n",
+        "欠帐"
+      ],
+      "priority": 0.361446
+    },
+    {
+      "candidate": [
+        "oewn-02984084-n",
+        "象棋中的车"
+      ],
+      "reference": [
+        "oewn-03018094-n",
+        "国际象棋棋子"
+      ],
+      "priority": 0.361122
+    },
+    {
+      "candidate": [
+        "oewn-02408344-n",
+        "无角的红牛"
+      ],
+      "reference": [
+        "oewn-02409928-n",
+        "盖洛威牛"
+      ],
+      "priority": 0.36036
+    },
+    {
+      "candidate": [
+        "oewn-15015777-n",
+        "橙黄色染料"
+      ],
+      "reference": [
+        "oewn-13050520-n",
+        "橙黄网孢盘菌"
+      ],
+      "priority": 0.359481
+    },
+    {
+      "candidate": [
+        "oewn-03011684-n",
+        "烧制木炭炉"
+      ],
+      "reference": [
+        "oewn-03772898-n",
+        "机制木工产品"
+      ],
+      "priority": 0.35933
+    },
+    {
+      "candidate": [
+        "oewn-12709664-n",
+        "芹叶太阳花"
+      ],
+      "reference": [
+        "oewn-02565427-n",
+        "刺盖太阳鱼"
+      ],
+      "priority": 0.359298
+    },
+    {
+      "candidate": [
+        "oewn-13891452-n",
+        "双弧形线条"
+      ],
+      "reference": [
+        "oewn-03335610-n",
+        "扎束弧形帘"
+      ],
+      "priority": 0.358356
+    },
+    {
+      "candidate": [
+        "oewn-15219574-n",
+        "圣约瑟夫日"
+      ],
+      "reference": [
+        "oewn-03638632-n",
+        "圣母堂"
+      ],
+      "priority": 0.357616
+    },
+    {
+      "candidate": [
+        "oewn-01898376-n",
+        "禽兽的外皮"
+      ],
+      "reference": [
+        "oewn-02401173-n",
+        "河马"
+      ],
+      "priority": 0.355932
+    },
+    {
+      "candidate": [
+        "oewn-02388328-n",
+        "泥腿子赛马"
+      ],
+      "reference": [
+        "oewn-02385883-n",
+        "良种马"
+      ],
+      "priority": 0.355263
+    },
+    {
+      "candidate": [
+        "oewn-13846180-n",
+        "输出输入比"
+      ],
+      "reference": [
+        "oewn-03168639-n",
+        "数据输入装置"
+      ],
+      "priority": 0.354357
+    },
+    {
+      "candidate": [
+        "oewn-15272221-n",
+        "朝生暮死者"
+      ],
+      "reference": [
+        "oewn-14308778-n",
+        "精神创伤"
+      ],
+      "priority": 0.354167
+    },
+    {
+      "candidate": [
+        "oewn-13846180-n",
+        "输出输入比"
+      ],
+      "reference": [
+        "oewn-03608096-n",
+        "双向输入摇杆"
+      ],
+      "priority": 0.353972
+    },
+    {
+      "candidate": [
+        "oewn-02628481-n",
+        "卡瓦拉马鲛"
+      ],
+      "reference": [
+        "oewn-02629101-n",
+        "东太平洋马鲛"
+      ],
+      "priority": 0.353021
+    },
+    {
+      "candidate": [
+        "oewn-03222803-n",
+        "狗腿形球穴"
+      ],
+      "reference": [
+        "oewn-03152796-n",
+        "球洞"
+      ],
+      "priority": 0.352941
+    },
+    {
+      "candidate": [
+        "oewn-15270946-n",
+        "最适当时机"
+      ],
+      "reference": [
+        "oewn-00360729-n",
+        "修整"
+      ],
+      "priority": 0.350515
+    },
+    {
+      "candidate": [
+        "oewn-15210125-n",
+        "流动的圣节"
+      ],
+      "reference": [
+        "oewn-02857889-n",
+        "流动献血车"
+      ],
+      "priority": 0.350252
+    },
+    {
+      "candidate": [
+        "oewn-02111567-n",
+        "法国叭喇狗"
+      ],
+      "reference": [
+        "oewn-06392502-n",
+        "法国回旋短诗"
+      ],
+      "priority": 0.350239
+    },
+    {
+      "candidate": [
+        "oewn-13891452-n",
+        "双弧形线条"
+      ],
+      "reference": [
+        "oewn-02737999-n",
+        "门窗头线条板"
+      ],
+      "priority": 0.350168
+    },
+    {
+      "candidate": [
+        "oewn-01898376-n",
+        "禽兽的外皮"
+      ],
+      "reference": [
+        "oewn-03600248-n",
+        "带风帽的外衣"
+      ],
+      "priority": 0.349733
+    },
+    {
+      "candidate": [
+        "oewn-13801119-n",
+        "收割的宽度"
+      ],
+      "reference": [
+        "oewn-02843590-n",
+        "收割打捆机"
+      ],
+      "priority": 0.349508
+    },
+    {
+      "candidate": [
+        "oewn-03051784-n",
+        "景泰蓝瓷器"
+      ],
+      "reference": [
+        "oewn-03022003-n",
+        "陶瓷器陈列柜"
+      ],
+      "priority": 0.349303
+    },
+    {
+      "candidate": [
+        "oewn-13294573-n",
+        "可免除项目"
+      ],
+      "reference": [
+        "oewn-13295620-n",
+        "扣除额"
+      ],
+      "priority": 0.349206
+    },
+    {
+      "candidate": [
+        "oewn-03345408-n",
+        "过滤嘴香烟"
+      ],
+      "reference": [
+        "oewn-02930783-n",
+        "烟头"
+      ],
+      "priority": 0.349206
+    },
+    {
+      "candidate": [
+        "oewn-13843484-n",
+        "脸的宽长比"
+      ],
+      "reference": [
+        "oewn-13847703-n",
+        "安全系数"
+      ],
+      "priority": 0.348837
+    },
+    {
+      "candidate": [
+        "oewn-14871273-n",
+        "第五种要素"
+      ],
+      "reference": [
+        "oewn-14607408-n",
+        "热素"
+      ],
+      "priority": 0.348178
+    },
+    {
+      "candidate": [
+        "oewn-13263382-n",
+        "卖出选择权"
+      ],
+      "reference": [
+        "oewn-05799872-n",
+        "默认选项"
+      ],
+      "priority": 0.347826
+    },
+    {
+      "candidate": [
+        "oewn-13845695-n",
+        "赌注的比率"
+      ],
+      "reference": [
+        "oewn-00370502-n",
+        "过伸"
+      ],
+      "priority": 0.346939
+    },
+    {
+      "candidate": [
+        "oewn-02984084-n",
+        "象棋中的车"
+      ],
+      "reference": [
+        "oewn-03017971-n",
+        "国际象棋棋盘"
+      ],
+      "priority": 0.346172
+    },
+    {
+      "candidate": [
+        "oewn-15307406-n",
+        "奈奎斯特率"
+      ],
+      "reference": [
+        "oewn-07870242-n",
+        "明斯特奶酪"
+      ],
+      "priority": 0.345899
+    },
+    {
+      "candidate": [
+        "oewn-15219574-n",
+        "圣约瑟夫日"
+      ],
+      "reference": [
+        "oewn-15207640-n",
+        "犹太新年"
+      ],
+      "priority": 0.345794
+    },
+    {
+      "candidate": [
+        "oewn-13841041-n",
+        "酒店入住率"
+      ],
+      "reference": [
+        "oewn-03608412-n",
+        "音乐小酒店"
+      ],
+      "priority": 0.345316
+    },
+    {
+      "candidate": [
+        "oewn-13345934-n",
+        "按重量收费"
+      ],
+      "reference": [
+        "oewn-92459134-n",
+        "木质比重量仪"
+      ],
+      "priority": 0.345278
+    },
+    {
+      "candidate": [
+        "oewn-02391387-n",
+        "红棕色的马"
+      ],
+      "reference": [
+        "oewn-02390928-n",
+        "小跑步的马"
+      ],
+      "priority": 0.345
+    },
+    {
+      "candidate": [
+        "oewn-02135118-n",
+        "叙利亚棕熊"
+      ],
+      "reference": [
+        "oewn-09710675-n",
+        "澳大利亚人"
+      ],
+      "priority": 0.343881
+    },
+    {
+      "candidate": [
+        "oewn-03171719-n",
+        "死人的面模"
+      ],
+      "reference": [
+        "oewn-02698486-n",
+        "摩尔人的王宫"
+      ],
+      "priority": 0.343739
+    },
+    {
+      "candidate": [
+        "oewn-02984084-n",
+        "象棋中的车"
+      ],
+      "reference": [
+        "oewn-05943778-n",
+        "记忆中的往事"
+      ],
+      "priority": 0.34261
+    },
+    {
+      "candidate": [
+        "oewn-02543888-n",
+        "细鳞胡瓜鱼"
+      ],
+      "reference": [
+        "oewn-02576335-n",
+        "跳鱼"
+      ],
+      "priority": 0.342541
+    },
+    {
+      "candidate": [
+        "oewn-01898376-n",
+        "禽兽的外皮"
+      ],
+      "reference": [
+        "oewn-13513656-n",
+        "造血"
+      ],
+      "priority": 0.342342
+    },
+    {
+      "candidate": [
+        "oewn-14316073-n",
+        "粉碎性骨折"
+      ],
+      "reference": [
+        "oewn-07658542-n",
+        "果酱"
+      ],
+      "priority": 0.342105
+    },
+    {
+      "candidate": [
+        "oewn-13284156-n",
+        "长嗣继承权"
+      ],
+      "reference": [
+        "oewn-13266116-n",
+        "可继承的财产"
+      ],
+      "priority": 0.340909
+    },
+    {
+      "candidate": [
+        "oewn-00802486-n",
+        "失败的事业"
+      ],
+      "reference": [
+        "oewn-13361917-n",
+        "公用事业债券"
+      ],
+      "priority": 0.338528
+    },
+    {
+      "candidate": [
+        "oewn-15270193-n",
+        "极小的瞬间"
+      ],
+      "reference": [
+        "oewn-03481966-n",
+        "最小的空铅"
+      ],
+      "priority": 0.337582
+    },
+    {
+      "candidate": [
+        "oewn-02135118-n",
+        "叙利亚棕熊"
+      ],
+      "reference": [
+        "oewn-09709479-n",
+        "阿尔及利亚人"
+      ],
+      "priority": 0.333986
+    },
+    {
+      "candidate": [
+        "oewn-06547971-n",
+        "咨询和同意"
+      ],
+      "reference": [
+        "oewn-15214919-n",
+        "独立日"
+      ],
+      "priority": 0.333333
+    },
+    {
+      "candidate": [
+        "oewn-15218743-n",
+        "圣母升天节"
+      ],
+      "reference": [
+        "oewn-15206391-n",
+        "圣年"
+      ],
+      "priority": 0.333333
+    },
+    {
+      "candidate": [
+        "oewn-06547971-n",
+        "咨询和同意"
+      ],
+      "reference": [
+        "oewn-02692415-n",
+        "气孔"
+      ],
+      "priority": 0.331492
+    },
+    {
+      "candidate": [
+        "oewn-02984084-n",
+        "象棋中的车"
+      ],
+      "reference": [
+        "oewn-14811877-n",
+        "牛奶中的脂肪"
+      ],
+      "priority": 0.330444
+    },
+    {
+      "candidate": [
+        "oewn-02481506-n",
+        "原康修尔猿"
+      ],
+      "reference": [
+        "oewn-02484454-n",
+        "黑猩猩"
+      ],
+      "priority": 0.330097
+    },
+    {
+      "candidate": [
+        "oewn-02109202-n",
+        "罗特韦尔狗"
+      ],
+      "reference": [
+        "oewn-02113929-n",
+        "纽芬兰犬"
+      ],
+      "priority": 0.33
+    },
+    {
+      "candidate": [
+        "oewn-14871273-n",
+        "第五种要素"
+      ],
+      "reference": [
+        "oewn-14607050-n",
+        "点金石"
+      ],
+      "priority": 0.329004
+    },
+    {
+      "candidate": [
+        "oewn-13861319-n",
+        "监护者义务"
+      ],
+      "reference": [
+        "oewn-13953106-n",
+        "默契"
+      ],
+      "priority": 0.326531
+    },
+    {
+      "candidate": [
+        "oewn-02163730-n",
+        "短命的东西"
+      ],
+      "reference": [
+        "oewn-02202850-n",
+        "蚊子"
+      ],
+      "priority": 0.326316
+    },
+    {
+      "candidate": [
+        "oewn-15216068-n",
+        "诸圣日前夕"
+      ],
+      "reference": [
+        "oewn-04153115-n",
+        "学校"
+      ],
+      "priority": 0.325581
+    },
+    {
+      "candidate": [
+        "oewn-03222803-n",
+        "狗腿形球穴"
+      ],
+      "reference": [
+        "oewn-13950264-n",
+        "妨碍球"
+      ],
+      "priority": 0.323529
+    },
+    {
+      "candidate": [
+        "oewn-03013287-n",
+        "迷人的好运"
+      ],
+      "reference": [
+        "oewn-02698486-n",
+        "摩尔人的王宫"
+      ],
+      "priority": 0.322909
+    },
+    {
+      "candidate": [
+        "oewn-14853640-n",
+        "红糖的一种"
+      ],
+      "reference": [
+        "oewn-14631171-n",
+        "甘氨酸"
+      ],
+      "priority": 0.322581
+    },
+    {
+      "candidate": [
+        "oewn-13290706-n",
+        "解约退还金"
+      ],
+      "reference": [
+        "oewn-15302716-n",
+        "流量"
+      ],
+      "priority": 0.322581
+    },
+    {
+      "candidate": [
+        "oewn-15272221-n",
+        "朝生暮死者"
+      ],
+      "reference": [
+        "oewn-15190537-n",
+        "正午"
+      ],
+      "priority": 0.321429
+    },
+    {
+      "candidate": [
+        "oewn-14230308-n",
+        "虹膜后粘连"
+      ],
+      "reference": [
+        "oewn-13179065-n",
+        "剑形叶"
+      ],
+      "priority": 0.318841
+    },
+    {
+      "candidate": [
+        "oewn-13305379-n",
+        "适当的报酬"
+      ],
+      "reference": [
+        "oewn-03313097-n",
+        "抽出器"
+      ],
+      "priority": 0.318841
+    },
+    {
+      "candidate": [
+        "oewn-06709754-n",
+        "登台读经文"
+      ],
+      "reference": [
+        "oewn-03647655-n",
+        "膝板"
+      ],
+      "priority": 0.315068
+    },
+    {
+      "candidate": [
+        "oewn-14552814-n",
+        "外交豁免权"
+      ],
+      "reference": [
+        "oewn-03569847-n",
+        "进口货"
+      ],
+      "priority": 0.313953
+    },
+    {
+      "candidate": [
+        "oewn-14348629-n",
+        "耶稣的受难"
+      ],
+      "reference": [
+        "oewn-14501251-n",
+        "磨难"
+      ],
+      "priority": 0.313253
+    },
+    {
+      "candidate": [
+        "oewn-03755928-n",
+        "约柜之金盖"
+      ],
+      "reference": [
+        "oewn-02493960-n",
+        "狮狨"
+      ],
+      "priority": 0.311927
+    },
+    {
+      "candidate": [
+        "oewn-03345408-n",
+        "过滤嘴香烟"
+      ],
+      "reference": [
+        "oewn-14892715-n",
+        "滤液"
+      ],
+      "priority": 0.311927
+    },
+    {
+      "candidate": [
+        "oewn-03013287-n",
+        "迷人的好运"
+      ],
+      "reference": [
+        "oewn-14499789-n",
+        "倒霉"
+      ],
+      "priority": 0.311111
+    },
+    {
+      "candidate": [
+        "oewn-15218743-n",
+        "圣母升天节"
+      ],
+      "reference": [
+        "oewn-03789803-n",
+        "圣体匣"
+      ],
+      "priority": 0.308219
+    },
+    {
+      "candidate": [
+        "oewn-13263308-n",
+        "购买选择权"
+      ],
+      "reference": [
+        "oewn-05799872-n",
+        "默认选项"
+      ],
+      "priority": 0.307692
+    },
+    {
+      "candidate": [
+        "oewn-13263308-n",
+        "购买选择权"
+      ],
+      "reference": [
+        "oewn-00792008-n",
+        "购并出价"
+      ],
+      "priority": 0.305556
+    },
+    {
+      "candidate": [
+        "oewn-13290706-n",
+        "解约退还金"
+      ],
+      "reference": [
+        "oewn-13369807-n",
+        "自保"
+      ],
+      "priority": 0.302789
+    },
+    {
+      "candidate": [
+        "oewn-13891452-n",
+        "双弧形线条"
+      ],
+      "reference": [
+        "oewn-05313554-n",
+        "上唇"
+      ],
+      "priority": 0.302326
+    },
+    {
+      "candidate": [
+        "oewn-13290706-n",
+        "解约退还金"
+      ],
+      "reference": [
+        "oewn-13368252-n",
+        "生命保险"
+      ],
+      "priority": 0.300971
+    },
+    {
+      "candidate": [
+        "oewn-09702363-n",
+        "穆拉比特人"
+      ],
+      "reference": [
+        "oewn-09943131-n",
+        "公民"
+      ],
+      "priority": 0.299559
+    },
+    {
+      "candidate": [
+        "oewn-15306547-n",
+        "投资回报率"
+      ],
+      "reference": [
+        "oewn-13387866-n",
+        "滚存"
+      ],
+      "priority": 0.298701
+    },
+    {
+      "candidate": [
+        "oewn-15216068-n",
+        "诸圣日前夕"
+      ],
+      "reference": [
+        "oewn-07591291-n",
+        "正餐"
+      ],
+      "priority": 0.297872
+    },
+    {
+      "candidate": [
+        "oewn-14123852-n",
+        "视觉失认症"
+      ],
+      "reference": [
+        "oewn-14176767-n",
+        "复视"
+      ],
+      "priority": 0.295082
+    },
+    {
+      "candidate": [
+        "oewn-00509102-n",
+        "抽彩给奖法"
+      ],
+      "reference": [
+        "oewn-03153474-n",
+        "冲天炉"
+      ],
+      "priority": 0.294118
+    },
+    {
+      "candidate": [
+        "oewn-15311128-n",
+        "每分钟字数"
+      ],
+      "reference": [
+        "oewn-13660884-n",
+        "亨利"
+      ],
+      "priority": 0.293839
+    },
+    {
+      "candidate": [
+        "oewn-13391388-n",
+        "评价准备金"
+      ],
+      "reference": [
+        "oewn-13330798-n",
+        "计税基数"
+      ],
+      "priority": 0.291391
+    },
+    {
+      "candidate": [
+        "oewn-15217887-n",
+        "耶稣升天节"
+      ],
+      "reference": [
+        "oewn-15252642-n",
+        "小时"
+      ],
+      "priority": 0.289655
+    },
+    {
+      "candidate": [
+        "oewn-02096080-n",
+        "斯塔福德狗"
+      ],
+      "reference": [
+        "oewn-03594978-n",
+        "夹克"
+      ],
+      "priority": 0.289157
+    },
+    {
+      "candidate": [
+        "oewn-06709754-n",
+        "登台读经文"
+      ],
+      "reference": [
+        "oewn-15154879-n",
+        "时候"
+      ],
+      "priority": 0.287671
+    },
+    {
+      "candidate": [
+        "oewn-03199496-n",
+        "均匀散射灯"
+      ],
+      "reference": [
+        "oewn-03642609-n",
+        "灯罩"
+      ],
+      "priority": 0.285714
+    },
+    {
+      "candidate": [
+        "oewn-02543888-n",
+        "细鳞胡瓜鱼"
+      ],
+      "reference": [
+        "oewn-02543043-n",
+        "香鱼"
+      ],
+      "priority": 0.285013
+    },
+    {
+      "candidate": [
+        "oewn-13840948-n",
+        "病床住用率"
+      ],
+      "reference": [
+        "oewn-14089487-n",
+        "重病"
+      ],
+      "priority": 0.281402
+    },
+    {
+      "candidate": [
+        "oewn-13313413-n",
+        "战败国赔款"
+      ],
+      "reference": [
+        "oewn-08322872-n",
+        "盟国"
+      ],
+      "priority": 0.280745
+    },
+    {
+      "candidate": [
+        "oewn-15272221-n",
+        "朝生暮死者"
+      ],
+      "reference": [
+        "oewn-15194468-n",
+        "暮色"
+      ],
+      "priority": 0.279204
+    },
+    {
+      "candidate": [
+        "oewn-14348629-n",
+        "耶稣的受难"
+      ],
+      "reference": [
+        "oewn-13960439-n",
+        "炼狱"
+      ],
+      "priority": 0.27907
+    },
+    {
+      "candidate": [
+        "oewn-03755928-n",
+        "约柜之金盖"
+      ],
+      "reference": [
+        "oewn-12595371-n",
+        "荆豆"
+      ],
+      "priority": 0.276316
+    },
+    {
+      "candidate": [
+        "oewn-14539858-n",
+        "贫困的区域"
+      ],
+      "reference": [
+        "oewn-08659720-n",
+        "街区"
+      ],
+      "priority": 0.275083
+    },
+    {
+      "candidate": [
+        "oewn-15304320-n",
+        "通货膨胀率"
+      ],
+      "reference": [
+        "oewn-07351990-n",
+        "变动"
+      ],
+      "priority": 0.272727
+    },
+    {
+      "candidate": [
+        "oewn-03425711-n",
+        "卫戍部队帽"
+      ],
+      "reference": [
+        "oewn-02814065-n",
+        "棉絮"
+      ],
+      "priority": 0.269841
+    },
+    {
+      "candidate": [
+        "oewn-13263382-n",
+        "卖出选择权"
+      ],
+      "reference": [
+        "oewn-13325530-n",
+        "卖价"
+      ],
+      "priority": 0.269809
+    },
+    {
+      "candidate": [
+        "oewn-14316073-n",
+        "粉碎性骨折"
+      ],
+      "reference": [
+        "oewn-14309164-n",
+        "外伤"
+      ],
+      "priority": 0.265823
+    },
+    {
+      "candidate": [
+        "oewn-13096801-n",
+        "紫绒丝膜菌"
+      ],
+      "reference": [
+        "oewn-13074368-n",
+        "牛排菌"
+      ],
+      "priority": 0.265823
+    },
+    {
+      "candidate": [
+        "oewn-03425711-n",
+        "卫戍部队帽"
+      ],
+      "reference": [
+        "oewn-03610717-n",
+        "跳伞服"
+      ],
+      "priority": 0.265306
+    },
+    {
+      "candidate": [
+        "oewn-00799022-n",
+        "耐力的考验"
+      ],
+      "reference": [
+        "oewn-02003608-n",
+        "涉禽"
+      ],
+      "priority": 0.265306
+    },
+    {
+      "candidate": [
+        "oewn-03051784-n",
+        "景泰蓝瓷器"
+      ],
+      "reference": [
+        "oewn-03652230-n",
+        "格构"
+      ],
+      "priority": 0.263889
+    },
+    {
+      "candidate": [
+        "oewn-13391388-n",
+        "评价准备金"
+      ],
+      "reference": [
+        "oewn-13356650-n",
+        "票面价值"
+      ],
+      "priority": 0.263415
+    },
+    {
+      "candidate": [
+        "oewn-03425711-n",
+        "卫戍部队帽"
+      ],
+      "reference": [
+        "oewn-01581901-n",
+        "渡鸦"
+      ],
+      "priority": 0.258065
+    },
+    {
+      "candidate": [
+        "oewn-12709664-n",
+        "芹叶太阳花"
+      ],
+      "reference": [
+        "oewn-12840488-n",
+        "蓝蓟"
+      ],
+      "priority": 0.257669
+    },
+    {
+      "candidate": [
+        "oewn-06547971-n",
+        "咨询和同意"
+      ],
+      "reference": [
+        "oewn-00597922-n",
+        "总统职位"
+      ],
+      "priority": 0.255556
+    },
+    {
+      "candidate": [
+        "oewn-03452975-n",
+        "戈尔迪之结"
+      ],
+      "reference": [
+        "oewn-03482985-n",
+        "半结"
+      ],
+      "priority": 0.253888
+    },
+    {
+      "candidate": [
+        "oewn-00441583-n",
+        "背越式跳高"
+      ],
+      "reference": [
+        "oewn-02172357-n",
+        "跳甲"
+      ],
+      "priority": 0.252919
+    },
+    {
+      "candidate": [
+        "oewn-13391388-n",
+        "评价准备金"
+      ],
+      "reference": [
+        "oewn-13380745-n",
+        "储金"
+      ],
+      "priority": 0.252256
+    },
+    {
+      "candidate": [
+        "oewn-13096801-n",
+        "紫绒丝膜菌"
+      ],
+      "reference": [
+        "oewn-13032439-n",
+        "菌褶"
+      ],
+      "priority": 0.247506
+    },
+    {
+      "candidate": [
+        "oewn-14230308-n",
+        "虹膜后粘连"
+      ],
+      "reference": [
+        "oewn-14728626-n",
+        "粘接剂"
+      ],
+      "priority": 0.245161
+    },
+    {
+      "candidate": [
+        "oewn-12972925-n",
+        "阔边假脉蕨"
+      ],
+      "reference": [
+        "oewn-13195252-n",
+        "双扇蕨"
+      ],
+      "priority": 0.244651
+    },
+    {
+      "candidate": [
+        "oewn-15217887-n",
+        "耶稣升天节"
+      ],
+      "reference": [
+        "oewn-15267020-n",
+        "降灵节"
+      ],
+      "priority": 0.243439
+    },
+    {
+      "candidate": [
+        "oewn-13436917-n",
+        "膳宿包定制"
+      ],
+      "reference": [
+        "oewn-13348158-n",
+        "房价"
+      ],
+      "priority": 0.240964
+    },
+    {
+      "candidate": [
+        "oewn-14456467-n",
+        "君王的身分"
+      ],
+      "reference": [
+        "oewn-08422560-n",
+        "君主国"
+      ],
+      "priority": 0.240449
+    },
+    {
+      "candidate": [
+        "oewn-15217887-n",
+        "耶稣升天节"
+      ],
+      "reference": [
+        "oewn-15274989-n",
+        "诞辰"
+      ],
+      "priority": 0.240437
+    },
+    {
+      "candidate": [
+        "oewn-03222803-n",
+        "狗腿形球穴"
+      ],
+      "reference": [
+        "oewn-13616519-n",
+        "小鸟球"
+      ],
+      "priority": 0.23871
+    },
+    {
+      "candidate": [
+        "oewn-03222803-n",
+        "狗腿形球穴"
+      ],
+      "reference": [
+        "oewn-13617211-n",
+        "老鹰球"
+      ],
+      "priority": 0.238298
+    },
+    {
+      "candidate": [
+        "oewn-07678863-n",
+        "牛的臀骨肉"
+      ],
+      "reference": [
+        "oewn-13936179-n",
+        "刻面"
+      ],
+      "priority": 0.236559
+    },
+    {
+      "candidate": [
+        "oewn-13313413-n",
+        "战败国赔款"
+      ],
+      "reference": [
+        "oewn-10648006-n",
+        "君主"
+      ],
+      "priority": 0.235294
+    },
+    {
+      "candidate": [
+        "oewn-13848945-n",
+        "翼展自重比"
+      ],
+      "reference": [
+        "oewn-02055429-n",
+        "军舰鸟"
+      ],
+      "priority": 0.235294
+    },
+    {
+      "candidate": [
+        "oewn-13971047-n",
+        "合适的位置"
+      ],
+      "reference": [
+        "oewn-14520294-n",
+        "秩序"
+      ],
+      "priority": 0.232558
+    },
+    {
+      "candidate": [
+        "oewn-15248139-n",
+        "春分或秋分"
+      ],
+      "reference": [
+        "oewn-15207024-n",
+        "元旦"
+      ],
+      "priority": 0.22973
+    },
+    {
+      "candidate": [
+        "oewn-03755928-n",
+        "约柜之金盖"
+      ],
+      "reference": [
+        "oewn-12578061-n",
+        "黄刀豆"
+      ],
+      "priority": 0.226804
+    },
+    {
+      "candidate": [
+        "oewn-03051784-n",
+        "景泰蓝瓷器"
+      ],
+      "reference": [
+        "oewn-07680515-n",
+        "肉干"
+      ],
+      "priority": 0.224
+    },
+    {
+      "candidate": [
+        "oewn-03452975-n",
+        "戈尔迪之结"
+      ],
+      "reference": [
+        "oewn-03821155-n",
+        "领带"
+      ],
+      "priority": 0.212014
+    },
+    {
+      "candidate": [
+        "oewn-15306547-n",
+        "投资回报率"
+      ],
+      "reference": [
+        "oewn-13397064-n",
+        "预付款"
+      ],
+      "priority": 0.21097
+    },
+    {
+      "candidate": [
+        "oewn-13843484-n",
+        "脸的宽长比"
+      ],
+      "reference": [
+        "oewn-13539766-n",
+        "变窄"
+      ],
+      "priority": 0.208333
+    },
+    {
+      "candidate": [
+        "oewn-15267530-n",
+        "圣神降临周"
+      ],
+      "reference": [
+        "oewn-15234841-n",
+        "元月"
+      ],
+      "priority": 0.2
+    },
+    {
+      "candidate": [
+        "oewn-00509102-n",
+        "抽彩给奖法"
+      ],
+      "reference": [
+        "oewn-13840566-n",
+        "防守率"
+      ],
+      "priority": 0.1875
+    },
+    {
+      "candidate": [
+        "oewn-15216662-n",
+        "耶稣受难节"
+      ],
+      "reference": [
+        "oewn-15195551-n",
+        "周末"
+      ],
+      "priority": 0.184971
+    },
+    {
+      "candidate": [
+        "oewn-00509102-n",
+        "抽彩给奖法"
+      ],
+      "reference": [
+        "oewn-00395050-n",
+        "自切"
+      ],
+      "priority": 0.183406
+    },
+    {
+      "candidate": [
+        "oewn-03452975-n",
+        "戈尔迪之结"
+      ],
+      "reference": [
+        "oewn-10518940-n",
+        "女王"
+      ],
+      "priority": 0.181818
+    },
+    {
+      "candidate": [
+        "oewn-15216068-n",
+        "诸圣日前夕"
+      ],
+      "reference": [
+        "oewn-15191238-n",
+        "下午"
+      ],
+      "priority": 0.174603
+    },
+    {
+      "candidate": [
+        "oewn-06547971-n",
+        "咨询和同意"
+      ],
+      "reference": [
+        "oewn-14840783-n",
+        "货币银"
+      ],
+      "priority": 0.146789
+    },
+    {
+      "candidate": [
+        "oewn-00509102-n",
+        "抽彩给奖法"
+      ],
+      "reference": [
+        "oewn-03526934-n",
+        "护垫"
+      ],
+      "priority": 0.092715
+    },
+    {
+      "candidate": [
+        "oewn-13294573-n",
+        "可免除项目"
+      ],
+      "reference": [
+        "oewn-13331561-n",
+        "预估税"
+      ],
+      "priority": 0.09009
+    }
+  ]
+}

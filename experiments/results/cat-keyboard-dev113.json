@@ -1,0 +1,68 @@
+{
+  "version": "0.2.0.dev113",
+  "date": "2026-12-07",
+  "seed": null,
+  "model": "deterministic font export and cat dictionary index",
+  "model_tokens": null,
+  "command": "python -X utf8 experiments/cat_keyboard.py",
+  "environment": {
+    "PYTHONPATH": "src;."
+  },
+  "source_dictionary_sha256": "3751ebe2e0b26c90bc0f14daee3e838284401ca9fc45cd9f6c110a3df613aac2",
+  "source_font_sha256": "e8ace4ca9f40022f5f5e9f9499d72062b679834b3cfb939874db1b23c7a1ea49",
+  "font_sha256": "a95069905495ff585e668b326a22880d3ea305c4d8e26b570ab393bc68a5eed5",
+  "font_family": "AWLP Cat Dictionary",
+  "font_bytes": 1807336,
+  "signs": 3000,
+  "words": 91,
+  "identical_font_tables": [
+    "glyf",
+    "loca",
+    "hmtx",
+    "cmap"
+  ],
+  "packed_bytes_per_pair": 3,
+  "audio_seconds": null,
+  "windows_font": {
+    "api": "Windows WPF GlyphTypeface",
+    "mapped_cat_glyphs": 3000,
+    "cmap_entries": 3001,
+    "families": [
+      "AWLP Cat Dictionary",
+      "猫猫小字典"
+    ]
+  },
+  "browser": {
+    "engine": "Chromium via Playwright",
+    "offline": true,
+    "query_types": [
+      "Chinese",
+      "cat pinyin",
+      "index",
+      "bits"
+    ],
+    "arrow_selection": true,
+    "clipboard_unicode_verified": true,
+    "downloads": [
+      "ttf",
+      "txt",
+      "bin"
+    ],
+    "binary_matches_existing_fixture": true,
+    "binary_example_hex": "0010000080300250",
+    "desktop_screenshot": "runs/cat-keyboard/review.png",
+    "mobile_screenshot": "runs/cat-keyboard/review-mobile.png"
+  },
+  "unittest": {
+    "command": "python -m unittest discover -s tests -v",
+    "tests": 381,
+    "seconds": 253.762,
+    "exit_code": 0,
+    "log": "runs/cat-keyboard-unittest.log",
+    "sha256": "50cbb39d3a02dbb5d9a264869ec673cbb86558604337beee9903d9612b48a617"
+  },
+  "claude_flavor": {
+    "result": "PASS 2 commands, 1 protected files",
+    "baseline_sha256": "7f288835678cd42f43d50aeed0eeea160081eef02106dbc0e5ddec1f7ec9d956"
+  }
+}

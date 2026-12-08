@@ -1,0 +1,6 @@
+{
+  "ask": ["可打磨", "press_A"],
+  "define": [
+    {"name": "可打磨", "params": ["?machine"], "body": ["and", ["ready", "?machine", "polish"], ["powered", "?machine"]]}
+  ]
+}

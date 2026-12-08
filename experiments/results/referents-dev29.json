@@ -1,0 +1,418 @@
+{
+  "carrier": "rhythmic-meow",
+  "scenario": "referents",
+  "reply_states": [
+    "ready",
+    "bindings",
+    "true",
+    "bindings",
+    "true",
+    "true",
+    "closed"
+  ],
+  "decoded_recorded_frames": 14,
+  "clarification_transmitted": false,
+  "events": [
+    {
+      "event": "send",
+      "message": {
+        "version": 1,
+        "id": 3153325411,
+        "kind": "hello",
+        "fields": {
+          "sender": "A",
+          "versions": [
+            2
+          ],
+          "action": "logic.dialogue/2",
+          "x-awlp-lexicon": "caacca3048ea884dff4054b36fffd64e",
+          "x-awlp-domain-names": [
+            "actors",
+            "places"
+          ],
+          "x-awlp-domains": "ef40c2ff98aa972e4d678b701348325f"
+        }
+      }
+    },
+    {
+      "event": "reply",
+      "message": {
+        "version": 1,
+        "id": 3288949647,
+        "kind": "ack",
+        "fields": {
+          "context": 3153325411,
+          "x-awlp-session": 3153325411,
+          "state": "ready",
+          "x-awlp-lexicon": "caacca3048ea884dff4054b36fffd64e",
+          "x-awlp-domain-names": [
+            "actors",
+            "places"
+          ],
+          "x-awlp-domains": "ef40c2ff98aa972e4d678b701348325f"
+        }
+      }
+    },
+    {
+      "event": "send",
+      "message": {
+        "version": 1,
+        "id": 1449876997,
+        "kind": "request",
+        "fields": {
+          "context": 3288949647,
+          "x-awlp-session": 3153325411,
+          "action": "logic.dialogue.ask/1",
+          "value": {
+            "ask": [
+              "located",
+              "sample",
+              "?q_place"
+            ],
+            "bind": {
+              "?q_place": "places"
+            }
+          }
+        }
+      }
+    },
+    {
+      "event": "reply",
+      "message": {
+        "version": 1,
+        "id": 2786014836,
+        "kind": "ack",
+        "fields": {
+          "context": 1449876997,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "false",
+                "refute": [
+                  "not_hub"
+                ],
+                "bind": {
+                  "?q_place": "hub"
+                }
+              },
+              {
+                "state": "true",
+                "support": [
+                  "location"
+                ],
+                "bind": {
+                  "?q_place": "lab"
+                }
+              },
+              {
+                "state": "false",
+                "refute": [
+                  "not_east"
+                ],
+                "bind": {
+                  "?q_place": "east_lab"
+                }
+              },
+              {
+                "state": "false",
+                "refute": [
+                  "not_corridor"
+                ],
+                "bind": {
+                  "?q_place": "junction"
+                }
+              }
+            ]
+          },
+          "x-awlp-session": 3153325411
+        }
+      }
+    },
+    {
+      "event": "send",
+      "message": {
+        "version": 1,
+        "id": 778634319,
+        "kind": "request",
+        "fields": {
+          "context": 2786014836,
+          "x-awlp-session": 3153325411,
+          "action": "logic.dialogue.ask/1",
+          "value": {
+            "ask": [
+              "not",
+              [
+                "closed",
+                "lab"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    {
+      "event": "reply",
+      "message": {
+        "version": 1,
+        "id": 1529052798,
+        "kind": "ack",
+        "fields": {
+          "context": 778634319,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "open"
+            ]
+          },
+          "x-awlp-session": 3153325411
+        }
+      }
+    },
+    {
+      "event": "send",
+      "message": {
+        "version": 1,
+        "id": 2038409994,
+        "kind": "request",
+        "fields": {
+          "context": 1529052798,
+          "x-awlp-session": 3153325411,
+          "action": "logic.dialogue.ask/1",
+          "value": {
+            "ask": [
+              "owns",
+              "?q_owner",
+              "sample"
+            ],
+            "bind": {
+              "?q_owner": "actors"
+            }
+          }
+        }
+      }
+    },
+    {
+      "event": "reply",
+      "message": {
+        "version": 1,
+        "id": 404926003,
+        "kind": "ack",
+        "fields": {
+          "context": 2038409994,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "true",
+                "support": [
+                  "maya_owns"
+                ],
+                "bind": {
+                  "?q_owner": "maya"
+                }
+              },
+              {
+                "state": "true",
+                "support": [
+                  "mei_owns"
+                ],
+                "bind": {
+                  "?q_owner": "mei"
+                }
+              },
+              {
+                "state": "false",
+                "refute": [
+                  "courier_does_not_own"
+                ],
+                "bind": {
+                  "?q_owner": "courier"
+                }
+              }
+            ]
+          },
+          "x-awlp-session": 3153325411
+        }
+      }
+    },
+    {
+      "event": "clarify",
+      "question": "你指的是哪一个？",
+      "options": [
+        {
+          "id": "maya",
+          "names": [
+            "玛雅",
+            "Maya"
+          ]
+        },
+        {
+          "id": "mei",
+          "names": [
+            "小梅",
+            "Mei"
+          ]
+        }
+      ]
+    },
+    {
+      "event": "send",
+      "message": {
+        "version": 1,
+        "id": 2649817029,
+        "kind": "request",
+        "fields": {
+          "context": 404926003,
+          "x-awlp-session": 3153325411,
+          "action": "logic.dialogue.ask/1",
+          "value": {
+            "ask": [
+              "owns",
+              "maya",
+              "sample"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "event": "reply",
+      "message": {
+        "version": 1,
+        "id": 1975665469,
+        "kind": "ack",
+        "fields": {
+          "context": 2649817029,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "maya_owns"
+            ]
+          },
+          "x-awlp-session": 3153325411
+        }
+      }
+    },
+    {
+      "event": "send",
+      "message": {
+        "version": 1,
+        "id": 598836642,
+        "kind": "request",
+        "fields": {
+          "context": 1975665469,
+          "x-awlp-session": 3153325411,
+          "action": "logic.dialogue.ask/1",
+          "value": {
+            "ask": [
+              "located",
+              "sample",
+              "lab"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "event": "reply",
+      "message": {
+        "version": 1,
+        "id": 2799229799,
+        "kind": "ack",
+        "fields": {
+          "context": 598836642,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "location"
+            ]
+          },
+          "x-awlp-session": 3153325411
+        }
+      }
+    },
+    {
+      "event": "send",
+      "message": {
+        "version": 1,
+        "id": 413368642,
+        "kind": "close",
+        "fields": {
+          "context": 2799229799,
+          "x-awlp-session": 3153325411
+        }
+      }
+    },
+    {
+      "event": "reply",
+      "message": {
+        "version": 1,
+        "id": 668694893,
+        "kind": "ack",
+        "fields": {
+          "context": 413368642,
+          "x-awlp-session": 3153325411,
+          "state": "closed"
+        }
+      }
+    }
+  ],
+  "grounded_clip": {
+    "duration_seconds": 44.52,
+    "message": {
+      "version": 1,
+      "id": 778634319,
+      "kind": "request",
+      "fields": {
+        "action": "logic.dialogue.ask/1",
+        "value": {
+          "ask": [
+            "not",
+            [
+              "closed",
+              "lab"
+            ]
+          ]
+        },
+        "context": 2786014836,
+        "x-awlp-session": 3153325411
+      }
+    }
+  },
+  "tracks": {
+    "initiator": {
+      "seconds": 387.33,
+      "frames": 7
+    },
+    "responder": {
+      "seconds": 501.63,
+      "frames": 7
+    }
+  },
+  "environment": {
+    "platform": "Windows",
+    "python": "3.13.7",
+    "numpy": "2.2.6"
+  },
+  "channel": "local PCM pipes between independent processes",
+  "compatibility": {
+    "initiator_version": "0.2.0.dev29",
+    "receiver_version": "0.2.0.dev28",
+    "carrier": "short-meow",
+    "decoded_recorded_frames": 14,
+    "reply_states": [
+      "ready",
+      "bindings",
+      "true",
+      "bindings",
+      "true",
+      "true",
+      "closed"
+    ],
+    "clarification_transmitted": false
+  }
+}

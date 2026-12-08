@@ -1,0 +1,4059 @@
+{
+  "version": "0.2.0.dev86",
+  "date": "2026-12-04",
+  "seed": null,
+  "model": "independent local AWLP reference receivers",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "examples/language/question_exchange_demo.py"
+  ],
+  "corpus_sha256": "894b49179e04033348b25b33c14fb091b3e8024f365bef9da3eb0a8a3e50909c",
+  "exchanges": [
+    {
+      "id": "01-11",
+      "text": "谁拿走了备用钥匙？",
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 8601,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "exists",
+                {
+                  "?event": "events"
+                },
+                [
+                  "and",
+                  [
+                    "agent_of",
+                    "?who",
+                    "?event"
+                  ],
+                  [
+                    "happens",
+                    "?event"
+                  ],
+                  [
+                    "instance_of",
+                    "?event",
+                    "从保管位置取出并带走"
+                  ],
+                  [
+                    "patient_of",
+                    "所指备用钥匙",
+                    "?event"
+                  ],
+                  [
+                    "changes_state",
+                    "?event",
+                    "所指备用钥匙",
+                    "备用钥匙保管位置",
+                    "实际带离保管位置"
+                  ]
+                ]
+              ],
+              "bind": {
+                "?who": "people"
+              }
+            },
+            "x-awlp-domains": "fe9fc80500093ca0869c4f3c7553de44",
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 410,
+        "original_speed_seconds": 288.42,
+        "sha256": "a828b01e5a7e39753aa80b0809a1f6645bc0ce1dc2e81a9d0a063d637cfaa0ca"
+      },
+      "trials": {
+        "one-verified-actor": {
+          "decoded": {
+            "version": 1,
+            "id": 948279725,
+            "kind": "ack",
+            "fields": {
+              "context": 8601,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "true",
+                    "support": [
+                      "local-1",
+                      "local-2",
+                      "local-3",
+                      "local-4",
+                      "local-5"
+                    ],
+                    "bind": {
+                      "?who": "甲"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "乙",
+                        "本次登记的移动事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "乙"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "丙",
+                        "本次登记的移动事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "丙"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 272,
+          "original_speed_seconds": 106.26,
+          "sha256": "7170dfd32beabcd1ce9bf3ef6bedbc2f9db9a31162a23dca447fffdac33a1cda"
+        },
+        "two-verified-actors": {
+          "decoded": {
+            "version": 1,
+            "id": 3586153668,
+            "kind": "ack",
+            "fields": {
+              "context": 8601,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "true",
+                    "support": [
+                      "local-1",
+                      "local-2",
+                      "local-3",
+                      "local-4",
+                      "local-5"
+                    ],
+                    "bind": {
+                      "?who": "甲"
+                    }
+                  },
+                  {
+                    "state": "true",
+                    "support": [
+                      "local-2",
+                      "local-3",
+                      "local-4",
+                      "local-5",
+                      "local-6"
+                    ],
+                    "bind": {
+                      "?who": "乙"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "丙",
+                        "本次登记的移动事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "丙"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 270,
+          "original_speed_seconds": 108.9,
+          "sha256": "59acfeb1aaf53606d172956e2599f0dcfbea1da3c7fee34781eedcf1c2fdf979"
+        },
+        "contradictory-actor": {
+          "decoded": {
+            "version": 1,
+            "id": 3787594454,
+            "kind": "ack",
+            "fields": {
+              "context": 8601,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "both",
+                    "support": [
+                      "local-1",
+                      "local-2",
+                      "local-3",
+                      "local-4",
+                      "local-5"
+                    ],
+                    "refute": [
+                      "local-6"
+                    ],
+                    "bind": {
+                      "?who": "甲"
+                    }
+                  },
+                  {
+                    "state": "true",
+                    "support": [
+                      "local-2",
+                      "local-3",
+                      "local-4",
+                      "local-5",
+                      "local-7"
+                    ],
+                    "bind": {
+                      "?who": "乙"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "丙",
+                        "本次登记的移动事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "丙"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 286,
+          "original_speed_seconds": 114.18,
+          "sha256": "b8db8c9adad2e7d70341467bcca5de1ab5975a0ac9c84e962e6650c186dcf75c"
+        },
+        "actor-explicitly-excluded": {
+          "decoded": {
+            "version": 1,
+            "id": 1647104140,
+            "kind": "ack",
+            "fields": {
+              "context": 8601,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "false",
+                    "refute": [
+                      "local-5"
+                    ],
+                    "bind": {
+                      "?who": "甲"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "乙",
+                        "本次登记的移动事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "乙"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "丙",
+                        "本次登记的移动事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "丙"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 240,
+          "original_speed_seconds": 95.7,
+          "sha256": "5dcacf7c72103427a558a5cd4ea7397123c638fda40bc19742557a4f5dfcf494"
+        },
+        "only-scheduled": {
+          "decoded": {
+            "version": 1,
+            "id": 565348721,
+            "kind": "ack",
+            "fields": {
+              "context": 8601,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "happens",
+                        "本次登记的移动事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "甲"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "乙",
+                        "本次登记的移动事件"
+                      ],
+                      [
+                        "happens",
+                        "本次登记的移动事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "乙"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "丙",
+                        "本次登记的移动事件"
+                      ],
+                      [
+                        "happens",
+                        "本次登记的移动事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "丙"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 343,
+          "original_speed_seconds": 98.34,
+          "sha256": "5eac72d29d90dc2d5fd15e58d60b1e2d4298a79e79f509579d24a1fb8c4cdaac"
+        },
+        "patient-is-not-the-actor": {
+          "decoded": {
+            "version": 1,
+            "id": 3095209915,
+            "kind": "ack",
+            "fields": {
+              "context": 8601,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "甲",
+                        "本次登记的移动事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "甲"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "乙",
+                        "本次登记的移动事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "乙"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "丙",
+                        "本次登记的移动事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "丙"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 274,
+          "original_speed_seconds": 90.42,
+          "sha256": "90c32e101647ab3c227f46676854c8c542ede6021986484e6b41dc630ffbd8a5"
+        },
+        "person-moved-a-different-item": {
+          "decoded": {
+            "version": 1,
+            "id": 1939173296,
+            "kind": "ack",
+            "fields": {
+              "context": 8601,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "patient_of",
+                        "所指备用钥匙",
+                        "本次登记的移动事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "甲"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "乙",
+                        "本次登记的移动事件"
+                      ],
+                      [
+                        "patient_of",
+                        "所指备用钥匙",
+                        "本次登记的移动事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "乙"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "丙",
+                        "本次登记的移动事件"
+                      ],
+                      [
+                        "patient_of",
+                        "所指备用钥匙",
+                        "本次登记的移动事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "丙"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 409,
+          "original_speed_seconds": 116.82,
+          "sha256": "8574a29a527412a5b998714cd3c89156074e443d0c90e7de77558f620670ce08"
+        },
+        "movement-result-belongs-to-different-event": {
+          "decoded": {
+            "version": 1,
+            "id": 239541218,
+            "kind": "ack",
+            "fields": {
+              "context": 8601,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "changes_state",
+                        "本次登记的移动事件",
+                        "所指备用钥匙",
+                        "备用钥匙保管位置",
+                        "实际带离保管位置"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "甲"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "乙",
+                        "本次登记的移动事件"
+                      ],
+                      [
+                        "changes_state",
+                        "本次登记的移动事件",
+                        "所指备用钥匙",
+                        "备用钥匙保管位置",
+                        "实际带离保管位置"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "乙"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "丙",
+                        "本次登记的移动事件"
+                      ],
+                      [
+                        "changes_state",
+                        "本次登记的移动事件",
+                        "所指备用钥匙",
+                        "备用钥匙保管位置",
+                        "实际带离保管位置"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "丙"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 568,
+          "original_speed_seconds": 153.78,
+          "sha256": "2e0ac6decd1f0682d71cf0d1017cb878c58507d109c6d6eeac002f48060a4804"
+        },
+        "different-destination": {
+          "decoded": {
+            "version": 1,
+            "id": 68506718,
+            "kind": "ack",
+            "fields": {
+              "context": 8601,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "changes_state",
+                        "本次登记的移动事件",
+                        "所指备用钥匙",
+                        "备用钥匙保管位置",
+                        "实际带离保管位置"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "甲"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "乙",
+                        "本次登记的移动事件"
+                      ],
+                      [
+                        "changes_state",
+                        "本次登记的移动事件",
+                        "所指备用钥匙",
+                        "备用钥匙保管位置",
+                        "实际带离保管位置"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "乙"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "丙",
+                        "本次登记的移动事件"
+                      ],
+                      [
+                        "changes_state",
+                        "本次登记的移动事件",
+                        "所指备用钥匙",
+                        "备用钥匙保管位置",
+                        "实际带离保管位置"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "丙"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 568,
+          "original_speed_seconds": 153.78,
+          "sha256": "7786dac0b4920cc36bc260ad8b096812f4027012f2c966268c88f2f8d47fab18"
+        },
+        "actor-outside-agreed-roster": {
+          "decoded": {
+            "version": 1,
+            "id": 149055789,
+            "kind": "ack",
+            "fields": {
+              "context": 8601,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "甲",
+                        "本次登记的移动事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "甲"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "乙",
+                        "本次登记的移动事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "乙"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "丙",
+                        "本次登记的移动事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "丙"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 274,
+          "original_speed_seconds": 90.42,
+          "sha256": "487521e518644b87c982f2602162b328a9e6764cc5111037d0780319e046f517"
+        },
+        "no-recorded-evidence": {
+          "decoded": {
+            "version": 1,
+            "id": 3334395244,
+            "kind": "ack",
+            "fields": {
+              "context": 8601,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "甲",
+                        "本次登记的移动事件"
+                      ],
+                      [
+                        "changes_state",
+                        "本次登记的移动事件",
+                        "所指备用钥匙",
+                        "备用钥匙保管位置",
+                        "实际带离保管位置"
+                      ],
+                      [
+                        "happens",
+                        "本次登记的移动事件"
+                      ],
+                      [
+                        "instance_of",
+                        "本次登记的移动事件",
+                        "从保管位置取出并带走"
+                      ],
+                      [
+                        "patient_of",
+                        "所指备用钥匙",
+                        "本次登记的移动事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "甲"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "乙",
+                        "本次登记的移动事件"
+                      ],
+                      [
+                        "changes_state",
+                        "本次登记的移动事件",
+                        "所指备用钥匙",
+                        "备用钥匙保管位置",
+                        "实际带离保管位置"
+                      ],
+                      [
+                        "happens",
+                        "本次登记的移动事件"
+                      ],
+                      [
+                        "instance_of",
+                        "本次登记的移动事件",
+                        "从保管位置取出并带走"
+                      ],
+                      [
+                        "patient_of",
+                        "所指备用钥匙",
+                        "本次登记的移动事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "乙"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "丙",
+                        "本次登记的移动事件"
+                      ],
+                      [
+                        "changes_state",
+                        "本次登记的移动事件",
+                        "所指备用钥匙",
+                        "备用钥匙保管位置",
+                        "实际带离保管位置"
+                      ],
+                      [
+                        "happens",
+                        "本次登记的移动事件"
+                      ],
+                      [
+                        "instance_of",
+                        "本次登记的移动事件",
+                        "从保管位置取出并带走"
+                      ],
+                      [
+                        "patient_of",
+                        "所指备用钥匙",
+                        "本次登记的移动事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "丙"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 1114,
+          "original_speed_seconds": 214.5,
+          "sha256": "9836ddc1ad9e5980373584206ffcc1bbe694bb34142de8dab97c1e7fcf60d930"
+        }
+      },
+      "mismatched_scope": {
+        "decoded": {
+          "version": 1,
+          "id": 892569103,
+          "kind": "error",
+          "fields": {
+            "context": 8601,
+            "detail": "domain-mismatch"
+          }
+        },
+        "canonical_packet_bytes": 38,
+        "original_speed_seconds": 34.98,
+        "sha256": "24ea4c1c335923e987a6629470bf40336af88d7a669ee6d57eee89b20ac9499f"
+      }
+    },
+    {
+      "id": "11-11",
+      "text": "谁把地毯搬到了客厅？",
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 8602,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "exists",
+                {
+                  "?event": "events"
+                },
+                [
+                  "and",
+                  [
+                    "agent_of",
+                    "?who",
+                    "?event"
+                  ],
+                  [
+                    "happens",
+                    "?event"
+                  ],
+                  [
+                    "instance_of",
+                    "?event",
+                    "oewn-01957669-v"
+                  ],
+                  [
+                    "patient_of",
+                    "所指地毯",
+                    "?event"
+                  ],
+                  [
+                    "changes_state",
+                    "?event",
+                    "所指地毯",
+                    "此前摆放位置",
+                    "所指客厅"
+                  ]
+                ]
+              ],
+              "bind": {
+                "?who": "people"
+              }
+            },
+            "x-awlp-domains": "fe9fc80500093ca0869c4f3c7553de44",
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 365,
+        "original_speed_seconds": 267.3,
+        "sha256": "e6d0ada049a12aa40036fce1557217292e1bce01145b0226467ba54606bcffb9"
+      },
+      "trials": {
+        "one-verified-actor": {
+          "decoded": {
+            "version": 1,
+            "id": 528230974,
+            "kind": "ack",
+            "fields": {
+              "context": 8602,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "true",
+                    "support": [
+                      "local-1",
+                      "local-2",
+                      "local-3",
+                      "local-4",
+                      "local-5"
+                    ],
+                    "bind": {
+                      "?who": "甲"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "乙",
+                        "本次登记的移动事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "乙"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "丙",
+                        "本次登记的移动事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "丙"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 272,
+          "original_speed_seconds": 106.26,
+          "sha256": "f44d491fd55e79ea9c0c9a8ee3d1f6b0f96fe422946821ef29882166ed4bcbc1"
+        },
+        "two-verified-actors": {
+          "decoded": {
+            "version": 1,
+            "id": 3060608468,
+            "kind": "ack",
+            "fields": {
+              "context": 8602,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "true",
+                    "support": [
+                      "local-1",
+                      "local-2",
+                      "local-3",
+                      "local-4",
+                      "local-5"
+                    ],
+                    "bind": {
+                      "?who": "甲"
+                    }
+                  },
+                  {
+                    "state": "true",
+                    "support": [
+                      "local-2",
+                      "local-3",
+                      "local-4",
+                      "local-5",
+                      "local-6"
+                    ],
+                    "bind": {
+                      "?who": "乙"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "丙",
+                        "本次登记的移动事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "丙"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 270,
+          "original_speed_seconds": 108.9,
+          "sha256": "e5ed140b356a05fc066cd1b281b39e147531c9ad1d5bc89e143be06c99bc6f66"
+        },
+        "contradictory-actor": {
+          "decoded": {
+            "version": 1,
+            "id": 295153196,
+            "kind": "ack",
+            "fields": {
+              "context": 8602,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "both",
+                    "support": [
+                      "local-1",
+                      "local-2",
+                      "local-3",
+                      "local-4",
+                      "local-5"
+                    ],
+                    "refute": [
+                      "local-6"
+                    ],
+                    "bind": {
+                      "?who": "甲"
+                    }
+                  },
+                  {
+                    "state": "true",
+                    "support": [
+                      "local-2",
+                      "local-3",
+                      "local-4",
+                      "local-5",
+                      "local-7"
+                    ],
+                    "bind": {
+                      "?who": "乙"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "丙",
+                        "本次登记的移动事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "丙"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 286,
+          "original_speed_seconds": 114.18,
+          "sha256": "94414a2b5fa9f851802f541b3b5bb4f2eecbb0aa3d06029840d67a1f3c271d8c"
+        },
+        "actor-explicitly-excluded": {
+          "decoded": {
+            "version": 1,
+            "id": 1353858478,
+            "kind": "ack",
+            "fields": {
+              "context": 8602,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "false",
+                    "refute": [
+                      "local-5"
+                    ],
+                    "bind": {
+                      "?who": "甲"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "乙",
+                        "本次登记的移动事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "乙"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "丙",
+                        "本次登记的移动事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "丙"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 240,
+          "original_speed_seconds": 98.34,
+          "sha256": "20d6fe2486db5aa4ea121b891e09d065fb85179bcd94d053016d5cf251a70e95"
+        },
+        "only-scheduled": {
+          "decoded": {
+            "version": 1,
+            "id": 250063354,
+            "kind": "ack",
+            "fields": {
+              "context": 8602,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "happens",
+                        "本次登记的移动事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "甲"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "乙",
+                        "本次登记的移动事件"
+                      ],
+                      [
+                        "happens",
+                        "本次登记的移动事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "乙"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "丙",
+                        "本次登记的移动事件"
+                      ],
+                      [
+                        "happens",
+                        "本次登记的移动事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "丙"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 343,
+          "original_speed_seconds": 100.98,
+          "sha256": "e81eb214d2d96bedea4adf96108b9ce54815d9edce91cf23097a135c490a4be4"
+        },
+        "patient-is-not-the-actor": {
+          "decoded": {
+            "version": 1,
+            "id": 1696834661,
+            "kind": "ack",
+            "fields": {
+              "context": 8602,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "甲",
+                        "本次登记的移动事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "甲"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "乙",
+                        "本次登记的移动事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "乙"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "丙",
+                        "本次登记的移动事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "丙"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 274,
+          "original_speed_seconds": 90.42,
+          "sha256": "7cbafd54842ccc0acb932bebd5bc45876deee0f981700175b6b57c8b9b67dcb2"
+        },
+        "person-moved-a-different-item": {
+          "decoded": {
+            "version": 1,
+            "id": 3361241552,
+            "kind": "ack",
+            "fields": {
+              "context": 8602,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "patient_of",
+                        "所指地毯",
+                        "本次登记的移动事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "甲"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "乙",
+                        "本次登记的移动事件"
+                      ],
+                      [
+                        "patient_of",
+                        "所指地毯",
+                        "本次登记的移动事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "乙"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "丙",
+                        "本次登记的移动事件"
+                      ],
+                      [
+                        "patient_of",
+                        "所指地毯",
+                        "本次登记的移动事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "丙"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 391,
+          "original_speed_seconds": 111.54,
+          "sha256": "c682b2e44adf73d6f25e83cd486f0d495ec31a9d26388f4a15488bddba4ba6f4"
+        },
+        "movement-result-belongs-to-different-event": {
+          "decoded": {
+            "version": 1,
+            "id": 15127571,
+            "kind": "ack",
+            "fields": {
+              "context": 8602,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "changes_state",
+                        "本次登记的移动事件",
+                        "所指地毯",
+                        "此前摆放位置",
+                        "所指客厅"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "甲"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "乙",
+                        "本次登记的移动事件"
+                      ],
+                      [
+                        "changes_state",
+                        "本次登记的移动事件",
+                        "所指地毯",
+                        "此前摆放位置",
+                        "所指客厅"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "乙"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "丙",
+                        "本次登记的移动事件"
+                      ],
+                      [
+                        "changes_state",
+                        "本次登记的移动事件",
+                        "所指地毯",
+                        "此前摆放位置",
+                        "所指客厅"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "丙"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 496,
+          "original_speed_seconds": 143.22,
+          "sha256": "88acbe342e64e69124a5395a7df5273a9966a924e956ccecfff6f0b9141980bf"
+        },
+        "different-destination": {
+          "decoded": {
+            "version": 1,
+            "id": 1820559979,
+            "kind": "ack",
+            "fields": {
+              "context": 8602,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "changes_state",
+                        "本次登记的移动事件",
+                        "所指地毯",
+                        "此前摆放位置",
+                        "所指客厅"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "甲"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "乙",
+                        "本次登记的移动事件"
+                      ],
+                      [
+                        "changes_state",
+                        "本次登记的移动事件",
+                        "所指地毯",
+                        "此前摆放位置",
+                        "所指客厅"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "乙"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "丙",
+                        "本次登记的移动事件"
+                      ],
+                      [
+                        "changes_state",
+                        "本次登记的移动事件",
+                        "所指地毯",
+                        "此前摆放位置",
+                        "所指客厅"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "丙"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 496,
+          "original_speed_seconds": 143.22,
+          "sha256": "817f90fa7443d2a3462ce3342a4b982bb2a0b08449b58e456d51f764ca7fd2c7"
+        },
+        "actor-outside-agreed-roster": {
+          "decoded": {
+            "version": 1,
+            "id": 2641587092,
+            "kind": "ack",
+            "fields": {
+              "context": 8602,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "甲",
+                        "本次登记的移动事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "甲"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "乙",
+                        "本次登记的移动事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "乙"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "丙",
+                        "本次登记的移动事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "丙"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 274,
+          "original_speed_seconds": 90.42,
+          "sha256": "620f094503acdf417330363dee641879cf7c4856d7a6bd02ba6b55c3afbe3c7a"
+        },
+        "no-recorded-evidence": {
+          "decoded": {
+            "version": 1,
+            "id": 55852421,
+            "kind": "ack",
+            "fields": {
+              "context": 8602,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "甲",
+                        "本次登记的移动事件"
+                      ],
+                      [
+                        "changes_state",
+                        "本次登记的移动事件",
+                        "所指地毯",
+                        "此前摆放位置",
+                        "所指客厅"
+                      ],
+                      [
+                        "happens",
+                        "本次登记的移动事件"
+                      ],
+                      [
+                        "instance_of",
+                        "本次登记的移动事件",
+                        "oewn-01957669-v"
+                      ],
+                      [
+                        "patient_of",
+                        "所指地毯",
+                        "本次登记的移动事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "甲"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "乙",
+                        "本次登记的移动事件"
+                      ],
+                      [
+                        "changes_state",
+                        "本次登记的移动事件",
+                        "所指地毯",
+                        "此前摆放位置",
+                        "所指客厅"
+                      ],
+                      [
+                        "happens",
+                        "本次登记的移动事件"
+                      ],
+                      [
+                        "instance_of",
+                        "本次登记的移动事件",
+                        "oewn-01957669-v"
+                      ],
+                      [
+                        "patient_of",
+                        "所指地毯",
+                        "本次登记的移动事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "乙"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "丙",
+                        "本次登记的移动事件"
+                      ],
+                      [
+                        "changes_state",
+                        "本次登记的移动事件",
+                        "所指地毯",
+                        "此前摆放位置",
+                        "所指客厅"
+                      ],
+                      [
+                        "happens",
+                        "本次登记的移动事件"
+                      ],
+                      [
+                        "instance_of",
+                        "本次登记的移动事件",
+                        "oewn-01957669-v"
+                      ],
+                      [
+                        "patient_of",
+                        "所指地毯",
+                        "本次登记的移动事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "丙"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 979,
+          "original_speed_seconds": 185.46,
+          "sha256": "407da5eba18df06b58daca325a94ba94eeed9d8f2a8d87f622e50130228d2b47"
+        }
+      },
+      "mismatched_scope": {
+        "decoded": {
+          "version": 1,
+          "id": 2322127206,
+          "kind": "error",
+          "fields": {
+            "context": 8602,
+            "detail": "domain-mismatch"
+          }
+        },
+        "canonical_packet_bytes": 38,
+        "original_speed_seconds": 34.98,
+        "sha256": "b84c1e0009783f0dc0bb5c13102a9824432eac1363330cb5cc7a76c75a21a2fe"
+      }
+    },
+    {
+      "id": "01-12",
+      "text": "明天几点集合？",
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 8603,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "version_of",
+                  "这组人当前的集合通知中的本次集合排期",
+                  "本次集合"
+                ],
+                [
+                  "listed_in",
+                  "这组人当前的集合通知中的本次集合排期",
+                  "这组人当前的集合通知"
+                ],
+                [
+                  "scheduled_for",
+                  "这组人当前的集合通知中的本次集合排期",
+                  "?when"
+                ],
+                [
+                  "ge",
+                  "?when",
+                  1796227200
+                ],
+                [
+                  "lt",
+                  "?when",
+                  1796313600
+                ]
+              ],
+              "bind": {
+                "?when": "times"
+              }
+            },
+            "x-awlp-domains": "99527884ffb5b1e55345b5cd43a13270",
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 455,
+        "original_speed_seconds": 262.02,
+        "sha256": "54b33f60afcf67f0cee1287deb2d14b87918b47a85861b73c3d316ae7d7c10b3"
+      },
+      "trials": {
+        "one-scheduled-time": {
+          "decoded": {
+            "version": 1,
+            "id": 2581185931,
+            "kind": "ack",
+            "fields": {
+              "context": 8603,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "true",
+                    "support": [
+                      "local-1",
+                      "local-2",
+                      "local-3"
+                    ],
+                    "bind": {
+                      "?when": 1796256000
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "这组人当前的集合通知中的本次集合排期",
+                        1796259600
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796259600
+                    }
+                  },
+                  {
+                    "state": "false",
+                    "refute": [],
+                    "bind": {
+                      "?when": 1796313600
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 254,
+          "original_speed_seconds": 130.02,
+          "sha256": "9abe1dde8ea1e4c5195a4cbc511d989e7a2fe10419eb88a6f510f0bd68a0f98f"
+        },
+        "two-unreconciled-scheduled-options": {
+          "decoded": {
+            "version": 1,
+            "id": 3518613897,
+            "kind": "ack",
+            "fields": {
+              "context": 8603,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "true",
+                    "support": [
+                      "local-1",
+                      "local-2",
+                      "local-3"
+                    ],
+                    "bind": {
+                      "?when": 1796256000
+                    }
+                  },
+                  {
+                    "state": "true",
+                    "support": [
+                      "local-1",
+                      "local-2",
+                      "local-4"
+                    ],
+                    "bind": {
+                      "?when": 1796259600
+                    }
+                  },
+                  {
+                    "state": "false",
+                    "refute": [],
+                    "bind": {
+                      "?when": 1796313600
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 202,
+          "original_speed_seconds": 66.66,
+          "sha256": "a8c62028c1c13617c5aa7e55ac833fd8b2363fcb1aada63cb697c22dbd70aa7e"
+        },
+        "one-time-disputed": {
+          "decoded": {
+            "version": 1,
+            "id": 97220888,
+            "kind": "ack",
+            "fields": {
+              "context": 8603,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "both",
+                    "support": [
+                      "local-1",
+                      "local-2",
+                      "local-3"
+                    ],
+                    "refute": [
+                      "local-4"
+                    ],
+                    "bind": {
+                      "?when": 1796256000
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "这组人当前的集合通知中的本次集合排期",
+                        1796259600
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796259600
+                    }
+                  },
+                  {
+                    "state": "false",
+                    "refute": [],
+                    "bind": {
+                      "?when": 1796313600
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 270,
+          "original_speed_seconds": 132.66,
+          "sha256": "07a78046e66cb3444ea57378b1d34486da158c19abe68f27065d87ea05cb7ae8"
+        },
+        "only-time-revoked": {
+          "decoded": {
+            "version": 1,
+            "id": 3039563906,
+            "kind": "ack",
+            "fields": {
+              "context": 8603,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "false",
+                    "refute": [
+                      "local-3"
+                    ],
+                    "bind": {
+                      "?when": 1796256000
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "这组人当前的集合通知中的本次集合排期",
+                        1796259600
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796259600
+                    }
+                  },
+                  {
+                    "state": "false",
+                    "refute": [],
+                    "bind": {
+                      "?when": 1796313600
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 238,
+          "original_speed_seconds": 119.46,
+          "sha256": "652b173693365b87a04bdefd763ea42138a521c0e076ac0ef2d3c195a96f1bd2"
+        },
+        "actual-start-without-schedule": {
+          "decoded": {
+            "version": 1,
+            "id": 4065090683,
+            "kind": "ack",
+            "fields": {
+              "context": 8603,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "这组人当前的集合通知中的本次集合排期",
+                        1796256000
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796256000
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "这组人当前的集合通知中的本次集合排期",
+                        1796259600
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796259600
+                    }
+                  },
+                  {
+                    "state": "false",
+                    "refute": [],
+                    "bind": {
+                      "?when": 1796313600
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 306,
+          "original_speed_seconds": 116.82,
+          "sha256": "0e2f2ab0267edf30e46b856e862a2aa1ad19731f2b137a73a527e0f77666be8a"
+        },
+        "next-midnight": {
+          "decoded": {
+            "version": 1,
+            "id": 4056225195,
+            "kind": "ack",
+            "fields": {
+              "context": 8603,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "这组人当前的集合通知中的本次集合排期",
+                        1796256000
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796256000
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "这组人当前的集合通知中的本次集合排期",
+                        1796259600
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796259600
+                    }
+                  },
+                  {
+                    "state": "false",
+                    "refute": [],
+                    "bind": {
+                      "?when": 1796313600
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 306,
+          "original_speed_seconds": 116.82,
+          "sha256": "6627c710ba9a96c7f2aafa10907530ad61b76ee811e5f8d067cb727a4cab645e"
+        },
+        "previous-timetable-with-active-row": {
+          "decoded": {
+            "version": 1,
+            "id": 2023994880,
+            "kind": "ack",
+            "fields": {
+              "context": 8603,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "这组人当前的集合通知中的本次集合排期",
+                        1796256000
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796256000
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "这组人当前的集合通知中的本次集合排期",
+                        1796259600
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796259600
+                    }
+                  },
+                  {
+                    "state": "false",
+                    "refute": [],
+                    "bind": {
+                      "?when": 1796313600
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 306,
+          "original_speed_seconds": 116.82,
+          "sha256": "fcce7c0365fd259e226c888d9db0b7ddc759fbe970844aac131a6d012b5ae283"
+        },
+        "other-trip-same-time": {
+          "decoded": {
+            "version": 1,
+            "id": 1418750056,
+            "kind": "ack",
+            "fields": {
+              "context": 8603,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "这组人当前的集合通知中的本次集合排期",
+                        1796256000
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796256000
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "这组人当前的集合通知中的本次集合排期",
+                        1796259600
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796259600
+                    }
+                  },
+                  {
+                    "state": "false",
+                    "refute": [],
+                    "bind": {
+                      "?when": 1796313600
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 306,
+          "original_speed_seconds": 116.82,
+          "sha256": "1a73f6215e3082b77103412a1729d3c5c21aa4d4c5394e9fd78f23e1b72d2e88"
+        },
+        "no-recorded-evidence": {
+          "decoded": {
+            "version": 1,
+            "id": 1067038543,
+            "kind": "ack",
+            "fields": {
+              "context": 8603,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "listed_in",
+                        "这组人当前的集合通知中的本次集合排期",
+                        "这组人当前的集合通知"
+                      ],
+                      [
+                        "scheduled_for",
+                        "这组人当前的集合通知中的本次集合排期",
+                        1796256000
+                      ],
+                      [
+                        "version_of",
+                        "这组人当前的集合通知中的本次集合排期",
+                        "本次集合"
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796256000
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "listed_in",
+                        "这组人当前的集合通知中的本次集合排期",
+                        "这组人当前的集合通知"
+                      ],
+                      [
+                        "scheduled_for",
+                        "这组人当前的集合通知中的本次集合排期",
+                        1796259600
+                      ],
+                      [
+                        "version_of",
+                        "这组人当前的集合通知中的本次集合排期",
+                        "本次集合"
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796259600
+                    }
+                  },
+                  {
+                    "state": "false",
+                    "refute": [],
+                    "bind": {
+                      "?when": 1796313600
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 664,
+          "original_speed_seconds": 151.14,
+          "sha256": "2968c4cdd22c8be52ccb5595b3946061570ef37e016969722fc2fc827d98638b"
+        }
+      },
+      "mismatched_scope": {
+        "decoded": {
+          "version": 1,
+          "id": 2914486512,
+          "kind": "error",
+          "fields": {
+            "context": 8603,
+            "detail": "domain-mismatch"
+          }
+        },
+        "canonical_packet_bytes": 38,
+        "original_speed_seconds": 34.98,
+        "sha256": "ba6da6ba824f72c326f6da01974613a02e9a14eef7f204d6b3cb1656df3c1a52"
+      }
+    },
+    {
+      "id": "02-12",
+      "text": "轮渡什么时候开？",
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 8604,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "version_of",
+                  "当前有效的轮渡班次表中的所指轮渡班次排期",
+                  "所指轮渡班次"
+                ],
+                [
+                  "listed_in",
+                  "当前有效的轮渡班次表中的所指轮渡班次排期",
+                  "当前有效的轮渡班次表"
+                ],
+                [
+                  "scheduled_for",
+                  "当前有效的轮渡班次表中的所指轮渡班次排期",
+                  "?when"
+                ]
+              ],
+              "bind": {
+                "?when": "times"
+              }
+            },
+            "x-awlp-domains": "99527884ffb5b1e55345b5cd43a13270",
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 449,
+        "original_speed_seconds": 243.54,
+        "sha256": "e2c879f6453d6d2a6eb19b8b4db8e6fe230184ef126578919ebab62be4c818b8"
+      },
+      "trials": {
+        "one-scheduled-time": {
+          "decoded": {
+            "version": 1,
+            "id": 3304157625,
+            "kind": "ack",
+            "fields": {
+              "context": 8604,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "true",
+                    "support": [
+                      "local-1",
+                      "local-2",
+                      "local-3"
+                    ],
+                    "bind": {
+                      "?when": 1796256000
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "当前有效的轮渡班次表中的所指轮渡班次排期",
+                        1796259600
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796259600
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "当前有效的轮渡班次表中的所指轮渡班次排期",
+                        1796313600
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796313600
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 342,
+          "original_speed_seconds": 130.02,
+          "sha256": "cd7c3252f1429f5cf3c7f48301a40971a51f94181a7a3cff2ab313940aef734a"
+        },
+        "two-unreconciled-scheduled-options": {
+          "decoded": {
+            "version": 1,
+            "id": 1732934431,
+            "kind": "ack",
+            "fields": {
+              "context": 8604,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "true",
+                    "support": [
+                      "local-1",
+                      "local-2",
+                      "local-3"
+                    ],
+                    "bind": {
+                      "?when": 1796256000
+                    }
+                  },
+                  {
+                    "state": "true",
+                    "support": [
+                      "local-1",
+                      "local-2",
+                      "local-4"
+                    ],
+                    "bind": {
+                      "?when": 1796259600
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "当前有效的轮渡班次表中的所指轮渡班次排期",
+                        1796313600
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796313600
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 284,
+          "original_speed_seconds": 127.38,
+          "sha256": "de99d4cd4dc58a19e5ad0df8e07d18d75d56b578bc76a0eac2ebc629524aed79"
+        },
+        "one-time-disputed": {
+          "decoded": {
+            "version": 1,
+            "id": 2691236051,
+            "kind": "ack",
+            "fields": {
+              "context": 8604,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "both",
+                    "support": [
+                      "local-1",
+                      "local-2",
+                      "local-3"
+                    ],
+                    "refute": [
+                      "local-4"
+                    ],
+                    "bind": {
+                      "?when": 1796256000
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "当前有效的轮渡班次表中的所指轮渡班次排期",
+                        1796259600
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796259600
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "当前有效的轮渡班次表中的所指轮渡班次排期",
+                        1796313600
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796313600
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 358,
+          "original_speed_seconds": 132.66,
+          "sha256": "e7ee9f78168f83c9e670d71c5edf0f99ec855ea492e983afe5b6b118ee0ec581"
+        },
+        "only-time-revoked": {
+          "decoded": {
+            "version": 1,
+            "id": 3555762909,
+            "kind": "ack",
+            "fields": {
+              "context": 8604,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "false",
+                    "refute": [
+                      "local-3"
+                    ],
+                    "bind": {
+                      "?when": 1796256000
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "当前有效的轮渡班次表中的所指轮渡班次排期",
+                        1796259600
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796259600
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "当前有效的轮渡班次表中的所指轮渡班次排期",
+                        1796313600
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796313600
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 326,
+          "original_speed_seconds": 124.74,
+          "sha256": "d6181c55c7d240523903424838222a9fe373669b52213060bf8f1bde56ff34f0"
+        },
+        "actual-start-without-schedule": {
+          "decoded": {
+            "version": 1,
+            "id": 2882309966,
+            "kind": "ack",
+            "fields": {
+              "context": 8604,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "当前有效的轮渡班次表中的所指轮渡班次排期",
+                        1796256000
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796256000
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "当前有效的轮渡班次表中的所指轮渡班次排期",
+                        1796259600
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796259600
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "当前有效的轮渡班次表中的所指轮渡班次排期",
+                        1796313600
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796313600
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 400,
+          "original_speed_seconds": 119.46,
+          "sha256": "713de2a0167b5b57abe7cd6c5eb21ea9d19cada68f4887d470ff52ec8df40144"
+        },
+        "next-midnight": {
+          "decoded": {
+            "version": 1,
+            "id": 2948081100,
+            "kind": "ack",
+            "fields": {
+              "context": 8604,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "当前有效的轮渡班次表中的所指轮渡班次排期",
+                        1796256000
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796256000
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "当前有效的轮渡班次表中的所指轮渡班次排期",
+                        1796259600
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796259600
+                    }
+                  },
+                  {
+                    "state": "true",
+                    "support": [
+                      "local-1",
+                      "local-2",
+                      "local-3"
+                    ],
+                    "bind": {
+                      "?when": 1796313600
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 342,
+          "original_speed_seconds": 130.02,
+          "sha256": "46707d4923b5e97c970fbe8a00b6c321fa0d4fd13b193118c6e3d754c7b326a1"
+        },
+        "previous-timetable-with-active-row": {
+          "decoded": {
+            "version": 1,
+            "id": 617924999,
+            "kind": "ack",
+            "fields": {
+              "context": 8604,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "当前有效的轮渡班次表中的所指轮渡班次排期",
+                        1796256000
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796256000
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "当前有效的轮渡班次表中的所指轮渡班次排期",
+                        1796259600
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796259600
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "当前有效的轮渡班次表中的所指轮渡班次排期",
+                        1796313600
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796313600
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 400,
+          "original_speed_seconds": 116.82,
+          "sha256": "12cc9ee2689c5826680dc3454728d8efecb746d620ba6e55c02e9fe4413901ce"
+        },
+        "other-trip-same-time": {
+          "decoded": {
+            "version": 1,
+            "id": 3222244245,
+            "kind": "ack",
+            "fields": {
+              "context": 8604,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "当前有效的轮渡班次表中的所指轮渡班次排期",
+                        1796256000
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796256000
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "当前有效的轮渡班次表中的所指轮渡班次排期",
+                        1796259600
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796259600
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "scheduled_for",
+                        "当前有效的轮渡班次表中的所指轮渡班次排期",
+                        1796313600
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796313600
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 400,
+          "original_speed_seconds": 119.46,
+          "sha256": "c170bce7ba216e105e7cc99454a55468753b6afdb4c007f601220c72905958c9"
+        },
+        "no-recorded-evidence": {
+          "decoded": {
+            "version": 1,
+            "id": 415609724,
+            "kind": "ack",
+            "fields": {
+              "context": 8604,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "listed_in",
+                        "当前有效的轮渡班次表中的所指轮渡班次排期",
+                        "当前有效的轮渡班次表"
+                      ],
+                      [
+                        "scheduled_for",
+                        "当前有效的轮渡班次表中的所指轮渡班次排期",
+                        1796256000
+                      ],
+                      [
+                        "version_of",
+                        "当前有效的轮渡班次表中的所指轮渡班次排期",
+                        "所指轮渡班次"
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796256000
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "listed_in",
+                        "当前有效的轮渡班次表中的所指轮渡班次排期",
+                        "当前有效的轮渡班次表"
+                      ],
+                      [
+                        "scheduled_for",
+                        "当前有效的轮渡班次表中的所指轮渡班次排期",
+                        1796259600
+                      ],
+                      [
+                        "version_of",
+                        "当前有效的轮渡班次表中的所指轮渡班次排期",
+                        "所指轮渡班次"
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796259600
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "listed_in",
+                        "当前有效的轮渡班次表中的所指轮渡班次排期",
+                        "当前有效的轮渡班次表"
+                      ],
+                      [
+                        "scheduled_for",
+                        "当前有效的轮渡班次表中的所指轮渡班次排期",
+                        1796313600
+                      ],
+                      [
+                        "version_of",
+                        "当前有效的轮渡班次表中的所指轮渡班次排期",
+                        "所指轮渡班次"
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 1796313600
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 991,
+          "original_speed_seconds": 153.78,
+          "sha256": "e1a50bb3836512cb2cf24289a078cb0fd422048978498b6394cebbe1a418d7a5"
+        }
+      },
+      "mismatched_scope": {
+        "decoded": {
+          "version": 1,
+          "id": 1210126106,
+          "kind": "error",
+          "fields": {
+            "context": 8604,
+            "detail": "domain-mismatch"
+          }
+        },
+        "canonical_packet_bytes": 38,
+        "original_speed_seconds": 34.98,
+        "sha256": "bfbf97f0f618e5b5e1c150d3f2a3bf564a6d0c9b7744988fc2bb1fb3466bfce9"
+      }
+    },
+    {
+      "id": "12-11",
+      "text": "谁画了这张画？",
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 8605,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "exists",
+                {
+                  "?creation": "events"
+                },
+                [
+                  "and",
+                  [
+                    "agent_of",
+                    "?who",
+                    "?creation"
+                  ],
+                  [
+                    "happens",
+                    "?creation"
+                  ],
+                  [
+                    "instance_of",
+                    "?creation",
+                    "oewn-01688794-v"
+                  ],
+                  [
+                    "result_of",
+                    "所指这张画",
+                    "?creation"
+                  ]
+                ]
+              ],
+              "bind": {
+                "?who": "people"
+              }
+            },
+            "x-awlp-domains": "8cdb1187308f61e9ffcbd8caac8558b9",
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 315,
+        "original_speed_seconds": 240.9,
+        "sha256": "ee4482d55b77fa9477d2c57e2b5e60f45451f2c8dcce0ff21fce9b34ca16e6c5"
+      },
+      "trials": {
+        "one-artist": {
+          "decoded": {
+            "version": 1,
+            "id": 1818562417,
+            "kind": "ack",
+            "fields": {
+              "context": 8605,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "true",
+                    "support": [
+                      "local-1",
+                      "local-2",
+                      "local-3",
+                      "local-4"
+                    ],
+                    "bind": {
+                      "?who": "甲"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "乙",
+                        "这张画的创作事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "乙"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "丙",
+                        "这张画的创作事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "丙"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 258,
+          "original_speed_seconds": 100.98,
+          "sha256": "0b30d68391980065d5ad5ff722cdeba1f97ef0b4fb7f88d1d9bed6143207f27d"
+        },
+        "two-artists": {
+          "decoded": {
+            "version": 1,
+            "id": 1326683774,
+            "kind": "ack",
+            "fields": {
+              "context": 8605,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "true",
+                    "support": [
+                      "local-1",
+                      "local-2",
+                      "local-3",
+                      "local-4"
+                    ],
+                    "bind": {
+                      "?who": "甲"
+                    }
+                  },
+                  {
+                    "state": "true",
+                    "support": [
+                      "local-2",
+                      "local-3",
+                      "local-4",
+                      "local-5"
+                    ],
+                    "bind": {
+                      "?who": "乙"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "丙",
+                        "这张画的创作事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "丙"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 251,
+          "original_speed_seconds": 103.62,
+          "sha256": "126064e7fb17e3a1ae19ed7bff35ef3e2c1ee97fadf4f2e6f5618c1dc32876e0"
+        },
+        "artist-disputed": {
+          "decoded": {
+            "version": 1,
+            "id": 2928248412,
+            "kind": "ack",
+            "fields": {
+              "context": 8605,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "both",
+                    "support": [
+                      "local-1",
+                      "local-2",
+                      "local-3",
+                      "local-4"
+                    ],
+                    "refute": [
+                      "local-5"
+                    ],
+                    "bind": {
+                      "?who": "甲"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "乙",
+                        "这张画的创作事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "乙"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "丙",
+                        "这张画的创作事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "丙"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 274,
+          "original_speed_seconds": 103.62,
+          "sha256": "59753540e3745f55893803a87c246cb5deb560f06fe66a3b0b81e90ba1116277"
+        },
+        "artist-excluded": {
+          "decoded": {
+            "version": 1,
+            "id": 3965706110,
+            "kind": "ack",
+            "fields": {
+              "context": 8605,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "false",
+                    "refute": [
+                      "local-4"
+                    ],
+                    "bind": {
+                      "?who": "甲"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "乙",
+                        "这张画的创作事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "乙"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "丙",
+                        "这张画的创作事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "丙"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 234,
+          "original_speed_seconds": 93.06,
+          "sha256": "24d8dc30557bda924fa18059f7d0696df14042e9a2c6f25a70592629ac8cdea5"
+        },
+        "owner-not-artist": {
+          "decoded": {
+            "version": 1,
+            "id": 4197029503,
+            "kind": "ack",
+            "fields": {
+              "context": 8605,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "甲",
+                        "这张画的创作事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "甲"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "乙",
+                        "这张画的创作事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "乙"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "丙",
+                        "这张画的创作事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "丙"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 265,
+          "original_speed_seconds": 87.78,
+          "sha256": "db81aa9fe6e5226848a8517c7dd9a88c6146fa3b15b69c518ecb2d2cacd0341e"
+        },
+        "painted-another-picture": {
+          "decoded": {
+            "version": 1,
+            "id": 216446459,
+            "kind": "ack",
+            "fields": {
+              "context": 8605,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "result_of",
+                        "所指这张画",
+                        "这张画的创作事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "甲"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "乙",
+                        "这张画的创作事件"
+                      ],
+                      [
+                        "result_of",
+                        "所指这张画",
+                        "这张画的创作事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "乙"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "丙",
+                        "这张画的创作事件"
+                      ],
+                      [
+                        "result_of",
+                        "所指这张画",
+                        "这张画的创作事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "丙"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 382,
+          "original_speed_seconds": 103.62,
+          "sha256": "334330b81615842b1b61dea759111a80328521f86a89aceac14ab8e0c2632fb2"
+        },
+        "planned-painting": {
+          "decoded": {
+            "version": 1,
+            "id": 3185377185,
+            "kind": "ack",
+            "fields": {
+              "context": 8605,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "happens",
+                        "这张画的创作事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "甲"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "乙",
+                        "这张画的创作事件"
+                      ],
+                      [
+                        "happens",
+                        "这张画的创作事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "乙"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "丙",
+                        "这张画的创作事件"
+                      ],
+                      [
+                        "happens",
+                        "这张画的创作事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "丙"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 328,
+          "original_speed_seconds": 95.7,
+          "sha256": "6d4b840bfc752764126668c8ecb6b7de77833928e13fb3cd789f813b39b7b738"
+        },
+        "restoration-instead-of-creation": {
+          "decoded": {
+            "version": 1,
+            "id": 3628513519,
+            "kind": "ack",
+            "fields": {
+              "context": 8605,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "instance_of",
+                        "这张画的创作事件",
+                        "oewn-01688794-v"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "甲"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "乙",
+                        "这张画的创作事件"
+                      ],
+                      [
+                        "instance_of",
+                        "这张画的创作事件",
+                        "oewn-01688794-v"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "乙"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "丙",
+                        "这张画的创作事件"
+                      ],
+                      [
+                        "instance_of",
+                        "这张画的创作事件",
+                        "oewn-01688794-v"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "丙"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 388,
+          "original_speed_seconds": 106.26,
+          "sha256": "9f90cd2fba44f38f7f0d9eb291b781af0958438d49f2e2577d0d85eb01ea948d"
+        },
+        "no-recorded-evidence": {
+          "decoded": {
+            "version": 1,
+            "id": 2756809174,
+            "kind": "ack",
+            "fields": {
+              "context": 8605,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "甲",
+                        "这张画的创作事件"
+                      ],
+                      [
+                        "happens",
+                        "这张画的创作事件"
+                      ],
+                      [
+                        "instance_of",
+                        "这张画的创作事件",
+                        "oewn-01688794-v"
+                      ],
+                      [
+                        "result_of",
+                        "所指这张画",
+                        "这张画的创作事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "甲"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "乙",
+                        "这张画的创作事件"
+                      ],
+                      [
+                        "happens",
+                        "这张画的创作事件"
+                      ],
+                      [
+                        "instance_of",
+                        "这张画的创作事件",
+                        "oewn-01688794-v"
+                      ],
+                      [
+                        "result_of",
+                        "所指这张画",
+                        "这张画的创作事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "乙"
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "agent_of",
+                        "丙",
+                        "这张画的创作事件"
+                      ],
+                      [
+                        "happens",
+                        "这张画的创作事件"
+                      ],
+                      [
+                        "instance_of",
+                        "这张画的创作事件",
+                        "oewn-01688794-v"
+                      ],
+                      [
+                        "result_of",
+                        "所指这张画",
+                        "这张画的创作事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?who": "丙"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 685,
+          "original_speed_seconds": 137.94,
+          "sha256": "0a55466e3bfc4a3bc16431e6998678b68caee80b3e2451a97c13d9830217cd81"
+        }
+      },
+      "mismatched_scope": {
+        "decoded": {
+          "version": 1,
+          "id": 1211371945,
+          "kind": "error",
+          "fields": {
+            "context": 8605,
+            "detail": "domain-mismatch"
+          }
+        },
+        "canonical_packet_bytes": 38,
+        "original_speed_seconds": 34.98,
+        "sha256": "937db184194bd334edb72bc66836f9845c861979ee7e3477ddb453b4f14f60bc"
+      }
+    },
+    {
+      "id": "06-12",
+      "text": "样本什么时候采集的？",
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 8606,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "exists",
+                {
+                  "?collection": "events"
+                },
+                [
+                  "and",
+                  [
+                    "happens",
+                    "?collection"
+                  ],
+                  [
+                    "instance_of",
+                    "?collection",
+                    "实际采集样本"
+                  ],
+                  [
+                    "result_of",
+                    "所指样本",
+                    "?collection"
+                  ],
+                  [
+                    "occurs_at",
+                    "?collection",
+                    "?when"
+                  ]
+                ]
+              ],
+              "bind": {
+                "?when": "times"
+              }
+            },
+            "x-awlp-domains": "47b784011c5d8befe41feb875a9aa457",
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 327,
+        "original_speed_seconds": 243.54,
+        "sha256": "3b0c5b842ea0a739e475d9dbbcf86c3f9a1cbfd018ffa2f04bb5d8742a293ca1"
+      },
+      "trials": {
+        "actual-time": {
+          "decoded": {
+            "version": 1,
+            "id": 641886261,
+            "kind": "ack",
+            "fields": {
+              "context": 8606,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "true",
+                    "support": [
+                      "local-1",
+                      "local-2",
+                      "local-3",
+                      "local-4"
+                    ],
+                    "bind": {
+                      "?when": 100
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "occurs_at",
+                        "这份样本的实际采集事件",
+                        220
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 220
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "occurs_at",
+                        "这份样本的实际采集事件",
+                        320
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 320
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 274,
+          "original_speed_seconds": 108.9,
+          "sha256": "8cd55618e7f895f04087a71f9a84a8a7188d4712bee492a0edf6594da305a009"
+        },
+        "unreconciled-records": {
+          "decoded": {
+            "version": 1,
+            "id": 2215957142,
+            "kind": "ack",
+            "fields": {
+              "context": 8606,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "true",
+                    "support": [
+                      "local-1",
+                      "local-2",
+                      "local-3",
+                      "local-4"
+                    ],
+                    "bind": {
+                      "?when": 100
+                    }
+                  },
+                  {
+                    "state": "true",
+                    "support": [
+                      "local-1",
+                      "local-2",
+                      "local-3",
+                      "local-5"
+                    ],
+                    "bind": {
+                      "?when": 220
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "occurs_at",
+                        "这份样本的实际采集事件",
+                        320
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 320
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 258,
+          "original_speed_seconds": 106.26,
+          "sha256": "2ee2e41fbf83bf3933ea4fe70fe7095bb81920f59bafc694e89624e8f933bb76"
+        },
+        "time-disputed": {
+          "decoded": {
+            "version": 1,
+            "id": 1732247539,
+            "kind": "ack",
+            "fields": {
+              "context": 8606,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "both",
+                    "support": [
+                      "local-1",
+                      "local-2",
+                      "local-3",
+                      "local-4"
+                    ],
+                    "refute": [
+                      "local-5"
+                    ],
+                    "bind": {
+                      "?when": 100
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "occurs_at",
+                        "这份样本的实际采集事件",
+                        220
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 220
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "occurs_at",
+                        "这份样本的实际采集事件",
+                        320
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 320
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 290,
+          "original_speed_seconds": 111.54,
+          "sha256": "c98623f065d46262f9d1d9d1294d809348e6e29ad0e99e81899122731ecb3cdb"
+        },
+        "time-excluded": {
+          "decoded": {
+            "version": 1,
+            "id": 2325060999,
+            "kind": "ack",
+            "fields": {
+              "context": 8606,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "false",
+                    "refute": [
+                      "local-4"
+                    ],
+                    "bind": {
+                      "?when": 100
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "occurs_at",
+                        "这份样本的实际采集事件",
+                        220
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 220
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "occurs_at",
+                        "这份样本的实际采集事件",
+                        320
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 320
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 250,
+          "original_speed_seconds": 100.98,
+          "sha256": "a7e1617ff61f2ddedeb61ad93429c92bcb563c581ccb5fa7e262069d5767717f"
+        },
+        "logging-time": {
+          "decoded": {
+            "version": 1,
+            "id": 4188099931,
+            "kind": "ack",
+            "fields": {
+              "context": 8606,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "occurs_at",
+                        "这份样本的实际采集事件",
+                        100
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 100
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "occurs_at",
+                        "这份样本的实际采集事件",
+                        220
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 220
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "occurs_at",
+                        "这份样本的实际采集事件",
+                        320
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 320
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 289,
+          "original_speed_seconds": 95.7,
+          "sha256": "19250a6384e6e373ce069555e32de912fe22a9491f3574d03eca847b2649c416"
+        },
+        "plan-only": {
+          "decoded": {
+            "version": 1,
+            "id": 2616451187,
+            "kind": "ack",
+            "fields": {
+              "context": 8606,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "happens",
+                        "这份样本的实际采集事件"
+                      ],
+                      [
+                        "occurs_at",
+                        "这份样本的实际采集事件",
+                        100
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 100
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "happens",
+                        "这份样本的实际采集事件"
+                      ],
+                      [
+                        "occurs_at",
+                        "这份样本的实际采集事件",
+                        220
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 220
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "happens",
+                        "这份样本的实际采集事件"
+                      ],
+                      [
+                        "occurs_at",
+                        "这份样本的实际采集事件",
+                        320
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 320
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 421,
+          "original_speed_seconds": 106.26,
+          "sha256": "6a960c277cff163361aa1b6303632248d8215c12f0b19c4657cd27c5a5cccffa"
+        },
+        "other-sample": {
+          "decoded": {
+            "version": 1,
+            "id": 3186627535,
+            "kind": "ack",
+            "fields": {
+              "context": 8606,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "result_of",
+                        "所指样本",
+                        "这份样本的实际采集事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 100
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "occurs_at",
+                        "这份样本的实际采集事件",
+                        220
+                      ],
+                      [
+                        "result_of",
+                        "所指样本",
+                        "这份样本的实际采集事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 220
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "occurs_at",
+                        "这份样本的实际采集事件",
+                        320
+                      ],
+                      [
+                        "result_of",
+                        "所指样本",
+                        "这份样本的实际采集事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 320
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 419,
+          "original_speed_seconds": 116.82,
+          "sha256": "630c9bb1cf5b4f6f9963817b51c317aad0ce198d0d28638970c1e8a50753fda6"
+        },
+        "storage-event-time": {
+          "decoded": {
+            "version": 1,
+            "id": 2305343655,
+            "kind": "ack",
+            "fields": {
+              "context": 8606,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "occurs_at",
+                        "这份样本的实际采集事件",
+                        100
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 100
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "occurs_at",
+                        "这份样本的实际采集事件",
+                        220
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 220
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "occurs_at",
+                        "这份样本的实际采集事件",
+                        320
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 320
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 289,
+          "original_speed_seconds": 95.7,
+          "sha256": "22cb67d4eb12216668a27cb7545e824047c91fa18b2540658210906bb499bccf"
+        },
+        "no-recorded-evidence": {
+          "decoded": {
+            "version": 1,
+            "id": 2230824461,
+            "kind": "ack",
+            "fields": {
+              "context": 8606,
+              "state": "bindings",
+              "value": {
+                "rows": [
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "happens",
+                        "这份样本的实际采集事件"
+                      ],
+                      [
+                        "instance_of",
+                        "这份样本的实际采集事件",
+                        "实际采集样本"
+                      ],
+                      [
+                        "occurs_at",
+                        "这份样本的实际采集事件",
+                        100
+                      ],
+                      [
+                        "result_of",
+                        "所指样本",
+                        "这份样本的实际采集事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 100
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "happens",
+                        "这份样本的实际采集事件"
+                      ],
+                      [
+                        "instance_of",
+                        "这份样本的实际采集事件",
+                        "实际采集样本"
+                      ],
+                      [
+                        "occurs_at",
+                        "这份样本的实际采集事件",
+                        220
+                      ],
+                      [
+                        "result_of",
+                        "所指样本",
+                        "这份样本的实际采集事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 220
+                    }
+                  },
+                  {
+                    "state": "unknown",
+                    "need": [
+                      [
+                        "happens",
+                        "这份样本的实际采集事件"
+                      ],
+                      [
+                        "instance_of",
+                        "这份样本的实际采集事件",
+                        "实际采集样本"
+                      ],
+                      [
+                        "occurs_at",
+                        "这份样本的实际采集事件",
+                        320
+                      ],
+                      [
+                        "result_of",
+                        "所指样本",
+                        "这份样本的实际采集事件"
+                      ]
+                    ],
+                    "bind": {
+                      "?when": 320
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 799,
+          "original_speed_seconds": 148.5,
+          "sha256": "ccd2eaa6124c011d1e68d5d7485576d5519b7e5ed7db70ea137fa8bd4898afe8"
+        }
+      },
+      "mismatched_scope": {
+        "decoded": {
+          "version": 1,
+          "id": 3533202868,
+          "kind": "error",
+          "fields": {
+            "context": 8606,
+            "detail": "domain-mismatch"
+          }
+        },
+        "canonical_packet_bytes": 38,
+        "original_speed_seconds": 34.98,
+        "sha256": "9c567a7c2e1fb331f5e9608274b2645974b30e3947520c6f0acd4dcc258efd22"
+      }
+    }
+  ]
+}

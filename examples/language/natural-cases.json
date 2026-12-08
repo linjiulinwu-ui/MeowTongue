@@ -1,0 +1,56 @@
+{
+  "seal": {
+    "text": "把「涂膜闩」定义成膜片 M1 表面潮湿，而且封条 S1 完整。涂膜闩成立吗？",
+    "draft": {
+      "goal": {
+        "ask": ["涂膜闩", "M1", "S1"],
+        "define": [
+          {"name": "涂膜闩", "params": ["?film", "?seal"], "body": ["and", ["wet", "?film"], ["intact", "?seal"]]}
+        ]
+      }
+    },
+    "share": {
+      "knowledge": {
+        "facts": [
+          {"id": "sender_private_seal", "literal": ["intact", "S1"]},
+          {"id": "sender_private_unrelated", "literal": ["powered", "private_auxiliary"]}
+        ]
+      },
+      "disclose": [["intact", "S1"]]
+    },
+    "peer": {
+      "facts": [{"id": "peer_private_film", "literal": ["wet", "M1"]}]
+    },
+    "needed": ["intact", "S1"],
+    "support": ["peer_private_film", "premise:0"]
+  },
+  "prints": {
+    "text": "在公开的样张集合 prints 里，至少有两张通过了核验台 Q1 的核验吗？",
+    "domains": {"prints": ["P1", "P2", "P3"]},
+    "draft": {
+      "goal": {
+        "ask": ["count.atleast", 2, {"?page": "prints"}, ["verified_by", "?page", "Q1"]]
+      }
+    },
+    "share": {
+      "knowledge": {
+        "domains": {"prints": ["P3", "P1", "P2"], "private_batch": ["withheld_batch"]},
+        "facts": [{"id": "sender_private_print", "literal": ["verified_by", "P2", "Q1"]}]
+      },
+      "disclose": [["verified_by", "P2", "Q1"]]
+    },
+    "peer": {
+      "domains": {"prints": ["P2", "P3", "P1"]},
+      "facts": [
+        {"id": "peer_private_first_print", "literal": ["verified_by", "P1", "Q1"]},
+        {"id": "peer_private_third_print", "literal": ["not", ["verified_by", "P3", "Q1"]]}
+      ]
+    },
+    "needed": ["verified_by", "P2", "Q1"],
+    "support": ["peer_private_first_print", "premise:0"]
+  },
+  "ambiguous": {
+    "text": "那里已经检查过了吧？",
+    "draft": {"clarify": "「那里」指哪个地点，要核对哪项检查？"}
+  }
+}

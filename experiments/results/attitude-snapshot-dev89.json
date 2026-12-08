@@ -1,0 +1,48 @@
+{
+  "version": "0.2.0.dev89",
+  "date": "2026-12-04",
+  "seed": null,
+  "model": "local AWLP reference engines",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "runs/language-dev89/verify_attitude.py"
+  ],
+  "logic_quality_gate": {
+    "numerator": 84,
+    "denominator": 240,
+    "percent": 35.0,
+    "reached_gates": [
+      10,
+      20,
+      30
+    ],
+    "audited_gates": [
+      10,
+      20,
+      30
+    ],
+    "pending_gates": []
+  },
+  "volume": {
+    "numerator": 17493,
+    "denominator": 69000,
+    "percent": 25.352174,
+    "reached_gates": [
+      10,
+      20
+    ],
+    "audited_gates": [
+      10,
+      20
+    ],
+    "pending_gates": []
+  },
+  "distinct_frozen_shapes": 84,
+  "attitude_replies": 56,
+  "content_replies": 12,
+  "reproduced_vocabulary_evaluations": 86415,
+  "vocabulary_sample_wavs": 40,
+  "assertion_canonical_bytes": 2583,
+  "assertion_original_speed_seconds": 1574.76
+}

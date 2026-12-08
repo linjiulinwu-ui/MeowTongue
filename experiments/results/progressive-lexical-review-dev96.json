@@ -1,0 +1,187 @@
+{
+  "version": "0.2.0.dev96",
+  "date": "2026-12-04",
+  "seed": null,
+  "model": "local retrieval with a fixed proxy tokenizer",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "runs/progressive-lexical-review/replay.py",
+    "--tokenizer",
+    "C:/Users/Administrator/.cache/huggingface\\hub\\models--ResembleAI--chatterbox\\snapshots\\5bb1f6ee58e50c3b8d408bc82a6d3740c2db6e18\\tokenizer.json"
+  ],
+  "admitted_fixed_entries": 0,
+  "profiles": {
+    "1": {
+      "totals": {
+        "candidates": 1129,
+        "full_context_tokens": 475099,
+        "first_pass_tokens": 232894,
+        "known_pairs_total": 9,
+        "known_pairs_in_first_pass": 6,
+        "known_pairs_recovered_by_direct_request": 3,
+        "candidates_with_exact_full_evidence_recovery": 1129
+      },
+      "batches": [
+        {
+          "batch": "dev88",
+          "report": "progressive-lexical-review-dev88-dev96.json",
+          "candidates": 139,
+          "full_context_tokens": 57653,
+          "first_pass_tokens": 29053,
+          "known_pairs_total": 9,
+          "known_pairs_in_first_pass": 6,
+          "known_pairs_recovered_by_direct_request": 3,
+          "candidates_with_exact_full_evidence_recovery": 139
+        },
+        {
+          "batch": "dev90",
+          "report": "progressive-lexical-review-dev90-dev96.json",
+          "candidates": 279,
+          "full_context_tokens": 114854,
+          "first_pass_tokens": 55793,
+          "known_pairs_total": 0,
+          "known_pairs_in_first_pass": 0,
+          "known_pairs_recovered_by_direct_request": 0,
+          "candidates_with_exact_full_evidence_recovery": 279
+        },
+        {
+          "batch": "dev92",
+          "report": "progressive-lexical-review-dev92-dev96.json",
+          "candidates": 314,
+          "full_context_tokens": 132787,
+          "first_pass_tokens": 65820,
+          "known_pairs_total": 0,
+          "known_pairs_in_first_pass": 0,
+          "known_pairs_recovered_by_direct_request": 0,
+          "candidates_with_exact_full_evidence_recovery": 314
+        },
+        {
+          "batch": "dev95",
+          "report": "progressive-lexical-review-dev95-dev96.json",
+          "candidates": 397,
+          "full_context_tokens": 169805,
+          "first_pass_tokens": 82228,
+          "known_pairs_total": 0,
+          "known_pairs_in_first_pass": 0,
+          "known_pairs_recovered_by_direct_request": 0,
+          "candidates_with_exact_full_evidence_recovery": 397
+        }
+      ]
+    },
+    "2": {
+      "totals": {
+        "candidates": 1129,
+        "full_context_tokens": 475099,
+        "first_pass_tokens": 313578,
+        "known_pairs_total": 9,
+        "known_pairs_in_first_pass": 8,
+        "known_pairs_recovered_by_direct_request": 1,
+        "candidates_with_exact_full_evidence_recovery": 1129
+      },
+      "batches": [
+        {
+          "batch": "dev88",
+          "report": "progressive-lexical-review-dev88-min2-dev96.json",
+          "candidates": 139,
+          "full_context_tokens": 57653,
+          "first_pass_tokens": 38406,
+          "known_pairs_total": 9,
+          "known_pairs_in_first_pass": 8,
+          "known_pairs_recovered_by_direct_request": 1,
+          "candidates_with_exact_full_evidence_recovery": 139
+        },
+        {
+          "batch": "dev90",
+          "report": "progressive-lexical-review-dev90-min2-dev96.json",
+          "candidates": 279,
+          "full_context_tokens": 114854,
+          "first_pass_tokens": 75790,
+          "known_pairs_total": 0,
+          "known_pairs_in_first_pass": 0,
+          "known_pairs_recovered_by_direct_request": 0,
+          "candidates_with_exact_full_evidence_recovery": 279
+        },
+        {
+          "batch": "dev92",
+          "report": "progressive-lexical-review-dev92-min2-dev96.json",
+          "candidates": 314,
+          "full_context_tokens": 132787,
+          "first_pass_tokens": 87864,
+          "known_pairs_total": 0,
+          "known_pairs_in_first_pass": 0,
+          "known_pairs_recovered_by_direct_request": 0,
+          "candidates_with_exact_full_evidence_recovery": 314
+        },
+        {
+          "batch": "dev95",
+          "report": "progressive-lexical-review-dev95-min2-dev96.json",
+          "candidates": 397,
+          "full_context_tokens": 169805,
+          "first_pass_tokens": 111518,
+          "known_pairs_total": 0,
+          "known_pairs_in_first_pass": 0,
+          "known_pairs_recovered_by_direct_request": 0,
+          "candidates_with_exact_full_evidence_recovery": 397
+        }
+      ]
+    },
+    "3": {
+      "totals": {
+        "candidates": 1129,
+        "full_context_tokens": 475099,
+        "first_pass_tokens": 394368,
+        "known_pairs_total": 9,
+        "known_pairs_in_first_pass": 9,
+        "known_pairs_recovered_by_direct_request": 0,
+        "candidates_with_exact_full_evidence_recovery": 1129
+      },
+      "batches": [
+        {
+          "batch": "dev88",
+          "report": "progressive-lexical-review-dev88-min3-dev96.json",
+          "candidates": 139,
+          "full_context_tokens": 57653,
+          "first_pass_tokens": 47988,
+          "known_pairs_total": 9,
+          "known_pairs_in_first_pass": 9,
+          "known_pairs_recovered_by_direct_request": 0,
+          "candidates_with_exact_full_evidence_recovery": 139
+        },
+        {
+          "batch": "dev90",
+          "report": "progressive-lexical-review-dev90-min3-dev96.json",
+          "candidates": 279,
+          "full_context_tokens": 114854,
+          "first_pass_tokens": 95513,
+          "known_pairs_total": 0,
+          "known_pairs_in_first_pass": 0,
+          "known_pairs_recovered_by_direct_request": 0,
+          "candidates_with_exact_full_evidence_recovery": 279
+        },
+        {
+          "batch": "dev92",
+          "report": "progressive-lexical-review-dev92-min3-dev96.json",
+          "candidates": 314,
+          "full_context_tokens": 132787,
+          "first_pass_tokens": 110291,
+          "known_pairs_total": 0,
+          "known_pairs_in_first_pass": 0,
+          "known_pairs_recovered_by_direct_request": 0,
+          "candidates_with_exact_full_evidence_recovery": 314
+        },
+        {
+          "batch": "dev95",
+          "report": "progressive-lexical-review-dev95-min3-dev96.json",
+          "candidates": 397,
+          "full_context_tokens": 169805,
+          "first_pass_tokens": 140576,
+          "known_pairs_total": 0,
+          "known_pairs_in_first_pass": 0,
+          "known_pairs_recovered_by_direct_request": 0,
+          "candidates_with_exact_full_evidence_recovery": 397
+        }
+      ]
+    }
+  }
+}

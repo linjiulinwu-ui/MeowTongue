@@ -1,0 +1,1482 @@
+{
+  "version": "0.2.0.dev113",
+  "date": "2026-12-07",
+  "seed": null,
+  "model": "manually authored Chinese scenarios, deterministic AWLP reference codec",
+  "model_tokens": null,
+  "audio_seconds": null,
+  "command": "python -X utf8 experiments/cat_dictionary_binary.py audit",
+  "environment": {
+    "PYTHONPATH": "src;."
+  },
+  "cases_sha256": "8948c30cc429334ad02bbfd64a65ca93156193ce637bda16660c71821e90a11c",
+  "source_sha256": "3751ebe2e0b26c90bc0f14daee3e838284401ca9fc45cd9f6c110a3df613aac2",
+  "covered": 43,
+  "cases": [
+    {
+      "category": "饮食饮水",
+      "chinese": "我饿了",
+      "terms": [
+        "我",
+        "饥"
+      ],
+      "missing": [],
+      "covered": true,
+      "glyphs": "",
+      "glyph_groups": [
+        "",
+        ""
+      ],
+      "bits": "000000000011000001001000",
+      "semantic_glyphs": 2,
+      "packed_bytes": 3
+    },
+    {
+      "category": "饮食饮水",
+      "chinese": "幼猫喝水",
+      "terms": [
+        "幼猫",
+        "喝水"
+      ],
+      "missing": [],
+      "covered": true,
+      "glyphs": "",
+      "glyph_groups": [
+        "",
+        ""
+      ],
+      "bits": "000000000001000111000000",
+      "semantic_glyphs": 2,
+      "packed_bytes": 3
+    },
+    {
+      "category": "饮食饮水",
+      "chinese": "我想吃鱼",
+      "terms": [
+        "我",
+        "想",
+        "吃",
+        "鱼"
+      ],
+      "missing": [],
+      "covered": true,
+      "glyphs": "",
+      "glyph_groups": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "bits": "000000000011001001000001000001000110000000111100",
+      "semantic_glyphs": 4,
+      "packed_bytes": 6
+    },
+    {
+      "category": "饮食饮水",
+      "chinese": "水碗没有水",
+      "terms": [
+        "水碗",
+        "无",
+        "水"
+      ],
+      "missing": [],
+      "covered": true,
+      "glyphs": "",
+      "glyph_groups": [
+        "",
+        "",
+        ""
+      ],
+      "bits": "001101111011000001011011000000110010",
+      "semantic_glyphs": 3,
+      "packed_bytes": 5
+    },
+    {
+      "category": "饮食饮水",
+      "chinese": "我给你两条鱼",
+      "terms": [
+        "我",
+        "给",
+        "你",
+        "二",
+        "鱼"
+      ],
+      "missing": [],
+      "covered": true,
+      "glyphs": "",
+      "glyph_groups": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "bits": "000000000011000001001011000000000100000111110101000000111100",
+      "semantic_glyphs": 5,
+      "packed_bytes": 8
+    },
+    {
+      "category": "居家起居",
+      "chinese": "幼猫在猫窝里睡觉",
+      "terms": [
+        "幼猫",
+        "猫窝",
+        "内",
+        "睡"
+      ],
+      "missing": [],
+      "covered": true,
+      "glyphs": "",
+      "glyph_groups": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "bits": "000000000001000000000000000000001000000000110000000000100101",
+      "semantic_glyphs": 5,
+      "packed_bytes": 8
+    },
+    {
+      "category": "居家起居",
+      "chinese": "我回家",
+      "terms": [
+        "我",
+        "回家"
+      ],
+      "missing": [],
+      "covered": true,
+      "glyphs": "",
+      "glyph_groups": [
+        "",
+        ""
+      ],
+      "bits": "000000000011000010110111",
+      "semantic_glyphs": 2,
+      "packed_bytes": 3
+    },
+    {
+      "category": "居家起居",
+      "chinese": "你打开门",
+      "terms": [
+        "你",
+        "打开",
+        "门"
+      ],
+      "missing": [],
+      "covered": true,
+      "glyphs": "",
+      "glyph_groups": [
+        "",
+        "",
+        ""
+      ],
+      "bits": "000000000100000101101000000000000111",
+      "semantic_glyphs": 3,
+      "packed_bytes": 5
+    },
+    {
+      "category": "居家起居",
+      "chinese": "窗户湿了",
+      "terms": [
+        "窗",
+        "湿"
+      ],
+      "missing": [],
+      "covered": true,
+      "glyphs": "",
+      "glyph_groups": [
+        "",
+        ""
+      ],
+      "bits": "000010111011000011100111",
+      "semantic_glyphs": 2,
+      "packed_bytes": 3
+    },
+    {
+      "category": "居家起居",
+      "chinese": "这扇门关上了",
+      "terms": [
+        "?这",
+        "门",
+        "关上"
+      ],
+      "missing": [
+        "这"
+      ],
+      "covered": false
+    },
+    {
+      "category": "清洁照护",
+      "chinese": "我洗爪子",
+      "terms": [
+        "我",
+        "洗",
+        "爪"
+      ],
+      "missing": [],
+      "covered": true,
+      "glyphs": "",
+      "glyph_groups": [
+        "",
+        "",
+        ""
+      ],
+      "bits": "000000000011000111001111000000001001",
+      "semantic_glyphs": 3,
+      "packed_bytes": 5
+    },
+    {
+      "category": "清洁照护",
+      "chinese": "猫梳理自己的毛",
+      "terms": [
+        "猫",
+        "理毛"
+      ],
+      "missing": [],
+      "covered": true,
+      "glyphs": "",
+      "glyph_groups": [
+        "",
+        ""
+      ],
+      "bits": "000000000000001001101101",
+      "semantic_glyphs": 2,
+      "packed_bytes": 3
+    },
+    {
+      "category": "清洁照护",
+      "chinese": "猫砂脏了",
+      "terms": [
+        "猫砂",
+        "脏"
+      ],
+      "missing": [],
+      "covered": true,
+      "glyphs": "",
+      "glyph_groups": [
+        "",
+        ""
+      ],
+      "bits": "001110100110000111010100",
+      "semantic_glyphs": 2,
+      "packed_bytes": 3
+    },
+    {
+      "category": "清洁照护",
+      "chinese": "我照料幼猫",
+      "terms": [
+        "我",
+        "照料",
+        "幼猫"
+      ],
+      "missing": [],
+      "covered": true,
+      "glyphs": "",
+      "glyph_groups": [
+        "",
+        "",
+        ""
+      ],
+      "bits": "000000000011000010101111000000000001",
+      "semantic_glyphs": 3,
+      "packed_bytes": 5
+    },
+    {
+      "category": "清洁照护",
+      "chinese": "每隔一小时换一次水",
+      "terms": [
+        "?每隔",
+        "一",
+        "?小时",
+        "?更换",
+        "水"
+      ],
+      "missing": [
+        "每隔",
+        "小时",
+        "更换"
+      ],
+      "covered": false
+    },
+    {
+      "category": "位置方向",
+      "chinese": "窗在门左边",
+      "terms": [
+        "窗",
+        "门",
+        "左"
+      ],
+      "missing": [],
+      "covered": true,
+      "glyphs": "",
+      "glyph_groups": [
+        "",
+        "",
+        ""
+      ],
+      "bits": "000010111011000000000111001000011001",
+      "semantic_glyphs": 3,
+      "packed_bytes": 5
+    },
+    {
+      "category": "位置方向",
+      "chinese": "狗在门外",
+      "terms": [
+        "狗",
+        "门",
+        "外"
+      ],
+      "missing": [],
+      "covered": true,
+      "glyphs": "",
+      "glyph_groups": [
+        "",
+        "",
+        ""
+      ],
+      "bits": "000100011011000000000111000000110001",
+      "semantic_glyphs": 3,
+      "packed_bytes": 5
+    },
+    {
+      "category": "位置方向",
+      "chinese": "猫进猫窝",
+      "terms": [
+        "猫",
+        "进",
+        "猫窝"
+      ],
+      "missing": [],
+      "covered": true,
+      "glyphs": "",
+      "glyph_groups": [
+        "",
+        "",
+        ""
+      ],
+      "bits": "000000000000000000101010000000000000000000001000",
+      "semantic_glyphs": 4,
+      "packed_bytes": 6
+    },
+    {
+      "category": "位置方向",
+      "chinese": "水碗在哪里",
+      "terms": [
+        "水碗",
+        "何处"
+      ],
+      "missing": [],
+      "covered": true,
+      "glyphs": "",
+      "glyph_groups": [
+        "",
+        ""
+      ],
+      "bits": "001101111011100001001101",
+      "semantic_glyphs": 2,
+      "packed_bytes": 3
+    },
+    {
+      "category": "位置方向",
+      "chinese": "鸟在树上",
+      "terms": [
+        "鸟",
+        "树",
+        "上"
+      ],
+      "missing": [],
+      "covered": true,
+      "glyphs": "",
+      "glyph_groups": [
+        "",
+        "",
+        ""
+      ],
+      "bits": "000000111101000001000001000000101100",
+      "semantic_glyphs": 3,
+      "packed_bytes": 5
+    },
+    {
+      "category": "时间顺序",
+      "chinese": "同伴昨天回家",
+      "terms": [
+        "昨天",
+        "同伴",
+        "回家"
+      ],
+      "missing": [],
+      "covered": true,
+      "glyphs": "",
+      "glyph_groups": [
+        "",
+        "",
+        ""
+      ],
+      "bits": "001000101110000000000101000010110111",
+      "semantic_glyphs": 3,
+      "packed_bytes": 5
+    },
+    {
+      "category": "时间顺序",
+      "chinese": "我现在休息",
+      "terms": [
+        "现在",
+        "我",
+        "休息"
+      ],
+      "missing": [],
+      "covered": true,
+      "glyphs": "",
+      "glyph_groups": [
+        "",
+        "",
+        ""
+      ],
+      "bits": "001000101010000000000011000111011110",
+      "semantic_glyphs": 3,
+      "packed_bytes": 5
+    },
+    {
+      "category": "时间顺序",
+      "chinese": "我先吃饭，再喝水",
+      "terms": [
+        "我",
+        "先",
+        "吃饭",
+        "后",
+        "喝水"
+      ],
+      "missing": [],
+      "covered": true,
+      "glyphs": "",
+      "glyph_groups": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "bits": "000000000011000001100001000111000001000001100010000111000000",
+      "semantic_glyphs": 5,
+      "packed_bytes": 8
+    },
+    {
+      "category": "时间顺序",
+      "chinese": "你什么时候回家",
+      "terms": [
+        "你",
+        "何时",
+        "回家"
+      ],
+      "missing": [],
+      "covered": true,
+      "glyphs": "",
+      "glyph_groups": [
+        "",
+        "",
+        ""
+      ],
+      "bits": "000000000100100011001011000010110111",
+      "semantic_glyphs": 3,
+      "packed_bytes": 5
+    },
+    {
+      "category": "时间顺序",
+      "chinese": "我睡到三点整",
+      "terms": [
+        "我",
+        "睡",
+        "?持续到",
+        "三",
+        "?钟点"
+      ],
+      "missing": [
+        "持续到",
+        "钟点"
+      ],
+      "covered": false
+    },
+    {
+      "category": "观察天气",
+      "chinese": "今天下雨",
+      "terms": [
+        "今天",
+        "雨"
+      ],
+      "missing": [],
+      "covered": true,
+      "glyphs": "",
+      "glyph_groups": [
+        "",
+        ""
+      ],
+      "bits": "001000101101000000110011",
+      "semantic_glyphs": 2,
+      "packed_bytes": 3
+    },
+    {
+      "category": "观察天气",
+      "chinese": "猫看见鸟",
+      "terms": [
+        "猫",
+        "看",
+        "鸟"
+      ],
+      "missing": [],
+      "covered": true,
+      "glyphs": "",
+      "glyph_groups": [
+        "",
+        "",
+        ""
+      ],
+      "bits": "000000000000000000010100000000111101",
+      "semantic_glyphs": 3,
+      "packed_bytes": 5
+    },
+    {
+      "category": "观察天气",
+      "chinese": "我听见狗叫",
+      "terms": [
+        "我",
+        "听见",
+        "狗",
+        "叫"
+      ],
+      "missing": [],
+      "covered": true,
+      "glyphs": "",
+      "glyph_groups": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "bits": "000000000011000110011101000100011011000000011000",
+      "semantic_glyphs": 4,
+      "packed_bytes": 6
+    },
+    {
+      "category": "观察天气",
+      "chinese": "外面可能下雪",
+      "terms": [
+        "外",
+        "可能",
+        "雪"
+      ],
+      "missing": [],
+      "covered": true,
+      "glyphs": "",
+      "glyph_groups": [
+        "",
+        "",
+        ""
+      ],
+      "bits": "000000110001001001010110000000110100",
+      "semantic_glyphs": 3,
+      "packed_bytes": 5
+    },
+    {
+      "category": "观察天气",
+      "chinese": "夜里风冷",
+      "terms": [
+        "夜",
+        "风",
+        "冷"
+      ],
+      "missing": [],
+      "covered": true,
+      "glyphs": "",
+      "glyph_groups": [
+        "",
+        "",
+        ""
+      ],
+      "bits": "000000111011000000110101000001010101",
+      "semantic_glyphs": 3,
+      "packed_bytes": 5
+    },
+    {
+      "category": "健康安全",
+      "chinese": "幼猫发烧了",
+      "terms": [
+        "幼猫",
+        "发烧"
+      ],
+      "missing": [],
+      "covered": true,
+      "glyphs": "",
+      "glyph_groups": [
+        "",
+        ""
+      ],
+      "bits": "000000000001000111011101",
+      "semantic_glyphs": 2,
+      "packed_bytes": 3
+    },
+    {
+      "category": "健康安全",
+      "chinese": "我的爪子痛",
+      "terms": [
+        "我",
+        "爪",
+        "痛"
+      ],
+      "missing": [],
+      "covered": true,
+      "glyphs": "",
+      "glyph_groups": [
+        "",
+        "",
+        ""
+      ],
+      "bits": "000000000011000000001001000001010011",
+      "semantic_glyphs": 3,
+      "packed_bytes": 5
+    },
+    {
+      "category": "健康安全",
+      "chinese": "门外有烟，别出去",
+      "terms": [
+        "门",
+        "外",
+        "有",
+        "烟",
+        "禁止",
+        "出"
+      ],
+      "missing": [],
+      "covered": true,
+      "glyphs": "",
+      "glyph_groups": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "bits": "000000000111000000110001000001011010001011111100100011011101000000101011",
+      "semantic_glyphs": 6,
+      "packed_bytes": 9
+    },
+    {
+      "category": "健康安全",
+      "chinese": "猫有伤口，并且在求救",
+      "terms": [
+        "猫",
+        "有",
+        "伤口",
+        "而且",
+        "求救"
+      ],
+      "missing": [],
+      "covered": true,
+      "glyphs": "",
+      "glyph_groups": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "bits": "000000000000000001011010000111101000001001010000000110101000",
+      "semantic_glyphs": 5,
+      "packed_bytes": 8
+    },
+    {
+      "category": "健康安全",
+      "chinese": "请联系兽医",
+      "terms": [
+        "?请",
+        "?联系",
+        "?兽医"
+      ],
+      "missing": [
+        "请",
+        "联系",
+        "兽医"
+      ],
+      "covered": false
+    },
+    {
+      "category": "社交情绪",
+      "chinese": "我喜欢你",
+      "terms": [
+        "我",
+        "喜",
+        "你"
+      ],
+      "missing": [],
+      "covered": true,
+      "glyphs": "",
+      "glyph_groups": [
+        "",
+        "",
+        ""
+      ],
+      "bits": "000000000011000001010000000000000100",
+      "semantic_glyphs": 3,
+      "packed_bytes": 5
+    },
+    {
+      "category": "社交情绪",
+      "chinese": "幼猫怕狗",
+      "terms": [
+        "幼猫",
+        "怕",
+        "狗"
+      ],
+      "missing": [],
+      "covered": true,
+      "glyphs": "",
+      "glyph_groups": [
+        "",
+        "",
+        ""
+      ],
+      "bits": "000000000001000001010001000100011011",
+      "semantic_glyphs": 3,
+      "packed_bytes": 5
+    },
+    {
+      "category": "社交情绪",
+      "chinese": "我和同伴一起玩",
+      "terms": [
+        "我",
+        "同伴",
+        "一起",
+        "玩"
+      ],
+      "missing": [],
+      "covered": true,
+      "glyphs": "",
+      "glyph_groups": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "bits": "000000000011000000000101001000011101000001011000",
+      "semantic_glyphs": 4,
+      "packed_bytes": 6
+    },
+    {
+      "category": "社交情绪",
+      "chinese": "我想你",
+      "terms": [
+        "我",
+        "想",
+        "你"
+      ],
+      "missing": [],
+      "covered": true,
+      "glyphs": "",
+      "glyph_groups": [
+        "",
+        "",
+        ""
+      ],
+      "bits": "000000000011001001000001000000000100",
+      "semantic_glyphs": 3,
+      "packed_bytes": 5
+    },
+    {
+      "category": "社交情绪",
+      "chinese": "谢谢你照料我",
+      "terms": [
+        "?感谢",
+        "你",
+        "照料",
+        "我"
+      ],
+      "missing": [
+        "感谢"
+      ],
+      "covered": false
+    },
+    {
+      "category": "请求问答",
+      "chinese": "你饿吗",
+      "terms": [
+        "问",
+        "你",
+        "饥"
+      ],
+      "missing": [],
+      "covered": true,
+      "glyphs": "",
+      "glyph_groups": [
+        "",
+        "",
+        ""
+      ],
+      "bits": "000001011101000000000100000001001000",
+      "semantic_glyphs": 3,
+      "packed_bytes": 5
+    },
+    {
+      "category": "请求问答",
+      "chinese": "你给我水，我给你鱼",
+      "terms": [
+        "你",
+        "给",
+        "我",
+        "水",
+        "我",
+        "给",
+        "你",
+        "鱼"
+      ],
+      "missing": [],
+      "covered": true,
+      "glyphs": "",
+      "glyph_groups": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "bits": "000000000100000001001011000000000011000000110010000000000011000001001011000000000100000000111100",
+      "semantic_glyphs": 8,
+      "packed_bytes": 12
+    },
+    {
+      "category": "请求问答",
+      "chinese": "我不同意出去",
+      "terms": [
+        "我",
+        "不同意",
+        "出"
+      ],
+      "missing": [],
+      "covered": true,
+      "glyphs": "",
+      "glyph_groups": [
+        "",
+        "",
+        ""
+      ],
+      "bits": "000000000011100011011010000000101011",
+      "semantic_glyphs": 3,
+      "packed_bytes": 5
+    },
+    {
+      "category": "请求问答",
+      "chinese": "你吃多少鱼",
+      "terms": [
+        "问",
+        "你",
+        "吃",
+        "多少",
+        "鱼"
+      ],
+      "missing": [],
+      "covered": true,
+      "glyphs": "",
+      "glyph_groups": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "bits": "000001011101000000000100000001000110100011001101000000111100",
+      "semantic_glyphs": 5,
+      "packed_bytes": 8
+    },
+    {
+      "category": "请求问答",
+      "chinese": "谁打开了门",
+      "terms": [
+        "?谁",
+        "打开",
+        "门"
+      ],
+      "missing": [
+        "谁"
+      ],
+      "covered": false
+    },
+    {
+      "category": "条件协作",
+      "chinese": "如果下雨，我就回家",
+      "terms": [
+        "如果",
+        "雨",
+        "所以",
+        "我",
+        "回家"
+      ],
+      "missing": [],
+      "covered": true,
+      "glyphs": "",
+      "glyph_groups": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "bits": "001001001101000000110011001001001110000000000011000010110111",
+      "semantic_glyphs": 5,
+      "packed_bytes": 8
+    },
+    {
+      "category": "条件协作",
+      "chinese": "你吃鱼或者吃肉",
+      "terms": [
+        "你",
+        "吃",
+        "鱼",
+        "或者",
+        "吃",
+        "肉"
+      ],
+      "missing": [],
+      "covered": true,
+      "glyphs": "",
+      "glyph_groups": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "bits": "000000000100000001000110000000111100001001010001000001000110000111000100",
+      "semantic_glyphs": 6,
+      "packed_bytes": 9
+    },
+    {
+      "category": "条件协作",
+      "chinese": "我不知道门外有没有狗",
+      "terms": [
+        "我",
+        "不",
+        "知道",
+        "门",
+        "外",
+        "有",
+        "狗",
+        "或者",
+        "无",
+        "狗"
+      ],
+      "missing": [],
+      "covered": true,
+      "glyphs": "",
+      "glyph_groups": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "bits": "000000000011000001011100001000111110000000000111000000110001000001011010000100011011001001010001000001011011000100011011",
+      "semantic_glyphs": 10,
+      "packed_bytes": 15
+    },
+    {
+      "category": "条件协作",
+      "chinese": "两只猫都睡着了",
+      "terms": [
+        "二",
+        "猫",
+        "都",
+        "睡"
+      ],
+      "missing": [],
+      "covered": true,
+      "glyphs": "",
+      "glyph_groups": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "bits": "000111110101000000000000001001010101000000100101",
+      "semantic_glyphs": 4,
+      "packed_bytes": 6
+    },
+    {
+      "category": "条件协作",
+      "chinese": "如果下雨就回家，否则出去玩",
+      "terms": [
+        "如果",
+        "雨",
+        "所以",
+        "回家",
+        "?否则",
+        "出",
+        "玩"
+      ],
+      "missing": [
+        "否则"
+      ],
+      "covered": false
+    }
+  ],
+  "coverage": 0.86,
+  "gap_counts": {
+    "这": 1,
+    "每隔": 1,
+    "小时": 1,
+    "更换": 1,
+    "持续到": 1,
+    "钟点": 1,
+    "请": 1,
+    "联系": 1,
+    "兽医": 1,
+    "感谢": 1,
+    "谁": 1,
+    "否则": 1,
+    "点亮": 1,
+    "灯": 1,
+    "剂量": 1,
+    "道歉": 1,
+    "仅当": 1
+  },
+  "check": {
+    "source_sha256": "e52c9365efd51d97ee0884123da241ece7782fb5ab95f3c1fffdf8e73774835e",
+    "covered": 16,
+    "coverage": 0.8,
+    "cases": [
+      {
+        "category": "饮食饮水",
+        "chinese": "我不喝水",
+        "terms": [
+          "我",
+          "不",
+          "喝水"
+        ],
+        "missing": [],
+        "covered": true,
+        "glyphs": "",
+        "glyph_groups": [
+          "",
+          "",
+          ""
+        ],
+        "bits": "000000000011000001011100000111000000",
+        "semantic_glyphs": 3,
+        "packed_bytes": 5
+      },
+      {
+        "category": "饮食饮水",
+        "chinese": "幼猫吃肉",
+        "terms": [
+          "幼猫",
+          "吃",
+          "肉"
+        ],
+        "missing": [],
+        "covered": true,
+        "glyphs": "",
+        "glyph_groups": [
+          "",
+          "",
+          ""
+        ],
+        "bits": "000000000001000001000110000111000100",
+        "semantic_glyphs": 3,
+        "packed_bytes": 5
+      },
+      {
+        "category": "居家起居",
+        "chinese": "幼猫在床上休息",
+        "terms": [
+          "幼猫",
+          "床",
+          "上",
+          "休息"
+        ],
+        "missing": [],
+        "covered": true,
+        "glyphs": "",
+        "glyph_groups": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "bits": "000000000001000011000000000000101100000111011110",
+        "semantic_glyphs": 4,
+        "packed_bytes": 6
+      },
+      {
+        "category": "居家起居",
+        "chinese": "你把灯打开",
+        "terms": [
+          "你",
+          "?点亮",
+          "?灯"
+        ],
+        "missing": [
+          "点亮",
+          "灯"
+        ],
+        "covered": false
+      },
+      {
+        "category": "清洁照护",
+        "chinese": "我的毛湿了",
+        "terms": [
+          "我",
+          "毛",
+          "湿"
+        ],
+        "missing": [],
+        "covered": true,
+        "glyphs": "",
+        "glyph_groups": [
+          "",
+          "",
+          ""
+        ],
+        "bits": "000000000011000000010000000011100111",
+        "semantic_glyphs": 3,
+        "packed_bytes": 5
+      },
+      {
+        "category": "清洁照护",
+        "chinese": "同伴舔爪子",
+        "terms": [
+          "同伴",
+          "舔爪"
+        ],
+        "missing": [],
+        "covered": true,
+        "glyphs": "",
+        "glyph_groups": [
+          "",
+          ""
+        ],
+        "bits": "000000000101001001101110",
+        "semantic_glyphs": 2,
+        "packed_bytes": 3
+      },
+      {
+        "category": "位置方向",
+        "chinese": "纸箱在窗下",
+        "terms": [
+          "纸箱",
+          "窗",
+          "下"
+        ],
+        "missing": [],
+        "covered": true,
+        "glyphs": "",
+        "glyph_groups": [
+          "",
+          "",
+          ""
+        ],
+        "bits": "011010001101000010111011000000101101",
+        "semantic_glyphs": 3,
+        "packed_bytes": 5
+      },
+      {
+        "category": "位置方向",
+        "chinese": "幼猫在同伴后方",
+        "terms": [
+          "幼猫",
+          "同伴",
+          "后方"
+        ],
+        "missing": [],
+        "covered": true,
+        "glyphs": "",
+        "glyph_groups": [
+          "",
+          "",
+          ""
+        ],
+        "bits": "000000000001000000000101100000010110",
+        "semantic_glyphs": 3,
+        "packed_bytes": 5
+      },
+      {
+        "category": "时间顺序",
+        "chinese": "我明天回家",
+        "terms": [
+          "明天",
+          "我",
+          "回家"
+        ],
+        "missing": [],
+        "covered": true,
+        "glyphs": "",
+        "glyph_groups": [
+          "",
+          "",
+          ""
+        ],
+        "bits": "001000101111000000000011000010110111",
+        "semantic_glyphs": 3,
+        "packed_bytes": 5
+      },
+      {
+        "category": "时间顺序",
+        "chinese": "我稍后去",
+        "terms": [
+          "稍后",
+          "我",
+          "去"
+        ],
+        "missing": [],
+        "covered": true,
+        "glyphs": "",
+        "glyph_groups": [
+          "",
+          "",
+          ""
+        ],
+        "bits": "100001101100000000000011000000101001",
+        "semantic_glyphs": 3,
+        "packed_bytes": 5
+      },
+      {
+        "category": "观察天气",
+        "chinese": "我在夜里看月亮",
+        "terms": [
+          "夜",
+          "我",
+          "看",
+          "月"
+        ],
+        "missing": [],
+        "covered": true,
+        "glyphs": "",
+        "glyph_groups": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "bits": "000000111011000000000011000000010100000000111001",
+        "semantic_glyphs": 4,
+        "packed_bytes": 6
+      },
+      {
+        "category": "观察天气",
+        "chinese": "天冷，而且下雪",
+        "terms": [
+          "冷",
+          "而且",
+          "雪"
+        ],
+        "missing": [],
+        "covered": true,
+        "glyphs": "",
+        "glyph_groups": [
+          "",
+          "",
+          ""
+        ],
+        "bits": "000001010101001001010000000000110100",
+        "semantic_glyphs": 3,
+        "packed_bytes": 5
+      },
+      {
+        "category": "健康安全",
+        "chinese": "幼猫病了",
+        "terms": [
+          "幼猫",
+          "生病"
+        ],
+        "missing": [],
+        "covered": true,
+        "glyphs": "",
+        "glyph_groups": [
+          "",
+          ""
+        ],
+        "bits": "000000000001000111100110",
+        "semantic_glyphs": 2,
+        "packed_bytes": 3
+      },
+      {
+        "category": "健康安全",
+        "chinese": "给幼猫按剂量用药",
+        "terms": [
+          "给",
+          "幼猫",
+          "?剂量",
+          "药"
+        ],
+        "missing": [
+          "剂量"
+        ],
+        "covered": false
+      },
+      {
+        "category": "社交情绪",
+        "chinese": "我害怕，我在等你",
+        "terms": [
+          "我",
+          "怕",
+          "而且",
+          "等",
+          "你"
+        ],
+        "missing": [],
+        "covered": true,
+        "glyphs": "",
+        "glyph_groups": [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "bits": "000000000011000001010001001001010000000000100111000000000100",
+        "semantic_glyphs": 5,
+        "packed_bytes": 8
+      },
+      {
+        "category": "社交情绪",
+        "chinese": "我为刚才的事道歉",
+        "terms": [
+          "我",
+          "刚才",
+          "?道歉"
+        ],
+        "missing": [
+          "道歉"
+        ],
+        "covered": false
+      },
+      {
+        "category": "请求问答",
+        "chinese": "问同伴在哪里",
+        "terms": [
+          "问",
+          "同伴",
+          "何处"
+        ],
+        "missing": [],
+        "covered": true,
+        "glyphs": "",
+        "glyph_groups": [
+          "",
+          "",
+          ""
+        ],
+        "bits": "000001011101000000000101100001001101",
+        "semantic_glyphs": 3,
+        "packed_bytes": 5
+      },
+      {
+        "category": "请求问答",
+        "chinese": "我想要你来",
+        "terms": [
+          "我",
+          "想",
+          "你",
+          "来"
+        ],
+        "missing": [],
+        "covered": true,
+        "glyphs": "",
+        "glyph_groups": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "bits": "000000000011001001000001000000000100000000101000",
+        "semantic_glyphs": 4,
+        "packed_bytes": 6
+      },
+      {
+        "category": "条件协作",
+        "chinese": "如果冷，我就去猫窝",
+        "terms": [
+          "如果",
+          "冷",
+          "所以",
+          "我",
+          "去",
+          "猫窝"
+        ],
+        "missing": [],
+        "covered": true,
+        "glyphs": "",
+        "glyph_groups": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "bits": "001001001101000001010101001001001110000000000011000000101001000000000000000000001000",
+        "semantic_glyphs": 7,
+        "packed_bytes": 11
+      },
+      {
+        "category": "条件协作",
+        "chinese": "只有在门关闭时才出去",
+        "terms": [
+          "?仅当",
+          "门",
+          "关上",
+          "出"
+        ],
+        "missing": [
+          "仅当"
+        ],
+        "covered": false
+      }
+    ]
+  },
+  "binary_file_example": {
+    "file": "kitten-asleep.bin",
+    "glyphs": "",
+    "hex": "0010000080300250",
+    "bytes": 8,
+    "cli_unpack_pack_equal": true,
+    "recognized_glosses": [
+      "幼猫",
+      "猫",
+      "窝",
+      "内",
+      "睡"
+    ]
+  },
+  "sign_round_trips": 3000,
+  "compound_round_trips": 91,
+  "reserved_codes": 1096,
+  "binary_table_bytes": 567847,
+  "browser": {
+    "engine": "Chromium via Playwright",
+    "baseline_rows": 50,
+    "followup_rows": 20,
+    "code_rows": 3000,
+    "custom_font_loaded": true,
+    "screenshot": "runs/cat-dictionary-logic/review.png"
+  },
+  "unittest": {
+    "command": "python -m unittest discover -s tests -v",
+    "tests": 381,
+    "seconds": 247.787,
+    "exit_code": 0,
+    "log": "runs/cat-dictionary-logic-unittest.log",
+    "sha256": "2c76f3e7fa7a065caa8cf689e07f2ed297737aa4039bd140fd3789232349f66d"
+  },
+  "claude_flavor": {
+    "result": "PASS 2 commands, 1 protected files",
+    "baseline_sha256": "f438d0aa6865ed0ab00620538067bd273c9c0dcb0f6c7999b23b73e75ef03a1b"
+  }
+}

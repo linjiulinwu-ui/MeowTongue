@@ -1,0 +1,138 @@
+{
+  "version": "0.2.0.dev76",
+  "date": "2026-12-02",
+  "seed": null,
+  "receiver_version": "0.2.0.dev74",
+  "model": "installed AWLP dev74 reference engine",
+  "command": "With PYTHONPATH=runs/language-dev74/installed, python runs/language-dev76/verify_legacy.py",
+  "assertion": {
+    "context": 761,
+    "state": "received",
+    "value": {
+      "act": "assert"
+    }
+  },
+  "verified_time_and_action_replies": {
+    "time": {
+      "at-three-minutes": {
+        "context": 762,
+        "state": "true",
+        "value": {
+          "state": "true",
+          "support": [
+            "fact:0",
+            "fact:1"
+          ]
+        }
+      },
+      "one-second-early": {
+        "context": 762,
+        "state": "unknown",
+        "value": {
+          "state": "unknown"
+        }
+      },
+      "one-second-late": {
+        "context": 762,
+        "state": "unknown",
+        "value": {
+          "state": "unknown"
+        }
+      },
+      "planned-only": {
+        "context": 762,
+        "state": "unknown",
+        "value": {
+          "state": "unknown"
+        }
+      },
+      "another-reading": {
+        "context": 762,
+        "state": "unknown",
+        "value": {
+          "state": "unknown"
+        }
+      },
+      "another-heating": {
+        "context": 762,
+        "state": "unknown",
+        "value": {
+          "state": "unknown"
+        }
+      },
+      "position-of-end-required": {
+        "context": 762,
+        "state": "unknown",
+        "value": {
+          "state": "unknown"
+        }
+      },
+      "time-conflict-with-support": {
+        "context": 762,
+        "state": "true",
+        "value": {
+          "state": "true",
+          "support": [
+            "fact:0",
+            "fact:1"
+          ]
+        }
+      }
+    },
+    "action": {
+      "all-evidence": {
+        "context": 763,
+        "state": "true",
+        "value": {
+          "state": "true",
+          "support": [
+            "fact:0",
+            "fact:1",
+            "fact:2",
+            "fact:3"
+          ]
+        }
+      },
+      "patient-on-other-event": {
+        "context": 763,
+        "state": "unknown",
+        "value": {
+          "state": "unknown",
+          "need": [
+            [
+              "patient_of",
+              "书册乙",
+              "入藏登记甲"
+            ]
+          ]
+        }
+      },
+      "wrong-patient-explicitly": {
+        "context": 763,
+        "state": "false",
+        "value": {
+          "state": "false",
+          "refute": [
+            "fact:4"
+          ]
+        }
+      },
+      "both-patient-records": {
+        "context": 763,
+        "state": "both",
+        "value": {
+          "state": "both",
+          "support": [
+            "fact:0",
+            "fact:1",
+            "fact:2",
+            "fact:3"
+          ],
+          "refute": [
+            "fact:4"
+          ]
+        }
+      }
+    }
+  }
+}

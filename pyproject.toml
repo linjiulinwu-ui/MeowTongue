@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "meowtongue"
+version = "0.2.0.dev113"
+description = "Cat pictographs, structured meaning, and a transport made of recorded cat calls"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+dependencies = ["msgspec>=0.19,<1", "numpy>=1.26,<3"]
+
+[project.optional-dependencies]
+security = ["cryptography>=42"]
+audio = ["sounddevice>=0.5,<1"]
+
+[project.scripts]
+meowtongue-demo = "awlp.demo:main"
+awlp-demo = "awlp.demo:main"
+awlp = "awlp.station:main"
+awlp-bench = "awlp.bench:main"
+awlp-meow = "awlp.meow:main"
+awlp-wordnet = "awlp.wordnet:main"
+awlp-language = "awlp.open_language:main"
+awlp-script = "awlp.cat_script:main"
+awlp-time = "awlp.time_language:main"
+awlp-time-order = "awlp.time_order:main"
+awlp-compare = "awlp.observation:main"
+awlp-condition = "awlp.condition_language:main"
+awlp-noun = "awlp.noun_lexicon:main"
+awlp-action = "awlp.action_lexicon:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+awlp = ["assets/*.wav", "assets/*.tsv", "assets/*.otf", "assets/README.md"]

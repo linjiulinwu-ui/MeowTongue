@@ -1,0 +1,39 @@
+{
+  "version": "0.2.0.dev74",
+  "date": "2026-12-02",
+  "seed": null,
+  "model": "local AWLP reference engine",
+  "command": [
+    "python",
+    "runs/language-dev74/verify_replay.py"
+  ],
+  "inventory": {
+    "numerator": 7839,
+    "denominator": 69000,
+    "percent": 11.36087,
+    "reached_gates": [
+      10
+    ],
+    "audited_gates": [
+      10
+    ],
+    "pending_gates": []
+  },
+  "logical_scope": {
+    "numerator": 38,
+    "denominator": 240,
+    "percent": 15.833333,
+    "reached_gates": [
+      10
+    ],
+    "audited_gates": [
+      10
+    ],
+    "pending_gates": []
+  },
+  "preserved_prior_threshold": 10,
+  "reproduced_evidence_evaluations": 38145,
+  "reproduced_sampled_wav_hashes": 40,
+  "preserved_nouns": 6200,
+  "original_speed_demo_sha256": "7a0bc06206a4ec2797b958792625216ee7d9c0e937a45fd7a1832e0f67dee612"
+}

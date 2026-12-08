@@ -1,0 +1,908 @@
+{
+  "version": "0.2.0.dev43",
+  "python": "3.13.7",
+  "platform": "Windows",
+  "ffmpeg": "ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+  "slot_samples": 15840,
+  "capture_conditions": {
+    "opus_bitrate": 8000,
+    "opus_input_padding_samples": [
+      8723,
+      6000
+    ]
+  },
+  "cases": [
+    {
+      "case": "ownership",
+      "packet": {
+        "version": 1,
+        "id": 3901,
+        "kind": "request",
+        "fields": {
+          "action": "logic.domain/1",
+          "x-awlp-lexicon": "caacca3048ea884dff4054b36fffd64e",
+          "x-awlp-domains": "63d9a4b5d6b0081b600810b6e1e795f5",
+          "value": {
+            "ask": [
+              "forall",
+              {
+                "?q_scope": "actors"
+              },
+              [
+                "exists",
+                {
+                  "?q_scope2": "items"
+                },
+                [
+                  "owns",
+                  "?q_scope",
+                  "?q_scope2"
+                ]
+              ]
+            ]
+          }
+        }
+      },
+      "runs": [
+        {
+          "carrier": "brief-meow",
+          "calls": 37,
+          "seconds": 24.42,
+          "trials": [
+            {
+              "condition": "clean",
+              "erased_slots": [],
+              "direct": true,
+              "scan": true,
+              "live": true
+            },
+            {
+              "condition": "sync-one",
+              "erased_slots": [
+                0
+              ],
+              "direct": false,
+              "scan": false
+            },
+            {
+              "condition": "header-two",
+              "erased_slots": [
+                2,
+                4
+              ],
+              "direct": false,
+              "scan": false
+            },
+            {
+              "condition": "header-three",
+              "erased_slots": [
+                2,
+                3,
+                4
+              ],
+              "direct": false,
+              "scan": false
+            },
+            {
+              "condition": "body-six",
+              "erased_slots": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ],
+              "direct": false,
+              "scan": false
+            },
+            {
+              "condition": "body-twelve",
+              "erased_slots": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16
+              ],
+              "direct": false,
+              "scan": false
+            },
+            {
+              "condition": "body-thirteen",
+              "erased_slots": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17
+              ],
+              "direct": false,
+              "scan": false
+            },
+            {
+              "condition": "header-and-body",
+              "erased_slots": [
+                2,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16
+              ],
+              "direct": false,
+              "scan": false,
+              "live": false
+            },
+            {
+              "condition": "wrong-call",
+              "erased_slots": [],
+              "direct": false,
+              "scan": false
+            },
+            {
+              "condition": "time-removed",
+              "erased_slots": [],
+              "direct": false,
+              "scan": false
+            },
+            {
+              "condition": "header-and-body-opus8k",
+              "erased_slots": [],
+              "direct": false,
+              "scan": false,
+              "live": false
+            }
+          ]
+        },
+        {
+          "carrier": "protected-brief-meow",
+          "calls": 51,
+          "seconds": 33.66,
+          "trials": [
+            {
+              "condition": "clean",
+              "erased_slots": [],
+              "direct": true,
+              "scan": true,
+              "live": true
+            },
+            {
+              "condition": "sync-one",
+              "erased_slots": [
+                0
+              ],
+              "direct": false,
+              "scan": false
+            },
+            {
+              "condition": "header-two",
+              "erased_slots": [
+                2,
+                4
+              ],
+              "direct": true,
+              "scan": true
+            },
+            {
+              "condition": "header-three",
+              "erased_slots": [
+                2,
+                3,
+                4
+              ],
+              "direct": false,
+              "scan": false
+            },
+            {
+              "condition": "body-six",
+              "erased_slots": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12
+              ],
+              "direct": true,
+              "scan": true
+            },
+            {
+              "condition": "body-twelve",
+              "erased_slots": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18
+              ],
+              "direct": true,
+              "scan": true
+            },
+            {
+              "condition": "body-thirteen",
+              "erased_slots": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19
+              ],
+              "direct": false,
+              "scan": false
+            },
+            {
+              "condition": "header-and-body",
+              "erased_slots": [
+                2,
+                4,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18
+              ],
+              "direct": true,
+              "scan": true,
+              "live": true
+            },
+            {
+              "condition": "wrong-call",
+              "erased_slots": [],
+              "direct": true,
+              "scan": true
+            },
+            {
+              "condition": "time-removed",
+              "erased_slots": [],
+              "direct": false,
+              "scan": false
+            },
+            {
+              "condition": "header-and-body-opus8k",
+              "erased_slots": [],
+              "direct": true,
+              "scan": true,
+              "live": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case": "missing-evidence",
+      "packet": {
+        "version": 1,
+        "id": 4152618020,
+        "kind": "ack",
+        "fields": {
+          "context": 3909,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "deliver",
+                "maya",
+                "folder",
+                "mei"
+              ],
+              [
+                "deliver",
+                "mei",
+                "folder",
+                "mei"
+              ]
+            ]
+          }
+        }
+      },
+      "runs": [
+        {
+          "carrier": "brief-meow",
+          "calls": 37,
+          "seconds": 24.42,
+          "trials": [
+            {
+              "condition": "clean",
+              "erased_slots": [],
+              "direct": true,
+              "scan": true,
+              "live": true
+            },
+            {
+              "condition": "sync-one",
+              "erased_slots": [
+                0
+              ],
+              "direct": false,
+              "scan": false
+            },
+            {
+              "condition": "header-two",
+              "erased_slots": [
+                2,
+                4
+              ],
+              "direct": false,
+              "scan": false
+            },
+            {
+              "condition": "header-three",
+              "erased_slots": [
+                2,
+                3,
+                4
+              ],
+              "direct": false,
+              "scan": false
+            },
+            {
+              "condition": "body-six",
+              "erased_slots": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ],
+              "direct": false,
+              "scan": false
+            },
+            {
+              "condition": "body-twelve",
+              "erased_slots": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16
+              ],
+              "direct": false,
+              "scan": false
+            },
+            {
+              "condition": "body-thirteen",
+              "erased_slots": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17
+              ],
+              "direct": false,
+              "scan": false
+            },
+            {
+              "condition": "header-and-body",
+              "erased_slots": [
+                2,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16
+              ],
+              "direct": false,
+              "scan": false,
+              "live": false
+            },
+            {
+              "condition": "wrong-call",
+              "erased_slots": [],
+              "direct": false,
+              "scan": false
+            },
+            {
+              "condition": "time-removed",
+              "erased_slots": [],
+              "direct": false,
+              "scan": false
+            },
+            {
+              "condition": "header-and-body-opus8k",
+              "erased_slots": [],
+              "direct": false,
+              "scan": false,
+              "live": false
+            }
+          ]
+        },
+        {
+          "carrier": "protected-brief-meow",
+          "calls": 51,
+          "seconds": 33.66,
+          "trials": [
+            {
+              "condition": "clean",
+              "erased_slots": [],
+              "direct": true,
+              "scan": true,
+              "live": true
+            },
+            {
+              "condition": "sync-one",
+              "erased_slots": [
+                0
+              ],
+              "direct": false,
+              "scan": false
+            },
+            {
+              "condition": "header-two",
+              "erased_slots": [
+                2,
+                4
+              ],
+              "direct": true,
+              "scan": true
+            },
+            {
+              "condition": "header-three",
+              "erased_slots": [
+                2,
+                3,
+                4
+              ],
+              "direct": false,
+              "scan": false
+            },
+            {
+              "condition": "body-six",
+              "erased_slots": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12
+              ],
+              "direct": true,
+              "scan": true
+            },
+            {
+              "condition": "body-twelve",
+              "erased_slots": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18
+              ],
+              "direct": true,
+              "scan": true
+            },
+            {
+              "condition": "body-thirteen",
+              "erased_slots": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19
+              ],
+              "direct": false,
+              "scan": false
+            },
+            {
+              "condition": "header-and-body",
+              "erased_slots": [
+                2,
+                4,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18
+              ],
+              "direct": true,
+              "scan": true,
+              "live": true
+            },
+            {
+              "condition": "wrong-call",
+              "erased_slots": [],
+              "direct": true,
+              "scan": true
+            },
+            {
+              "condition": "time-removed",
+              "erased_slots": [],
+              "direct": false,
+              "scan": false
+            },
+            {
+              "condition": "header-and-body-opus8k",
+              "erased_slots": [],
+              "direct": true,
+              "scan": true,
+              "live": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case": "conflict",
+      "packet": {
+        "version": 1,
+        "id": 944291329,
+        "kind": "ack",
+        "fields": {
+          "context": 3910,
+          "state": "both",
+          "value": {
+            "state": "both",
+            "support": [
+              "f7"
+            ],
+            "refute": [
+              "独立记录/解除关闭"
+            ]
+          }
+        }
+      },
+      "runs": [
+        {
+          "carrier": "brief-meow",
+          "calls": 65,
+          "seconds": 42.9,
+          "trials": [
+            {
+              "condition": "clean",
+              "erased_slots": [],
+              "direct": true,
+              "scan": true,
+              "live": true
+            },
+            {
+              "condition": "sync-one",
+              "erased_slots": [
+                0
+              ],
+              "direct": false,
+              "scan": false
+            },
+            {
+              "condition": "header-two",
+              "erased_slots": [
+                2,
+                4
+              ],
+              "direct": false,
+              "scan": false
+            },
+            {
+              "condition": "header-three",
+              "erased_slots": [
+                2,
+                3,
+                4
+              ],
+              "direct": false,
+              "scan": false
+            },
+            {
+              "condition": "body-six",
+              "erased_slots": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ],
+              "direct": false,
+              "scan": false
+            },
+            {
+              "condition": "body-twelve",
+              "erased_slots": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16
+              ],
+              "direct": false,
+              "scan": false
+            },
+            {
+              "condition": "body-thirteen",
+              "erased_slots": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17
+              ],
+              "direct": false,
+              "scan": false
+            },
+            {
+              "condition": "header-and-body",
+              "erased_slots": [
+                2,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16
+              ],
+              "direct": false,
+              "scan": false,
+              "live": false
+            },
+            {
+              "condition": "wrong-call",
+              "erased_slots": [],
+              "direct": false,
+              "scan": false
+            },
+            {
+              "condition": "time-removed",
+              "erased_slots": [],
+              "direct": false,
+              "scan": false
+            },
+            {
+              "condition": "header-and-body-opus8k",
+              "erased_slots": [],
+              "direct": false,
+              "scan": false,
+              "live": false
+            }
+          ]
+        },
+        {
+          "carrier": "protected-brief-meow",
+          "calls": 91,
+          "seconds": 60.06,
+          "trials": [
+            {
+              "condition": "clean",
+              "erased_slots": [],
+              "direct": true,
+              "scan": true,
+              "live": true
+            },
+            {
+              "condition": "sync-one",
+              "erased_slots": [
+                0
+              ],
+              "direct": false,
+              "scan": false
+            },
+            {
+              "condition": "header-two",
+              "erased_slots": [
+                2,
+                4
+              ],
+              "direct": true,
+              "scan": true
+            },
+            {
+              "condition": "header-three",
+              "erased_slots": [
+                2,
+                3,
+                4
+              ],
+              "direct": false,
+              "scan": false
+            },
+            {
+              "condition": "body-six",
+              "erased_slots": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12
+              ],
+              "direct": true,
+              "scan": true
+            },
+            {
+              "condition": "body-twelve",
+              "erased_slots": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18
+              ],
+              "direct": true,
+              "scan": true
+            },
+            {
+              "condition": "body-thirteen",
+              "erased_slots": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19
+              ],
+              "direct": false,
+              "scan": false
+            },
+            {
+              "condition": "header-and-body",
+              "erased_slots": [
+                2,
+                4,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18
+              ],
+              "direct": true,
+              "scan": true,
+              "live": true
+            },
+            {
+              "condition": "wrong-call",
+              "erased_slots": [],
+              "direct": true,
+              "scan": true
+            },
+            {
+              "condition": "time-removed",
+              "erased_slots": [],
+              "direct": false,
+              "scan": false
+            },
+            {
+              "condition": "header-and-body-opus8k",
+              "erased_slots": [],
+              "direct": true,
+              "scan": true,
+              "live": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

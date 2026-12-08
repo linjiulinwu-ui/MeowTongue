@@ -1,0 +1,3092 @@
+{
+  "version": "0.2.0.dev73",
+  "date": "2026-12-02",
+  "seed": null,
+  "model": "local AWLP reference engine and recorded glossary judgments",
+  "command": [
+    "python",
+    "runs/language-dev73/verify_gate.py"
+  ],
+  "volume": {
+    "numerator": 6900,
+    "denominator": 69000,
+    "percent": 10.0,
+    "reached_gates": [
+      10
+    ],
+    "audited_gates": [
+      10
+    ],
+    "pending_gates": []
+  },
+  "reproduced_evidence_evaluations": 33450,
+  "reproduced_sampled_wav_hashes": 40,
+  "verified_full_inventory": {
+    "catalog_hashes": {
+      "actions": "144347fff531f75229e42fcb8c5c5ea8aad97ba59280bfdbe6ab7ff5b70d02b6",
+      "nouns": "32ca582a0704bb878917a8cdf724c5dc2c68adb8b9caf414653beee7e462623d"
+    },
+    "deduplication": {
+      "canonical labels": 6900,
+      "reviewed definitions": 6690,
+      "source definitions (n)": 6200,
+      "source definitions (v)": 490,
+      "source sense IDs": 6690
+    },
+    "entry_count": 6900,
+    "format": "awlp.volume-checkpoint/1",
+    "logic_cases": [
+      {
+        "canonical_packet_bytes": 212,
+        "expected": "unknown",
+        "input": {
+          "domains": {
+            "items": [
+              "甲",
+              "乙"
+            ]
+          },
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "available",
+                "甲"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "not",
+                [
+                  "ready",
+                  "乙",
+                  "出库"
+                ]
+              ]
+            }
+          ]
+        },
+        "model_tokens": null,
+        "name": "same-item required",
+        "query": {
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "exists",
+                {
+                  "?item": "items"
+                },
+                [
+                  "and",
+                  [
+                    "available",
+                    "?item"
+                  ],
+                  [
+                    "not",
+                    [
+                      "ready",
+                      "?item",
+                      "出库"
+                    ]
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-domains": "673ac28943bf8bb04b39d2fedb07490d",
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          },
+          "id": 72,
+          "kind": "request",
+          "version": 1
+        },
+        "received": {
+          "need": [
+            [
+              "available",
+              "乙"
+            ],
+            [
+              "ready",
+              "甲",
+              "出库"
+            ]
+          ],
+          "state": "unknown"
+        },
+        "semantic_acts": 1
+      },
+      {
+        "canonical_packet_bytes": 212,
+        "expected": "unknown",
+        "input": {
+          "domains": {
+            "items": [
+              "甲",
+              "乙"
+            ]
+          },
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "available",
+                "甲"
+              ]
+            }
+          ]
+        },
+        "model_tokens": null,
+        "name": "missing outcome",
+        "query": {
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "exists",
+                {
+                  "?item": "items"
+                },
+                [
+                  "and",
+                  [
+                    "available",
+                    "?item"
+                  ],
+                  [
+                    "not",
+                    [
+                      "ready",
+                      "?item",
+                      "出库"
+                    ]
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-domains": "673ac28943bf8bb04b39d2fedb07490d",
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          },
+          "id": 73,
+          "kind": "request",
+          "version": 1
+        },
+        "received": {
+          "need": [
+            [
+              "available",
+              "乙"
+            ],
+            [
+              "ready",
+              "乙",
+              "出库"
+            ],
+            [
+              "ready",
+              "甲",
+              "出库"
+            ]
+          ],
+          "state": "unknown"
+        },
+        "semantic_acts": 1
+      },
+      {
+        "canonical_packet_bytes": 212,
+        "expected": "true",
+        "input": {
+          "domains": {
+            "items": [
+              "甲",
+              "乙"
+            ]
+          },
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "available",
+                "甲"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "not",
+                [
+                  "ready",
+                  "甲",
+                  "出库"
+                ]
+              ]
+            }
+          ]
+        },
+        "model_tokens": null,
+        "name": "explicit counterexample",
+        "query": {
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "exists",
+                {
+                  "?item": "items"
+                },
+                [
+                  "and",
+                  [
+                    "available",
+                    "?item"
+                  ],
+                  [
+                    "not",
+                    [
+                      "ready",
+                      "?item",
+                      "出库"
+                    ]
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-domains": "673ac28943bf8bb04b39d2fedb07490d",
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          },
+          "id": 74,
+          "kind": "request",
+          "version": 1
+        },
+        "received": {
+          "state": "true",
+          "support": [
+            "fact:0",
+            "fact:1"
+          ]
+        },
+        "semantic_acts": 1
+      },
+      {
+        "canonical_packet_bytes": 212,
+        "expected": "both",
+        "input": {
+          "domains": {
+            "items": [
+              "甲",
+              "乙"
+            ]
+          },
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "available",
+                "甲"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "ready",
+                "甲",
+                "出库"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "not",
+                [
+                  "ready",
+                  "甲",
+                  "出库"
+                ]
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "not",
+                [
+                  "available",
+                  "乙"
+                ]
+              ]
+            }
+          ]
+        },
+        "model_tokens": null,
+        "name": "conflicting outcome",
+        "query": {
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "exists",
+                {
+                  "?item": "items"
+                },
+                [
+                  "and",
+                  [
+                    "available",
+                    "?item"
+                  ],
+                  [
+                    "not",
+                    [
+                      "ready",
+                      "?item",
+                      "出库"
+                    ]
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-domains": "673ac28943bf8bb04b39d2fedb07490d",
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          },
+          "id": 75,
+          "kind": "request",
+          "version": 1
+        },
+        "received": {
+          "refute": [
+            "fact:1",
+            "fact:3"
+          ],
+          "state": "both",
+          "support": [
+            "fact:0",
+            "fact:2"
+          ]
+        },
+        "semantic_acts": 1
+      },
+      {
+        "canonical_packet_bytes": 212,
+        "expected": "false",
+        "input": {
+          "domains": {
+            "items": [
+              "甲",
+              "乙"
+            ]
+          },
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "available",
+                "甲"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "ready",
+                "甲",
+                "出库"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "not",
+                [
+                  "available",
+                  "乙"
+                ]
+              ]
+            }
+          ]
+        },
+        "model_tokens": null,
+        "name": "complete negative check",
+        "query": {
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "exists",
+                {
+                  "?item": "items"
+                },
+                [
+                  "and",
+                  [
+                    "available",
+                    "?item"
+                  ],
+                  [
+                    "not",
+                    [
+                      "ready",
+                      "?item",
+                      "出库"
+                    ]
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-domains": "673ac28943bf8bb04b39d2fedb07490d",
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          },
+          "id": 76,
+          "kind": "request",
+          "version": 1
+        },
+        "received": {
+          "refute": [
+            "fact:1",
+            "fact:2"
+          ],
+          "state": "false"
+        },
+        "semantic_acts": 1
+      },
+      {
+        "canonical_packet_bytes": 190,
+        "expected": "unknown",
+        "input": {
+          "domains": {
+            "items": [
+              "甲",
+              "乙"
+            ]
+          },
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "available",
+                "甲"
+              ]
+            }
+          ]
+        },
+        "model_tokens": null,
+        "name": "missing count member",
+        "query": {
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "count.exactly",
+                1,
+                {
+                  "?item": "items"
+                },
+                [
+                  "available",
+                  "?item"
+                ]
+              ]
+            },
+            "x-awlp-domains": "673ac28943bf8bb04b39d2fedb07490d",
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          },
+          "id": 77,
+          "kind": "request",
+          "version": 1
+        },
+        "received": {
+          "need": [
+            [
+              "available",
+              "乙"
+            ]
+          ],
+          "state": "unknown"
+        },
+        "semantic_acts": 1
+      },
+      {
+        "canonical_packet_bytes": 190,
+        "expected": "true",
+        "input": {
+          "domains": {
+            "items": [
+              "甲",
+              "乙"
+            ]
+          },
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "available",
+                "甲"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "not",
+                [
+                  "available",
+                  "乙"
+                ]
+              ]
+            }
+          ]
+        },
+        "model_tokens": null,
+        "name": "explicit nonmember",
+        "query": {
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "count.exactly",
+                1,
+                {
+                  "?item": "items"
+                },
+                [
+                  "available",
+                  "?item"
+                ]
+              ]
+            },
+            "x-awlp-domains": "673ac28943bf8bb04b39d2fedb07490d",
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          },
+          "id": 78,
+          "kind": "request",
+          "version": 1
+        },
+        "received": {
+          "state": "true",
+          "support": [
+            "fact:0",
+            "fact:1"
+          ]
+        },
+        "semantic_acts": 1
+      }
+    ],
+    "percent": 10,
+    "scope_counts": {
+      "actions": 490,
+      "core": 210,
+      "nouns": 6200
+    },
+    "voice": {
+      "canonical_packet_bytes": 212,
+      "case": "conflicting outcome",
+      "file": "checkpoint-10.wav",
+      "model_tokens": null,
+      "original_speed_seconds": 174.9,
+      "received": {
+        "refute": [
+          "fact:1",
+          "fact:3"
+        ],
+        "state": "both",
+        "support": [
+          "fact:0",
+          "fact:2"
+        ]
+      },
+      "semantic_acts": 1,
+      "wav_sha256": "03f67d2842a36b2dc42c1f42aac8c5b5505ab6117fca41a1fdeeb9a70a6af68c"
+    }
+  },
+  "near_duplicate_screen": {
+    "kind": "candidate-pairs-for-review",
+    "entries_checked": 6690,
+    "noun_review_sha256": "d4c8ae9f989fc5ae564d7de04b4b033920b7e23ee49b075e51336983fe038d42",
+    "action_review_sha256": "66894a0a8fe2d2cacf5509fcbf1826cde9e935907274827d710fb71681d3a907",
+    "pairs": [
+      {
+        "left": {
+          "gloss": "雄狮与雌虎交配产生的杂交后代",
+          "label": "狮虎",
+          "sense": "oewn-02132643-n",
+          "definition": "offspring of a male lion and a female tiger",
+          "parent": "oewn-02130460-n",
+          "kind": "n"
+        },
+        "right": {
+          "gloss": "雄虎与雌狮交配产生的杂交后代",
+          "label": "虎狮",
+          "sense": "oewn-02132738-n",
+          "definition": "offspring of a male tiger and a female lion",
+          "parent": "oewn-02130460-n",
+          "kind": "n"
+        },
+        "token_jaccard": 1.0
+      },
+      {
+        "left": {
+          "gloss": "由两个轻音节后跟一个重音节构成的诗律音步",
+          "label": "短短长格",
+          "sense": "oewn-07110056-n",
+          "definition": "a metrical unit with unstressed-unstressed-stressed syllables",
+          "parent": "oewn-07109509-n",
+          "kind": "n"
+        },
+        "right": {
+          "gloss": "由轻音、重音、轻音连续组成的诗律音步",
+          "label": "抑扬抑格",
+          "sense": "oewn-07110182-n",
+          "definition": "a metrical unit with unstressed-stressed-unstressed syllables (e.g., ‘remember’)",
+          "parent": "oewn-07109509-n",
+          "kind": "n"
+        },
+        "token_jaccard": 1.0
+      },
+      {
+        "left": {
+          "gloss": "处于婚姻关系中作为配偶的一方男性",
+          "label": "丈夫",
+          "sense": "oewn-10213586-n",
+          "definition": "a married man; a woman's partner in marriage",
+          "parent": "oewn-10306910-n",
+          "kind": "n"
+        },
+        "right": {
+          "gloss": "处于婚姻关系中作为配偶的一方女性",
+          "label": "妻子",
+          "sense": "oewn-10800308-n",
+          "definition": "a married woman; a man's partner in marriage",
+          "parent": "oewn-10660018-n",
+          "kind": "n"
+        },
+        "token_jaccard": 1.0
+      },
+      {
+        "left": {
+          "gloss": "把文件或程序从端侧传到中央计算机",
+          "label": "上传",
+          "roles": "agent,patient",
+          "sense": "oewn-02238680-v",
+          "definition": "transfer a file or program to a central computer from a smaller computer or a computer at a remote location",
+          "parent": null,
+          "kind": "v"
+        },
+        "right": {
+          "gloss": "把文件或程序从中央计算机传到本地",
+          "label": "下载",
+          "roles": "agent,patient",
+          "sense": "oewn-02238486-v",
+          "definition": "transfer a file or program from a central computer to a smaller computer or to a computer at a remote location",
+          "parent": null,
+          "kind": "v"
+        },
+        "token_jaccard": 1.0
+      },
+      {
+        "left": {
+          "gloss": "留意并监督某人或某个过程",
+          "label": "监督",
+          "roles": "agent,patient",
+          "sense": "oewn-02170692-v",
+          "definition": "watch over",
+          "parent": null,
+          "kind": "v"
+        },
+        "right": {
+          "gloss": "在考试中监督应试者以防作弊",
+          "label": "监考",
+          "roles": "agent,patient",
+          "sense": "oewn-02599510-v",
+          "definition": "watch over (students taking an exam, to prevent cheating)",
+          "parent": null,
+          "kind": "v"
+        },
+        "token_jaccard": 1.0
+      },
+      {
+        "left": {
+          "gloss": "传统地中海船常见、将三角帆缘挂在斜桁上的纵帆",
+          "label": "三角帆",
+          "sense": "oewn-03650891-n",
+          "definition": "a triangular fore-and-aft sail used especially in the Mediterranean",
+          "parent": "oewn-03386622-n",
+          "kind": "n"
+        },
+        "right": {
+          "gloss": "在前桅之前拉开的三角形纵帆",
+          "label": "船首三角帆",
+          "sense": "oewn-03603344-n",
+          "definition": "any triangular fore-and-aft sail (set forward of the foremast)",
+          "parent": "oewn-03386622-n",
+          "kind": "n"
+        },
+        "token_jaccard": 0.8
+      },
+      {
+        "left": {
+          "gloss": "南亚和东南亚分布的一种体形较大的灵猫",
+          "label": "大灵猫",
+          "sense": "oewn-02138262-n",
+          "definition": "common civet of India and southeast Asia",
+          "parent": "oewn-02137872-n",
+          "kind": "n"
+        },
+        "right": {
+          "gloss": "南亚和东南亚分布的一种体形较小的灵猫",
+          "label": "小灵猫",
+          "sense": "oewn-02138496-n",
+          "definition": "a common civet of southeast Asia",
+          "parent": "oewn-02137872-n",
+          "kind": "n"
+        },
+        "token_jaccard": 0.8
+      },
+      {
+        "left": {
+          "gloss": "运动时戴在膝部减轻冲撞伤害的垫状护具",
+          "label": "护膝",
+          "sense": "oewn-03628407-n",
+          "definition": "protective garment consisting of a pad worn by football or baseball or hockey players",
+          "parent": "oewn-04021598-n",
+          "kind": "n"
+        },
+        "right": {
+          "gloss": "穿戴在胸前以保护胸部的防护件",
+          "label": "护胸",
+          "sense": "oewn-03019132-n",
+          "definition": "protective garment consisting of a pad worn in baseball by catchers and by football players",
+          "parent": "oewn-04021598-n",
+          "kind": "n"
+        },
+        "token_jaccard": 0.8
+      },
+      {
+        "left": {
+          "gloss": "为摄影、绘画或雕塑摆姿势以供创作的人",
+          "label": "模特儿",
+          "sense": "oewn-10344226-n",
+          "definition": "a person who poses for a photographer or painter or sculptor",
+          "parent": "oewn-09835195-n",
+          "kind": "n"
+        },
+        "right": {
+          "gloss": "为画家或雕塑家摆姿势以作为创作对象的人",
+          "label": "被画像的人",
+          "sense": "oewn-09832624-n",
+          "definition": "a person who poses for a painter or sculptor",
+          "parent": "oewn-10344226-n",
+          "kind": "n"
+        },
+        "token_jaccard": 0.8333
+      },
+      {
+        "left": {
+          "gloss": "分子中含四个碳原子的单糖",
+          "label": "丁糖",
+          "sense": "oewn-14714101-n",
+          "definition": "any monosaccharide sugar containing four atoms of carbon per molecule",
+          "parent": "oewn-14978423-n",
+          "kind": "n"
+        },
+        "right": {
+          "gloss": "分子中含五个碳原子的单糖",
+          "label": "戊糖",
+          "sense": "oewn-14714224-n",
+          "definition": "any monosaccharide sugar containing five atoms of carbon per molecule",
+          "parent": "oewn-14978423-n",
+          "kind": "n"
+        },
+        "token_jaccard": 0.7778
+      },
+      {
+        "left": {
+          "gloss": "分子中含三个碳原子的单糖",
+          "label": "丙糖",
+          "sense": "oewn-14713978-n",
+          "definition": "any monosaccharide sugar containing three atoms of carbon per molecule",
+          "parent": "oewn-14978423-n",
+          "kind": "n"
+        },
+        "right": {
+          "gloss": "分子中含四个碳原子的单糖",
+          "label": "丁糖",
+          "sense": "oewn-14714101-n",
+          "definition": "any monosaccharide sugar containing four atoms of carbon per molecule",
+          "parent": "oewn-14978423-n",
+          "kind": "n"
+        },
+        "token_jaccard": 0.7778
+      },
+      {
+        "left": {
+          "gloss": "分子中含三个碳原子的单糖",
+          "label": "丙糖",
+          "sense": "oewn-14713978-n",
+          "definition": "any monosaccharide sugar containing three atoms of carbon per molecule",
+          "parent": "oewn-14978423-n",
+          "kind": "n"
+        },
+        "right": {
+          "gloss": "分子中含五个碳原子的单糖",
+          "label": "戊糖",
+          "sense": "oewn-14714224-n",
+          "definition": "any monosaccharide sugar containing five atoms of carbon per molecule",
+          "parent": "oewn-14978423-n",
+          "kind": "n"
+        },
+        "token_jaccard": 0.7778
+      },
+      {
+        "left": {
+          "gloss": "在直角三角形中，给定锐角的邻直角边与斜边之比",
+          "label": "余弦",
+          "sense": "oewn-13809935-n",
+          "definition": "ratio of the adjacent side to the hypotenuse of a right-angled triangle",
+          "parent": "oewn-13809172-n",
+          "kind": "n"
+        },
+        "right": {
+          "gloss": "在直角三角形中，给定锐角的对边与邻直角边之比",
+          "label": "正切",
+          "sense": "oewn-13810247-n",
+          "definition": "ratio of the opposite to the adjacent side of a right-angled triangle",
+          "parent": "oewn-13809172-n",
+          "kind": "n"
+        },
+        "token_jaccard": 0.75
+      },
+      {
+        "left": {
+          "gloss": "一米的百分之一",
+          "label": "厘米",
+          "sense": "oewn-13680636-n",
+          "definition": "a metric unit of length equal to one hundredth of a meter",
+          "parent": "oewn-13670886-n",
+          "kind": "n"
+        },
+        "right": {
+          "gloss": "一米的十分之一",
+          "label": "分米",
+          "sense": "oewn-13680844-n",
+          "definition": "a metric unit of length equal to one tenth of a meter",
+          "parent": "oewn-13670886-n",
+          "kind": "n"
+        },
+        "token_jaccard": 0.75
+      },
+      {
+        "left": {
+          "gloss": "一米的百分之一",
+          "label": "厘米",
+          "sense": "oewn-13680636-n",
+          "definition": "a metric unit of length equal to one hundredth of a meter",
+          "parent": "oewn-13670886-n",
+          "kind": "n"
+        },
+        "right": {
+          "gloss": "一米的百万分之一",
+          "label": "微米",
+          "sense": "oewn-13680266-n",
+          "definition": "a metric unit of length equal to one millionth of a meter",
+          "parent": "oewn-13670886-n",
+          "kind": "n"
+        },
+        "token_jaccard": 0.75
+      },
+      {
+        "left": {
+          "gloss": "一米的百分之一",
+          "label": "厘米",
+          "sense": "oewn-13680636-n",
+          "definition": "a metric unit of length equal to one hundredth of a meter",
+          "parent": "oewn-13670886-n",
+          "kind": "n"
+        },
+        "right": {
+          "gloss": "一米的千分之一",
+          "label": "毫米",
+          "sense": "oewn-13680427-n",
+          "definition": "a metric unit of length equal to one thousandth of a meter",
+          "parent": "oewn-13670886-n",
+          "kind": "n"
+        },
+        "token_jaccard": 0.75
+      },
+      {
+        "left": {
+          "gloss": "一米的百分之一",
+          "label": "厘米",
+          "sense": "oewn-13680636-n",
+          "definition": "a metric unit of length equal to one hundredth of a meter",
+          "parent": "oewn-13670886-n",
+          "kind": "n"
+        },
+        "right": {
+          "gloss": "一米的十亿分之一",
+          "label": "纳米",
+          "sense": "oewn-13679972-n",
+          "definition": "a metric unit of length equal to one billionth of a meter",
+          "parent": "oewn-13670886-n",
+          "kind": "n"
+        },
+        "token_jaccard": 0.75
+      },
+      {
+        "left": {
+          "gloss": "用声波通过介质的传播时间延迟信号的装置",
+          "label": "声延迟线",
+          "sense": "oewn-02678951-n",
+          "definition": "a delay line based on the time of propagation of sound waves",
+          "parent": "oewn-03177631-n",
+          "kind": "n"
+        },
+        "right": {
+          "gloss": "利用电磁信号沿介质传输的传播时间延迟信号的装置",
+          "label": "电磁延迟线",
+          "sense": "oewn-03281342-n",
+          "definition": "a delay line based on the time of propagation of electromagnetic waves",
+          "parent": "oewn-03177631-n",
+          "kind": "n"
+        },
+        "token_jaccard": 0.75
+      },
+      {
+        "left": {
+          "gloss": "一米的百万分之一",
+          "label": "微米",
+          "sense": "oewn-13680266-n",
+          "definition": "a metric unit of length equal to one millionth of a meter",
+          "parent": "oewn-13670886-n",
+          "kind": "n"
+        },
+        "right": {
+          "gloss": "一米的十分之一",
+          "label": "分米",
+          "sense": "oewn-13680844-n",
+          "definition": "a metric unit of length equal to one tenth of a meter",
+          "parent": "oewn-13670886-n",
+          "kind": "n"
+        },
+        "token_jaccard": 0.75
+      },
+      {
+        "left": {
+          "gloss": "一米的百万分之一",
+          "label": "微米",
+          "sense": "oewn-13680266-n",
+          "definition": "a metric unit of length equal to one millionth of a meter",
+          "parent": "oewn-13670886-n",
+          "kind": "n"
+        },
+        "right": {
+          "gloss": "一米的十亿分之一",
+          "label": "纳米",
+          "sense": "oewn-13679972-n",
+          "definition": "a metric unit of length equal to one billionth of a meter",
+          "parent": "oewn-13670886-n",
+          "kind": "n"
+        },
+        "token_jaccard": 0.75
+      },
+      {
+        "left": {
+          "gloss": "一米的千分之一",
+          "label": "毫米",
+          "sense": "oewn-13680427-n",
+          "definition": "a metric unit of length equal to one thousandth of a meter",
+          "parent": "oewn-13670886-n",
+          "kind": "n"
+        },
+        "right": {
+          "gloss": "一米的十分之一",
+          "label": "分米",
+          "sense": "oewn-13680844-n",
+          "definition": "a metric unit of length equal to one tenth of a meter",
+          "parent": "oewn-13670886-n",
+          "kind": "n"
+        },
+        "token_jaccard": 0.75
+      },
+      {
+        "left": {
+          "gloss": "一米的千分之一",
+          "label": "毫米",
+          "sense": "oewn-13680427-n",
+          "definition": "a metric unit of length equal to one thousandth of a meter",
+          "parent": "oewn-13670886-n",
+          "kind": "n"
+        },
+        "right": {
+          "gloss": "一米的百万分之一",
+          "label": "微米",
+          "sense": "oewn-13680266-n",
+          "definition": "a metric unit of length equal to one millionth of a meter",
+          "parent": "oewn-13670886-n",
+          "kind": "n"
+        },
+        "token_jaccard": 0.75
+      },
+      {
+        "left": {
+          "gloss": "一米的千分之一",
+          "label": "毫米",
+          "sense": "oewn-13680427-n",
+          "definition": "a metric unit of length equal to one thousandth of a meter",
+          "parent": "oewn-13670886-n",
+          "kind": "n"
+        },
+        "right": {
+          "gloss": "一米的十亿分之一",
+          "label": "纳米",
+          "sense": "oewn-13679972-n",
+          "definition": "a metric unit of length equal to one billionth of a meter",
+          "parent": "oewn-13670886-n",
+          "kind": "n"
+        },
+        "token_jaccard": 0.75
+      },
+      {
+        "left": {
+          "gloss": "一米的十亿分之一",
+          "label": "纳米",
+          "sense": "oewn-13679972-n",
+          "definition": "a metric unit of length equal to one billionth of a meter",
+          "parent": "oewn-13670886-n",
+          "kind": "n"
+        },
+        "right": {
+          "gloss": "一米的十分之一",
+          "label": "分米",
+          "sense": "oewn-13680844-n",
+          "definition": "a metric unit of length equal to one tenth of a meter",
+          "parent": "oewn-13670886-n",
+          "kind": "n"
+        },
+        "token_jaccard": 0.75
+      },
+      {
+        "left": {
+          "gloss": "盗取财产价值超过相关范围规定门槛而构成的盗窃罪",
+          "label": "大盗窃罪",
+          "sense": "oewn-00785556-n",
+          "definition": "larceny of property having a value greater than some amount (the amount varies by locale)",
+          "parent": "oewn-00782543-n",
+          "kind": "n"
+        },
+        "right": {
+          "gloss": "盗取财物未达到相关地区关于重盗窃的价值门槛所对应的罪名",
+          "label": "轻盗窃罪",
+          "sense": "oewn-00785737-n",
+          "definition": "larceny of property having a value less than some amount (the amount varies by locale)",
+          "parent": "oewn-00782543-n",
+          "kind": "n"
+        },
+        "token_jaccard": 0.7143
+      },
+      {
+        "left": {
+          "gloss": "利用超声回波观测颅内结构的仪器",
+          "label": "脑回波图仪",
+          "sense": "oewn-03268799-n",
+          "definition": "a sonograph that creates an image of the brain and its abnormalities",
+          "parent": "oewn-04267699-n",
+          "kind": "n"
+        },
+        "right": {
+          "gloss": "利用超声回波记录心脏运动的器械",
+          "label": "超声波心动仪",
+          "sense": "oewn-03268669-n",
+          "definition": "a sonograph that creates an image of the heart and its abnormalities",
+          "parent": "oewn-04267699-n",
+          "kind": "n"
+        },
+        "token_jaccard": 0.7143
+      },
+      {
+        "left": {
+          "gloss": "能让两人以上并排坐下的长座具",
+          "label": "长椅",
+          "sense": "oewn-02832068-n",
+          "definition": "a long seat for more than one person",
+          "parent": "oewn-04169042-n",
+          "kind": "n"
+        },
+        "right": {
+          "gloss": "有柔软座面、通常可坐多人的长沙发",
+          "label": "长沙发椅",
+          "sense": "oewn-04263630-n",
+          "definition": "an upholstered seat for more than one person",
+          "parent": "oewn-04169042-n",
+          "kind": "n"
+        },
+        "token_jaccard": 0.7143
+      },
+      {
+        "left": {
+          "gloss": "一秒的千分之一",
+          "label": "毫秒",
+          "sense": "oewn-15261135-n",
+          "definition": "one thousandth (10^-3) of a second",
+          "parent": "oewn-15179734-n",
+          "kind": "n"
+        },
+        "right": {
+          "gloss": "一秒的百万分之一",
+          "label": "微秒",
+          "sense": "oewn-15260973-n",
+          "definition": "one millionth (10^-6) of a second; one thousandth of a millisecond",
+          "parent": "oewn-15179734-n",
+          "kind": "n"
+        },
+        "token_jaccard": 0.6
+      },
+      {
+        "left": {
+          "gloss": "一秒的千分之一",
+          "label": "毫秒",
+          "sense": "oewn-15261135-n",
+          "definition": "one thousandth (10^-3) of a second",
+          "parent": "oewn-15179734-n",
+          "kind": "n"
+        },
+        "right": {
+          "gloss": "一秒的一万亿分之一",
+          "label": "皮秒",
+          "sense": "oewn-15260650-n",
+          "definition": "one trillionth (10^-12) of a second; one thousandth of a nanosecond",
+          "parent": "oewn-15179734-n",
+          "kind": "n"
+        },
+        "token_jaccard": 0.6
+      },
+      {
+        "left": {
+          "gloss": "一秒的千分之一",
+          "label": "毫秒",
+          "sense": "oewn-15261135-n",
+          "definition": "one thousandth (10^-3) of a second",
+          "parent": "oewn-15179734-n",
+          "kind": "n"
+        },
+        "right": {
+          "gloss": "一秒的十亿分之一",
+          "label": "纳秒",
+          "sense": "oewn-15260812-n",
+          "definition": "one billionth (10^-9) of a second; one thousandth of a microsecond",
+          "parent": "oewn-15179734-n",
+          "kind": "n"
+        },
+        "token_jaccard": 0.6
+      },
+      {
+        "left": {
+          "gloss": "一秒的千分之一",
+          "label": "毫秒",
+          "sense": "oewn-15261135-n",
+          "definition": "one thousandth (10^-3) of a second",
+          "parent": "oewn-15179734-n",
+          "kind": "n"
+        },
+        "right": {
+          "gloss": "一秒的一千万亿分之一",
+          "label": "飞秒",
+          "sense": "oewn-15260484-n",
+          "definition": "one quadrillionth (10^-15) of a second; one thousandth of a picosecond",
+          "parent": "oewn-15179734-n",
+          "kind": "n"
+        },
+        "token_jaccard": 0.6
+      },
+      {
+        "left": {
+          "gloss": "芭蕾舞者穿着的很短的舞裙",
+          "label": "芭蕾舞短裙",
+          "sense": "oewn-02783838-n",
+          "definition": "very short skirt worn by ballerinas",
+          "parent": "oewn-04237870-n",
+          "kind": "n"
+        },
+        "right": {
+          "gloss": "裙摆明显高于膝盖的短裙",
+          "label": "迷你裙",
+          "sense": "oewn-03775972-n",
+          "definition": "a very short skirt",
+          "parent": "oewn-04237870-n",
+          "kind": "n"
+        },
+        "token_jaccard": 0.6
+      },
+      {
+        "left": {
+          "gloss": "码本中专指带固定闭合环头、用环头扣住螺母或螺栓头的梅花型扳手",
+          "label": "套筒扳手",
+          "sense": "oewn-02889675-n",
+          "definition": "a wrench with a closed loop (a socket) that fits over a nut or bolt head",
+          "parent": "oewn-04613932-n",
+          "kind": "n"
+        },
+        "right": {
+          "gloss": "用端部弯钩套住合适的螺母或螺栓头以施加扭力的扳手",
+          "label": "带钩扳手",
+          "sense": "oewn-03539025-n",
+          "definition": "a wrench with a hook that fits over a nut or bolt head",
+          "parent": "oewn-04613932-n",
+          "kind": "n"
+        },
+        "token_jaccard": 0.6667
+      },
+      {
+        "left": {
+          "gloss": "原产中国、具枝刺且能开红或白花的一种落叶灌木",
+          "label": "贴梗海棠",
+          "sense": "oewn-12645482-n",
+          "definition": "deciduous thorny shrub native to China having red or white blossoms",
+          "parent": "oewn-12645142-n",
+          "kind": "n"
+        },
+        "right": {
+          "gloss": "日本原产、枝有刺而常开红色花的一种落叶海棠类灌木",
+          "label": "日本贴梗海棠",
+          "sense": "oewn-12645329-n",
+          "definition": "deciduous thorny shrub native to Japan having red blossoms",
+          "parent": "oewn-12645142-n",
+          "kind": "n"
+        },
+        "token_jaccard": 0.6667
+      },
+      {
+        "left": {
+          "gloss": "表示主语是动作施行者或事件引发者的语态",
+          "label": "主动语态",
+          "sense": "oewn-13825370-n",
+          "definition": "the voice used to indicate that the grammatical subject of the verb is performing the action or causing the happening denoted by the verb",
+          "parent": "oewn-13825132-n",
+          "kind": "n"
+        },
+        "right": {
+          "gloss": "表示主语是动作的承受者的语态",
+          "label": "被动语态",
+          "sense": "oewn-13825643-n",
+          "definition": "the voice used to indicate that the grammatical subject of the verb is the recipient (not the source) of the action denoted by the verb",
+          "parent": "oewn-13825132-n",
+          "kind": "n"
+        },
+        "token_jaccard": 0.6364
+      },
+      {
+        "left": {
+          "gloss": "通常未满四岁的年轻雌马",
+          "label": "小母马",
+          "sense": "oewn-02379331-n",
+          "definition": "a young female horse under the age of four",
+          "parent": "oewn-01323363-n",
+          "kind": "n"
+        },
+        "right": {
+          "gloss": "通常未满四岁的年轻雄马",
+          "label": "小雄驹",
+          "sense": "oewn-02379443-n",
+          "definition": "a young male horse under the age of four",
+          "parent": "oewn-01323721-n",
+          "kind": "n"
+        },
+        "token_jaccard": 0.7143
+      },
+      {
+        "left": {
+          "gloss": "在铜版上雕刻出线条并用于凹版印刷的印版",
+          "label": "铜凹版",
+          "sense": "oewn-03108898-n",
+          "definition": "an engraving consisting of a smooth plate of copper that has been etched or engraved",
+          "parent": "oewn-03293936-n",
+          "kind": "n"
+        },
+        "right": {
+          "gloss": "码本中指雕刻或蚀刻而成、可用于印制图案的印块",
+          "label": "线雕凸版",
+          "sense": "oewn-03677423-n",
+          "definition": "engraving consisting of a block that has been etched or engraved",
+          "parent": "oewn-03293936-n",
+          "kind": "n"
+        },
+        "token_jaccard": 0.6
+      },
+      {
+        "left": {
+          "gloss": "甲壳已经硬化的海生蟹",
+          "label": "硬壳海蟹",
+          "sense": "oewn-01980651-n",
+          "definition": "edible crab that has not recently molted and so has a hard shell",
+          "parent": "oewn-01979598-n",
+          "kind": "n"
+        },
+        "right": {
+          "gloss": "刚完成蜕壳、外壳仍然柔软的一类蟹",
+          "label": "软壳蟹",
+          "sense": "oewn-01980777-n",
+          "definition": "edible crab that has recently molted and not yet formed its new shell",
+          "parent": "oewn-01979598-n",
+          "kind": "n"
+        },
+        "token_jaccard": 0.5833
+      },
+      {
+        "left": {
+          "gloss": "分子有三个羟基的一种天然雌激素，也称 E3",
+          "label": "雌三醇",
+          "sense": "oewn-14774801-n",
+          "definition": "a naturally occurring estrogenic hormone; a synthetic form is used to treat estrogen deficiency",
+          "parent": "oewn-14773973-n",
+          "kind": "n"
+        },
+        "right": {
+          "gloss": "哺乳动物体内自然产生、分子带有酮基的一种雌激素，也称 E1",
+          "label": "雌酮",
+          "sense": "oewn-14774961-n",
+          "definition": "a naturally occurring weak estrogenic hormone secreted by the mammalian ovary; synthesized (trade name Estronol) and used to treat estrogen deficiency",
+          "parent": "oewn-14773973-n",
+          "kind": "n"
+        },
+        "token_jaccard": 0.5385
+      },
+      {
+        "left": {
+          "gloss": "在直角三角形中，给定锐角的邻直角边与斜边之比",
+          "label": "余弦",
+          "sense": "oewn-13809935-n",
+          "definition": "ratio of the adjacent side to the hypotenuse of a right-angled triangle",
+          "parent": "oewn-13809172-n",
+          "kind": "n"
+        },
+        "right": {
+          "gloss": "在直角三角形中，给定锐角的对边与斜边之比",
+          "label": "正弦",
+          "sense": "oewn-13809591-n",
+          "definition": "ratio of the length of the side opposite the given angle to the length of the hypotenuse of a right-angled triangle",
+          "parent": "oewn-13809172-n",
+          "kind": "n"
+        },
+        "token_jaccard": 0.5455
+      },
+      {
+        "left": {
+          "gloss": "在直角三角形中，给定锐角的对边与斜边之比",
+          "label": "正弦",
+          "sense": "oewn-13809591-n",
+          "definition": "ratio of the length of the side opposite the given angle to the length of the hypotenuse of a right-angled triangle",
+          "parent": "oewn-13809172-n",
+          "kind": "n"
+        },
+        "right": {
+          "gloss": "在直角三角形中，给定锐角的对边与邻直角边之比",
+          "label": "正切",
+          "sense": "oewn-13810247-n",
+          "definition": "ratio of the opposite to the adjacent side of a right-angled triangle",
+          "parent": "oewn-13809172-n",
+          "kind": "n"
+        },
+        "token_jaccard": 0.5455
+      },
+      {
+        "left": {
+          "gloss": "热带美洲的一种小果树，可结外形近李子、可食的果实",
+          "label": "可口梅",
+          "sense": "oewn-12645764-n",
+          "definition": "small tropical American tree bearing edible plumlike fruit",
+          "parent": "oewn-12672582-n",
+          "kind": "n"
+        },
+        "right": {
+          "gloss": "结绿韧皮小果和透明多汁果肉的热带美洲果树",
+          "label": "格尼帕",
+          "sense": "oewn-12765610-n",
+          "definition": "tropical American tree bearing a small edible fruit with green leathery skin and sweet juicy translucent pulp",
+          "parent": "oewn-12672582-n",
+          "kind": "n"
+        },
+        "token_jaccard": 0.4667
+      },
+      {
+        "left": {
+          "gloss": "码本中沿用词源的广义 flask，指窄颈瓶形器皿，包含实验用烧瓶",
+          "label": "烧瓶",
+          "sense": "oewn-03364412-n",
+          "definition": "bottle that has a narrow neck",
+          "parent": "oewn-02879899-n",
+          "kind": "n"
+        },
+        "right": {
+          "gloss": "瓶身大、颈短而窄的贮液大瓶，颈部常带小提耳，瓶身常套编织护罩",
+          "label": "细颈大坛",
+          "sense": "oewn-03179116-n",
+          "definition": "large bottle with a short narrow neck; often has small handles at neck and is enclosed in wickerwork",
+          "parent": "oewn-02879899-n",
+          "kind": "n"
+        },
+        "token_jaccard": 0.3636
+      },
+      {
+        "left": {
+          "gloss": "北太平洋分布、眼上可有角状突起的一种海鹦",
+          "label": "角海鹦",
+          "sense": "oewn-02050769-n",
+          "definition": "northern Pacific puffin",
+          "parent": "oewn-02050268-n",
+          "kind": "n"
+        },
+        "right": {
+          "gloss": "北太平洋海域分布、眼上方有浅黄色长羽的一种海鹦",
+          "label": "花魁鸟",
+          "sense": "oewn-02051007-n",
+          "definition": "northern Pacific puffin having a large yellow plume over each eye",
+          "parent": "oewn-02050268-n",
+          "kind": "n"
+        },
+        "token_jaccard": 0.3333
+      },
+      {
+        "left": {
+          "gloss": "含一个碳原子、无色易挥发的醇",
+          "label": "甲醇",
+          "sense": "oewn-14711979-n",
+          "definition": "a light volatile flammable poisonous liquid alcohol; used as an antifreeze and solvent and fuel and as a denaturant for ethyl alcohol",
+          "parent": "oewn-14732881-n",
+          "kind": "n"
+        },
+        "right": {
+          "gloss": "羟基连接到三碳链中间碳原子的一元醇",
+          "label": "异丙醇",
+          "sense": "oewn-14734068-n",
+          "definition": "alcohol used as antifreeze or a solvent",
+          "parent": "oewn-14732881-n",
+          "kind": "n"
+        },
+        "token_jaccard": 0.2727
+      }
+    ]
+  },
+  "near_duplicate_decisions": {
+    "kind": "independent-near-synonym-review",
+    "comparison": "dev72 已锁词汇",
+    "source_pairs_sha256": "6fb52baa7302e924ab3ae32edbb9b8e23ce0e2e6f7c6d00af834c2824b24d6f9",
+    "noun_review_sha256": "2144a3d15ea28cb9d2c3a27f6b10f33e9bc99927eb246f5a1387a8ca111dae92",
+    "action_review_sha256": "f912c8f88719999dd5e0e1b44f17ee4f3f21b0187271fb5a61d1c5301b40ecb4",
+    "source_index": "runs/open-codebook-dev46/audit/lexicon.sqlite",
+    "pair_count": 45,
+    "summary": {
+      "different": 39,
+      "specific_right": 2,
+      "revise_left": 3,
+      "revise_both": 1
+    },
+    "merge_count": 0,
+    "label_alternatives": [
+      {
+        "label": "拉丁帆",
+        "already_in_reviewed_or_fixed": false,
+        "source_senses": []
+      },
+      {
+        "label": "斜桁三角帆",
+        "already_in_reviewed_or_fixed": false,
+        "source_senses": []
+      },
+      {
+        "label": "梅花扳手",
+        "already_in_reviewed_or_fixed": false,
+        "source_senses": []
+      },
+      {
+        "label": "细颈瓶",
+        "already_in_reviewed_or_fixed": false,
+        "source_senses": [
+          "oewn-03364412-n"
+        ]
+      },
+      {
+        "label": "模特",
+        "already_in_reviewed_or_fixed": false,
+        "source_senses": [
+          "oewn-09832624-n",
+          "oewn-10310901-n",
+          "oewn-10344226-n"
+        ]
+      }
+    ],
+    "review_boundary": "逐对审读给定候选；没有扫描未被候选脚本标出的全部可能义项组合。",
+    "pairs": [
+      {
+        "index": 1,
+        "left": {
+          "gloss": "雄狮与雌虎交配产生的杂交后代",
+          "label": "狮虎",
+          "sense": "oewn-02132643-n",
+          "definition": "offspring of a male lion and a female tiger",
+          "parent": "oewn-02130460-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "liger"
+          ]
+        },
+        "right": {
+          "gloss": "雄虎与雌狮交配产生的杂交后代",
+          "label": "虎狮",
+          "sense": "oewn-02132738-n",
+          "definition": "offspring of a male tiger and a female lion",
+          "parent": "oewn-02130460-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "tiglon",
+            "tigon"
+          ]
+        },
+        "token_jaccard": 1.0,
+        "relation": "different",
+        "reason": "狮虎的父本是狮，虎狮的父本是虎；同一只亲代在两种词义里角色有别。",
+        "suggested_edit": null,
+        "merge": false
+      },
+      {
+        "index": 2,
+        "left": {
+          "gloss": "由两个轻音节后跟一个重音节构成的诗律音步",
+          "label": "短短长格",
+          "sense": "oewn-07110056-n",
+          "definition": "a metrical unit with unstressed-unstressed-stressed syllables",
+          "parent": "oewn-07109509-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "anapaest",
+            "anapest"
+          ]
+        },
+        "right": {
+          "gloss": "由轻音、重音、轻音连续组成的诗律音步",
+          "label": "抑扬抑格",
+          "sense": "oewn-07110182-n",
+          "definition": "a metrical unit with unstressed-stressed-unstressed syllables (e.g., ‘remember’)",
+          "parent": "oewn-07109509-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "amphibrach"
+          ]
+        },
+        "token_jaccard": 1.0,
+        "relation": "different",
+        "reason": "两个都是三音节音步，重音在末位时为短短长格，重音在中位时为抑扬抑格。",
+        "suggested_edit": null,
+        "merge": false
+      },
+      {
+        "index": 3,
+        "left": {
+          "gloss": "处于婚姻关系中作为配偶的一方男性",
+          "label": "丈夫",
+          "sense": "oewn-10213586-n",
+          "definition": "a married man; a woman's partner in marriage",
+          "parent": "oewn-10306910-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "hubby",
+            "husband",
+            "married man"
+          ]
+        },
+        "right": {
+          "gloss": "处于婚姻关系中作为配偶的一方女性",
+          "label": "妻子",
+          "sense": "oewn-10800308-n",
+          "definition": "a married woman; a man's partner in marriage",
+          "parent": "oewn-10660018-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "married woman",
+            "wife"
+          ]
+        },
+        "token_jaccard": 1.0,
+        "relation": "different",
+        "reason": "在此取自婚姻语境的配偶义，区别是所指配偶的性别。",
+        "suggested_edit": null,
+        "merge": false
+      },
+      {
+        "index": 4,
+        "left": {
+          "gloss": "把文件或程序从端侧传到中央计算机",
+          "label": "上传",
+          "roles": "agent,patient",
+          "sense": "oewn-02238680-v",
+          "definition": "transfer a file or program to a central computer from a smaller computer or a computer at a remote location",
+          "parent": null,
+          "kind": "v",
+          "source_english_lemmas": [
+            "upload"
+          ]
+        },
+        "right": {
+          "gloss": "把文件或程序从中央计算机传到本地",
+          "label": "下载",
+          "roles": "agent,patient",
+          "sense": "oewn-02238486-v",
+          "definition": "transfer a file or program from a central computer to a smaller computer or to a computer at a remote location",
+          "parent": null,
+          "kind": "v",
+          "source_english_lemmas": [
+            "download"
+          ]
+        },
+        "token_jaccard": 1.0,
+        "relation": "different",
+        "reason": "同一中央计算机视角下，上传的目的端是中央计算机，下载的来源端是中央计算机。",
+        "suggested_edit": null,
+        "merge": false
+      },
+      {
+        "index": 5,
+        "left": {
+          "gloss": "留意并监督某人或某个过程",
+          "label": "监督",
+          "roles": "agent,patient",
+          "sense": "oewn-02170692-v",
+          "definition": "watch over",
+          "parent": null,
+          "kind": "v",
+          "source_english_lemmas": [
+            "overlook"
+          ]
+        },
+        "right": {
+          "gloss": "在考试中监督应试者以防作弊",
+          "label": "监考",
+          "roles": "agent,patient",
+          "sense": "oewn-02599510-v",
+          "definition": "watch over (students taking an exam, to prevent cheating)",
+          "parent": null,
+          "kind": "v",
+          "source_english_lemmas": [
+            "invigilate",
+            "proctor"
+          ]
+        },
+        "token_jaccard": 1.0,
+        "relation": "specific_right",
+        "reason": "监考的监督对象明确是应试者及考试过程；监督可以针对一般工作或其他对象。",
+        "suggested_edit": null,
+        "merge": false
+      },
+      {
+        "index": 6,
+        "left": {
+          "gloss": "沿船身纵向安装的三角形船帆",
+          "label": "三角帆",
+          "sense": "oewn-03650891-n",
+          "definition": "a triangular fore-and-aft sail used especially in the Mediterranean",
+          "parent": "oewn-03386622-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "lateen",
+            "lateen sail"
+          ]
+        },
+        "right": {
+          "gloss": "在前桅之前拉开的三角形纵帆",
+          "label": "船首三角帆",
+          "sense": "oewn-03603344-n",
+          "definition": "any triangular fore-and-aft sail (set forward of the foremast)",
+          "parent": "oewn-03386622-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "jib"
+          ]
+        },
+        "token_jaccard": 0.8,
+        "relation": "revise_left",
+        "reason": "英文 lateen 指斜桁悬起的特定三角形纵帆，jib 按设在前桅前方界定；现有三角帆释义没有排除后者。",
+        "suggested_edit": "补充「此义指沿倾斜长帆桁张挂的三角形纵帆，传统常见于地中海」；中文可按固定索引使用现有标签。",
+        "merge": false
+      },
+      {
+        "index": 7,
+        "left": {
+          "gloss": "南亚和东南亚分布的一种体形较大的灵猫",
+          "label": "大灵猫",
+          "sense": "oewn-02138262-n",
+          "definition": "common civet of India and southeast Asia",
+          "parent": "oewn-02137872-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "Viverra zibetha",
+            "large civet"
+          ]
+        },
+        "right": {
+          "gloss": "南亚和东南亚分布的一种体形较小的灵猫",
+          "label": "小灵猫",
+          "sense": "oewn-02138496-n",
+          "definition": "a common civet of southeast Asia",
+          "parent": "oewn-02137872-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "Viverricula indica",
+            "Viverricula malaccensis",
+            "small civet"
+          ]
+        },
+        "token_jaccard": 0.8,
+        "relation": "different",
+        "reason": "左侧 Viverra zibetha，右侧 Viverricula indica 或 V. malaccensis；不同属的灵猫种，分布范围重叠无妨。",
+        "suggested_edit": null,
+        "merge": false
+      },
+      {
+        "index": 8,
+        "left": {
+          "gloss": "运动时戴在膝部减轻冲撞伤害的垫状护具",
+          "label": "护膝",
+          "sense": "oewn-03628407-n",
+          "definition": "protective garment consisting of a pad worn by football or baseball or hockey players",
+          "parent": "oewn-04021598-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "knee pad"
+          ]
+        },
+        "right": {
+          "gloss": "穿戴在胸前以保护胸部的防护件",
+          "label": "护胸",
+          "sense": "oewn-03019132-n",
+          "definition": "protective garment consisting of a pad worn in baseball by catchers and by football players",
+          "parent": "oewn-04021598-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "chest protector"
+          ]
+        },
+        "token_jaccard": 0.8,
+        "relation": "different",
+        "reason": "护膝作用于膝盖，护胸作用于胸部。运动项目及填垫相同也不改变保护部位。",
+        "suggested_edit": null,
+        "merge": false
+      },
+      {
+        "index": 9,
+        "left": {
+          "gloss": "为摄影、绘画或雕塑摆姿势以供创作的人",
+          "label": "模特儿",
+          "sense": "oewn-10344226-n",
+          "definition": "a person who poses for a photographer or painter or sculptor",
+          "parent": "oewn-09835195-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "model",
+            "poser"
+          ]
+        },
+        "right": {
+          "gloss": "为画家或雕塑家摆姿势以作为创作对象的人",
+          "label": "被画像的人",
+          "sense": "oewn-09832624-n",
+          "definition": "a person who poses for a painter or sculptor",
+          "parent": "oewn-10344226-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "artist's model",
+            "sitter"
+          ]
+        },
+        "token_jaccard": 0.8333,
+        "relation": "specific_right",
+        "reason": "固定词网直接将 artist's model 或 sitter 归入 model；前者限于为画家或雕塑家摆姿，摄影模特可满足后者而不满足前者。",
+        "suggested_edit": "保留两项；可在「被画像的人」释义明确「这里包括为雕塑摆姿」。",
+        "merge": false
+      },
+      {
+        "index": 10,
+        "left": {
+          "gloss": "分子中含四个碳原子的单糖",
+          "label": "丁糖",
+          "sense": "oewn-14714101-n",
+          "definition": "any monosaccharide sugar containing four atoms of carbon per molecule",
+          "parent": "oewn-14978423-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "tetrose"
+          ]
+        },
+        "right": {
+          "gloss": "分子中含五个碳原子的单糖",
+          "label": "戊糖",
+          "sense": "oewn-14714224-n",
+          "definition": "any monosaccharide sugar containing five atoms of carbon per molecule",
+          "parent": "oewn-14978423-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "pentose"
+          ]
+        },
+        "token_jaccard": 0.7778,
+        "relation": "different",
+        "reason": "丁糖每个分子有四个碳，戊糖每个分子有五个碳。",
+        "suggested_edit": null,
+        "merge": false
+      },
+      {
+        "index": 11,
+        "left": {
+          "gloss": "分子中含三个碳原子的单糖",
+          "label": "丙糖",
+          "sense": "oewn-14713978-n",
+          "definition": "any monosaccharide sugar containing three atoms of carbon per molecule",
+          "parent": "oewn-14978423-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "triose"
+          ]
+        },
+        "right": {
+          "gloss": "分子中含四个碳原子的单糖",
+          "label": "丁糖",
+          "sense": "oewn-14714101-n",
+          "definition": "any monosaccharide sugar containing four atoms of carbon per molecule",
+          "parent": "oewn-14978423-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "tetrose"
+          ]
+        },
+        "token_jaccard": 0.7778,
+        "relation": "different",
+        "reason": "丙糖每个分子有三个碳，丁糖每个分子有四个碳。",
+        "suggested_edit": null,
+        "merge": false
+      },
+      {
+        "index": 12,
+        "left": {
+          "gloss": "分子中含三个碳原子的单糖",
+          "label": "丙糖",
+          "sense": "oewn-14713978-n",
+          "definition": "any monosaccharide sugar containing three atoms of carbon per molecule",
+          "parent": "oewn-14978423-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "triose"
+          ]
+        },
+        "right": {
+          "gloss": "分子中含五个碳原子的单糖",
+          "label": "戊糖",
+          "sense": "oewn-14714224-n",
+          "definition": "any monosaccharide sugar containing five atoms of carbon per molecule",
+          "parent": "oewn-14978423-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "pentose"
+          ]
+        },
+        "token_jaccard": 0.7778,
+        "relation": "different",
+        "reason": "丙糖每个分子有三个碳，戊糖每个分子有五个碳。",
+        "suggested_edit": null,
+        "merge": false
+      },
+      {
+        "index": 13,
+        "left": {
+          "gloss": "在直角三角形中，给定锐角的邻直角边与斜边之比",
+          "label": "余弦",
+          "sense": "oewn-13809935-n",
+          "definition": "ratio of the adjacent side to the hypotenuse of a right-angled triangle",
+          "parent": "oewn-13809172-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "cos",
+            "cosine"
+          ]
+        },
+        "right": {
+          "gloss": "在直角三角形中，给定锐角的对边与邻直角边之比",
+          "label": "正切",
+          "sense": "oewn-13810247-n",
+          "definition": "ratio of the opposite to the adjacent side of a right-angled triangle",
+          "parent": "oewn-13809172-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "tan",
+            "tangent"
+          ]
+        },
+        "token_jaccard": 0.75,
+        "relation": "different",
+        "reason": "余弦为邻直角边除以斜边；正切为对直角边除以邻直角边。",
+        "suggested_edit": null,
+        "merge": false
+      },
+      {
+        "index": 14,
+        "left": {
+          "gloss": "一米的百分之一",
+          "label": "厘米",
+          "sense": "oewn-13680636-n",
+          "definition": "a metric unit of length equal to one hundredth of a meter",
+          "parent": "oewn-13670886-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "centimeter",
+            "centimetre",
+            "cm"
+          ]
+        },
+        "right": {
+          "gloss": "一米的十分之一",
+          "label": "分米",
+          "sense": "oewn-13680844-n",
+          "definition": "a metric unit of length equal to one tenth of a meter",
+          "parent": "oewn-13670886-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "decimeter",
+            "decimetre",
+            "dm"
+          ]
+        },
+        "token_jaccard": 0.75,
+        "relation": "different",
+        "reason": "厘米是 0.01 米，分米是 0.1 米，一分米等于十厘米。",
+        "suggested_edit": null,
+        "merge": false
+      },
+      {
+        "index": 15,
+        "left": {
+          "gloss": "一米的百分之一",
+          "label": "厘米",
+          "sense": "oewn-13680636-n",
+          "definition": "a metric unit of length equal to one hundredth of a meter",
+          "parent": "oewn-13670886-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "centimeter",
+            "centimetre",
+            "cm"
+          ]
+        },
+        "right": {
+          "gloss": "一米的百万分之一",
+          "label": "微米",
+          "sense": "oewn-13680266-n",
+          "definition": "a metric unit of length equal to one millionth of a meter",
+          "parent": "oewn-13670886-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "micrometer",
+            "micrometre",
+            "micron"
+          ]
+        },
+        "token_jaccard": 0.75,
+        "relation": "different",
+        "reason": "厘米是 10⁻² 米，微米是 10⁻⁶ 米，一厘米等于一万微米。",
+        "suggested_edit": null,
+        "merge": false
+      },
+      {
+        "index": 16,
+        "left": {
+          "gloss": "一米的百分之一",
+          "label": "厘米",
+          "sense": "oewn-13680636-n",
+          "definition": "a metric unit of length equal to one hundredth of a meter",
+          "parent": "oewn-13670886-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "centimeter",
+            "centimetre",
+            "cm"
+          ]
+        },
+        "right": {
+          "gloss": "一米的千分之一",
+          "label": "毫米",
+          "sense": "oewn-13680427-n",
+          "definition": "a metric unit of length equal to one thousandth of a meter",
+          "parent": "oewn-13670886-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "millimeter",
+            "millimetre",
+            "mm"
+          ]
+        },
+        "token_jaccard": 0.75,
+        "relation": "different",
+        "reason": "厘米是 10⁻² 米，毫米是 10⁻³ 米，一厘米等于十毫米。",
+        "suggested_edit": null,
+        "merge": false
+      },
+      {
+        "index": 17,
+        "left": {
+          "gloss": "一米的百分之一",
+          "label": "厘米",
+          "sense": "oewn-13680636-n",
+          "definition": "a metric unit of length equal to one hundredth of a meter",
+          "parent": "oewn-13670886-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "centimeter",
+            "centimetre",
+            "cm"
+          ]
+        },
+        "right": {
+          "gloss": "一米的十亿分之一",
+          "label": "纳米",
+          "sense": "oewn-13679972-n",
+          "definition": "a metric unit of length equal to one billionth of a meter",
+          "parent": "oewn-13670886-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "micromillimeter",
+            "micromillimetre",
+            "millimicron",
+            "nanometer",
+            "nanometre",
+            "nm"
+          ]
+        },
+        "token_jaccard": 0.75,
+        "relation": "different",
+        "reason": "厘米是 10⁻² 米，纳米是 10⁻⁹ 米，一厘米等于一千万纳米。",
+        "suggested_edit": null,
+        "merge": false
+      },
+      {
+        "index": 18,
+        "left": {
+          "gloss": "用声波通过介质的传播时间延迟信号的装置",
+          "label": "声延迟线",
+          "sense": "oewn-02678951-n",
+          "definition": "a delay line based on the time of propagation of sound waves",
+          "parent": "oewn-03177631-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "acoustic delay line",
+            "sonic delay line"
+          ]
+        },
+        "right": {
+          "gloss": "利用电磁信号沿介质传输的传播时间延迟信号的装置",
+          "label": "电磁延迟线",
+          "sense": "oewn-03281342-n",
+          "definition": "a delay line based on the time of propagation of electromagnetic waves",
+          "parent": "oewn-03177631-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "electromagnetic delay line"
+          ]
+        },
+        "token_jaccard": 0.75,
+        "relation": "different",
+        "reason": "声延迟线的传播媒介承载声波；电磁延迟线通过电磁波传播，原理不同。",
+        "suggested_edit": null,
+        "merge": false
+      },
+      {
+        "index": 19,
+        "left": {
+          "gloss": "一米的百万分之一",
+          "label": "微米",
+          "sense": "oewn-13680266-n",
+          "definition": "a metric unit of length equal to one millionth of a meter",
+          "parent": "oewn-13670886-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "micrometer",
+            "micrometre",
+            "micron"
+          ]
+        },
+        "right": {
+          "gloss": "一米的十分之一",
+          "label": "分米",
+          "sense": "oewn-13680844-n",
+          "definition": "a metric unit of length equal to one tenth of a meter",
+          "parent": "oewn-13670886-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "decimeter",
+            "decimetre",
+            "dm"
+          ]
+        },
+        "token_jaccard": 0.75,
+        "relation": "different",
+        "reason": "微米是 10⁻⁶ 米，分米是 10⁻¹ 米，一分米等于十万微米。",
+        "suggested_edit": null,
+        "merge": false
+      },
+      {
+        "index": 20,
+        "left": {
+          "gloss": "一米的百万分之一",
+          "label": "微米",
+          "sense": "oewn-13680266-n",
+          "definition": "a metric unit of length equal to one millionth of a meter",
+          "parent": "oewn-13670886-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "micrometer",
+            "micrometre",
+            "micron"
+          ]
+        },
+        "right": {
+          "gloss": "一米的十亿分之一",
+          "label": "纳米",
+          "sense": "oewn-13679972-n",
+          "definition": "a metric unit of length equal to one billionth of a meter",
+          "parent": "oewn-13670886-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "micromillimeter",
+            "micromillimetre",
+            "millimicron",
+            "nanometer",
+            "nanometre",
+            "nm"
+          ]
+        },
+        "token_jaccard": 0.75,
+        "relation": "different",
+        "reason": "微米是 10⁻⁶ 米，纳米是 10⁻⁹ 米，一微米等于一千纳米。",
+        "suggested_edit": null,
+        "merge": false
+      },
+      {
+        "index": 21,
+        "left": {
+          "gloss": "一米的千分之一",
+          "label": "毫米",
+          "sense": "oewn-13680427-n",
+          "definition": "a metric unit of length equal to one thousandth of a meter",
+          "parent": "oewn-13670886-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "millimeter",
+            "millimetre",
+            "mm"
+          ]
+        },
+        "right": {
+          "gloss": "一米的十分之一",
+          "label": "分米",
+          "sense": "oewn-13680844-n",
+          "definition": "a metric unit of length equal to one tenth of a meter",
+          "parent": "oewn-13670886-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "decimeter",
+            "decimetre",
+            "dm"
+          ]
+        },
+        "token_jaccard": 0.75,
+        "relation": "different",
+        "reason": "毫米是 10⁻³ 米，分米是 10⁻¹ 米，一分米等于一百毫米。",
+        "suggested_edit": null,
+        "merge": false
+      },
+      {
+        "index": 22,
+        "left": {
+          "gloss": "一米的千分之一",
+          "label": "毫米",
+          "sense": "oewn-13680427-n",
+          "definition": "a metric unit of length equal to one thousandth of a meter",
+          "parent": "oewn-13670886-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "millimeter",
+            "millimetre",
+            "mm"
+          ]
+        },
+        "right": {
+          "gloss": "一米的百万分之一",
+          "label": "微米",
+          "sense": "oewn-13680266-n",
+          "definition": "a metric unit of length equal to one millionth of a meter",
+          "parent": "oewn-13670886-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "micrometer",
+            "micrometre",
+            "micron"
+          ]
+        },
+        "token_jaccard": 0.75,
+        "relation": "different",
+        "reason": "毫米是 10⁻³ 米，微米是 10⁻⁶ 米，一毫米等于一千微米。",
+        "suggested_edit": null,
+        "merge": false
+      },
+      {
+        "index": 23,
+        "left": {
+          "gloss": "一米的千分之一",
+          "label": "毫米",
+          "sense": "oewn-13680427-n",
+          "definition": "a metric unit of length equal to one thousandth of a meter",
+          "parent": "oewn-13670886-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "millimeter",
+            "millimetre",
+            "mm"
+          ]
+        },
+        "right": {
+          "gloss": "一米的十亿分之一",
+          "label": "纳米",
+          "sense": "oewn-13679972-n",
+          "definition": "a metric unit of length equal to one billionth of a meter",
+          "parent": "oewn-13670886-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "micromillimeter",
+            "micromillimetre",
+            "millimicron",
+            "nanometer",
+            "nanometre",
+            "nm"
+          ]
+        },
+        "token_jaccard": 0.75,
+        "relation": "different",
+        "reason": "毫米是 10⁻³ 米，纳米是 10⁻⁹ 米，一毫米等于一百万纳米。",
+        "suggested_edit": null,
+        "merge": false
+      },
+      {
+        "index": 24,
+        "left": {
+          "gloss": "一米的十亿分之一",
+          "label": "纳米",
+          "sense": "oewn-13679972-n",
+          "definition": "a metric unit of length equal to one billionth of a meter",
+          "parent": "oewn-13670886-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "micromillimeter",
+            "micromillimetre",
+            "millimicron",
+            "nanometer",
+            "nanometre",
+            "nm"
+          ]
+        },
+        "right": {
+          "gloss": "一米的十分之一",
+          "label": "分米",
+          "sense": "oewn-13680844-n",
+          "definition": "a metric unit of length equal to one tenth of a meter",
+          "parent": "oewn-13670886-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "decimeter",
+            "decimetre",
+            "dm"
+          ]
+        },
+        "token_jaccard": 0.75,
+        "relation": "different",
+        "reason": "纳米是 10⁻⁹ 米，分米是 10⁻¹ 米，一分米等于一亿纳米。",
+        "suggested_edit": null,
+        "merge": false
+      },
+      {
+        "index": 25,
+        "left": {
+          "gloss": "盗取财产价值超过相关范围规定门槛而构成的盗窃罪",
+          "label": "大盗窃罪",
+          "sense": "oewn-00785556-n",
+          "definition": "larceny of property having a value greater than some amount (the amount varies by locale)",
+          "parent": "oewn-00782543-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "grand larceny",
+            "grand theft"
+          ]
+        },
+        "right": {
+          "gloss": "盗取财物未达到相关地区关于重盗窃的价值门槛所对应的罪名",
+          "label": "轻盗窃罪",
+          "sense": "oewn-00785737-n",
+          "definition": "larceny of property having a value less than some amount (the amount varies by locale)",
+          "parent": "oewn-00782543-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "petit larceny",
+            "petty",
+            "petty larceny"
+          ]
+        },
+        "token_jaccard": 0.7143,
+        "relation": "different",
+        "reason": "词网按一定地域制度中的财物价值门槛区分 grand larceny 与 petit larceny。是否包含正等于门槛的情形须由当地事实声明。",
+        "suggested_edit": null,
+        "merge": false
+      },
+      {
+        "index": 26,
+        "left": {
+          "gloss": "利用超声回波观测颅内结构的仪器",
+          "label": "脑回波图仪",
+          "sense": "oewn-03268799-n",
+          "definition": "a sonograph that creates an image of the brain and its abnormalities",
+          "parent": "oewn-04267699-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "echoencephalograph"
+          ]
+        },
+        "right": {
+          "gloss": "利用超声回波记录心脏运动的器械",
+          "label": "超声波心动仪",
+          "sense": "oewn-03268669-n",
+          "definition": "a sonograph that creates an image of the heart and its abnormalities",
+          "parent": "oewn-04267699-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "echocardiograph"
+          ]
+        },
+        "token_jaccard": 0.7143,
+        "relation": "different",
+        "reason": "脑回波图仪以头颅内脑部为成像对象，超声波心动仪以心脏为成像及运动观测对象。",
+        "suggested_edit": null,
+        "merge": false
+      },
+      {
+        "index": 27,
+        "left": {
+          "gloss": "能让两人以上并排坐下的长座具",
+          "label": "长椅",
+          "sense": "oewn-02832068-n",
+          "definition": "a long seat for more than one person",
+          "parent": "oewn-04169042-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "bench"
+          ]
+        },
+        "right": {
+          "gloss": "有柔软座面、通常可坐多人的长沙发",
+          "label": "长沙发椅",
+          "sense": "oewn-04263630-n",
+          "definition": "an upholstered seat for more than one person",
+          "parent": "oewn-04169042-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "couch",
+            "lounge",
+            "sofa"
+          ]
+        },
+        "token_jaccard": 0.7143,
+        "relation": "different",
+        "reason": "bench 强调长形座面可供多人坐；sofa 或 couch 强调多人软包座具。在公共空间的软垫长椅可能同时满足两义。",
+        "suggested_edit": null,
+        "merge": false
+      },
+      {
+        "index": 28,
+        "left": {
+          "gloss": "一秒的千分之一",
+          "label": "毫秒",
+          "sense": "oewn-15261135-n",
+          "definition": "one thousandth (10^-3) of a second",
+          "parent": "oewn-15179734-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "millisecond",
+            "msec"
+          ]
+        },
+        "right": {
+          "gloss": "一秒的百万分之一",
+          "label": "微秒",
+          "sense": "oewn-15260973-n",
+          "definition": "one millionth (10^-6) of a second; one thousandth of a millisecond",
+          "parent": "oewn-15179734-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "microsecond"
+          ]
+        },
+        "token_jaccard": 0.6,
+        "relation": "different",
+        "reason": "毫秒是 10⁻³ 秒，微秒是 10⁻⁶ 秒，一毫秒等于一千微秒。",
+        "suggested_edit": null,
+        "merge": false
+      },
+      {
+        "index": 29,
+        "left": {
+          "gloss": "一秒的千分之一",
+          "label": "毫秒",
+          "sense": "oewn-15261135-n",
+          "definition": "one thousandth (10^-3) of a second",
+          "parent": "oewn-15179734-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "millisecond",
+            "msec"
+          ]
+        },
+        "right": {
+          "gloss": "一秒的一万亿分之一",
+          "label": "皮秒",
+          "sense": "oewn-15260650-n",
+          "definition": "one trillionth (10^-12) of a second; one thousandth of a nanosecond",
+          "parent": "oewn-15179734-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "picosecond"
+          ]
+        },
+        "token_jaccard": 0.6,
+        "relation": "different",
+        "reason": "毫秒是 10⁻³ 秒，皮秒是 10⁻¹² 秒，一毫秒等于十亿皮秒。",
+        "suggested_edit": null,
+        "merge": false
+      },
+      {
+        "index": 30,
+        "left": {
+          "gloss": "一秒的千分之一",
+          "label": "毫秒",
+          "sense": "oewn-15261135-n",
+          "definition": "one thousandth (10^-3) of a second",
+          "parent": "oewn-15179734-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "millisecond",
+            "msec"
+          ]
+        },
+        "right": {
+          "gloss": "一秒的十亿分之一",
+          "label": "纳秒",
+          "sense": "oewn-15260812-n",
+          "definition": "one billionth (10^-9) of a second; one thousandth of a microsecond",
+          "parent": "oewn-15179734-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "nanosecond"
+          ]
+        },
+        "token_jaccard": 0.6,
+        "relation": "different",
+        "reason": "毫秒是 10⁻³ 秒，纳秒是 10⁻⁹ 秒，一毫秒等于一百万纳秒。",
+        "suggested_edit": null,
+        "merge": false
+      },
+      {
+        "index": 31,
+        "left": {
+          "gloss": "一秒的千分之一",
+          "label": "毫秒",
+          "sense": "oewn-15261135-n",
+          "definition": "one thousandth (10^-3) of a second",
+          "parent": "oewn-15179734-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "millisecond",
+            "msec"
+          ]
+        },
+        "right": {
+          "gloss": "一秒的一千万亿分之一",
+          "label": "飞秒",
+          "sense": "oewn-15260484-n",
+          "definition": "one quadrillionth (10^-15) of a second; one thousandth of a picosecond",
+          "parent": "oewn-15179734-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "femtosecond"
+          ]
+        },
+        "token_jaccard": 0.6,
+        "relation": "different",
+        "reason": "毫秒是 10⁻³ 秒，飞秒是 10⁻¹⁵ 秒，一毫秒等于一万亿飞秒。",
+        "suggested_edit": null,
+        "merge": false
+      },
+      {
+        "index": 32,
+        "left": {
+          "gloss": "芭蕾表演中穿着的蓬起短裙",
+          "label": "芭蕾舞短裙",
+          "sense": "oewn-02783838-n",
+          "definition": "very short skirt worn by ballerinas",
+          "parent": "oewn-04237870-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "ballet skirt",
+            "tutu"
+          ]
+        },
+        "right": {
+          "gloss": "裙摆明显高于膝盖的短裙",
+          "label": "迷你裙",
+          "sense": "oewn-03775972-n",
+          "definition": "a very short skirt",
+          "parent": "oewn-04237870-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "mini",
+            "miniskirt"
+          ]
+        },
+        "token_jaccard": 0.6,
+        "relation": "different",
+        "reason": "芭蕾舞短裙按舞种用途及裙式判断；迷你裙按裙摆高度判断，二者可在特定服装上重叠。",
+        "suggested_edit": null,
+        "merge": false
+      },
+      {
+        "index": 33,
+        "left": {
+          "gloss": "用封闭套筒套住螺母或螺栓头来转动它们的扳手",
+          "label": "套筒扳手",
+          "sense": "oewn-02889675-n",
+          "definition": "a wrench with a closed loop (a socket) that fits over a nut or bolt head",
+          "parent": "oewn-04613932-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "box end wrench",
+            "box wrench"
+          ]
+        },
+        "right": {
+          "gloss": "用端部弯钩套住合适的螺母或螺栓头以施加扭力的扳手",
+          "label": "带钩扳手",
+          "sense": "oewn-03539025-n",
+          "definition": "a wrench with a hook that fits over a nut or bolt head",
+          "parent": "oewn-04613932-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "hook spanner",
+            "hook wrench"
+          ]
+        },
+        "token_jaccard": 0.6667,
+        "relation": "revise_left",
+        "reason": "固定索引的 box end wrench 指环口与手柄一体的梅花型扳手，右侧 hook spanner 则用开放的弯钩扣合工件；左中文会误指通常称作套筒扳手的工具。",
+        "suggested_edit": "固定索引没有规范名「梅花扳手」的本义映射。可将释义限定为「在本码本中指具有固定的封闭环形端头、用于套住螺母或螺栓头的梅花型扳手」，或用另一个义项替换，避免同名套筒工具误读。右侧可将「套住」改为「扣住」。",
+        "merge": false
+      },
+      {
+        "index": 34,
+        "left": {
+          "gloss": "原产中国、具枝刺且能开红或白花的一种落叶灌木",
+          "label": "贴梗海棠",
+          "sense": "oewn-12645482-n",
+          "definition": "deciduous thorny shrub native to China having red or white blossoms",
+          "parent": "oewn-12645142-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "Chaenomeles speciosa",
+            "Japanese quince"
+          ]
+        },
+        "right": {
+          "gloss": "日本原产、枝有刺而常开红色花的一种落叶海棠类灌木",
+          "label": "日本贴梗海棠",
+          "sense": "oewn-12645329-n",
+          "definition": "deciduous thorny shrub native to Japan having red blossoms",
+          "parent": "oewn-12645142-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "Chaenomeles japonica",
+            "japonica",
+            "maule's quince"
+          ]
+        },
+        "token_jaccard": 0.6667,
+        "relation": "different",
+        "reason": "贴梗海棠源绑定 Chaenomeles speciosa，日本贴梗海棠绑定 C. japonica；应按种而非按红花外观区分。",
+        "suggested_edit": null,
+        "merge": false
+      },
+      {
+        "index": 35,
+        "left": {
+          "gloss": "表示主语是动作施行者或事件引发者的语态",
+          "label": "主动语态",
+          "sense": "oewn-13825370-n",
+          "definition": "the voice used to indicate that the grammatical subject of the verb is performing the action or causing the happening denoted by the verb",
+          "parent": "oewn-13825132-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "active",
+            "active voice"
+          ]
+        },
+        "right": {
+          "gloss": "表示主语是动作的承受者的语态",
+          "label": "被动语态",
+          "sense": "oewn-13825643-n",
+          "definition": "the voice used to indicate that the grammatical subject of the verb is the recipient (not the source) of the action denoted by the verb",
+          "parent": "oewn-13825132-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "passive",
+            "passive voice"
+          ]
+        },
+        "token_jaccard": 0.6364,
+        "relation": "different",
+        "reason": "主动与被动语态对事件参与者的句法选择不同。同一动作可用施事作主动主语，也可用承受者作被动主语。",
+        "suggested_edit": "可将主动释义写成「在典型及物句中，语法主语表达施行者或引发者」，避免被当成所有主动句都含有自主施事。",
+        "merge": false
+      },
+      {
+        "index": 36,
+        "left": {
+          "gloss": "通常未满四岁的年轻雌马",
+          "label": "小母马",
+          "sense": "oewn-02379331-n",
+          "definition": "a young female horse under the age of four",
+          "parent": "oewn-01323363-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "filly"
+          ]
+        },
+        "right": {
+          "gloss": "通常未满四岁的年轻雄马",
+          "label": "小雄驹",
+          "sense": "oewn-02379443-n",
+          "definition": "a young male horse under the age of four",
+          "parent": "oewn-01323721-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "colt"
+          ]
+        },
+        "token_jaccard": 0.7143,
+        "relation": "different",
+        "reason": "filly 是未成年雌马，colt 是未成年雄马；来源中两者都用未满四岁作典型限定。",
+        "suggested_edit": null,
+        "merge": false
+      },
+      {
+        "index": 37,
+        "left": {
+          "gloss": "在铜版上雕刻出线条并用于凹版印刷的印版",
+          "label": "铜凹版",
+          "sense": "oewn-03108898-n",
+          "definition": "an engraving consisting of a smooth plate of copper that has been etched or engraved",
+          "parent": "oewn-03293936-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "copperplate",
+            "copperplate engraving"
+          ]
+        },
+        "right": {
+          "gloss": "以线条和高起图面印出图案的凸版",
+          "label": "线雕凸版",
+          "sense": "oewn-03677423-n",
+          "definition": "engraving consisting of a block that has been etched or engraved",
+          "parent": "oewn-03293936-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "line block",
+            "line engraving",
+            "linecut"
+          ]
+        },
+        "token_jaccard": 0.6,
+        "relation": "different",
+        "reason": "铜凹版以金属版面凹刻线条所含印墨印图；此处线雕凸版以线条高起的版面接墨印图。两种可产出线条图像但着墨部位不同。",
+        "suggested_edit": null,
+        "merge": false
+      },
+      {
+        "index": 38,
+        "left": {
+          "gloss": "甲壳已经硬化的海生蟹",
+          "label": "硬壳海蟹",
+          "sense": "oewn-01980651-n",
+          "definition": "edible crab that has not recently molted and so has a hard shell",
+          "parent": "oewn-01979598-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "hard-shell crab"
+          ]
+        },
+        "right": {
+          "gloss": "刚完成蜕壳、外壳仍然柔软的一类蟹",
+          "label": "软壳蟹",
+          "sense": "oewn-01980777-n",
+          "definition": "edible crab that has recently molted and not yet formed its new shell",
+          "parent": "oewn-01979598-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "soft-shell crab",
+            "soft-shelled crab"
+          ]
+        },
+        "token_jaccard": 0.5833,
+        "relation": "different",
+        "reason": "食用蟹可在蜕壳后短时呈软壳，外壳逐渐硬化后为硬壳，在指定观察时刻可区分。词网无物种区分要求。",
+        "suggested_edit": null,
+        "merge": false
+      },
+      {
+        "index": 39,
+        "left": {
+          "gloss": "机体自然产生且雌激素活性较弱的类固醇",
+          "label": "雌三醇",
+          "sense": "oewn-14774801-n",
+          "definition": "a naturally occurring estrogenic hormone; a synthetic form is used to treat estrogen deficiency",
+          "parent": "oewn-14773973-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "estriol",
+            "oestriol"
+          ]
+        },
+        "right": {
+          "gloss": "哺乳动物体内自然产生的一种雌激素",
+          "label": "雌酮",
+          "sense": "oewn-14774961-n",
+          "definition": "a naturally occurring weak estrogenic hormone secreted by the mammalian ovary; synthesized (trade name Estronol) and used to treat estrogen deficiency",
+          "parent": "oewn-14773973-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "Estronol",
+            "estrone",
+            "oestrone",
+            "theelin"
+          ]
+        },
+        "token_jaccard": 0.5385,
+        "relation": "revise_both",
+        "reason": "两者均为天然雌激素。Estriol 有三个羟基，estrone 在两个环端含一个酚羟基和一个酮羰基；现有泛释义允许互换。",
+        "suggested_edit": "雌三醇可写成「具有三个羟基的一种天然甾体雌激素」；雌酮可写成「带一个羟基和一个酮羰基的天然甾体雌激素」。",
+        "merge": false
+      },
+      {
+        "index": 40,
+        "left": {
+          "gloss": "在直角三角形中，给定锐角的邻直角边与斜边之比",
+          "label": "余弦",
+          "sense": "oewn-13809935-n",
+          "definition": "ratio of the adjacent side to the hypotenuse of a right-angled triangle",
+          "parent": "oewn-13809172-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "cos",
+            "cosine"
+          ]
+        },
+        "right": {
+          "gloss": "在直角三角形中，给定锐角的对边与斜边之比",
+          "label": "正弦",
+          "sense": "oewn-13809591-n",
+          "definition": "ratio of the length of the side opposite the given angle to the length of the hypotenuse of a right-angled triangle",
+          "parent": "oewn-13809172-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "sin",
+            "sine"
+          ]
+        },
+        "token_jaccard": 0.5455,
+        "relation": "different",
+        "reason": "两个比值的分母都是斜边；余弦分子为邻直角边，正弦分子为对直角边。",
+        "suggested_edit": null,
+        "merge": false
+      },
+      {
+        "index": 41,
+        "left": {
+          "gloss": "在直角三角形中，给定锐角的对边与斜边之比",
+          "label": "正弦",
+          "sense": "oewn-13809591-n",
+          "definition": "ratio of the length of the side opposite the given angle to the length of the hypotenuse of a right-angled triangle",
+          "parent": "oewn-13809172-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "sin",
+            "sine"
+          ]
+        },
+        "right": {
+          "gloss": "在直角三角形中，给定锐角的对边与邻直角边之比",
+          "label": "正切",
+          "sense": "oewn-13810247-n",
+          "definition": "ratio of the opposite to the adjacent side of a right-angled triangle",
+          "parent": "oewn-13809172-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "tan",
+            "tangent"
+          ]
+        },
+        "token_jaccard": 0.5455,
+        "relation": "different",
+        "reason": "两个比值的分子都是对直角边；正弦分母为斜边，正切分母为邻直角边。",
+        "suggested_edit": null,
+        "merge": false
+      },
+      {
+        "index": 42,
+        "left": {
+          "gloss": "热带美洲的一种小果树，可结外形近李子、可食的果实",
+          "label": "可口梅",
+          "sense": "oewn-12645764-n",
+          "definition": "small tropical American tree bearing edible plumlike fruit",
+          "parent": "oewn-12672582-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "Chrysobalanus icaco",
+            "coco plum",
+            "coco plum tree",
+            "cocoa plum",
+            "icaco"
+          ]
+        },
+        "right": {
+          "gloss": "结绿韧皮小果和透明多汁果肉的热带美洲果树",
+          "label": "格尼帕",
+          "sense": "oewn-12765610-n",
+          "definition": "tropical American tree bearing a small edible fruit with green leathery skin and sweet juicy translucent pulp",
+          "parent": "oewn-12672582-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "Melicocca bijuga",
+            "Melicocca bijugatus",
+            "Spanish lime",
+            "Spanish lime tree",
+            "genip",
+            "ginep",
+            "honey berry",
+            "mamoncillo"
+          ]
+        },
+        "token_jaccard": 0.4667,
+        "relation": "different",
+        "reason": "可口梅为 Chrysobalanus icaco；格尼帕为 Melicoccus bijugatus，固定来源还保留 Melicocca 的旧拼写。属、种和果实描述均不同。",
+        "suggested_edit": null,
+        "merge": false
+      },
+      {
+        "index": 43,
+        "left": {
+          "gloss": "有窄颈的瓶形器皿",
+          "label": "烧瓶",
+          "sense": "oewn-03364412-n",
+          "definition": "bottle that has a narrow neck",
+          "parent": "oewn-02879899-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "flask"
+          ]
+        },
+        "right": {
+          "gloss": "有较大身部和短窄颈口、常套有编织外罩的盛液大瓶",
+          "label": "细颈大坛",
+          "sense": "oewn-03179116-n",
+          "definition": "large bottle with a short narrow neck; often has small handles at neck and is enclosed in wickerwork",
+          "parent": "oewn-02879899-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "demijohn"
+          ]
+        },
+        "token_jaccard": 0.3636,
+        "relation": "revise_left",
+        "reason": "flask 义项只限定窄颈，demijohn 义项额外限定短颈、大容器并常有把手或编套。中文「烧瓶」通常还暗示实验器皿用途，比来源更窄。",
+        "suggested_edit": "如「细颈瓶」是全索引同一义项的单义映射且没有旧表冲突，改用该标签；否则可补记当前窄颈瓶义项的使用范围并更正中文口径。",
+        "merge": false
+      },
+      {
+        "index": 44,
+        "left": {
+          "gloss": "北太平洋分布、眼上可有角状突起的一种海鹦",
+          "label": "角海鹦",
+          "sense": "oewn-02050769-n",
+          "definition": "northern Pacific puffin",
+          "parent": "oewn-02050268-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "Fratercula corniculata",
+            "horned puffin"
+          ]
+        },
+        "right": {
+          "gloss": "北太平洋海域分布、眼上方有浅黄色长羽的一种海鹦",
+          "label": "花魁鸟",
+          "sense": "oewn-02051007-n",
+          "definition": "northern Pacific puffin having a large yellow plume over each eye",
+          "parent": "oewn-02050268-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "Fratercula cirrhata",
+            "Lunda cirrhata",
+            "tufted puffin"
+          ]
+        },
+        "token_jaccard": 0.3333,
+        "relation": "different",
+        "reason": "角海鹦 Fratercula corniculata 的眼上有角样突起；花魁鸟 Fratercula cirrhata 的眼上为醒目长羽簇。分布海区可重叠。",
+        "suggested_edit": null,
+        "merge": false
+      },
+      {
+        "index": 45,
+        "left": {
+          "gloss": "含一个碳原子、无色易挥发的醇",
+          "label": "甲醇",
+          "sense": "oewn-14711979-n",
+          "definition": "a light volatile flammable poisonous liquid alcohol; used as an antifreeze and solvent and fuel and as a denaturant for ethyl alcohol",
+          "parent": "oewn-14732881-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "methanol",
+            "methyl alcohol",
+            "wood alcohol",
+            "wood spirit"
+          ]
+        },
+        "right": {
+          "gloss": "羟基连接到三碳链中间碳原子的一元醇",
+          "label": "异丙醇",
+          "sense": "oewn-14734068-n",
+          "definition": "alcohol used as antifreeze or a solvent",
+          "parent": "oewn-14732881-n",
+          "kind": "n",
+          "source_english_lemmas": [
+            "isopropanol",
+            "isopropyl alcohol"
+          ]
+        },
+        "token_jaccard": 0.2727,
+        "relation": "different",
+        "reason": "甲醇只有一个碳；异丙醇有三个碳，羟基连接第二个碳。共同作为溶剂不能视为同一物质。",
+        "suggested_edit": null,
+        "merge": false
+      }
+    ]
+  },
+  "applied_gloss_revisions": [
+    {
+      "label": "三角帆",
+      "sense": "oewn-03650891-n",
+      "before": "沿船身纵向安装的三角形船帆",
+      "after": "传统地中海船常见、将三角帆缘挂在斜桁上的纵帆",
+      "reason": "固定源义为 lateen sail，与装在前桅之前的 jib 通过帆装形态区分。"
+    },
+    {
+      "label": "烧瓶",
+      "sense": "oewn-03364412-n",
+      "before": "有窄颈的瓶形器皿",
+      "after": "码本中沿用词源的广义 flask，指窄颈瓶形器皿，包含实验用烧瓶",
+      "reason": "固定源义只要求窄颈瓶。明确码本名的适用范围，以免附加加热、尺寸或用途限制。"
+    },
+    {
+      "label": "套筒扳手",
+      "sense": "oewn-02889675-n",
+      "before": "用封闭套筒套住螺母或螺栓头来转动它们的扳手",
+      "after": "码本中专指带固定闭合环头、用环头扣住螺母或螺栓头的梅花型扳手",
+      "reason": "固定源义为 box-end wrench。闭合固定环头与可以更换套筒的扳手需要区分。"
+    },
+    {
+      "label": "雌三醇",
+      "sense": "oewn-14774801-n",
+      "before": "机体自然产生且雌激素活性较弱的类固醇",
+      "after": "分子有三个羟基的一种天然雌激素，也称 E3",
+      "reason": "增加区别于雌酮等同类激素的分子识别特征。"
+    },
+    {
+      "label": "雌酮",
+      "sense": "oewn-14774961-n",
+      "before": "哺乳动物体内自然产生的一种雌激素",
+      "after": "哺乳动物体内自然产生、分子带有酮基的一种雌激素，也称 E1",
+      "reason": "增加区别于雌三醇等同类激素的分子识别特征。"
+    },
+    {
+      "label": "飞伸三角帆",
+      "sense": "oewn-03379128-n",
+      "before": "在一般船首三角帆前方张起的小三角帆",
+      "after": "船首安装两面以上三角纵帆时位于最外侧的一面",
+      "reason": "固定源义以船首三角帆的相对位置界定，不限定帆的尺寸。"
+    },
+    {
+      "label": "芭蕾舞短裙",
+      "sense": "oewn-02783838-n",
+      "before": "芭蕾表演中穿着的蓬起短裙",
+      "after": "芭蕾舞者穿着的很短的舞裙",
+      "reason": "固定源义以穿着者及长度区分。裙面可以蓬起，也可以垂下。"
+    },
+    {
+      "label": "线雕凸版",
+      "sense": "oewn-03677423-n",
+      "before": "以线条和高起图面印出图案的凸版",
+      "after": "码本中指雕刻或蚀刻而成、可用于印制图案的印块",
+      "reason": "固定源义为 line block。定义明确了成版方式，未指定每条线的高低。"
+    },
+    {
+      "label": "细颈大坛",
+      "sense": "oewn-03179116-n",
+      "before": "有较大身部和短窄颈口、常套有编织外罩的盛液大瓶",
+      "after": "瓶身大、颈短而窄的贮液大瓶，颈部常带小提耳，瓶身常套编织护罩",
+      "reason": "按固定源义补齐常见构造，同时保留它和一般窄颈瓶可能重叠的范围。"
+    },
+    {
+      "label": "杠杆锁",
+      "sense": "oewn-03665276-n",
+      "before": "用钥匙将若干杠杆拨至适当位置后才可拉动锁舌的锁",
+      "after": "以一组杠杆作制栓，杠杆到达规定位置后锁舌方可移动的锁",
+      "reason": "固定源义直接规定制栓与锁舌的关系，可以省略具体开锁方式。"
+    },
+    {
+      "label": "飞拱",
+      "sense": "oewn-03378789-n",
+      "before": "离开主墙设置、以拱形构件传递墙身侧推的扶壁",
+      "after": "立于主体建筑外侧、借一段拱把外部扶壁和主体相连的支承结构",
+      "reason": "把分离的扶壁与连接拱作为术语判据，避免只按载荷用途界定。"
+    },
+    {
+      "label": "病房",
+      "sense": "oewn-04557205-n",
+      "before": "医院中集中安排有相近照护需求的病人住院的房间",
+      "after": "医院中为需要相近护理的住院病人设置的病区或成套房间",
+      "reason": "固定源义允许整个病区或一组房间。"
+    }
+  ],
+  "logic_reference_cases": {
+    "numerator": 37,
+    "denominator": 240,
+    "percent": 15.416667,
+    "reached_gates": [
+      10
+    ],
+    "audited_gates": [
+      10
+    ],
+    "pending_gates": []
+  }
+}

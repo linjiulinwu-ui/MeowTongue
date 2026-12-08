@@ -1,0 +1,62 @@
+[
+  {
+    "name": "满足认证和载重限制的配送设备",
+    "knowledge": {
+      "domains": {"robots": ["r1", "r2"], "loads": [2, 7]},
+      "predicates": {"certified": 1, "free": 1, "capacity": 2, "deliver": 2},
+      "facts": [
+        {"id": "f1", "literal": ["certified", "r1"]},
+        {"id": "f2", "literal": ["free", "r1"]},
+        {"id": "f3", "literal": ["capacity", "r1", 7]},
+        {"id": "f4", "literal": ["not", ["free", "r2"]]}
+      ],
+      "rules": [
+        {"id": "dispatch", "vars": {"?r": "robots", "?load": "loads", "?cap": "loads"},
+         "if": ["and", ["certified", "?r"], ["free", "?r"], ["capacity", "?r", "?cap"], ["le", ["add", "?load", 1], "?cap"]],
+         "then": ["deliver", "?r", "?load"]},
+        {"id": "busy", "vars": {"?r": "robots", "?load": "loads"},
+         "if": ["not", ["free", "?r"]], "then": ["not", ["deliver", "?r", "?load"]]},
+        {"id": "too-heavy", "vars": {"?r": "robots", "?load": "loads", "?cap": "loads"},
+         "if": ["and", ["capacity", "?r", "?cap"], ["gt", ["add", "?load", 1], "?cap"]],
+         "then": ["not", ["deliver", "?r", "?load"]]}
+      ]
+    },
+    "queries": [
+      {"ask": ["deliver", "r1", 2], "state": "true"},
+      {"ask": ["deliver", "r1", 7], "state": "false"},
+      {"ask": ["deliver", "r2", 2], "state": "false"},
+      {"ask": ["exists", {"?r": "robots"}, ["deliver", "?r", 2]], "state": "true"},
+      {"ask": ["forall", {"?r": "robots"}, ["deliver", "?r", 2]], "state": "false"}
+    ]
+  },
+  {
+    "name": "对环境传感器报告的冲突进行核对",
+    "knowledge": {
+      "domains": {"rooms": ["lab", "hall"]},
+      "predicates": {"wet": 1, "dry": 1, "inspect": 1},
+      "facts": [
+        {"id": "sensor1", "literal": ["wet", "lab"]},
+        {"id": "sensor2", "literal": ["dry", "lab"]}
+      ],
+      "rules": [
+        {"id": "dry-refutes-wet", "vars": {"?r": "rooms"},
+         "if": ["dry", "?r"], "then": ["not", ["wet", "?r"]]},
+        {"id": "dueling-readings", "vars": {"?r": "rooms"},
+         "if": ["and", ["wet", "?r"], ["not", ["wet", "?r"]]], "then": ["inspect", "?r"]}
+      ]
+    },
+    "queries": [
+      {"ask": ["wet", "lab"], "state": "both"},
+      {"ask": ["inspect", "lab"], "state": "true"},
+      {"ask": ["inspect", "hall"], "state": "unknown"}
+    ]
+  },
+  {
+    "name": "预算与到达时限",
+    "knowledge": {},
+    "queries": [
+      {"ask": ["and", ["le", ["mul", 3, 120], 400], ["le", ["add", 480, 35], 520]], "state": "true"},
+      {"ask": ["and", ["le", ["mul", 4, 120], 400], ["le", ["add", 480, 35], 520]], "state": "false"}
+    ]
+  }
+]

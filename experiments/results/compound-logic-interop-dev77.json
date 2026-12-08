@@ -1,0 +1,1417 @@
+{
+  "version": "0.2.0.dev77",
+  "date": "2026-12-02",
+  "seed": null,
+  "receiver_version": "0.2.0.dev76",
+  "model": "installed AWLP dev76 reference engine",
+  "command": "With PYTHONPATH=runs/language-dev76/installed, python runs/language-dev77/verify_legacy.py",
+  "exchanges": [
+    {
+      "id": "06-20",
+      "decoded": {
+        "version": 1,
+        "id": 7702,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "assert",
+            "claim": [
+              "exists.open",
+              "?lot",
+              [
+                "member_of",
+                "剩余样本",
+                "?lot"
+              ],
+              [
+                "and",
+                [
+                  "member_of",
+                  "昨取样本",
+                  "?lot"
+                ],
+                [
+                  "instance_of",
+                  "?lot",
+                  "采样批次"
+                ]
+              ]
+            ]
+          },
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "replies": {
+        "one-batch": {
+          "context": 7703,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "fact:0",
+              "fact:1",
+              "fact:2"
+            ]
+          }
+        },
+        "two-batches": {
+          "context": 7703,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "member_of",
+                "昨取样本",
+                "采样批次甲"
+              ]
+            ]
+          }
+        },
+        "same-container": {
+          "context": 7703,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "instance_of",
+                "采样批次甲",
+                "采样批次"
+              ]
+            ]
+          }
+        },
+        "wrong-sample": {
+          "context": 7703,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "member_of",
+                "昨取样本",
+                "采样批次甲"
+              ]
+            ]
+          }
+        },
+        "contradictory-records": {
+          "context": 7703,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "fact:0",
+              "fact:1",
+              "fact:2"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "11-18",
+      "decoded": {
+        "version": 1,
+        "id": 7704,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "assert",
+            "claim": [
+              "exists.open",
+              "?left",
+              [
+                "measured",
+                "大浴巾",
+                "质量",
+                "?left",
+                "毫克"
+              ],
+              [
+                "exists.open",
+                "?right",
+                [
+                  "measured",
+                  "小浴巾",
+                  "质量",
+                  "?right",
+                  "毫克"
+                ],
+                [
+                  "gt",
+                  "?left",
+                  "?right"
+                ]
+              ]
+            ]
+          },
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "replies": {
+        "greater-mass": {
+          "context": 7705,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "fact:0",
+              "fact:1"
+            ]
+          }
+        },
+        "equal": {
+          "context": 7705,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        },
+        "reverse": {
+          "context": 7705,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        },
+        "wrong-quantity": {
+          "context": 7705,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        },
+        "different-unit": {
+          "context": 7705,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        },
+        "other-towel": {
+          "context": 7705,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        },
+        "missing-right-observation": {
+          "context": 7705,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        }
+      }
+    },
+    {
+      "id": "04-18",
+      "decoded": {
+        "version": 1,
+        "id": 7706,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "assert",
+            "claim": [
+              "exists.open",
+              "?paid",
+              [
+                "measured",
+                "这笔交易",
+                "原付款总额",
+                "?paid",
+                "人民币分"
+              ],
+              [
+                "exists.open",
+                "?back",
+                [
+                  "measured",
+                  "这笔交易",
+                  "实际退款总额",
+                  "?back",
+                  "人民币分"
+                ],
+                [
+                  "and",
+                  [
+                    "ge",
+                    "?paid",
+                    0
+                  ],
+                  [
+                    "ge",
+                    "?back",
+                    0
+                  ],
+                  [
+                    "lt",
+                    "?back",
+                    [
+                      "sub",
+                      "?paid",
+                      "?back"
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          },
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "replies": {
+        "odd-total-below-half": {
+          "context": 7707,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "fact:0",
+              "fact:1"
+            ]
+          }
+        },
+        "exact-half": {
+          "context": 7707,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        },
+        "above-half": {
+          "context": 7707,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        },
+        "different-transaction": {
+          "context": 7707,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        },
+        "different-currency": {
+          "context": 7707,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        },
+        "integer-limit": {
+          "context": 7707,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        },
+        "invalid-negative-refund": {
+          "context": 7707,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        },
+        "installment-is-not-the-total": {
+          "context": 7707,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        }
+      }
+    },
+    {
+      "id": "01-20",
+      "decoded": {
+        "version": 1,
+        "id": 7708,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "assert",
+            "claim": [
+              "deliver",
+              "上述交付者",
+              "那张表",
+              "上述接收者"
+            ]
+          },
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "replies": {
+        "delivered": {
+          "context": 7709,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "fact:0"
+            ]
+          }
+        },
+        "other-recipient": {
+          "context": 7709,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "deliver",
+                "上述交付者",
+                "那张表",
+                "上述接收者"
+              ]
+            ]
+          }
+        },
+        "different-item": {
+          "context": 7709,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "deliver",
+                "上述交付者",
+                "那张表",
+                "上述接收者"
+              ]
+            ]
+          }
+        },
+        "received-without-courier": {
+          "context": 7709,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "deliver",
+                "上述交付者",
+                "那张表",
+                "上述接收者"
+              ]
+            ]
+          }
+        },
+        "reverse": {
+          "context": 7709,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "deliver",
+                "上述交付者",
+                "那张表",
+                "上述接收者"
+              ]
+            ]
+          }
+        },
+        "explicit-refutation": {
+          "context": 7709,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "fact:0"
+            ]
+          }
+        },
+        "conflicting-observations": {
+          "context": 7709,
+          "state": "both",
+          "value": {
+            "state": "both",
+            "support": [
+              "fact:0"
+            ],
+            "refute": [
+              "fact:1"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "12-20",
+      "decoded": {
+        "version": 1,
+        "id": 7710,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "assert",
+            "claim": [
+              "and",
+              [
+                "happens",
+                "她先前离开"
+              ],
+              [
+                "happens",
+                "他实际离开"
+              ],
+              [
+                "instance_of",
+                "她先前离开",
+                "oewn-02013448-v"
+              ],
+              [
+                "instance_of",
+                "他实际离开",
+                "oewn-02013448-v"
+              ],
+              [
+                "agent_of",
+                "她",
+                "她先前离开"
+              ],
+              [
+                "agent_of",
+                "他",
+                "他实际离开"
+              ],
+              [
+                "before",
+                "她先前离开",
+                "他实际离开"
+              ]
+            ]
+          },
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "replies": {
+        "two-actual-departures": {
+          "context": 7711,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "fact:0",
+              "fact:1",
+              "fact:2",
+              "fact:3",
+              "fact:4",
+              "fact:5",
+              "fact:6"
+            ]
+          }
+        },
+        "reversed": {
+          "context": 7711,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "before",
+                "她先前离开",
+                "他实际离开"
+              ]
+            ]
+          }
+        },
+        "planned": {
+          "context": 7711,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "before",
+                "她先前离开",
+                "他实际离开"
+              ],
+              [
+                "happens",
+                "他实际离开"
+              ],
+              [
+                "happens",
+                "她先前离开"
+              ]
+            ]
+          }
+        },
+        "wrong-later-kind": {
+          "context": 7711,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "instance_of",
+                "他实际离开",
+                "oewn-02013448-v"
+              ]
+            ]
+          }
+        },
+        "wrong-later-actor": {
+          "context": 7711,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "agent_of",
+                "他",
+                "他实际离开"
+              ]
+            ]
+          }
+        },
+        "explicit-denial-of-order": {
+          "context": 7711,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "fact:6"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "06-10",
+      "decoded": {
+        "version": 1,
+        "id": 7712,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "or",
+              [
+                "and",
+                [
+                  "eq",
+                  "?side",
+                  "below"
+                ],
+                [
+                  "exists.open",
+                  "?amount",
+                  [
+                    "measured",
+                    "所指测量",
+                    "相对测量误差幅值",
+                    "?amount",
+                    "ppm"
+                  ],
+                  [
+                    "and",
+                    [
+                      "ge",
+                      "?amount",
+                      0
+                    ],
+                    [
+                      "lt",
+                      "?amount",
+                      10000
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "and",
+                [
+                  "eq",
+                  "?side",
+                  "at_or_above"
+                ],
+                [
+                  "exists.open",
+                  "?amount",
+                  [
+                    "measured",
+                    "所指测量",
+                    "相对测量误差幅值",
+                    "?amount",
+                    "ppm"
+                  ],
+                  [
+                    "and",
+                    [
+                      "ge",
+                      "?amount",
+                      0
+                    ],
+                    [
+                      "ge",
+                      "?amount",
+                      10000
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            "bind": {
+              "?side": "comparison_sides"
+            }
+          },
+          "x-awlp-domains": "ea6fc56bfcd77201c1aead2cc1ae23cf",
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "replies": {
+        "below": {
+          "context": 7712,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "bind": {
+                  "?side": "below"
+                },
+                "state": "true",
+                "support": [
+                  "fact:0"
+                ]
+              },
+              {
+                "bind": {
+                  "?side": "at_or_above"
+                },
+                "state": "unknown"
+              }
+            ]
+          }
+        },
+        "equal": {
+          "context": 7712,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "bind": {
+                  "?side": "below"
+                },
+                "state": "unknown"
+              },
+              {
+                "bind": {
+                  "?side": "at_or_above"
+                },
+                "state": "true",
+                "support": [
+                  "fact:0"
+                ]
+              }
+            ]
+          }
+        },
+        "above": {
+          "context": 7712,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "bind": {
+                  "?side": "below"
+                },
+                "state": "unknown"
+              },
+              {
+                "bind": {
+                  "?side": "at_or_above"
+                },
+                "state": "true",
+                "support": [
+                  "fact:0"
+                ]
+              }
+            ]
+          }
+        },
+        "conflicting-measurements": {
+          "context": 7712,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "bind": {
+                  "?side": "below"
+                },
+                "state": "true",
+                "support": [
+                  "fact:0"
+                ]
+              },
+              {
+                "bind": {
+                  "?side": "at_or_above"
+                },
+                "state": "true",
+                "support": [
+                  "fact:1"
+                ]
+              }
+            ]
+          }
+        },
+        "missing": {
+          "context": 7712,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "bind": {
+                  "?side": "below"
+                },
+                "state": "unknown"
+              },
+              {
+                "bind": {
+                  "?side": "at_or_above"
+                },
+                "state": "unknown"
+              }
+            ]
+          }
+        },
+        "another-measurement": {
+          "context": 7712,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "bind": {
+                  "?side": "below"
+                },
+                "state": "unknown"
+              },
+              {
+                "bind": {
+                  "?side": "at_or_above"
+                },
+                "state": "unknown"
+              }
+            ]
+          }
+        },
+        "wrong-unit": {
+          "context": 7712,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "bind": {
+                  "?side": "below"
+                },
+                "state": "unknown"
+              },
+              {
+                "bind": {
+                  "?side": "at_or_above"
+                },
+                "state": "unknown"
+              }
+            ]
+          }
+        },
+        "estimate-only": {
+          "context": 7712,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "bind": {
+                  "?side": "below"
+                },
+                "state": "unknown"
+              },
+              {
+                "bind": {
+                  "?side": "at_or_above"
+                },
+                "state": "unknown"
+              }
+            ]
+          }
+        },
+        "rejected-small-record-alone": {
+          "context": 7712,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "bind": {
+                  "?side": "below"
+                },
+                "state": "unknown"
+              },
+              {
+                "bind": {
+                  "?side": "at_or_above"
+                },
+                "state": "unknown"
+              }
+            ]
+          }
+        },
+        "invalid-negative-magnitude": {
+          "context": 7712,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "bind": {
+                  "?side": "below"
+                },
+                "state": "unknown"
+              },
+              {
+                "bind": {
+                  "?side": "at_or_above"
+                },
+                "state": "unknown"
+              }
+            ]
+          }
+        },
+        "signed-deviation-is-a-different-property": {
+          "context": 7712,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "bind": {
+                  "?side": "below"
+                },
+                "state": "unknown"
+              },
+              {
+                "bind": {
+                  "?side": "at_or_above"
+                },
+                "state": "unknown"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "08-01",
+      "decoded": {
+        "version": 1,
+        "id": 7714,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "assert",
+            "claim": [
+              "and",
+              [
+                "part_of",
+                "讲台上表面",
+                "讲台"
+              ],
+              [
+                "located",
+                "作业本",
+                "讲台上表面"
+              ]
+            ]
+          },
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "replies": {
+        "specific-positive": {
+          "context": 7715,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "fact:0",
+              "fact:1"
+            ]
+          }
+        },
+        "archived-overreach": {
+          "context": 7715,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "fact:2"
+            ]
+          }
+        },
+        "missing": {
+          "context": 7715,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "located",
+                "作业本",
+                "讲台上表面"
+              ],
+              [
+                "part_of",
+                "讲台上表面",
+                "讲台"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "11-17",
+      "decoded": {
+        "version": 1,
+        "id": 7716,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "assert",
+            "claim": [
+              "and",
+              [
+                "part_of",
+                "桌面",
+                "桌子"
+              ],
+              [
+                "located",
+                "杯子",
+                "桌面"
+              ]
+            ]
+          },
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "replies": {
+        "specific-positive": {
+          "context": 7717,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "fact:0",
+              "fact:1"
+            ]
+          }
+        },
+        "archived-overreach": {
+          "context": 7717,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "fact:2"
+            ]
+          }
+        },
+        "missing": {
+          "context": 7717,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "located",
+                "杯子",
+                "桌面"
+              ],
+              [
+                "part_of",
+                "桌面",
+                "桌子"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "12-01",
+      "decoded": {
+        "version": 1,
+        "id": 7718,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "assert",
+            "claim": [
+              "and",
+              [
+                "part_of",
+                "沙发上表面",
+                "沙发"
+              ],
+              [
+                "located",
+                "猫1",
+                "沙发上表面"
+              ]
+            ]
+          },
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "replies": {
+        "specific-positive": {
+          "context": 7719,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "fact:0",
+              "fact:1"
+            ]
+          }
+        },
+        "archived-overreach": {
+          "context": 7719,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "fact:2"
+            ]
+          }
+        },
+        "missing": {
+          "context": 7719,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "located",
+                "猫1",
+                "沙发上表面"
+              ],
+              [
+                "part_of",
+                "沙发上表面",
+                "沙发"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "09-17",
+      "decoded": {
+        "version": 1,
+        "id": 7720,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "assert",
+            "claim": [
+              "contains",
+              "仓库",
+              "租赁物"
+            ]
+          },
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "replies": {
+        "specific-positive": {
+          "context": 7721,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "fact:0"
+            ]
+          }
+        },
+        "archived-overreach": {
+          "context": 7721,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "fact:1"
+            ]
+          }
+        },
+        "missing": {
+          "context": 7721,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "contains",
+                "仓库",
+                "租赁物"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "10-01",
+      "decoded": {
+        "version": 1,
+        "id": 7722,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "assert",
+            "claim": [
+              "contains",
+              "仓库",
+              "种子"
+            ]
+          },
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "replies": {
+        "specific-positive": {
+          "context": 7723,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "fact:0"
+            ]
+          }
+        },
+        "archived-overreach": {
+          "context": 7723,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "fact:1"
+            ]
+          }
+        },
+        "missing": {
+          "context": 7723,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "contains",
+                "仓库",
+                "种子"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "07-16",
+      "decoded": {
+        "version": 1,
+        "id": 7724,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "assert",
+            "claim": [
+              "subclass_of",
+              "食用土豆类",
+              "蔬菜类"
+            ]
+          },
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "replies": {
+        "specific-positive": {
+          "context": 7725,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "fact:0"
+            ]
+          }
+        },
+        "archived-overreach": {
+          "context": 7725,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "subclass_of",
+                "食用土豆类",
+                "蔬菜类"
+              ]
+            ]
+          }
+        },
+        "missing": {
+          "context": 7725,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "subclass_of",
+                "食用土豆类",
+                "蔬菜类"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "10-16",
+      "decoded": {
+        "version": 1,
+        "id": 7726,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "assert",
+            "claim": [
+              "subclass_of",
+              "梨树类",
+              "植物类"
+            ]
+          },
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "replies": {
+        "specific-positive": {
+          "context": 7727,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "fact:0"
+            ]
+          }
+        },
+        "archived-overreach": {
+          "context": 7727,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "subclass_of",
+                "梨树类",
+                "植物类"
+              ]
+            ]
+          }
+        },
+        "missing": {
+          "context": 7727,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "subclass_of",
+                "梨树类",
+                "植物类"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "12-16",
+      "decoded": {
+        "version": 1,
+        "id": 7728,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "assert",
+            "claim": [
+              "subclass_of",
+              "鲸类",
+              "哺乳动物类"
+            ]
+          },
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "replies": {
+        "specific-positive": {
+          "context": 7729,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "fact:0"
+            ]
+          }
+        },
+        "archived-overreach": {
+          "context": 7729,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "subclass_of",
+                "鲸类",
+                "哺乳动物类"
+              ]
+            ]
+          }
+        },
+        "missing": {
+          "context": 7729,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "subclass_of",
+                "鲸类",
+                "哺乳动物类"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

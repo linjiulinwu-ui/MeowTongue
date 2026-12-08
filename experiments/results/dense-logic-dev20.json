@@ -1,0 +1,756 @@
+{
+  "environment": {
+    "python": "3.13.7",
+    "system": "Windows",
+    "numpy": "2.2.6",
+    "zlib": "1.3.1"
+  },
+  "carrier": "gentle-meow",
+  "channel": "local WAV",
+  "baseline_options": [
+    "public word IDs",
+    "compact text"
+  ],
+  "totals": {
+    "baseline": {
+      "calls": 1167,
+      "audio_seconds": 1843.86
+    },
+    "dense": {
+      "calls": 1063,
+      "audio_seconds": 1679.54
+    }
+  },
+  "cases": [
+    {
+      "case": "positive-1-question",
+      "message": {
+        "version": 1,
+        "id": 143825571,
+        "kind": "hello",
+        "fields": {
+          "sender": "A",
+          "versions": [
+            1
+          ],
+          "action": "logic.dialogue/1",
+          "x-awlp-lexicon": "caacca3048ea884dff4054b36fffd64e"
+        }
+      },
+      "canonical_bytes": 92,
+      "baseline": {
+        "body_format": 4,
+        "body_bytes": 17,
+        "calls": 29,
+        "audio_seconds": 45.82
+      },
+      "dense": {
+        "body_format": 4,
+        "body_bytes": 17,
+        "calls": 29,
+        "audio_seconds": 45.82
+      }
+    },
+    {
+      "case": "positive-1-reply",
+      "message": {
+        "version": 1,
+        "id": 1161997825,
+        "kind": "ack",
+        "fields": {
+          "context": 143825571,
+          "x-awlp-session": 143825571,
+          "state": "ready",
+          "x-awlp-lexicon": "caacca3048ea884dff4054b36fffd64e"
+        }
+      },
+      "canonical_bytes": 101,
+      "baseline": {
+        "body_format": 4,
+        "body_bytes": 21,
+        "calls": 33,
+        "audio_seconds": 52.14
+      },
+      "dense": {
+        "body_format": 4,
+        "body_bytes": 21,
+        "calls": 33,
+        "audio_seconds": 52.14
+      }
+    },
+    {
+      "case": "positive-2-question",
+      "message": {
+        "version": 1,
+        "id": 276376648,
+        "kind": "request",
+        "fields": {
+          "action": "logic.dialogue.ask/1",
+          "value": {
+            "ask": [
+              "and",
+              [
+                "reachable",
+                "hub",
+                "lab"
+              ],
+              [
+                "authorized",
+                "lab"
+              ],
+              [
+                "not",
+                [
+                  "closed",
+                  "lab"
+                ]
+              ]
+            ]
+          },
+          "context": 1161997825,
+          "x-awlp-session": 143825571
+        }
+      },
+      "canonical_bytes": 130,
+      "baseline": {
+        "body_format": 4,
+        "body_bytes": 50,
+        "calls": 73,
+        "audio_seconds": 115.34
+      },
+      "dense": {
+        "body_format": 8,
+        "body_bytes": 36,
+        "calls": 53,
+        "audio_seconds": 83.74
+      }
+    },
+    {
+      "case": "positive-2-reply",
+      "message": {
+        "version": 1,
+        "id": 1003712881,
+        "kind": "ack",
+        "fields": {
+          "context": 276376648,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "authorized",
+                "lab"
+              ]
+            ]
+          },
+          "x-awlp-session": 143825571
+        }
+      },
+      "canonical_bytes": 92,
+      "baseline": {
+        "body_format": 4,
+        "body_bytes": 34,
+        "calls": 53,
+        "audio_seconds": 83.74
+      },
+      "dense": {
+        "body_format": 8,
+        "body_bytes": 30,
+        "calls": 45,
+        "audio_seconds": 71.1
+      }
+    },
+    {
+      "case": "positive-3-question",
+      "message": {
+        "version": 1,
+        "id": 3273758264,
+        "kind": "request",
+        "fields": {
+          "context": 1003712881,
+          "x-awlp-session": 143825571,
+          "action": "logic.dialogue.supply/1",
+          "value": [
+            [
+              "authorized",
+              "lab"
+            ]
+          ]
+        }
+      },
+      "canonical_bytes": 88,
+      "baseline": {
+        "body_format": 4,
+        "body_bytes": 30,
+        "calls": 45,
+        "audio_seconds": 71.1
+      },
+      "dense": {
+        "body_format": 8,
+        "body_bytes": 26,
+        "calls": 41,
+        "audio_seconds": 64.78
+      }
+    },
+    {
+      "case": "positive-3-reply",
+      "message": {
+        "version": 1,
+        "id": 1161299397,
+        "kind": "ack",
+        "fields": {
+          "context": 3273758264,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "f1",
+              "f2",
+              "f3",
+              "premise:0",
+              "r1",
+              "r2"
+            ]
+          },
+          "x-awlp-session": 143825571
+        }
+      },
+      "canonical_bytes": 98,
+      "baseline": {
+        "body_format": 4,
+        "body_bytes": 33,
+        "calls": 49,
+        "audio_seconds": 77.42
+      },
+      "dense": {
+        "body_format": 4,
+        "body_bytes": 33,
+        "calls": 49,
+        "audio_seconds": 77.42
+      }
+    },
+    {
+      "case": "positive-4-question",
+      "message": {
+        "version": 1,
+        "id": 314056661,
+        "kind": "close",
+        "fields": {
+          "context": 1161299397,
+          "x-awlp-session": 143825571
+        }
+      },
+      "canonical_bytes": 43,
+      "baseline": {
+        "body_format": 2,
+        "body_bytes": 22,
+        "calls": 37,
+        "audio_seconds": 58.46
+      },
+      "dense": {
+        "body_format": 2,
+        "body_bytes": 22,
+        "calls": 37,
+        "audio_seconds": 58.46
+      }
+    },
+    {
+      "case": "positive-4-reply",
+      "message": {
+        "version": 1,
+        "id": 849542839,
+        "kind": "ack",
+        "fields": {
+          "context": 314056661,
+          "x-awlp-session": 143825571,
+          "state": "closed"
+        }
+      },
+      "canonical_bytes": 52,
+      "baseline": {
+        "body_format": 2,
+        "body_bytes": 22,
+        "calls": 37,
+        "audio_seconds": 58.46
+      },
+      "dense": {
+        "body_format": 2,
+        "body_bytes": 22,
+        "calls": 37,
+        "audio_seconds": 58.46
+      }
+    },
+    {
+      "case": "negative-1-question",
+      "message": {
+        "version": 1,
+        "id": 1399429427,
+        "kind": "hello",
+        "fields": {
+          "sender": "A",
+          "versions": [
+            1
+          ],
+          "action": "logic.dialogue/1",
+          "x-awlp-lexicon": "caacca3048ea884dff4054b36fffd64e"
+        }
+      },
+      "canonical_bytes": 92,
+      "baseline": {
+        "body_format": 4,
+        "body_bytes": 17,
+        "calls": 29,
+        "audio_seconds": 45.82
+      },
+      "dense": {
+        "body_format": 4,
+        "body_bytes": 17,
+        "calls": 29,
+        "audio_seconds": 45.82
+      }
+    },
+    {
+      "case": "negative-1-reply",
+      "message": {
+        "version": 1,
+        "id": 3192866072,
+        "kind": "ack",
+        "fields": {
+          "context": 1399429427,
+          "x-awlp-session": 1399429427,
+          "state": "ready",
+          "x-awlp-lexicon": "caacca3048ea884dff4054b36fffd64e"
+        }
+      },
+      "canonical_bytes": 101,
+      "baseline": {
+        "body_format": 4,
+        "body_bytes": 21,
+        "calls": 33,
+        "audio_seconds": 52.14
+      },
+      "dense": {
+        "body_format": 4,
+        "body_bytes": 21,
+        "calls": 33,
+        "audio_seconds": 52.14
+      }
+    },
+    {
+      "case": "negative-2-question",
+      "message": {
+        "version": 1,
+        "id": 2412252583,
+        "kind": "request",
+        "fields": {
+          "action": "logic.dialogue.ask/1",
+          "value": {
+            "ask": [
+              "and",
+              [
+                "reachable",
+                "hub",
+                "lab"
+              ],
+              [
+                "authorized",
+                "lab"
+              ],
+              [
+                "not",
+                [
+                  "closed",
+                  "lab"
+                ]
+              ]
+            ]
+          },
+          "context": 3192866072,
+          "x-awlp-session": 1399429427
+        }
+      },
+      "canonical_bytes": 130,
+      "baseline": {
+        "body_format": 4,
+        "body_bytes": 50,
+        "calls": 73,
+        "audio_seconds": 115.34
+      },
+      "dense": {
+        "body_format": 8,
+        "body_bytes": 36,
+        "calls": 53,
+        "audio_seconds": 83.74
+      }
+    },
+    {
+      "case": "negative-2-reply",
+      "message": {
+        "version": 1,
+        "id": 3949489701,
+        "kind": "ack",
+        "fields": {
+          "context": 2412252583,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "authorized",
+                "lab"
+              ]
+            ]
+          },
+          "x-awlp-session": 1399429427
+        }
+      },
+      "canonical_bytes": 92,
+      "baseline": {
+        "body_format": 4,
+        "body_bytes": 34,
+        "calls": 53,
+        "audio_seconds": 83.74
+      },
+      "dense": {
+        "body_format": 8,
+        "body_bytes": 30,
+        "calls": 45,
+        "audio_seconds": 71.1
+      }
+    },
+    {
+      "case": "negative-3-question",
+      "message": {
+        "version": 1,
+        "id": 1518746808,
+        "kind": "request",
+        "fields": {
+          "context": 3949489701,
+          "x-awlp-session": 1399429427,
+          "action": "logic.dialogue.supply/1",
+          "value": [
+            [
+              "not",
+              [
+                "authorized",
+                "lab"
+              ]
+            ]
+          ]
+        }
+      },
+      "canonical_bytes": 93,
+      "baseline": {
+        "body_format": 4,
+        "body_bytes": 32,
+        "calls": 49,
+        "audio_seconds": 77.42
+      },
+      "dense": {
+        "body_format": 8,
+        "body_bytes": 28,
+        "calls": 45,
+        "audio_seconds": 71.1
+      }
+    },
+    {
+      "case": "negative-3-reply",
+      "message": {
+        "version": 1,
+        "id": 3292662436,
+        "kind": "ack",
+        "fields": {
+          "context": 1518746808,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "premise:0"
+            ]
+          },
+          "x-awlp-session": 1399429427
+        }
+      },
+      "canonical_bytes": 84,
+      "baseline": {
+        "body_format": 4,
+        "body_bytes": 29,
+        "calls": 45,
+        "audio_seconds": 71.1
+      },
+      "dense": {
+        "body_format": 4,
+        "body_bytes": 29,
+        "calls": 45,
+        "audio_seconds": 71.1
+      }
+    },
+    {
+      "case": "negative-4-question",
+      "message": {
+        "version": 1,
+        "id": 914929243,
+        "kind": "close",
+        "fields": {
+          "context": 3292662436,
+          "x-awlp-session": 1399429427
+        }
+      },
+      "canonical_bytes": 43,
+      "baseline": {
+        "body_format": 2,
+        "body_bytes": 22,
+        "calls": 37,
+        "audio_seconds": 58.46
+      },
+      "dense": {
+        "body_format": 2,
+        "body_bytes": 22,
+        "calls": 37,
+        "audio_seconds": 58.46
+      }
+    },
+    {
+      "case": "negative-4-reply",
+      "message": {
+        "version": 1,
+        "id": 1828665152,
+        "kind": "ack",
+        "fields": {
+          "context": 914929243,
+          "x-awlp-session": 1399429427,
+          "state": "closed"
+        }
+      },
+      "canonical_bytes": 52,
+      "baseline": {
+        "body_format": 2,
+        "body_bytes": 22,
+        "calls": 37,
+        "audio_seconds": 58.46
+      },
+      "dense": {
+        "body_format": 2,
+        "body_bytes": 22,
+        "calls": 37,
+        "audio_seconds": 58.46
+      }
+    },
+    {
+      "case": "logic-question",
+      "message": {
+        "version": 1,
+        "id": 40,
+        "kind": "request",
+        "fields": {
+          "action": "logic.ask/1",
+          "value": {
+            "ask": [
+              "and",
+              [
+                "reachable",
+                "hub",
+                "lab"
+              ],
+              [
+                "authorized",
+                "lab"
+              ],
+              [
+                "not",
+                [
+                  "closed",
+                  "lab"
+                ]
+              ]
+            ]
+          }
+        }
+      },
+      "canonical_bytes": 89,
+      "baseline": {
+        "body_format": 4,
+        "body_bytes": 35,
+        "calls": 53,
+        "audio_seconds": 83.74
+      },
+      "dense": {
+        "body_format": 8,
+        "body_bytes": 21,
+        "calls": 33,
+        "audio_seconds": 52.14
+      }
+    },
+    {
+      "case": "conditional-action",
+      "message": {
+        "version": 1,
+        "id": 430,
+        "kind": "request",
+        "fields": {
+          "action": "logic.perform/1",
+          "value": {
+            "do": "room.reserve/1",
+            "args": {
+              "room": "studio",
+              "hour": 17
+            },
+            "when": [
+              "and",
+              [
+                "quiet",
+                "studio"
+              ],
+              [
+                "not",
+                [
+                  "occupied",
+                  "studio"
+                ]
+              ]
+            ]
+          }
+        }
+      },
+      "canonical_bytes": 122,
+      "baseline": {
+        "body_format": 3,
+        "body_bytes": 75,
+        "calls": 105,
+        "audio_seconds": 165.9
+      },
+      "dense": {
+        "body_format": 8,
+        "body_bytes": 59,
+        "calls": 85,
+        "audio_seconds": 134.3
+      }
+    },
+    {
+      "case": "conditional-zh",
+      "message": {
+        "version": 1,
+        "id": 3922846751,
+        "kind": "data",
+        "fields": {
+          "media": "text/plain; charset=utf-8",
+          "content": "不下雨就等我。"
+        }
+      },
+      "canonical_bytes": 67,
+      "baseline": {
+        "body_format": 6,
+        "body_bytes": 23,
+        "calls": 37,
+        "audio_seconds": 58.46
+      },
+      "dense": {
+        "body_format": 6,
+        "body_bytes": 23,
+        "calls": 37,
+        "audio_seconds": 58.46
+      }
+    },
+    {
+      "case": "location-en",
+      "message": {
+        "version": 1,
+        "id": 3922846752,
+        "kind": "data",
+        "fields": {
+          "media": "text/plain; charset=utf-8",
+          "content": "Meet Zoë at gate 27."
+        }
+      },
+      "canonical_bytes": 67,
+      "baseline": {
+        "body_format": 6,
+        "body_bytes": 30,
+        "calls": 45,
+        "audio_seconds": 71.1
+      },
+      "dense": {
+        "body_format": 6,
+        "body_bytes": 30,
+        "calls": 45,
+        "audio_seconds": 71.1
+      }
+    },
+    {
+      "case": "reply-mixed",
+      "message": {
+        "version": 1,
+        "id": 3922846753,
+        "kind": "data",
+        "fields": {
+          "media": "text/plain; charset=utf-8",
+          "content": "收到。等門磁為 open 再進去。🐈\r\nTime 17:35.",
+          "context": 3922846751
+        }
+      },
+      "canonical_bytes": 110,
+      "baseline": {
+        "body_format": 6,
+        "body_bytes": 69,
+        "calls": 97,
+        "audio_seconds": 153.26
+      },
+      "dense": {
+        "body_format": 6,
+        "body_bytes": 69,
+        "calls": 97,
+        "audio_seconds": 153.26
+      }
+    },
+    {
+      "case": "conditional-ja",
+      "message": {
+        "version": 1,
+        "id": 3922846754,
+        "kind": "data",
+        "fields": {
+          "media": "text/plain; charset=utf-8",
+          "content": "雨が降らなければ、駅で待って。"
+        }
+      },
+      "canonical_bytes": 92,
+      "baseline": {
+        "body_format": 6,
+        "body_bytes": 39,
+        "calls": 57,
+        "audio_seconds": 90.06
+      },
+      "dense": {
+        "body_format": 6,
+        "body_bytes": 39,
+        "calls": 57,
+        "audio_seconds": 90.06
+      }
+    },
+    {
+      "case": "repetition-zh",
+      "message": {
+        "version": 1,
+        "id": 3922846755,
+        "kind": "data",
+        "fields": {
+          "media": "text/plain; charset=utf-8",
+          "content": "先确认三楼的门关着。先确认三楼的门关着。先确认三楼的门关着。先确认三楼的门关着。先确认三楼的门关着。先确认三楼的门关着。先确认三楼的门关着。先确认三楼的门关着。先确认三楼的门关着。先确认三楼的门关着。先确认三楼的门关着。先确认三楼的门关着。先确认三楼的门关着。先确认三楼的门关着。先确认三楼的门关着。"
+        }
+      },
+      "canonical_bytes": 498,
+      "baseline": {
+        "body_format": 7,
+        "body_bytes": 42,
+        "calls": 61,
+        "audio_seconds": 96.38
+      },
+      "dense": {
+        "body_format": 7,
+        "body_bytes": 42,
+        "calls": 61,
+        "audio_seconds": 96.38
+      }
+    }
+  ]
+}

@@ -1,0 +1,4466 @@
+{
+  "version": "0.2.0.dev89",
+  "date": "2026-12-04",
+  "seed": null,
+  "model": "independent local AWLP reference receivers",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "examples/language/attitude_exchange_demo.py"
+  ],
+  "corpus_sha256": "894b49179e04033348b25b33c14fb091b3e8024f365bef9da3eb0a8a3e50909c",
+  "exchanges": [
+    {
+      "id": "01-07",
+      "text": "我以为小林已经回家了。",
+      "agreement": {
+        "scope": "回家已发生在当时的判断之前。",
+        "holder": "本句说话者",
+        "stance": "prior-belief",
+        "content": [
+          "and",
+          [
+            "happens",
+            "所指回家事件"
+          ],
+          [
+            "agent_of",
+            "小林",
+            "所指回家事件"
+          ],
+          [
+            "instance_of",
+            "所指回家事件",
+            "回家"
+          ],
+          [
+            "before",
+            "所指回家事件",
+            "当时的回家判断"
+          ]
+        ],
+        "record": "当时的回家判断",
+        "utterance": "本次发话"
+      },
+      "primary": {
+        "decoded": {
+          "version": 1,
+          "id": 8902,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "assert",
+              "claim": [
+                "and",
+                [
+                  "instance_of",
+                  "当时的回家判断",
+                  "曾持有所引命题的信念"
+                ],
+                [
+                  "agent_of",
+                  "本句说话者",
+                  "当时的回家判断"
+                ],
+                [
+                  "describes",
+                  "当时的回家判断",
+                  "awlp-quote/1:[\"and\",[\"happens\",\"所指回家事件\"],[\"agent_of\",\"小林\",\"所指回家事件\"],[\"instance_of\",\"所指回家事件\",\"回家\"],[\"before\",\"所指回家事件\",\"当时的回家判断\"]]"
+                ],
+                [
+                  "happens",
+                  "当时的回家判断"
+                ],
+                [
+                  "before",
+                  "当时的回家判断",
+                  "本次发话"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 527,
+        "original_speed_seconds": 293.7,
+        "sha256": "922f6832d6eddbefd02b945f23ba06ee8c5b65268ca1dc3848c5d59c6c57c583"
+      },
+      "domains": {},
+      "assertion_receipt": {
+        "decoded": {
+          "version": 1,
+          "id": 1662838010,
+          "kind": "ack",
+          "fields": {
+            "context": 8902,
+            "value": {
+              "act": "assert"
+            },
+            "state": "received"
+          }
+        },
+        "canonical_packet_bytes": 45,
+        "original_speed_seconds": 40.26,
+        "sha256": "449937fffb68352e372295e81aa30c7d5c889211bff223ed485e80f172359257"
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 8903,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "instance_of",
+                  "当时的回家判断",
+                  "曾持有所引命题的信念"
+                ],
+                [
+                  "agent_of",
+                  "本句说话者",
+                  "当时的回家判断"
+                ],
+                [
+                  "describes",
+                  "当时的回家判断",
+                  "awlp-quote/1:[\"and\",[\"happens\",\"所指回家事件\"],[\"agent_of\",\"小林\",\"所指回家事件\"],[\"instance_of\",\"所指回家事件\",\"回家\"],[\"before\",\"所指回家事件\",\"当时的回家判断\"]]"
+                ],
+                [
+                  "happens",
+                  "当时的回家判断"
+                ],
+                [
+                  "before",
+                  "当时的回家判断",
+                  "本次发话"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 522,
+        "original_speed_seconds": 291.06,
+        "sha256": "e99e00090df07a7a2c593c0a5160648c1e1308576f07786663a6e6425bcdf1b3"
+      },
+      "trials": {
+        "explicit-attitude": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "instance_of",
+                "当时的回家判断",
+                "曾持有所引命题的信念"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "agent_of",
+                "本句说话者",
+                "当时的回家判断"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "describes",
+                "当时的回家判断",
+                "awlp-quote/1:[\"and\",[\"happens\",\"所指回家事件\"],[\"agent_of\",\"小林\",\"所指回家事件\"],[\"instance_of\",\"所指回家事件\",\"回家\"],[\"before\",\"所指回家事件\",\"当时的回家判断\"]]"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "happens",
+                "当时的回家判断"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "before",
+                "当时的回家判断",
+                "本次发话"
+              ]
+            }
+          ],
+          "decision": "true",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 864811586,
+              "kind": "ack",
+              "fields": {
+                "context": 8903,
+                "state": "true",
+                "value": {
+                  "state": "true",
+                  "support": [
+                    "fact:0",
+                    "fact:1",
+                    "fact:2",
+                    "fact:3",
+                    "fact:4"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 85,
+            "original_speed_seconds": 40.26,
+            "sha256": "b56ce7b3f07eba58ab225bfe236a3c6d451ac3303e082299ba2cee7d16432050"
+          }
+        },
+        "attitude-disputed": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "instance_of",
+                "当时的回家判断",
+                "曾持有所引命题的信念"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "agent_of",
+                "本句说话者",
+                "当时的回家判断"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "describes",
+                "当时的回家判断",
+                "awlp-quote/1:[\"and\",[\"happens\",\"所指回家事件\"],[\"agent_of\",\"小林\",\"所指回家事件\"],[\"instance_of\",\"所指回家事件\",\"回家\"],[\"before\",\"所指回家事件\",\"当时的回家判断\"]]"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "happens",
+                "当时的回家判断"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "before",
+                "当时的回家判断",
+                "本次发话"
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "not",
+                [
+                  "before",
+                  "当时的回家判断",
+                  "本次发话"
+                ]
+              ]
+            }
+          ],
+          "decision": "both",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 213963710,
+              "kind": "ack",
+              "fields": {
+                "context": 8903,
+                "state": "both",
+                "value": {
+                  "state": "both",
+                  "support": [
+                    "fact:0",
+                    "fact:1",
+                    "fact:2",
+                    "fact:3",
+                    "fact:4"
+                  ],
+                  "refute": [
+                    "fact:5"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 100,
+            "original_speed_seconds": 45.54,
+            "sha256": "42d0695ca770e39aea36c709ed8d344cfde612bc26b9d4b6702264e181e13334"
+          }
+        },
+        "explicitly-denied": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "instance_of",
+                "当时的回家判断",
+                "曾持有所引命题的信念"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "agent_of",
+                "本句说话者",
+                "当时的回家判断"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "describes",
+                "当时的回家判断",
+                "awlp-quote/1:[\"and\",[\"happens\",\"所指回家事件\"],[\"agent_of\",\"小林\",\"所指回家事件\"],[\"instance_of\",\"所指回家事件\",\"回家\"],[\"before\",\"所指回家事件\",\"当时的回家判断\"]]"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "happens",
+                "当时的回家判断"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "not",
+                [
+                  "before",
+                  "当时的回家判断",
+                  "本次发话"
+                ]
+              ]
+            }
+          ],
+          "decision": "false",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 2304415608,
+              "kind": "ack",
+              "fields": {
+                "context": 8903,
+                "state": "false",
+                "value": {
+                  "state": "false",
+                  "refute": [
+                    "fact:4"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 58,
+            "original_speed_seconds": 24.42,
+            "sha256": "12ddf441c302794db406ff8c4c3b3d5e0a270d26a80990150df2a8fd9480b005"
+          }
+        },
+        "no-record": {
+          "receiver_facts": [],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 629682269,
+              "kind": "ack",
+              "fields": {
+                "context": 8903,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "当时的回家判断"
+                    ],
+                    [
+                      "before",
+                      "当时的回家判断",
+                      "本次发话"
+                    ],
+                    [
+                      "describes",
+                      "当时的回家判断",
+                      "awlp-quote/1:[\"and\",[\"happens\",\"所指回家事件\"],[\"agent_of\",\"小林\",\"所指回家事件\"],[\"instance_of\",\"所指回家事件\",\"回家\"],[\"before\",\"所指回家事件\",\"当时的回家判断\"]]"
+                    ],
+                    [
+                      "happens",
+                      "当时的回家判断"
+                    ],
+                    [
+                      "instance_of",
+                      "当时的回家判断",
+                      "曾持有所引命题的信念"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 474,
+            "original_speed_seconds": 225.06,
+            "sha256": "1db61aa5f5bff42ac7d8e8b8cc1e41b34bd155684625011e02128a187caeffb4"
+          }
+        },
+        "different-holder": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "instance_of",
+                "当时的回家判断",
+                "曾持有所引命题的信念"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "agent_of",
+                "另一个人",
+                "当时的回家判断"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "describes",
+                "当时的回家判断",
+                "awlp-quote/1:[\"and\",[\"happens\",\"所指回家事件\"],[\"agent_of\",\"小林\",\"所指回家事件\"],[\"instance_of\",\"所指回家事件\",\"回家\"],[\"before\",\"所指回家事件\",\"当时的回家判断\"]]"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "happens",
+                "当时的回家判断"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "before",
+                "当时的回家判断",
+                "本次发话"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 2767959300,
+              "kind": "ack",
+              "fields": {
+                "context": 8903,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "当时的回家判断"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 101,
+            "original_speed_seconds": 61.38,
+            "sha256": "a70a388c2dba5f650ccc8ab742ce1ecfb4996c86498946d99a038ecaec2a2789"
+          }
+        },
+        "different-proposition": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "instance_of",
+                "当时的回家判断",
+                "曾持有所引命题的信念"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "agent_of",
+                "本句说话者",
+                "当时的回家判断"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "describes",
+                "当时的回家判断",
+                "awlp-quote/1:[\"not\",[\"and\",[\"happens\",\"所指回家事件\"],[\"agent_of\",\"小林\",\"所指回家事件\"],[\"instance_of\",\"所指回家事件\",\"回家\"],[\"before\",\"所指回家事件\",\"当时的回家判断\"]]]"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "happens",
+                "当时的回家判断"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "before",
+                "当时的回家判断",
+                "本次发话"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 1993255924,
+              "kind": "ack",
+              "fields": {
+                "context": 8903,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "describes",
+                      "当时的回家判断",
+                      "awlp-quote/1:[\"and\",[\"happens\",\"所指回家事件\"],[\"agent_of\",\"小林\",\"所指回家事件\"],[\"instance_of\",\"所指回家事件\",\"回家\"],[\"before\",\"所指回家事件\",\"当时的回家判断\"]]"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 286,
+            "original_speed_seconds": 148.5,
+            "sha256": "774b257907ced6708d5a19ca1b066565260b7e02e44528c99c7c119be546efa0"
+          }
+        },
+        "only-content-confirmed": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "happens",
+                "所指回家事件"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "agent_of",
+                "小林",
+                "所指回家事件"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "instance_of",
+                "所指回家事件",
+                "回家"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "before",
+                "所指回家事件",
+                "当时的回家判断"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 1805853702,
+              "kind": "ack",
+              "fields": {
+                "context": 8903,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "当时的回家判断"
+                    ],
+                    [
+                      "before",
+                      "当时的回家判断",
+                      "本次发话"
+                    ],
+                    [
+                      "describes",
+                      "当时的回家判断",
+                      "awlp-quote/1:[\"and\",[\"happens\",\"所指回家事件\"],[\"agent_of\",\"小林\",\"所指回家事件\"],[\"instance_of\",\"所指回家事件\",\"回家\"],[\"before\",\"所指回家事件\",\"当时的回家判断\"]]"
+                    ],
+                    [
+                      "happens",
+                      "当时的回家判断"
+                    ],
+                    [
+                      "instance_of",
+                      "当时的回家判断",
+                      "曾持有所引命题的信念"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 474,
+            "original_speed_seconds": 225.06,
+            "sha256": "d79c62f5087d23579222b5921e4c494e2cf1c3a43419a57a7ae4df71323ca967"
+          }
+        },
+        "attitude-with-contrary-world-evidence": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "instance_of",
+                "当时的回家判断",
+                "曾持有所引命题的信念"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "agent_of",
+                "本句说话者",
+                "当时的回家判断"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "describes",
+                "当时的回家判断",
+                "awlp-quote/1:[\"and\",[\"happens\",\"所指回家事件\"],[\"agent_of\",\"小林\",\"所指回家事件\"],[\"instance_of\",\"所指回家事件\",\"回家\"],[\"before\",\"所指回家事件\",\"当时的回家判断\"]]"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "happens",
+                "当时的回家判断"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "before",
+                "当时的回家判断",
+                "本次发话"
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "not",
+                [
+                  "happens",
+                  "所指回家事件"
+                ]
+              ]
+            }
+          ],
+          "decision": "true",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 742209450,
+              "kind": "ack",
+              "fields": {
+                "context": 8903,
+                "state": "true",
+                "value": {
+                  "state": "true",
+                  "support": [
+                    "fact:0",
+                    "fact:1",
+                    "fact:2",
+                    "fact:3",
+                    "fact:4"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 85,
+            "original_speed_seconds": 40.26,
+            "sha256": "0e527760fce28e5a64b966027d046cbf617ab2f7050e76407545e3e20d519636"
+          }
+        },
+        "unqualified-current-belief": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "believes",
+                "本句说话者",
+                "awlp-quote/1:[\"and\",[\"happens\",\"所指回家事件\"],[\"agent_of\",\"小林\",\"所指回家事件\"],[\"instance_of\",\"所指回家事件\",\"回家\"],[\"before\",\"所指回家事件\",\"当时的回家判断\"]]"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 251328826,
+              "kind": "ack",
+              "fields": {
+                "context": 8903,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "当时的回家判断"
+                    ],
+                    [
+                      "before",
+                      "当时的回家判断",
+                      "本次发话"
+                    ],
+                    [
+                      "describes",
+                      "当时的回家判断",
+                      "awlp-quote/1:[\"and\",[\"happens\",\"所指回家事件\"],[\"agent_of\",\"小林\",\"所指回家事件\"],[\"instance_of\",\"所指回家事件\",\"回家\"],[\"before\",\"所指回家事件\",\"当时的回家判断\"]]"
+                    ],
+                    [
+                      "happens",
+                      "当时的回家判断"
+                    ],
+                    [
+                      "instance_of",
+                      "当时的回家判断",
+                      "曾持有所引命题的信念"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 474,
+            "original_speed_seconds": 225.06,
+            "sha256": "3dd163d0cd0862b0a85741d462628dccec9a2a042d0842e6f1bc4d0e4a6bd043"
+          }
+        },
+        "different-reference-utterance": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "instance_of",
+                "当时的回家判断",
+                "曾持有所引命题的信念"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "agent_of",
+                "本句说话者",
+                "当时的回家判断"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "describes",
+                "当时的回家判断",
+                "awlp-quote/1:[\"and\",[\"happens\",\"所指回家事件\"],[\"agent_of\",\"小林\",\"所指回家事件\"],[\"instance_of\",\"所指回家事件\",\"回家\"],[\"before\",\"所指回家事件\",\"当时的回家判断\"]]"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "happens",
+                "当时的回家判断"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "before",
+                "当时的回家判断",
+                "另一次发话"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 3952552783,
+              "kind": "ack",
+              "fields": {
+                "context": 8903,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "before",
+                      "当时的回家判断",
+                      "本次发话"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 96,
+            "original_speed_seconds": 50.82,
+            "sha256": "80d363c330547cc220e43debbe869706fa08649f3fa5f7b1d73cda9a3d72dc3d"
+          }
+        }
+      },
+      "recovered_attitude": {
+        "holder": "本句说话者",
+        "content": [
+          "and",
+          [
+            "happens",
+            "所指回家事件"
+          ],
+          [
+            "agent_of",
+            "小林",
+            "所指回家事件"
+          ],
+          [
+            "instance_of",
+            "所指回家事件",
+            "回家"
+          ],
+          [
+            "before",
+            "所指回家事件",
+            "当时的回家判断"
+          ]
+        ],
+        "stance": "prior-belief",
+        "record": "当时的回家判断",
+        "utterance": "本次发话"
+      },
+      "content_query": {
+        "decoded": {
+          "version": 1,
+          "id": 8951,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "happens",
+                  "所指回家事件"
+                ],
+                [
+                  "agent_of",
+                  "小林",
+                  "所指回家事件"
+                ],
+                [
+                  "instance_of",
+                  "所指回家事件",
+                  "回家"
+                ],
+                [
+                  "before",
+                  "所指回家事件",
+                  "当时的回家判断"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 253,
+        "original_speed_seconds": 180.18,
+        "sha256": "9a8433bc0772f46a52135257a4eff21de822a2141ebda0c2e4d5bf90e7eaa492"
+      },
+      "content_trials": {
+        "only-attitude": {
+          "decoded": {
+            "version": 1,
+            "id": 555257812,
+            "kind": "ack",
+            "fields": {
+              "context": 8951,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "agent_of",
+                    "小林",
+                    "所指回家事件"
+                  ],
+                  [
+                    "before",
+                    "所指回家事件",
+                    "当时的回家判断"
+                  ],
+                  [
+                    "happens",
+                    "所指回家事件"
+                  ],
+                  [
+                    "instance_of",
+                    "所指回家事件",
+                    "回家"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 205,
+          "original_speed_seconds": 106.26,
+          "sha256": "e0afd870c0d7ad2989fa8af69eddc96246953dbb18d710f51c8b2ebdc23c8c24"
+        },
+        "content-confirmed": {
+          "decoded": {
+            "version": 1,
+            "id": 3707330845,
+            "kind": "ack",
+            "fields": {
+              "context": 8951,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "content:0",
+                  "content:1",
+                  "content:2",
+                  "content:3"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 90,
+          "original_speed_seconds": 40.26,
+          "sha256": "c5d617c71c83c41fef3567271d637d25680fd1ab21bf7f3ede417cff12d4eaf5"
+        }
+      }
+    },
+    {
+      "id": "04-07",
+      "text": "我怀疑这笔报销提交了两次。",
+      "agreement": {
+        "scope": "已提交的总次数恰为二，谈的是同一笔报销。",
+        "holder": "本句说话者",
+        "stance": "suspicion",
+        "content": [
+          "measured",
+          "这笔报销",
+          "截至发话的提交总次数",
+          2,
+          "次"
+        ],
+        "record": "这笔报销的怀疑记录",
+        "utterance": null
+      },
+      "primary": {
+        "decoded": {
+          "version": 1,
+          "id": 8904,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "assert",
+              "claim": [
+                "and",
+                [
+                  "instance_of",
+                  "这笔报销的怀疑记录",
+                  "倾向怀疑所引命题为真的状态"
+                ],
+                [
+                  "agent_of",
+                  "本句说话者",
+                  "这笔报销的怀疑记录"
+                ],
+                [
+                  "describes",
+                  "这笔报销的怀疑记录",
+                  "awlp-quote/1:[\"measured\",\"这笔报销\",\"截至发话的提交总次数\",2,\"次\"]"
+                ],
+                [
+                  "uncertain_about",
+                  "本句说话者",
+                  "awlp-quote/1:[\"measured\",\"这笔报销\",\"截至发话的提交总次数\",2,\"次\"]"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 480,
+        "original_speed_seconds": 291.06,
+        "sha256": "a33560d28f0435ba8ae1d26fe9f159f707c5d3a4d6fd615d8ffbab235cd62342"
+      },
+      "domains": {},
+      "assertion_receipt": {
+        "decoded": {
+          "version": 1,
+          "id": 2614127801,
+          "kind": "ack",
+          "fields": {
+            "context": 8904,
+            "value": {
+              "act": "assert"
+            },
+            "state": "received"
+          }
+        },
+        "canonical_packet_bytes": 45,
+        "original_speed_seconds": 40.26,
+        "sha256": "5494ee178abc9c92fb08fcf6b20d38757b59a33ffac4895b23bebe97a2fcd954"
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 8905,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "instance_of",
+                  "这笔报销的怀疑记录",
+                  "倾向怀疑所引命题为真的状态"
+                ],
+                [
+                  "agent_of",
+                  "本句说话者",
+                  "这笔报销的怀疑记录"
+                ],
+                [
+                  "describes",
+                  "这笔报销的怀疑记录",
+                  "awlp-quote/1:[\"measured\",\"这笔报销\",\"截至发话的提交总次数\",2,\"次\"]"
+                ],
+                [
+                  "uncertain_about",
+                  "本句说话者",
+                  "awlp-quote/1:[\"measured\",\"这笔报销\",\"截至发话的提交总次数\",2,\"次\"]"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 475,
+        "original_speed_seconds": 283.14,
+        "sha256": "44f3e6917359396d5e7d39541f50517836dfc9e2cc550d60ef37c3cbd3007265"
+      },
+      "trials": {
+        "explicit-attitude": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "instance_of",
+                "这笔报销的怀疑记录",
+                "倾向怀疑所引命题为真的状态"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "agent_of",
+                "本句说话者",
+                "这笔报销的怀疑记录"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "describes",
+                "这笔报销的怀疑记录",
+                "awlp-quote/1:[\"measured\",\"这笔报销\",\"截至发话的提交总次数\",2,\"次\"]"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "uncertain_about",
+                "本句说话者",
+                "awlp-quote/1:[\"measured\",\"这笔报销\",\"截至发话的提交总次数\",2,\"次\"]"
+              ]
+            }
+          ],
+          "decision": "true",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 2697005651,
+              "kind": "ack",
+              "fields": {
+                "context": 8905,
+                "state": "true",
+                "value": {
+                  "state": "true",
+                  "support": [
+                    "fact:0",
+                    "fact:1",
+                    "fact:2",
+                    "fact:3"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 78,
+            "original_speed_seconds": 37.62,
+            "sha256": "1daf9691dcd795545a558dc88f92d6545d5492e4fd8f2d76517d7e9782b661fa"
+          }
+        },
+        "attitude-disputed": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "instance_of",
+                "这笔报销的怀疑记录",
+                "倾向怀疑所引命题为真的状态"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "agent_of",
+                "本句说话者",
+                "这笔报销的怀疑记录"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "describes",
+                "这笔报销的怀疑记录",
+                "awlp-quote/1:[\"measured\",\"这笔报销\",\"截至发话的提交总次数\",2,\"次\"]"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "uncertain_about",
+                "本句说话者",
+                "awlp-quote/1:[\"measured\",\"这笔报销\",\"截至发话的提交总次数\",2,\"次\"]"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "not",
+                [
+                  "uncertain_about",
+                  "本句说话者",
+                  "awlp-quote/1:[\"measured\",\"这笔报销\",\"截至发话的提交总次数\",2,\"次\"]"
+                ]
+              ]
+            }
+          ],
+          "decision": "both",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 2791861599,
+              "kind": "ack",
+              "fields": {
+                "context": 8905,
+                "state": "both",
+                "value": {
+                  "state": "both",
+                  "support": [
+                    "fact:0",
+                    "fact:1",
+                    "fact:2",
+                    "fact:3"
+                  ],
+                  "refute": [
+                    "fact:4"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 93,
+            "original_speed_seconds": 42.9,
+            "sha256": "f3c506d1ae2c1325ad81eb9a9393ed650917a02a545d4d1d8a7dfd65d2a808d0"
+          }
+        },
+        "explicitly-denied": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "instance_of",
+                "这笔报销的怀疑记录",
+                "倾向怀疑所引命题为真的状态"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "agent_of",
+                "本句说话者",
+                "这笔报销的怀疑记录"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "describes",
+                "这笔报销的怀疑记录",
+                "awlp-quote/1:[\"measured\",\"这笔报销\",\"截至发话的提交总次数\",2,\"次\"]"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "not",
+                [
+                  "uncertain_about",
+                  "本句说话者",
+                  "awlp-quote/1:[\"measured\",\"这笔报销\",\"截至发话的提交总次数\",2,\"次\"]"
+                ]
+              ]
+            }
+          ],
+          "decision": "false",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 2255847437,
+              "kind": "ack",
+              "fields": {
+                "context": 8905,
+                "state": "false",
+                "value": {
+                  "state": "false",
+                  "refute": [
+                    "fact:3"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 58,
+            "original_speed_seconds": 24.42,
+            "sha256": "c2e997505bf503148c939fd42e6ee9ba3cd300799feefac66d298f97a2f8711d"
+          }
+        },
+        "no-record": {
+          "receiver_facts": [],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 2553004712,
+              "kind": "ack",
+              "fields": {
+                "context": 8905,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "这笔报销的怀疑记录"
+                    ],
+                    [
+                      "describes",
+                      "这笔报销的怀疑记录",
+                      "awlp-quote/1:[\"measured\",\"这笔报销\",\"截至发话的提交总次数\",2,\"次\"]"
+                    ],
+                    [
+                      "instance_of",
+                      "这笔报销的怀疑记录",
+                      "倾向怀疑所引命题为真的状态"
+                    ],
+                    [
+                      "uncertain_about",
+                      "本句说话者",
+                      "awlp-quote/1:[\"measured\",\"这笔报销\",\"截至发话的提交总次数\",2,\"次\"]"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 427,
+            "original_speed_seconds": 217.14,
+            "sha256": "390a1a8c9053e7bb453e2e47f267464bf26f555ea494f071f9f0488207b7c906"
+          }
+        },
+        "different-holder": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "instance_of",
+                "这笔报销的怀疑记录",
+                "倾向怀疑所引命题为真的状态"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "agent_of",
+                "另一个人",
+                "这笔报销的怀疑记录"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "describes",
+                "这笔报销的怀疑记录",
+                "awlp-quote/1:[\"measured\",\"这笔报销\",\"截至发话的提交总次数\",2,\"次\"]"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "uncertain_about",
+                "另一个人",
+                "awlp-quote/1:[\"measured\",\"这笔报销\",\"截至发话的提交总次数\",2,\"次\"]"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 3070270424,
+              "kind": "ack",
+              "fields": {
+                "context": 8905,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "这笔报销的怀疑记录"
+                    ],
+                    [
+                      "uncertain_about",
+                      "本句说话者",
+                      "awlp-quote/1:[\"measured\",\"这笔报销\",\"截至发话的提交总次数\",2,\"次\"]"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 223,
+            "original_speed_seconds": 156.42,
+            "sha256": "0078a31b6482cfb0a125bbbcd6b457edb1a8a0c95e214e1b3b0f981d3cbe118a"
+          }
+        },
+        "different-proposition": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "instance_of",
+                "这笔报销的怀疑记录",
+                "倾向怀疑所引命题为真的状态"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "agent_of",
+                "本句说话者",
+                "这笔报销的怀疑记录"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "describes",
+                "这笔报销的怀疑记录",
+                "awlp-quote/1:[\"not\",[\"measured\",\"这笔报销\",\"截至发话的提交总次数\",2,\"次\"]]"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "uncertain_about",
+                "本句说话者",
+                "awlp-quote/1:[\"not\",[\"measured\",\"这笔报销\",\"截至发话的提交总次数\",2,\"次\"]]"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 692431279,
+              "kind": "ack",
+              "fields": {
+                "context": 8905,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "describes",
+                      "这笔报销的怀疑记录",
+                      "awlp-quote/1:[\"measured\",\"这笔报销\",\"截至发话的提交总次数\",2,\"次\"]"
+                    ],
+                    [
+                      "uncertain_about",
+                      "本句说话者",
+                      "awlp-quote/1:[\"measured\",\"这笔报销\",\"截至发话的提交总次数\",2,\"次\"]"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 291,
+            "original_speed_seconds": 159.06,
+            "sha256": "ec1e77306dc9b416c8023e5c5b1ba63b4cd47f8f760ed10e6d5a9fd6f97bb64b"
+          }
+        },
+        "only-content-confirmed": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "measured",
+                "这笔报销",
+                "截至发话的提交总次数",
+                2,
+                "次"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 2342080740,
+              "kind": "ack",
+              "fields": {
+                "context": 8905,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "这笔报销的怀疑记录"
+                    ],
+                    [
+                      "describes",
+                      "这笔报销的怀疑记录",
+                      "awlp-quote/1:[\"measured\",\"这笔报销\",\"截至发话的提交总次数\",2,\"次\"]"
+                    ],
+                    [
+                      "instance_of",
+                      "这笔报销的怀疑记录",
+                      "倾向怀疑所引命题为真的状态"
+                    ],
+                    [
+                      "uncertain_about",
+                      "本句说话者",
+                      "awlp-quote/1:[\"measured\",\"这笔报销\",\"截至发话的提交总次数\",2,\"次\"]"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 427,
+            "original_speed_seconds": 217.14,
+            "sha256": "660a480decec926b8fa356f0cbff1972bce0eefbc104de92f00dbfb723726387"
+          }
+        },
+        "attitude-with-contrary-world-evidence": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "instance_of",
+                "这笔报销的怀疑记录",
+                "倾向怀疑所引命题为真的状态"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "agent_of",
+                "本句说话者",
+                "这笔报销的怀疑记录"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "describes",
+                "这笔报销的怀疑记录",
+                "awlp-quote/1:[\"measured\",\"这笔报销\",\"截至发话的提交总次数\",2,\"次\"]"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "uncertain_about",
+                "本句说话者",
+                "awlp-quote/1:[\"measured\",\"这笔报销\",\"截至发话的提交总次数\",2,\"次\"]"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "not",
+                [
+                  "measured",
+                  "这笔报销",
+                  "截至发话的提交总次数",
+                  2,
+                  "次"
+                ]
+              ]
+            }
+          ],
+          "decision": "true",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 1152704972,
+              "kind": "ack",
+              "fields": {
+                "context": 8905,
+                "state": "true",
+                "value": {
+                  "state": "true",
+                  "support": [
+                    "fact:0",
+                    "fact:1",
+                    "fact:2",
+                    "fact:3"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 78,
+            "original_speed_seconds": 37.62,
+            "sha256": "7c6e5aa0b94893d76823ee34d8586d0b3b1578b50029f8174abeadf6290f3569"
+          }
+        },
+        "unqualified-current-belief": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "believes",
+                "本句说话者",
+                "awlp-quote/1:[\"measured\",\"这笔报销\",\"截至发话的提交总次数\",2,\"次\"]"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 3033531578,
+              "kind": "ack",
+              "fields": {
+                "context": 8905,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "这笔报销的怀疑记录"
+                    ],
+                    [
+                      "describes",
+                      "这笔报销的怀疑记录",
+                      "awlp-quote/1:[\"measured\",\"这笔报销\",\"截至发话的提交总次数\",2,\"次\"]"
+                    ],
+                    [
+                      "instance_of",
+                      "这笔报销的怀疑记录",
+                      "倾向怀疑所引命题为真的状态"
+                    ],
+                    [
+                      "uncertain_about",
+                      "本句说话者",
+                      "awlp-quote/1:[\"measured\",\"这笔报销\",\"截至发话的提交总次数\",2,\"次\"]"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 427,
+            "original_speed_seconds": 217.14,
+            "sha256": "b1d722bebf2673fb5d479e4dca35483270239bfdd5bd540410d8cb3e9a13e451"
+          }
+        },
+        "generic-uncertainty": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "uncertain_about",
+                "本句说话者",
+                "awlp-quote/1:[\"measured\",\"这笔报销\",\"截至发话的提交总次数\",2,\"次\"]"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 2660514185,
+              "kind": "ack",
+              "fields": {
+                "context": 8905,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "这笔报销的怀疑记录"
+                    ],
+                    [
+                      "describes",
+                      "这笔报销的怀疑记录",
+                      "awlp-quote/1:[\"measured\",\"这笔报销\",\"截至发话的提交总次数\",2,\"次\"]"
+                    ],
+                    [
+                      "instance_of",
+                      "这笔报销的怀疑记录",
+                      "倾向怀疑所引命题为真的状态"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 311,
+            "original_speed_seconds": 198.66,
+            "sha256": "2fa5447a7dc7a328722c4948f13d68046bf39af3dbd13b7d95bc221f8cf16094"
+          }
+        }
+      },
+      "recovered_attitude": {
+        "holder": "本句说话者",
+        "content": [
+          "measured",
+          "这笔报销",
+          "截至发话的提交总次数",
+          2,
+          "次"
+        ],
+        "stance": "suspicion",
+        "record": "这笔报销的怀疑记录",
+        "utterance": null
+      },
+      "content_query": {
+        "decoded": {
+          "version": 1,
+          "id": 8952,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "measured",
+                "这笔报销",
+                "截至发话的提交总次数",
+                2,
+                "次"
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 155,
+        "original_speed_seconds": 137.94,
+        "sha256": "5a43a172b5666453b632fb2fc38357026fc455653f5fc2546211d770074de72c"
+      },
+      "content_trials": {
+        "only-attitude": {
+          "decoded": {
+            "version": 1,
+            "id": 114138652,
+            "kind": "ack",
+            "fields": {
+              "context": 8952,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "measured",
+                    "这笔报销",
+                    "截至发话的提交总次数",
+                    2,
+                    "次"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 112,
+          "original_speed_seconds": 71.94,
+          "sha256": "4485a2e78643aac8fd99b1f126655475dec6567e02e0f5da3e0d42dd23e6d444"
+        },
+        "content-confirmed": {
+          "decoded": {
+            "version": 1,
+            "id": 1767073238,
+            "kind": "ack",
+            "fields": {
+              "context": 8952,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "content:0"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 60,
+          "original_speed_seconds": 27.06,
+          "sha256": "b13c43d10cca35589c78f923729693b6e562bd773266ff1f3cf1b7bc8b7922f6"
+        }
+      }
+    },
+    {
+      "id": "05-07",
+      "text": "我怀疑昨晚的告警是误报。",
+      "agreement": {
+        "scope": "昨晚依双方发话时区确定。",
+        "holder": "本句说话者",
+        "stance": "suspicion",
+        "content": [
+          "and",
+          [
+            "instance_of",
+            "昨晚的这次告警",
+            "误报"
+          ],
+          [
+            "during",
+            "昨晚的这次告警",
+            "相对于本次发话的昨晚"
+          ]
+        ],
+        "record": "昨晚告警的怀疑记录",
+        "utterance": null
+      },
+      "primary": {
+        "decoded": {
+          "version": 1,
+          "id": 8906,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "assert",
+              "claim": [
+                "and",
+                [
+                  "instance_of",
+                  "昨晚告警的怀疑记录",
+                  "倾向怀疑所引命题为真的状态"
+                ],
+                [
+                  "agent_of",
+                  "本句说话者",
+                  "昨晚告警的怀疑记录"
+                ],
+                [
+                  "describes",
+                  "昨晚告警的怀疑记录",
+                  "awlp-quote/1:[\"and\",[\"instance_of\",\"昨晚的这次告警\",\"误报\"],[\"during\",\"昨晚的这次告警\",\"相对于本次发话的昨晚\"]]"
+                ],
+                [
+                  "uncertain_about",
+                  "本句说话者",
+                  "awlp-quote/1:[\"and\",[\"instance_of\",\"昨晚的这次告警\",\"误报\"],[\"during\",\"昨晚的这次告警\",\"相对于本次发话的昨晚\"]]"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 592,
+        "original_speed_seconds": 298.98,
+        "sha256": "be47fb4e68915256670be2852e0b974e74ef3d332b951f03daaba47ef926f786"
+      },
+      "domains": {},
+      "assertion_receipt": {
+        "decoded": {
+          "version": 1,
+          "id": 3794243617,
+          "kind": "ack",
+          "fields": {
+            "context": 8906,
+            "value": {
+              "act": "assert"
+            },
+            "state": "received"
+          }
+        },
+        "canonical_packet_bytes": 45,
+        "original_speed_seconds": 40.26,
+        "sha256": "0208ec40f650af8bd90f04fafa5de697736677881ad6fad8c21d37df21f7eb87"
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 8907,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "instance_of",
+                  "昨晚告警的怀疑记录",
+                  "倾向怀疑所引命题为真的状态"
+                ],
+                [
+                  "agent_of",
+                  "本句说话者",
+                  "昨晚告警的怀疑记录"
+                ],
+                [
+                  "describes",
+                  "昨晚告警的怀疑记录",
+                  "awlp-quote/1:[\"and\",[\"instance_of\",\"昨晚的这次告警\",\"误报\"],[\"during\",\"昨晚的这次告警\",\"相对于本次发话的昨晚\"]]"
+                ],
+                [
+                  "uncertain_about",
+                  "本句说话者",
+                  "awlp-quote/1:[\"and\",[\"instance_of\",\"昨晚的这次告警\",\"误报\"],[\"during\",\"昨晚的这次告警\",\"相对于本次发话的昨晚\"]]"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 587,
+        "original_speed_seconds": 298.98,
+        "sha256": "895926d304dc01051ded540190b587cc1a34af1a749869609f02c63925480fc1"
+      },
+      "trials": {
+        "explicit-attitude": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "instance_of",
+                "昨晚告警的怀疑记录",
+                "倾向怀疑所引命题为真的状态"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "agent_of",
+                "本句说话者",
+                "昨晚告警的怀疑记录"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "describes",
+                "昨晚告警的怀疑记录",
+                "awlp-quote/1:[\"and\",[\"instance_of\",\"昨晚的这次告警\",\"误报\"],[\"during\",\"昨晚的这次告警\",\"相对于本次发话的昨晚\"]]"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "uncertain_about",
+                "本句说话者",
+                "awlp-quote/1:[\"and\",[\"instance_of\",\"昨晚的这次告警\",\"误报\"],[\"during\",\"昨晚的这次告警\",\"相对于本次发话的昨晚\"]]"
+              ]
+            }
+          ],
+          "decision": "true",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 3557192956,
+              "kind": "ack",
+              "fields": {
+                "context": 8907,
+                "state": "true",
+                "value": {
+                  "state": "true",
+                  "support": [
+                    "fact:0",
+                    "fact:1",
+                    "fact:2",
+                    "fact:3"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 78,
+            "original_speed_seconds": 37.62,
+            "sha256": "464fc03816ef084f97cf55b8bcd2eb53173c9da2e3f2d29a7c2566689b873ac7"
+          }
+        },
+        "attitude-disputed": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "instance_of",
+                "昨晚告警的怀疑记录",
+                "倾向怀疑所引命题为真的状态"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "agent_of",
+                "本句说话者",
+                "昨晚告警的怀疑记录"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "describes",
+                "昨晚告警的怀疑记录",
+                "awlp-quote/1:[\"and\",[\"instance_of\",\"昨晚的这次告警\",\"误报\"],[\"during\",\"昨晚的这次告警\",\"相对于本次发话的昨晚\"]]"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "uncertain_about",
+                "本句说话者",
+                "awlp-quote/1:[\"and\",[\"instance_of\",\"昨晚的这次告警\",\"误报\"],[\"during\",\"昨晚的这次告警\",\"相对于本次发话的昨晚\"]]"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "not",
+                [
+                  "uncertain_about",
+                  "本句说话者",
+                  "awlp-quote/1:[\"and\",[\"instance_of\",\"昨晚的这次告警\",\"误报\"],[\"during\",\"昨晚的这次告警\",\"相对于本次发话的昨晚\"]]"
+                ]
+              ]
+            }
+          ],
+          "decision": "both",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 61594114,
+              "kind": "ack",
+              "fields": {
+                "context": 8907,
+                "state": "both",
+                "value": {
+                  "state": "both",
+                  "support": [
+                    "fact:0",
+                    "fact:1",
+                    "fact:2",
+                    "fact:3"
+                  ],
+                  "refute": [
+                    "fact:4"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 93,
+            "original_speed_seconds": 42.9,
+            "sha256": "0e3c0442c34adcd1de143874bcb51e1e8193c28c6c7532c0db50d990dbffc756"
+          }
+        },
+        "explicitly-denied": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "instance_of",
+                "昨晚告警的怀疑记录",
+                "倾向怀疑所引命题为真的状态"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "agent_of",
+                "本句说话者",
+                "昨晚告警的怀疑记录"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "describes",
+                "昨晚告警的怀疑记录",
+                "awlp-quote/1:[\"and\",[\"instance_of\",\"昨晚的这次告警\",\"误报\"],[\"during\",\"昨晚的这次告警\",\"相对于本次发话的昨晚\"]]"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "not",
+                [
+                  "uncertain_about",
+                  "本句说话者",
+                  "awlp-quote/1:[\"and\",[\"instance_of\",\"昨晚的这次告警\",\"误报\"],[\"during\",\"昨晚的这次告警\",\"相对于本次发话的昨晚\"]]"
+                ]
+              ]
+            }
+          ],
+          "decision": "false",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 90742789,
+              "kind": "ack",
+              "fields": {
+                "context": 8907,
+                "state": "false",
+                "value": {
+                  "state": "false",
+                  "refute": [
+                    "fact:3"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 58,
+            "original_speed_seconds": 24.42,
+            "sha256": "167098a121513fb0d8bb7d3ad0ee3384165705b319c6b121917d02e400e2124c"
+          }
+        },
+        "no-record": {
+          "receiver_facts": [],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 3231109313,
+              "kind": "ack",
+              "fields": {
+                "context": 8907,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "昨晚告警的怀疑记录"
+                    ],
+                    [
+                      "describes",
+                      "昨晚告警的怀疑记录",
+                      "awlp-quote/1:[\"and\",[\"instance_of\",\"昨晚的这次告警\",\"误报\"],[\"during\",\"昨晚的这次告警\",\"相对于本次发话的昨晚\"]]"
+                    ],
+                    [
+                      "instance_of",
+                      "昨晚告警的怀疑记录",
+                      "倾向怀疑所引命题为真的状态"
+                    ],
+                    [
+                      "uncertain_about",
+                      "本句说话者",
+                      "awlp-quote/1:[\"and\",[\"instance_of\",\"昨晚的这次告警\",\"误报\"],[\"during\",\"昨晚的这次告警\",\"相对于本次发话的昨晚\"]]"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 539,
+            "original_speed_seconds": 235.62,
+            "sha256": "0a5eacf35087ff05607bcbeeed29cea215d2b9c7b562cc80370f9a43405ff10f"
+          }
+        },
+        "different-holder": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "instance_of",
+                "昨晚告警的怀疑记录",
+                "倾向怀疑所引命题为真的状态"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "agent_of",
+                "另一个人",
+                "昨晚告警的怀疑记录"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "describes",
+                "昨晚告警的怀疑记录",
+                "awlp-quote/1:[\"and\",[\"instance_of\",\"昨晚的这次告警\",\"误报\"],[\"during\",\"昨晚的这次告警\",\"相对于本次发话的昨晚\"]]"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "uncertain_about",
+                "另一个人",
+                "awlp-quote/1:[\"and\",[\"instance_of\",\"昨晚的这次告警\",\"误报\"],[\"during\",\"昨晚的这次告警\",\"相对于本次发话的昨晚\"]]"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 2907473473,
+              "kind": "ack",
+              "fields": {
+                "context": 8907,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "昨晚告警的怀疑记录"
+                    ],
+                    [
+                      "uncertain_about",
+                      "本句说话者",
+                      "awlp-quote/1:[\"and\",[\"instance_of\",\"昨晚的这次告警\",\"误报\"],[\"during\",\"昨晚的这次告警\",\"相对于本次发话的昨晚\"]]"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 279,
+            "original_speed_seconds": 177.54,
+            "sha256": "cb7deb15bbea4a73268336dfd7266372a4ce4a6023465b14436a8c290d16295c"
+          }
+        },
+        "different-proposition": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "instance_of",
+                "昨晚告警的怀疑记录",
+                "倾向怀疑所引命题为真的状态"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "agent_of",
+                "本句说话者",
+                "昨晚告警的怀疑记录"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "describes",
+                "昨晚告警的怀疑记录",
+                "awlp-quote/1:[\"not\",[\"and\",[\"instance_of\",\"昨晚的这次告警\",\"误报\"],[\"during\",\"昨晚的这次告警\",\"相对于本次发话的昨晚\"]]]"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "uncertain_about",
+                "本句说话者",
+                "awlp-quote/1:[\"not\",[\"and\",[\"instance_of\",\"昨晚的这次告警\",\"误报\"],[\"during\",\"昨晚的这次告警\",\"相对于本次发话的昨晚\"]]]"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 3616081777,
+              "kind": "ack",
+              "fields": {
+                "context": 8907,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "describes",
+                      "昨晚告警的怀疑记录",
+                      "awlp-quote/1:[\"and\",[\"instance_of\",\"昨晚的这次告警\",\"误报\"],[\"during\",\"昨晚的这次告警\",\"相对于本次发话的昨晚\"]]"
+                    ],
+                    [
+                      "uncertain_about",
+                      "本句说话者",
+                      "awlp-quote/1:[\"and\",[\"instance_of\",\"昨晚的这次告警\",\"误报\"],[\"during\",\"昨晚的这次告警\",\"相对于本次发话的昨晚\"]]"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 403,
+            "original_speed_seconds": 182.82,
+            "sha256": "e21496fbc7d138271ccb5fee6178997b42cac381e585656fc575f8e1afb5c100"
+          }
+        },
+        "only-content-confirmed": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "instance_of",
+                "昨晚的这次告警",
+                "误报"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "during",
+                "昨晚的这次告警",
+                "相对于本次发话的昨晚"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 3452659724,
+              "kind": "ack",
+              "fields": {
+                "context": 8907,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "昨晚告警的怀疑记录"
+                    ],
+                    [
+                      "describes",
+                      "昨晚告警的怀疑记录",
+                      "awlp-quote/1:[\"and\",[\"instance_of\",\"昨晚的这次告警\",\"误报\"],[\"during\",\"昨晚的这次告警\",\"相对于本次发话的昨晚\"]]"
+                    ],
+                    [
+                      "instance_of",
+                      "昨晚告警的怀疑记录",
+                      "倾向怀疑所引命题为真的状态"
+                    ],
+                    [
+                      "uncertain_about",
+                      "本句说话者",
+                      "awlp-quote/1:[\"and\",[\"instance_of\",\"昨晚的这次告警\",\"误报\"],[\"during\",\"昨晚的这次告警\",\"相对于本次发话的昨晚\"]]"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 539,
+            "original_speed_seconds": 235.62,
+            "sha256": "1bdd6acf07f29129a2607561568e2e160912f58782c55dd056948be3b259c618"
+          }
+        },
+        "attitude-with-contrary-world-evidence": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "instance_of",
+                "昨晚告警的怀疑记录",
+                "倾向怀疑所引命题为真的状态"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "agent_of",
+                "本句说话者",
+                "昨晚告警的怀疑记录"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "describes",
+                "昨晚告警的怀疑记录",
+                "awlp-quote/1:[\"and\",[\"instance_of\",\"昨晚的这次告警\",\"误报\"],[\"during\",\"昨晚的这次告警\",\"相对于本次发话的昨晚\"]]"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "uncertain_about",
+                "本句说话者",
+                "awlp-quote/1:[\"and\",[\"instance_of\",\"昨晚的这次告警\",\"误报\"],[\"during\",\"昨晚的这次告警\",\"相对于本次发话的昨晚\"]]"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "not",
+                [
+                  "instance_of",
+                  "昨晚的这次告警",
+                  "误报"
+                ]
+              ]
+            }
+          ],
+          "decision": "true",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 375441468,
+              "kind": "ack",
+              "fields": {
+                "context": 8907,
+                "state": "true",
+                "value": {
+                  "state": "true",
+                  "support": [
+                    "fact:0",
+                    "fact:1",
+                    "fact:2",
+                    "fact:3"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 78,
+            "original_speed_seconds": 37.62,
+            "sha256": "2fb3d96e9bc7f5cab6a713dd92d61180a64f66027a11c052166c483981baed2d"
+          }
+        },
+        "unqualified-current-belief": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "believes",
+                "本句说话者",
+                "awlp-quote/1:[\"and\",[\"instance_of\",\"昨晚的这次告警\",\"误报\"],[\"during\",\"昨晚的这次告警\",\"相对于本次发话的昨晚\"]]"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 2533347394,
+              "kind": "ack",
+              "fields": {
+                "context": 8907,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "昨晚告警的怀疑记录"
+                    ],
+                    [
+                      "describes",
+                      "昨晚告警的怀疑记录",
+                      "awlp-quote/1:[\"and\",[\"instance_of\",\"昨晚的这次告警\",\"误报\"],[\"during\",\"昨晚的这次告警\",\"相对于本次发话的昨晚\"]]"
+                    ],
+                    [
+                      "instance_of",
+                      "昨晚告警的怀疑记录",
+                      "倾向怀疑所引命题为真的状态"
+                    ],
+                    [
+                      "uncertain_about",
+                      "本句说话者",
+                      "awlp-quote/1:[\"and\",[\"instance_of\",\"昨晚的这次告警\",\"误报\"],[\"during\",\"昨晚的这次告警\",\"相对于本次发话的昨晚\"]]"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 539,
+            "original_speed_seconds": 235.62,
+            "sha256": "27984247576728d7ef36edd4ec21f633e2e144094f1848d83d7e97b279ae6c5f"
+          }
+        },
+        "generic-uncertainty": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "uncertain_about",
+                "本句说话者",
+                "awlp-quote/1:[\"and\",[\"instance_of\",\"昨晚的这次告警\",\"误报\"],[\"during\",\"昨晚的这次告警\",\"相对于本次发话的昨晚\"]]"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 1659198452,
+              "kind": "ack",
+              "fields": {
+                "context": 8907,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "昨晚告警的怀疑记录"
+                    ],
+                    [
+                      "describes",
+                      "昨晚告警的怀疑记录",
+                      "awlp-quote/1:[\"and\",[\"instance_of\",\"昨晚的这次告警\",\"误报\"],[\"during\",\"昨晚的这次告警\",\"相对于本次发话的昨晚\"]]"
+                    ],
+                    [
+                      "instance_of",
+                      "昨晚告警的怀疑记录",
+                      "倾向怀疑所引命题为真的状态"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 367,
+            "original_speed_seconds": 214.5,
+            "sha256": "788d6f533f1149b84d03821943b5636b4d84f8de3d1f1c0ad4ec03eb653701ce"
+          }
+        }
+      },
+      "recovered_attitude": {
+        "holder": "本句说话者",
+        "content": [
+          "and",
+          [
+            "instance_of",
+            "昨晚的这次告警",
+            "误报"
+          ],
+          [
+            "during",
+            "昨晚的这次告警",
+            "相对于本次发话的昨晚"
+          ]
+        ],
+        "stance": "suspicion",
+        "record": "昨晚告警的怀疑记录",
+        "utterance": null
+      },
+      "content_query": {
+        "decoded": {
+          "version": 1,
+          "id": 8953,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "instance_of",
+                  "昨晚的这次告警",
+                  "误报"
+                ],
+                [
+                  "during",
+                  "昨晚的这次告警",
+                  "相对于本次发话的昨晚"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 204,
+        "original_speed_seconds": 169.62,
+        "sha256": "9a00eab40d36924492992442d79d37da5185b6f6c6c215155d5416946f29357a"
+      },
+      "content_trials": {
+        "only-attitude": {
+          "decoded": {
+            "version": 1,
+            "id": 1299469554,
+            "kind": "ack",
+            "fields": {
+              "context": 8953,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "during",
+                    "昨晚的这次告警",
+                    "相对于本次发话的昨晚"
+                  ],
+                  [
+                    "instance_of",
+                    "昨晚的这次告警",
+                    "误报"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 156,
+          "original_speed_seconds": 98.34,
+          "sha256": "4c78eb2c72075079c69d7918681fbd49c947c57dabef0c249d396c5ea371740d"
+        },
+        "content-confirmed": {
+          "decoded": {
+            "version": 1,
+            "id": 3953670530,
+            "kind": "ack",
+            "fields": {
+              "context": 8953,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "content:0",
+                  "content:1"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 70,
+          "original_speed_seconds": 34.98,
+          "sha256": "9ac1d186ad084ed04663b2bee5f1579dc706ecbb0c7fce3501a2efc3de30e922"
+        }
+      }
+    },
+    {
+      "id": "06-07",
+      "text": "我认为这两个峰来自同一种物质。",
+      "agreement": {
+        "scope": "两峰指这次采样中指定的两条峰记录。",
+        "holder": "本句说话者",
+        "stance": "belief",
+        "content": [
+          "exists.open",
+          "?substance",
+          [
+            "instance_of",
+            "?substance",
+            "物质类别"
+          ],
+          [
+            "and",
+            [
+              "source_of",
+              "?substance",
+              "所指峰甲"
+            ],
+            [
+              "source_of",
+              "?substance",
+              "所指峰乙"
+            ]
+          ]
+        ],
+        "record": null,
+        "utterance": null
+      },
+      "primary": {
+        "decoded": {
+          "version": 1,
+          "id": 8908,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "assert",
+              "claim": [
+                "believes",
+                "本句说话者",
+                "awlp-quote/1:[\"exists.open\",\"?substance\",[\"instance_of\",\"?substance\",\"物质类别\"],[\"and\",[\"source_of\",\"?substance\",\"所指峰甲\"],[\"source_of\",\"?substance\",\"所指峰乙\"]]]"
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 306,
+        "original_speed_seconds": 211.86,
+        "sha256": "9dae810bfb0bf1179e9e3730a0d8fa109e25c04ab4d3daf8b46319622af94660"
+      },
+      "domains": {},
+      "assertion_receipt": {
+        "decoded": {
+          "version": 1,
+          "id": 2838926305,
+          "kind": "ack",
+          "fields": {
+            "context": 8908,
+            "value": {
+              "act": "assert"
+            },
+            "state": "received"
+          }
+        },
+        "canonical_packet_bytes": 45,
+        "original_speed_seconds": 40.26,
+        "sha256": "0bd1a3629616dafd6f7e0fff731cdcf67fb8e5e373528c163b1c5a8c0607362f"
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 8909,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "believes",
+                "本句说话者",
+                "awlp-quote/1:[\"exists.open\",\"?substance\",[\"instance_of\",\"?substance\",\"物质类别\"],[\"and\",[\"source_of\",\"?substance\",\"所指峰甲\"],[\"source_of\",\"?substance\",\"所指峰乙\"]]]"
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 301,
+        "original_speed_seconds": 206.58,
+        "sha256": "2cd8a00f6afd597a2f5c9d65c6b5bfa348139a6f433172e25d992d8d3e2d29a4"
+      },
+      "trials": {
+        "explicit-attitude": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "believes",
+                "本句说话者",
+                "awlp-quote/1:[\"exists.open\",\"?substance\",[\"instance_of\",\"?substance\",\"物质类别\"],[\"and\",[\"source_of\",\"?substance\",\"所指峰甲\"],[\"source_of\",\"?substance\",\"所指峰乙\"]]]"
+              ]
+            }
+          ],
+          "decision": "true",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 1820612622,
+              "kind": "ack",
+              "fields": {
+                "context": 8909,
+                "state": "true",
+                "value": {
+                  "state": "true",
+                  "support": [
+                    "fact:0"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 57,
+            "original_speed_seconds": 24.42,
+            "sha256": "bd474c60c4703ebeb205c556486e86564077163fe908049f7fba3e9aac006a68"
+          }
+        },
+        "attitude-disputed": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "believes",
+                "本句说话者",
+                "awlp-quote/1:[\"exists.open\",\"?substance\",[\"instance_of\",\"?substance\",\"物质类别\"],[\"and\",[\"source_of\",\"?substance\",\"所指峰甲\"],[\"source_of\",\"?substance\",\"所指峰乙\"]]]"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "not",
+                [
+                  "believes",
+                  "本句说话者",
+                  "awlp-quote/1:[\"exists.open\",\"?substance\",[\"instance_of\",\"?substance\",\"物质类别\"],[\"and\",[\"source_of\",\"?substance\",\"所指峰甲\"],[\"source_of\",\"?substance\",\"所指峰乙\"]]]"
+                ]
+              ]
+            }
+          ],
+          "decision": "both",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 556237056,
+              "kind": "ack",
+              "fields": {
+                "context": 8909,
+                "state": "both",
+                "value": {
+                  "state": "both",
+                  "support": [
+                    "fact:0"
+                  ],
+                  "refute": [
+                    "fact:1"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 72,
+            "original_speed_seconds": 32.34,
+            "sha256": "d13085030a2204475f4a8cc96e7d939c359ff059ae7b447923840e3cc16f2986"
+          }
+        },
+        "explicitly-denied": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "not",
+                [
+                  "believes",
+                  "本句说话者",
+                  "awlp-quote/1:[\"exists.open\",\"?substance\",[\"instance_of\",\"?substance\",\"物质类别\"],[\"and\",[\"source_of\",\"?substance\",\"所指峰甲\"],[\"source_of\",\"?substance\",\"所指峰乙\"]]]"
+                ]
+              ]
+            }
+          ],
+          "decision": "false",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 4269497284,
+              "kind": "ack",
+              "fields": {
+                "context": 8909,
+                "state": "false",
+                "value": {
+                  "state": "false",
+                  "refute": [
+                    "fact:0"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 58,
+            "original_speed_seconds": 24.42,
+            "sha256": "ef6a1a1012e08c829457e146b3f7b1c55a30b58a121f78c7cac9596d03ac0099"
+          }
+        },
+        "no-record": {
+          "receiver_facts": [],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 4153520288,
+              "kind": "ack",
+              "fields": {
+                "context": 8909,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "believes",
+                      "本句说话者",
+                      "awlp-quote/1:[\"exists.open\",\"?substance\",[\"instance_of\",\"?substance\",\"物质类别\"],[\"and\",[\"source_of\",\"?substance\",\"所指峰甲\"],[\"source_of\",\"?substance\",\"所指峰乙\"]]]"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 258,
+            "original_speed_seconds": 137.94,
+            "sha256": "8fb9e87628bff0e75f410c30a7d4d100b2554573c0b36e1c158c8475d5ea3ba5"
+          }
+        },
+        "different-holder": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "believes",
+                "另一个人",
+                "awlp-quote/1:[\"exists.open\",\"?substance\",[\"instance_of\",\"?substance\",\"物质类别\"],[\"and\",[\"source_of\",\"?substance\",\"所指峰甲\"],[\"source_of\",\"?substance\",\"所指峰乙\"]]]"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 307506588,
+              "kind": "ack",
+              "fields": {
+                "context": 8909,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "believes",
+                      "本句说话者",
+                      "awlp-quote/1:[\"exists.open\",\"?substance\",[\"instance_of\",\"?substance\",\"物质类别\"],[\"and\",[\"source_of\",\"?substance\",\"所指峰甲\"],[\"source_of\",\"?substance\",\"所指峰乙\"]]]"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 258,
+            "original_speed_seconds": 137.94,
+            "sha256": "80eddfa95dab45ba441aec93b9bac43a671e4b479c062c18e51ab6d4e646b8d5"
+          }
+        },
+        "different-proposition": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "believes",
+                "本句说话者",
+                "awlp-quote/1:[\"not\",[\"exists.open\",\"?substance\",[\"instance_of\",\"?substance\",\"物质类别\"],[\"and\",[\"source_of\",\"?substance\",\"所指峰甲\"],[\"source_of\",\"?substance\",\"所指峰乙\"]]]]"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 1113295686,
+              "kind": "ack",
+              "fields": {
+                "context": 8909,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "believes",
+                      "本句说话者",
+                      "awlp-quote/1:[\"exists.open\",\"?substance\",[\"instance_of\",\"?substance\",\"物质类别\"],[\"and\",[\"source_of\",\"?substance\",\"所指峰甲\"],[\"source_of\",\"?substance\",\"所指峰乙\"]]]"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 258,
+            "original_speed_seconds": 137.94,
+            "sha256": "9d405f5d2b9ef52500acc20f1d3fcd0ab3346922d4e8c13ce991f1ba2d301c29"
+          }
+        },
+        "only-content-confirmed": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "instance_of",
+                "示例物质的类别",
+                "物质类别"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "source_of",
+                "示例物质的类别",
+                "所指峰甲"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "source_of",
+                "示例物质的类别",
+                "所指峰乙"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 1592754434,
+              "kind": "ack",
+              "fields": {
+                "context": 8909,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "believes",
+                      "本句说话者",
+                      "awlp-quote/1:[\"exists.open\",\"?substance\",[\"instance_of\",\"?substance\",\"物质类别\"],[\"and\",[\"source_of\",\"?substance\",\"所指峰甲\"],[\"source_of\",\"?substance\",\"所指峰乙\"]]]"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 258,
+            "original_speed_seconds": 137.94,
+            "sha256": "b0bcbab70c7e5295d533cd4a22224800612bbd36096fcece8571b4d9aab95f3c"
+          }
+        },
+        "attitude-with-contrary-world-evidence": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "believes",
+                "本句说话者",
+                "awlp-quote/1:[\"exists.open\",\"?substance\",[\"instance_of\",\"?substance\",\"物质类别\"],[\"and\",[\"source_of\",\"?substance\",\"所指峰甲\"],[\"source_of\",\"?substance\",\"所指峰乙\"]]]"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "not",
+                [
+                  "instance_of",
+                  "示例物质的类别",
+                  "物质类别"
+                ]
+              ]
+            }
+          ],
+          "decision": "true",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 638471570,
+              "kind": "ack",
+              "fields": {
+                "context": 8909,
+                "state": "true",
+                "value": {
+                  "state": "true",
+                  "support": [
+                    "fact:0"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 57,
+            "original_speed_seconds": 24.42,
+            "sha256": "c65a39a29bafedf9c3411a686987ea7aeaed25227808b41ce796fdc5ebaa3fab"
+          }
+        }
+      },
+      "recovered_attitude": {
+        "holder": "本句说话者",
+        "content": [
+          "exists.open",
+          "?substance",
+          [
+            "instance_of",
+            "?substance",
+            "物质类别"
+          ],
+          [
+            "and",
+            [
+              "source_of",
+              "?substance",
+              "所指峰甲"
+            ],
+            [
+              "source_of",
+              "?substance",
+              "所指峰乙"
+            ]
+          ]
+        ],
+        "stance": "belief",
+        "record": null,
+        "utterance": null
+      },
+      "content_query": {
+        "decoded": {
+          "version": 1,
+          "id": 8954,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "exists.open",
+                "?substance",
+                [
+                  "instance_of",
+                  "?substance",
+                  "物质类别"
+                ],
+                [
+                  "and",
+                  [
+                    "source_of",
+                    "?substance",
+                    "所指峰甲"
+                  ],
+                  [
+                    "source_of",
+                    "?substance",
+                    "所指峰乙"
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 232,
+        "original_speed_seconds": 161.7,
+        "sha256": "e8c3f7b8730d616139854de33b6f44f8ee9c5779392356109bb32bc899dd387c"
+      },
+      "content_trials": {
+        "only-attitude": {
+          "decoded": {
+            "version": 1,
+            "id": 1604615087,
+            "kind": "ack",
+            "fields": {
+              "context": 8954,
+              "state": "unknown",
+              "value": {
+                "state": "unknown"
+              }
+            }
+          },
+          "canonical_packet_bytes": 47,
+          "original_speed_seconds": 13.86,
+          "sha256": "f1a188b0cf560503499a89db04e9643cf73d9fb151ac1dc093c2c829c205d042"
+        },
+        "content-confirmed": {
+          "decoded": {
+            "version": 1,
+            "id": 669274184,
+            "kind": "ack",
+            "fields": {
+              "context": 8954,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "content:0",
+                  "content:1",
+                  "content:2"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 80,
+          "original_speed_seconds": 37.62,
+          "sha256": "d0b4ee30de4c27f6cee3f4a58d604ff8853cb095d96f88cd061ac24e94650ced"
+        }
+      }
+    },
+    {
+      "id": "08-07",
+      "text": "我以为大家都理解了分数约分。",
+      "agreement": {
+        "scope": "双方已确认大家是甲、乙两人，理解按约定的约分掌握标准判断。",
+        "holder": "本句说话者",
+        "stance": "prior-belief",
+        "content": [
+          "and",
+          [
+            "learned",
+            "参与者甲",
+            "分数约分的理解与操作"
+          ],
+          [
+            "learned",
+            "参与者乙",
+            "分数约分的理解与操作"
+          ]
+        ],
+        "record": "当时的约分判断",
+        "utterance": "本次发话"
+      },
+      "primary": {
+        "decoded": {
+          "version": 1,
+          "id": 8910,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "assert",
+              "claim": [
+                "and",
+                [
+                  "instance_of",
+                  "当时的约分判断",
+                  "曾持有所引命题的信念"
+                ],
+                [
+                  "agent_of",
+                  "本句说话者",
+                  "当时的约分判断"
+                ],
+                [
+                  "describes",
+                  "当时的约分判断",
+                  "awlp-quote/1:[\"and\",[\"learned\",\"参与者甲\",\"分数约分的理解与操作\"],[\"learned\",\"参与者乙\",\"分数约分的理解与操作\"]]"
+                ],
+                [
+                  "happens",
+                  "当时的约分判断"
+                ],
+                [
+                  "before",
+                  "当时的约分判断",
+                  "本次发话"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 469,
+        "original_speed_seconds": 293.7,
+        "sha256": "edf797ff1f8685c885bd9e8c66b13b583aa6965dc8357fa61bca40920a4b0f04"
+      },
+      "domains": {},
+      "assertion_receipt": {
+        "decoded": {
+          "version": 1,
+          "id": 2212359475,
+          "kind": "ack",
+          "fields": {
+            "context": 8910,
+            "value": {
+              "act": "assert"
+            },
+            "state": "received"
+          }
+        },
+        "canonical_packet_bytes": 45,
+        "original_speed_seconds": 40.26,
+        "sha256": "5149bd9276247c737fc63810184f74d9ef5a7e07acee3a8ae23c57aa19f00161"
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 8911,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "instance_of",
+                  "当时的约分判断",
+                  "曾持有所引命题的信念"
+                ],
+                [
+                  "agent_of",
+                  "本句说话者",
+                  "当时的约分判断"
+                ],
+                [
+                  "describes",
+                  "当时的约分判断",
+                  "awlp-quote/1:[\"and\",[\"learned\",\"参与者甲\",\"分数约分的理解与操作\"],[\"learned\",\"参与者乙\",\"分数约分的理解与操作\"]]"
+                ],
+                [
+                  "happens",
+                  "当时的约分判断"
+                ],
+                [
+                  "before",
+                  "当时的约分判断",
+                  "本次发话"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 464,
+        "original_speed_seconds": 291.06,
+        "sha256": "5a8cfebd4adbf42454c2a43e245da3ec6d0e4d4fc19b7a59b7028c9ab4449107"
+      },
+      "trials": {
+        "explicit-attitude": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "instance_of",
+                "当时的约分判断",
+                "曾持有所引命题的信念"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "agent_of",
+                "本句说话者",
+                "当时的约分判断"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "describes",
+                "当时的约分判断",
+                "awlp-quote/1:[\"and\",[\"learned\",\"参与者甲\",\"分数约分的理解与操作\"],[\"learned\",\"参与者乙\",\"分数约分的理解与操作\"]]"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "happens",
+                "当时的约分判断"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "before",
+                "当时的约分判断",
+                "本次发话"
+              ]
+            }
+          ],
+          "decision": "true",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 3666099988,
+              "kind": "ack",
+              "fields": {
+                "context": 8911,
+                "state": "true",
+                "value": {
+                  "state": "true",
+                  "support": [
+                    "fact:0",
+                    "fact:1",
+                    "fact:2",
+                    "fact:3",
+                    "fact:4"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 85,
+            "original_speed_seconds": 40.26,
+            "sha256": "031d2d4f8422635d1801ff57c36e2319374a0a8aa98ef82fe11c2d0123ae7c69"
+          }
+        },
+        "attitude-disputed": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "instance_of",
+                "当时的约分判断",
+                "曾持有所引命题的信念"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "agent_of",
+                "本句说话者",
+                "当时的约分判断"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "describes",
+                "当时的约分判断",
+                "awlp-quote/1:[\"and\",[\"learned\",\"参与者甲\",\"分数约分的理解与操作\"],[\"learned\",\"参与者乙\",\"分数约分的理解与操作\"]]"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "happens",
+                "当时的约分判断"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "before",
+                "当时的约分判断",
+                "本次发话"
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "not",
+                [
+                  "before",
+                  "当时的约分判断",
+                  "本次发话"
+                ]
+              ]
+            }
+          ],
+          "decision": "both",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 913841656,
+              "kind": "ack",
+              "fields": {
+                "context": 8911,
+                "state": "both",
+                "value": {
+                  "state": "both",
+                  "support": [
+                    "fact:0",
+                    "fact:1",
+                    "fact:2",
+                    "fact:3",
+                    "fact:4"
+                  ],
+                  "refute": [
+                    "fact:5"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 100,
+            "original_speed_seconds": 42.9,
+            "sha256": "40098499dfff6ece4de1e4cdad8bef50afbce5bae2567911ccc8203fd77cf815"
+          }
+        },
+        "explicitly-denied": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "instance_of",
+                "当时的约分判断",
+                "曾持有所引命题的信念"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "agent_of",
+                "本句说话者",
+                "当时的约分判断"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "describes",
+                "当时的约分判断",
+                "awlp-quote/1:[\"and\",[\"learned\",\"参与者甲\",\"分数约分的理解与操作\"],[\"learned\",\"参与者乙\",\"分数约分的理解与操作\"]]"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "happens",
+                "当时的约分判断"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "not",
+                [
+                  "before",
+                  "当时的约分判断",
+                  "本次发话"
+                ]
+              ]
+            }
+          ],
+          "decision": "false",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 755544625,
+              "kind": "ack",
+              "fields": {
+                "context": 8911,
+                "state": "false",
+                "value": {
+                  "state": "false",
+                  "refute": [
+                    "fact:4"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 58,
+            "original_speed_seconds": 24.42,
+            "sha256": "b76726c9d6a07a5fa4798f8a10875f3458cbda80ceaa939f085c58697a13d7d3"
+          }
+        },
+        "no-record": {
+          "receiver_facts": [],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 113412117,
+              "kind": "ack",
+              "fields": {
+                "context": 8911,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "当时的约分判断"
+                    ],
+                    [
+                      "before",
+                      "当时的约分判断",
+                      "本次发话"
+                    ],
+                    [
+                      "describes",
+                      "当时的约分判断",
+                      "awlp-quote/1:[\"and\",[\"learned\",\"参与者甲\",\"分数约分的理解与操作\"],[\"learned\",\"参与者乙\",\"分数约分的理解与操作\"]]"
+                    ],
+                    [
+                      "happens",
+                      "当时的约分判断"
+                    ],
+                    [
+                      "instance_of",
+                      "当时的约分判断",
+                      "曾持有所引命题的信念"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 416,
+            "original_speed_seconds": 222.42,
+            "sha256": "52d0c85843df571e0acfc1d5961ccc232fe6dc8d3046fcc84e640e67891f4900"
+          }
+        },
+        "different-holder": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "instance_of",
+                "当时的约分判断",
+                "曾持有所引命题的信念"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "agent_of",
+                "另一个人",
+                "当时的约分判断"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "describes",
+                "当时的约分判断",
+                "awlp-quote/1:[\"and\",[\"learned\",\"参与者甲\",\"分数约分的理解与操作\"],[\"learned\",\"参与者乙\",\"分数约分的理解与操作\"]]"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "happens",
+                "当时的约分判断"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "before",
+                "当时的约分判断",
+                "本次发话"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 2416034943,
+              "kind": "ack",
+              "fields": {
+                "context": 8911,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "当时的约分判断"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 101,
+            "original_speed_seconds": 61.38,
+            "sha256": "b5fb7f7d7607cc141e80ccc5055b3ac9aa890d5cdded4a2c58570525be60838b"
+          }
+        },
+        "different-proposition": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "instance_of",
+                "当时的约分判断",
+                "曾持有所引命题的信念"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "agent_of",
+                "本句说话者",
+                "当时的约分判断"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "describes",
+                "当时的约分判断",
+                "awlp-quote/1:[\"not\",[\"and\",[\"learned\",\"参与者甲\",\"分数约分的理解与操作\"],[\"learned\",\"参与者乙\",\"分数约分的理解与操作\"]]]"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "happens",
+                "当时的约分判断"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "before",
+                "当时的约分判断",
+                "本次发话"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 1205360548,
+              "kind": "ack",
+              "fields": {
+                "context": 8911,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "describes",
+                      "当时的约分判断",
+                      "awlp-quote/1:[\"and\",[\"learned\",\"参与者甲\",\"分数约分的理解与操作\"],[\"learned\",\"参与者乙\",\"分数约分的理解与操作\"]]"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 228,
+            "original_speed_seconds": 130.02,
+            "sha256": "b4d9563e2273df931ef59c46ef34b8d60b604ae0a2ff770c6fcf062ee8464b90"
+          }
+        },
+        "only-content-confirmed": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "learned",
+                "参与者甲",
+                "分数约分的理解与操作"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "learned",
+                "参与者乙",
+                "分数约分的理解与操作"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 2514944968,
+              "kind": "ack",
+              "fields": {
+                "context": 8911,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "当时的约分判断"
+                    ],
+                    [
+                      "before",
+                      "当时的约分判断",
+                      "本次发话"
+                    ],
+                    [
+                      "describes",
+                      "当时的约分判断",
+                      "awlp-quote/1:[\"and\",[\"learned\",\"参与者甲\",\"分数约分的理解与操作\"],[\"learned\",\"参与者乙\",\"分数约分的理解与操作\"]]"
+                    ],
+                    [
+                      "happens",
+                      "当时的约分判断"
+                    ],
+                    [
+                      "instance_of",
+                      "当时的约分判断",
+                      "曾持有所引命题的信念"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 416,
+            "original_speed_seconds": 222.42,
+            "sha256": "129b4677975efcec461d7c67a126797f3a3a61171649fabe62b8d4d31a69c2ef"
+          }
+        },
+        "attitude-with-contrary-world-evidence": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "instance_of",
+                "当时的约分判断",
+                "曾持有所引命题的信念"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "agent_of",
+                "本句说话者",
+                "当时的约分判断"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "describes",
+                "当时的约分判断",
+                "awlp-quote/1:[\"and\",[\"learned\",\"参与者甲\",\"分数约分的理解与操作\"],[\"learned\",\"参与者乙\",\"分数约分的理解与操作\"]]"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "happens",
+                "当时的约分判断"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "before",
+                "当时的约分判断",
+                "本次发话"
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "not",
+                [
+                  "learned",
+                  "参与者甲",
+                  "分数约分的理解与操作"
+                ]
+              ]
+            }
+          ],
+          "decision": "true",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 2416515040,
+              "kind": "ack",
+              "fields": {
+                "context": 8911,
+                "state": "true",
+                "value": {
+                  "state": "true",
+                  "support": [
+                    "fact:0",
+                    "fact:1",
+                    "fact:2",
+                    "fact:3",
+                    "fact:4"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 85,
+            "original_speed_seconds": 40.26,
+            "sha256": "d57f55b685970b52ec1cee66efe282ecf53653bb8380c9f63ba4b95e943b1385"
+          }
+        },
+        "unqualified-current-belief": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "believes",
+                "本句说话者",
+                "awlp-quote/1:[\"and\",[\"learned\",\"参与者甲\",\"分数约分的理解与操作\"],[\"learned\",\"参与者乙\",\"分数约分的理解与操作\"]]"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 2953878889,
+              "kind": "ack",
+              "fields": {
+                "context": 8911,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "本句说话者",
+                      "当时的约分判断"
+                    ],
+                    [
+                      "before",
+                      "当时的约分判断",
+                      "本次发话"
+                    ],
+                    [
+                      "describes",
+                      "当时的约分判断",
+                      "awlp-quote/1:[\"and\",[\"learned\",\"参与者甲\",\"分数约分的理解与操作\"],[\"learned\",\"参与者乙\",\"分数约分的理解与操作\"]]"
+                    ],
+                    [
+                      "happens",
+                      "当时的约分判断"
+                    ],
+                    [
+                      "instance_of",
+                      "当时的约分判断",
+                      "曾持有所引命题的信念"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 416,
+            "original_speed_seconds": 222.42,
+            "sha256": "4a1e4de621817d6ba1bc4e068fca3a5e94b5ce6ea694aa8c4e4ceb868b8db79f"
+          }
+        },
+        "different-reference-utterance": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "instance_of",
+                "当时的约分判断",
+                "曾持有所引命题的信念"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "agent_of",
+                "本句说话者",
+                "当时的约分判断"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "describes",
+                "当时的约分判断",
+                "awlp-quote/1:[\"and\",[\"learned\",\"参与者甲\",\"分数约分的理解与操作\"],[\"learned\",\"参与者乙\",\"分数约分的理解与操作\"]]"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "happens",
+                "当时的约分判断"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "before",
+                "当时的约分判断",
+                "另一次发话"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 2779839052,
+              "kind": "ack",
+              "fields": {
+                "context": 8911,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "before",
+                      "当时的约分判断",
+                      "本次发话"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 96,
+            "original_speed_seconds": 50.82,
+            "sha256": "b695ba0c3499aa6b8de8c0cd8c3a5a6c85aa28a2da6f9bebbc97cf521cf467a4"
+          }
+        }
+      },
+      "recovered_attitude": {
+        "holder": "本句说话者",
+        "content": [
+          "and",
+          [
+            "learned",
+            "参与者甲",
+            "分数约分的理解与操作"
+          ],
+          [
+            "learned",
+            "参与者乙",
+            "分数约分的理解与操作"
+          ]
+        ],
+        "stance": "prior-belief",
+        "record": "当时的约分判断",
+        "utterance": "本次发话"
+      },
+      "content_query": {
+        "decoded": {
+          "version": 1,
+          "id": 8955,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "learned",
+                  "参与者甲",
+                  "分数约分的理解与操作"
+                ],
+                [
+                  "learned",
+                  "参与者乙",
+                  "分数约分的理解与操作"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 207,
+        "original_speed_seconds": 151.14,
+        "sha256": "f2e827c521d7016141c80b6799022567cfc581dc5deff609ad715d74925cdf0f"
+      },
+      "content_trials": {
+        "only-attitude": {
+          "decoded": {
+            "version": 1,
+            "id": 2963694432,
+            "kind": "ack",
+            "fields": {
+              "context": 8955,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "learned",
+                    "参与者乙",
+                    "分数约分的理解与操作"
+                  ],
+                  [
+                    "learned",
+                    "参与者甲",
+                    "分数约分的理解与操作"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 159,
+          "original_speed_seconds": 79.86,
+          "sha256": "fbe5bf67988b2d18efea5d6b1f206ead16b190b86b517e4ee053e8d20e61b96b"
+        },
+        "content-confirmed": {
+          "decoded": {
+            "version": 1,
+            "id": 2111014065,
+            "kind": "ack",
+            "fields": {
+              "context": 8955,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "content:0",
+                  "content:1"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 70,
+          "original_speed_seconds": 34.98,
+          "sha256": "3c759321297f61e7e48ab38e15d8169adcd6e6c460eaaf0b09887f3d121f2324"
+        }
+      }
+    },
+    {
+      "id": "09-07",
+      "text": "我认为这条规定也适用于实习生。",
+      "agreement": {
+        "scope": "前文已有适用群体，这句把实习生加入所认为适用的范围。",
+        "holder": "本句说话者",
+        "stance": "belief",
+        "content": [
+          "valid_for",
+          "这条规定",
+          "在当前事项中适用于实习生"
+        ],
+        "record": null,
+        "utterance": null
+      },
+      "primary": {
+        "decoded": {
+          "version": 1,
+          "id": 8912,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "assert",
+              "claim": [
+                "believes",
+                "本句说话者",
+                "awlp-quote/1:[\"valid_for\",\"这条规定\",\"在当前事项中适用于实习生\"]"
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 209,
+        "original_speed_seconds": 185.46,
+        "sha256": "07336a158e25c32b1b21c50ea7466349ea30f9a57767aac5895adc304a8b4c8d"
+      },
+      "domains": {},
+      "assertion_receipt": {
+        "decoded": {
+          "version": 1,
+          "id": 1051016604,
+          "kind": "ack",
+          "fields": {
+            "context": 8912,
+            "value": {
+              "act": "assert"
+            },
+            "state": "received"
+          }
+        },
+        "canonical_packet_bytes": 45,
+        "original_speed_seconds": 40.26,
+        "sha256": "40827a60a1e5a2942fa69c72a1e3f60405fcc97da36bbe112ac0fada6bfd171b"
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 8913,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "believes",
+                "本句说话者",
+                "awlp-quote/1:[\"valid_for\",\"这条规定\",\"在当前事项中适用于实习生\"]"
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 204,
+        "original_speed_seconds": 180.18,
+        "sha256": "d6b011fac3cfefd3b949d8489debaf47f66200a64854581ee8e77339053d3afc"
+      },
+      "trials": {
+        "explicit-attitude": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "believes",
+                "本句说话者",
+                "awlp-quote/1:[\"valid_for\",\"这条规定\",\"在当前事项中适用于实习生\"]"
+              ]
+            }
+          ],
+          "decision": "true",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 4233830668,
+              "kind": "ack",
+              "fields": {
+                "context": 8913,
+                "state": "true",
+                "value": {
+                  "state": "true",
+                  "support": [
+                    "fact:0"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 57,
+            "original_speed_seconds": 24.42,
+            "sha256": "72362ff7b48072003e52960db3e9961b785e7f74c3b38956e898b0db238f0252"
+          }
+        },
+        "attitude-disputed": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "believes",
+                "本句说话者",
+                "awlp-quote/1:[\"valid_for\",\"这条规定\",\"在当前事项中适用于实习生\"]"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "not",
+                [
+                  "believes",
+                  "本句说话者",
+                  "awlp-quote/1:[\"valid_for\",\"这条规定\",\"在当前事项中适用于实习生\"]"
+                ]
+              ]
+            }
+          ],
+          "decision": "both",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 2257308230,
+              "kind": "ack",
+              "fields": {
+                "context": 8913,
+                "state": "both",
+                "value": {
+                  "state": "both",
+                  "support": [
+                    "fact:0"
+                  ],
+                  "refute": [
+                    "fact:1"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 72,
+            "original_speed_seconds": 32.34,
+            "sha256": "1826d61e1134c62d3d5d82d7a0820dd71ed3b9cfa86c440ef472a177a5e45b29"
+          }
+        },
+        "explicitly-denied": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "not",
+                [
+                  "believes",
+                  "本句说话者",
+                  "awlp-quote/1:[\"valid_for\",\"这条规定\",\"在当前事项中适用于实习生\"]"
+                ]
+              ]
+            }
+          ],
+          "decision": "false",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 997450820,
+              "kind": "ack",
+              "fields": {
+                "context": 8913,
+                "state": "false",
+                "value": {
+                  "state": "false",
+                  "refute": [
+                    "fact:0"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 58,
+            "original_speed_seconds": 24.42,
+            "sha256": "959c12d5f503a32ca2e76ba61adaba196a43b5b4695c87fcb34fbddc60dfd6d9"
+          }
+        },
+        "no-record": {
+          "receiver_facts": [],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 3054056026,
+              "kind": "ack",
+              "fields": {
+                "context": 8913,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "believes",
+                      "本句说话者",
+                      "awlp-quote/1:[\"valid_for\",\"这条规定\",\"在当前事项中适用于实习生\"]"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 161,
+            "original_speed_seconds": 103.62,
+            "sha256": "cd0005f8df9c87b62fe15721ae7f51a0901d7746728d40b7157579d429fa411b"
+          }
+        },
+        "different-holder": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "believes",
+                "另一个人",
+                "awlp-quote/1:[\"valid_for\",\"这条规定\",\"在当前事项中适用于实习生\"]"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 4266083522,
+              "kind": "ack",
+              "fields": {
+                "context": 8913,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "believes",
+                      "本句说话者",
+                      "awlp-quote/1:[\"valid_for\",\"这条规定\",\"在当前事项中适用于实习生\"]"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 161,
+            "original_speed_seconds": 103.62,
+            "sha256": "fe1edfcffad2481ebd9bd93291634dc2984f76c6773d298da5d6be6f48accab7"
+          }
+        },
+        "different-proposition": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "believes",
+                "本句说话者",
+                "awlp-quote/1:[\"not\",[\"valid_for\",\"这条规定\",\"在当前事项中适用于实习生\"]]"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 1852004377,
+              "kind": "ack",
+              "fields": {
+                "context": 8913,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "believes",
+                      "本句说话者",
+                      "awlp-quote/1:[\"valid_for\",\"这条规定\",\"在当前事项中适用于实习生\"]"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 161,
+            "original_speed_seconds": 103.62,
+            "sha256": "fc712f44cdfe55fbe0edf951dc2b8ebe3e060c3fdec913e87aff75f1ec196573"
+          }
+        },
+        "only-content-confirmed": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "valid_for",
+                "这条规定",
+                "在当前事项中适用于实习生"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 1514957256,
+              "kind": "ack",
+              "fields": {
+                "context": 8913,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "believes",
+                      "本句说话者",
+                      "awlp-quote/1:[\"valid_for\",\"这条规定\",\"在当前事项中适用于实习生\"]"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 161,
+            "original_speed_seconds": 103.62,
+            "sha256": "adb08fb3aa67181b959411e6144a7d577106ec5a4bd30c27f3e97899bbfcb29c"
+          }
+        },
+        "attitude-with-contrary-world-evidence": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "believes",
+                "本句说话者",
+                "awlp-quote/1:[\"valid_for\",\"这条规定\",\"在当前事项中适用于实习生\"]"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "not",
+                [
+                  "valid_for",
+                  "这条规定",
+                  "在当前事项中适用于实习生"
+                ]
+              ]
+            }
+          ],
+          "decision": "true",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 2055173604,
+              "kind": "ack",
+              "fields": {
+                "context": 8913,
+                "state": "true",
+                "value": {
+                  "state": "true",
+                  "support": [
+                    "fact:0"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 57,
+            "original_speed_seconds": 24.42,
+            "sha256": "1d00e07dd28eabde62d74369e7f9e010d6e1701a885f34c221d24c0f78a02612"
+          }
+        }
+      },
+      "recovered_attitude": {
+        "holder": "本句说话者",
+        "content": [
+          "valid_for",
+          "这条规定",
+          "在当前事项中适用于实习生"
+        ],
+        "stance": "belief",
+        "record": null,
+        "utterance": null
+      },
+      "content_query": {
+        "decoded": {
+          "version": 1,
+          "id": 8956,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "valid_for",
+                "这条规定",
+                "在当前事项中适用于实习生"
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 158,
+        "original_speed_seconds": 140.58,
+        "sha256": "8c3c885b6611d829fed292da89d761df507124b6a33dde1fc38af770fac0d1a7"
+      },
+      "content_trials": {
+        "only-attitude": {
+          "decoded": {
+            "version": 1,
+            "id": 3636130090,
+            "kind": "ack",
+            "fields": {
+              "context": 8956,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "valid_for",
+                    "这条规定",
+                    "在当前事项中适用于实习生"
+                  ]
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 115,
+          "original_speed_seconds": 71.94,
+          "sha256": "7ce2fb6e7242e72222bb21ee453fd5d2f9e86e5afcd7149ad2a6c5bc6bd3aa1a"
+        },
+        "content-confirmed": {
+          "decoded": {
+            "version": 1,
+            "id": 2681868716,
+            "kind": "ack",
+            "fields": {
+              "context": 8956,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "content:0"
+                ]
+              }
+            }
+          },
+          "canonical_packet_bytes": 60,
+          "original_speed_seconds": 27.06,
+          "sha256": "fc9c8e46ee65a973b949d470571ed07995caa29b17dadb76336cdb6688f00625"
+        }
+      }
+    }
+  ]
+}

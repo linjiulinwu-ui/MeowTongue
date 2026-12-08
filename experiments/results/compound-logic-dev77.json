@@ -1,0 +1,4523 @@
+{
+  "version": "0.2.0.dev77",
+  "date": "2026-12-02",
+  "seed": null,
+  "model": "local AWLP reference engine",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "examples/language/compound_logic_demo.py"
+  ],
+  "semantic_acts": {
+    "new_benchmark_sentences": 6,
+    "repaired_sentences": 8,
+    "evidence_replies": 68
+  },
+  "exchanges": [
+    {
+      "id": "06-20",
+      "text": "剩下那份样本和昨天取的是同一批。",
+      "agreement": {
+        "references": [
+          "剩余样本",
+          "昨取样本"
+        ],
+        "batch_type": "采样批次",
+        "selection": "the second reference was collected on the previous local calendar day"
+      },
+      "primary": {
+        "decoded": {
+          "version": 1,
+          "id": 7702,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "assert",
+              "claim": [
+                "exists.open",
+                "?lot",
+                [
+                  "member_of",
+                  "剩余样本",
+                  "?lot"
+                ],
+                [
+                  "and",
+                  [
+                    "member_of",
+                    "昨取样本",
+                    "?lot"
+                  ],
+                  [
+                    "instance_of",
+                    "?lot",
+                    "采样批次"
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 213,
+        "original_speed_seconds": 172.26,
+        "sha256": "32eb5a876ca8e73f0cbb2b1ebacc2fd7ac8f9ff89fef2f930f5a37a05ec65115"
+      },
+      "domains": {},
+      "assertion_receipt": {
+        "decoded": {
+          "version": 1,
+          "id": 635771702,
+          "kind": "ack",
+          "fields": {
+            "context": 7702,
+            "value": {
+              "act": "assert"
+            },
+            "state": "received"
+          }
+        },
+        "canonical_packet_bytes": 45,
+        "original_speed_seconds": 40.26,
+        "sha256": "3dfec714b1d0bd48dadf12a29cdf5f879fb0e8f6d4287409918c2914b495a312"
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 7703,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "exists.open",
+                "?lot",
+                [
+                  "member_of",
+                  "剩余样本",
+                  "?lot"
+                ],
+                [
+                  "and",
+                  [
+                    "member_of",
+                    "昨取样本",
+                    "?lot"
+                  ],
+                  [
+                    "instance_of",
+                    "?lot",
+                    "采样批次"
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 208,
+        "original_speed_seconds": 164.34,
+        "sha256": "35760934e2502f6727980af8fc08695a764ea5847ae1d09bc0b87b7636aba6cb"
+      },
+      "trials": {
+        "one-batch": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "member_of",
+                "剩余样本",
+                "采样批次甲"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "member_of",
+                "昨取样本",
+                "采样批次甲"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "instance_of",
+                "采样批次甲",
+                "采样批次"
+              ]
+            }
+          ],
+          "decision": "true",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 2680148802,
+              "kind": "ack",
+              "fields": {
+                "context": 7703,
+                "state": "true",
+                "value": {
+                  "state": "true",
+                  "support": [
+                    "fact:0",
+                    "fact:1",
+                    "fact:2"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 71,
+            "original_speed_seconds": 34.98,
+            "sha256": "b1f2dc05a176de21460698e1223391ea62baf4554b6a0c90faf8ed9d40ec70ce"
+          }
+        },
+        "two-batches": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "member_of",
+                "剩余样本",
+                "采样批次甲"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "member_of",
+                "昨取样本",
+                "批次乙"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "instance_of",
+                "采样批次甲",
+                "采样批次"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "instance_of",
+                "批次乙",
+                "采样批次"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 137073551,
+              "kind": "ack",
+              "fields": {
+                "context": 7703,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "member_of",
+                      "昨取样本",
+                      "采样批次甲"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 93,
+            "original_speed_seconds": 53.46,
+            "sha256": "ef53887f571eb4cc6f89aa5da857ed5dc3f7da2852314d691de4f6a4a26bcdae"
+          }
+        },
+        "same-container": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "member_of",
+                "剩余样本",
+                "采样批次甲"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "member_of",
+                "昨取样本",
+                "采样批次甲"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "instance_of",
+                "采样批次甲",
+                "运输箱"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 3438356273,
+              "kind": "ack",
+              "fields": {
+                "context": 7703,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "instance_of",
+                      "采样批次甲",
+                      "采样批次"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 95,
+            "original_speed_seconds": 56.1,
+            "sha256": "0a042678c2df71622791f3239254af950533ee42d4bcefd583c7580c669ac640"
+          }
+        },
+        "wrong-sample": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "member_of",
+                "剩余样本",
+                "采样批次甲"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "member_of",
+                "上周样本",
+                "采样批次甲"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "instance_of",
+                "采样批次甲",
+                "采样批次"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 1593357280,
+              "kind": "ack",
+              "fields": {
+                "context": 7703,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "member_of",
+                      "昨取样本",
+                      "采样批次甲"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 93,
+            "original_speed_seconds": 53.46,
+            "sha256": "51c5d2b878169bbbd47a0ea2994ae21144e9ab063ea598cebdbeff9a6ca3a5b0"
+          }
+        },
+        "contradictory-records": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "member_of",
+                "剩余样本",
+                "采样批次甲"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "member_of",
+                "昨取样本",
+                "采样批次甲"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "instance_of",
+                "采样批次甲",
+                "采样批次"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "not",
+                [
+                  "member_of",
+                  "昨取样本",
+                  "采样批次甲"
+                ]
+              ]
+            }
+          ],
+          "decision": "true",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 3850347296,
+              "kind": "ack",
+              "fields": {
+                "context": 7703,
+                "state": "true",
+                "value": {
+                  "state": "true",
+                  "support": [
+                    "fact:0",
+                    "fact:1",
+                    "fact:2"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 71,
+            "original_speed_seconds": 34.98,
+            "sha256": "dee3b24ccc106d369a1ef3faaa334517778686d51619225e1a4a2e697cdc47e6"
+          }
+        }
+      }
+    },
+    {
+      "id": "11-18",
+      "text": "大浴巾比小浴巾重。",
+      "agreement": {
+        "larger_towel": "大浴巾",
+        "smaller_towel": "小浴巾",
+        "unit": "毫克",
+        "attribute": "质量",
+        "condition": "comparable observations in the same context"
+      },
+      "primary": {
+        "decoded": {
+          "version": 1,
+          "id": 7704,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "assert",
+              "claim": [
+                "exists.open",
+                "?left",
+                [
+                  "measured",
+                  "大浴巾",
+                  "质量",
+                  "?left",
+                  "毫克"
+                ],
+                [
+                  "exists.open",
+                  "?right",
+                  [
+                    "measured",
+                    "小浴巾",
+                    "质量",
+                    "?right",
+                    "毫克"
+                  ],
+                  [
+                    "gt",
+                    "?left",
+                    "?right"
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 238,
+        "original_speed_seconds": 172.26,
+        "sha256": "16d2930829b1deb79e11561102b3c631d31c02f1058c15c1be4df3132a37a819"
+      },
+      "domains": {},
+      "assertion_receipt": {
+        "decoded": {
+          "version": 1,
+          "id": 2530000888,
+          "kind": "ack",
+          "fields": {
+            "context": 7704,
+            "value": {
+              "act": "assert"
+            },
+            "state": "received"
+          }
+        },
+        "canonical_packet_bytes": 45,
+        "original_speed_seconds": 40.26,
+        "sha256": "cd81f522c6317863b03a80feb75d1dba840e01a4e0a2cb3e39d914e4868060bb"
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 7705,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "exists.open",
+                "?left",
+                [
+                  "measured",
+                  "大浴巾",
+                  "质量",
+                  "?left",
+                  "毫克"
+                ],
+                [
+                  "exists.open",
+                  "?right",
+                  [
+                    "measured",
+                    "小浴巾",
+                    "质量",
+                    "?right",
+                    "毫克"
+                  ],
+                  [
+                    "gt",
+                    "?left",
+                    "?right"
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 233,
+        "original_speed_seconds": 164.34,
+        "sha256": "91f1ef111c98a3941e2f333116d0c3dda2ba8100aa631836cccebb6b098f3ae2"
+      },
+      "trials": {
+        "greater-mass": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "measured",
+                "大浴巾",
+                "质量",
+                481000,
+                "毫克"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "measured",
+                "小浴巾",
+                "质量",
+                480000,
+                "毫克"
+              ]
+            }
+          ],
+          "decision": "true",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 1946784747,
+              "kind": "ack",
+              "fields": {
+                "context": 7705,
+                "state": "true",
+                "value": {
+                  "state": "true",
+                  "support": [
+                    "fact:0",
+                    "fact:1"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 64,
+            "original_speed_seconds": 32.34,
+            "sha256": "9befd0b79cb2662c8fd26107e40b12f0042abf959873cf7205f7fe0f830b28a1"
+          }
+        },
+        "equal": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "measured",
+                "大浴巾",
+                "质量",
+                480000,
+                "毫克"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "measured",
+                "小浴巾",
+                "质量",
+                480000,
+                "毫克"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 733305981,
+              "kind": "ack",
+              "fields": {
+                "context": 7705,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown"
+                }
+              }
+            },
+            "canonical_packet_bytes": 47,
+            "original_speed_seconds": 13.86,
+            "sha256": "2e87925239461829a599026b9ce0bc92ced680c14572503ffca8e63f28c9e815"
+          }
+        },
+        "reverse": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "measured",
+                "大浴巾",
+                "质量",
+                479000,
+                "毫克"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "measured",
+                "小浴巾",
+                "质量",
+                480000,
+                "毫克"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 3553811790,
+              "kind": "ack",
+              "fields": {
+                "context": 7705,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown"
+                }
+              }
+            },
+            "canonical_packet_bytes": 47,
+            "original_speed_seconds": 13.86,
+            "sha256": "ebebdc3f38fa2559146b357b8c6a69f8fa965f0f09c05a12ab409a5d175c4cc0"
+          }
+        },
+        "wrong-quantity": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "measured",
+                "大浴巾",
+                "面积",
+                481000,
+                "平方毫米"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "measured",
+                "小浴巾",
+                "质量",
+                480000,
+                "毫克"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 4025206806,
+              "kind": "ack",
+              "fields": {
+                "context": 7705,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown"
+                }
+              }
+            },
+            "canonical_packet_bytes": 47,
+            "original_speed_seconds": 13.86,
+            "sha256": "185813088455e7f83b3fd21ed8b0e1bf20a6e7dce68ee8310894aec0b58ba48e"
+          }
+        },
+        "different-unit": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "measured",
+                "大浴巾",
+                "质量",
+                481,
+                "克"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "measured",
+                "小浴巾",
+                "质量",
+                480000,
+                "毫克"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 1460983796,
+              "kind": "ack",
+              "fields": {
+                "context": 7705,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown"
+                }
+              }
+            },
+            "canonical_packet_bytes": 47,
+            "original_speed_seconds": 13.86,
+            "sha256": "7186bf1e93c1d755708bb4f2a60f0133e3a9b5288627b7d5a758bc16ea854467"
+          }
+        },
+        "other-towel": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "measured",
+                "另一浴巾",
+                "质量",
+                481000,
+                "毫克"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "measured",
+                "小浴巾",
+                "质量",
+                480000,
+                "毫克"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 2682570606,
+              "kind": "ack",
+              "fields": {
+                "context": 7705,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown"
+                }
+              }
+            },
+            "canonical_packet_bytes": 47,
+            "original_speed_seconds": 13.86,
+            "sha256": "99c2d41ab3daaaaa536c04eb6f607c4deee6ac5ed273fd476781f46323664653"
+          }
+        },
+        "missing-right-observation": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "measured",
+                "大浴巾",
+                "质量",
+                481000,
+                "毫克"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 3597311009,
+              "kind": "ack",
+              "fields": {
+                "context": 7705,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown"
+                }
+              }
+            },
+            "canonical_packet_bytes": 47,
+            "original_speed_seconds": 13.86,
+            "sha256": "370c5ac8122e2c99a5f577feb80774c80cf5e804180336be13783fb586834607"
+          }
+        }
+      }
+    },
+    {
+      "id": "04-18",
+      "text": "退款金额少于原付款的一半。",
+      "agreement": {
+        "transaction": "这笔交易",
+        "unit": "人民币分",
+        "amount_basis": "nonnegative original payment and actual refund totals, using separate ledger properties"
+      },
+      "primary": {
+        "decoded": {
+          "version": 1,
+          "id": 7706,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "assert",
+              "claim": [
+                "exists.open",
+                "?paid",
+                [
+                  "measured",
+                  "这笔交易",
+                  "原付款总额",
+                  "?paid",
+                  "人民币分"
+                ],
+                [
+                  "exists.open",
+                  "?back",
+                  [
+                    "measured",
+                    "这笔交易",
+                    "实际退款总额",
+                    "?back",
+                    "人民币分"
+                  ],
+                  [
+                    "and",
+                    [
+                      "ge",
+                      "?paid",
+                      0
+                    ],
+                    [
+                      "ge",
+                      "?back",
+                      0
+                    ],
+                    [
+                      "lt",
+                      "?back",
+                      [
+                        "sub",
+                        "?paid",
+                        "?back"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 312,
+        "original_speed_seconds": 214.5,
+        "sha256": "642bc057e7047b852dc72b44a2c103f1f07afb809a72a7915c687bd0e0bb24a1"
+      },
+      "domains": {},
+      "assertion_receipt": {
+        "decoded": {
+          "version": 1,
+          "id": 2110270075,
+          "kind": "ack",
+          "fields": {
+            "context": 7706,
+            "value": {
+              "act": "assert"
+            },
+            "state": "received"
+          }
+        },
+        "canonical_packet_bytes": 45,
+        "original_speed_seconds": 40.26,
+        "sha256": "fca7395b1024190ab1a8dc2f8e2ce3cf69d1d11b266f4074c64fddcd2715f01c"
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 7707,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "exists.open",
+                "?paid",
+                [
+                  "measured",
+                  "这笔交易",
+                  "原付款总额",
+                  "?paid",
+                  "人民币分"
+                ],
+                [
+                  "exists.open",
+                  "?back",
+                  [
+                    "measured",
+                    "这笔交易",
+                    "实际退款总额",
+                    "?back",
+                    "人民币分"
+                  ],
+                  [
+                    "and",
+                    [
+                      "ge",
+                      "?paid",
+                      0
+                    ],
+                    [
+                      "ge",
+                      "?back",
+                      0
+                    ],
+                    [
+                      "lt",
+                      "?back",
+                      [
+                        "sub",
+                        "?paid",
+                        "?back"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 307,
+        "original_speed_seconds": 206.58,
+        "sha256": "d73645e1f19a17c924e926c06e3f0a5fc278299060858ed2bfb0ad7521f7927a"
+      },
+      "trials": {
+        "odd-total-below-half": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "measured",
+                "这笔交易",
+                "原付款总额",
+                99,
+                "人民币分"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "measured",
+                "这笔交易",
+                "实际退款总额",
+                49,
+                "人民币分"
+              ]
+            }
+          ],
+          "decision": "true",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 3828484454,
+              "kind": "ack",
+              "fields": {
+                "context": 7707,
+                "state": "true",
+                "value": {
+                  "state": "true",
+                  "support": [
+                    "fact:0",
+                    "fact:1"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 64,
+            "original_speed_seconds": 32.34,
+            "sha256": "ec87998de553d63dd157cbf4749c6132ac37b09b52867e9030b7c68b629420c0"
+          }
+        },
+        "exact-half": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "measured",
+                "这笔交易",
+                "原付款总额",
+                98,
+                "人民币分"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "measured",
+                "这笔交易",
+                "实际退款总额",
+                49,
+                "人民币分"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 1558788280,
+              "kind": "ack",
+              "fields": {
+                "context": 7707,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown"
+                }
+              }
+            },
+            "canonical_packet_bytes": 47,
+            "original_speed_seconds": 13.86,
+            "sha256": "d4fd3bb48cb9e62c924fad658596a2bb2d925c877c4ea3a998c829c78143e737"
+          }
+        },
+        "above-half": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "measured",
+                "这笔交易",
+                "原付款总额",
+                97,
+                "人民币分"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "measured",
+                "这笔交易",
+                "实际退款总额",
+                49,
+                "人民币分"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 2741597221,
+              "kind": "ack",
+              "fields": {
+                "context": 7707,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown"
+                }
+              }
+            },
+            "canonical_packet_bytes": 47,
+            "original_speed_seconds": 13.86,
+            "sha256": "165b450f1534027c02469fbd26e77cdaff661ef68f62c12a6d03f0b193e86688"
+          }
+        },
+        "different-transaction": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "measured",
+                "其他交易",
+                "原付款总额",
+                99,
+                "人民币分"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "measured",
+                "这笔交易",
+                "实际退款总额",
+                49,
+                "人民币分"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 868844693,
+              "kind": "ack",
+              "fields": {
+                "context": 7707,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown"
+                }
+              }
+            },
+            "canonical_packet_bytes": 47,
+            "original_speed_seconds": 13.86,
+            "sha256": "508d64253efa3ad9de4dc5de8d9d78551fa83b63c47941d2bf1a969ab1a28c63"
+          }
+        },
+        "different-currency": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "measured",
+                "这笔交易",
+                "原付款总额",
+                99,
+                "美元分"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "measured",
+                "这笔交易",
+                "实际退款总额",
+                49,
+                "人民币分"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 4117818135,
+              "kind": "ack",
+              "fields": {
+                "context": 7707,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown"
+                }
+              }
+            },
+            "canonical_packet_bytes": 47,
+            "original_speed_seconds": 13.86,
+            "sha256": "8b9ace80d38f6c313919ff9560c3db9142c205cdf20ab91a39e5a3ffd97638ec"
+          }
+        },
+        "integer-limit": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "measured",
+                "这笔交易",
+                "原付款总额",
+                9223372036854775807,
+                "人民币分"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "measured",
+                "这笔交易",
+                "实际退款总额",
+                4611686018427387904,
+                "人民币分"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 2110918400,
+              "kind": "ack",
+              "fields": {
+                "context": 7707,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown"
+                }
+              }
+            },
+            "canonical_packet_bytes": 47,
+            "original_speed_seconds": 13.86,
+            "sha256": "edef4190f5d9f0f7a374ef7076c91137d7240787b56ece01128dca42dd1c4655"
+          }
+        },
+        "invalid-negative-refund": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "measured",
+                "这笔交易",
+                "原付款总额",
+                99,
+                "人民币分"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "measured",
+                "这笔交易",
+                "实际退款总额",
+                -1,
+                "人民币分"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 1215142934,
+              "kind": "ack",
+              "fields": {
+                "context": 7707,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown"
+                }
+              }
+            },
+            "canonical_packet_bytes": 47,
+            "original_speed_seconds": 13.86,
+            "sha256": "e4a81274b1b39486db1c8e69a0c77e1ff31a2cbd263b0518252f8692674fcf05"
+          }
+        },
+        "installment-is-not-the-total": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "measured",
+                "这笔交易",
+                "原付款总额",
+                100,
+                "人民币分"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "measured",
+                "这笔交易",
+                "实际退款总额",
+                60,
+                "人民币分"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "refunded",
+                "这笔交易",
+                20,
+                "人民币分"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 3718804030,
+              "kind": "ack",
+              "fields": {
+                "context": 7707,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown"
+                }
+              }
+            },
+            "canonical_packet_bytes": 47,
+            "original_speed_seconds": 13.86,
+            "sha256": "73c35f23e46e2971132069116c5582966b407ce398e401227a5d39d6f5ea3f7c"
+          }
+        }
+      }
+    },
+    {
+      "id": "01-20",
+      "text": "他把那张表交给她了。",
+      "agreement": {
+        "courier": "上述交付者",
+        "item": "那张表",
+        "recipient": "上述接收者"
+      },
+      "primary": {
+        "decoded": {
+          "version": 1,
+          "id": 7708,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "assert",
+              "claim": [
+                "deliver",
+                "上述交付者",
+                "那张表",
+                "上述接收者"
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 152,
+        "original_speed_seconds": 135.3,
+        "sha256": "71b4b3084f259f2a18028a066960869f19ec5d4e2b5351ba4d1f18476a22c8c5"
+      },
+      "domains": {},
+      "assertion_receipt": {
+        "decoded": {
+          "version": 1,
+          "id": 933815025,
+          "kind": "ack",
+          "fields": {
+            "context": 7708,
+            "value": {
+              "act": "assert"
+            },
+            "state": "received"
+          }
+        },
+        "canonical_packet_bytes": 45,
+        "original_speed_seconds": 40.26,
+        "sha256": "ac3d9aa9c422ef817ea8bc0da8ac96665c6a6e2dba7488ccb2bd38f7aa927523"
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 7709,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "deliver",
+                "上述交付者",
+                "那张表",
+                "上述接收者"
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 147,
+        "original_speed_seconds": 130.02,
+        "sha256": "a309d88ac558c71713d4404cb3315ec517f4134be42c184dd99f521e7ff82beb"
+      },
+      "trials": {
+        "delivered": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "deliver",
+                "上述交付者",
+                "那张表",
+                "上述接收者"
+              ]
+            }
+          ],
+          "decision": "true",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 2292041876,
+              "kind": "ack",
+              "fields": {
+                "context": 7709,
+                "state": "true",
+                "value": {
+                  "state": "true",
+                  "support": [
+                    "fact:0"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 57,
+            "original_speed_seconds": 24.42,
+            "sha256": "fe4a8a6547fff60b9989df0597e2be7dd73924074c7adf6edbc34a2adc53e37a"
+          }
+        },
+        "other-recipient": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "deliver",
+                "上述交付者",
+                "那张表",
+                "另一人"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 1256607364,
+              "kind": "ack",
+              "fields": {
+                "context": 7709,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "deliver",
+                      "上述交付者",
+                      "那张表",
+                      "上述接收者"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 104,
+            "original_speed_seconds": 56.1,
+            "sha256": "574f648d11ea859e8659db9de48f98a297ceeabcd68312e17531495b3509056e"
+          }
+        },
+        "different-item": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "deliver",
+                "上述交付者",
+                "另一张表",
+                "上述接收者"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 505167793,
+              "kind": "ack",
+              "fields": {
+                "context": 7709,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "deliver",
+                      "上述交付者",
+                      "那张表",
+                      "上述接收者"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 104,
+            "original_speed_seconds": 56.1,
+            "sha256": "d9ad66219dd0d6a90bd4f81dcbeb00d15de08d75cb79b5ff61a837854a70b713"
+          }
+        },
+        "received-without-courier": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "received",
+                "上述接收者",
+                "那张表"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 2077989630,
+              "kind": "ack",
+              "fields": {
+                "context": 7709,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "deliver",
+                      "上述交付者",
+                      "那张表",
+                      "上述接收者"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 104,
+            "original_speed_seconds": 56.1,
+            "sha256": "eb6ac455ae47a626ad4b42ba498d840b694cd82b786dec4d7b7d469bd5c88cb0"
+          }
+        },
+        "reverse": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "deliver",
+                "上述接收者",
+                "那张表",
+                "上述交付者"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 4062460533,
+              "kind": "ack",
+              "fields": {
+                "context": 7709,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "deliver",
+                      "上述交付者",
+                      "那张表",
+                      "上述接收者"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 104,
+            "original_speed_seconds": 56.1,
+            "sha256": "4802e46bee054d0c0300f5b34d5728b5989ad3fbd54be827b35d209c16e50b59"
+          }
+        },
+        "explicit-refutation": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "not",
+                [
+                  "deliver",
+                  "上述交付者",
+                  "那张表",
+                  "上述接收者"
+                ]
+              ]
+            }
+          ],
+          "decision": "false",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 3050084233,
+              "kind": "ack",
+              "fields": {
+                "context": 7709,
+                "state": "false",
+                "value": {
+                  "state": "false",
+                  "refute": [
+                    "fact:0"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 58,
+            "original_speed_seconds": 24.42,
+            "sha256": "1ee87a2743dba81fdf96b58188e50ccb1ba6f68557c9a089b6bfb1c1697c3443"
+          }
+        },
+        "conflicting-observations": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "deliver",
+                "上述交付者",
+                "那张表",
+                "上述接收者"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "not",
+                [
+                  "deliver",
+                  "上述交付者",
+                  "那张表",
+                  "上述接收者"
+                ]
+              ]
+            }
+          ],
+          "decision": "both",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 3006525497,
+              "kind": "ack",
+              "fields": {
+                "context": 7709,
+                "state": "both",
+                "value": {
+                  "state": "both",
+                  "support": [
+                    "fact:0"
+                  ],
+                  "refute": [
+                    "fact:1"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 72,
+            "original_speed_seconds": 32.34,
+            "sha256": "0e10ea8053134d734b2ac1b891646dce6c91f9ce5639d0e449ec290d7d7bc0bd"
+          }
+        }
+      }
+    },
+    {
+      "id": "12-20",
+      "text": "他在她离开后也走了。",
+      "agreement": {
+        "earlier": "她先前离开",
+        "later": "他实际离开",
+        "action_sense": "oewn-02013448-v"
+      },
+      "primary": {
+        "decoded": {
+          "version": 1,
+          "id": 7710,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "assert",
+              "claim": [
+                "and",
+                [
+                  "happens",
+                  "她先前离开"
+                ],
+                [
+                  "happens",
+                  "他实际离开"
+                ],
+                [
+                  "instance_of",
+                  "她先前离开",
+                  "oewn-02013448-v"
+                ],
+                [
+                  "instance_of",
+                  "他实际离开",
+                  "oewn-02013448-v"
+                ],
+                [
+                  "agent_of",
+                  "她",
+                  "她先前离开"
+                ],
+                [
+                  "agent_of",
+                  "他",
+                  "他实际离开"
+                ],
+                [
+                  "before",
+                  "她先前离开",
+                  "他实际离开"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 346,
+        "original_speed_seconds": 198.66,
+        "sha256": "1f53fdb1bc1a2edd238787697267e2fc8f4897fd2cbb5ab5257a335e0497a2a0"
+      },
+      "domains": {},
+      "assertion_receipt": {
+        "decoded": {
+          "version": 1,
+          "id": 2024962430,
+          "kind": "ack",
+          "fields": {
+            "context": 7710,
+            "value": {
+              "act": "assert"
+            },
+            "state": "received"
+          }
+        },
+        "canonical_packet_bytes": 45,
+        "original_speed_seconds": 40.26,
+        "sha256": "1d4c6d34f418352787f6740dded29a3e7e1a141d0b5f76f2fc26ec93243ce811"
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 7711,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "happens",
+                  "她先前离开"
+                ],
+                [
+                  "happens",
+                  "他实际离开"
+                ],
+                [
+                  "instance_of",
+                  "她先前离开",
+                  "oewn-02013448-v"
+                ],
+                [
+                  "instance_of",
+                  "他实际离开",
+                  "oewn-02013448-v"
+                ],
+                [
+                  "agent_of",
+                  "她",
+                  "她先前离开"
+                ],
+                [
+                  "agent_of",
+                  "他",
+                  "他实际离开"
+                ],
+                [
+                  "before",
+                  "她先前离开",
+                  "他实际离开"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 341,
+        "original_speed_seconds": 190.74,
+        "sha256": "704f8e81f5ab6038be3136992708ad11c200233b2aedcc4d91bbe0971f50132a"
+      },
+      "trials": {
+        "two-actual-departures": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "happens",
+                "她先前离开"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "happens",
+                "他实际离开"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "instance_of",
+                "她先前离开",
+                "oewn-02013448-v"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "instance_of",
+                "他实际离开",
+                "oewn-02013448-v"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "agent_of",
+                "她",
+                "她先前离开"
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "agent_of",
+                "他",
+                "他实际离开"
+              ]
+            },
+            {
+              "id": "fact:6",
+              "literal": [
+                "before",
+                "她先前离开",
+                "他实际离开"
+              ]
+            }
+          ],
+          "decision": "true",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 2434961510,
+              "kind": "ack",
+              "fields": {
+                "context": 7711,
+                "state": "true",
+                "value": {
+                  "state": "true",
+                  "support": [
+                    "fact:0",
+                    "fact:1",
+                    "fact:2",
+                    "fact:3",
+                    "fact:4",
+                    "fact:5",
+                    "fact:6"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 99,
+            "original_speed_seconds": 45.54,
+            "sha256": "eca47012183d678f9536c0785ebcfe0b7b490299f10bc4b87205ba755da0c66c"
+          }
+        },
+        "reversed": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "happens",
+                "她先前离开"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "happens",
+                "他实际离开"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "instance_of",
+                "她先前离开",
+                "oewn-02013448-v"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "instance_of",
+                "他实际离开",
+                "oewn-02013448-v"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "agent_of",
+                "她",
+                "她先前离开"
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "agent_of",
+                "他",
+                "他实际离开"
+              ]
+            },
+            {
+              "id": "fact:6",
+              "literal": [
+                "before",
+                "他实际离开",
+                "她先前离开"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 3596508566,
+              "kind": "ack",
+              "fields": {
+                "context": 7711,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "before",
+                      "她先前离开",
+                      "他实际离开"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 93,
+            "original_speed_seconds": 48.18,
+            "sha256": "aefb5400d1ed175c6c516e5c9e305a976cb496626756ee933ba08f1092ff35cf"
+          }
+        },
+        "planned": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "instance_of",
+                "她先前离开",
+                "oewn-02013448-v"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "他实际离开",
+                "oewn-02013448-v"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "agent_of",
+                "她",
+                "她先前离开"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "agent_of",
+                "他",
+                "他实际离开"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "scheduled_for",
+                "她先前离开",
+                10
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "scheduled_for",
+                "他实际离开",
+                20
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 1610974109,
+              "kind": "ack",
+              "fields": {
+                "context": 7711,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "before",
+                      "她先前离开",
+                      "他实际离开"
+                    ],
+                    [
+                      "happens",
+                      "他实际离开"
+                    ],
+                    [
+                      "happens",
+                      "她先前离开"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 143,
+            "original_speed_seconds": 66.66,
+            "sha256": "5f8caf9df39915d4b7cd3294da6bd04be4701425aa0ed80d567e607e52cdaa54"
+          }
+        },
+        "wrong-later-kind": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "happens",
+                "她先前离开"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "happens",
+                "他实际离开"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "agent_of",
+                "她",
+                "她先前离开"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "agent_of",
+                "他",
+                "他实际离开"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "instance_of",
+                "她先前离开",
+                "oewn-02013448-v"
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "instance_of",
+                "他实际离开",
+                "留在原地"
+              ]
+            },
+            {
+              "id": "fact:6",
+              "literal": [
+                "before",
+                "她先前离开",
+                "他实际离开"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 3475337551,
+              "kind": "ack",
+              "fields": {
+                "context": 7711,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "instance_of",
+                      "他实际离开",
+                      "oewn-02013448-v"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 98,
+            "original_speed_seconds": 50.82,
+            "sha256": "d37e4f5df8f2b432b1409d981c38bb4ea76d73a8cf66bda432b17067abf14826"
+          }
+        },
+        "wrong-later-actor": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "happens",
+                "她先前离开"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "happens",
+                "他实际离开"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "instance_of",
+                "她先前离开",
+                "oewn-02013448-v"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "instance_of",
+                "他实际离开",
+                "oewn-02013448-v"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "agent_of",
+                "她",
+                "她先前离开"
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "agent_of",
+                "旁人",
+                "他实际离开"
+              ]
+            },
+            {
+              "id": "fact:6",
+              "literal": [
+                "before",
+                "她先前离开",
+                "他实际离开"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 2656391073,
+              "kind": "ack",
+              "fields": {
+                "context": 7711,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "agent_of",
+                      "他",
+                      "他实际离开"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 83,
+            "original_speed_seconds": 45.54,
+            "sha256": "acc09479cb31c75f48ce4683547bbffd216fbd90aa6ee9df68904c7c03c45737"
+          }
+        },
+        "explicit-denial-of-order": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "happens",
+                "她先前离开"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "happens",
+                "他实际离开"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "instance_of",
+                "她先前离开",
+                "oewn-02013448-v"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "instance_of",
+                "他实际离开",
+                "oewn-02013448-v"
+              ]
+            },
+            {
+              "id": "fact:4",
+              "literal": [
+                "agent_of",
+                "她",
+                "她先前离开"
+              ]
+            },
+            {
+              "id": "fact:5",
+              "literal": [
+                "agent_of",
+                "他",
+                "他实际离开"
+              ]
+            },
+            {
+              "id": "fact:6",
+              "literal": [
+                "not",
+                [
+                  "before",
+                  "她先前离开",
+                  "他实际离开"
+                ]
+              ]
+            }
+          ],
+          "decision": "false",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 1252837942,
+              "kind": "ack",
+              "fields": {
+                "context": 7711,
+                "state": "false",
+                "value": {
+                  "state": "false",
+                  "refute": [
+                    "fact:6"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 58,
+            "original_speed_seconds": 24.42,
+            "sha256": "7163c18c25681398b24d61fa60f7b99acb675d6f1cacfdbe405e713f27191f27"
+          }
+        }
+      }
+    },
+    {
+      "id": "06-10",
+      "text": "测量误差低于百分之一吗？",
+      "agreement": {
+        "measurement": "所指测量",
+        "attribute": "相对测量误差幅值",
+        "unit": "ppm",
+        "bound": 10000,
+        "minimum": 0,
+        "representation": "error magnitude expressed exactly on a shared integer ppm scale"
+      },
+      "primary": {
+        "decoded": {
+          "version": 1,
+          "id": 7712,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "or",
+                [
+                  "and",
+                  [
+                    "eq",
+                    "?side",
+                    "below"
+                  ],
+                  [
+                    "exists.open",
+                    "?amount",
+                    [
+                      "measured",
+                      "所指测量",
+                      "相对测量误差幅值",
+                      "?amount",
+                      "ppm"
+                    ],
+                    [
+                      "and",
+                      [
+                        "ge",
+                        "?amount",
+                        0
+                      ],
+                      [
+                        "lt",
+                        "?amount",
+                        10000
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "and",
+                  [
+                    "eq",
+                    "?side",
+                    "at_or_above"
+                  ],
+                  [
+                    "exists.open",
+                    "?amount",
+                    [
+                      "measured",
+                      "所指测量",
+                      "相对测量误差幅值",
+                      "?amount",
+                      "ppm"
+                    ],
+                    [
+                      "and",
+                      [
+                        "ge",
+                        "?amount",
+                        0
+                      ],
+                      [
+                        "ge",
+                        "?amount",
+                        10000
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "bind": {
+                "?side": "comparison_sides"
+              }
+            },
+            "x-awlp-domains": "ea6fc56bfcd77201c1aead2cc1ae23cf",
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 455,
+        "original_speed_seconds": 264.66,
+        "sha256": "14252b25be964ece92983b52e654aa482eddb0af27d3c8ce45caaec85f3fab76"
+      },
+      "domains": {
+        "comparison_sides": [
+          "below",
+          "at_or_above"
+        ]
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 7712,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "or",
+                [
+                  "and",
+                  [
+                    "eq",
+                    "?side",
+                    "below"
+                  ],
+                  [
+                    "exists.open",
+                    "?amount",
+                    [
+                      "measured",
+                      "所指测量",
+                      "相对测量误差幅值",
+                      "?amount",
+                      "ppm"
+                    ],
+                    [
+                      "and",
+                      [
+                        "ge",
+                        "?amount",
+                        0
+                      ],
+                      [
+                        "lt",
+                        "?amount",
+                        10000
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "and",
+                  [
+                    "eq",
+                    "?side",
+                    "at_or_above"
+                  ],
+                  [
+                    "exists.open",
+                    "?amount",
+                    [
+                      "measured",
+                      "所指测量",
+                      "相对测量误差幅值",
+                      "?amount",
+                      "ppm"
+                    ],
+                    [
+                      "and",
+                      [
+                        "ge",
+                        "?amount",
+                        0
+                      ],
+                      [
+                        "ge",
+                        "?amount",
+                        10000
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "bind": {
+                "?side": "comparison_sides"
+              }
+            },
+            "x-awlp-domains": "ea6fc56bfcd77201c1aead2cc1ae23cf",
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 455,
+        "original_speed_seconds": 264.66,
+        "sha256": "14252b25be964ece92983b52e654aa482eddb0af27d3c8ce45caaec85f3fab76"
+      },
+      "trials": {
+        "below": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "measured",
+                "所指测量",
+                "相对测量误差幅值",
+                9999,
+                "ppm"
+              ]
+            }
+          ],
+          "decision": "true",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 4239591520,
+              "kind": "ack",
+              "fields": {
+                "context": 7712,
+                "state": "bindings",
+                "value": {
+                  "rows": [
+                    {
+                      "state": "true",
+                      "support": [
+                        "fact:0"
+                      ],
+                      "bind": {
+                        "?side": "below"
+                      }
+                    },
+                    {
+                      "state": "unknown",
+                      "bind": {
+                        "?side": "at_or_above"
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 125,
+            "original_speed_seconds": 50.82,
+            "sha256": "b16a0e285ed83cc5aa9d2df7115e5eec969a831ae0c16660dc606599eed58b5c"
+          }
+        },
+        "equal": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "measured",
+                "所指测量",
+                "相对测量误差幅值",
+                10000,
+                "ppm"
+              ]
+            }
+          ],
+          "decision": "false",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 4260590214,
+              "kind": "ack",
+              "fields": {
+                "context": 7712,
+                "state": "bindings",
+                "value": {
+                  "rows": [
+                    {
+                      "state": "unknown",
+                      "bind": {
+                        "?side": "below"
+                      }
+                    },
+                    {
+                      "state": "true",
+                      "support": [
+                        "fact:0"
+                      ],
+                      "bind": {
+                        "?side": "at_or_above"
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 125,
+            "original_speed_seconds": 50.82,
+            "sha256": "590228586edca61392a5441814168a2cef1ce1e2967959a8a5e0e1ef890d7ca6"
+          }
+        },
+        "above": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "measured",
+                "所指测量",
+                "相对测量误差幅值",
+                10001,
+                "ppm"
+              ]
+            }
+          ],
+          "decision": "false",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 1231614133,
+              "kind": "ack",
+              "fields": {
+                "context": 7712,
+                "state": "bindings",
+                "value": {
+                  "rows": [
+                    {
+                      "state": "unknown",
+                      "bind": {
+                        "?side": "below"
+                      }
+                    },
+                    {
+                      "state": "true",
+                      "support": [
+                        "fact:0"
+                      ],
+                      "bind": {
+                        "?side": "at_or_above"
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 125,
+            "original_speed_seconds": 50.82,
+            "sha256": "acf9ae44a4234e44a349f5850340ad4ef36c6035346e474d98e9115251074cb7"
+          }
+        },
+        "conflicting-measurements": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "measured",
+                "所指测量",
+                "相对测量误差幅值",
+                9999,
+                "ppm"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "measured",
+                "所指测量",
+                "相对测量误差幅值",
+                10001,
+                "ppm"
+              ]
+            }
+          ],
+          "decision": "both",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 452044212,
+              "kind": "ack",
+              "fields": {
+                "context": 7712,
+                "state": "bindings",
+                "value": {
+                  "rows": [
+                    {
+                      "state": "true",
+                      "support": [
+                        "fact:0"
+                      ],
+                      "bind": {
+                        "?side": "below"
+                      }
+                    },
+                    {
+                      "state": "true",
+                      "support": [
+                        "fact:1"
+                      ],
+                      "bind": {
+                        "?side": "at_or_above"
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 138,
+            "original_speed_seconds": 56.1,
+            "sha256": "9aa9f5eaa260a01fe72152824ca5f98da87403f1596bcddf1e901b4bee220cb5"
+          }
+        },
+        "missing": {
+          "receiver_facts": [],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 3119812129,
+              "kind": "ack",
+              "fields": {
+                "context": 7712,
+                "state": "bindings",
+                "value": {
+                  "rows": [
+                    {
+                      "state": "unknown",
+                      "bind": {
+                        "?side": "below"
+                      }
+                    },
+                    {
+                      "state": "unknown",
+                      "bind": {
+                        "?side": "at_or_above"
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 112,
+            "original_speed_seconds": 42.9,
+            "sha256": "9be81107506f68955883c49d26b18869b0de62aff6696396cf857c615b4b456d"
+          }
+        },
+        "another-measurement": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "measured",
+                "另一测量",
+                "相对测量误差幅值",
+                9999,
+                "ppm"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 2902598370,
+              "kind": "ack",
+              "fields": {
+                "context": 7712,
+                "state": "bindings",
+                "value": {
+                  "rows": [
+                    {
+                      "state": "unknown",
+                      "bind": {
+                        "?side": "below"
+                      }
+                    },
+                    {
+                      "state": "unknown",
+                      "bind": {
+                        "?side": "at_or_above"
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 112,
+            "original_speed_seconds": 42.9,
+            "sha256": "ecdf50ce67d44d38e841e79950203ddcd7680f02635769d69dbe5bd17f99562e"
+          }
+        },
+        "wrong-unit": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "measured",
+                "所指测量",
+                "相对测量误差幅值",
+                9999,
+                "千分点"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 2404598070,
+              "kind": "ack",
+              "fields": {
+                "context": 7712,
+                "state": "bindings",
+                "value": {
+                  "rows": [
+                    {
+                      "state": "unknown",
+                      "bind": {
+                        "?side": "below"
+                      }
+                    },
+                    {
+                      "state": "unknown",
+                      "bind": {
+                        "?side": "at_or_above"
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 112,
+            "original_speed_seconds": 42.9,
+            "sha256": "feba9b76031e5e3310299d6768b2f0361626e2d04b3ba459a2a76ff37f93a187"
+          }
+        },
+        "estimate-only": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "estimated",
+                "所指测量",
+                "相对测量误差幅值",
+                9999,
+                "ppm"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 205136440,
+              "kind": "ack",
+              "fields": {
+                "context": 7712,
+                "state": "bindings",
+                "value": {
+                  "rows": [
+                    {
+                      "state": "unknown",
+                      "bind": {
+                        "?side": "below"
+                      }
+                    },
+                    {
+                      "state": "unknown",
+                      "bind": {
+                        "?side": "at_or_above"
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 112,
+            "original_speed_seconds": 42.9,
+            "sha256": "3b274f40c0738048dd86904508407c596692a2e7e9153b1c0a611bead0ad75fe"
+          }
+        },
+        "rejected-small-record-alone": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "not",
+                [
+                  "measured",
+                  "所指测量",
+                  "相对测量误差幅值",
+                  9999,
+                  "ppm"
+                ]
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 229497847,
+              "kind": "ack",
+              "fields": {
+                "context": 7712,
+                "state": "bindings",
+                "value": {
+                  "rows": [
+                    {
+                      "state": "unknown",
+                      "bind": {
+                        "?side": "below"
+                      }
+                    },
+                    {
+                      "state": "unknown",
+                      "bind": {
+                        "?side": "at_or_above"
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 112,
+            "original_speed_seconds": 42.9,
+            "sha256": "0b8a7f4d692ce0a8aa740d58dbdd4a3c9411f7e8503174828da44f7e154a0e1f"
+          }
+        },
+        "invalid-negative-magnitude": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "measured",
+                "所指测量",
+                "相对测量误差幅值",
+                -20000,
+                "ppm"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 4213653836,
+              "kind": "ack",
+              "fields": {
+                "context": 7712,
+                "state": "bindings",
+                "value": {
+                  "rows": [
+                    {
+                      "state": "unknown",
+                      "bind": {
+                        "?side": "below"
+                      }
+                    },
+                    {
+                      "state": "unknown",
+                      "bind": {
+                        "?side": "at_or_above"
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 112,
+            "original_speed_seconds": 42.9,
+            "sha256": "f7dcef965b6808546ffc260b64c953118008fee37cd2e83ffbce69d8f575252e"
+          }
+        },
+        "signed-deviation-is-a-different-property": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "measured",
+                "所指测量",
+                "带符号相对偏差",
+                -20000,
+                "ppm"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 3337827793,
+              "kind": "ack",
+              "fields": {
+                "context": 7712,
+                "state": "bindings",
+                "value": {
+                  "rows": [
+                    {
+                      "state": "unknown",
+                      "bind": {
+                        "?side": "below"
+                      }
+                    },
+                    {
+                      "state": "unknown",
+                      "bind": {
+                        "?side": "at_or_above"
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 112,
+            "original_speed_seconds": 42.9,
+            "sha256": "f00012b0dfe801c2eaa4804ac1d1d6c0b3969baafa4ff5bc50bb1667cb81e190"
+          }
+        }
+      }
+    }
+  ],
+  "baseline_replacements": [
+    {
+      "id": "08-01",
+      "text": "作业本在讲台上。",
+      "agreement": {
+        "object": "作业本",
+        "whole": "讲台",
+        "upper_surface": "讲台上表面"
+      },
+      "primary": {
+        "decoded": {
+          "version": 1,
+          "id": 7714,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "assert",
+              "claim": [
+                "and",
+                [
+                  "part_of",
+                  "讲台上表面",
+                  "讲台"
+                ],
+                [
+                  "located",
+                  "作业本",
+                  "讲台上表面"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 173,
+        "original_speed_seconds": 148.5,
+        "sha256": "e58597faae31585e34f0b1967fdecad5b4bed6f77229c74736e5d2d771201f92"
+      },
+      "domains": {},
+      "assertion_receipt": {
+        "decoded": {
+          "version": 1,
+          "id": 2326520920,
+          "kind": "ack",
+          "fields": {
+            "context": 7714,
+            "value": {
+              "act": "assert"
+            },
+            "state": "received"
+          }
+        },
+        "canonical_packet_bytes": 45,
+        "original_speed_seconds": 40.26,
+        "sha256": "46eb42bd6f9395081d684d00db4f656bfc337695d4cabcfbf67154991001e615"
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 7715,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "part_of",
+                  "讲台上表面",
+                  "讲台"
+                ],
+                [
+                  "located",
+                  "作业本",
+                  "讲台上表面"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 168,
+        "original_speed_seconds": 143.22,
+        "sha256": "5364e2c7261bf0d637eccbb519ff62f6c478f42133ab3511b48a8dd0f3cd1f9a"
+      },
+      "trials": {
+        "specific-positive": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "part_of",
+                "讲台上表面",
+                "讲台"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "located",
+                "作业本",
+                "讲台上表面"
+              ]
+            }
+          ],
+          "decision": "true",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 1052279552,
+              "kind": "ack",
+              "fields": {
+                "context": 7715,
+                "state": "true",
+                "value": {
+                  "state": "true",
+                  "support": [
+                    "fact:0",
+                    "fact:1"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 64,
+            "original_speed_seconds": 32.34,
+            "sha256": "c8ad92cac2721ce5a1c9286a02235e8bf00e19dbc359926556dcf38be46d7641"
+          }
+        },
+        "archived-overreach": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "located",
+                "作业本",
+                "讲台"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "part_of",
+                "讲台上表面",
+                "讲台"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "not",
+                [
+                  "located",
+                  "作业本",
+                  "讲台上表面"
+                ]
+              ]
+            }
+          ],
+          "decision": "false",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 2951680351,
+              "kind": "ack",
+              "fields": {
+                "context": 7715,
+                "state": "false",
+                "value": {
+                  "state": "false",
+                  "refute": [
+                    "fact:2"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 58,
+            "original_speed_seconds": 24.42,
+            "sha256": "d31e4d5a38722328e2a8cc149c1d1865490245a374cb5ea83b7d56ca47cc5482"
+          }
+        },
+        "missing": {
+          "receiver_facts": [],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 486463571,
+              "kind": "ack",
+              "fields": {
+                "context": 7715,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "located",
+                      "作业本",
+                      "讲台上表面"
+                    ],
+                    [
+                      "part_of",
+                      "讲台上表面",
+                      "讲台"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 120,
+            "original_speed_seconds": 66.66,
+            "sha256": "8c57b50620fe45cfbe95517e0a3e0003f85d32c6bd7aa77bf055eda5ad9ad050"
+          }
+        }
+      }
+    },
+    {
+      "id": "11-17",
+      "text": "杯子在桌子上。",
+      "agreement": {
+        "object": "杯子",
+        "whole": "桌子",
+        "upper_surface": "桌面"
+      },
+      "primary": {
+        "decoded": {
+          "version": 1,
+          "id": 7716,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "assert",
+              "claim": [
+                "and",
+                [
+                  "part_of",
+                  "桌面",
+                  "桌子"
+                ],
+                [
+                  "located",
+                  "杯子",
+                  "桌面"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 152,
+        "original_speed_seconds": 135.3,
+        "sha256": "b328d237af2aa1b9e2a7a199efb520ff3d587a82ab33ed31de1677e4900b5a28"
+      },
+      "domains": {},
+      "assertion_receipt": {
+        "decoded": {
+          "version": 1,
+          "id": 2615267922,
+          "kind": "ack",
+          "fields": {
+            "context": 7716,
+            "value": {
+              "act": "assert"
+            },
+            "state": "received"
+          }
+        },
+        "canonical_packet_bytes": 45,
+        "original_speed_seconds": 40.26,
+        "sha256": "147ad8f75d2389666a7bdfb1662d7eebbcafd6e08cf47cc28d908ad8923f85fc"
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 7717,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "part_of",
+                  "桌面",
+                  "桌子"
+                ],
+                [
+                  "located",
+                  "杯子",
+                  "桌面"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 147,
+        "original_speed_seconds": 130.02,
+        "sha256": "31d05d0fb6926b341b90c8ae77085c6b7152ab26f514d30247d24e36880244bc"
+      },
+      "trials": {
+        "specific-positive": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "part_of",
+                "桌面",
+                "桌子"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "located",
+                "杯子",
+                "桌面"
+              ]
+            }
+          ],
+          "decision": "true",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 1919780869,
+              "kind": "ack",
+              "fields": {
+                "context": 7717,
+                "state": "true",
+                "value": {
+                  "state": "true",
+                  "support": [
+                    "fact:0",
+                    "fact:1"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 64,
+            "original_speed_seconds": 32.34,
+            "sha256": "159be007ded304c57a8e46e2c5b749460feefce5311ab757e4d60417e2848b5d"
+          }
+        },
+        "archived-overreach": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "located",
+                "杯子",
+                "桌子"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "part_of",
+                "桌面",
+                "桌子"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "not",
+                [
+                  "located",
+                  "杯子",
+                  "桌面"
+                ]
+              ]
+            }
+          ],
+          "decision": "false",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 2014451150,
+              "kind": "ack",
+              "fields": {
+                "context": 7717,
+                "state": "false",
+                "value": {
+                  "state": "false",
+                  "refute": [
+                    "fact:2"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 58,
+            "original_speed_seconds": 24.42,
+            "sha256": "231c4972606589a83d8a00f21dc951786e81270fa63c573a38d9d63aa4d8c652"
+          }
+        },
+        "missing": {
+          "receiver_facts": [],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 2173151213,
+              "kind": "ack",
+              "fields": {
+                "context": 7717,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "located",
+                      "杯子",
+                      "桌面"
+                    ],
+                    [
+                      "part_of",
+                      "桌面",
+                      "桌子"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 99,
+            "original_speed_seconds": 53.46,
+            "sha256": "017a42ccf9c175b0a6e361e9fa0e9065ae5072e97b5d4394695f69287842b1a8"
+          }
+        }
+      }
+    },
+    {
+      "id": "12-01",
+      "text": "那只猫在沙发上。",
+      "agreement": {
+        "object": "猫1",
+        "whole": "沙发",
+        "upper_surface": "沙发上表面"
+      },
+      "primary": {
+        "decoded": {
+          "version": 1,
+          "id": 7718,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "assert",
+              "claim": [
+                "and",
+                [
+                  "part_of",
+                  "沙发上表面",
+                  "沙发"
+                ],
+                [
+                  "located",
+                  "猫1",
+                  "沙发上表面"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 168,
+        "original_speed_seconds": 143.22,
+        "sha256": "e067d712fe300cae847817dee1a08caba0435b1a664b91f2b1edfc92bdbb42f2"
+      },
+      "domains": {},
+      "assertion_receipt": {
+        "decoded": {
+          "version": 1,
+          "id": 2341684161,
+          "kind": "ack",
+          "fields": {
+            "context": 7718,
+            "value": {
+              "act": "assert"
+            },
+            "state": "received"
+          }
+        },
+        "canonical_packet_bytes": 45,
+        "original_speed_seconds": 40.26,
+        "sha256": "3d9c329dafd74b8f196215551faafc091c04dd8dbaf36a50dd0a5b808138e19c"
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 7719,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "part_of",
+                  "沙发上表面",
+                  "沙发"
+                ],
+                [
+                  "located",
+                  "猫1",
+                  "沙发上表面"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 163,
+        "original_speed_seconds": 137.94,
+        "sha256": "2298cd9fca56026d7f3cd2643e9c81dfbe74bc5a4a7e387454b0524f9872d3a2"
+      },
+      "trials": {
+        "specific-positive": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "part_of",
+                "沙发上表面",
+                "沙发"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "located",
+                "猫1",
+                "沙发上表面"
+              ]
+            }
+          ],
+          "decision": "true",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 815415938,
+              "kind": "ack",
+              "fields": {
+                "context": 7719,
+                "state": "true",
+                "value": {
+                  "state": "true",
+                  "support": [
+                    "fact:0",
+                    "fact:1"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 64,
+            "original_speed_seconds": 32.34,
+            "sha256": "e8b507b34b055d8d06f1b4fb313d473394bd953e69c0513b586063a19914f91d"
+          }
+        },
+        "archived-overreach": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "located",
+                "猫1",
+                "沙发"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "part_of",
+                "沙发上表面",
+                "沙发"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "not",
+                [
+                  "located",
+                  "猫1",
+                  "沙发上表面"
+                ]
+              ]
+            }
+          ],
+          "decision": "false",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 2208021899,
+              "kind": "ack",
+              "fields": {
+                "context": 7719,
+                "state": "false",
+                "value": {
+                  "state": "false",
+                  "refute": [
+                    "fact:2"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 58,
+            "original_speed_seconds": 24.42,
+            "sha256": "7f1ff17cc5dfdf54ca3320025799f370a0c6cd050bb69107d48db8bb85a1f526"
+          }
+        },
+        "missing": {
+          "receiver_facts": [],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 3521937261,
+              "kind": "ack",
+              "fields": {
+                "context": 7719,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "located",
+                      "猫1",
+                      "沙发上表面"
+                    ],
+                    [
+                      "part_of",
+                      "沙发上表面",
+                      "沙发"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 115,
+            "original_speed_seconds": 61.38,
+            "sha256": "eb5a6a3cbe5c22c99f133d1e42044502e273796e6264c67f96ba99cf2b789717"
+          }
+        }
+      }
+    },
+    {
+      "id": "09-17",
+      "text": "租赁物在仓库里。",
+      "agreement": {
+        "inside": "仓库",
+        "object": "租赁物"
+      },
+      "primary": {
+        "decoded": {
+          "version": 1,
+          "id": 7720,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "assert",
+              "claim": [
+                "contains",
+                "仓库",
+                "租赁物"
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 128,
+        "original_speed_seconds": 114.18,
+        "sha256": "924b2035bb9b3d42214dd8c7b93448a1787165c62f335ab79d9fb94eaf265c5f"
+      },
+      "domains": {},
+      "assertion_receipt": {
+        "decoded": {
+          "version": 1,
+          "id": 332877942,
+          "kind": "ack",
+          "fields": {
+            "context": 7720,
+            "value": {
+              "act": "assert"
+            },
+            "state": "received"
+          }
+        },
+        "canonical_packet_bytes": 45,
+        "original_speed_seconds": 40.26,
+        "sha256": "b3e76317f8a1dd13f6442f2b95814bd56e6baa86f484f31975157201d67289b2"
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 7721,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "contains",
+                "仓库",
+                "租赁物"
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 123,
+        "original_speed_seconds": 108.9,
+        "sha256": "e757352ea37591bf27506df30803dd02d4df0962a38cde5dc0758d8c768d5c63"
+      },
+      "trials": {
+        "specific-positive": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "contains",
+                "仓库",
+                "租赁物"
+              ]
+            }
+          ],
+          "decision": "true",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 2189889857,
+              "kind": "ack",
+              "fields": {
+                "context": 7721,
+                "state": "true",
+                "value": {
+                  "state": "true",
+                  "support": [
+                    "fact:0"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 57,
+            "original_speed_seconds": 24.42,
+            "sha256": "4d1370951fae3eec0f841e27931e17cefe2ad9d2d4b04aff18b5350adf19f3e2"
+          }
+        },
+        "archived-overreach": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "located",
+                "租赁物",
+                "仓库"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "not",
+                [
+                  "contains",
+                  "仓库",
+                  "租赁物"
+                ]
+              ]
+            }
+          ],
+          "decision": "false",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 1325538939,
+              "kind": "ack",
+              "fields": {
+                "context": 7721,
+                "state": "false",
+                "value": {
+                  "state": "false",
+                  "refute": [
+                    "fact:1"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 58,
+            "original_speed_seconds": 24.42,
+            "sha256": "83002f28c9560965cd3e4218243f958c99df9595006ef6f420bf61ef3291b368"
+          }
+        },
+        "missing": {
+          "receiver_facts": [],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 215671057,
+              "kind": "ack",
+              "fields": {
+                "context": 7721,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "contains",
+                      "仓库",
+                      "租赁物"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 80,
+            "original_speed_seconds": 34.98,
+            "sha256": "569fb79850c8fc36dc8faa64307ee004864e79829417809b0e98fada9b3660e3"
+          }
+        }
+      }
+    },
+    {
+      "id": "10-01",
+      "text": "种子在仓库里。",
+      "agreement": {
+        "inside": "仓库",
+        "object": "种子"
+      },
+      "primary": {
+        "decoded": {
+          "version": 1,
+          "id": 7722,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "assert",
+              "claim": [
+                "contains",
+                "仓库",
+                "种子"
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 125,
+        "original_speed_seconds": 111.54,
+        "sha256": "e128cf302333998405835e6be7836efbbd9d4d3ecc18c4eae4812b9335c404e4"
+      },
+      "domains": {},
+      "assertion_receipt": {
+        "decoded": {
+          "version": 1,
+          "id": 1244240046,
+          "kind": "ack",
+          "fields": {
+            "context": 7722,
+            "value": {
+              "act": "assert"
+            },
+            "state": "received"
+          }
+        },
+        "canonical_packet_bytes": 45,
+        "original_speed_seconds": 40.26,
+        "sha256": "64f772b61d9f112ae89d43904a4fbe8f41b16787e10c4c88f1df8ed5257138a7"
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 7723,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "contains",
+                "仓库",
+                "种子"
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 120,
+        "original_speed_seconds": 106.26,
+        "sha256": "435c0a6401e193780ccd070f17b32c6cffdb1df086e80b9a6bede04258afb94d"
+      },
+      "trials": {
+        "specific-positive": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "contains",
+                "仓库",
+                "种子"
+              ]
+            }
+          ],
+          "decision": "true",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 1229063966,
+              "kind": "ack",
+              "fields": {
+                "context": 7723,
+                "state": "true",
+                "value": {
+                  "state": "true",
+                  "support": [
+                    "fact:0"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 57,
+            "original_speed_seconds": 24.42,
+            "sha256": "7a475bd4112b54b152e5a0b3feda7e8ba1a790a29a1cad9b30d086835cbe7471"
+          }
+        },
+        "archived-overreach": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "located",
+                "种子",
+                "仓库"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "not",
+                [
+                  "contains",
+                  "仓库",
+                  "种子"
+                ]
+              ]
+            }
+          ],
+          "decision": "false",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 3989804773,
+              "kind": "ack",
+              "fields": {
+                "context": 7723,
+                "state": "false",
+                "value": {
+                  "state": "false",
+                  "refute": [
+                    "fact:1"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 58,
+            "original_speed_seconds": 24.42,
+            "sha256": "8fc0e4b9d168409e47cb75fe91f44f2e099c6e2cfa1917997b8619e9ea4c3a0a"
+          }
+        },
+        "missing": {
+          "receiver_facts": [],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 1237709461,
+              "kind": "ack",
+              "fields": {
+                "context": 7723,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "contains",
+                      "仓库",
+                      "种子"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 77,
+            "original_speed_seconds": 32.34,
+            "sha256": "7de7fb1685dc580dc8f1ad48dbeb4c24d1c26b20d570d4519177f36418db9e50"
+          }
+        }
+      }
+    },
+    {
+      "id": "07-16",
+      "text": "土豆是蔬菜。",
+      "agreement": {
+        "narrow_class": "食用土豆类",
+        "broad_class": "蔬菜类"
+      },
+      "primary": {
+        "decoded": {
+          "version": 1,
+          "id": 7724,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "assert",
+              "claim": [
+                "subclass_of",
+                "食用土豆类",
+                "蔬菜类"
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 140,
+        "original_speed_seconds": 124.74,
+        "sha256": "fa8bd4b2c58a02b088b91c381fd2da84442b919e59cbf219800cac13dbb06352"
+      },
+      "domains": {},
+      "assertion_receipt": {
+        "decoded": {
+          "version": 1,
+          "id": 2384413833,
+          "kind": "ack",
+          "fields": {
+            "context": 7724,
+            "value": {
+              "act": "assert"
+            },
+            "state": "received"
+          }
+        },
+        "canonical_packet_bytes": 45,
+        "original_speed_seconds": 40.26,
+        "sha256": "83c1dc1a100270c44f11f36a01f25a159f25f1545818e56a9b3c2308a4c15472"
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 7725,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "subclass_of",
+                "食用土豆类",
+                "蔬菜类"
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 135,
+        "original_speed_seconds": 119.46,
+        "sha256": "048f5a9fff61c1389252440b9aa65f7cc4793c3793104b462608633a9f4064c2"
+      },
+      "trials": {
+        "specific-positive": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "subclass_of",
+                "食用土豆类",
+                "蔬菜类"
+              ]
+            }
+          ],
+          "decision": "true",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 3839223165,
+              "kind": "ack",
+              "fields": {
+                "context": 7725,
+                "state": "true",
+                "value": {
+                  "state": "true",
+                  "support": [
+                    "fact:0"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 57,
+            "original_speed_seconds": 24.42,
+            "sha256": "e7799570a76a8dce858c66544b6dc2c7965879bce16041d00cf2a58cbfc62b8a"
+          }
+        },
+        "archived-overreach": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "instance_of",
+                "土豆",
+                "蔬菜"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 1538543086,
+              "kind": "ack",
+              "fields": {
+                "context": 7725,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "subclass_of",
+                      "食用土豆类",
+                      "蔬菜类"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 92,
+            "original_speed_seconds": 53.46,
+            "sha256": "77561dea93ed0d263a7bd12ce0cd77ee7ba41d561bf9f0acf71618c97fa8dec4"
+          }
+        },
+        "missing": {
+          "receiver_facts": [],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 1187280920,
+              "kind": "ack",
+              "fields": {
+                "context": 7725,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "subclass_of",
+                      "食用土豆类",
+                      "蔬菜类"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 92,
+            "original_speed_seconds": 53.46,
+            "sha256": "8d8e728f999f35b514cbcca7f334210c3a67ff315e8c4174d3d93ff4cf04fce3"
+          }
+        }
+      }
+    },
+    {
+      "id": "10-16",
+      "text": "梨树是植物。",
+      "agreement": {
+        "narrow_class": "梨树类",
+        "broad_class": "植物类"
+      },
+      "primary": {
+        "decoded": {
+          "version": 1,
+          "id": 7726,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "assert",
+              "claim": [
+                "subclass_of",
+                "梨树类",
+                "植物类"
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 134,
+        "original_speed_seconds": 119.46,
+        "sha256": "dd01c0aa83f476d18d8c378e233809adfe9bb2a2f13e3def22c87834beb59087"
+      },
+      "domains": {},
+      "assertion_receipt": {
+        "decoded": {
+          "version": 1,
+          "id": 1995264183,
+          "kind": "ack",
+          "fields": {
+            "context": 7726,
+            "value": {
+              "act": "assert"
+            },
+            "state": "received"
+          }
+        },
+        "canonical_packet_bytes": 45,
+        "original_speed_seconds": 40.26,
+        "sha256": "05cfe32247bad63fab6a96d61b5a061e54f21d6770bb34d0cb24ce4a27d438b3"
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 7727,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "subclass_of",
+                "梨树类",
+                "植物类"
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 129,
+        "original_speed_seconds": 114.18,
+        "sha256": "fb20adfc68e3495100c14ec30e6b248e076971573463b613ceb4b206938783f0"
+      },
+      "trials": {
+        "specific-positive": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "subclass_of",
+                "梨树类",
+                "植物类"
+              ]
+            }
+          ],
+          "decision": "true",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 1794716314,
+              "kind": "ack",
+              "fields": {
+                "context": 7727,
+                "state": "true",
+                "value": {
+                  "state": "true",
+                  "support": [
+                    "fact:0"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 57,
+            "original_speed_seconds": 24.42,
+            "sha256": "432ce71f11b7535999493746005773c2cdfd625e0acec4548f3eea78ea435ddf"
+          }
+        },
+        "archived-overreach": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "instance_of",
+                "梨树",
+                "植物"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 4128411349,
+              "kind": "ack",
+              "fields": {
+                "context": 7727,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "subclass_of",
+                      "梨树类",
+                      "植物类"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 86,
+            "original_speed_seconds": 48.18,
+            "sha256": "9b70c4e944971fabd21258fb6cc00713f4708a4d69898546fa54121ec0ab77fc"
+          }
+        },
+        "missing": {
+          "receiver_facts": [],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 1768595901,
+              "kind": "ack",
+              "fields": {
+                "context": 7727,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "subclass_of",
+                      "梨树类",
+                      "植物类"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 86,
+            "original_speed_seconds": 48.18,
+            "sha256": "738fbf7d55edc17a1d92f6c4d8414c59c924db5c6e857dcdb7a0fc461ca20524"
+          }
+        }
+      }
+    },
+    {
+      "id": "12-16",
+      "text": "鲸是哺乳动物。",
+      "agreement": {
+        "narrow_class": "鲸类",
+        "broad_class": "哺乳动物类"
+      },
+      "primary": {
+        "decoded": {
+          "version": 1,
+          "id": 7728,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "assert",
+              "claim": [
+                "subclass_of",
+                "鲸类",
+                "哺乳动物类"
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 137,
+        "original_speed_seconds": 122.1,
+        "sha256": "d929c22aa0e7b5802ce1f20f4ad1e467ce0c81c40802c98f20dbd7c9c8e9b26a"
+      },
+      "domains": {},
+      "assertion_receipt": {
+        "decoded": {
+          "version": 1,
+          "id": 1850329052,
+          "kind": "ack",
+          "fields": {
+            "context": 7728,
+            "value": {
+              "act": "assert"
+            },
+            "state": "received"
+          }
+        },
+        "canonical_packet_bytes": 45,
+        "original_speed_seconds": 40.26,
+        "sha256": "a042a999198dc5ae9af91f3e8fbb623bbea2c4e5ce62166c7b5de970b7ce0140"
+      },
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 7729,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "subclass_of",
+                "鲸类",
+                "哺乳动物类"
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 132,
+        "original_speed_seconds": 116.82,
+        "sha256": "2d2292db936714ddd513592198b70c6691498a1a370f49bac5d487c611a8ffe4"
+      },
+      "trials": {
+        "specific-positive": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "subclass_of",
+                "鲸类",
+                "哺乳动物类"
+              ]
+            }
+          ],
+          "decision": "true",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 2285831779,
+              "kind": "ack",
+              "fields": {
+                "context": 7729,
+                "state": "true",
+                "value": {
+                  "state": "true",
+                  "support": [
+                    "fact:0"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 57,
+            "original_speed_seconds": 24.42,
+            "sha256": "ab36eab6e6084ca397d0314079997002e8f84421998c800d178cb83723066944"
+          }
+        },
+        "archived-overreach": {
+          "receiver_facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "instance_of",
+                "鲸",
+                "哺乳动物"
+              ]
+            }
+          ],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 210002088,
+              "kind": "ack",
+              "fields": {
+                "context": 7729,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "subclass_of",
+                      "鲸类",
+                      "哺乳动物类"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 89,
+            "original_speed_seconds": 50.82,
+            "sha256": "ed0abafa0db9371d5689f3c14112cfef42c748d0177b500ff8c285428e6574af"
+          }
+        },
+        "missing": {
+          "receiver_facts": [],
+          "decision": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 3602419323,
+              "kind": "ack",
+              "fields": {
+                "context": 7729,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "subclass_of",
+                      "鲸类",
+                      "哺乳动物类"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 89,
+            "original_speed_seconds": 50.82,
+            "sha256": "a66e317fe6fb6e684080fbb4893428f117395a08ca57d819cb4239663946c23b"
+          }
+        }
+      }
+    }
+  ]
+}

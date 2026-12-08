@@ -1,0 +1,242 @@
+{
+  "environment": {
+    "system": "Windows",
+    "python": "3.13.7",
+    "numpy": "2.2.6",
+    "ffmpeg": "ffmpeg version 7.1-essentials_build-www.gyan.dev Copyright (c) 2000-2024 the FFmpeg developers"
+  },
+  "channel": {
+    "sample_rate_hz": 8000,
+    "band_hz": [
+      300,
+      3400
+    ],
+    "codec": "G.711 mu-law",
+    "snr_db": 15,
+    "noise_seed": 391,
+    "clock_ppm": 120
+  },
+  "cases": [
+    {
+      "name": "conditional-zh",
+      "message": {
+        "version": 1,
+        "id": 3922846751,
+        "kind": "data",
+        "fields": {
+          "media": "text/plain; charset=utf-8",
+          "content": "不下雨就等我。"
+        }
+      },
+      "awlp_bytes": 67,
+      "text_bytes_utf8": 21,
+      "carriers": {
+        "meow": {
+          "baseline": {
+            "symbols": 93,
+            "seconds": 85.56,
+            "clean_subprocess_exact": true,
+            "g711_exact": true
+          },
+          "compact": {
+            "symbols": 37,
+            "seconds": 34.04,
+            "clean_subprocess_exact": true,
+            "g711_exact": true
+          }
+        },
+        "short-meow": {
+          "baseline": {
+            "symbols": 93,
+            "seconds": 54.87,
+            "clean_subprocess_exact": true,
+            "g711_exact": true
+          },
+          "compact": {
+            "symbols": 37,
+            "seconds": 21.83,
+            "clean_subprocess_exact": true,
+            "g711_exact": true
+          }
+        }
+      }
+    },
+    {
+      "name": "location-en",
+      "message": {
+        "version": 1,
+        "id": 3922846752,
+        "kind": "data",
+        "fields": {
+          "media": "text/plain; charset=utf-8",
+          "content": "Meet Zoë at gate 27."
+        }
+      },
+      "awlp_bytes": 67,
+      "text_bytes_utf8": 21,
+      "carriers": {
+        "meow": {
+          "baseline": {
+            "symbols": 93,
+            "seconds": 85.56,
+            "clean_subprocess_exact": true,
+            "g711_exact": true
+          },
+          "compact": {
+            "symbols": 45,
+            "seconds": 41.4,
+            "clean_subprocess_exact": true,
+            "g711_exact": true
+          }
+        },
+        "short-meow": {
+          "baseline": {
+            "symbols": 93,
+            "seconds": 54.87,
+            "clean_subprocess_exact": true,
+            "g711_exact": true
+          },
+          "compact": {
+            "symbols": 45,
+            "seconds": 26.55,
+            "clean_subprocess_exact": true,
+            "g711_exact": true
+          }
+        }
+      }
+    },
+    {
+      "name": "reply-mixed",
+      "message": {
+        "version": 1,
+        "id": 3922846753,
+        "kind": "data",
+        "fields": {
+          "media": "text/plain; charset=utf-8",
+          "content": "收到。等門磁為 open 再進去。🐈\r\nTime 17:35.",
+          "context": 3922846751
+        }
+      },
+      "awlp_bytes": 110,
+      "text_bytes_utf8": 56,
+      "carriers": {
+        "meow": {
+          "baseline": {
+            "symbols": 149,
+            "seconds": 137.08,
+            "clean_subprocess_exact": true,
+            "g711_exact": true
+          },
+          "compact": {
+            "symbols": 97,
+            "seconds": 89.24,
+            "clean_subprocess_exact": true,
+            "g711_exact": true
+          }
+        },
+        "short-meow": {
+          "baseline": {
+            "symbols": 149,
+            "seconds": 87.91,
+            "clean_subprocess_exact": true,
+            "g711_exact": true
+          },
+          "compact": {
+            "symbols": 97,
+            "seconds": 57.23,
+            "clean_subprocess_exact": true,
+            "g711_exact": true
+          }
+        }
+      }
+    },
+    {
+      "name": "conditional-ja",
+      "message": {
+        "version": 1,
+        "id": 3922846754,
+        "kind": "data",
+        "fields": {
+          "media": "text/plain; charset=utf-8",
+          "content": "雨が降らなければ、駅で待って。"
+        }
+      },
+      "awlp_bytes": 92,
+      "text_bytes_utf8": 45,
+      "carriers": {
+        "meow": {
+          "baseline": {
+            "symbols": 125,
+            "seconds": 115.0,
+            "clean_subprocess_exact": true,
+            "g711_exact": true
+          },
+          "compact": {
+            "symbols": 57,
+            "seconds": 52.44,
+            "clean_subprocess_exact": true,
+            "g711_exact": true
+          }
+        },
+        "short-meow": {
+          "baseline": {
+            "symbols": 125,
+            "seconds": 73.75,
+            "clean_subprocess_exact": true,
+            "g711_exact": true
+          },
+          "compact": {
+            "symbols": 57,
+            "seconds": 33.63,
+            "clean_subprocess_exact": true,
+            "g711_exact": true
+          }
+        }
+      }
+    },
+    {
+      "name": "repetition-zh",
+      "message": {
+        "version": 1,
+        "id": 3922846755,
+        "kind": "data",
+        "fields": {
+          "media": "text/plain; charset=utf-8",
+          "content": "先确认三楼的门关着。先确认三楼的门关着。先确认三楼的门关着。先确认三楼的门关着。先确认三楼的门关着。先确认三楼的门关着。先确认三楼的门关着。先确认三楼的门关着。先确认三楼的门关着。先确认三楼的门关着。先确认三楼的门关着。先确认三楼的门关着。先确认三楼的门关着。先确认三楼的门关着。先确认三楼的门关着。"
+        }
+      },
+      "awlp_bytes": 498,
+      "text_bytes_utf8": 450,
+      "carriers": {
+        "meow": {
+          "baseline": {
+            "symbols": 129,
+            "seconds": 118.68,
+            "clean_subprocess_exact": true,
+            "g711_exact": true
+          },
+          "compact": {
+            "symbols": 61,
+            "seconds": 56.12,
+            "clean_subprocess_exact": true,
+            "g711_exact": true
+          }
+        },
+        "short-meow": {
+          "baseline": {
+            "symbols": 129,
+            "seconds": 76.11,
+            "clean_subprocess_exact": true,
+            "g711_exact": true
+          },
+          "compact": {
+            "symbols": 61,
+            "seconds": 35.99,
+            "clean_subprocess_exact": true,
+            "g711_exact": true
+          }
+        }
+      }
+    }
+  ]
+}

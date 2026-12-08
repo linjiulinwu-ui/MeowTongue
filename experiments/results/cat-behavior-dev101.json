@@ -1,0 +1,380 @@
+{
+  "version": "0.2.0.dev101",
+  "date": "2026-12-04",
+  "seed": null,
+  "model": "independent local AWLP reference receiver",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "runs/language-dev101/verify_cat_behavior.py"
+  ],
+  "word": {
+    "label": "欢愉打呼噜",
+    "sense": "oewn-01054808-v"
+  },
+  "question": {
+    "decoded": {
+      "version": 1,
+      "id": 10101,
+      "kind": "request",
+      "fields": {
+        "action": "open.language/1",
+        "value": {
+          "act": "ask",
+          "ask": [
+            "and",
+            [
+              "happens",
+              "本次被查猫的发声"
+            ],
+            [
+              "agent_of",
+              "观察名单中的甲猫",
+              "本次被查猫的发声"
+            ],
+            [
+              "instance_of",
+              "本次被查猫的发声",
+              "oewn-01054808-v"
+            ]
+          ]
+        },
+        "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+      }
+    },
+    "canonical_packet_bytes": 249,
+    "original_speed_seconds": 185.46,
+    "sha256": "f9dbd3807969efadb62f9a6eb4cfd3737325e226585f83856e73a14d4d47b64f"
+  },
+  "trials": {
+    "same-cat-pleasure-confirmed": {
+      "expected": "true",
+      "receiver_facts": [
+        {
+          "id": "record:0",
+          "literal": [
+            "happens",
+            "本次被查猫的发声"
+          ]
+        },
+        {
+          "id": "record:1",
+          "literal": [
+            "agent_of",
+            "观察名单中的甲猫",
+            "本次被查猫的发声"
+          ]
+        },
+        {
+          "id": "record:2",
+          "literal": [
+            "instance_of",
+            "本次被查猫的发声",
+            "oewn-01054808-v"
+          ]
+        }
+      ],
+      "reply": {
+        "decoded": {
+          "version": 1,
+          "id": 533568524,
+          "kind": "ack",
+          "fields": {
+            "context": 10101,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "record:0",
+                "record:1",
+                "record:2"
+              ]
+            }
+          }
+        },
+        "canonical_packet_bytes": 77,
+        "original_speed_seconds": 37.62,
+        "sha256": "d7360417a5ef6afa5fdbc9f4783bc7c8c13ebda5161c3d75d70124db90e532d6"
+      }
+    },
+    "plain-meow-only": {
+      "expected": "unknown",
+      "receiver_facts": [
+        {
+          "id": "record:0",
+          "literal": [
+            "happens",
+            "本次被查猫的发声"
+          ]
+        },
+        {
+          "id": "record:1",
+          "literal": [
+            "agent_of",
+            "观察名单中的甲猫",
+            "本次被查猫的发声"
+          ]
+        },
+        {
+          "id": "record:2",
+          "literal": [
+            "instance_of",
+            "本次被查猫的发声",
+            "短促普通喵声"
+          ]
+        }
+      ],
+      "reply": {
+        "decoded": {
+          "version": 1,
+          "id": 2722105258,
+          "kind": "ack",
+          "fields": {
+            "context": 10101,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "instance_of",
+                  "本次被查猫的发声",
+                  "oewn-01054808-v"
+                ]
+              ]
+            }
+          }
+        },
+        "canonical_packet_bytes": 107,
+        "original_speed_seconds": 58.74,
+        "sha256": "136044479788ec3fffa845f23223a641d998a79eeb1c22578df73cd53a2fd2a8"
+      }
+    },
+    "purring-without-identified-state": {
+      "expected": "unknown",
+      "receiver_facts": [
+        {
+          "id": "record:0",
+          "literal": [
+            "happens",
+            "本次被查猫的发声"
+          ]
+        },
+        {
+          "id": "record:1",
+          "literal": [
+            "agent_of",
+            "观察名单中的甲猫",
+            "本次被查猫的发声"
+          ]
+        },
+        {
+          "id": "record:2",
+          "literal": [
+            "instance_of",
+            "本次被查猫的发声",
+            "未判断情绪的呼噜声"
+          ]
+        }
+      ],
+      "reply": {
+        "decoded": {
+          "version": 1,
+          "id": 2985058836,
+          "kind": "ack",
+          "fields": {
+            "context": 10101,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "instance_of",
+                  "本次被查猫的发声",
+                  "oewn-01054808-v"
+                ]
+              ]
+            }
+          }
+        },
+        "canonical_packet_bytes": 107,
+        "original_speed_seconds": 58.74,
+        "sha256": "12570babf0e58e6c32f627ceb91d4f932293960ea5539d2ff25cea7978f19079"
+      }
+    },
+    "purr-was-from-another-cat": {
+      "expected": "unknown",
+      "receiver_facts": [
+        {
+          "id": "record:0",
+          "literal": [
+            "happens",
+            "本次被查猫的发声"
+          ]
+        },
+        {
+          "id": "record:1",
+          "literal": [
+            "instance_of",
+            "本次被查猫的发声",
+            "oewn-01054808-v"
+          ]
+        },
+        {
+          "id": "record:2",
+          "literal": [
+            "agent_of",
+            "观察名单中的乙猫",
+            "本次被查猫的发声"
+          ]
+        }
+      ],
+      "reply": {
+        "decoded": {
+          "version": 1,
+          "id": 626959235,
+          "kind": "ack",
+          "fields": {
+            "context": 10101,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "agent_of",
+                  "观察名单中的甲猫",
+                  "本次被查猫的发声"
+                ]
+              ]
+            }
+          }
+        },
+        "canonical_packet_bytes": 113,
+        "original_speed_seconds": 71.94,
+        "sha256": "66dfbaba2cac4a5efc88ed65f552adf49f546d61af3e54d4404b1ce0856d3058"
+      }
+    },
+    "explicitly-ruled-out-by-observer": {
+      "expected": "false",
+      "receiver_facts": [
+        {
+          "id": "record:0",
+          "literal": [
+            "happens",
+            "本次被查猫的发声"
+          ]
+        },
+        {
+          "id": "record:1",
+          "literal": [
+            "agent_of",
+            "观察名单中的甲猫",
+            "本次被查猫的发声"
+          ]
+        },
+        {
+          "id": "record:2",
+          "literal": [
+            "instance_of",
+            "本次被查猫的发声",
+            "短促普通喵声"
+          ]
+        },
+        {
+          "id": "record:3",
+          "literal": [
+            "not",
+            [
+              "instance_of",
+              "本次被查猫的发声",
+              "oewn-01054808-v"
+            ]
+          ]
+        }
+      ],
+      "reply": {
+        "decoded": {
+          "version": 1,
+          "id": 1523051684,
+          "kind": "ack",
+          "fields": {
+            "context": 10101,
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "record:3"
+              ]
+            }
+          }
+        },
+        "canonical_packet_bytes": 60,
+        "original_speed_seconds": 24.42,
+        "sha256": "77fa55c86c409142b48895d7591b96703bc326680a1fb395d8f1305fc2c03fd3"
+      }
+    },
+    "conflicting-observer-reports": {
+      "expected": "both",
+      "receiver_facts": [
+        {
+          "id": "record:0",
+          "literal": [
+            "happens",
+            "本次被查猫的发声"
+          ]
+        },
+        {
+          "id": "record:1",
+          "literal": [
+            "agent_of",
+            "观察名单中的甲猫",
+            "本次被查猫的发声"
+          ]
+        },
+        {
+          "id": "record:2",
+          "literal": [
+            "instance_of",
+            "本次被查猫的发声",
+            "oewn-01054808-v"
+          ]
+        },
+        {
+          "id": "record:3",
+          "literal": [
+            "not",
+            [
+              "instance_of",
+              "本次被查猫的发声",
+              "oewn-01054808-v"
+            ]
+          ]
+        }
+      ],
+      "reply": {
+        "decoded": {
+          "version": 1,
+          "id": 139420144,
+          "kind": "ack",
+          "fields": {
+            "context": 10101,
+            "state": "both",
+            "value": {
+              "state": "both",
+              "support": [
+                "record:0",
+                "record:1",
+                "record:2"
+              ],
+              "refute": [
+                "record:3"
+              ]
+            }
+          }
+        },
+        "canonical_packet_bytes": 94,
+        "original_speed_seconds": 40.26,
+        "sha256": "77fd12df738e61993f16614e141821f12d4459aaad9c95e4241b8ec87cc770db"
+      }
+    }
+  }
+}

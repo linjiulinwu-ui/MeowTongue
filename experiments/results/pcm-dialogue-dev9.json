@@ -1,0 +1,332 @@
+{
+  "positive": {
+    "transport": "PCM16LE pipes",
+    "states": [
+      "ready",
+      "unknown",
+      "true",
+      "closed"
+    ],
+    "turns": [
+      {
+        "sent": {
+          "version": 1,
+          "id": 2868228388,
+          "kind": "hello",
+          "fields": {
+            "sender": "A",
+            "versions": [
+              1
+            ],
+            "action": "logic.dialogue/1",
+            "x-awlp-lexicon": "caacca3048ea884dff4054b36fffd64e"
+          }
+        },
+        "reply": {
+          "version": 1,
+          "id": 2896613770,
+          "kind": "ack",
+          "fields": {
+            "context": 2868228388,
+            "x-awlp-session": 2868228388,
+            "state": "ready",
+            "x-awlp-lexicon": "caacca3048ea884dff4054b36fffd64e"
+          }
+        },
+        "carrier": "short-meow",
+        "erased_slots": 0,
+        "before_eof": true
+      },
+      {
+        "sent": {
+          "version": 1,
+          "id": 1470564514,
+          "kind": "request",
+          "fields": {
+            "context": 2896613770,
+            "x-awlp-session": 2868228388,
+            "action": "logic.dialogue.ask/1",
+            "value": {
+              "ask": [
+                "and",
+                [
+                  "reachable",
+                  "hub",
+                  "lab"
+                ],
+                [
+                  "authorized",
+                  "lab"
+                ],
+                [
+                  "not",
+                  [
+                    "closed",
+                    "lab"
+                  ]
+                ]
+              ]
+            }
+          }
+        },
+        "reply": {
+          "version": 1,
+          "id": 1115305485,
+          "kind": "ack",
+          "fields": {
+            "context": 1470564514,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "authorized",
+                  "lab"
+                ]
+              ]
+            },
+            "x-awlp-session": 2868228388
+          }
+        },
+        "carrier": "short-meow",
+        "erased_slots": 0,
+        "before_eof": true
+      },
+      {
+        "sent": {
+          "version": 1,
+          "id": 2823929178,
+          "kind": "request",
+          "fields": {
+            "context": 1115305485,
+            "x-awlp-session": 2868228388,
+            "action": "logic.dialogue.supply/1",
+            "value": [
+              [
+                "authorized",
+                "lab"
+              ]
+            ]
+          }
+        },
+        "reply": {
+          "version": 1,
+          "id": 1396681303,
+          "kind": "ack",
+          "fields": {
+            "context": 2823929178,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "f1",
+                "f2",
+                "f3",
+                "premise:0",
+                "r1",
+                "r2"
+              ]
+            },
+            "x-awlp-session": 2868228388
+          }
+        },
+        "carrier": "protected-meow",
+        "erased_slots": 6,
+        "before_eof": true
+      },
+      {
+        "sent": {
+          "version": 1,
+          "id": 268018076,
+          "kind": "close",
+          "fields": {
+            "context": 1396681303,
+            "x-awlp-session": 2868228388
+          }
+        },
+        "reply": {
+          "version": 1,
+          "id": 1958327101,
+          "kind": "ack",
+          "fields": {
+            "context": 268018076,
+            "x-awlp-session": 2868228388,
+            "state": "closed"
+          }
+        },
+        "carrier": "short-meow",
+        "erased_slots": 0,
+        "before_eof": true
+      }
+    ],
+    "wall_seconds": 3.006,
+    "audio_seconds": {
+      "a": 159.3,
+      "b": 154.58
+    }
+  },
+  "negative": {
+    "transport": "PCM16LE pipes",
+    "states": [
+      "ready",
+      "unknown",
+      "false",
+      "closed"
+    ],
+    "turns": [
+      {
+        "sent": {
+          "version": 1,
+          "id": 2451839443,
+          "kind": "hello",
+          "fields": {
+            "sender": "A",
+            "versions": [
+              1
+            ],
+            "action": "logic.dialogue/1",
+            "x-awlp-lexicon": "caacca3048ea884dff4054b36fffd64e"
+          }
+        },
+        "reply": {
+          "version": 1,
+          "id": 3528676731,
+          "kind": "ack",
+          "fields": {
+            "context": 2451839443,
+            "x-awlp-session": 2451839443,
+            "state": "ready",
+            "x-awlp-lexicon": "caacca3048ea884dff4054b36fffd64e"
+          }
+        },
+        "carrier": "short-meow",
+        "erased_slots": 0,
+        "before_eof": true
+      },
+      {
+        "sent": {
+          "version": 1,
+          "id": 1632057257,
+          "kind": "request",
+          "fields": {
+            "context": 3528676731,
+            "x-awlp-session": 2451839443,
+            "action": "logic.dialogue.ask/1",
+            "value": {
+              "ask": [
+                "and",
+                [
+                  "reachable",
+                  "hub",
+                  "lab"
+                ],
+                [
+                  "authorized",
+                  "lab"
+                ],
+                [
+                  "not",
+                  [
+                    "closed",
+                    "lab"
+                  ]
+                ]
+              ]
+            }
+          }
+        },
+        "reply": {
+          "version": 1,
+          "id": 2706271377,
+          "kind": "ack",
+          "fields": {
+            "context": 1632057257,
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "authorized",
+                  "lab"
+                ]
+              ]
+            },
+            "x-awlp-session": 2451839443
+          }
+        },
+        "carrier": "short-meow",
+        "erased_slots": 0,
+        "before_eof": true
+      },
+      {
+        "sent": {
+          "version": 1,
+          "id": 2916172416,
+          "kind": "request",
+          "fields": {
+            "context": 2706271377,
+            "x-awlp-session": 2451839443,
+            "action": "logic.dialogue.supply/1",
+            "value": [
+              [
+                "not",
+                [
+                  "authorized",
+                  "lab"
+                ]
+              ]
+            ]
+          }
+        },
+        "reply": {
+          "version": 1,
+          "id": 3025589801,
+          "kind": "ack",
+          "fields": {
+            "context": 2916172416,
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "premise:0"
+              ]
+            },
+            "x-awlp-session": 2451839443
+          }
+        },
+        "carrier": "protected-meow",
+        "erased_slots": 6,
+        "before_eof": true
+      },
+      {
+        "sent": {
+          "version": 1,
+          "id": 1458578102,
+          "kind": "close",
+          "fields": {
+            "context": 3025589801,
+            "x-awlp-session": 2451839443
+          }
+        },
+        "reply": {
+          "version": 1,
+          "id": 326422803,
+          "kind": "ack",
+          "fields": {
+            "context": 1458578102,
+            "x-awlp-session": 2451839443,
+            "state": "closed"
+          }
+        },
+        "carrier": "short-meow",
+        "erased_slots": 0,
+        "before_eof": true
+      }
+    ],
+    "wall_seconds": 2.891,
+    "audio_seconds": {
+      "a": 164.02,
+      "b": 135.7
+    }
+  }
+}

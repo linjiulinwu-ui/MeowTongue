@@ -1,0 +1,1123 @@
+{
+  "version": "0.2.0.dev79",
+  "date": "2026-12-02",
+  "seed": null,
+  "model": "local AWLP reference engine",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "examples/language/translated_exchange_demo.py"
+  ],
+  "semantic_acts": {
+    "questions": 6,
+    "evidence_replies": 18
+  },
+  "exchanges": [
+    {
+      "label": "公鸡",
+      "type": "noun",
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 7951,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "exists.open",
+                "?w",
+                [
+                  "contains",
+                  "检查区",
+                  "?w"
+                ],
+                [
+                  "instance_of",
+                  "?w",
+                  "oewn-01794799-n"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 167,
+        "original_speed_seconds": 148.5,
+        "sha256": "ce59abbebddf1a0e135e34bd8ea2d3d08d5368d9bcbf6264240ad8fc1ed53dcf"
+      },
+      "trials": {
+        "matching": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "contains",
+                "检查区",
+                "现场对象"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "现场对象",
+                "oewn-01794799-n"
+              ]
+            }
+          ],
+          "expected": "true",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 418199759,
+              "kind": "ack",
+              "fields": {
+                "context": 7951,
+                "state": "true",
+                "value": {
+                  "state": "true",
+                  "support": [
+                    "fact:0",
+                    "fact:1"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 64,
+            "original_speed_seconds": 32.34,
+            "sha256": "1301edf7e6bd6980217d5fdd32559258220b28b866f88c0b2a89cd6975a7aab9"
+          }
+        },
+        "split-type-and-place": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "contains",
+                "检查区",
+                "现场对象"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "另一件物品",
+                "oewn-01794799-n"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 3132003463,
+              "kind": "ack",
+              "fields": {
+                "context": 7951,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "instance_of",
+                      "现场对象",
+                      "oewn-01794799-n"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 95,
+            "original_speed_seconds": 48.18,
+            "sha256": "11c858289fbbcef19fe78034defc9e9c14c0381f8583e0065fa438c5711157e0"
+          }
+        },
+        "explicit-other-type": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "contains",
+                "检查区",
+                "现场对象"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "not",
+                [
+                  "instance_of",
+                  "现场对象",
+                  "oewn-01794799-n"
+                ]
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 2951705217,
+              "kind": "ack",
+              "fields": {
+                "context": 7951,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown"
+                }
+              }
+            },
+            "canonical_packet_bytes": 47,
+            "original_speed_seconds": 13.86,
+            "sha256": "41a7507666da092748977934d9d2c378306dddf871d8129860a9d0c6290ad834"
+          }
+        }
+      }
+    },
+    {
+      "label": "海峡",
+      "type": "noun",
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 7952,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "exists.open",
+                "?w",
+                [
+                  "contains",
+                  "检查区",
+                  "?w"
+                ],
+                [
+                  "instance_of",
+                  "?w",
+                  "oewn-09469019-n"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 167,
+        "original_speed_seconds": 148.5,
+        "sha256": "3c687e0faa1282420dca963b87772ce1b7c435fee80d1c8a271a9861faaaa11a"
+      },
+      "trials": {
+        "matching": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "contains",
+                "检查区",
+                "现场对象"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "现场对象",
+                "oewn-09469019-n"
+              ]
+            }
+          ],
+          "expected": "true",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 2388448116,
+              "kind": "ack",
+              "fields": {
+                "context": 7952,
+                "state": "true",
+                "value": {
+                  "state": "true",
+                  "support": [
+                    "fact:0",
+                    "fact:1"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 64,
+            "original_speed_seconds": 32.34,
+            "sha256": "8d9c7598a288779b2e7822f6547c9cd7a09b01d8b25d51a8fff532397f127555"
+          }
+        },
+        "split-type-and-place": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "contains",
+                "检查区",
+                "现场对象"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "另一件物品",
+                "oewn-09469019-n"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 3296560685,
+              "kind": "ack",
+              "fields": {
+                "context": 7952,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "instance_of",
+                      "现场对象",
+                      "oewn-09469019-n"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 95,
+            "original_speed_seconds": 48.18,
+            "sha256": "2920650bd69267cc81115bf376389d9179de37579fa496c73719bffd70ab3454"
+          }
+        },
+        "explicit-other-type": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "contains",
+                "检查区",
+                "现场对象"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "not",
+                [
+                  "instance_of",
+                  "现场对象",
+                  "oewn-09469019-n"
+                ]
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 3063039290,
+              "kind": "ack",
+              "fields": {
+                "context": 7952,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown"
+                }
+              }
+            },
+            "canonical_packet_bytes": 47,
+            "original_speed_seconds": 13.86,
+            "sha256": "45416b6f2ca929c9bd69566627bed186c8f2fe71b88c0a37cc1aae0a9dafc9bd"
+          }
+        }
+      }
+    },
+    {
+      "label": "活字版框",
+      "type": "noun",
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 7953,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "exists.open",
+                "?w",
+                [
+                  "contains",
+                  "检查区",
+                  "?w"
+                ],
+                [
+                  "instance_of",
+                  "?w",
+                  "oewn-03013937-n"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 167,
+        "original_speed_seconds": 148.5,
+        "sha256": "12ef42903f56584307d4840f9072acdc81d4504b3e5f14a3de9964d934c36086"
+      },
+      "trials": {
+        "matching": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "contains",
+                "检查区",
+                "现场对象"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "现场对象",
+                "oewn-03013937-n"
+              ]
+            }
+          ],
+          "expected": "true",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 1852604586,
+              "kind": "ack",
+              "fields": {
+                "context": 7953,
+                "state": "true",
+                "value": {
+                  "state": "true",
+                  "support": [
+                    "fact:0",
+                    "fact:1"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 64,
+            "original_speed_seconds": 32.34,
+            "sha256": "ca63e2e3d3d3e4487da45e3a4f8b406aa01e7e1592d57728979ffa72b0785c05"
+          }
+        },
+        "split-type-and-place": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "contains",
+                "检查区",
+                "现场对象"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "另一件物品",
+                "oewn-03013937-n"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 2990167218,
+              "kind": "ack",
+              "fields": {
+                "context": 7953,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "instance_of",
+                      "现场对象",
+                      "oewn-03013937-n"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 95,
+            "original_speed_seconds": 48.18,
+            "sha256": "f6580be5fd6f475d983486a48b7c62fa3067d6a1b29988e70768472c8ded74df"
+          }
+        },
+        "explicit-other-type": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "contains",
+                "检查区",
+                "现场对象"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "not",
+                [
+                  "instance_of",
+                  "现场对象",
+                  "oewn-03013937-n"
+                ]
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 2488577357,
+              "kind": "ack",
+              "fields": {
+                "context": 7953,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown"
+                }
+              }
+            },
+            "canonical_packet_bytes": 47,
+            "original_speed_seconds": 13.86,
+            "sha256": "0457d9c6180d6516dee8715b0f0bac184bd629c5c3cc3b5d443463ccf88b8b0d"
+          }
+        }
+      }
+    },
+    {
+      "label": "筏板基础",
+      "type": "noun",
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 7954,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "exists.open",
+                "?w",
+                [
+                  "contains",
+                  "检查区",
+                  "?w"
+                ],
+                [
+                  "instance_of",
+                  "?w",
+                  "oewn-04052867-n"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 167,
+        "original_speed_seconds": 148.5,
+        "sha256": "aaab7a6ab73a7446df401890a6c15653e63dc1f3386b6cf4754e53ea48f27ed0"
+      },
+      "trials": {
+        "matching": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "contains",
+                "检查区",
+                "现场对象"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "现场对象",
+                "oewn-04052867-n"
+              ]
+            }
+          ],
+          "expected": "true",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 1929529154,
+              "kind": "ack",
+              "fields": {
+                "context": 7954,
+                "state": "true",
+                "value": {
+                  "state": "true",
+                  "support": [
+                    "fact:0",
+                    "fact:1"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 64,
+            "original_speed_seconds": 32.34,
+            "sha256": "f5c85349f31f1285d3932763d3fd6902eab5c8c646fca3077d2660e1d0fc3bb9"
+          }
+        },
+        "split-type-and-place": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "contains",
+                "检查区",
+                "现场对象"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "另一件物品",
+                "oewn-04052867-n"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 3920942823,
+              "kind": "ack",
+              "fields": {
+                "context": 7954,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "instance_of",
+                      "现场对象",
+                      "oewn-04052867-n"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 95,
+            "original_speed_seconds": 48.18,
+            "sha256": "238fc78f4f55fde9616f35d350f24faf698ffca89707cdd9585cba66e060ade1"
+          }
+        },
+        "explicit-other-type": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "contains",
+                "检查区",
+                "现场对象"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "not",
+                [
+                  "instance_of",
+                  "现场对象",
+                  "oewn-04052867-n"
+                ]
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 1221362718,
+              "kind": "ack",
+              "fields": {
+                "context": 7954,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown"
+                }
+              }
+            },
+            "canonical_packet_bytes": 47,
+            "original_speed_seconds": 13.86,
+            "sha256": "07a8b0d8864bfa37de08e38ef4051aa5a55395a2b8eae0f567302b6fdd27f42f"
+          }
+        }
+      }
+    },
+    {
+      "label": "铆接",
+      "type": "action",
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 7955,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "happens",
+                  "收到记录的事件"
+                ],
+                [
+                  "instance_of",
+                  "收到记录的事件",
+                  "oewn-01369969-v"
+                ],
+                [
+                  "agent_of",
+                  "实施方",
+                  "收到记录的事件"
+                ],
+                [
+                  "patient_of",
+                  "所指对象",
+                  "收到记录的事件"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 272,
+        "original_speed_seconds": 193.38,
+        "sha256": "cf8aa70819ab99a6918e10d4f50d2fc7b7707cb6aa56167270bbd54a8eee800d"
+      },
+      "trials": {
+        "matching": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "happens",
+                "收到记录的事件"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "收到记录的事件",
+                "oewn-01369969-v"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "agent_of",
+                "实施方",
+                "收到记录的事件"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "patient_of",
+                "所指对象",
+                "收到记录的事件"
+              ]
+            }
+          ],
+          "expected": "true",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 230954140,
+              "kind": "ack",
+              "fields": {
+                "context": 7955,
+                "state": "true",
+                "value": {
+                  "state": "true",
+                  "support": [
+                    "fact:0",
+                    "fact:1",
+                    "fact:2",
+                    "fact:3"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 78,
+            "original_speed_seconds": 37.62,
+            "sha256": "aa3ab71460fc13976f2413bd3ed3af80d34ea881a79abae0946b5929ca067bb3"
+          }
+        },
+        "another-patient": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "happens",
+                "收到记录的事件"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "收到记录的事件",
+                "oewn-01369969-v"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "agent_of",
+                "实施方",
+                "收到记录的事件"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "patient_of",
+                "另外的对象",
+                "收到记录的事件"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 649943132,
+              "kind": "ack",
+              "fields": {
+                "context": 7955,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "patient_of",
+                      "所指对象",
+                      "收到记录的事件"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 100,
+            "original_speed_seconds": 58.74,
+            "sha256": "54181a4f899a17cae2c093bb61e55ef02e2008c7e8175f9d913137ea680851ea"
+          }
+        },
+        "denied-actual-event": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "not",
+                [
+                  "happens",
+                  "收到记录的事件"
+                ]
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "收到记录的事件",
+                "oewn-01369969-v"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "agent_of",
+                "实施方",
+                "收到记录的事件"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "patient_of",
+                "所指对象",
+                "收到记录的事件"
+              ]
+            }
+          ],
+          "expected": "false",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 3114689212,
+              "kind": "ack",
+              "fields": {
+                "context": 7955,
+                "state": "false",
+                "value": {
+                  "state": "false",
+                  "refute": [
+                    "fact:0"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 58,
+            "original_speed_seconds": 24.42,
+            "sha256": "d5d1e70e021f86579f691800e25874bdf77f2371e01b8dfa4627ea6684e3e3a0"
+          }
+        }
+      }
+    },
+    {
+      "label": "加载入内存",
+      "type": "action",
+      "question": {
+        "decoded": {
+          "version": 1,
+          "id": 7956,
+          "kind": "request",
+          "fields": {
+            "action": "open.language/1",
+            "value": {
+              "act": "ask",
+              "ask": [
+                "and",
+                [
+                  "happens",
+                  "收到记录的事件"
+                ],
+                [
+                  "instance_of",
+                  "收到记录的事件",
+                  "oewn-02236692-v"
+                ],
+                [
+                  "agent_of",
+                  "实施方",
+                  "收到记录的事件"
+                ],
+                [
+                  "patient_of",
+                  "所指对象",
+                  "收到记录的事件"
+                ]
+              ]
+            },
+            "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+          }
+        },
+        "canonical_packet_bytes": 272,
+        "original_speed_seconds": 193.38,
+        "sha256": "d7a48deb202bac817385594db17bcb95c09eb76afbbc38879ff72e4f42fa9a93"
+      },
+      "trials": {
+        "matching": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "happens",
+                "收到记录的事件"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "收到记录的事件",
+                "oewn-02236692-v"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "agent_of",
+                "实施方",
+                "收到记录的事件"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "patient_of",
+                "所指对象",
+                "收到记录的事件"
+              ]
+            }
+          ],
+          "expected": "true",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 134118495,
+              "kind": "ack",
+              "fields": {
+                "context": 7956,
+                "state": "true",
+                "value": {
+                  "state": "true",
+                  "support": [
+                    "fact:0",
+                    "fact:1",
+                    "fact:2",
+                    "fact:3"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 78,
+            "original_speed_seconds": 37.62,
+            "sha256": "0da25ca5e7a14f81001bc9563ea292c8fdd34a4ca90e83eddfd30a033ae25050"
+          }
+        },
+        "another-patient": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "happens",
+                "收到记录的事件"
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "收到记录的事件",
+                "oewn-02236692-v"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "agent_of",
+                "实施方",
+                "收到记录的事件"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "patient_of",
+                "另外的对象",
+                "收到记录的事件"
+              ]
+            }
+          ],
+          "expected": "unknown",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 435832964,
+              "kind": "ack",
+              "fields": {
+                "context": 7956,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "patient_of",
+                      "所指对象",
+                      "收到记录的事件"
+                    ]
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 100,
+            "original_speed_seconds": 58.74,
+            "sha256": "bce86e90d49918e5b6b258a9736d3b3aee8b3e836c89908e53dc3f732c684106"
+          }
+        },
+        "denied-actual-event": {
+          "facts": [
+            {
+              "id": "fact:0",
+              "literal": [
+                "not",
+                [
+                  "happens",
+                  "收到记录的事件"
+                ]
+              ]
+            },
+            {
+              "id": "fact:1",
+              "literal": [
+                "instance_of",
+                "收到记录的事件",
+                "oewn-02236692-v"
+              ]
+            },
+            {
+              "id": "fact:2",
+              "literal": [
+                "agent_of",
+                "实施方",
+                "收到记录的事件"
+              ]
+            },
+            {
+              "id": "fact:3",
+              "literal": [
+                "patient_of",
+                "所指对象",
+                "收到记录的事件"
+              ]
+            }
+          ],
+          "expected": "false",
+          "reply": {
+            "decoded": {
+              "version": 1,
+              "id": 200920317,
+              "kind": "ack",
+              "fields": {
+                "context": 7956,
+                "state": "false",
+                "value": {
+                  "state": "false",
+                  "refute": [
+                    "fact:0"
+                  ]
+                }
+              }
+            },
+            "canonical_packet_bytes": 58,
+            "original_speed_seconds": 24.42,
+            "sha256": "8105cd51e814081a6f747034d9d24693d291d67dd7287ba8e9226d2d12d8ea6e"
+          }
+        }
+      }
+    }
+  ]
+}

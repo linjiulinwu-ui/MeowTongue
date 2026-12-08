@@ -1,0 +1,19 @@
+{
+  "common_facts": [
+    {"id": "studio-meter", "literal": ["quiet", "studio"]},
+    {"id": "studio-door", "literal": ["not", ["occupied", "studio"]]},
+    {"id": "lounge-door", "literal": ["not", ["occupied", "lounge"]]},
+    {"id": "workshop-door", "literal": ["occupied", "workshop"]},
+    {"id": "tablet-status", "literal": ["ready", "tablet"]},
+    {"id": "speaker-status", "literal": ["not", ["ready", "speaker"]]}
+  ],
+  "cases": [
+    {"name": "confirmed", "expected": "true", "facts": [{"id": "lounge-meter", "literal": ["quiet", "lounge"]}]},
+    {"name": "missing", "expected": "unknown", "facts": []},
+    {"name": "conflict", "expected": "both", "facts": [
+      {"id": "lounge-meter", "literal": ["quiet", "lounge"]},
+      {"id": "lounge-event", "literal": ["not", ["quiet", "lounge"]]}
+    ]},
+    {"name": "refuted", "expected": "false", "facts": [{"id": "lounge-event", "literal": ["not", ["quiet", "lounge"]]}]}
+  ]
+}

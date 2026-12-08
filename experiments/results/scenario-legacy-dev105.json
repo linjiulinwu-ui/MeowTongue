@@ -1,0 +1,1219 @@
+{
+  "version": "0.2.0.dev105",
+  "receiver_version": "0.2.0.dev77",
+  "date": "2026-12-04",
+  "seed": null,
+  "model": "installed legacy AWLP reference engine",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "runs/language-dev105/verify_legacy.py"
+  ],
+  "environment": {
+    "PYTHONPATH": "runs/language-dev77/installed"
+  },
+  "observations": [
+    {
+      "case": "01-19",
+      "trial": "one-real-model-counterexample",
+      "decoded": {
+        "version": 1,
+        "id": 10501,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "and",
+              [
+                "instance_of",
+                "说话者昨日带伞的替代行程",
+                "awlp-scenario/1:counterfactual"
+              ],
+              [
+                "describes",
+                "说话者昨日带伞的替代行程",
+                "awlp-quote/1:[\"happens\",\"说话者昨日出门带伞\"]"
+              ],
+              [
+                "exists",
+                {
+                  "?world": "worlds"
+                },
+                [
+                  "listed_in",
+                  "?world",
+                  "说话者昨日带伞的替代行程"
+                ]
+              ],
+              [
+                "forall",
+                {
+                  "?world": "worlds"
+                },
+                [
+                  "and",
+                  [
+                    "listed_in",
+                    "?world",
+                    "说话者昨日带伞的替代行程"
+                  ],
+                  [
+                    "supports",
+                    "?world",
+                    "awlp-quote/1:[\"not\",[\"wet\",\"说话者昨日行程末的衣物\"]]"
+                  ]
+                ]
+              ]
+            ]
+          },
+          "x-awlp-domains": "09df3239f0b37d0aae0a52092cf20b33",
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "reply": {
+        "context": 10501,
+        "state": "false",
+        "value": {
+          "state": "false",
+          "refute": [
+            "evidence:6"
+          ]
+        }
+      }
+    },
+    {
+      "case": "01-19",
+      "trial": "support-under-the-wrong-assumption",
+      "decoded": {
+        "version": 1,
+        "id": 10501,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "and",
+              [
+                "instance_of",
+                "说话者昨日带伞的替代行程",
+                "awlp-scenario/1:counterfactual"
+              ],
+              [
+                "describes",
+                "说话者昨日带伞的替代行程",
+                "awlp-quote/1:[\"happens\",\"说话者昨日出门带伞\"]"
+              ],
+              [
+                "exists",
+                {
+                  "?world": "worlds"
+                },
+                [
+                  "listed_in",
+                  "?world",
+                  "说话者昨日带伞的替代行程"
+                ]
+              ],
+              [
+                "forall",
+                {
+                  "?world": "worlds"
+                },
+                [
+                  "and",
+                  [
+                    "listed_in",
+                    "?world",
+                    "说话者昨日带伞的替代行程"
+                  ],
+                  [
+                    "supports",
+                    "?world",
+                    "awlp-quote/1:[\"not\",[\"wet\",\"说话者昨日行程末的衣物\"]]"
+                  ]
+                ]
+              ]
+            ]
+          },
+          "x-awlp-domains": "09df3239f0b37d0aae0a52092cf20b33",
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "reply": {
+        "context": 10501,
+        "state": "unknown",
+        "value": {
+          "state": "unknown",
+          "need": [
+            [
+              "listed_in",
+              "w-5739d531dc9a2ef355a2d68c5d941310",
+              "说话者昨日带伞的替代行程"
+            ],
+            [
+              "supports",
+              "w-5739d531dc9a2ef355a2d68c5d941310",
+              "awlp-quote/1:[\"not\",[\"wet\",\"说话者昨日行程末的衣物\"]]"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "case": "01-19",
+      "trial": "actual-outcome-alone",
+      "decoded": {
+        "version": 1,
+        "id": 10501,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "and",
+              [
+                "instance_of",
+                "说话者昨日带伞的替代行程",
+                "awlp-scenario/1:counterfactual"
+              ],
+              [
+                "describes",
+                "说话者昨日带伞的替代行程",
+                "awlp-quote/1:[\"happens\",\"说话者昨日出门带伞\"]"
+              ],
+              [
+                "exists",
+                {
+                  "?world": "worlds"
+                },
+                [
+                  "listed_in",
+                  "?world",
+                  "说话者昨日带伞的替代行程"
+                ]
+              ],
+              [
+                "forall",
+                {
+                  "?world": "worlds"
+                },
+                [
+                  "and",
+                  [
+                    "listed_in",
+                    "?world",
+                    "说话者昨日带伞的替代行程"
+                  ],
+                  [
+                    "supports",
+                    "?world",
+                    "awlp-quote/1:[\"not\",[\"wet\",\"说话者昨日行程末的衣物\"]]"
+                  ]
+                ]
+              ]
+            ]
+          },
+          "x-awlp-domains": "09df3239f0b37d0aae0a52092cf20b33",
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "reply": {
+        "context": 10501,
+        "state": "unknown",
+        "value": {
+          "state": "unknown",
+          "need": [
+            [
+              "listed_in",
+              "w-02157829a729aaf6fdbeb7fe99cb3b01",
+              "说话者昨日带伞的替代行程"
+            ],
+            [
+              "listed_in",
+              "w-5739d531dc9a2ef355a2d68c5d941310",
+              "说话者昨日带伞的替代行程"
+            ],
+            [
+              "supports",
+              "w-02157829a729aaf6fdbeb7fe99cb3b01",
+              "awlp-quote/1:[\"not\",[\"wet\",\"说话者昨日行程末的衣物\"]]"
+            ],
+            [
+              "supports",
+              "w-5739d531dc9a2ef355a2d68c5d941310",
+              "awlp-quote/1:[\"not\",[\"wet\",\"说话者昨日行程末的衣物\"]]"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "case": "06-19",
+      "trial": "one-real-model-counterexample",
+      "decoded": {
+        "version": 1,
+        "id": 10505,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "and",
+              [
+                "instance_of",
+                "本实验无断电的替代经历",
+                "awlp-scenario/1:counterfactual"
+              ],
+              [
+                "describes",
+                "本实验无断电的替代经历",
+                "awlp-quote/1:[\"not\",[\"happens\",\"这次实验当轮断电\"]]"
+              ],
+              [
+                "exists",
+                {
+                  "?world": "worlds"
+                },
+                [
+                  "listed_in",
+                  "?world",
+                  "本实验无断电的替代经历"
+                ]
+              ],
+              [
+                "exists",
+                {
+                  "?world": "worlds"
+                },
+                [
+                  "and",
+                  [
+                    "listed_in",
+                    "?world",
+                    "本实验无断电的替代经历"
+                  ],
+                  [
+                    "supports",
+                    "?world",
+                    "awlp-quote/1:[\"and\",[\"happens\",\"这次实验完成\"],[\"before\",\"这次实验完成\",\"原约定完成时点\"]]"
+                  ]
+                ]
+              ]
+            ]
+          },
+          "x-awlp-domains": "d9618766242f233b78e94faf46684a47",
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "reply": {
+        "context": 10505,
+        "state": "true",
+        "value": {
+          "state": "true",
+          "support": [
+            "evidence:1",
+            "evidence:2",
+            "evidence:3",
+            "evidence:4"
+          ]
+        }
+      }
+    },
+    {
+      "case": "06-19",
+      "trial": "support-under-the-wrong-assumption",
+      "decoded": {
+        "version": 1,
+        "id": 10505,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "and",
+              [
+                "instance_of",
+                "本实验无断电的替代经历",
+                "awlp-scenario/1:counterfactual"
+              ],
+              [
+                "describes",
+                "本实验无断电的替代经历",
+                "awlp-quote/1:[\"not\",[\"happens\",\"这次实验当轮断电\"]]"
+              ],
+              [
+                "exists",
+                {
+                  "?world": "worlds"
+                },
+                [
+                  "listed_in",
+                  "?world",
+                  "本实验无断电的替代经历"
+                ]
+              ],
+              [
+                "exists",
+                {
+                  "?world": "worlds"
+                },
+                [
+                  "and",
+                  [
+                    "listed_in",
+                    "?world",
+                    "本实验无断电的替代经历"
+                  ],
+                  [
+                    "supports",
+                    "?world",
+                    "awlp-quote/1:[\"and\",[\"happens\",\"这次实验完成\"],[\"before\",\"这次实验完成\",\"原约定完成时点\"]]"
+                  ]
+                ]
+              ]
+            ]
+          },
+          "x-awlp-domains": "d9618766242f233b78e94faf46684a47",
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "reply": {
+        "context": 10505,
+        "state": "unknown",
+        "value": {
+          "state": "unknown",
+          "need": [
+            [
+              "listed_in",
+              "w-1896f4f86e2fe18c6855616156e0b48a",
+              "本实验无断电的替代经历"
+            ],
+            [
+              "supports",
+              "w-1896f4f86e2fe18c6855616156e0b48a",
+              "awlp-quote/1:[\"and\",[\"happens\",\"这次实验完成\"],[\"before\",\"这次实验完成\",\"原约定完成时点\"]]"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "case": "06-19",
+      "trial": "actual-outcome-alone",
+      "decoded": {
+        "version": 1,
+        "id": 10505,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "and",
+              [
+                "instance_of",
+                "本实验无断电的替代经历",
+                "awlp-scenario/1:counterfactual"
+              ],
+              [
+                "describes",
+                "本实验无断电的替代经历",
+                "awlp-quote/1:[\"not\",[\"happens\",\"这次实验当轮断电\"]]"
+              ],
+              [
+                "exists",
+                {
+                  "?world": "worlds"
+                },
+                [
+                  "listed_in",
+                  "?world",
+                  "本实验无断电的替代经历"
+                ]
+              ],
+              [
+                "exists",
+                {
+                  "?world": "worlds"
+                },
+                [
+                  "and",
+                  [
+                    "listed_in",
+                    "?world",
+                    "本实验无断电的替代经历"
+                  ],
+                  [
+                    "supports",
+                    "?world",
+                    "awlp-quote/1:[\"and\",[\"happens\",\"这次实验完成\"],[\"before\",\"这次实验完成\",\"原约定完成时点\"]]"
+                  ]
+                ]
+              ]
+            ]
+          },
+          "x-awlp-domains": "d9618766242f233b78e94faf46684a47",
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "reply": {
+        "context": 10505,
+        "state": "unknown",
+        "value": {
+          "state": "unknown",
+          "need": [
+            [
+              "listed_in",
+              "w-1896f4f86e2fe18c6855616156e0b48a",
+              "本实验无断电的替代经历"
+            ],
+            [
+              "listed_in",
+              "w-f9570cb60a11e8a6668352f225b0b9f2",
+              "本实验无断电的替代经历"
+            ],
+            [
+              "supports",
+              "w-1896f4f86e2fe18c6855616156e0b48a",
+              "awlp-quote/1:[\"and\",[\"happens\",\"这次实验完成\"],[\"before\",\"这次实验完成\",\"原约定完成时点\"]]"
+            ],
+            [
+              "supports",
+              "w-f9570cb60a11e8a6668352f225b0b9f2",
+              "awlp-quote/1:[\"and\",[\"happens\",\"这次实验完成\"],[\"before\",\"这次实验完成\",\"原约定完成时点\"]]"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "case": "12-19",
+      "trial": "one-real-model-counterexample",
+      "decoded": {
+        "version": 1,
+        "id": 10509,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "and",
+              [
+                "instance_of",
+                "与所指她较早相识的替代历程",
+                "awlp-scenario/1:counterfactual"
+              ],
+              [
+                "describes",
+                "与所指她较早相识的替代历程",
+                "awlp-quote/1:[\"before\",\"说话者与所指她初次相识\",\"相关岗位窗口关闭\"]"
+              ],
+              [
+                "exists",
+                {
+                  "?world": "worlds"
+                },
+                [
+                  "listed_in",
+                  "?world",
+                  "与所指她较早相识的替代历程"
+                ]
+              ],
+              [
+                "exists",
+                {
+                  "?world": "worlds"
+                },
+                [
+                  "and",
+                  [
+                    "listed_in",
+                    "?world",
+                    "与所指她较早相识的替代历程"
+                  ],
+                  [
+                    "supports",
+                    "?world",
+                    "awlp-quote/1:[\"instance_of\",\"这两人的假设工作关系\",\"同事关系\"]"
+                  ]
+                ]
+              ]
+            ]
+          },
+          "x-awlp-domains": "52b8a6dd4baeb20970d2dbce5daf752a",
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "reply": {
+        "context": 10509,
+        "state": "true",
+        "value": {
+          "state": "true",
+          "support": [
+            "evidence:1",
+            "evidence:2",
+            "evidence:3",
+            "evidence:4"
+          ]
+        }
+      }
+    },
+    {
+      "case": "12-19",
+      "trial": "support-under-the-wrong-assumption",
+      "decoded": {
+        "version": 1,
+        "id": 10509,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "and",
+              [
+                "instance_of",
+                "与所指她较早相识的替代历程",
+                "awlp-scenario/1:counterfactual"
+              ],
+              [
+                "describes",
+                "与所指她较早相识的替代历程",
+                "awlp-quote/1:[\"before\",\"说话者与所指她初次相识\",\"相关岗位窗口关闭\"]"
+              ],
+              [
+                "exists",
+                {
+                  "?world": "worlds"
+                },
+                [
+                  "listed_in",
+                  "?world",
+                  "与所指她较早相识的替代历程"
+                ]
+              ],
+              [
+                "exists",
+                {
+                  "?world": "worlds"
+                },
+                [
+                  "and",
+                  [
+                    "listed_in",
+                    "?world",
+                    "与所指她较早相识的替代历程"
+                  ],
+                  [
+                    "supports",
+                    "?world",
+                    "awlp-quote/1:[\"instance_of\",\"这两人的假设工作关系\",\"同事关系\"]"
+                  ]
+                ]
+              ]
+            ]
+          },
+          "x-awlp-domains": "52b8a6dd4baeb20970d2dbce5daf752a",
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "reply": {
+        "context": 10509,
+        "state": "unknown",
+        "value": {
+          "state": "unknown",
+          "need": [
+            [
+              "listed_in",
+              "w-8379496ff576d6efa112f5d95b7d8de5",
+              "与所指她较早相识的替代历程"
+            ],
+            [
+              "supports",
+              "w-8379496ff576d6efa112f5d95b7d8de5",
+              "awlp-quote/1:[\"instance_of\",\"这两人的假设工作关系\",\"同事关系\"]"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "case": "12-19",
+      "trial": "actual-outcome-alone",
+      "decoded": {
+        "version": 1,
+        "id": 10509,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "and",
+              [
+                "instance_of",
+                "与所指她较早相识的替代历程",
+                "awlp-scenario/1:counterfactual"
+              ],
+              [
+                "describes",
+                "与所指她较早相识的替代历程",
+                "awlp-quote/1:[\"before\",\"说话者与所指她初次相识\",\"相关岗位窗口关闭\"]"
+              ],
+              [
+                "exists",
+                {
+                  "?world": "worlds"
+                },
+                [
+                  "listed_in",
+                  "?world",
+                  "与所指她较早相识的替代历程"
+                ]
+              ],
+              [
+                "exists",
+                {
+                  "?world": "worlds"
+                },
+                [
+                  "and",
+                  [
+                    "listed_in",
+                    "?world",
+                    "与所指她较早相识的替代历程"
+                  ],
+                  [
+                    "supports",
+                    "?world",
+                    "awlp-quote/1:[\"instance_of\",\"这两人的假设工作关系\",\"同事关系\"]"
+                  ]
+                ]
+              ]
+            ]
+          },
+          "x-awlp-domains": "52b8a6dd4baeb20970d2dbce5daf752a",
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "reply": {
+        "context": 10509,
+        "state": "unknown",
+        "value": {
+          "state": "unknown",
+          "need": [
+            [
+              "listed_in",
+              "w-80ae4292e71f9098d741bdb71b964c4c",
+              "与所指她较早相识的替代历程"
+            ],
+            [
+              "listed_in",
+              "w-8379496ff576d6efa112f5d95b7d8de5",
+              "与所指她较早相识的替代历程"
+            ],
+            [
+              "supports",
+              "w-80ae4292e71f9098d741bdb71b964c4c",
+              "awlp-quote/1:[\"instance_of\",\"这两人的假设工作关系\",\"同事关系\"]"
+            ],
+            [
+              "supports",
+              "w-8379496ff576d6efa112f5d95b7d8de5",
+              "awlp-quote/1:[\"instance_of\",\"这两人的假设工作关系\",\"同事关系\"]"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "case": "05-17",
+      "trial": "one-real-model-counterexample",
+      "decoded": {
+        "version": 1,
+        "id": 10513,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "and",
+              [
+                "instance_of",
+                "本外部服务处理这次请求的候选情景",
+                "awlp-scenario/1:possibility"
+              ],
+              [
+                "describes",
+                "本外部服务处理这次请求的候选情景",
+                "awlp-quote/1:[\"patient_of\",\"这次请求\",\"该外部服务本次处置\"]"
+              ],
+              [
+                "exists",
+                {
+                  "?world": "worlds"
+                },
+                [
+                  "listed_in",
+                  "?world",
+                  "本外部服务处理这次请求的候选情景"
+                ]
+              ],
+              [
+                "exists",
+                {
+                  "?world": "worlds"
+                },
+                [
+                  "and",
+                  [
+                    "listed_in",
+                    "?world",
+                    "本外部服务处理这次请求的候选情景"
+                  ],
+                  [
+                    "supports",
+                    "?world",
+                    "awlp-quote/1:[\"instance_of\",\"该外部服务本次响应\",\"拒绝该请求的响应\"]"
+                  ]
+                ]
+              ]
+            ]
+          },
+          "x-awlp-domains": "d90d5ecf57853403f00e29a14b23852a",
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "reply": {
+        "context": 10513,
+        "state": "true",
+        "value": {
+          "state": "true",
+          "support": [
+            "evidence:1",
+            "evidence:2",
+            "evidence:3",
+            "evidence:4"
+          ]
+        }
+      }
+    },
+    {
+      "case": "05-17",
+      "trial": "support-under-the-wrong-assumption",
+      "decoded": {
+        "version": 1,
+        "id": 10513,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "and",
+              [
+                "instance_of",
+                "本外部服务处理这次请求的候选情景",
+                "awlp-scenario/1:possibility"
+              ],
+              [
+                "describes",
+                "本外部服务处理这次请求的候选情景",
+                "awlp-quote/1:[\"patient_of\",\"这次请求\",\"该外部服务本次处置\"]"
+              ],
+              [
+                "exists",
+                {
+                  "?world": "worlds"
+                },
+                [
+                  "listed_in",
+                  "?world",
+                  "本外部服务处理这次请求的候选情景"
+                ]
+              ],
+              [
+                "exists",
+                {
+                  "?world": "worlds"
+                },
+                [
+                  "and",
+                  [
+                    "listed_in",
+                    "?world",
+                    "本外部服务处理这次请求的候选情景"
+                  ],
+                  [
+                    "supports",
+                    "?world",
+                    "awlp-quote/1:[\"instance_of\",\"该外部服务本次响应\",\"拒绝该请求的响应\"]"
+                  ]
+                ]
+              ]
+            ]
+          },
+          "x-awlp-domains": "d90d5ecf57853403f00e29a14b23852a",
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "reply": {
+        "context": 10513,
+        "state": "unknown",
+        "value": {
+          "state": "unknown",
+          "need": [
+            [
+              "listed_in",
+              "w-36978f8aaa008a8a7043565cb48ba521",
+              "本外部服务处理这次请求的候选情景"
+            ],
+            [
+              "supports",
+              "w-36978f8aaa008a8a7043565cb48ba521",
+              "awlp-quote/1:[\"instance_of\",\"该外部服务本次响应\",\"拒绝该请求的响应\"]"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "case": "05-17",
+      "trial": "actual-outcome-alone",
+      "decoded": {
+        "version": 1,
+        "id": 10513,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "and",
+              [
+                "instance_of",
+                "本外部服务处理这次请求的候选情景",
+                "awlp-scenario/1:possibility"
+              ],
+              [
+                "describes",
+                "本外部服务处理这次请求的候选情景",
+                "awlp-quote/1:[\"patient_of\",\"这次请求\",\"该外部服务本次处置\"]"
+              ],
+              [
+                "exists",
+                {
+                  "?world": "worlds"
+                },
+                [
+                  "listed_in",
+                  "?world",
+                  "本外部服务处理这次请求的候选情景"
+                ]
+              ],
+              [
+                "exists",
+                {
+                  "?world": "worlds"
+                },
+                [
+                  "and",
+                  [
+                    "listed_in",
+                    "?world",
+                    "本外部服务处理这次请求的候选情景"
+                  ],
+                  [
+                    "supports",
+                    "?world",
+                    "awlp-quote/1:[\"instance_of\",\"该外部服务本次响应\",\"拒绝该请求的响应\"]"
+                  ]
+                ]
+              ]
+            ]
+          },
+          "x-awlp-domains": "d90d5ecf57853403f00e29a14b23852a",
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "reply": {
+        "context": 10513,
+        "state": "unknown",
+        "value": {
+          "state": "unknown",
+          "need": [
+            [
+              "listed_in",
+              "w-355a2f7e2a693872c910f92c6c06ea18",
+              "本外部服务处理这次请求的候选情景"
+            ],
+            [
+              "listed_in",
+              "w-36978f8aaa008a8a7043565cb48ba521",
+              "本外部服务处理这次请求的候选情景"
+            ],
+            [
+              "supports",
+              "w-355a2f7e2a693872c910f92c6c06ea18",
+              "awlp-quote/1:[\"instance_of\",\"该外部服务本次响应\",\"拒绝该请求的响应\"]"
+            ],
+            [
+              "supports",
+              "w-36978f8aaa008a8a7043565cb48ba521",
+              "awlp-quote/1:[\"instance_of\",\"该外部服务本次响应\",\"拒绝该请求的响应\"]"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "case": "10-19",
+      "trial": "one-real-model-counterexample",
+      "decoded": {
+        "version": 1,
+        "id": 10517,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "and",
+              [
+                "instance_of",
+                "沟所在街区本日无雨的备选情景",
+                "awlp-scenario/1:possibility"
+              ],
+              [
+                "describes",
+                "沟所在街区本日无雨的备选情景",
+                "awlp-quote/1:[\"not\",[\"happens\",\"这条沟所在街区今天降雨\"]]"
+              ],
+              [
+                "exists",
+                {
+                  "?world": "worlds"
+                },
+                [
+                  "listed_in",
+                  "?world",
+                  "沟所在街区本日无雨的备选情景"
+                ]
+              ],
+              [
+                "exists",
+                {
+                  "?world": "worlds"
+                },
+                [
+                  "and",
+                  [
+                    "listed_in",
+                    "?world",
+                    "沟所在街区本日无雨的备选情景"
+                  ],
+                  [
+                    "supports",
+                    "?world",
+                    "awlp-quote/1:[\"contains\",\"所指排水沟\",\"积水\"]"
+                  ]
+                ]
+              ]
+            ]
+          },
+          "x-awlp-domains": "097254e9dd38baef1ac339882b6551ff",
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "reply": {
+        "context": 10517,
+        "state": "true",
+        "value": {
+          "state": "true",
+          "support": [
+            "evidence:1",
+            "evidence:2",
+            "evidence:3",
+            "evidence:4"
+          ]
+        }
+      }
+    },
+    {
+      "case": "10-19",
+      "trial": "support-under-the-wrong-assumption",
+      "decoded": {
+        "version": 1,
+        "id": 10517,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "and",
+              [
+                "instance_of",
+                "沟所在街区本日无雨的备选情景",
+                "awlp-scenario/1:possibility"
+              ],
+              [
+                "describes",
+                "沟所在街区本日无雨的备选情景",
+                "awlp-quote/1:[\"not\",[\"happens\",\"这条沟所在街区今天降雨\"]]"
+              ],
+              [
+                "exists",
+                {
+                  "?world": "worlds"
+                },
+                [
+                  "listed_in",
+                  "?world",
+                  "沟所在街区本日无雨的备选情景"
+                ]
+              ],
+              [
+                "exists",
+                {
+                  "?world": "worlds"
+                },
+                [
+                  "and",
+                  [
+                    "listed_in",
+                    "?world",
+                    "沟所在街区本日无雨的备选情景"
+                  ],
+                  [
+                    "supports",
+                    "?world",
+                    "awlp-quote/1:[\"contains\",\"所指排水沟\",\"积水\"]"
+                  ]
+                ]
+              ]
+            ]
+          },
+          "x-awlp-domains": "097254e9dd38baef1ac339882b6551ff",
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "reply": {
+        "context": 10517,
+        "state": "unknown",
+        "value": {
+          "state": "unknown",
+          "need": [
+            [
+              "listed_in",
+              "w-832525ba6682becef649f4d834b74757",
+              "沟所在街区本日无雨的备选情景"
+            ],
+            [
+              "supports",
+              "w-832525ba6682becef649f4d834b74757",
+              "awlp-quote/1:[\"contains\",\"所指排水沟\",\"积水\"]"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "case": "10-19",
+      "trial": "actual-outcome-alone",
+      "decoded": {
+        "version": 1,
+        "id": 10517,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "and",
+              [
+                "instance_of",
+                "沟所在街区本日无雨的备选情景",
+                "awlp-scenario/1:possibility"
+              ],
+              [
+                "describes",
+                "沟所在街区本日无雨的备选情景",
+                "awlp-quote/1:[\"not\",[\"happens\",\"这条沟所在街区今天降雨\"]]"
+              ],
+              [
+                "exists",
+                {
+                  "?world": "worlds"
+                },
+                [
+                  "listed_in",
+                  "?world",
+                  "沟所在街区本日无雨的备选情景"
+                ]
+              ],
+              [
+                "exists",
+                {
+                  "?world": "worlds"
+                },
+                [
+                  "and",
+                  [
+                    "listed_in",
+                    "?world",
+                    "沟所在街区本日无雨的备选情景"
+                  ],
+                  [
+                    "supports",
+                    "?world",
+                    "awlp-quote/1:[\"contains\",\"所指排水沟\",\"积水\"]"
+                  ]
+                ]
+              ]
+            ]
+          },
+          "x-awlp-domains": "097254e9dd38baef1ac339882b6551ff",
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "reply": {
+        "context": 10517,
+        "state": "unknown",
+        "value": {
+          "state": "unknown",
+          "need": [
+            [
+              "listed_in",
+              "w-832525ba6682becef649f4d834b74757",
+              "沟所在街区本日无雨的备选情景"
+            ],
+            [
+              "listed_in",
+              "w-cd34ff8e094492269916f368ec7792d6",
+              "沟所在街区本日无雨的备选情景"
+            ],
+            [
+              "supports",
+              "w-832525ba6682becef649f4d834b74757",
+              "awlp-quote/1:[\"contains\",\"所指排水沟\",\"积水\"]"
+            ],
+            [
+              "supports",
+              "w-cd34ff8e094492269916f368ec7792d6",
+              "awlp-quote/1:[\"contains\",\"所指排水沟\",\"积水\"]"
+            ]
+          ]
+        }
+      }
+    }
+  ]
+}

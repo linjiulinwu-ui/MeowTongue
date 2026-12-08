@@ -1,0 +1,192 @@
+{
+  "version": "0.2.0.dev74",
+  "date": "2026-12-02",
+  "seed": null,
+  "model": "local AWLP reference engine",
+  "command": [
+    "python",
+    "runs/language-dev74/verify_legacy.py"
+  ],
+  "old_archive_sha256": "1ef3df046731cc3ec3a48c3f17f9b25c5e33eca0fd187fda172f54c99e48639c",
+  "old_question": {
+    "old_peer": {
+      "version": "0.2.0.dev73",
+      "decoded": {
+        "version": 1,
+        "id": 75,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "exists",
+              {
+                "?item": "items"
+              },
+              [
+                "and",
+                [
+                  "available",
+                  "?item"
+                ],
+                [
+                  "not",
+                  [
+                    "ready",
+                    "?item",
+                    "出库"
+                  ]
+                ]
+              ]
+            ]
+          },
+          "x-awlp-domains": "673ac28943bf8bb04b39d2fedb07490d",
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "reply_kind": "ack",
+      "fields": {
+        "context": 75,
+        "state": "both",
+        "value": {
+          "state": "both",
+          "support": [
+            "fact:0",
+            "fact:2"
+          ],
+          "refute": [
+            "fact:1",
+            "fact:3"
+          ]
+        }
+      }
+    },
+    "current_peer": {
+      "version": "0.2.0.dev74",
+      "decoded": {
+        "version": 1,
+        "id": 75,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "exists",
+              {
+                "?item": "items"
+              },
+              [
+                "and",
+                [
+                  "available",
+                  "?item"
+                ],
+                [
+                  "not",
+                  [
+                    "ready",
+                    "?item",
+                    "出库"
+                  ]
+                ]
+              ]
+            ]
+          },
+          "x-awlp-domains": "673ac28943bf8bb04b39d2fedb07490d",
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "reply_kind": "ack",
+      "fields": {
+        "context": 75,
+        "state": "both",
+        "value": {
+          "state": "both",
+          "support": [
+            "fact:0",
+            "fact:2"
+          ],
+          "refute": [
+            "fact:1",
+            "fact:3"
+          ]
+        }
+      }
+    }
+  },
+  "new_claim": {
+    "old_peer": {
+      "version": "0.2.0.dev73",
+      "decoded": {
+        "version": 1,
+        "id": 741,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "assert",
+            "claim": [
+              "exists.open",
+              "?w",
+              [
+                "owns",
+                "小周",
+                "?w"
+              ],
+              [
+                "instance_of",
+                "?w",
+                "oewn-02837983-n"
+              ]
+            ]
+          },
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "reply_kind": "error",
+      "fields": {
+        "context": 741,
+        "detail": "unknown predicate or invalid arity"
+      }
+    },
+    "current_peer": {
+      "version": "0.2.0.dev74",
+      "decoded": {
+        "version": 1,
+        "id": 741,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "assert",
+            "claim": [
+              "exists.open",
+              "?w",
+              [
+                "owns",
+                "小周",
+                "?w"
+              ],
+              [
+                "instance_of",
+                "?w",
+                "oewn-02837983-n"
+              ]
+            ]
+          },
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "reply_kind": "ack",
+      "fields": {
+        "context": 741,
+        "state": "received",
+        "value": {
+          "act": "assert"
+        }
+      }
+    }
+  }
+}

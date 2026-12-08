@@ -1,0 +1,469 @@
+{
+  "environment": {
+    "system": "Windows",
+    "python": "3.13.7",
+    "numpy": "2.2.6",
+    "ffmpeg": "ffmpeg version 7.1-essentials_build-www.gyan.dev Copyright (c) 2000-2024 the FFmpeg developers"
+  },
+  "carrier": "rhythmic-meow",
+  "channel": {
+    "codec": "G.711 mu-law",
+    "rate": 8000,
+    "passband_hz": [
+      300,
+      3400
+    ]
+  },
+  "cases": [
+    {
+      "name": "rain",
+      "message": {
+        "version": 1,
+        "id": 2252629983,
+        "kind": "data",
+        "fields": {
+          "media": "text/plain; charset=utf-8",
+          "content": "雨停了吗？"
+        }
+      },
+      "compact": {
+        "wire_mode": 6,
+        "uses_han": false,
+        "body_bytes": 19,
+        "calls": 33,
+        "seconds": 34.38,
+        "clean_exact": true,
+        "g711": [
+          {
+            "snr_db": 10,
+            "seed": 391,
+            "clock_ppm": 120,
+            "exact": true
+          },
+          {
+            "snr_db": 16,
+            "seed": 815,
+            "clock_ppm": -120,
+            "exact": true
+          }
+        ]
+      },
+      "han_enabled": {
+        "wire_mode": 6,
+        "uses_han": true,
+        "body_bytes": 17,
+        "calls": 29,
+        "seconds": 31.76,
+        "clean_exact": true,
+        "g711": [
+          {
+            "snr_db": 10,
+            "seed": 391,
+            "clock_ppm": 120,
+            "exact": true
+          },
+          {
+            "snr_db": 16,
+            "seed": 815,
+            "clock_ppm": -120,
+            "exact": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "condition",
+      "message": {
+        "version": 1,
+        "id": 2252629984,
+        "kind": "data",
+        "fields": {
+          "media": "text/plain; charset=utf-8",
+          "content": "不下雨就等我。"
+        }
+      },
+      "compact": {
+        "wire_mode": 6,
+        "uses_han": false,
+        "body_bytes": 23,
+        "calls": 37,
+        "seconds": 39.92,
+        "clean_exact": true,
+        "g711": [
+          {
+            "snr_db": 10,
+            "seed": 391,
+            "clock_ppm": 120,
+            "exact": true
+          },
+          {
+            "snr_db": 16,
+            "seed": 815,
+            "clock_ppm": -120,
+            "exact": true
+          }
+        ]
+      },
+      "han_enabled": {
+        "wire_mode": 6,
+        "uses_han": true,
+        "body_bytes": 18,
+        "calls": 29,
+        "seconds": 32.39,
+        "clean_exact": true,
+        "g711": [
+          {
+            "snr_db": 10,
+            "seed": 391,
+            "clock_ppm": 120,
+            "exact": true
+          },
+          {
+            "snr_db": 16,
+            "seed": 815,
+            "clock_ppm": -120,
+            "exact": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "directions",
+      "message": {
+        "version": 1,
+        "id": 2252629985,
+        "kind": "data",
+        "fields": {
+          "media": "text/plain; charset=utf-8",
+          "content": "先把工作完成，然后到门口等我。"
+        }
+      },
+      "compact": {
+        "wire_mode": 6,
+        "uses_han": false,
+        "body_bytes": 39,
+        "calls": 57,
+        "seconds": 61.02,
+        "clean_exact": true,
+        "g711": [
+          {
+            "snr_db": 10,
+            "seed": 391,
+            "clock_ppm": 120,
+            "exact": true
+          },
+          {
+            "snr_db": 16,
+            "seed": 815,
+            "clock_ppm": -120,
+            "exact": true
+          }
+        ]
+      },
+      "han_enabled": {
+        "wire_mode": 6,
+        "uses_han": true,
+        "body_bytes": 31,
+        "calls": 49,
+        "seconds": 52.99,
+        "clean_exact": true,
+        "g711": [
+          {
+            "snr_db": 10,
+            "seed": 391,
+            "clock_ppm": 120,
+            "exact": true
+          },
+          {
+            "snr_db": 16,
+            "seed": 815,
+            "clock_ppm": -120,
+            "exact": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "report",
+      "message": {
+        "version": 1,
+        "id": 2252629986,
+        "kind": "data",
+        "fields": {
+          "media": "text/plain; charset=utf-8",
+          "content": "確認東邊的門沒有打開。請在 17:35 前回覆。",
+          "context": 45
+        }
+      },
+      "compact": {
+        "wire_mode": 6,
+        "uses_han": false,
+        "body_bytes": 61,
+        "calls": 89,
+        "seconds": 101.35,
+        "clean_exact": true,
+        "g711": [
+          {
+            "snr_db": 10,
+            "seed": 391,
+            "clock_ppm": 120,
+            "exact": true
+          },
+          {
+            "snr_db": 16,
+            "seed": 815,
+            "clock_ppm": -120,
+            "exact": true
+          }
+        ]
+      },
+      "han_enabled": {
+        "wire_mode": 6,
+        "uses_han": true,
+        "body_bytes": 57,
+        "calls": 81,
+        "seconds": 87.34,
+        "clean_exact": true,
+        "g711": [
+          {
+            "snr_db": 10,
+            "seed": 391,
+            "clock_ppm": 120,
+            "exact": true
+          },
+          {
+            "snr_db": 16,
+            "seed": 815,
+            "clock_ppm": -120,
+            "exact": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "mixed",
+      "message": {
+        "version": 1,
+        "id": 2252629987,
+        "kind": "data",
+        "fields": {
+          "media": "text/plain; charset=utf-8",
+          "content": "Gate 27 已开。Zoë / Zoë 🐈\r\n先不要进。",
+          "context": 46
+        }
+      },
+      "compact": {
+        "wire_mode": 6,
+        "uses_han": false,
+        "body_bytes": 64,
+        "calls": 93,
+        "seconds": 99.63,
+        "clean_exact": true,
+        "g711": [
+          {
+            "snr_db": 10,
+            "seed": 391,
+            "clock_ppm": 120,
+            "exact": true
+          },
+          {
+            "snr_db": 16,
+            "seed": 815,
+            "clock_ppm": -120,
+            "exact": true
+          }
+        ]
+      },
+      "han_enabled": {
+        "wire_mode": 6,
+        "uses_han": true,
+        "body_bytes": 54,
+        "calls": 77,
+        "seconds": 85.04,
+        "clean_exact": true,
+        "g711": [
+          {
+            "snr_db": 10,
+            "seed": 391,
+            "clock_ppm": 120,
+            "exact": true
+          },
+          {
+            "snr_db": 16,
+            "seed": 815,
+            "clock_ppm": -120,
+            "exact": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "english",
+      "message": {
+        "version": 1,
+        "id": 2252629988,
+        "kind": "data",
+        "fields": {
+          "media": "text/plain; charset=utf-8",
+          "content": "Did the bell ring before noon?"
+        }
+      },
+      "compact": {
+        "wire_mode": 6,
+        "uses_han": false,
+        "body_bytes": 39,
+        "calls": 57,
+        "seconds": 60.45,
+        "clean_exact": true,
+        "g711": [
+          {
+            "snr_db": 10,
+            "seed": 391,
+            "clock_ppm": 120,
+            "exact": true
+          },
+          {
+            "snr_db": 16,
+            "seed": 815,
+            "clock_ppm": -120,
+            "exact": true
+          }
+        ]
+      },
+      "han_enabled": {
+        "wire_mode": 6,
+        "uses_han": false,
+        "body_bytes": 39,
+        "calls": 57,
+        "seconds": 60.45,
+        "clean_exact": true,
+        "g711": [
+          {
+            "snr_db": 10,
+            "seed": 391,
+            "clock_ppm": 120,
+            "exact": true
+          },
+          {
+            "snr_db": 16,
+            "seed": 815,
+            "clock_ppm": -120,
+            "exact": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "japanese",
+      "message": {
+        "version": 1,
+        "id": 2252629989,
+        "kind": "data",
+        "fields": {
+          "media": "text/plain; charset=utf-8",
+          "content": "雨が降らなければ、駅で待って。"
+        }
+      },
+      "compact": {
+        "wire_mode": 6,
+        "uses_han": false,
+        "body_bytes": 39,
+        "calls": 57,
+        "seconds": 61.95,
+        "clean_exact": true,
+        "g711": [
+          {
+            "snr_db": 10,
+            "seed": 391,
+            "clock_ppm": 120,
+            "exact": true
+          },
+          {
+            "snr_db": 16,
+            "seed": 815,
+            "clock_ppm": -120,
+            "exact": true
+          }
+        ]
+      },
+      "han_enabled": {
+        "wire_mode": 6,
+        "uses_han": false,
+        "body_bytes": 39,
+        "calls": 57,
+        "seconds": 61.95,
+        "clean_exact": true,
+        "g711": [
+          {
+            "snr_db": 10,
+            "seed": 391,
+            "clock_ppm": 120,
+            "exact": true
+          },
+          {
+            "snr_db": 16,
+            "seed": 815,
+            "clock_ppm": -120,
+            "exact": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "rare",
+      "message": {
+        "version": 1,
+        "id": 2252629990,
+        "kind": "data",
+        "fields": {
+          "media": "text/plain; charset=utf-8",
+          "content": "𠮷野家，𠜎：괜찮아요? 🐈"
+        }
+      },
+      "compact": {
+        "wire_mode": 6,
+        "uses_han": false,
+        "body_bytes": 41,
+        "calls": 61,
+        "seconds": 68.02,
+        "clean_exact": true,
+        "g711": [
+          {
+            "snr_db": 10,
+            "seed": 391,
+            "clock_ppm": 120,
+            "exact": true
+          },
+          {
+            "snr_db": 16,
+            "seed": 815,
+            "clock_ppm": -120,
+            "exact": true
+          }
+        ]
+      },
+      "han_enabled": {
+        "wire_mode": 6,
+        "uses_han": false,
+        "body_bytes": 41,
+        "calls": 61,
+        "seconds": 68.02,
+        "clean_exact": true,
+        "g711": [
+          {
+            "snr_db": 10,
+            "seed": 391,
+            "clock_ppm": 120,
+            "exact": true
+          },
+          {
+            "snr_db": 16,
+            "seed": 815,
+            "clock_ppm": -120,
+            "exact": true
+          }
+        ]
+      }
+    }
+  ]
+}

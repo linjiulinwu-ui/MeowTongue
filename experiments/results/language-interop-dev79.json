@@ -1,0 +1,805 @@
+{
+  "version": "0.2.0.dev79",
+  "date": "2026-12-02",
+  "seed": null,
+  "model": "offline AWLP dev77 reference engine",
+  "model_tokens": null,
+  "receiver_version": "0.2.0.dev77",
+  "command": "With PYTHONPATH=runs/language-dev77/installed, python runs/language-dev79/verify_legacy.py",
+  "exchanges": [
+    {
+      "name": "公鸡",
+      "question": {
+        "version": 1,
+        "id": 7951,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "exists.open",
+              "?w",
+              [
+                "contains",
+                "检查区",
+                "?w"
+              ],
+              [
+                "instance_of",
+                "?w",
+                "oewn-01794799-n"
+              ]
+            ]
+          },
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "answers": {
+        "matching": {
+          "context": 7951,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "fact:0",
+              "fact:1"
+            ]
+          }
+        },
+        "split-type-and-place": {
+          "context": 7951,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "instance_of",
+                "现场对象",
+                "oewn-01794799-n"
+              ]
+            ]
+          }
+        },
+        "explicit-other-type": {
+          "context": 7951,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        }
+      }
+    },
+    {
+      "name": "海峡",
+      "question": {
+        "version": 1,
+        "id": 7952,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "exists.open",
+              "?w",
+              [
+                "contains",
+                "检查区",
+                "?w"
+              ],
+              [
+                "instance_of",
+                "?w",
+                "oewn-09469019-n"
+              ]
+            ]
+          },
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "answers": {
+        "matching": {
+          "context": 7952,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "fact:0",
+              "fact:1"
+            ]
+          }
+        },
+        "split-type-and-place": {
+          "context": 7952,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "instance_of",
+                "现场对象",
+                "oewn-09469019-n"
+              ]
+            ]
+          }
+        },
+        "explicit-other-type": {
+          "context": 7952,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        }
+      }
+    },
+    {
+      "name": "活字版框",
+      "question": {
+        "version": 1,
+        "id": 7953,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "exists.open",
+              "?w",
+              [
+                "contains",
+                "检查区",
+                "?w"
+              ],
+              [
+                "instance_of",
+                "?w",
+                "oewn-03013937-n"
+              ]
+            ]
+          },
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "answers": {
+        "matching": {
+          "context": 7953,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "fact:0",
+              "fact:1"
+            ]
+          }
+        },
+        "split-type-and-place": {
+          "context": 7953,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "instance_of",
+                "现场对象",
+                "oewn-03013937-n"
+              ]
+            ]
+          }
+        },
+        "explicit-other-type": {
+          "context": 7953,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        }
+      }
+    },
+    {
+      "name": "筏板基础",
+      "question": {
+        "version": 1,
+        "id": 7954,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "exists.open",
+              "?w",
+              [
+                "contains",
+                "检查区",
+                "?w"
+              ],
+              [
+                "instance_of",
+                "?w",
+                "oewn-04052867-n"
+              ]
+            ]
+          },
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "answers": {
+        "matching": {
+          "context": 7954,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "fact:0",
+              "fact:1"
+            ]
+          }
+        },
+        "split-type-and-place": {
+          "context": 7954,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "instance_of",
+                "现场对象",
+                "oewn-04052867-n"
+              ]
+            ]
+          }
+        },
+        "explicit-other-type": {
+          "context": 7954,
+          "state": "unknown",
+          "value": {
+            "state": "unknown"
+          }
+        }
+      }
+    },
+    {
+      "name": "铆接",
+      "question": {
+        "version": 1,
+        "id": 7955,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "and",
+              [
+                "happens",
+                "收到记录的事件"
+              ],
+              [
+                "instance_of",
+                "收到记录的事件",
+                "oewn-01369969-v"
+              ],
+              [
+                "agent_of",
+                "实施方",
+                "收到记录的事件"
+              ],
+              [
+                "patient_of",
+                "所指对象",
+                "收到记录的事件"
+              ]
+            ]
+          },
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "answers": {
+        "matching": {
+          "context": 7955,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "fact:0",
+              "fact:1",
+              "fact:2",
+              "fact:3"
+            ]
+          }
+        },
+        "another-patient": {
+          "context": 7955,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "patient_of",
+                "所指对象",
+                "收到记录的事件"
+              ]
+            ]
+          }
+        },
+        "denied-actual-event": {
+          "context": 7955,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "fact:0"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "加载入内存",
+      "question": {
+        "version": 1,
+        "id": 7956,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "and",
+              [
+                "happens",
+                "收到记录的事件"
+              ],
+              [
+                "instance_of",
+                "收到记录的事件",
+                "oewn-02236692-v"
+              ],
+              [
+                "agent_of",
+                "实施方",
+                "收到记录的事件"
+              ],
+              [
+                "patient_of",
+                "所指对象",
+                "收到记录的事件"
+              ]
+            ]
+          },
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "answers": {
+        "matching": {
+          "context": 7956,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "fact:0",
+              "fact:1",
+              "fact:2",
+              "fact:3"
+            ]
+          }
+        },
+        "another-patient": {
+          "context": 7956,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "patient_of",
+                "所指对象",
+                "收到记录的事件"
+              ]
+            ]
+          }
+        },
+        "denied-actual-event": {
+          "context": 7956,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "fact:0"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "02-06",
+      "question": {
+        "version": 1,
+        "id": 7903,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "and",
+              [
+                "happens",
+                "此次道路结冰"
+              ],
+              [
+                "instance_of",
+                "此次道路结冰",
+                "道路结冰过程"
+              ],
+              [
+                "patient_of",
+                "所指道路",
+                "此次道路结冰"
+              ],
+              [
+                "happens",
+                "此次公交改道"
+              ],
+              [
+                "instance_of",
+                "此次公交改道",
+                "实际改道事件"
+              ],
+              [
+                "patient_of",
+                "所指公交线路",
+                "此次公交改道"
+              ],
+              [
+                "causes",
+                "此次道路结冰",
+                "此次公交改道"
+              ]
+            ]
+          },
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "answers": {
+        "both-actual-with-causal-evidence": {
+          "context": 7903,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "fact:0",
+              "fact:1",
+              "fact:2",
+              "fact:3",
+              "fact:4",
+              "fact:5",
+              "fact:6"
+            ]
+          }
+        },
+        "sequence-alone": {
+          "context": 7903,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "causes",
+                "此次道路结冰",
+                "此次公交改道"
+              ]
+            ]
+          }
+        },
+        "different-cause": {
+          "context": 7903,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "causes",
+                "此次道路结冰",
+                "此次公交改道"
+              ]
+            ]
+          }
+        },
+        "reversed-link": {
+          "context": 7903,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "causes",
+                "此次道路结冰",
+                "此次公交改道"
+              ]
+            ]
+          }
+        },
+        "cause-planned-only": {
+          "context": 7903,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "happens",
+                "此次道路结冰"
+              ]
+            ]
+          }
+        },
+        "wrong-cause-participant": {
+          "context": 7903,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "patient_of",
+                "所指道路",
+                "此次道路结冰"
+              ]
+            ]
+          }
+        },
+        "only-nearby-ice-or-short-private-trip": {
+          "context": 7903,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "patient_of",
+                "所指道路",
+                "此次道路结冰"
+              ]
+            ]
+          }
+        },
+        "effect-applies-to-something-else": {
+          "context": 7903,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "patient_of",
+                "所指公交线路",
+                "此次公交改道"
+              ]
+            ]
+          }
+        },
+        "denied-causality": {
+          "context": 7903,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "fact:6"
+            ]
+          }
+        },
+        "two-sources-disagree": {
+          "context": 7903,
+          "state": "both",
+          "value": {
+            "state": "both",
+            "support": [
+              "fact:0",
+              "fact:1",
+              "fact:2",
+              "fact:3",
+              "fact:4",
+              "fact:5",
+              "fact:6"
+            ],
+            "refute": [
+              "fact:7"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "03-06",
+      "question": {
+        "version": 1,
+        "id": 7905,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "and",
+              [
+                "happens",
+                "该医生本次临时出差"
+              ],
+              [
+                "instance_of",
+                "该医生本次临时出差",
+                "临时安排的公务出差"
+              ],
+              [
+                "agent_of",
+                "所指医生",
+                "该医生本次临时出差"
+              ],
+              [
+                "happens",
+                "本次门诊停诊"
+              ],
+              [
+                "instance_of",
+                "本次门诊停诊",
+                "停诊事件"
+              ],
+              [
+                "patient_of",
+                "所指门诊",
+                "本次门诊停诊"
+              ],
+              [
+                "causes",
+                "该医生本次临时出差",
+                "本次门诊停诊"
+              ]
+            ]
+          },
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "answers": {
+        "both-actual-with-causal-evidence": {
+          "context": 7905,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "fact:0",
+              "fact:1",
+              "fact:2",
+              "fact:3",
+              "fact:4",
+              "fact:5",
+              "fact:6"
+            ]
+          }
+        },
+        "sequence-alone": {
+          "context": 7905,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "causes",
+                "该医生本次临时出差",
+                "本次门诊停诊"
+              ]
+            ]
+          }
+        },
+        "different-cause": {
+          "context": 7905,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "causes",
+                "该医生本次临时出差",
+                "本次门诊停诊"
+              ]
+            ]
+          }
+        },
+        "reversed-link": {
+          "context": 7905,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "causes",
+                "该医生本次临时出差",
+                "本次门诊停诊"
+              ]
+            ]
+          }
+        },
+        "cause-planned-only": {
+          "context": 7905,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "happens",
+                "该医生本次临时出差"
+              ]
+            ]
+          }
+        },
+        "wrong-cause-participant": {
+          "context": 7905,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "agent_of",
+                "所指医生",
+                "该医生本次临时出差"
+              ]
+            ]
+          }
+        },
+        "only-nearby-ice-or-short-private-trip": {
+          "context": 7905,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "instance_of",
+                "该医生本次临时出差",
+                "临时安排的公务出差"
+              ]
+            ]
+          }
+        },
+        "effect-applies-to-something-else": {
+          "context": 7905,
+          "state": "unknown",
+          "value": {
+            "state": "unknown",
+            "need": [
+              [
+                "patient_of",
+                "所指门诊",
+                "本次门诊停诊"
+              ]
+            ]
+          }
+        },
+        "denied-causality": {
+          "context": 7905,
+          "state": "false",
+          "value": {
+            "state": "false",
+            "refute": [
+              "fact:6"
+            ]
+          }
+        },
+        "two-sources-disagree": {
+          "context": 7905,
+          "state": "both",
+          "value": {
+            "state": "both",
+            "support": [
+              "fact:0",
+              "fact:1",
+              "fact:2",
+              "fact:3",
+              "fact:4",
+              "fact:5",
+              "fact:6"
+            ],
+            "refute": [
+              "fact:7"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

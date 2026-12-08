@@ -1,0 +1,475 @@
+{
+  "index": {
+    "edition": "2025",
+    "source_url": "https://en-word.net/downloads/english-wordnet-2025.xml.gz",
+    "source_sha256": "9ca6d1dcb75f822fdd66617f7d9da48142ace38dd544d6ad5e2feca1674ad3fe",
+    "concepts": 107519,
+    "lemmas": 127311,
+    "lemma_concept_pairs": 185129,
+    "hypernym_edges": 88075,
+    "overlays": [
+      {
+        "language": "cmn-Hans",
+        "package": "omw-cmn",
+        "version": "2.0",
+        "sha256": "7d07af60a6ced0cedc4ca114d0b60a796d3f138df0f3be21f6322e53d004e91c",
+        "source_url": "https://github.com/omwn/omw-data/releases/download/v2.0/omw-cmn-2.0.tar.xz",
+        "lemmas": 58020,
+        "concepts": 38878,
+        "lemma_concept_pairs": 75943,
+        "source_pairs": 79797,
+        "mapped_source_pairs": 75943
+      },
+      {
+        "language": "ja",
+        "package": "omw-ja",
+        "version": "2.0",
+        "sha256": "dd9d1ee444d5877298083706f011fde4159f3e10cfe48b95f1c334a2a385af44",
+        "source_url": "https://github.com/omwn/omw-data/releases/download/v2.0/omw-ja-2.0.tar.xz",
+        "lemmas": 86098,
+        "concepts": 50818,
+        "lemma_concept_pairs": 150500,
+        "source_pairs": 158069,
+        "mapped_source_pairs": 150500
+      },
+      {
+        "language": "es",
+        "package": "omw-es",
+        "version": "2.0",
+        "sha256": "d8450d42885cd51f3db39fe64219a7a003eeb432b4caa00428285fe6ab224303",
+        "source_url": "https://github.com/omwn/omw-data/releases/download/v2.0/omw-es-2.0.tar.xz",
+        "lemmas": 70167,
+        "concepts": 67827,
+        "lemma_concept_pairs": 124081,
+        "source_pairs": 145641,
+        "mapped_source_pairs": 124081
+      }
+    ]
+  },
+  "exchanges": [
+    {
+      "environment": {
+        "python": "3.13.7",
+        "os": "Windows"
+      },
+      "carrier": "short-meow",
+      "labels_by_language": {
+        "en": [
+          "cat",
+          "true cat"
+        ],
+        "cmn-Hans": [
+          "猫"
+        ],
+        "es": [
+          "felis silvestris catus",
+          "gata",
+          "gato"
+        ],
+        "ja": [
+          "にゃんにゃん",
+          "キャット",
+          "ネコ",
+          "猫"
+        ]
+      },
+      "receiver_languages": [
+        "en"
+      ],
+      "equivalent": {
+        "phrasings": [
+          {
+            "term": [
+              "猫",
+              "cmn-Hans"
+            ],
+            "category": [
+              "mammal",
+              "en"
+            ],
+            "wav_sha256": "117ce3bf997bfedb7664184e6fefeb2337e87d6dcd9c1868bcf5a592a4842bf0"
+          },
+          {
+            "term": [
+              "cat",
+              "en"
+            ],
+            "category": [
+              "哺乳動物",
+              "ja"
+            ],
+            "wav_sha256": "117ce3bf997bfedb7664184e6fefeb2337e87d6dcd9c1868bcf5a592a4842bf0"
+          },
+          {
+            "term": [
+              "ネコ",
+              "ja"
+            ],
+            "category": [
+              "mamífero",
+              "es"
+            ],
+            "wav_sha256": "117ce3bf997bfedb7664184e6fefeb2337e87d6dcd9c1868bcf5a592a4842bf0"
+          },
+          {
+            "term": [
+              "gato",
+              "es"
+            ],
+            "category": [
+              "mammal",
+              "en"
+            ],
+            "wav_sha256": "117ce3bf997bfedb7664184e6fefeb2337e87d6dcd9c1868bcf5a592a4842bf0"
+          }
+        ],
+        "request": {
+          "version": 1,
+          "id": 712,
+          "kind": "request",
+          "fields": {
+            "action": "logic.lexical/1",
+            "value": {
+              "ask": [
+                "oewn_kind_of",
+                "oewn-02124272-n",
+                "oewn-01864419-n"
+              ]
+            },
+            "x-awlp-lexicon": "caacca3048ea884dff4054b36fffd64e"
+          }
+        },
+        "reply": {
+          "version": 1,
+          "id": 3281742326,
+          "kind": "ack",
+          "fields": {
+            "context": 712,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "oewn2025:oewn-01864419-n",
+                "oewn2025:oewn-01889397-n",
+                "oewn2025:oewn-02077948-n",
+                "oewn2025:oewn-02123649-n",
+                "oewn2025:oewn-02124272-n"
+              ]
+            }
+          }
+        },
+        "request_audio_seconds": 45.43
+      },
+      "ambiguous": {
+        "word": "banco",
+        "candidate_ids": [
+          "oewn-02790795-n",
+          "oewn-02832068-n",
+          "oewn-03926989-n",
+          "oewn-08011895-n",
+          "oewn-08437235-n",
+          "oewn-09236341-n",
+          "oewn-09236967-n",
+          "oewn-09444677-n",
+          "oewn-09479337-n",
+          "oewn-13377435-n",
+          "oewn-13389491-n"
+        ],
+        "wav_created": false,
+        "confirmed": [
+          {
+            "selection": "bank",
+            "sense": "oewn-08437235-n",
+            "request": {
+              "version": 1,
+              "id": 716,
+              "kind": "request",
+              "fields": {
+                "action": "logic.lexical/1",
+                "value": {
+                  "ask": [
+                    "oewn_kind_of",
+                    "oewn-08437235-n",
+                    "oewn-08071473-n"
+                  ]
+                },
+                "x-awlp-lexicon": "caacca3048ea884dff4054b36fffd64e"
+              }
+            },
+            "reply": {
+              "version": 1,
+              "id": 3345504288,
+              "kind": "ack",
+              "fields": {
+                "context": 716,
+                "state": "true",
+                "value": {
+                  "state": "true",
+                  "support": [
+                    "oewn2025:oewn-08071473-n",
+                    "oewn2025:oewn-08437235-n"
+                  ]
+                }
+              }
+            },
+            "request_audio_seconds": 45.43
+          },
+          {
+            "selection": "bench",
+            "sense": "oewn-02832068-n",
+            "request": {
+              "version": 1,
+              "id": 717,
+              "kind": "request",
+              "fields": {
+                "action": "logic.lexical/1",
+                "value": {
+                  "ask": [
+                    "oewn_kind_of",
+                    "oewn-02832068-n",
+                    "oewn-08071473-n"
+                  ]
+                },
+                "x-awlp-lexicon": "caacca3048ea884dff4054b36fffd64e"
+              }
+            },
+            "reply": {
+              "version": 1,
+              "id": 3688024049,
+              "kind": "ack",
+              "fields": {
+                "context": 717,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "oewn_kind_of",
+                      "oewn-02832068-n",
+                      "oewn-08071473-n"
+                    ]
+                  ]
+                }
+              }
+            },
+            "request_audio_seconds": 45.43
+          }
+        ]
+      }
+    },
+    {
+      "environment": {
+        "python": "3.13.7",
+        "os": "Windows"
+      },
+      "carrier": "natural-meow",
+      "labels_by_language": {
+        "en": [
+          "cat",
+          "true cat"
+        ],
+        "cmn-Hans": [
+          "猫"
+        ],
+        "es": [
+          "felis silvestris catus",
+          "gata",
+          "gato"
+        ],
+        "ja": [
+          "にゃんにゃん",
+          "キャット",
+          "ネコ",
+          "猫"
+        ]
+      },
+      "receiver_languages": [
+        "en"
+      ],
+      "equivalent": {
+        "phrasings": [
+          {
+            "term": [
+              "猫",
+              "cmn-Hans"
+            ],
+            "category": [
+              "mammal",
+              "en"
+            ],
+            "wav_sha256": "a09fa89314222e742563c51919fd42f109e547219a721fae347cf2ad22787af3"
+          },
+          {
+            "term": [
+              "cat",
+              "en"
+            ],
+            "category": [
+              "哺乳動物",
+              "ja"
+            ],
+            "wav_sha256": "a09fa89314222e742563c51919fd42f109e547219a721fae347cf2ad22787af3"
+          },
+          {
+            "term": [
+              "ネコ",
+              "ja"
+            ],
+            "category": [
+              "mamífero",
+              "es"
+            ],
+            "wav_sha256": "a09fa89314222e742563c51919fd42f109e547219a721fae347cf2ad22787af3"
+          },
+          {
+            "term": [
+              "gato",
+              "es"
+            ],
+            "category": [
+              "mammal",
+              "en"
+            ],
+            "wav_sha256": "a09fa89314222e742563c51919fd42f109e547219a721fae347cf2ad22787af3"
+          }
+        ],
+        "request": {
+          "version": 1,
+          "id": 712,
+          "kind": "request",
+          "fields": {
+            "action": "logic.lexical/1",
+            "value": {
+              "ask": [
+                "oewn_kind_of",
+                "oewn-02124272-n",
+                "oewn-01864419-n"
+              ]
+            },
+            "x-awlp-lexicon": "caacca3048ea884dff4054b36fffd64e"
+          }
+        },
+        "reply": {
+          "version": 1,
+          "id": 3559870024,
+          "kind": "ack",
+          "fields": {
+            "context": 712,
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "oewn2025:oewn-01864419-n",
+                "oewn2025:oewn-01889397-n",
+                "oewn2025:oewn-02077948-n",
+                "oewn2025:oewn-02123649-n",
+                "oewn2025:oewn-02124272-n"
+              ]
+            }
+          }
+        },
+        "request_audio_seconds": 121.66
+      },
+      "ambiguous": {
+        "word": "banco",
+        "candidate_ids": [
+          "oewn-02790795-n",
+          "oewn-02832068-n",
+          "oewn-03926989-n",
+          "oewn-08011895-n",
+          "oewn-08437235-n",
+          "oewn-09236341-n",
+          "oewn-09236967-n",
+          "oewn-09444677-n",
+          "oewn-09479337-n",
+          "oewn-13377435-n",
+          "oewn-13389491-n"
+        ],
+        "wav_created": false,
+        "confirmed": [
+          {
+            "selection": "bank",
+            "sense": "oewn-08437235-n",
+            "request": {
+              "version": 1,
+              "id": 716,
+              "kind": "request",
+              "fields": {
+                "action": "logic.lexical/1",
+                "value": {
+                  "ask": [
+                    "oewn_kind_of",
+                    "oewn-08437235-n",
+                    "oewn-08071473-n"
+                  ]
+                },
+                "x-awlp-lexicon": "caacca3048ea884dff4054b36fffd64e"
+              }
+            },
+            "reply": {
+              "version": 1,
+              "id": 3550037064,
+              "kind": "ack",
+              "fields": {
+                "context": 716,
+                "state": "true",
+                "value": {
+                  "state": "true",
+                  "support": [
+                    "oewn2025:oewn-08071473-n",
+                    "oewn2025:oewn-08437235-n"
+                  ]
+                }
+              }
+            },
+            "request_audio_seconds": 121.66
+          },
+          {
+            "selection": "bench",
+            "sense": "oewn-02832068-n",
+            "request": {
+              "version": 1,
+              "id": 717,
+              "kind": "request",
+              "fields": {
+                "action": "logic.lexical/1",
+                "value": {
+                  "ask": [
+                    "oewn_kind_of",
+                    "oewn-02832068-n",
+                    "oewn-08071473-n"
+                  ]
+                },
+                "x-awlp-lexicon": "caacca3048ea884dff4054b36fffd64e"
+              }
+            },
+            "reply": {
+              "version": 1,
+              "id": 2680176882,
+              "kind": "ack",
+              "fields": {
+                "context": 717,
+                "state": "unknown",
+                "value": {
+                  "state": "unknown",
+                  "need": [
+                    [
+                      "oewn_kind_of",
+                      "oewn-02832068-n",
+                      "oewn-08071473-n"
+                    ]
+                  ]
+                }
+              }
+            },
+            "request_audio_seconds": 121.66
+          }
+        ]
+      }
+    }
+  ],
+  "installed_rebuild": {
+    "build_seconds": 22.692,
+    "bytes": 73150464
+  }
+}

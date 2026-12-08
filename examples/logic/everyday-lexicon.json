@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "name": "everyday",
+  "revision": 1,
+  "words": {
+    "affects": {"roles": ["cause", "outcome"], "aliases": ["影响"], "meaning": "The cause changes the outcome under the current conditions."},
+    "authorized": {"roles": ["place"], "aliases": ["准入"], "meaning": "The requester has authorization to enter the named place in this conversation."},
+    "before": {"roles": ["earlier", "later"], "aliases": ["先于"], "meaning": "The earlier event finishes before the later event starts."},
+    "believes": {"roles": ["holder", "claim"], "aliases": ["相信"], "meaning": "The holder believes the claim identified by the argument."},
+    "blocked": {"roles": ["route"], "aliases": ["堵塞"], "meaning": "The route is currently unusable due to a physical obstruction."},
+    "closed": {"roles": ["place"], "aliases": ["关闭"], "meaning": "The place is closed to entry."},
+    "contains": {"roles": ["container", "item"], "aliases": ["装有"], "meaning": "The item is physically inside the container."},
+    "deliver": {"roles": ["courier", "item", "recipient"], "aliases": ["递送"], "meaning": "The courier transfers the item into the recipient's possession."},
+    "depends_on": {"roles": ["task", "prerequisite"], "aliases": ["依赖"], "meaning": "Completing the task requires the prerequisite."},
+    "expected": {"roles": ["observer", "event"], "aliases": ["预期"], "meaning": "The observer expects the event to occur."},
+    "informed": {"roles": ["recipient", "claim"], "aliases": ["获知"], "meaning": "The recipient has received the claim as a communication."},
+    "located": {"roles": ["entity", "place"], "aliases": ["位于"], "meaning": "The entity is at the named place in the current situation."},
+    "oewn_kind_of": {"roles": ["term", "category"], "aliases": ["属于类别"], "meaning": "The 2025 Open English WordNet concept identified by term is the same as, or a hyponym of, the category concept through hypernym edges."},
+    "owns": {"roles": ["owner", "item"], "aliases": ["拥有"], "meaning": "The owner has ownership of the item."},
+    "promises": {"roles": ["speaker", "recipient", "action"], "aliases": ["承诺"], "meaning": "The speaker has promised the recipient that the action will be performed."},
+    "reachable": {"roles": ["start", "destination"], "aliases": ["可达"], "meaning": "A path exists from start to destination in the receiver's routing model."},
+    "ready": {"roles": ["entity", "task"], "aliases": ["就绪"], "meaning": "The entity is ready to begin the task."},
+    "reports": {"roles": ["source", "claim"], "aliases": ["报告"], "meaning": "The source reports the claim. This establishes who reported it."},
+    "sees": {"roles": ["observer", "entity"], "aliases": ["看见"], "meaning": "The observer has visual evidence of the entity in the current situation."},
+    "supports": {"roles": ["evidence", "claim"], "aliases": ["支持"], "meaning": "The evidence provides positive support for the identified claim."}
+  }
+}

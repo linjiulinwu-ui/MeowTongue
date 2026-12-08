@@ -1,0 +1,81 @@
+{
+  "version": "0.2.0.dev99",
+  "date": "2026-12-04",
+  "seed": null,
+  "model": "local AWLP reference engine",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "runs/language-dev99/verify_replay.py"
+  ],
+  "volume": {
+    "numerator": 18916,
+    "denominator": 69000,
+    "percent": 27.414493,
+    "reached_gates": [
+      10,
+      20
+    ],
+    "audited_gates": [
+      10,
+      20
+    ],
+    "pending_gates": []
+  },
+  "logic_quality_gate": {
+    "numerator": 168,
+    "denominator": 240,
+    "percent": 70.0,
+    "reached_gates": [
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70
+    ],
+    "audited_gates": [
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70
+    ],
+    "pending_gates": []
+  },
+  "previous_counts_preserved": {
+    "nouns": 15499,
+    "actions": 2922
+  },
+  "retained_checkpoints": [
+    10,
+    20
+  ],
+  "reproduced_evidence_evaluations": 93530,
+  "reproduced_sampled_wav_hashes": 40,
+  "editorial": {
+    "candidates": 329,
+    "accepted_by_shard": {
+      "mapped-everyday": 214,
+      "translated-actions": 71
+    },
+    "held": 44,
+    "editorial_holds": 42,
+    "targeted_context_utf8_bytes": 256485,
+    "old_catalog_pairs_checked": 1316,
+    "within_batch_close_pairs": 458,
+    "full_context_utf8_bytes": 3824369,
+    "byte_reduction_percent": 93.2934034346581,
+    "progressive_review": {
+      "name": "tokenizer.json",
+      "sha256": "d71e3a44eabb1784df9a68e9f95b251ecbf1a7af6a9f50835856b2ca9d8c14a5",
+      "full_context_tokens": 134349,
+      "first_pass_tokens": 113238,
+      "replay_tokens_to_expand_missing_known_pairs": 0
+    },
+    "prior_hold_senses_screened": 187
+  }
+}

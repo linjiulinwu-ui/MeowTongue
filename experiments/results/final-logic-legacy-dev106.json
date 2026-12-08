@@ -1,0 +1,821 @@
+{
+  "version": "0.2.0.dev106",
+  "receiver_version": "0.2.0.dev77",
+  "date": "2026-12-04",
+  "seed": null,
+  "model": "installed legacy AWLP reference engine",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "runs/language-dev106/verify_legacy.py"
+  ],
+  "environment": {
+    "PYTHONPATH": "runs/language-dev77/installed"
+  },
+  "evidence": [
+    {
+      "case": "03-19",
+      "trial": "applicability-condition-explicitly-refuted",
+      "decoded": {
+        "version": 1,
+        "id": 10606,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "and",
+              [
+                "instance_of",
+                "本病例原预约复查规则",
+                "awlp-policy/1:concessive"
+              ],
+              [
+                "valid_for",
+                "本病例原预约复查规则",
+                "awlp-quote/1:[\"listed_in\",\"本病例原定复查预约\",\"当前仍有效的复查预约\"]"
+              ],
+              [
+                "describes",
+                "本病例原预约复查规则",
+                "awlp-quote/1:[\"happens\",\"本病例发烧已消退\"]"
+              ],
+              [
+                "has_goal",
+                "本病例原预约复查规则",
+                "awlp-quote/1:[\"requires_resource\",\"本病例健康安排\",\"按本病例原有效预约复查\"]"
+              ],
+              [
+                "listed_in",
+                "本病例原定复查预约",
+                "当前仍有效的复查预约"
+              ]
+            ]
+          },
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "reply": {
+        "context": 10606,
+        "state": "true",
+        "value": {
+          "state": "true",
+          "support": [
+            "policy:0",
+            "policy:1",
+            "policy:2",
+            "policy:3",
+            "policy:4"
+          ]
+        }
+      }
+    },
+    {
+      "case": "03-19",
+      "trial": "applicability-scope-explicitly-excluded",
+      "decoded": {
+        "version": 1,
+        "id": 10606,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "and",
+              [
+                "instance_of",
+                "本病例原预约复查规则",
+                "awlp-policy/1:concessive"
+              ],
+              [
+                "valid_for",
+                "本病例原预约复查规则",
+                "awlp-quote/1:[\"listed_in\",\"本病例原定复查预约\",\"当前仍有效的复查预约\"]"
+              ],
+              [
+                "describes",
+                "本病例原预约复查规则",
+                "awlp-quote/1:[\"happens\",\"本病例发烧已消退\"]"
+              ],
+              [
+                "has_goal",
+                "本病例原预约复查规则",
+                "awlp-quote/1:[\"requires_resource\",\"本病例健康安排\",\"按本病例原有效预约复查\"]"
+              ],
+              [
+                "listed_in",
+                "本病例原定复查预约",
+                "当前仍有效的复查预约"
+              ]
+            ]
+          },
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "reply": {
+        "context": 10606,
+        "state": "false",
+        "value": {
+          "state": "false",
+          "refute": [
+            "policy:4"
+          ]
+        }
+      }
+    },
+    {
+      "case": "09-04",
+      "trial": "applicability-different-effective-times",
+      "decoded": {
+        "version": 1,
+        "id": 10614,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "and",
+              [
+                "instance_of",
+                "本虚构合同买方逾期时的卖方权利",
+                "awlp-policy/1:sufficient"
+              ],
+              [
+                "valid_for",
+                "本虚构合同买方逾期时的卖方权利",
+                "awlp-quote/1:[\"listed_in\",\"所指买方本期付款义务\",\"本合同解除权适用的付款义务\"]"
+              ],
+              [
+                "describes",
+                "本虚构合同买方逾期时的卖方权利",
+                "awlp-quote/1:[\"exists.open\",\"?due\",[\"due_by\",\"本合同买方本期付款义务\",\"?due\"],[\"or\",[\"exists.open\",\"?paid\",[\"occurs_at\",\"本合同买方本期实际付款\",\"?paid\"],[\"gt\",\"?paid\",\"?due\"]],[\"exists.open\",\"?balance\",[\"owed\",\"本合同买方\",\"本合同卖方\",\"?balance\",\"分\"],[\"exists.open\",\"?checked\",[\"occurs_at\",\"本期未清余额核对\",\"?checked\"],[\"and\",[\"gt\",\"?balance\",0],[\"gt\",\"?checked\",\"?due\"]]]]]]"
+              ],
+              [
+                "has_goal",
+                "本虚构合同买方逾期时的卖方权利",
+                "awlp-quote/1:[\"authorized\",\"本合同卖方\",\"因本付款义务逾期而解除\",\"本合同\"]"
+              ],
+              [
+                "listed_in",
+                "所指买方本期付款义务",
+                "本合同解除权适用的付款义务"
+              ],
+              [
+                "exists.open",
+                "?due",
+                [
+                  "due_by",
+                  "本合同买方本期付款义务",
+                  "?due"
+                ],
+                [
+                  "or",
+                  [
+                    "exists.open",
+                    "?paid",
+                    [
+                      "occurs_at",
+                      "本合同买方本期实际付款",
+                      "?paid"
+                    ],
+                    [
+                      "gt",
+                      "?paid",
+                      "?due"
+                    ]
+                  ],
+                  [
+                    "exists.open",
+                    "?balance",
+                    [
+                      "owed",
+                      "本合同买方",
+                      "本合同卖方",
+                      "?balance",
+                      "分"
+                    ],
+                    [
+                      "exists.open",
+                      "?checked",
+                      [
+                        "occurs_at",
+                        "本期未清余额核对",
+                        "?checked"
+                      ],
+                      [
+                        "and",
+                        [
+                          "gt",
+                          "?balance",
+                          0
+                        ],
+                        [
+                          "gt",
+                          "?checked",
+                          "?due"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          },
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "reply": {
+        "context": 10614,
+        "state": "true",
+        "value": {
+          "state": "true",
+          "support": [
+            "policy:0",
+            "policy:1",
+            "policy:2",
+            "policy:3",
+            "policy:4",
+            "policy:5",
+            "policy:6"
+          ]
+        }
+      }
+    },
+    {
+      "case": "09-04",
+      "trial": "applicability-payment-on-deadline-with-no-other-evidence",
+      "decoded": {
+        "version": 1,
+        "id": 10614,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "and",
+              [
+                "instance_of",
+                "本虚构合同买方逾期时的卖方权利",
+                "awlp-policy/1:sufficient"
+              ],
+              [
+                "valid_for",
+                "本虚构合同买方逾期时的卖方权利",
+                "awlp-quote/1:[\"listed_in\",\"所指买方本期付款义务\",\"本合同解除权适用的付款义务\"]"
+              ],
+              [
+                "describes",
+                "本虚构合同买方逾期时的卖方权利",
+                "awlp-quote/1:[\"exists.open\",\"?due\",[\"due_by\",\"本合同买方本期付款义务\",\"?due\"],[\"or\",[\"exists.open\",\"?paid\",[\"occurs_at\",\"本合同买方本期实际付款\",\"?paid\"],[\"gt\",\"?paid\",\"?due\"]],[\"exists.open\",\"?balance\",[\"owed\",\"本合同买方\",\"本合同卖方\",\"?balance\",\"分\"],[\"exists.open\",\"?checked\",[\"occurs_at\",\"本期未清余额核对\",\"?checked\"],[\"and\",[\"gt\",\"?balance\",0],[\"gt\",\"?checked\",\"?due\"]]]]]]"
+              ],
+              [
+                "has_goal",
+                "本虚构合同买方逾期时的卖方权利",
+                "awlp-quote/1:[\"authorized\",\"本合同卖方\",\"因本付款义务逾期而解除\",\"本合同\"]"
+              ],
+              [
+                "listed_in",
+                "所指买方本期付款义务",
+                "本合同解除权适用的付款义务"
+              ],
+              [
+                "exists.open",
+                "?due",
+                [
+                  "due_by",
+                  "本合同买方本期付款义务",
+                  "?due"
+                ],
+                [
+                  "or",
+                  [
+                    "exists.open",
+                    "?paid",
+                    [
+                      "occurs_at",
+                      "本合同买方本期实际付款",
+                      "?paid"
+                    ],
+                    [
+                      "gt",
+                      "?paid",
+                      "?due"
+                    ]
+                  ],
+                  [
+                    "exists.open",
+                    "?balance",
+                    [
+                      "owed",
+                      "本合同买方",
+                      "本合同卖方",
+                      "?balance",
+                      "分"
+                    ],
+                    [
+                      "exists.open",
+                      "?checked",
+                      [
+                        "occurs_at",
+                        "本期未清余额核对",
+                        "?checked"
+                      ],
+                      [
+                        "and",
+                        [
+                          "gt",
+                          "?balance",
+                          0
+                        ],
+                        [
+                          "gt",
+                          "?checked",
+                          "?due"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          },
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "reply": {
+        "context": 10614,
+        "state": "unknown",
+        "value": {
+          "state": "unknown"
+        }
+      }
+    },
+    {
+      "case": "09-04",
+      "trial": "consequence-quoted-only",
+      "decoded": {
+        "version": 1,
+        "id": 10615,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "authorized",
+              "本合同卖方",
+              "因本付款义务逾期而解除",
+              "本合同"
+            ]
+          },
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "reply": {
+        "context": 10615,
+        "state": "unknown",
+        "value": {
+          "state": "unknown",
+          "need": [
+            [
+              "authorized",
+              "本合同卖方",
+              "因本付款义务逾期而解除",
+              "本合同"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "case": "04-20",
+      "trial": "first-report-unverified",
+      "decoded": {
+        "version": 1,
+        "id": 10637,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "and",
+              [
+                "measured",
+                "同一批两份材料的前一份",
+                "本次交接列表顺位",
+                1,
+                "项"
+              ],
+              [
+                "measured",
+                "同一批两份材料的后一份",
+                "本次交接列表顺位",
+                2,
+                "项"
+              ],
+              [
+                "reports",
+                "同一批两份材料的前一份",
+                "awlp-quote/1:[\"located\",\"本批有标签的包裹\",\"样例西门交付区\"]"
+              ],
+              [
+                "reports",
+                "同一批两份材料的后一份",
+                "awlp-quote/1:[\"located\",\"本批有标签的包裹\",\"样例北门交付区\"]"
+              ],
+              [
+                "not",
+                [
+                  "located",
+                  "本批有标签的包裹",
+                  "样例西门交付区"
+                ]
+              ],
+              [
+                "located",
+                "本批有标签的包裹",
+                "样例北门交付区"
+              ]
+            ]
+          },
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "reply": {
+        "context": 10637,
+        "state": "unknown",
+        "value": {
+          "state": "unknown",
+          "need": [
+            [
+              "located",
+              "本批有标签的包裹",
+              "样例西门交付区"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "case": "04-20",
+      "trial": "both-reports-supported",
+      "decoded": {
+        "version": 1,
+        "id": 10637,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "and",
+              [
+                "measured",
+                "同一批两份材料的前一份",
+                "本次交接列表顺位",
+                1,
+                "项"
+              ],
+              [
+                "measured",
+                "同一批两份材料的后一份",
+                "本次交接列表顺位",
+                2,
+                "项"
+              ],
+              [
+                "reports",
+                "同一批两份材料的前一份",
+                "awlp-quote/1:[\"located\",\"本批有标签的包裹\",\"样例西门交付区\"]"
+              ],
+              [
+                "reports",
+                "同一批两份材料的后一份",
+                "awlp-quote/1:[\"located\",\"本批有标签的包裹\",\"样例北门交付区\"]"
+              ],
+              [
+                "not",
+                [
+                  "located",
+                  "本批有标签的包裹",
+                  "样例西门交付区"
+                ]
+              ],
+              [
+                "located",
+                "本批有标签的包裹",
+                "样例北门交付区"
+              ]
+            ]
+          },
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "reply": {
+        "context": 10637,
+        "state": "false",
+        "value": {
+          "state": "false",
+          "refute": [
+            "evidence:5"
+          ]
+        }
+      }
+    },
+    {
+      "case": "11-20",
+      "trial": "last-item-explicitly-mixed",
+      "decoded": {
+        "version": 1,
+        "id": 10665,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "and",
+              [
+                "agent_of",
+                "前文明确的她",
+                "同一批物品的分置"
+              ],
+              [
+                "happens",
+                "同一批物品的分置"
+              ],
+              [
+                "differs_from",
+                "这些物品的落位容器",
+                "那些物品的落位容器"
+              ],
+              [
+                "forall",
+                {
+                  "?item": "these"
+                },
+                [
+                  "located",
+                  "?item",
+                  "这些物品的落位容器"
+                ]
+              ],
+              [
+                "forall",
+                {
+                  "?item": "those"
+                },
+                [
+                  "located",
+                  "?item",
+                  "那些物品的落位容器"
+                ]
+              ]
+            ]
+          },
+          "x-awlp-domains": "64fc23e1cb23738c9728b931417a7238",
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "reply": {
+        "context": 10665,
+        "state": "false",
+        "value": {
+          "state": "false",
+          "refute": [
+            "evidence:7"
+          ]
+        }
+      }
+    },
+    {
+      "case": "11-20",
+      "trial": "one-item-missing",
+      "decoded": {
+        "version": 1,
+        "id": 10665,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "and",
+              [
+                "agent_of",
+                "前文明确的她",
+                "同一批物品的分置"
+              ],
+              [
+                "happens",
+                "同一批物品的分置"
+              ],
+              [
+                "differs_from",
+                "这些物品的落位容器",
+                "那些物品的落位容器"
+              ],
+              [
+                "forall",
+                {
+                  "?item": "these"
+                },
+                [
+                  "located",
+                  "?item",
+                  "这些物品的落位容器"
+                ]
+              ],
+              [
+                "forall",
+                {
+                  "?item": "those"
+                },
+                [
+                  "located",
+                  "?item",
+                  "那些物品的落位容器"
+                ]
+              ]
+            ]
+          },
+          "x-awlp-domains": "64fc23e1cb23738c9728b931417a7238",
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "reply": {
+        "context": 10665,
+        "state": "unknown",
+        "value": {
+          "state": "unknown",
+          "need": [
+            [
+              "located",
+              "那些乙",
+              "那些物品的落位容器"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "case": "09-18",
+      "trial": "equality-allowed",
+      "decoded": {
+        "version": 1,
+        "id": 10669,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "and",
+              [
+                "threshold",
+                "本虚构条款未付金额基数的违约金上限",
+                5,
+                "百分比"
+              ],
+              [
+                "forall",
+                {
+                  "?fee": "fees",
+                  "?principal": "principals"
+                },
+                [
+                  "implies",
+                  [
+                    "and",
+                    [
+                      "owed",
+                      "本条所指买方",
+                      "本条所指卖方",
+                      "?principal",
+                      "分"
+                    ],
+                    [
+                      "measured",
+                      "本条同一笔未付金额对应的违约金",
+                      "已核对金额",
+                      "?fee",
+                      "分"
+                    ]
+                  ],
+                  [
+                    "le",
+                    [
+                      "mul",
+                      100,
+                      "?fee"
+                    ],
+                    [
+                      "mul",
+                      5,
+                      "?principal"
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          },
+          "x-awlp-domains": "1c701b409904b10b138d4b105c511c38",
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "reply": {
+        "context": 10669,
+        "state": "true",
+        "value": {
+          "state": "true",
+          "support": [
+            "evidence:1",
+            "evidence:4"
+          ]
+        }
+      }
+    },
+    {
+      "case": "09-18",
+      "trial": "known-excess",
+      "decoded": {
+        "version": 1,
+        "id": 10669,
+        "kind": "request",
+        "fields": {
+          "action": "open.language/1",
+          "value": {
+            "act": "ask",
+            "ask": [
+              "and",
+              [
+                "threshold",
+                "本虚构条款未付金额基数的违约金上限",
+                5,
+                "百分比"
+              ],
+              [
+                "forall",
+                {
+                  "?fee": "fees",
+                  "?principal": "principals"
+                },
+                [
+                  "implies",
+                  [
+                    "and",
+                    [
+                      "owed",
+                      "本条所指买方",
+                      "本条所指卖方",
+                      "?principal",
+                      "分"
+                    ],
+                    [
+                      "measured",
+                      "本条同一笔未付金额对应的违约金",
+                      "已核对金额",
+                      "?fee",
+                      "分"
+                    ]
+                  ],
+                  [
+                    "le",
+                    [
+                      "mul",
+                      100,
+                      "?fee"
+                    ],
+                    [
+                      "mul",
+                      5,
+                      "?principal"
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          },
+          "x-awlp-domains": "1c701b409904b10b138d4b105c511c38",
+          "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+        }
+      },
+      "reply": {
+        "context": 10669,
+        "state": "false",
+        "value": {
+          "state": "false",
+          "refute": [
+            "evidence:2",
+            "evidence:3"
+          ]
+        }
+      }
+    }
+  ]
+}

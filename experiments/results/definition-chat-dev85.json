@@ -1,0 +1,5224 @@
+{
+  "version": "0.2.0.dev85",
+  "date": "2026-12-03",
+  "seed": null,
+  "model": "independent deterministic AWLP reference policies",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "examples/language/definition_chat_demo.py"
+  ],
+  "corpus_sha256": "894b49179e04033348b25b33c14fb091b3e8024f365bef9da3eb0a8a3e50909c",
+  "sessions": {
+    "01-15/qualifying-loan": {
+      "id": "01-15",
+      "label": "qualifying-loan",
+      "text": "我们把临时借用工位的人叫作游席。",
+      "chain": false,
+      "history": [
+        {
+          "speaker": "self",
+          "act": {
+            "act": "define",
+            "define": [
+              {
+                "name": "游席",
+                "params": [
+                  "?item"
+                ],
+                "body": [
+                  "and",
+                  [
+                    "instance_of",
+                    "?item",
+                    "人员"
+                  ],
+                  [
+                    "exists.open",
+                    "?loan",
+                    [
+                      "agent_of",
+                      "?item",
+                      "?loan"
+                    ],
+                    [
+                      "and",
+                      [
+                        "happens",
+                        "?loan"
+                      ],
+                      [
+                        "instance_of",
+                        "?loan",
+                        "oewn-02329022-v"
+                      ],
+                      [
+                        "exists.open",
+                        "?desk",
+                        [
+                          "patient_of",
+                          "?desk",
+                          "?loan"
+                        ],
+                        [
+                          "instance_of",
+                          "?desk",
+                          "提供办公席位的工位"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              }
+            ],
+            "gloss": {
+              "游席": "有实际临时借用工位的人"
+            }
+          },
+          "outcome": {
+            "state": "definition-checked",
+            "value": {
+              "act": "define",
+              "definition_digest": "01a932e46c3b9f170d51892f79a4fec04f1d20a3ab44ce4e4dcea68010a5cc83"
+            }
+          }
+        },
+        {
+          "speaker": "peer",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "游席",
+              "访客甲"
+            ]
+          },
+          "outcome": {
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "instance_of",
+                  "访客甲",
+                  "人员"
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "speaker": "self",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "游席",
+              "访客甲"
+            ]
+          },
+          "outcome": {
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "loc:0",
+                "loc:1",
+                "loc:2",
+                "loc:3",
+                "loc:4",
+                "loc:5"
+              ]
+            }
+          }
+        }
+      ],
+      "catalog": {
+        "definitions": [
+          {
+            "body": [
+              "and",
+              [
+                "instance_of",
+                "?item",
+                "人员"
+              ],
+              [
+                "exists.open",
+                "?loan",
+                [
+                  "agent_of",
+                  "?item",
+                  "?loan"
+                ],
+                [
+                  "and",
+                  [
+                    "happens",
+                    "?loan"
+                  ],
+                  [
+                    "instance_of",
+                    "?loan",
+                    "oewn-02329022-v"
+                  ],
+                  [
+                    "exists.open",
+                    "?desk",
+                    [
+                      "patient_of",
+                      "?desk",
+                      "?loan"
+                    ],
+                    [
+                      "instance_of",
+                      "?desk",
+                      "提供办公席位的工位"
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            "name": "游席",
+            "params": [
+              "?item"
+            ]
+          }
+        ],
+        "gloss": {
+          "游席": "有实际临时借用工位的人"
+        }
+      },
+      "audio": {
+        "a_to_b": {
+          "frames": 5,
+          "seconds": 277.86,
+          "wav_sha256": "c326f0b6ebbd0cf69576cb23518650b53b71aad98cb3ed801b29d6bd00d7c2af",
+          "canonical_packet_bytes": 630
+        },
+        "b_to_a": {
+          "frames": 5,
+          "seconds": 140.58,
+          "wav_sha256": "d47d394ae8111fda156e830861526e8b4e4c6cbb8a3c9d004ffabbc22fb99d57",
+          "canonical_packet_bytes": 450
+        }
+      },
+      "wire": [
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 2644128276,
+            "kind": "hello",
+            "fields": {
+              "sender": "open.chat/3",
+              "versions": [
+                3
+              ],
+              "value": 4,
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 2644128277,
+            "kind": "ack",
+            "fields": {
+              "context": 2644128276,
+              "state": "ready",
+              "value": 4,
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8",
+              "x-awlp-chat-version": 3
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 2644128278,
+            "kind": "request",
+            "fields": {
+              "context": 2644128276,
+              "action": "open.chat/2",
+              "value": "VNCAe4MA1CCMBJGDB5PUII+T1CA9pT9pdGVtpuS6uuWRmJSrZXhpc3RzLm9wZW6lP2xvYW6T1CACpT9pdGVtpT9sb2FulNQgj5LUIDKlP2xvYW6T1CA9pT9sb2Fur29ld24tMDIzMjkwMjItdpSrZXhpc3RzLm9wZW6lP2Rlc2uT1CBUpT9kZXNrpT9sb2Fuk9QgPaU/ZGVza7vmj5Dkvpvlip7lhazluK3kvY3nmoTlt6XkvY0Fpua4uOW4rQaRpT9pdGVtC4Gm5ri45bit2SHmnInlrp7pmYXkuLTml7blgJ/nlKjlt6XkvY3nmoTkuro="
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 2644128279,
+            "kind": "ack",
+            "fields": {
+              "context": 2644128278,
+              "state": "definition-checked",
+              "x-awlp-chat-version": 3,
+              "value": {
+                "act": "define",
+                "definition_digest": "01a932e46c3b9f170d51892f79a4fec04f1d20a3ab44ce4e4dcea68010a5cc83"
+              }
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 2644128280,
+            "kind": "request",
+            "fields": {
+              "context": 2644128278,
+              "action": "open.chat/2",
+              "value": "k6C8yoIA1CCGAZLUIQep6K6/5a6i55Sy"
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 2644128281,
+            "kind": "ack",
+            "fields": {
+              "context": 2644128280,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "instance_of",
+                    "访客甲",
+                    "人员"
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 2644128282,
+            "kind": "request",
+            "fields": {
+              "context": 2644128280,
+              "action": "open.chat/2",
+              "value": "/h1ILoIA1CCGAZLUIQfUIQk="
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 2644128283,
+            "kind": "ack",
+            "fields": {
+              "context": 2644128282,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "loc:0",
+                  "loc:1",
+                  "loc:2",
+                  "loc:3",
+                  "loc:4",
+                  "loc:5"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 2644128284,
+            "kind": "close",
+            "fields": {
+              "context": 2644128282
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 2644128285,
+            "kind": "ack",
+            "fields": {
+              "context": 2644128284,
+              "state": "closed"
+            }
+          }
+        }
+      ]
+    },
+    "01-15/confirmed-not-a-person": {
+      "id": "01-15",
+      "label": "confirmed-not-a-person",
+      "text": "我们把临时借用工位的人叫作游席。",
+      "chain": false,
+      "history": [
+        {
+          "speaker": "self",
+          "act": {
+            "act": "define",
+            "define": [
+              {
+                "name": "游席",
+                "params": [
+                  "?item"
+                ],
+                "body": [
+                  "and",
+                  [
+                    "instance_of",
+                    "?item",
+                    "人员"
+                  ],
+                  [
+                    "exists.open",
+                    "?loan",
+                    [
+                      "agent_of",
+                      "?item",
+                      "?loan"
+                    ],
+                    [
+                      "and",
+                      [
+                        "happens",
+                        "?loan"
+                      ],
+                      [
+                        "instance_of",
+                        "?loan",
+                        "oewn-02329022-v"
+                      ],
+                      [
+                        "exists.open",
+                        "?desk",
+                        [
+                          "patient_of",
+                          "?desk",
+                          "?loan"
+                        ],
+                        [
+                          "instance_of",
+                          "?desk",
+                          "提供办公席位的工位"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              }
+            ],
+            "gloss": {
+              "游席": "有实际临时借用工位的人"
+            }
+          },
+          "outcome": {
+            "state": "definition-checked",
+            "value": {
+              "act": "define",
+              "definition_digest": "01a932e46c3b9f170d51892f79a4fec04f1d20a3ab44ce4e4dcea68010a5cc83"
+            }
+          }
+        },
+        {
+          "speaker": "peer",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "游席",
+              "访客甲"
+            ]
+          },
+          "outcome": {
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "instance_of",
+                  "访客甲",
+                  "人员"
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "speaker": "self",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "游席",
+              "访客甲"
+            ]
+          },
+          "outcome": {
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "loc:0"
+              ]
+            }
+          }
+        }
+      ],
+      "catalog": {
+        "definitions": [
+          {
+            "body": [
+              "and",
+              [
+                "instance_of",
+                "?item",
+                "人员"
+              ],
+              [
+                "exists.open",
+                "?loan",
+                [
+                  "agent_of",
+                  "?item",
+                  "?loan"
+                ],
+                [
+                  "and",
+                  [
+                    "happens",
+                    "?loan"
+                  ],
+                  [
+                    "instance_of",
+                    "?loan",
+                    "oewn-02329022-v"
+                  ],
+                  [
+                    "exists.open",
+                    "?desk",
+                    [
+                      "patient_of",
+                      "?desk",
+                      "?loan"
+                    ],
+                    [
+                      "instance_of",
+                      "?desk",
+                      "提供办公席位的工位"
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            "name": "游席",
+            "params": [
+              "?item"
+            ]
+          }
+        ],
+        "gloss": {
+          "游席": "有实际临时借用工位的人"
+        }
+      },
+      "audio": {
+        "a_to_b": {
+          "frames": 5,
+          "seconds": 277.86,
+          "wav_sha256": "e7dadd0db8c20480ca74d9ef433ed4f3a7f4bf15b8891c737db87e730f4fc34c",
+          "canonical_packet_bytes": 630
+        },
+        "b_to_a": {
+          "frames": 5,
+          "seconds": 122.1,
+          "wav_sha256": "ff5983ea834860384cad3773c77c429296bec81ae515126194b2eaebd025c6a9",
+          "canonical_packet_bytes": 421
+        }
+      },
+      "wire": [
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 2937647547,
+            "kind": "hello",
+            "fields": {
+              "sender": "open.chat/3",
+              "versions": [
+                3
+              ],
+              "value": 4,
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 2937647548,
+            "kind": "ack",
+            "fields": {
+              "context": 2937647547,
+              "state": "ready",
+              "value": 4,
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8",
+              "x-awlp-chat-version": 3
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 2937647549,
+            "kind": "request",
+            "fields": {
+              "context": 2937647547,
+              "action": "open.chat/2",
+              "value": "gcJosIMA1CCMBJGDB5PUII+T1CA9pT9pdGVtpuS6uuWRmJSrZXhpc3RzLm9wZW6lP2xvYW6T1CACpT9pdGVtpT9sb2FulNQgj5LUIDKlP2xvYW6T1CA9pT9sb2Fur29ld24tMDIzMjkwMjItdpSrZXhpc3RzLm9wZW6lP2Rlc2uT1CBUpT9kZXNrpT9sb2Fuk9QgPaU/ZGVza7vmj5Dkvpvlip7lhazluK3kvY3nmoTlt6XkvY0Fpua4uOW4rQaRpT9pdGVtC4Gm5ri45bit2SHmnInlrp7pmYXkuLTml7blgJ/nlKjlt6XkvY3nmoTkuro="
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 2937647550,
+            "kind": "ack",
+            "fields": {
+              "context": 2937647549,
+              "state": "definition-checked",
+              "x-awlp-chat-version": 3,
+              "value": {
+                "act": "define",
+                "definition_digest": "01a932e46c3b9f170d51892f79a4fec04f1d20a3ab44ce4e4dcea68010a5cc83"
+              }
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 2937647551,
+            "kind": "request",
+            "fields": {
+              "context": 2937647549,
+              "action": "open.chat/2",
+              "value": "Wp6choIA1CCGAZLUIQep6K6/5a6i55Sy"
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 2937647552,
+            "kind": "ack",
+            "fields": {
+              "context": 2937647551,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "instance_of",
+                    "访客甲",
+                    "人员"
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 2937647553,
+            "kind": "request",
+            "fields": {
+              "context": 2937647551,
+              "action": "open.chat/2",
+              "value": "Y3F6SIIA1CCGAZLUIQfUIQk="
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 2937647554,
+            "kind": "ack",
+            "fields": {
+              "context": 2937647553,
+              "state": "false",
+              "value": {
+                "state": "false",
+                "refute": [
+                  "loc:0"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 2937647555,
+            "kind": "close",
+            "fields": {
+              "context": 2937647553
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 2937647556,
+            "kind": "ack",
+            "fields": {
+              "context": 2937647555,
+              "state": "closed"
+            }
+          }
+        }
+      ]
+    },
+    "01-15/same-referent-is-both-classified-and-denied": {
+      "id": "01-15",
+      "label": "same-referent-is-both-classified-and-denied",
+      "text": "我们把临时借用工位的人叫作游席。",
+      "chain": false,
+      "history": [
+        {
+          "speaker": "self",
+          "act": {
+            "act": "define",
+            "define": [
+              {
+                "name": "游席",
+                "params": [
+                  "?item"
+                ],
+                "body": [
+                  "and",
+                  [
+                    "instance_of",
+                    "?item",
+                    "人员"
+                  ],
+                  [
+                    "exists.open",
+                    "?loan",
+                    [
+                      "agent_of",
+                      "?item",
+                      "?loan"
+                    ],
+                    [
+                      "and",
+                      [
+                        "happens",
+                        "?loan"
+                      ],
+                      [
+                        "instance_of",
+                        "?loan",
+                        "oewn-02329022-v"
+                      ],
+                      [
+                        "exists.open",
+                        "?desk",
+                        [
+                          "patient_of",
+                          "?desk",
+                          "?loan"
+                        ],
+                        [
+                          "instance_of",
+                          "?desk",
+                          "提供办公席位的工位"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              }
+            ],
+            "gloss": {
+              "游席": "有实际临时借用工位的人"
+            }
+          },
+          "outcome": {
+            "state": "definition-checked",
+            "value": {
+              "act": "define",
+              "definition_digest": "01a932e46c3b9f170d51892f79a4fec04f1d20a3ab44ce4e4dcea68010a5cc83"
+            }
+          }
+        },
+        {
+          "speaker": "peer",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "游席",
+              "访客甲"
+            ]
+          },
+          "outcome": {
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "instance_of",
+                  "访客甲",
+                  "人员"
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "speaker": "self",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "游席",
+              "访客甲"
+            ]
+          },
+          "outcome": {
+            "state": "both",
+            "value": {
+              "state": "both",
+              "support": [
+                "loc:0",
+                "loc:1",
+                "loc:2",
+                "loc:3",
+                "loc:4",
+                "loc:5"
+              ],
+              "refute": [
+                "loc:6"
+              ]
+            }
+          }
+        }
+      ],
+      "catalog": {
+        "definitions": [
+          {
+            "body": [
+              "and",
+              [
+                "instance_of",
+                "?item",
+                "人员"
+              ],
+              [
+                "exists.open",
+                "?loan",
+                [
+                  "agent_of",
+                  "?item",
+                  "?loan"
+                ],
+                [
+                  "and",
+                  [
+                    "happens",
+                    "?loan"
+                  ],
+                  [
+                    "instance_of",
+                    "?loan",
+                    "oewn-02329022-v"
+                  ],
+                  [
+                    "exists.open",
+                    "?desk",
+                    [
+                      "patient_of",
+                      "?desk",
+                      "?loan"
+                    ],
+                    [
+                      "instance_of",
+                      "?desk",
+                      "提供办公席位的工位"
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            "name": "游席",
+            "params": [
+              "?item"
+            ]
+          }
+        ],
+        "gloss": {
+          "游席": "有实际临时借用工位的人"
+        }
+      },
+      "audio": {
+        "a_to_b": {
+          "frames": 5,
+          "seconds": 277.86,
+          "wav_sha256": "ffba0e7ed78dfb8242d79e501f9820953a020297d48ce6d87a78b7956df36b58",
+          "canonical_packet_bytes": 630
+        },
+        "b_to_a": {
+          "frames": 5,
+          "seconds": 143.22,
+          "wav_sha256": "effad1629a616befe7c8771ba30623821e6d65376532e878fcd02a5ef07f5da1",
+          "canonical_packet_bytes": 464
+        }
+      },
+      "wire": [
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 731396453,
+            "kind": "hello",
+            "fields": {
+              "sender": "open.chat/3",
+              "versions": [
+                3
+              ],
+              "value": 4,
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 731396454,
+            "kind": "ack",
+            "fields": {
+              "context": 731396453,
+              "state": "ready",
+              "value": 4,
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8",
+              "x-awlp-chat-version": 3
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 731396455,
+            "kind": "request",
+            "fields": {
+              "context": 731396453,
+              "action": "open.chat/2",
+              "value": "qX65bIMA1CCMBJGDB5PUII+T1CA9pT9pdGVtpuS6uuWRmJSrZXhpc3RzLm9wZW6lP2xvYW6T1CACpT9pdGVtpT9sb2FulNQgj5LUIDKlP2xvYW6T1CA9pT9sb2Fur29ld24tMDIzMjkwMjItdpSrZXhpc3RzLm9wZW6lP2Rlc2uT1CBUpT9kZXNrpT9sb2Fuk9QgPaU/ZGVza7vmj5Dkvpvlip7lhazluK3kvY3nmoTlt6XkvY0Fpua4uOW4rQaRpT9pdGVtC4Gm5ri45bit2SHmnInlrp7pmYXkuLTml7blgJ/nlKjlt6XkvY3nmoTkuro="
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 731396456,
+            "kind": "ack",
+            "fields": {
+              "context": 731396455,
+              "state": "definition-checked",
+              "x-awlp-chat-version": 3,
+              "value": {
+                "act": "define",
+                "definition_digest": "01a932e46c3b9f170d51892f79a4fec04f1d20a3ab44ce4e4dcea68010a5cc83"
+              }
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 731396457,
+            "kind": "request",
+            "fields": {
+              "context": 731396455,
+              "action": "open.chat/2",
+              "value": "VF/GhoIA1CCGAZLUIQep6K6/5a6i55Sy"
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 731396458,
+            "kind": "ack",
+            "fields": {
+              "context": 731396457,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "instance_of",
+                    "访客甲",
+                    "人员"
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 731396459,
+            "kind": "request",
+            "fields": {
+              "context": 731396457,
+              "action": "open.chat/2",
+              "value": "OeIyYoIA1CCGAZLUIQfUIQk="
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 731396460,
+            "kind": "ack",
+            "fields": {
+              "context": 731396459,
+              "state": "both",
+              "value": {
+                "state": "both",
+                "support": [
+                  "loc:0",
+                  "loc:1",
+                  "loc:2",
+                  "loc:3",
+                  "loc:4",
+                  "loc:5"
+                ],
+                "refute": [
+                  "loc:6"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 731396461,
+            "kind": "close",
+            "fields": {
+              "context": 731396459
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 731396462,
+            "kind": "ack",
+            "fields": {
+              "context": 731396461,
+              "state": "closed"
+            }
+          }
+        }
+      ]
+    },
+    "01-15/workspace-owner": {
+      "id": "01-15",
+      "label": "workspace-owner",
+      "text": "我们把临时借用工位的人叫作游席。",
+      "chain": false,
+      "history": [
+        {
+          "speaker": "self",
+          "act": {
+            "act": "define",
+            "define": [
+              {
+                "name": "游席",
+                "params": [
+                  "?item"
+                ],
+                "body": [
+                  "and",
+                  [
+                    "instance_of",
+                    "?item",
+                    "人员"
+                  ],
+                  [
+                    "exists.open",
+                    "?loan",
+                    [
+                      "agent_of",
+                      "?item",
+                      "?loan"
+                    ],
+                    [
+                      "and",
+                      [
+                        "happens",
+                        "?loan"
+                      ],
+                      [
+                        "instance_of",
+                        "?loan",
+                        "oewn-02329022-v"
+                      ],
+                      [
+                        "exists.open",
+                        "?desk",
+                        [
+                          "patient_of",
+                          "?desk",
+                          "?loan"
+                        ],
+                        [
+                          "instance_of",
+                          "?desk",
+                          "提供办公席位的工位"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              }
+            ],
+            "gloss": {
+              "游席": "有实际临时借用工位的人"
+            }
+          },
+          "outcome": {
+            "state": "definition-checked",
+            "value": {
+              "act": "define",
+              "definition_digest": "01a932e46c3b9f170d51892f79a4fec04f1d20a3ab44ce4e4dcea68010a5cc83"
+            }
+          }
+        },
+        {
+          "speaker": "peer",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "游席",
+              "访客甲"
+            ]
+          },
+          "outcome": {
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "instance_of",
+                  "访客甲",
+                  "人员"
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "speaker": "self",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "游席",
+              "访客甲"
+            ]
+          },
+          "outcome": {
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          }
+        }
+      ],
+      "catalog": {
+        "definitions": [
+          {
+            "body": [
+              "and",
+              [
+                "instance_of",
+                "?item",
+                "人员"
+              ],
+              [
+                "exists.open",
+                "?loan",
+                [
+                  "agent_of",
+                  "?item",
+                  "?loan"
+                ],
+                [
+                  "and",
+                  [
+                    "happens",
+                    "?loan"
+                  ],
+                  [
+                    "instance_of",
+                    "?loan",
+                    "oewn-02329022-v"
+                  ],
+                  [
+                    "exists.open",
+                    "?desk",
+                    [
+                      "patient_of",
+                      "?desk",
+                      "?loan"
+                    ],
+                    [
+                      "instance_of",
+                      "?desk",
+                      "提供办公席位的工位"
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            "name": "游席",
+            "params": [
+              "?item"
+            ]
+          }
+        ],
+        "gloss": {
+          "游席": "有实际临时借用工位的人"
+        }
+      },
+      "audio": {
+        "a_to_b": {
+          "frames": 5,
+          "seconds": 277.86,
+          "wav_sha256": "d748ba3bdfa9296f252d9ad6c7313c95a70659a725bea66789148e26930ae3ad",
+          "canonical_packet_bytes": 630
+        },
+        "b_to_a": {
+          "frames": 5,
+          "seconds": 114.18,
+          "wav_sha256": "e530dd9c99eba4091fa4e50d76b34511289f6cec76d2c24d5bc9a25c19521a3f",
+          "canonical_packet_bytes": 411
+        }
+      },
+      "wire": [
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 3822399543,
+            "kind": "hello",
+            "fields": {
+              "sender": "open.chat/3",
+              "versions": [
+                3
+              ],
+              "value": 4,
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 3822399544,
+            "kind": "ack",
+            "fields": {
+              "context": 3822399543,
+              "state": "ready",
+              "value": 4,
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8",
+              "x-awlp-chat-version": 3
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 3822399545,
+            "kind": "request",
+            "fields": {
+              "context": 3822399543,
+              "action": "open.chat/2",
+              "value": "9nqcZIMA1CCMBJGDB5PUII+T1CA9pT9pdGVtpuS6uuWRmJSrZXhpc3RzLm9wZW6lP2xvYW6T1CACpT9pdGVtpT9sb2FulNQgj5LUIDKlP2xvYW6T1CA9pT9sb2Fur29ld24tMDIzMjkwMjItdpSrZXhpc3RzLm9wZW6lP2Rlc2uT1CBUpT9kZXNrpT9sb2Fuk9QgPaU/ZGVza7vmj5Dkvpvlip7lhazluK3kvY3nmoTlt6XkvY0Fpua4uOW4rQaRpT9pdGVtC4Gm5ri45bit2SHmnInlrp7pmYXkuLTml7blgJ/nlKjlt6XkvY3nmoTkuro="
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 3822399546,
+            "kind": "ack",
+            "fields": {
+              "context": 3822399545,
+              "state": "definition-checked",
+              "x-awlp-chat-version": 3,
+              "value": {
+                "act": "define",
+                "definition_digest": "01a932e46c3b9f170d51892f79a4fec04f1d20a3ab44ce4e4dcea68010a5cc83"
+              }
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 3822399547,
+            "kind": "request",
+            "fields": {
+              "context": 3822399545,
+              "action": "open.chat/2",
+              "value": "xDSKIoIA1CCGAZLUIQep6K6/5a6i55Sy"
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 3822399548,
+            "kind": "ack",
+            "fields": {
+              "context": 3822399547,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "instance_of",
+                    "访客甲",
+                    "人员"
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 3822399549,
+            "kind": "request",
+            "fields": {
+              "context": 3822399547,
+              "action": "open.chat/2",
+              "value": "LPG2XoIA1CCGAZLUIQfUIQk="
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 3822399550,
+            "kind": "ack",
+            "fields": {
+              "context": 3822399549,
+              "state": "unknown",
+              "value": {
+                "state": "unknown"
+              }
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 3822399551,
+            "kind": "close",
+            "fields": {
+              "context": 3822399549
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 3822399552,
+            "kind": "ack",
+            "fields": {
+              "context": 3822399551,
+              "state": "closed"
+            }
+          }
+        }
+      ]
+    },
+    "07-15/first-pass-produced-this-oil": {
+      "id": "07-15",
+      "label": "first-pass-produced-this-oil",
+      "text": "把第一遍滤出来的油叫作头滤油。",
+      "chain": false,
+      "history": [
+        {
+          "speaker": "self",
+          "act": {
+            "act": "define",
+            "define": [
+              {
+                "name": "头滤油",
+                "params": [
+                  "?item"
+                ],
+                "body": [
+                  "and",
+                  [
+                    "instance_of",
+                    "?item",
+                    "食用油"
+                  ],
+                  [
+                    "exists",
+                    {
+                      "?pass": "passes"
+                    },
+                    [
+                      "and",
+                      [
+                        "result_of",
+                        "?item",
+                        "?pass"
+                      ],
+                      [
+                        "happens",
+                        "?pass"
+                      ],
+                      [
+                        "instance_of",
+                        "?pass",
+                        "实际滤油工序"
+                      ],
+                      [
+                        "has_step",
+                        "本次约定的油批",
+                        "?pass"
+                      ],
+                      [
+                        "measured",
+                        "?pass",
+                        "本批实际滤油遍次",
+                        1,
+                        "遍"
+                      ]
+                    ]
+                  ]
+                ]
+              }
+            ],
+            "gloss": {
+              "头滤油": "同一约定油批第一遍实际过滤所得的食用油"
+            }
+          },
+          "outcome": {
+            "state": "definition-checked",
+            "value": {
+              "act": "define",
+              "definition_digest": "c4563dc35122c74aac21f2ae6e130982b713e85ad020773cb0d1dd8ef211eb02"
+            }
+          }
+        },
+        {
+          "speaker": "peer",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "头滤油",
+              "这一盘滤后油"
+            ]
+          },
+          "outcome": {
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "happens",
+                  "此滤油工序"
+                ],
+                [
+                  "has_step",
+                  "本次约定的油批",
+                  "此滤油工序"
+                ],
+                [
+                  "instance_of",
+                  "此滤油工序",
+                  "实际滤油工序"
+                ],
+                [
+                  "instance_of",
+                  "这一盘滤后油",
+                  "食用油"
+                ],
+                [
+                  "measured",
+                  "此滤油工序",
+                  "本批实际滤油遍次",
+                  1,
+                  "遍"
+                ],
+                [
+                  "result_of",
+                  "这一盘滤后油",
+                  "此滤油工序"
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "speaker": "self",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "头滤油",
+              "这一盘滤后油"
+            ]
+          },
+          "outcome": {
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "loc:0",
+                "loc:1",
+                "loc:2",
+                "loc:3",
+                "loc:4",
+                "loc:5"
+              ]
+            }
+          }
+        }
+      ],
+      "catalog": {
+        "definitions": [
+          {
+            "body": [
+              "and",
+              [
+                "instance_of",
+                "?item",
+                "食用油"
+              ],
+              [
+                "exists",
+                {
+                  "?pass": "passes"
+                },
+                [
+                  "and",
+                  [
+                    "result_of",
+                    "?item",
+                    "?pass"
+                  ],
+                  [
+                    "happens",
+                    "?pass"
+                  ],
+                  [
+                    "instance_of",
+                    "?pass",
+                    "实际滤油工序"
+                  ],
+                  [
+                    "has_step",
+                    "本次约定的油批",
+                    "?pass"
+                  ],
+                  [
+                    "measured",
+                    "?pass",
+                    "本批实际滤油遍次",
+                    1,
+                    "遍"
+                  ]
+                ]
+              ]
+            ],
+            "name": "头滤油",
+            "params": [
+              "?item"
+            ]
+          }
+        ],
+        "gloss": {
+          "头滤油": "同一约定油批第一遍实际过滤所得的食用油"
+        }
+      },
+      "audio": {
+        "a_to_b": {
+          "frames": 5,
+          "seconds": 436.26,
+          "wav_sha256": "ddec8c30d51bf49f35ff70b33e7f75fcef6233362c8f2395c053b235086a21a5",
+          "canonical_packet_bytes": 1009
+        },
+        "b_to_a": {
+          "frames": 5,
+          "seconds": 164.34,
+          "wav_sha256": "1e4147e8674e6c13b52c778492c9bc90b84c252d83876ae5812fa46668491c6e",
+          "canonical_packet_bytes": 512
+        }
+      },
+      "wire": [
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 3361675903,
+            "kind": "hello",
+            "fields": {
+              "sender": "open.chat/3",
+              "versions": [
+                3
+              ],
+              "value": 4,
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 3361675904,
+            "kind": "ack",
+            "fields": {
+              "context": 3361675903,
+              "state": "ready",
+              "value": 4,
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8",
+              "x-awlp-chat-version": 3
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 3361675905,
+            "kind": "request",
+            "fields": {
+              "context": 3361675903,
+              "action": "open.chat/2",
+              "x-awlp-domains": "42639e9176488d3a0afae880173e2baa",
+              "value": "Qf6wB4MA1CCMBJGDB5PUII+T1CA9pT9pdGVtqemjn+eUqOayuZPUIJWBpT9wYXNzpnBhc3Nlc5bUII+T1CBspT9pdGVtpT9wYXNzktQgMqU/cGFzc5PUID2lP3Bhc3Oy5a6e6ZmF5ruk5rK55bel5bqPk9QgNrXmnKzmrKHnuqblrprnmoTmsrnmibmlP3Bhc3OV1CBFpT9wYXNzuOacrOaJueWunumZhea7pOayuemBjeasoQGj6YGNBanlpLTmu6TmsrkGkaU/aXRlbQuBqeWktOa7pOayudk55ZCM5LiA57qm5a6a5rK55om556ys5LiA6YGN5a6e6ZmF6L+H5ruk5omA5b6X55qE6aOf55So5rK5"
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 3361675906,
+            "kind": "ack",
+            "fields": {
+              "context": 3361675905,
+              "state": "definition-checked",
+              "x-awlp-chat-version": 3,
+              "value": {
+                "act": "define",
+                "definition_digest": "c4563dc35122c74aac21f2ae6e130982b713e85ad020773cb0d1dd8ef211eb02"
+              }
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 3361675907,
+            "kind": "request",
+            "fields": {
+              "context": 3361675905,
+              "action": "open.chat/2",
+              "x-awlp-domains": "42639e9176488d3a0afae880173e2baa",
+              "value": "Q9mdbYIA1CCGAZLUIQey6L+Z5LiA55uY5ruk5ZCO5rK5"
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 3361675908,
+            "kind": "ack",
+            "fields": {
+              "context": 3361675907,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "happens",
+                    "此滤油工序"
+                  ],
+                  [
+                    "has_step",
+                    "本次约定的油批",
+                    "此滤油工序"
+                  ],
+                  [
+                    "instance_of",
+                    "此滤油工序",
+                    "实际滤油工序"
+                  ],
+                  [
+                    "instance_of",
+                    "这一盘滤后油",
+                    "食用油"
+                  ],
+                  [
+                    "measured",
+                    "此滤油工序",
+                    "本批实际滤油遍次",
+                    1,
+                    "遍"
+                  ],
+                  [
+                    "result_of",
+                    "这一盘滤后油",
+                    "此滤油工序"
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 3361675909,
+            "kind": "request",
+            "fields": {
+              "context": 3361675907,
+              "action": "open.chat/2",
+              "x-awlp-domains": "42639e9176488d3a0afae880173e2baa",
+              "value": "sGwrRIIA1CCGAZLUIQfUIQk="
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 3361675910,
+            "kind": "ack",
+            "fields": {
+              "context": 3361675909,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "loc:0",
+                  "loc:1",
+                  "loc:2",
+                  "loc:3",
+                  "loc:4",
+                  "loc:5"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 3361675911,
+            "kind": "close",
+            "fields": {
+              "context": 3361675909
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 3361675912,
+            "kind": "ack",
+            "fields": {
+              "context": 3361675911,
+              "state": "closed"
+            }
+          }
+        }
+      ]
+    },
+    "07-15/second-pass": {
+      "id": "07-15",
+      "label": "second-pass",
+      "text": "把第一遍滤出来的油叫作头滤油。",
+      "chain": false,
+      "history": [
+        {
+          "speaker": "self",
+          "act": {
+            "act": "define",
+            "define": [
+              {
+                "name": "头滤油",
+                "params": [
+                  "?item"
+                ],
+                "body": [
+                  "and",
+                  [
+                    "instance_of",
+                    "?item",
+                    "食用油"
+                  ],
+                  [
+                    "exists",
+                    {
+                      "?pass": "passes"
+                    },
+                    [
+                      "and",
+                      [
+                        "result_of",
+                        "?item",
+                        "?pass"
+                      ],
+                      [
+                        "happens",
+                        "?pass"
+                      ],
+                      [
+                        "instance_of",
+                        "?pass",
+                        "实际滤油工序"
+                      ],
+                      [
+                        "has_step",
+                        "本次约定的油批",
+                        "?pass"
+                      ],
+                      [
+                        "measured",
+                        "?pass",
+                        "本批实际滤油遍次",
+                        1,
+                        "遍"
+                      ]
+                    ]
+                  ]
+                ]
+              }
+            ],
+            "gloss": {
+              "头滤油": "同一约定油批第一遍实际过滤所得的食用油"
+            }
+          },
+          "outcome": {
+            "state": "definition-checked",
+            "value": {
+              "act": "define",
+              "definition_digest": "c4563dc35122c74aac21f2ae6e130982b713e85ad020773cb0d1dd8ef211eb02"
+            }
+          }
+        },
+        {
+          "speaker": "peer",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "头滤油",
+              "这一盘滤后油"
+            ]
+          },
+          "outcome": {
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "happens",
+                  "此滤油工序"
+                ],
+                [
+                  "has_step",
+                  "本次约定的油批",
+                  "此滤油工序"
+                ],
+                [
+                  "instance_of",
+                  "此滤油工序",
+                  "实际滤油工序"
+                ],
+                [
+                  "instance_of",
+                  "这一盘滤后油",
+                  "食用油"
+                ],
+                [
+                  "measured",
+                  "此滤油工序",
+                  "本批实际滤油遍次",
+                  1,
+                  "遍"
+                ],
+                [
+                  "result_of",
+                  "这一盘滤后油",
+                  "此滤油工序"
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "speaker": "self",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "头滤油",
+              "这一盘滤后油"
+            ]
+          },
+          "outcome": {
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "loc:6"
+              ]
+            }
+          }
+        }
+      ],
+      "catalog": {
+        "definitions": [
+          {
+            "body": [
+              "and",
+              [
+                "instance_of",
+                "?item",
+                "食用油"
+              ],
+              [
+                "exists",
+                {
+                  "?pass": "passes"
+                },
+                [
+                  "and",
+                  [
+                    "result_of",
+                    "?item",
+                    "?pass"
+                  ],
+                  [
+                    "happens",
+                    "?pass"
+                  ],
+                  [
+                    "instance_of",
+                    "?pass",
+                    "实际滤油工序"
+                  ],
+                  [
+                    "has_step",
+                    "本次约定的油批",
+                    "?pass"
+                  ],
+                  [
+                    "measured",
+                    "?pass",
+                    "本批实际滤油遍次",
+                    1,
+                    "遍"
+                  ]
+                ]
+              ]
+            ],
+            "name": "头滤油",
+            "params": [
+              "?item"
+            ]
+          }
+        ],
+        "gloss": {
+          "头滤油": "同一约定油批第一遍实际过滤所得的食用油"
+        }
+      },
+      "audio": {
+        "a_to_b": {
+          "frames": 5,
+          "seconds": 436.26,
+          "wav_sha256": "c72a969b073c89142c4535aaa8900ee045f15ed0883aea530b9d1948dc8e26d5",
+          "canonical_packet_bytes": 1009
+        },
+        "b_to_a": {
+          "frames": 5,
+          "seconds": 145.86,
+          "wav_sha256": "0dd2badecd23b3b666fd30d2a6adb59516c4175481a4240149a398dcf0353246",
+          "canonical_packet_bytes": 483
+        }
+      },
+      "wire": [
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 3814444357,
+            "kind": "hello",
+            "fields": {
+              "sender": "open.chat/3",
+              "versions": [
+                3
+              ],
+              "value": 4,
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 3814444358,
+            "kind": "ack",
+            "fields": {
+              "context": 3814444357,
+              "state": "ready",
+              "value": 4,
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8",
+              "x-awlp-chat-version": 3
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 3814444359,
+            "kind": "request",
+            "fields": {
+              "context": 3814444357,
+              "action": "open.chat/2",
+              "x-awlp-domains": "42639e9176488d3a0afae880173e2baa",
+              "value": "eOefgoMA1CCMBJGDB5PUII+T1CA9pT9pdGVtqemjn+eUqOayuZPUIJWBpT9wYXNzpnBhc3Nlc5bUII+T1CBspT9pdGVtpT9wYXNzktQgMqU/cGFzc5PUID2lP3Bhc3Oy5a6e6ZmF5ruk5rK55bel5bqPk9QgNrXmnKzmrKHnuqblrprnmoTmsrnmibmlP3Bhc3OV1CBFpT9wYXNzuOacrOaJueWunumZhea7pOayuemBjeasoQGj6YGNBanlpLTmu6TmsrkGkaU/aXRlbQuBqeWktOa7pOayudk55ZCM5LiA57qm5a6a5rK55om556ys5LiA6YGN5a6e6ZmF6L+H5ruk5omA5b6X55qE6aOf55So5rK5"
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 3814444360,
+            "kind": "ack",
+            "fields": {
+              "context": 3814444359,
+              "state": "definition-checked",
+              "x-awlp-chat-version": 3,
+              "value": {
+                "act": "define",
+                "definition_digest": "c4563dc35122c74aac21f2ae6e130982b713e85ad020773cb0d1dd8ef211eb02"
+              }
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 3814444361,
+            "kind": "request",
+            "fields": {
+              "context": 3814444359,
+              "action": "open.chat/2",
+              "x-awlp-domains": "42639e9176488d3a0afae880173e2baa",
+              "value": "jPmy5IIA1CCGAZLUIQey6L+Z5LiA55uY5ruk5ZCO5rK5"
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 3814444362,
+            "kind": "ack",
+            "fields": {
+              "context": 3814444361,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "happens",
+                    "此滤油工序"
+                  ],
+                  [
+                    "has_step",
+                    "本次约定的油批",
+                    "此滤油工序"
+                  ],
+                  [
+                    "instance_of",
+                    "此滤油工序",
+                    "实际滤油工序"
+                  ],
+                  [
+                    "instance_of",
+                    "这一盘滤后油",
+                    "食用油"
+                  ],
+                  [
+                    "measured",
+                    "此滤油工序",
+                    "本批实际滤油遍次",
+                    1,
+                    "遍"
+                  ],
+                  [
+                    "result_of",
+                    "这一盘滤后油",
+                    "此滤油工序"
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 3814444363,
+            "kind": "request",
+            "fields": {
+              "context": 3814444361,
+              "action": "open.chat/2",
+              "x-awlp-domains": "42639e9176488d3a0afae880173e2baa",
+              "value": "oWZc9YIA1CCGAZLUIQfUIQk="
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 3814444364,
+            "kind": "ack",
+            "fields": {
+              "context": 3814444363,
+              "state": "false",
+              "value": {
+                "state": "false",
+                "refute": [
+                  "loc:6"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 3814444365,
+            "kind": "close",
+            "fields": {
+              "context": 3814444363
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 3814444366,
+            "kind": "ack",
+            "fields": {
+              "context": 3814444365,
+              "state": "closed"
+            }
+          }
+        }
+      ]
+    },
+    "07-15/same-pass-has-conflicting-ranks": {
+      "id": "07-15",
+      "label": "same-pass-has-conflicting-ranks",
+      "text": "把第一遍滤出来的油叫作头滤油。",
+      "chain": false,
+      "history": [
+        {
+          "speaker": "self",
+          "act": {
+            "act": "define",
+            "define": [
+              {
+                "name": "头滤油",
+                "params": [
+                  "?item"
+                ],
+                "body": [
+                  "and",
+                  [
+                    "instance_of",
+                    "?item",
+                    "食用油"
+                  ],
+                  [
+                    "exists",
+                    {
+                      "?pass": "passes"
+                    },
+                    [
+                      "and",
+                      [
+                        "result_of",
+                        "?item",
+                        "?pass"
+                      ],
+                      [
+                        "happens",
+                        "?pass"
+                      ],
+                      [
+                        "instance_of",
+                        "?pass",
+                        "实际滤油工序"
+                      ],
+                      [
+                        "has_step",
+                        "本次约定的油批",
+                        "?pass"
+                      ],
+                      [
+                        "measured",
+                        "?pass",
+                        "本批实际滤油遍次",
+                        1,
+                        "遍"
+                      ]
+                    ]
+                  ]
+                ]
+              }
+            ],
+            "gloss": {
+              "头滤油": "同一约定油批第一遍实际过滤所得的食用油"
+            }
+          },
+          "outcome": {
+            "state": "definition-checked",
+            "value": {
+              "act": "define",
+              "definition_digest": "c4563dc35122c74aac21f2ae6e130982b713e85ad020773cb0d1dd8ef211eb02"
+            }
+          }
+        },
+        {
+          "speaker": "peer",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "头滤油",
+              "这一盘滤后油"
+            ]
+          },
+          "outcome": {
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "happens",
+                  "此滤油工序"
+                ],
+                [
+                  "has_step",
+                  "本次约定的油批",
+                  "此滤油工序"
+                ],
+                [
+                  "instance_of",
+                  "此滤油工序",
+                  "实际滤油工序"
+                ],
+                [
+                  "instance_of",
+                  "这一盘滤后油",
+                  "食用油"
+                ],
+                [
+                  "measured",
+                  "此滤油工序",
+                  "本批实际滤油遍次",
+                  1,
+                  "遍"
+                ],
+                [
+                  "result_of",
+                  "这一盘滤后油",
+                  "此滤油工序"
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "speaker": "self",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "头滤油",
+              "这一盘滤后油"
+            ]
+          },
+          "outcome": {
+            "state": "both",
+            "value": {
+              "state": "both",
+              "support": [
+                "loc:0",
+                "loc:1",
+                "loc:2",
+                "loc:3",
+                "loc:4",
+                "loc:5"
+              ],
+              "refute": [
+                "loc:7"
+              ]
+            }
+          }
+        }
+      ],
+      "catalog": {
+        "definitions": [
+          {
+            "body": [
+              "and",
+              [
+                "instance_of",
+                "?item",
+                "食用油"
+              ],
+              [
+                "exists",
+                {
+                  "?pass": "passes"
+                },
+                [
+                  "and",
+                  [
+                    "result_of",
+                    "?item",
+                    "?pass"
+                  ],
+                  [
+                    "happens",
+                    "?pass"
+                  ],
+                  [
+                    "instance_of",
+                    "?pass",
+                    "实际滤油工序"
+                  ],
+                  [
+                    "has_step",
+                    "本次约定的油批",
+                    "?pass"
+                  ],
+                  [
+                    "measured",
+                    "?pass",
+                    "本批实际滤油遍次",
+                    1,
+                    "遍"
+                  ]
+                ]
+              ]
+            ],
+            "name": "头滤油",
+            "params": [
+              "?item"
+            ]
+          }
+        ],
+        "gloss": {
+          "头滤油": "同一约定油批第一遍实际过滤所得的食用油"
+        }
+      },
+      "audio": {
+        "a_to_b": {
+          "frames": 5,
+          "seconds": 436.26,
+          "wav_sha256": "9b3eef971a0a519fa0e695ea6a0d0d4795fc57b76a330b55b7e50061973e1f42",
+          "canonical_packet_bytes": 1009
+        },
+        "b_to_a": {
+          "frames": 5,
+          "seconds": 166.98,
+          "wav_sha256": "12086b5abec19e233e4649afbae6b0959deb840c9a577dc86110c95a4857bba6",
+          "canonical_packet_bytes": 526
+        }
+      },
+      "wire": [
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 1130009616,
+            "kind": "hello",
+            "fields": {
+              "sender": "open.chat/3",
+              "versions": [
+                3
+              ],
+              "value": 4,
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 1130009617,
+            "kind": "ack",
+            "fields": {
+              "context": 1130009616,
+              "state": "ready",
+              "value": 4,
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8",
+              "x-awlp-chat-version": 3
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 1130009618,
+            "kind": "request",
+            "fields": {
+              "context": 1130009616,
+              "action": "open.chat/2",
+              "x-awlp-domains": "42639e9176488d3a0afae880173e2baa",
+              "value": "6L/ji4MA1CCMBJGDB5PUII+T1CA9pT9pdGVtqemjn+eUqOayuZPUIJWBpT9wYXNzpnBhc3Nlc5bUII+T1CBspT9pdGVtpT9wYXNzktQgMqU/cGFzc5PUID2lP3Bhc3Oy5a6e6ZmF5ruk5rK55bel5bqPk9QgNrXmnKzmrKHnuqblrprnmoTmsrnmibmlP3Bhc3OV1CBFpT9wYXNzuOacrOaJueWunumZhea7pOayuemBjeasoQGj6YGNBanlpLTmu6TmsrkGkaU/aXRlbQuBqeWktOa7pOayudk55ZCM5LiA57qm5a6a5rK55om556ys5LiA6YGN5a6e6ZmF6L+H5ruk5omA5b6X55qE6aOf55So5rK5"
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 1130009619,
+            "kind": "ack",
+            "fields": {
+              "context": 1130009618,
+              "state": "definition-checked",
+              "x-awlp-chat-version": 3,
+              "value": {
+                "act": "define",
+                "definition_digest": "c4563dc35122c74aac21f2ae6e130982b713e85ad020773cb0d1dd8ef211eb02"
+              }
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 1130009620,
+            "kind": "request",
+            "fields": {
+              "context": 1130009618,
+              "action": "open.chat/2",
+              "x-awlp-domains": "42639e9176488d3a0afae880173e2baa",
+              "value": "M13eX4IA1CCGAZLUIQey6L+Z5LiA55uY5ruk5ZCO5rK5"
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 1130009621,
+            "kind": "ack",
+            "fields": {
+              "context": 1130009620,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "happens",
+                    "此滤油工序"
+                  ],
+                  [
+                    "has_step",
+                    "本次约定的油批",
+                    "此滤油工序"
+                  ],
+                  [
+                    "instance_of",
+                    "此滤油工序",
+                    "实际滤油工序"
+                  ],
+                  [
+                    "instance_of",
+                    "这一盘滤后油",
+                    "食用油"
+                  ],
+                  [
+                    "measured",
+                    "此滤油工序",
+                    "本批实际滤油遍次",
+                    1,
+                    "遍"
+                  ],
+                  [
+                    "result_of",
+                    "这一盘滤后油",
+                    "此滤油工序"
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 1130009622,
+            "kind": "request",
+            "fields": {
+              "context": 1130009620,
+              "action": "open.chat/2",
+              "x-awlp-domains": "42639e9176488d3a0afae880173e2baa",
+              "value": "XEjyQ4IA1CCGAZLUIQfUIQk="
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 1130009623,
+            "kind": "ack",
+            "fields": {
+              "context": 1130009622,
+              "state": "both",
+              "value": {
+                "state": "both",
+                "support": [
+                  "loc:0",
+                  "loc:1",
+                  "loc:2",
+                  "loc:3",
+                  "loc:4",
+                  "loc:5"
+                ],
+                "refute": [
+                  "loc:7"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 1130009624,
+            "kind": "close",
+            "fields": {
+              "context": 1130009622
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 1130009625,
+            "kind": "ack",
+            "fields": {
+              "context": 1130009624,
+              "state": "closed"
+            }
+          }
+        }
+      ]
+    },
+    "07-15/first-pass-rank-from-another-oil-batch": {
+      "id": "07-15",
+      "label": "first-pass-rank-from-another-oil-batch",
+      "text": "把第一遍滤出来的油叫作头滤油。",
+      "chain": false,
+      "history": [
+        {
+          "speaker": "self",
+          "act": {
+            "act": "define",
+            "define": [
+              {
+                "name": "头滤油",
+                "params": [
+                  "?item"
+                ],
+                "body": [
+                  "and",
+                  [
+                    "instance_of",
+                    "?item",
+                    "食用油"
+                  ],
+                  [
+                    "exists",
+                    {
+                      "?pass": "passes"
+                    },
+                    [
+                      "and",
+                      [
+                        "result_of",
+                        "?item",
+                        "?pass"
+                      ],
+                      [
+                        "happens",
+                        "?pass"
+                      ],
+                      [
+                        "instance_of",
+                        "?pass",
+                        "实际滤油工序"
+                      ],
+                      [
+                        "has_step",
+                        "本次约定的油批",
+                        "?pass"
+                      ],
+                      [
+                        "measured",
+                        "?pass",
+                        "本批实际滤油遍次",
+                        1,
+                        "遍"
+                      ]
+                    ]
+                  ]
+                ]
+              }
+            ],
+            "gloss": {
+              "头滤油": "同一约定油批第一遍实际过滤所得的食用油"
+            }
+          },
+          "outcome": {
+            "state": "definition-checked",
+            "value": {
+              "act": "define",
+              "definition_digest": "c4563dc35122c74aac21f2ae6e130982b713e85ad020773cb0d1dd8ef211eb02"
+            }
+          }
+        },
+        {
+          "speaker": "peer",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "头滤油",
+              "这一盘滤后油"
+            ]
+          },
+          "outcome": {
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "happens",
+                  "此滤油工序"
+                ],
+                [
+                  "has_step",
+                  "本次约定的油批",
+                  "此滤油工序"
+                ],
+                [
+                  "instance_of",
+                  "此滤油工序",
+                  "实际滤油工序"
+                ],
+                [
+                  "instance_of",
+                  "这一盘滤后油",
+                  "食用油"
+                ],
+                [
+                  "measured",
+                  "此滤油工序",
+                  "本批实际滤油遍次",
+                  1,
+                  "遍"
+                ],
+                [
+                  "result_of",
+                  "这一盘滤后油",
+                  "此滤油工序"
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "speaker": "self",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "头滤油",
+              "这一盘滤后油"
+            ]
+          },
+          "outcome": {
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "measured",
+                  "此滤油工序",
+                  "本批实际滤油遍次",
+                  1,
+                  "遍"
+                ]
+              ]
+            }
+          }
+        }
+      ],
+      "catalog": {
+        "definitions": [
+          {
+            "body": [
+              "and",
+              [
+                "instance_of",
+                "?item",
+                "食用油"
+              ],
+              [
+                "exists",
+                {
+                  "?pass": "passes"
+                },
+                [
+                  "and",
+                  [
+                    "result_of",
+                    "?item",
+                    "?pass"
+                  ],
+                  [
+                    "happens",
+                    "?pass"
+                  ],
+                  [
+                    "instance_of",
+                    "?pass",
+                    "实际滤油工序"
+                  ],
+                  [
+                    "has_step",
+                    "本次约定的油批",
+                    "?pass"
+                  ],
+                  [
+                    "measured",
+                    "?pass",
+                    "本批实际滤油遍次",
+                    1,
+                    "遍"
+                  ]
+                ]
+              ]
+            ],
+            "name": "头滤油",
+            "params": [
+              "?item"
+            ]
+          }
+        ],
+        "gloss": {
+          "头滤油": "同一约定油批第一遍实际过滤所得的食用油"
+        }
+      },
+      "audio": {
+        "a_to_b": {
+          "frames": 5,
+          "seconds": 436.26,
+          "wav_sha256": "6c0eda8bca9d744bd5917a25087226eff0191cf972d943a86a00c7e48a3f0940",
+          "canonical_packet_bytes": 1009
+        },
+        "b_to_a": {
+          "frames": 5,
+          "seconds": 193.38,
+          "wav_sha256": "c1734b0041c41afa082f610fa5ea49d0076c8c6a3f39d82ccffc413efc979083",
+          "canonical_packet_bytes": 535
+        }
+      },
+      "wire": [
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 681072638,
+            "kind": "hello",
+            "fields": {
+              "sender": "open.chat/3",
+              "versions": [
+                3
+              ],
+              "value": 4,
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 681072639,
+            "kind": "ack",
+            "fields": {
+              "context": 681072638,
+              "state": "ready",
+              "value": 4,
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8",
+              "x-awlp-chat-version": 3
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 681072640,
+            "kind": "request",
+            "fields": {
+              "context": 681072638,
+              "action": "open.chat/2",
+              "x-awlp-domains": "42639e9176488d3a0afae880173e2baa",
+              "value": "cfDh3IMA1CCMBJGDB5PUII+T1CA9pT9pdGVtqemjn+eUqOayuZPUIJWBpT9wYXNzpnBhc3Nlc5bUII+T1CBspT9pdGVtpT9wYXNzktQgMqU/cGFzc5PUID2lP3Bhc3Oy5a6e6ZmF5ruk5rK55bel5bqPk9QgNrXmnKzmrKHnuqblrprnmoTmsrnmibmlP3Bhc3OV1CBFpT9wYXNzuOacrOaJueWunumZhea7pOayuemBjeasoQGj6YGNBanlpLTmu6TmsrkGkaU/aXRlbQuBqeWktOa7pOayudk55ZCM5LiA57qm5a6a5rK55om556ys5LiA6YGN5a6e6ZmF6L+H5ruk5omA5b6X55qE6aOf55So5rK5"
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 681072641,
+            "kind": "ack",
+            "fields": {
+              "context": 681072640,
+              "state": "definition-checked",
+              "x-awlp-chat-version": 3,
+              "value": {
+                "act": "define",
+                "definition_digest": "c4563dc35122c74aac21f2ae6e130982b713e85ad020773cb0d1dd8ef211eb02"
+              }
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 681072642,
+            "kind": "request",
+            "fields": {
+              "context": 681072640,
+              "action": "open.chat/2",
+              "x-awlp-domains": "42639e9176488d3a0afae880173e2baa",
+              "value": "bsD67YIA1CCGAZLUIQey6L+Z5LiA55uY5ruk5ZCO5rK5"
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 681072643,
+            "kind": "ack",
+            "fields": {
+              "context": 681072642,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "happens",
+                    "此滤油工序"
+                  ],
+                  [
+                    "has_step",
+                    "本次约定的油批",
+                    "此滤油工序"
+                  ],
+                  [
+                    "instance_of",
+                    "此滤油工序",
+                    "实际滤油工序"
+                  ],
+                  [
+                    "instance_of",
+                    "这一盘滤后油",
+                    "食用油"
+                  ],
+                  [
+                    "measured",
+                    "此滤油工序",
+                    "本批实际滤油遍次",
+                    1,
+                    "遍"
+                  ],
+                  [
+                    "result_of",
+                    "这一盘滤后油",
+                    "此滤油工序"
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 681072644,
+            "kind": "request",
+            "fields": {
+              "context": 681072642,
+              "action": "open.chat/2",
+              "x-awlp-domains": "42639e9176488d3a0afae880173e2baa",
+              "value": "nXVMxIIA1CCGAZLUIQfUIQk="
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 681072645,
+            "kind": "ack",
+            "fields": {
+              "context": 681072644,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "measured",
+                    "此滤油工序",
+                    "本批实际滤油遍次",
+                    1,
+                    "遍"
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 681072646,
+            "kind": "close",
+            "fields": {
+              "context": 681072644
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 681072647,
+            "kind": "ack",
+            "fields": {
+              "context": 681072646,
+              "state": "closed"
+            }
+          }
+        }
+      ]
+    },
+    "08-15/exact-opening-boundary": {
+      "id": "08-15",
+      "label": "exact-opening-boundary",
+      "text": "我们把每节课最后三分钟的测验叫作离堂测。",
+      "chain": false,
+      "history": [
+        {
+          "speaker": "self",
+          "act": {
+            "act": "define",
+            "define": [
+              {
+                "name": "离堂测",
+                "params": [
+                  "?item"
+                ],
+                "body": [
+                  "and",
+                  [
+                    "instance_of",
+                    "?item",
+                    "实际测验"
+                  ],
+                  [
+                    "happens",
+                    "?item"
+                  ],
+                  [
+                    "exists.open",
+                    "?lesson",
+                    [
+                      "part_of",
+                      "?item",
+                      "?lesson"
+                    ],
+                    [
+                      "and",
+                      [
+                        "instance_of",
+                        "?lesson",
+                        "实际课次"
+                      ],
+                      [
+                        "happens",
+                        "?lesson"
+                      ],
+                      [
+                        "exists.open",
+                        "?lesson_start",
+                        [
+                          "starts_at",
+                          "?lesson",
+                          "?lesson_start"
+                        ],
+                        [
+                          "exists.open",
+                          "?end",
+                          [
+                            "ends_at",
+                            "?lesson",
+                            "?end"
+                          ],
+                          [
+                            "exists.open",
+                            "?start",
+                            [
+                              "starts_at",
+                              "?item",
+                              "?start"
+                            ],
+                            [
+                              "exists.open",
+                              "?stop",
+                              [
+                                "ends_at",
+                                "?item",
+                                "?stop"
+                              ],
+                              [
+                                "and",
+                                [
+                                  "ge",
+                                  "?start",
+                                  "?lesson_start"
+                                ],
+                                [
+                                  "ge",
+                                  "?start",
+                                  [
+                                    "sub",
+                                    "?end",
+                                    180
+                                  ]
+                                ],
+                                [
+                                  "le",
+                                  "?stop",
+                                  "?end"
+                                ],
+                                [
+                                  "le",
+                                  "?start",
+                                  "?stop"
+                                ]
+                              ]
+                            ]
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              }
+            ],
+            "gloss": {
+              "离堂测": "全程位于同一课次结束前最后三分钟的实际测验"
+            }
+          },
+          "outcome": {
+            "state": "definition-checked",
+            "value": {
+              "act": "define",
+              "definition_digest": "b1e2596cf06b855cfaddc244be01ad96a00c76c4ce575deea78a5b49030f029e"
+            }
+          }
+        },
+        {
+          "speaker": "peer",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "离堂测",
+              "这场测验"
+            ]
+          },
+          "outcome": {
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "happens",
+                  "这场测验"
+                ],
+                [
+                  "instance_of",
+                  "这场测验",
+                  "实际测验"
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "speaker": "self",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "离堂测",
+              "这场测验"
+            ]
+          },
+          "outcome": {
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "loc:0",
+                "loc:1",
+                "loc:2",
+                "loc:3",
+                "loc:4",
+                "loc:5",
+                "loc:6",
+                "loc:7",
+                "loc:8"
+              ]
+            }
+          }
+        }
+      ],
+      "catalog": {
+        "definitions": [
+          {
+            "body": [
+              "and",
+              [
+                "instance_of",
+                "?item",
+                "实际测验"
+              ],
+              [
+                "happens",
+                "?item"
+              ],
+              [
+                "exists.open",
+                "?lesson",
+                [
+                  "part_of",
+                  "?item",
+                  "?lesson"
+                ],
+                [
+                  "and",
+                  [
+                    "instance_of",
+                    "?lesson",
+                    "实际课次"
+                  ],
+                  [
+                    "happens",
+                    "?lesson"
+                  ],
+                  [
+                    "exists.open",
+                    "?lesson_start",
+                    [
+                      "starts_at",
+                      "?lesson",
+                      "?lesson_start"
+                    ],
+                    [
+                      "exists.open",
+                      "?end",
+                      [
+                        "ends_at",
+                        "?lesson",
+                        "?end"
+                      ],
+                      [
+                        "exists.open",
+                        "?start",
+                        [
+                          "starts_at",
+                          "?item",
+                          "?start"
+                        ],
+                        [
+                          "exists.open",
+                          "?stop",
+                          [
+                            "ends_at",
+                            "?item",
+                            "?stop"
+                          ],
+                          [
+                            "and",
+                            [
+                              "ge",
+                              "?start",
+                              "?lesson_start"
+                            ],
+                            [
+                              "ge",
+                              "?start",
+                              [
+                                "sub",
+                                "?end",
+                                180
+                              ]
+                            ],
+                            [
+                              "le",
+                              "?stop",
+                              "?end"
+                            ],
+                            [
+                              "le",
+                              "?start",
+                              "?stop"
+                            ]
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            "name": "离堂测",
+            "params": [
+              "?item"
+            ]
+          }
+        ],
+        "gloss": {
+          "离堂测": "全程位于同一课次结束前最后三分钟的实际测验"
+        }
+      },
+      "audio": {
+        "a_to_b": {
+          "frames": 5,
+          "seconds": 370.26,
+          "wav_sha256": "7f9480ff5030be8c409692b7c8a9da5b9d793678de191c4788a64d190ba40203",
+          "canonical_packet_bytes": 965
+        },
+        "b_to_a": {
+          "frames": 5,
+          "seconds": 151.14,
+          "wav_sha256": "62d37fec688cc956d06ae4ca145cb21ffaa112621de8fe1d6253d8dd7a02a0ec",
+          "canonical_packet_bytes": 472
+        }
+      },
+      "wire": [
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 1386941891,
+            "kind": "hello",
+            "fields": {
+              "sender": "open.chat/3",
+              "versions": [
+                3
+              ],
+              "value": 4,
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 1386941892,
+            "kind": "ack",
+            "fields": {
+              "context": 1386941891,
+              "state": "ready",
+              "value": 4,
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8",
+              "x-awlp-chat-version": 3
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 1386941893,
+            "kind": "request",
+            "fields": {
+              "context": 1386941891,
+              "action": "open.chat/2",
+              "value": "i6SvAIMA1CCMBJGDB5TUII+T1CA9pT9pdGVtrOWunumZhea1i+mqjJLUIDKlP2l0ZW2Uq2V4aXN0cy5vcGVupz9sZXNzb26T1CBSpT9pdGVtpz9sZXNzb26U1CCPk9QgPac/bGVzc29urOWunumZheivvuasoZLUIDKnP2xlc3NvbpSrZXhpc3RzLm9wZW6tP2xlc3Nvbl9zdGFydJPUIHSnP2xlc3Nvbq0/bGVzc29uX3N0YXJ0lKtleGlzdHMub3BlbqQ/ZW5kk9QgJ6c/bGVzc29upD9lbmSUq2V4aXN0cy5vcGVupj9zdGFydJPUIHSlP2l0ZW2mP3N0YXJ0lKtleGlzdHMub3BlbqU/c3RvcJPUICelP2l0ZW2lP3N0b3CV1CCPk6JnZaY/c3RhcnStP2xlc3Nvbl9zdGFydJOiZ2WmP3N0YXJ0k9Qgn6Q/ZW5kzLSTomxlpT9zdG9wpD9lbmSTomxlpj9zdGFydKU/c3RvcAWp56a75aCC5rWLBpGlP2l0ZW0LgannprvloILmtYvZP+WFqOeoi+S9jeS6juWQjOS4gOivvuasoee7k+adn+WJjeacgOWQjuS4ieWIhumSn+eahOWunumZhea1i+mqjA=="
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 1386941894,
+            "kind": "ack",
+            "fields": {
+              "context": 1386941893,
+              "state": "definition-checked",
+              "x-awlp-chat-version": 3,
+              "value": {
+                "act": "define",
+                "definition_digest": "b1e2596cf06b855cfaddc244be01ad96a00c76c4ce575deea78a5b49030f029e"
+              }
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 1386941895,
+            "kind": "request",
+            "fields": {
+              "context": 1386941893,
+              "action": "open.chat/2",
+              "value": "nCpc6oIA1CCGAZLUIQms6L+Z5Zy65rWL6aqM"
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 1386941896,
+            "kind": "ack",
+            "fields": {
+              "context": 1386941895,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "happens",
+                    "这场测验"
+                  ],
+                  [
+                    "instance_of",
+                    "这场测验",
+                    "实际测验"
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 1386941897,
+            "kind": "request",
+            "fields": {
+              "context": 1386941895,
+              "action": "open.chat/2",
+              "value": "i2/nn4IA1CCGAZLUIQnUIQs="
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 1386941898,
+            "kind": "ack",
+            "fields": {
+              "context": 1386941897,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "loc:0",
+                  "loc:1",
+                  "loc:2",
+                  "loc:3",
+                  "loc:4",
+                  "loc:5",
+                  "loc:6",
+                  "loc:7",
+                  "loc:8"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 1386941899,
+            "kind": "close",
+            "fields": {
+              "context": 1386941897
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 1386941900,
+            "kind": "ack",
+            "fields": {
+              "context": 1386941899,
+              "state": "closed"
+            }
+          }
+        }
+      ]
+    },
+    "08-15/cancelled-quiz": {
+      "id": "08-15",
+      "label": "cancelled-quiz",
+      "text": "我们把每节课最后三分钟的测验叫作离堂测。",
+      "chain": false,
+      "history": [
+        {
+          "speaker": "self",
+          "act": {
+            "act": "define",
+            "define": [
+              {
+                "name": "离堂测",
+                "params": [
+                  "?item"
+                ],
+                "body": [
+                  "and",
+                  [
+                    "instance_of",
+                    "?item",
+                    "实际测验"
+                  ],
+                  [
+                    "happens",
+                    "?item"
+                  ],
+                  [
+                    "exists.open",
+                    "?lesson",
+                    [
+                      "part_of",
+                      "?item",
+                      "?lesson"
+                    ],
+                    [
+                      "and",
+                      [
+                        "instance_of",
+                        "?lesson",
+                        "实际课次"
+                      ],
+                      [
+                        "happens",
+                        "?lesson"
+                      ],
+                      [
+                        "exists.open",
+                        "?lesson_start",
+                        [
+                          "starts_at",
+                          "?lesson",
+                          "?lesson_start"
+                        ],
+                        [
+                          "exists.open",
+                          "?end",
+                          [
+                            "ends_at",
+                            "?lesson",
+                            "?end"
+                          ],
+                          [
+                            "exists.open",
+                            "?start",
+                            [
+                              "starts_at",
+                              "?item",
+                              "?start"
+                            ],
+                            [
+                              "exists.open",
+                              "?stop",
+                              [
+                                "ends_at",
+                                "?item",
+                                "?stop"
+                              ],
+                              [
+                                "and",
+                                [
+                                  "ge",
+                                  "?start",
+                                  "?lesson_start"
+                                ],
+                                [
+                                  "ge",
+                                  "?start",
+                                  [
+                                    "sub",
+                                    "?end",
+                                    180
+                                  ]
+                                ],
+                                [
+                                  "le",
+                                  "?stop",
+                                  "?end"
+                                ],
+                                [
+                                  "le",
+                                  "?start",
+                                  "?stop"
+                                ]
+                              ]
+                            ]
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              }
+            ],
+            "gloss": {
+              "离堂测": "全程位于同一课次结束前最后三分钟的实际测验"
+            }
+          },
+          "outcome": {
+            "state": "definition-checked",
+            "value": {
+              "act": "define",
+              "definition_digest": "b1e2596cf06b855cfaddc244be01ad96a00c76c4ce575deea78a5b49030f029e"
+            }
+          }
+        },
+        {
+          "speaker": "peer",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "离堂测",
+              "这场测验"
+            ]
+          },
+          "outcome": {
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "happens",
+                  "这场测验"
+                ],
+                [
+                  "instance_of",
+                  "这场测验",
+                  "实际测验"
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "speaker": "self",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "离堂测",
+              "这场测验"
+            ]
+          },
+          "outcome": {
+            "state": "false",
+            "value": {
+              "state": "false",
+              "refute": [
+                "loc:0"
+              ]
+            }
+          }
+        }
+      ],
+      "catalog": {
+        "definitions": [
+          {
+            "body": [
+              "and",
+              [
+                "instance_of",
+                "?item",
+                "实际测验"
+              ],
+              [
+                "happens",
+                "?item"
+              ],
+              [
+                "exists.open",
+                "?lesson",
+                [
+                  "part_of",
+                  "?item",
+                  "?lesson"
+                ],
+                [
+                  "and",
+                  [
+                    "instance_of",
+                    "?lesson",
+                    "实际课次"
+                  ],
+                  [
+                    "happens",
+                    "?lesson"
+                  ],
+                  [
+                    "exists.open",
+                    "?lesson_start",
+                    [
+                      "starts_at",
+                      "?lesson",
+                      "?lesson_start"
+                    ],
+                    [
+                      "exists.open",
+                      "?end",
+                      [
+                        "ends_at",
+                        "?lesson",
+                        "?end"
+                      ],
+                      [
+                        "exists.open",
+                        "?start",
+                        [
+                          "starts_at",
+                          "?item",
+                          "?start"
+                        ],
+                        [
+                          "exists.open",
+                          "?stop",
+                          [
+                            "ends_at",
+                            "?item",
+                            "?stop"
+                          ],
+                          [
+                            "and",
+                            [
+                              "ge",
+                              "?start",
+                              "?lesson_start"
+                            ],
+                            [
+                              "ge",
+                              "?start",
+                              [
+                                "sub",
+                                "?end",
+                                180
+                              ]
+                            ],
+                            [
+                              "le",
+                              "?stop",
+                              "?end"
+                            ],
+                            [
+                              "le",
+                              "?start",
+                              "?stop"
+                            ]
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            "name": "离堂测",
+            "params": [
+              "?item"
+            ]
+          }
+        ],
+        "gloss": {
+          "离堂测": "全程位于同一课次结束前最后三分钟的实际测验"
+        }
+      },
+      "audio": {
+        "a_to_b": {
+          "frames": 5,
+          "seconds": 370.26,
+          "wav_sha256": "92312be3d509a76a3383193e1edb8f34a67f8735dd3bcecf99d424bef7d146fe",
+          "canonical_packet_bytes": 965
+        },
+        "b_to_a": {
+          "frames": 5,
+          "seconds": 124.74,
+          "wav_sha256": "5952a3ec77cabbf1fba0b2e26362165cf75af28d7d12485bb68aeb44f2468634",
+          "canonical_packet_bytes": 425
+        }
+      },
+      "wire": [
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 629189089,
+            "kind": "hello",
+            "fields": {
+              "sender": "open.chat/3",
+              "versions": [
+                3
+              ],
+              "value": 4,
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 629189090,
+            "kind": "ack",
+            "fields": {
+              "context": 629189089,
+              "state": "ready",
+              "value": 4,
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8",
+              "x-awlp-chat-version": 3
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 629189091,
+            "kind": "request",
+            "fields": {
+              "context": 629189089,
+              "action": "open.chat/2",
+              "value": "stQP0oMA1CCMBJGDB5TUII+T1CA9pT9pdGVtrOWunumZhea1i+mqjJLUIDKlP2l0ZW2Uq2V4aXN0cy5vcGVupz9sZXNzb26T1CBSpT9pdGVtpz9sZXNzb26U1CCPk9QgPac/bGVzc29urOWunumZheivvuasoZLUIDKnP2xlc3NvbpSrZXhpc3RzLm9wZW6tP2xlc3Nvbl9zdGFydJPUIHSnP2xlc3Nvbq0/bGVzc29uX3N0YXJ0lKtleGlzdHMub3BlbqQ/ZW5kk9QgJ6c/bGVzc29upD9lbmSUq2V4aXN0cy5vcGVupj9zdGFydJPUIHSlP2l0ZW2mP3N0YXJ0lKtleGlzdHMub3BlbqU/c3RvcJPUICelP2l0ZW2lP3N0b3CV1CCPk6JnZaY/c3RhcnStP2xlc3Nvbl9zdGFydJOiZ2WmP3N0YXJ0k9Qgn6Q/ZW5kzLSTomxlpT9zdG9wpD9lbmSTomxlpj9zdGFydKU/c3RvcAWp56a75aCC5rWLBpGlP2l0ZW0LgannprvloILmtYvZP+WFqOeoi+S9jeS6juWQjOS4gOivvuasoee7k+adn+WJjeacgOWQjuS4ieWIhumSn+eahOWunumZhea1i+mqjA=="
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 629189092,
+            "kind": "ack",
+            "fields": {
+              "context": 629189091,
+              "state": "definition-checked",
+              "x-awlp-chat-version": 3,
+              "value": {
+                "act": "define",
+                "definition_digest": "b1e2596cf06b855cfaddc244be01ad96a00c76c4ce575deea78a5b49030f029e"
+              }
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 629189093,
+            "kind": "request",
+            "fields": {
+              "context": 629189091,
+              "action": "open.chat/2",
+              "value": "GweIs4IA1CCGAZLUIQms6L+Z5Zy65rWL6aqM"
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 629189094,
+            "kind": "ack",
+            "fields": {
+              "context": 629189093,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "happens",
+                    "这场测验"
+                  ],
+                  [
+                    "instance_of",
+                    "这场测验",
+                    "实际测验"
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 629189095,
+            "kind": "request",
+            "fields": {
+              "context": 629189093,
+              "action": "open.chat/2",
+              "value": "K5U7pYIA1CCGAZLUIQnUIQs="
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 629189096,
+            "kind": "ack",
+            "fields": {
+              "context": 629189095,
+              "state": "false",
+              "value": {
+                "state": "false",
+                "refute": [
+                  "loc:0"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 629189097,
+            "kind": "close",
+            "fields": {
+              "context": 629189095
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 629189098,
+            "kind": "ack",
+            "fields": {
+              "context": 629189097,
+              "state": "closed"
+            }
+          }
+        }
+      ]
+    },
+    "08-15/did-and-did-not-happen": {
+      "id": "08-15",
+      "label": "did-and-did-not-happen",
+      "text": "我们把每节课最后三分钟的测验叫作离堂测。",
+      "chain": false,
+      "history": [
+        {
+          "speaker": "self",
+          "act": {
+            "act": "define",
+            "define": [
+              {
+                "name": "离堂测",
+                "params": [
+                  "?item"
+                ],
+                "body": [
+                  "and",
+                  [
+                    "instance_of",
+                    "?item",
+                    "实际测验"
+                  ],
+                  [
+                    "happens",
+                    "?item"
+                  ],
+                  [
+                    "exists.open",
+                    "?lesson",
+                    [
+                      "part_of",
+                      "?item",
+                      "?lesson"
+                    ],
+                    [
+                      "and",
+                      [
+                        "instance_of",
+                        "?lesson",
+                        "实际课次"
+                      ],
+                      [
+                        "happens",
+                        "?lesson"
+                      ],
+                      [
+                        "exists.open",
+                        "?lesson_start",
+                        [
+                          "starts_at",
+                          "?lesson",
+                          "?lesson_start"
+                        ],
+                        [
+                          "exists.open",
+                          "?end",
+                          [
+                            "ends_at",
+                            "?lesson",
+                            "?end"
+                          ],
+                          [
+                            "exists.open",
+                            "?start",
+                            [
+                              "starts_at",
+                              "?item",
+                              "?start"
+                            ],
+                            [
+                              "exists.open",
+                              "?stop",
+                              [
+                                "ends_at",
+                                "?item",
+                                "?stop"
+                              ],
+                              [
+                                "and",
+                                [
+                                  "ge",
+                                  "?start",
+                                  "?lesson_start"
+                                ],
+                                [
+                                  "ge",
+                                  "?start",
+                                  [
+                                    "sub",
+                                    "?end",
+                                    180
+                                  ]
+                                ],
+                                [
+                                  "le",
+                                  "?stop",
+                                  "?end"
+                                ],
+                                [
+                                  "le",
+                                  "?start",
+                                  "?stop"
+                                ]
+                              ]
+                            ]
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              }
+            ],
+            "gloss": {
+              "离堂测": "全程位于同一课次结束前最后三分钟的实际测验"
+            }
+          },
+          "outcome": {
+            "state": "definition-checked",
+            "value": {
+              "act": "define",
+              "definition_digest": "b1e2596cf06b855cfaddc244be01ad96a00c76c4ce575deea78a5b49030f029e"
+            }
+          }
+        },
+        {
+          "speaker": "peer",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "离堂测",
+              "这场测验"
+            ]
+          },
+          "outcome": {
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "happens",
+                  "这场测验"
+                ],
+                [
+                  "instance_of",
+                  "这场测验",
+                  "实际测验"
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "speaker": "self",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "离堂测",
+              "这场测验"
+            ]
+          },
+          "outcome": {
+            "state": "both",
+            "value": {
+              "state": "both",
+              "support": [
+                "loc:0",
+                "loc:1",
+                "loc:2",
+                "loc:3",
+                "loc:4",
+                "loc:5",
+                "loc:6",
+                "loc:7",
+                "loc:8"
+              ],
+              "refute": [
+                "loc:9"
+              ]
+            }
+          }
+        }
+      ],
+      "catalog": {
+        "definitions": [
+          {
+            "body": [
+              "and",
+              [
+                "instance_of",
+                "?item",
+                "实际测验"
+              ],
+              [
+                "happens",
+                "?item"
+              ],
+              [
+                "exists.open",
+                "?lesson",
+                [
+                  "part_of",
+                  "?item",
+                  "?lesson"
+                ],
+                [
+                  "and",
+                  [
+                    "instance_of",
+                    "?lesson",
+                    "实际课次"
+                  ],
+                  [
+                    "happens",
+                    "?lesson"
+                  ],
+                  [
+                    "exists.open",
+                    "?lesson_start",
+                    [
+                      "starts_at",
+                      "?lesson",
+                      "?lesson_start"
+                    ],
+                    [
+                      "exists.open",
+                      "?end",
+                      [
+                        "ends_at",
+                        "?lesson",
+                        "?end"
+                      ],
+                      [
+                        "exists.open",
+                        "?start",
+                        [
+                          "starts_at",
+                          "?item",
+                          "?start"
+                        ],
+                        [
+                          "exists.open",
+                          "?stop",
+                          [
+                            "ends_at",
+                            "?item",
+                            "?stop"
+                          ],
+                          [
+                            "and",
+                            [
+                              "ge",
+                              "?start",
+                              "?lesson_start"
+                            ],
+                            [
+                              "ge",
+                              "?start",
+                              [
+                                "sub",
+                                "?end",
+                                180
+                              ]
+                            ],
+                            [
+                              "le",
+                              "?stop",
+                              "?end"
+                            ],
+                            [
+                              "le",
+                              "?start",
+                              "?stop"
+                            ]
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            "name": "离堂测",
+            "params": [
+              "?item"
+            ]
+          }
+        ],
+        "gloss": {
+          "离堂测": "全程位于同一课次结束前最后三分钟的实际测验"
+        }
+      },
+      "audio": {
+        "a_to_b": {
+          "frames": 5,
+          "seconds": 370.26,
+          "wav_sha256": "1eaf0e55f9ff6f5f21ea61f0f0696124c70138387f53400efab9ced135a6c474",
+          "canonical_packet_bytes": 965
+        },
+        "b_to_a": {
+          "frames": 5,
+          "seconds": 153.78,
+          "wav_sha256": "1c151999840dbd9ff38bd66ea7bb8e0eab5b99514dd196fdf3b41d363928453b",
+          "canonical_packet_bytes": 486
+        }
+      },
+      "wire": [
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 3393083385,
+            "kind": "hello",
+            "fields": {
+              "sender": "open.chat/3",
+              "versions": [
+                3
+              ],
+              "value": 4,
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 3393083386,
+            "kind": "ack",
+            "fields": {
+              "context": 3393083385,
+              "state": "ready",
+              "value": 4,
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8",
+              "x-awlp-chat-version": 3
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 3393083387,
+            "kind": "request",
+            "fields": {
+              "context": 3393083385,
+              "action": "open.chat/2",
+              "value": "YAGR3IMA1CCMBJGDB5TUII+T1CA9pT9pdGVtrOWunumZhea1i+mqjJLUIDKlP2l0ZW2Uq2V4aXN0cy5vcGVupz9sZXNzb26T1CBSpT9pdGVtpz9sZXNzb26U1CCPk9QgPac/bGVzc29urOWunumZheivvuasoZLUIDKnP2xlc3NvbpSrZXhpc3RzLm9wZW6tP2xlc3Nvbl9zdGFydJPUIHSnP2xlc3Nvbq0/bGVzc29uX3N0YXJ0lKtleGlzdHMub3BlbqQ/ZW5kk9QgJ6c/bGVzc29upD9lbmSUq2V4aXN0cy5vcGVupj9zdGFydJPUIHSlP2l0ZW2mP3N0YXJ0lKtleGlzdHMub3BlbqU/c3RvcJPUICelP2l0ZW2lP3N0b3CV1CCPk6JnZaY/c3RhcnStP2xlc3Nvbl9zdGFydJOiZ2WmP3N0YXJ0k9Qgn6Q/ZW5kzLSTomxlpT9zdG9wpD9lbmSTomxlpj9zdGFydKU/c3RvcAWp56a75aCC5rWLBpGlP2l0ZW0LgannprvloILmtYvZP+WFqOeoi+S9jeS6juWQjOS4gOivvuasoee7k+adn+WJjeacgOWQjuS4ieWIhumSn+eahOWunumZhea1i+mqjA=="
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 3393083388,
+            "kind": "ack",
+            "fields": {
+              "context": 3393083387,
+              "state": "definition-checked",
+              "x-awlp-chat-version": 3,
+              "value": {
+                "act": "define",
+                "definition_digest": "b1e2596cf06b855cfaddc244be01ad96a00c76c4ce575deea78a5b49030f029e"
+              }
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 3393083389,
+            "kind": "request",
+            "fields": {
+              "context": 3393083387,
+              "action": "open.chat/2",
+              "value": "sDiNSIIA1CCGAZLUIQms6L+Z5Zy65rWL6aqM"
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 3393083390,
+            "kind": "ack",
+            "fields": {
+              "context": 3393083389,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "happens",
+                    "这场测验"
+                  ],
+                  [
+                    "instance_of",
+                    "这场测验",
+                    "实际测验"
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 3393083391,
+            "kind": "request",
+            "fields": {
+              "context": 3393083389,
+              "action": "open.chat/2",
+              "value": "gKo+XoIA1CCGAZLUIQnUIQs="
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 3393083392,
+            "kind": "ack",
+            "fields": {
+              "context": 3393083391,
+              "state": "both",
+              "value": {
+                "state": "both",
+                "support": [
+                  "loc:0",
+                  "loc:1",
+                  "loc:2",
+                  "loc:3",
+                  "loc:4",
+                  "loc:5",
+                  "loc:6",
+                  "loc:7",
+                  "loc:8"
+                ],
+                "refute": [
+                  "loc:9"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 3393083393,
+            "kind": "close",
+            "fields": {
+              "context": 3393083391
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 3393083394,
+            "kind": "ack",
+            "fields": {
+              "context": 3393083393,
+              "state": "closed"
+            }
+          }
+        }
+      ]
+    },
+    "08-15/starts-before-window": {
+      "id": "08-15",
+      "label": "starts-before-window",
+      "text": "我们把每节课最后三分钟的测验叫作离堂测。",
+      "chain": false,
+      "history": [
+        {
+          "speaker": "self",
+          "act": {
+            "act": "define",
+            "define": [
+              {
+                "name": "离堂测",
+                "params": [
+                  "?item"
+                ],
+                "body": [
+                  "and",
+                  [
+                    "instance_of",
+                    "?item",
+                    "实际测验"
+                  ],
+                  [
+                    "happens",
+                    "?item"
+                  ],
+                  [
+                    "exists.open",
+                    "?lesson",
+                    [
+                      "part_of",
+                      "?item",
+                      "?lesson"
+                    ],
+                    [
+                      "and",
+                      [
+                        "instance_of",
+                        "?lesson",
+                        "实际课次"
+                      ],
+                      [
+                        "happens",
+                        "?lesson"
+                      ],
+                      [
+                        "exists.open",
+                        "?lesson_start",
+                        [
+                          "starts_at",
+                          "?lesson",
+                          "?lesson_start"
+                        ],
+                        [
+                          "exists.open",
+                          "?end",
+                          [
+                            "ends_at",
+                            "?lesson",
+                            "?end"
+                          ],
+                          [
+                            "exists.open",
+                            "?start",
+                            [
+                              "starts_at",
+                              "?item",
+                              "?start"
+                            ],
+                            [
+                              "exists.open",
+                              "?stop",
+                              [
+                                "ends_at",
+                                "?item",
+                                "?stop"
+                              ],
+                              [
+                                "and",
+                                [
+                                  "ge",
+                                  "?start",
+                                  "?lesson_start"
+                                ],
+                                [
+                                  "ge",
+                                  "?start",
+                                  [
+                                    "sub",
+                                    "?end",
+                                    180
+                                  ]
+                                ],
+                                [
+                                  "le",
+                                  "?stop",
+                                  "?end"
+                                ],
+                                [
+                                  "le",
+                                  "?start",
+                                  "?stop"
+                                ]
+                              ]
+                            ]
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              }
+            ],
+            "gloss": {
+              "离堂测": "全程位于同一课次结束前最后三分钟的实际测验"
+            }
+          },
+          "outcome": {
+            "state": "definition-checked",
+            "value": {
+              "act": "define",
+              "definition_digest": "b1e2596cf06b855cfaddc244be01ad96a00c76c4ce575deea78a5b49030f029e"
+            }
+          }
+        },
+        {
+          "speaker": "peer",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "离堂测",
+              "这场测验"
+            ]
+          },
+          "outcome": {
+            "state": "unknown",
+            "value": {
+              "state": "unknown",
+              "need": [
+                [
+                  "happens",
+                  "这场测验"
+                ],
+                [
+                  "instance_of",
+                  "这场测验",
+                  "实际测验"
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "speaker": "self",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "离堂测",
+              "这场测验"
+            ]
+          },
+          "outcome": {
+            "state": "unknown",
+            "value": {
+              "state": "unknown"
+            }
+          }
+        }
+      ],
+      "catalog": {
+        "definitions": [
+          {
+            "body": [
+              "and",
+              [
+                "instance_of",
+                "?item",
+                "实际测验"
+              ],
+              [
+                "happens",
+                "?item"
+              ],
+              [
+                "exists.open",
+                "?lesson",
+                [
+                  "part_of",
+                  "?item",
+                  "?lesson"
+                ],
+                [
+                  "and",
+                  [
+                    "instance_of",
+                    "?lesson",
+                    "实际课次"
+                  ],
+                  [
+                    "happens",
+                    "?lesson"
+                  ],
+                  [
+                    "exists.open",
+                    "?lesson_start",
+                    [
+                      "starts_at",
+                      "?lesson",
+                      "?lesson_start"
+                    ],
+                    [
+                      "exists.open",
+                      "?end",
+                      [
+                        "ends_at",
+                        "?lesson",
+                        "?end"
+                      ],
+                      [
+                        "exists.open",
+                        "?start",
+                        [
+                          "starts_at",
+                          "?item",
+                          "?start"
+                        ],
+                        [
+                          "exists.open",
+                          "?stop",
+                          [
+                            "ends_at",
+                            "?item",
+                            "?stop"
+                          ],
+                          [
+                            "and",
+                            [
+                              "ge",
+                              "?start",
+                              "?lesson_start"
+                            ],
+                            [
+                              "ge",
+                              "?start",
+                              [
+                                "sub",
+                                "?end",
+                                180
+                              ]
+                            ],
+                            [
+                              "le",
+                              "?stop",
+                              "?end"
+                            ],
+                            [
+                              "le",
+                              "?start",
+                              "?stop"
+                            ]
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            "name": "离堂测",
+            "params": [
+              "?item"
+            ]
+          }
+        ],
+        "gloss": {
+          "离堂测": "全程位于同一课次结束前最后三分钟的实际测验"
+        }
+      },
+      "audio": {
+        "a_to_b": {
+          "frames": 5,
+          "seconds": 370.26,
+          "wav_sha256": "87e7595e61d86b073c798fe386ba83b795c11647bbbff27bad500912864a3ddc",
+          "canonical_packet_bytes": 965
+        },
+        "b_to_a": {
+          "frames": 5,
+          "seconds": 116.82,
+          "wav_sha256": "643bdf2f209f6d7b5e19ba4e5da55eae01687832a59d81bc8cbc7c104790a3b5",
+          "canonical_packet_bytes": 415
+        }
+      },
+      "wire": [
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 1657616372,
+            "kind": "hello",
+            "fields": {
+              "sender": "open.chat/3",
+              "versions": [
+                3
+              ],
+              "value": 4,
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 1657616373,
+            "kind": "ack",
+            "fields": {
+              "context": 1657616372,
+              "state": "ready",
+              "value": 4,
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8",
+              "x-awlp-chat-version": 3
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 1657616374,
+            "kind": "request",
+            "fields": {
+              "context": 1657616372,
+              "action": "open.chat/2",
+              "value": "33QecoMA1CCMBJGDB5TUII+T1CA9pT9pdGVtrOWunumZhea1i+mqjJLUIDKlP2l0ZW2Uq2V4aXN0cy5vcGVupz9sZXNzb26T1CBSpT9pdGVtpz9sZXNzb26U1CCPk9QgPac/bGVzc29urOWunumZheivvuasoZLUIDKnP2xlc3NvbpSrZXhpc3RzLm9wZW6tP2xlc3Nvbl9zdGFydJPUIHSnP2xlc3Nvbq0/bGVzc29uX3N0YXJ0lKtleGlzdHMub3BlbqQ/ZW5kk9QgJ6c/bGVzc29upD9lbmSUq2V4aXN0cy5vcGVupj9zdGFydJPUIHSlP2l0ZW2mP3N0YXJ0lKtleGlzdHMub3BlbqU/c3RvcJPUICelP2l0ZW2lP3N0b3CV1CCPk6JnZaY/c3RhcnStP2xlc3Nvbl9zdGFydJOiZ2WmP3N0YXJ0k9Qgn6Q/ZW5kzLSTomxlpT9zdG9wpD9lbmSTomxlpj9zdGFydKU/c3RvcAWp56a75aCC5rWLBpGlP2l0ZW0LgannprvloILmtYvZP+WFqOeoi+S9jeS6juWQjOS4gOivvuasoee7k+adn+WJjeacgOWQjuS4ieWIhumSn+eahOWunumZhea1i+mqjA=="
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 1657616375,
+            "kind": "ack",
+            "fields": {
+              "context": 1657616374,
+              "state": "definition-checked",
+              "x-awlp-chat-version": 3,
+              "value": {
+                "act": "define",
+                "definition_digest": "b1e2596cf06b855cfaddc244be01ad96a00c76c4ce575deea78a5b49030f029e"
+              }
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 1657616376,
+            "kind": "request",
+            "fields": {
+              "context": 1657616374,
+              "action": "open.chat/2",
+              "value": "IzsOPoIA1CCGAZLUIQms6L+Z5Zy65rWL6aqM"
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 1657616377,
+            "kind": "ack",
+            "fields": {
+              "context": 1657616376,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "happens",
+                    "这场测验"
+                  ],
+                  [
+                    "instance_of",
+                    "这场测验",
+                    "实际测验"
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 1657616378,
+            "kind": "request",
+            "fields": {
+              "context": 1657616376,
+              "action": "open.chat/2",
+              "value": "vE1vA4IA1CCGAZLUIQnUIQs="
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 1657616379,
+            "kind": "ack",
+            "fields": {
+              "context": 1657616378,
+              "state": "unknown",
+              "value": {
+                "state": "unknown"
+              }
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 1657616380,
+            "kind": "close",
+            "fields": {
+              "context": 1657616378
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 1657616381,
+            "kind": "ack",
+            "fields": {
+              "context": 1657616380,
+              "state": "closed"
+            }
+          }
+        }
+      ]
+    },
+    "01-15/transitive-open-witness": {
+      "id": "01-15",
+      "label": "transitive-open-witness",
+      "text": "我们把临时借用工位的人叫作游席。",
+      "chain": true,
+      "history": [
+        {
+          "speaker": "self",
+          "act": {
+            "act": "define",
+            "define": [
+              {
+                "name": "游席",
+                "params": [
+                  "?item"
+                ],
+                "body": [
+                  "and",
+                  [
+                    "instance_of",
+                    "?item",
+                    "人员"
+                  ],
+                  [
+                    "exists.open",
+                    "?loan",
+                    [
+                      "agent_of",
+                      "?item",
+                      "?loan"
+                    ],
+                    [
+                      "and",
+                      [
+                        "happens",
+                        "?loan"
+                      ],
+                      [
+                        "instance_of",
+                        "?loan",
+                        "oewn-02329022-v"
+                      ],
+                      [
+                        "exists.open",
+                        "?desk",
+                        [
+                          "patient_of",
+                          "?desk",
+                          "?loan"
+                        ],
+                        [
+                          "instance_of",
+                          "?desk",
+                          "提供办公席位的工位"
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              }
+            ],
+            "gloss": {
+              "游席": "有实际临时借用工位的人"
+            }
+          },
+          "outcome": {
+            "state": "definition-checked",
+            "value": {
+              "act": "define",
+              "definition_digest": "01a932e46c3b9f170d51892f79a4fec04f1d20a3ab44ce4e4dcea68010a5cc83"
+            }
+          }
+        },
+        {
+          "speaker": "peer",
+          "act": {
+            "act": "define",
+            "define": [
+              {
+                "body": [
+                  "exists.open",
+                  "?w",
+                  [
+                    "identifies",
+                    "?slot",
+                    "?w"
+                  ],
+                  [
+                    "游席",
+                    "?w"
+                  ]
+                ],
+                "name": "已识别定义样本",
+                "params": [
+                  "?slot"
+                ]
+              }
+            ]
+          },
+          "outcome": {
+            "state": "definition-checked",
+            "value": {
+              "act": "define",
+              "definition_digest": "6f926f89ba50e75e3046aff489ee18317ddc1ce24eda7aae631b484cb9291462"
+            }
+          }
+        },
+        {
+          "speaker": "self",
+          "act": {
+            "act": "ask",
+            "ask": [
+              "已识别定义样本",
+              "本轮登记的样本"
+            ]
+          },
+          "outcome": {
+            "state": "true",
+            "value": {
+              "state": "true",
+              "support": [
+                "loc:0",
+                "loc:1",
+                "loc:2",
+                "loc:3",
+                "loc:4",
+                "loc:5",
+                "receiver-alias"
+              ]
+            }
+          }
+        }
+      ],
+      "catalog": {
+        "definitions": [
+          {
+            "body": [
+              "and",
+              [
+                "instance_of",
+                "?item",
+                "人员"
+              ],
+              [
+                "exists.open",
+                "?loan",
+                [
+                  "agent_of",
+                  "?item",
+                  "?loan"
+                ],
+                [
+                  "and",
+                  [
+                    "happens",
+                    "?loan"
+                  ],
+                  [
+                    "instance_of",
+                    "?loan",
+                    "oewn-02329022-v"
+                  ],
+                  [
+                    "exists.open",
+                    "?desk",
+                    [
+                      "patient_of",
+                      "?desk",
+                      "?loan"
+                    ],
+                    [
+                      "instance_of",
+                      "?desk",
+                      "提供办公席位的工位"
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            "name": "游席",
+            "params": [
+              "?item"
+            ]
+          },
+          {
+            "body": [
+              "exists.open",
+              "?w",
+              [
+                "identifies",
+                "?slot",
+                "?w"
+              ],
+              [
+                "游席",
+                "?w"
+              ]
+            ],
+            "name": "已识别定义样本",
+            "params": [
+              "?slot"
+            ]
+          }
+        ],
+        "gloss": {
+          "游席": "有实际临时借用工位的人"
+        }
+      },
+      "audio": {
+        "a_to_b": {
+          "frames": 5,
+          "seconds": 285.78,
+          "wav_sha256": "666d6f52816f440e010a1bebb696798c9fb82690441304a3f8616f64b2eb2db6",
+          "canonical_packet_bytes": 733
+        },
+        "b_to_a": {
+          "frames": 5,
+          "seconds": 196.02,
+          "wav_sha256": "1a24afe932e2ac57442fd64ecb94cae7b36e914fa8517e70f51451acb4ff3b77",
+          "canonical_packet_bytes": 529
+        }
+      },
+      "wire": [
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 1730763692,
+            "kind": "hello",
+            "fields": {
+              "sender": "open.chat/3",
+              "versions": [
+                3
+              ],
+              "value": 4,
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8"
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 1730763693,
+            "kind": "ack",
+            "fields": {
+              "context": 1730763692,
+              "state": "ready",
+              "value": 4,
+              "x-awlp-lexicon": "b33b0d0704e951475ba749e2621bcaf8",
+              "x-awlp-chat-version": 3
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 1730763694,
+            "kind": "request",
+            "fields": {
+              "context": 1730763692,
+              "action": "open.chat/2",
+              "value": "1QL5mIMA1CCMBJGDB5PUII+T1CA9pT9pdGVtpuS6uuWRmJSrZXhpc3RzLm9wZW6lP2xvYW6T1CACpT9pdGVtpT9sb2FulNQgj5LUIDKlP2xvYW6T1CA9pT9sb2Fur29ld24tMDIzMjkwMjItdpSrZXhpc3RzLm9wZW6lP2Rlc2uT1CBUpT9kZXNrpT9sb2Fuk9QgPaU/ZGVza7vmj5Dkvpvlip7lhazluK3kvY3nmoTlt6XkvY0Fpua4uOW4rQaRpT9pdGVtC4Gm5ri45bit2SHmnInlrp7pmYXkuLTml7blgJ/nlKjlt6XkvY3nmoTkuro="
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 1730763695,
+            "kind": "ack",
+            "fields": {
+              "context": 1730763694,
+              "state": "definition-checked",
+              "x-awlp-chat-version": 3,
+              "value": {
+                "act": "define",
+                "definition_digest": "01a932e46c3b9f170d51892f79a4fec04f1d20a3ab44ce4e4dcea68010a5cc83"
+              }
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 1730763696,
+            "kind": "request",
+            "fields": {
+              "context": 1730763694,
+              "action": "open.chat/2",
+              "value": "p9kXYIIA1CCMBJGDB5TUIQKiP3eT1CA4pT9zbG90oj93ktQhB6I/dwW15bey6K+G5Yir5a6a5LmJ5qC35pysBpGlP3Nsb3Q="
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 1730763697,
+            "kind": "ack",
+            "fields": {
+              "context": 1730763696,
+              "state": "definition-checked",
+              "value": {
+                "act": "define",
+                "definition_digest": "6f926f89ba50e75e3046aff489ee18317ddc1ce24eda7aae631b484cb9291462"
+              },
+              "x-awlp-chat-version": 3
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 1730763698,
+            "kind": "request",
+            "fields": {
+              "context": 1730763696,
+              "action": "open.chat/2",
+              "value": "Bioba4IA1CCGAZLUIQq15pys6L2u55m76K6w55qE5qC35pys"
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 1730763699,
+            "kind": "ack",
+            "fields": {
+              "context": 1730763698,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "loc:0",
+                  "loc:1",
+                  "loc:2",
+                  "loc:3",
+                  "loc:4",
+                  "loc:5",
+                  "receiver-alias"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "direction": "receive",
+          "message": {
+            "version": 1,
+            "id": 1730763700,
+            "kind": "close",
+            "fields": {
+              "context": 1730763698
+            }
+          }
+        },
+        {
+          "direction": "send",
+          "message": {
+            "version": 1,
+            "id": 1730763701,
+            "kind": "ack",
+            "fields": {
+              "context": 1730763700,
+              "state": "closed"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

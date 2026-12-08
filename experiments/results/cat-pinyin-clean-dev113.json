@@ -1,0 +1,637 @@
+{
+  "version": "0.2.0.dev113",
+  "date": "2026-12-07",
+  "seed": null,
+  "model": "deterministic AWLP reference compiler, recorded cat calls",
+  "model_tokens": null,
+  "command": "python -X utf8 experiments/cat_pinyin.py --clean --all-wav",
+  "environment": {
+    "PYTHONPATH": "src;."
+  },
+  "source_sha256": "3751ebe2e0b26c90bc0f14daee3e838284401ca9fc45cd9f6c110a3df613aac2",
+  "syllables": 16,
+  "characters": 3000,
+  "compounds": 91,
+  "pcm_round_trips": 3091,
+  "dictionary_json_bytes": 1240189,
+  "character_audio_seconds": [
+    1.48,
+    3.94
+  ],
+  "compound_audio_seconds": [
+    3.29,
+    8.015
+  ],
+  "inventory": [
+    {
+      "pinyin": "miau",
+      "file": "audio/sound-00.wav",
+      "seconds": 0.42,
+      "recording": "meow-0.wav",
+      "pcm_sha256": "9fa259a2b5ff4ca04bbc73d44238df20bdcfc60f7a4d49da83c6ffa56d7ca6ac"
+    },
+    {
+      "pinyin": "miau~",
+      "file": "audio/sound-01.wav",
+      "seconds": 1.24,
+      "recording": "meow-0.wav",
+      "pcm_sha256": "e969ced0161eeee1bcdab03e8f267b0fa9169542cb9c5690598a5258e5581daf"
+    },
+    {
+      "pinyin": "miao",
+      "file": "audio/sound-02.wav",
+      "seconds": 0.42,
+      "recording": "meow-1.wav",
+      "pcm_sha256": "a624fba5874bc3ef13994636002add4001603b0082d86c6ba5e8a7ce952a52b2"
+    },
+    {
+      "pinyin": "miao~",
+      "file": "audio/sound-03.wav",
+      "seconds": 1.07,
+      "recording": "meow-1.wav",
+      "pcm_sha256": "a76fb5dd4dd3b9d87f8a8f60813a63aa9c68dbe5bf8dc49f9a725c900a6453f1"
+    },
+    {
+      "pinyin": "miou",
+      "file": "audio/sound-04.wav",
+      "seconds": 0.42,
+      "recording": "meow-2.wav",
+      "pcm_sha256": "82ffffb98ca4620dc24dbf1814d4494f069e6b44726ba55d16821d2aa1d638ba"
+    },
+    {
+      "pinyin": "miou~",
+      "file": "audio/sound-05.wav",
+      "seconds": 0.89,
+      "recording": "meow-2.wav",
+      "pcm_sha256": "3df6c45369b20672b3badf682a0d9264cf7695dbd31dd0a6d53cbd2c2e2121f1"
+    },
+    {
+      "pinyin": "meou",
+      "file": "audio/sound-06.wav",
+      "seconds": 0.42,
+      "recording": "meow-3.wav",
+      "pcm_sha256": "f45008733ba6c0b45007b9158edb0c59009ff8c8b9d1ba853dab9e592c05af48"
+    },
+    {
+      "pinyin": "meou~",
+      "file": "audio/sound-07.wav",
+      "seconds": 0.75,
+      "recording": "meow-3.wav",
+      "pcm_sha256": "b7baaeb25ca7c867a886c544c49a1dbed878ce1e5359e2ac82d40826a401d684"
+    },
+    {
+      "pinyin": "mau",
+      "file": "audio/sound-08.wav",
+      "seconds": 0.42,
+      "recording": "meow-4.wav",
+      "pcm_sha256": "d0e98999d5d0880985816d472cc1f62af90ed7081de4e46c811a754f6edc5d70"
+    },
+    {
+      "pinyin": "mau~",
+      "file": "audio/sound-09.wav",
+      "seconds": 0.94,
+      "recording": "meow-4.wav",
+      "pcm_sha256": "646e2899747167997bb66972ddacee60413379f16b9ec931c1b83bd9d822e4b5"
+    },
+    {
+      "pinyin": "mao",
+      "file": "audio/sound-10.wav",
+      "seconds": 0.42,
+      "recording": "meow-5.wav",
+      "pcm_sha256": "bf74b9167d501b66482731f672a024d3945257dee7994e962fb53733113120e0"
+    },
+    {
+      "pinyin": "mao~",
+      "file": "audio/sound-11.wav",
+      "seconds": 1.02,
+      "recording": "meow-5.wav",
+      "pcm_sha256": "e5179e290d2faa453e140b43ff47339e66085cad45dd357b658beecbff19a11f"
+    },
+    {
+      "pinyin": "meao",
+      "file": "audio/sound-12.wav",
+      "seconds": 0.42,
+      "recording": "meow-6.wav",
+      "pcm_sha256": "a6cf105b575a70c7ecdb03aab7e723b9fb935e00df7011cdca776c6e2af40490"
+    },
+    {
+      "pinyin": "meao~",
+      "file": "audio/sound-13.wav",
+      "seconds": 0.993,
+      "recording": "meow-6.wav",
+      "pcm_sha256": "1b2ccfe468767855e0582deeb5215deca0220b5e61327f6f740f2500f074311f"
+    },
+    {
+      "pinyin": "miu",
+      "file": "audio/sound-14.wav",
+      "seconds": 0.42,
+      "recording": "meow-7.wav",
+      "pcm_sha256": "2dd9b43df531aafae21f52a351bb41532da27c1fdec31716d8b8ccae9441e0ae"
+    },
+    {
+      "pinyin": "miu~",
+      "file": "audio/sound-15.wav",
+      "seconds": 0.715,
+      "recording": "meow-7.wav",
+      "pcm_sha256": "0dfaf160e80ebef286acd72be470c1f35a01d59346d959caf3eadbbf8bc32284"
+    }
+  ],
+  "audio_profile": "recording-spectrum-v1",
+  "band_hz": [
+    75,
+    9000
+  ],
+  "source_recordings": [
+    {
+      "recording": "pleading-cat.oga",
+      "sha256": "fdbfa1c5d5f7f18b5713bd58d50387a008133ca5e84606757898228b3521a2ff",
+      "noise_estimate_intervals_s": [
+        [
+          1.9,
+          2.4
+        ],
+        [
+          5.2,
+          5.64
+        ]
+      ],
+      "held_out_intervals_s": [
+        [
+          2.65,
+          3.15
+        ],
+        [
+          5.86,
+          6.3
+        ]
+      ],
+      "held_out_noise_change_db": -14.22,
+      "before_peak_normalization": true,
+      "band_hz": [
+        75,
+        9000
+      ],
+      "fidelity_highpass_hz": null,
+      "calls": [
+        {
+          "syllable": "miau",
+          "source_interval_s": [
+            0.28,
+            0.7
+          ],
+          "frames": 10080,
+          "active_frames": 35,
+          "periodic_reference_frames": 35,
+          "previous": {
+            "median_octave_power_distance": 0.252646,
+            "median_4k_to_8k_power_fraction": 0.0,
+            "pitch_within_semitone_fraction": 0.9143
+          },
+          "clean": {
+            "median_octave_power_distance": 5.9E-05,
+            "median_4k_to_8k_power_fraction": 0.0,
+            "pitch_within_semitone_fraction": 1.0
+          },
+          "raw_median_4k_to_8k_power_fraction": 0.0
+        },
+        {
+          "syllable": "miau~",
+          "source_interval_s": [
+            0.28,
+            1.52
+          ],
+          "frames": 29760,
+          "active_frames": 73,
+          "periodic_reference_frames": 73,
+          "previous": {
+            "median_octave_power_distance": 0.088314,
+            "median_4k_to_8k_power_fraction": 0.0,
+            "pitch_within_semitone_fraction": 0.9452
+          },
+          "clean": {
+            "median_octave_power_distance": 9.4E-05,
+            "median_4k_to_8k_power_fraction": 0.0,
+            "pitch_within_semitone_fraction": 1.0
+          },
+          "raw_median_4k_to_8k_power_fraction": 0.0
+        },
+        {
+          "syllable": "miao",
+          "source_interval_s": [
+            3.7,
+            4.12
+          ],
+          "frames": 10080,
+          "active_frames": 36,
+          "periodic_reference_frames": 36,
+          "previous": {
+            "median_octave_power_distance": 0.074936,
+            "median_4k_to_8k_power_fraction": 0.0,
+            "pitch_within_semitone_fraction": 1.0
+          },
+          "clean": {
+            "median_octave_power_distance": 9.3E-05,
+            "median_4k_to_8k_power_fraction": 1E-06,
+            "pitch_within_semitone_fraction": 1.0
+          },
+          "raw_median_4k_to_8k_power_fraction": 1E-06
+        },
+        {
+          "syllable": "miao~",
+          "source_interval_s": [
+            3.7,
+            4.77
+          ],
+          "frames": 25680,
+          "active_frames": 77,
+          "periodic_reference_frames": 77,
+          "previous": {
+            "median_octave_power_distance": 0.135681,
+            "median_4k_to_8k_power_fraction": 0.0,
+            "pitch_within_semitone_fraction": 0.7792
+          },
+          "clean": {
+            "median_octave_power_distance": 0.00015,
+            "median_4k_to_8k_power_fraction": 2E-06,
+            "pitch_within_semitone_fraction": 1.0
+          },
+          "raw_median_4k_to_8k_power_fraction": 2E-06
+        },
+        {
+          "syllable": "miou",
+          "source_interval_s": [
+            6.68,
+            7.1
+          ],
+          "frames": 10080,
+          "active_frames": 34,
+          "periodic_reference_frames": 34,
+          "previous": {
+            "median_octave_power_distance": 0.585982,
+            "median_4k_to_8k_power_fraction": 2E-06,
+            "pitch_within_semitone_fraction": 0.9706
+          },
+          "clean": {
+            "median_octave_power_distance": 0.000255,
+            "median_4k_to_8k_power_fraction": 4.4E-05,
+            "pitch_within_semitone_fraction": 1.0
+          },
+          "raw_median_4k_to_8k_power_fraction": 4.4E-05
+        },
+        {
+          "syllable": "miou~",
+          "source_interval_s": [
+            6.68,
+            7.57
+          ],
+          "frames": 21360,
+          "active_frames": 73,
+          "periodic_reference_frames": 73,
+          "previous": {
+            "median_octave_power_distance": 0.317703,
+            "median_4k_to_8k_power_fraction": 0.0,
+            "pitch_within_semitone_fraction": 0.9589
+          },
+          "clean": {
+            "median_octave_power_distance": 0.00016,
+            "median_4k_to_8k_power_fraction": 2E-06,
+            "pitch_within_semitone_fraction": 1.0
+          },
+          "raw_median_4k_to_8k_power_fraction": 2E-06
+        },
+        {
+          "syllable": "meou",
+          "source_interval_s": [
+            9.43,
+            9.85
+          ],
+          "frames": 10080,
+          "active_frames": 38,
+          "periodic_reference_frames": 36,
+          "previous": {
+            "median_octave_power_distance": 0.069515,
+            "median_4k_to_8k_power_fraction": 0.0,
+            "pitch_within_semitone_fraction": 0.8889
+          },
+          "clean": {
+            "median_octave_power_distance": 0.000108,
+            "median_4k_to_8k_power_fraction": 1E-06,
+            "pitch_within_semitone_fraction": 1.0
+          },
+          "raw_median_4k_to_8k_power_fraction": 1E-06
+        },
+        {
+          "syllable": "meou~",
+          "source_interval_s": [
+            9.43,
+            10.18
+          ],
+          "frames": 18000,
+          "active_frames": 60,
+          "periodic_reference_frames": 58,
+          "previous": {
+            "median_octave_power_distance": 0.067691,
+            "median_4k_to_8k_power_fraction": 0.0,
+            "pitch_within_semitone_fraction": 0.931
+          },
+          "clean": {
+            "median_octave_power_distance": 0.000151,
+            "median_4k_to_8k_power_fraction": 1E-06,
+            "pitch_within_semitone_fraction": 1.0
+          },
+          "raw_median_4k_to_8k_power_fraction": 1E-06
+        }
+      ]
+    },
+    {
+      "recording": "impatient-cat.ogg",
+      "sha256": "5591a74b3dd34e1444ea1786718de2f6acc580b1e816f028c3bc6165560b2fcc",
+      "noise_estimate_intervals_s": [
+        [
+          3.55,
+          3.9019999999999997
+        ],
+        [
+          5.6,
+          5.82
+        ]
+      ],
+      "held_out_intervals_s": [
+        [
+          4.077999999999999,
+          4.43
+        ],
+        [
+          5.93,
+          6.15
+        ]
+      ],
+      "held_out_noise_change_db": -9.45,
+      "before_peak_normalization": true,
+      "band_hz": [
+        75,
+        9000
+      ],
+      "fidelity_highpass_hz": null,
+      "calls": [
+        {
+          "syllable": "mau",
+          "source_interval_s": [
+            4.615,
+            5.035
+          ],
+          "frames": 10080,
+          "active_frames": 36,
+          "periodic_reference_frames": 26,
+          "previous": {
+            "median_octave_power_distance": 0.5944,
+            "median_4k_to_8k_power_fraction": 1.4E-05,
+            "pitch_within_semitone_fraction": 0.2692
+          },
+          "clean": {
+            "median_octave_power_distance": 0.003888,
+            "median_4k_to_8k_power_fraction": 0.000244,
+            "pitch_within_semitone_fraction": 1.0
+          },
+          "raw_median_4k_to_8k_power_fraction": 0.000257
+        },
+        {
+          "syllable": "mau~",
+          "source_interval_s": [
+            4.615,
+            5.555
+          ],
+          "frames": 22560,
+          "active_frames": 53,
+          "periodic_reference_frames": 43,
+          "previous": {
+            "median_octave_power_distance": 0.550158,
+            "median_4k_to_8k_power_fraction": 1.9E-05,
+            "pitch_within_semitone_fraction": 0.5349
+          },
+          "clean": {
+            "median_octave_power_distance": 0.004165,
+            "median_4k_to_8k_power_fraction": 0.000492,
+            "pitch_within_semitone_fraction": 1.0
+          },
+          "raw_median_4k_to_8k_power_fraction": 0.000515
+        },
+        {
+          "syllable": "mao",
+          "source_interval_s": [
+            6.185,
+            6.6049999999999995
+          ],
+          "frames": 10080,
+          "active_frames": 37,
+          "periodic_reference_frames": 20,
+          "previous": {
+            "median_octave_power_distance": 0.612281,
+            "median_4k_to_8k_power_fraction": 2.2E-05,
+            "pitch_within_semitone_fraction": 0.85
+          },
+          "clean": {
+            "median_octave_power_distance": 0.011816,
+            "median_4k_to_8k_power_fraction": 0.000306,
+            "pitch_within_semitone_fraction": 1.0
+          },
+          "raw_median_4k_to_8k_power_fraction": 0.000471
+        },
+        {
+          "syllable": "mao~",
+          "source_interval_s": [
+            6.185,
+            7.205
+          ],
+          "frames": 24480,
+          "active_frames": 88,
+          "periodic_reference_frames": 70,
+          "previous": {
+            "median_octave_power_distance": 0.475041,
+            "median_4k_to_8k_power_fraction": 1.2E-05,
+            "pitch_within_semitone_fraction": 0.9286
+          },
+          "clean": {
+            "median_octave_power_distance": 0.00994,
+            "median_4k_to_8k_power_fraction": 0.000291,
+            "pitch_within_semitone_fraction": 1.0
+          },
+          "raw_median_4k_to_8k_power_fraction": 0.000357
+        }
+      ]
+    },
+    {
+      "recording": "female-cat.ogg",
+      "sha256": "2bd3c189bcd8f668fb5a32a97dc6f222882be06ca3a8a9e03b5a895844aa088a",
+      "noise_estimate_intervals_s": [
+        [
+          1.08,
+          1.1520000000000001
+        ],
+        [
+          1.45,
+          1.558
+        ]
+      ],
+      "held_out_intervals_s": [
+        [
+          1.188,
+          1.26
+        ],
+        [
+          1.6119999999999999,
+          1.72
+        ]
+      ],
+      "held_out_noise_change_db": -12.26,
+      "before_peak_normalization": true,
+      "band_hz": [
+        75,
+        9000
+      ],
+      "fidelity_highpass_hz": null,
+      "calls": [
+        {
+          "syllable": "meao",
+          "source_interval_s": [
+            0.0,
+            0.42
+          ],
+          "frames": 10080,
+          "active_frames": 38,
+          "periodic_reference_frames": 38,
+          "previous": {
+            "median_octave_power_distance": 0.156605,
+            "median_4k_to_8k_power_fraction": 0.000315,
+            "pitch_within_semitone_fraction": 1.0
+          },
+          "clean": {
+            "median_octave_power_distance": 0.045791,
+            "median_4k_to_8k_power_fraction": 0.035857,
+            "pitch_within_semitone_fraction": 1.0
+          },
+          "raw_median_4k_to_8k_power_fraction": 0.036761
+        },
+        {
+          "syllable": "meao~",
+          "source_interval_s": [
+            0.0,
+            0.993
+          ],
+          "frames": 23832,
+          "active_frames": 92,
+          "periodic_reference_frames": 91,
+          "previous": {
+            "median_octave_power_distance": 0.109869,
+            "median_4k_to_8k_power_fraction": 0.000268,
+            "pitch_within_semitone_fraction": 1.0
+          },
+          "clean": {
+            "median_octave_power_distance": 0.058283,
+            "median_4k_to_8k_power_fraction": 0.025482,
+            "pitch_within_semitone_fraction": 1.0
+          },
+          "raw_median_4k_to_8k_power_fraction": 0.023656
+        }
+      ]
+    },
+    {
+      "recording": "young-cat.ogg",
+      "sha256": "dfe040906e879e92ea0521717a304786e0694a47b436c8faf7e773aa46b5bbf2",
+      "noise_estimate_intervals_s": [
+        [
+          0.86,
+          0.972
+        ]
+      ],
+      "held_out_intervals_s": [
+        [
+          1.028,
+          1.14
+        ]
+      ],
+      "held_out_noise_change_db": -33.02,
+      "before_peak_normalization": true,
+      "band_hz": [
+        550,
+        9000
+      ],
+      "fidelity_highpass_hz": 550,
+      "calls": [
+        {
+          "syllable": "miu",
+          "source_interval_s": [
+            0.095,
+            0.515
+          ],
+          "frames": 10080,
+          "active_frames": 38,
+          "periodic_reference_frames": 38,
+          "previous": {
+            "median_octave_power_distance": 0.178319,
+            "median_4k_to_8k_power_fraction": 3.3E-05,
+            "pitch_within_semitone_fraction": 1.0
+          },
+          "clean": {
+            "median_octave_power_distance": 0.166628,
+            "median_4k_to_8k_power_fraction": 0.003601,
+            "pitch_within_semitone_fraction": 1.0
+          },
+          "raw_median_4k_to_8k_power_fraction": 0.011428
+        },
+        {
+          "syllable": "miu~",
+          "source_interval_s": [
+            0.095,
+            0.81
+          ],
+          "frames": 17160,
+          "active_frames": 68,
+          "periodic_reference_frames": 63,
+          "previous": {
+            "median_octave_power_distance": 0.219864,
+            "median_4k_to_8k_power_fraction": 0.000239,
+            "pitch_within_semitone_fraction": 1.0
+          },
+          "clean": {
+            "median_octave_power_distance": 0.159888,
+            "median_4k_to_8k_power_fraction": 0.020967,
+            "pitch_within_semitone_fraction": 1.0
+          },
+          "raw_median_4k_to_8k_power_fraction": 0.02932
+        }
+      ]
+    }
+  ],
+  "wav_files": 3107,
+  "wav_bytes": 350631652,
+  "verification": {
+    "compared_with": "runs/cat-pinyin/dictionary.json",
+    "identical_spellings_and_lengths": 3091,
+    "hashes_verified_from_disk": 3107,
+    "improved_spectral_shape_syllables": 16,
+    "pitch_windows_within_one_semitone": 811,
+    "periodic_reference_windows": 811,
+    "browser_engine": "Chromium via Playwright",
+    "browser_wav_verified_entries": [
+      "001",
+      "猫窝"
+    ],
+    "spectrogram": "runs/cat-pinyin-clean/spectrogram-comparison.png",
+    "screenshot": "runs/cat-pinyin-clean/review.png"
+  },
+  "unittest": {
+    "command": "python -m unittest discover -s tests -v",
+    "tests": 381,
+    "seconds": 261.246,
+    "exit_code": 0,
+    "log": "runs/cat-pinyin-clean-unittest.log",
+    "sha256": "0ffd80a8cf1f5969578009a99decd4a152b6687ee0b1f17e41cf939d4e711df6"
+  },
+  "claude_flavor": {
+    "version": "1.0.0",
+    "command": "& \"$env:USERPROFILE/.codex/plugins/claude-flavor/scripts/verify.ps1\" -ProjectRoot runs/cat-pinyin-clean-acceptance",
+    "result": "PASS 2 commands, 1 protected files",
+    "baseline_sha256": "764e3318ef5c79c5a37d92456b9b73464e78f9c61a69f514b869da28dd91b319"
+  }
+}

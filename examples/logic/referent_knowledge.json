@@ -1,0 +1,16 @@
+{
+  "domains": {
+    "places": ["hub", "lab", "east_lab", "junction"],
+    "actors": ["maya", "mei", "courier"]
+  },
+  "facts": [
+    {"id": "location", "literal": ["located", "sample", "lab"]},
+    {"id": "not_hub", "literal": ["not", ["located", "sample", "hub"]]},
+    {"id": "not_east", "literal": ["not", ["located", "sample", "east_lab"]]},
+    {"id": "not_corridor", "literal": ["not", ["located", "sample", "junction"]]},
+    {"id": "open", "literal": ["not", ["closed", "lab"]]},
+    {"id": "maya_owns", "literal": ["owns", "maya", "sample"]},
+    {"id": "mei_owns", "literal": ["owns", "mei", "sample"]},
+    {"id": "courier_does_not_own", "literal": ["not", ["owns", "courier", "sample"]]}
+  ]
+}

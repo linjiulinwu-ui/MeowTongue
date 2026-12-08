@@ -1,0 +1,51 @@
+{
+  "version": "0.2.0.dev103",
+  "date": "2026-12-04",
+  "seed": null,
+  "model": "deterministic local packing",
+  "model_tokens": null,
+  "admitted_fixed_entries": 0,
+  "command": [
+    "python",
+    "experiments/repack_lexical_review.py",
+    "runs/language-dev103/review.jsonl",
+    "--out",
+    "runs/language-dev103/repacked.jsonl",
+    "--index",
+    "runs/language-dev103/repacked-index.json",
+    "--report",
+    "experiments/results/lexical-repack-dev103.json",
+    "--tokenizer",
+    "C:/Users/Administrator/.cache/huggingface\\hub\\models--ResembleAI--chatterbox\\snapshots\\5bb1f6ee58e50c3b8d408bc82a6d3740c2db6e18\\tokenizer.json"
+  ],
+  "source_sha256": "4d9c8f7288d481285907b89d639fd54e50d2b168845359a574767bcff2aec8bf",
+  "candidates": 253,
+  "candidate_reference_links": 1012,
+  "reference_rows_before": 980,
+  "reference_rows_after": 907,
+  "evidence_round_trip_equal": true,
+  "variants": {
+    "existing": {
+      "requests": 11,
+      "utf8_bytes": 227387,
+      "input_tokens": 117335,
+      "largest_request_tokens": 12106
+    },
+    "shared_references": {
+      "requests": 11,
+      "utf8_bytes": 215894,
+      "input_tokens": 111519,
+      "largest_request_tokens": 11572
+    },
+    "shared_references_and_local_ids": {
+      "requests": 11,
+      "utf8_bytes": 195553,
+      "input_tokens": 90540,
+      "largest_request_tokens": 9457
+    }
+  },
+  "proxy_tokenizer": {
+    "name": "tokenizer.json",
+    "sha256": "d71e3a44eabb1784df9a68e9f95b251ecbf1a7af6a9f50835856b2ca9d8c14a5"
+  }
+}

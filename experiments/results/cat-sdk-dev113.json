@@ -1,0 +1,51 @@
+{
+  "version": "0.2.0.dev113",
+  "sdk_version": "1.0.0",
+  "date": "2026-12-07",
+  "seed": null,
+  "model": "deterministic Python reference and JS runtime",
+  "model_tokens": null,
+  "environment": {
+    "PYTHONPATH": "src;."
+  },
+  "commands": [
+    "python -X utf8 experiments/build_cat_sdk.py",
+    "python -X utf8 experiments/verify_cat_sdk.py"
+  ],
+  "archive": {
+    "name": "awlp-cat-dictionary-1.0.0.zip",
+    "sha256": "7654d36e3db2963a08e64e947e584a551aa85163cdcb20a28be385600eb3cae6",
+    "bytes": 2025111,
+    "validated_payload_files": 11
+  },
+  "node": {
+    "version": "v24.14.1",
+    "entrypoints": [
+      "ESM",
+      "CommonJS"
+    ],
+    "bit_pack_and_pcm_comparisons": 3091
+  },
+  "chromium": {
+    "version": "145.0.7632.6",
+    "offline": true,
+    "font_loaded": true,
+    "playback_loaded": true,
+    "example_hex": "0010000080300250",
+    "example_serialized_bytes": 8,
+    "example_glyphs": 5,
+    "example_audio_seconds": 10.66
+  },
+  "unittest": {
+    "command": "python -m unittest discover -s tests -v",
+    "tests": 381,
+    "seconds": 247.98,
+    "exit_code": 0,
+    "log": "runs/cat-sdk-unittest.log",
+    "sha256": "f338f73a1e838ff530dda1cd410b5ae7a399775ceab64d696cd529948f875e80"
+  },
+  "claude_flavor": {
+    "result": "PASS 3 commands, 1 protected files",
+    "baseline_sha256": "5e18096093fc225c2ba14ae8b4e3b29e2832bee8add289145386f12c98d133b6"
+  }
+}

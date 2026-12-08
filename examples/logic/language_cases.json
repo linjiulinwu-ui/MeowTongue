@@ -1,0 +1,84 @@
+[
+  {
+    "name": "群体分工",
+    "formula": "exists(r, robots, ready(r) and carries(r, 2))",
+    "zh": "有没有一台机器人准备好了，而且能运两件？",
+    "knowledge": {
+      "domains": {"robots": ["red", "blue"]},
+      "predicates": {"ready": 1, "carries": 2},
+      "facts": [
+        {"id": "power", "literal": ["ready", "blue"]},
+        {"id": "capacity", "literal": ["carries", "blue", 2]}
+      ]
+    },
+    "state": "true"
+  },
+  {
+    "name": "时间和资源",
+    "formula": "3 * 120 <= 400 and 480 + 35 < 520",
+    "zh": "三份每份一百二十是否在四百以内，并且从第480分钟起花35分钟是否能在第520分钟前完成？",
+    "knowledge": {},
+    "state": "true"
+  },
+  {
+    "name": "证据冲突",
+    "formula": "dry(阁楼)",
+    "zh": "阁楼是干燥的吗？",
+    "knowledge": {
+      "predicates": {"dry": 1},
+      "facts": [
+        {"id": "reading-1", "literal": ["dry", "阁楼"]},
+        {"id": "reading-2", "literal": ["not", ["dry", "阁楼"]]}
+      ]
+    },
+    "state": "both"
+  },
+  {
+    "name": "临时假设",
+    "formula": "allowed(东门) and not blocked(东门)",
+    "given": ["not allowed(东门)"],
+    "zh": "假设东门未获授权，它是否获准使用且通行无阻？",
+    "knowledge": {
+      "predicates": {"allowed": 1, "blocked": 1},
+      "facts": [{"id": "walkway", "literal": ["not", ["blocked", "东门"]]}]
+    },
+    "state": "false"
+  },
+  {
+    "name": "条件与角色",
+    "formula": "forall(x, names, implies(editor(x, report), informed(x)))",
+    "zh": "名单里每个人是否都满足这个条件：如果他是报告编辑，就已经收到通知？",
+    "knowledge": {
+      "domains": {"names": ["Maya", "Zoë"]},
+      "predicates": {"editor": 2, "informed": 1},
+      "facts": [
+        {"id": "lead", "literal": ["editor", "Zoë", "report"]},
+        {"id": "roster", "literal": ["not", ["editor", "Maya", "report"]]}
+      ]
+    },
+    "state": "unknown"
+  },
+  {
+    "name": "人物关系与否定",
+    "formula": "sibling(Ada, Ren) and not sibling(Ren, Mei)",
+    "zh": "Ada 和 Ren 是手足，而且 Ren 和 Mei 不是手足，对吗？",
+    "knowledge": {
+      "predicates": {"sibling": 2},
+      "facts": [
+        {"id": "record-a", "literal": ["sibling", "Ada", "Ren"]},
+        {"id": "record-b", "literal": ["not", ["sibling", "Ren", "Mei"]]}
+      ]
+    },
+    "state": "true"
+  },
+  {
+    "name": "零元状态",
+    "formula": "ready()",
+    "zh": "准备好了？",
+    "knowledge": {
+      "predicates": {"ready": 0},
+      "facts": [{"id": "status", "literal": ["ready"]}]
+    },
+    "state": "true"
+  }
+]

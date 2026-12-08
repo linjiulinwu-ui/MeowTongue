@@ -1,0 +1,54 @@
+{
+  "version": "0.2.0.dev88",
+  "date": "2026-12-04",
+  "seed": null,
+  "model": "local index and editorial comparison sample",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "runs/language-dev88/budget_probe.py"
+  ],
+  "sample": "retrospective editorial pairs, excluding the same-batch comparison from old-catalog recall",
+  "packet_sha256": "244518a52988217474b44f9dd47dea79d11a723fdad3b61fdbcb0269198d3527",
+  "expected_old_comparisons": {
+    "oewn-04191643-n": "oewn-03197474-n",
+    "oewn-04211127-n": "oewn-04129919-n",
+    "oewn-03870909-n": "oewn-04578101-n",
+    "oewn-01908113-v": "oewn-02001712-v",
+    "oewn-01882056-v": "oewn-01883572-v",
+    "oewn-00279050-v": "oewn-00381095-v",
+    "oewn-01506762-v": "oewn-01466592-v",
+    "oewn-01253359-v": "oewn-01395317-v",
+    "oewn-00487934-v": "oewn-01343121-v"
+  },
+  "within_batch_pair_reviewed_separately": [
+    "oewn-00279845-v",
+    "oewn-00662242-v"
+  ],
+  "profiles": [
+    {
+      "neighbors": 1,
+      "context_utf8_bytes": 57133,
+      "retrieved": 6,
+      "missed": [
+        "oewn-03870909-n",
+        "oewn-01908113-v",
+        "oewn-00279050-v"
+      ]
+    },
+    {
+      "neighbors": 2,
+      "context_utf8_bytes": 74925,
+      "retrieved": 8,
+      "missed": [
+        "oewn-03870909-n"
+      ]
+    },
+    {
+      "neighbors": 4,
+      "context_utf8_bytes": 111592,
+      "retrieved": 9,
+      "missed": []
+    }
+  ]
+}

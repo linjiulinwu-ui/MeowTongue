@@ -1,0 +1,50 @@
+{
+  "version": "0.2.0.dev93",
+  "date": "2026-12-04",
+  "seed": null,
+  "model": "local AWLP reference engines",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "runs/language-dev93/verify_procedure.py"
+  ],
+  "volume": {
+    "numerator": 18034,
+    "denominator": 69000,
+    "percent": 26.136232,
+    "reached_gates": [
+      10,
+      20
+    ],
+    "audited_gates": [
+      10,
+      20
+    ],
+    "pending_gates": []
+  },
+  "logic_quality_gate": {
+    "numerator": 108,
+    "denominator": 240,
+    "percent": 45.0,
+    "reached_gates": [
+      10,
+      20,
+      30,
+      40
+    ],
+    "audited_gates": [
+      10,
+      20,
+      30,
+      40
+    ],
+    "pending_gates": []
+  },
+  "unique_frozen_forms": 108,
+  "method_replies": 108,
+  "scope_refusals": 12,
+  "step_queries": 24,
+  "step_replies": 28,
+  "question_canonical_bytes": 11702,
+  "question_original_speed_seconds": 8981.28
+}

@@ -1,0 +1,645 @@
+{
+  "version": "0.2.0.dev86",
+  "date": "2026-12-04",
+  "seed": null,
+  "model": "local AWLP reference engine",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "runs/language-dev86/check_questions.py"
+  ],
+  "audited_gate": 30,
+  "examined_count": 72,
+  "evidence_trials": 448,
+  "audio_evidence_trials": 58,
+  "audio_scope_refusals": 6,
+  "frozen_corpus_sha256": "894b49179e04033348b25b33c14fb091b3e8024f365bef9da3eb0a8a3e50909c",
+  "review_sha256": "30f37aa206e1d8f14c7adb82587a4e893e1eb888ab6c9b6912c31adfc5826403",
+  "audio_report_sha256": "1b1a6caf41acb7dd297066c0ec68438126a7fac9a6537e81baa992eef4d1c0a8",
+  "examined": [
+    {
+      "id": "01-04",
+      "text": "如果前台关门，就到西门等我。",
+      "shape_sha256": "24c771c5b2aab0290aa9471d80c3a48be6c024ac29e6ca1be8064a901211464e",
+      "evidence_trials": 11
+    },
+    {
+      "id": "01-05",
+      "text": "先签到，再领钥匙。",
+      "shape_sha256": "56352fc720944350e33ac3dc58d9b05b86c3e70edd93b02d6b5ede579254f903",
+      "evidence_trials": 2
+    },
+    {
+      "id": "01-08",
+      "text": "请把钥匙交给前台。",
+      "shape_sha256": "05cd71313b38bd6bf693a0486c86c30b217cab92854dcd6fb0f11a5c1110fb99",
+      "evidence_trials": 2
+    },
+    {
+      "id": "01-11",
+      "text": "谁拿走了备用钥匙？",
+      "shape_sha256": "c2692fb20ca68a5a825ad6ff64cb3fc8e72e1db0af4e2afecabd31030ebbb0d3",
+      "evidence_trials": 11
+    },
+    {
+      "id": "01-12",
+      "text": "明天几点集合？",
+      "shape_sha256": "2e1d636de8fdc85345ae8f8ecfe089714435865261680a58ddca7664218ec54b",
+      "evidence_trials": 9
+    },
+    {
+      "id": "01-15",
+      "text": "我们把临时借用工位的人叫作游席。",
+      "shape_sha256": "d0fe882ac422f5d927d3b9a8f1e55624a1ec99478d2529c57511859a96cf4f38",
+      "evidence_trials": 8
+    },
+    {
+      "id": "01-16",
+      "text": "小林是访客。",
+      "shape_sha256": "fb5d627c6c0c855b937af55b48a151a1ce728321b8e49170d2ea8bd5cbc7a22c",
+      "evidence_trials": 2
+    },
+    {
+      "id": "01-17",
+      "text": "备用钥匙在抽屉里。",
+      "shape_sha256": "0a19a820d6a0c4f7c4115ac41e82bf23598514792244559b5f160a09e1033447",
+      "evidence_trials": 2
+    },
+    {
+      "id": "01-20",
+      "text": "他把那张表交给她了。",
+      "shape_sha256": "12e3e3b1c791e3f42c41f4f5b7c4c759e2dd9b5292c62a2a29cdd8c643c317bc",
+      "evidence_trials": 7
+    },
+    {
+      "id": "02-03",
+      "text": "车厢里还有两个空座。",
+      "shape_sha256": "bee237c80cc68b88dfdec78a27fe82e66fe1af3666c9dc689cf8e4ee77cfd344",
+      "evidence_trials": 21
+    },
+    {
+      "id": "02-04",
+      "text": "如果末班车停运，就改乘出租车。",
+      "shape_sha256": "435bfa5dda4cf7541f8c0b2bf0b79c93df8f622aeb96dfd9796909a545a3505f",
+      "evidence_trials": 6
+    },
+    {
+      "id": "02-06",
+      "text": "因为道路结冰，公交改道了。",
+      "shape_sha256": "8ced517ee13828fed98370dd588e0b7f985ccf0f881d4bd6e9ba5039c4dc6bbe",
+      "evidence_trials": 10
+    },
+    {
+      "id": "02-12",
+      "text": "轮渡什么时候开？",
+      "shape_sha256": "690b4d336e87d6e230b6077fc783b0dd162b09894294a849ddaa78d182f84fd5",
+      "evidence_trials": 9
+    },
+    {
+      "id": "02-16",
+      "text": "南京是一个城市。",
+      "shape_sha256": "f6f55412f87f14824abbb362da193d863638ec7203111ceee104ecf8391a9437",
+      "evidence_trials": 2
+    },
+    {
+      "id": "02-17",
+      "text": "护照在背包里。",
+      "shape_sha256": "c17f1583853ba403040265cfd3a16a76b16cac0d49f2930b31f68a6e9e21e2ec",
+      "evidence_trials": 2
+    },
+    {
+      "id": "03-01",
+      "text": "预约单在护士站。",
+      "shape_sha256": "2de5aea1f83950ecd670656f35e4490b3040a67202446497e7fd2355cfbb0e48",
+      "evidence_trials": 2
+    },
+    {
+      "id": "03-06",
+      "text": "门诊停诊了，因为医生临时出差。",
+      "shape_sha256": "51195dc058f2c5220cfe238e29a724e9bef05af6a2f330766b2d8bd9ba7aaa97",
+      "evidence_trials": 10
+    },
+    {
+      "id": "03-16",
+      "text": "陈医生是儿科医生。",
+      "shape_sha256": "a02757d8b042af524864b2cf43095af0ed982fb0b27f3c7e9b1ec85544b11d26",
+      "evidence_trials": 2
+    },
+    {
+      "id": "03-17",
+      "text": "医院里有一间药房。",
+      "shape_sha256": "d36b0196c37a688e45f77f23161dd3b7911f8a217b3935055bb1fcf583ed11e7",
+      "evidence_trials": 10
+    },
+    {
+      "id": "04-01",
+      "text": "发票在文件夹里。",
+      "shape_sha256": "446639992ec51c29b6dac52c5bb765fbf7d6b3e8e50d7efd40d745751872a4a3",
+      "evidence_trials": 2
+    },
+    {
+      "id": "04-03",
+      "text": "账单里有五笔退款。",
+      "shape_sha256": "9a413bdad92791e6806da3be7c5e123beca9d407161a316b324d312e70b0f6e6",
+      "evidence_trials": 14
+    },
+    {
+      "id": "04-04",
+      "text": "如果金额对不上，就先核对手续费。",
+      "shape_sha256": "6df1f086adad0ff80dcae60c77a098388fdb1ba99528d9333e3cb30234c04dff",
+      "evidence_trials": 14
+    },
+    {
+      "id": "04-05",
+      "text": "退款发生在结账之后。",
+      "shape_sha256": "fba9a1084407f1c0c38b7fed0565e9493248006ec839387c72cf058d1b3d560e",
+      "evidence_trials": 2
+    },
+    {
+      "id": "04-16",
+      "text": "这是一张发票。",
+      "shape_sha256": "2fa12c9412e2e44adc0ae34fd3a3066ea9bb2075bdb0c3e7ba36a21c090ce796",
+      "evidence_trials": 2
+    },
+    {
+      "id": "04-17",
+      "text": "张敏拥有这张银行卡。",
+      "shape_sha256": "34bcdc652d9f73653e5c21f93770bda1350ed3c5d849520a4398dfff87270784",
+      "evidence_trials": 2
+    },
+    {
+      "id": "04-18",
+      "text": "退款金额少于原付款的一半。",
+      "shape_sha256": "db95d2f26322b7e859942e8b50ab1b274e43eb7384ab65daf35a1bbd7dbc44e7",
+      "evidence_trials": 8
+    },
+    {
+      "id": "05-01",
+      "text": "日志文件在服务器上。",
+      "shape_sha256": "bd5c28874dffdd0c83f21c1554fca725ba333c93f37215d20635c6be35efa509",
+      "evidence_trials": 2
+    },
+    {
+      "id": "05-02",
+      "text": "备份任务没有运行。",
+      "shape_sha256": "8e6018af989df5a52d581fb7d0095a598ef1173da3aeacfb548c09e299e4b68b",
+      "evidence_trials": 2
+    },
+    {
+      "id": "05-04",
+      "text": "如果磁盘占满，就停止写入日志。",
+      "shape_sha256": "f7f8ca37330b9c5fc53c2d911d8a8e4ad0a991122aa416d9a5ac8ac81555e7e5",
+      "evidence_trials": 17
+    },
+    {
+      "id": "05-05",
+      "text": "重启发生在更新之前。",
+      "shape_sha256": "c2398c3aee629b402f093004869937de059b800f6abad86da7cb5d4368d0de92",
+      "evidence_trials": 2
+    },
+    {
+      "id": "05-06",
+      "text": "网关超时是因为数据库连接池耗尽了。",
+      "shape_sha256": "91a9009949348c12a576d173f6ad41be3e93efa7e852d84f57ed56ec65a88f92",
+      "evidence_trials": 2
+    },
+    {
+      "id": "05-16",
+      "text": "日志文件是文件。",
+      "shape_sha256": "779022d837423b4e883d2a882d7fb7c948c4bbda3268869bd61c7997ba6426a5",
+      "evidence_trials": 2
+    },
+    {
+      "id": "06-01",
+      "text": "样本在冰箱里。",
+      "shape_sha256": "1cf8f87861d6bc92a2ea4b8f71fc35073659bd2beea5c83895ed7273ba1efaa7",
+      "evidence_trials": 2
+    },
+    {
+      "id": "06-04",
+      "text": "如果温度超过四度，就弃用该样本。",
+      "shape_sha256": "a8b601c0a47b39ec7c8d655bd5f8e354976abaf78c273425ff897208e1f4ea9c",
+      "evidence_trials": 8
+    },
+    {
+      "id": "06-05",
+      "text": "读数在加热结束三分钟后取得。",
+      "shape_sha256": "dca5bb20ac4110992beb50d04ef2dfd5ecfd1c89db90d5515bf8ae9dcb118d74",
+      "evidence_trials": 8
+    },
+    {
+      "id": "06-10",
+      "text": "测量误差低于百分之一吗？",
+      "shape_sha256": "bb5e58f5c56e39368b13da376b8cb63fbc42998167efb5ecc13f51de4bf938cb",
+      "evidence_trials": 11
+    },
+    {
+      "id": "06-12",
+      "text": "样本什么时候采集的？",
+      "shape_sha256": "be8ce2fb26b8fee977bf5780b4c7a65f2bbcbecc8b4e08cacda9210815930ddb",
+      "evidence_trials": 9
+    },
+    {
+      "id": "06-16",
+      "text": "冰箱是设备。",
+      "shape_sha256": "9d97054f0e8458008737189f72555ddfd3ed58d4a990137c73418d7b29d1e78e",
+      "evidence_trials": 2
+    },
+    {
+      "id": "06-20",
+      "text": "剩下那份样本和昨天取的是同一批。",
+      "shape_sha256": "52092934cdda700ba87a6c5959409d2ce730af237d13d3797cb9a0e67630854d",
+      "evidence_trials": 5
+    },
+    {
+      "id": "07-01",
+      "text": "鸡蛋在冰箱里。",
+      "shape_sha256": "01a8c34d80b0192bc0752f3f80c95f1240bdbfbf18faa3b6a9802081dfb227a4",
+      "evidence_trials": 2
+    },
+    {
+      "id": "07-03",
+      "text": "篮子里有八个土豆。",
+      "shape_sha256": "b8304884484a89935fd03bafad1c7cd52a46253f2e1d959e479e21aa72837358",
+      "evidence_trials": 19
+    },
+    {
+      "id": "07-08",
+      "text": "请把葱切碎。",
+      "shape_sha256": "edf943c733d88427a8710781f9af2207cc0724bc5bed5c75d87714c9f0d8f491",
+      "evidence_trials": 7
+    },
+    {
+      "id": "07-15",
+      "text": "把第一遍滤出来的油叫作头滤油。",
+      "shape_sha256": "0df1bd199dd255d8cbe9e83202611dd4dc6b3ce5101019f65b01d30e5de15e2b",
+      "evidence_trials": 7
+    },
+    {
+      "id": "07-16",
+      "text": "土豆是蔬菜。",
+      "shape_sha256": "0767f0ddef2cf9b9fb8ff07471a9abadcd0764467a758718678786d62edbdd27",
+      "evidence_trials": 3
+    },
+    {
+      "id": "07-17",
+      "text": "盐在罐子里。",
+      "shape_sha256": "2e5daef70853453d1fdbd699ca527125edc9e669184957a45b83de7bd0c8e522",
+      "evidence_trials": 2
+    },
+    {
+      "id": "08-01",
+      "text": "作业本在讲台上。",
+      "shape_sha256": "6b616404c384a800f426a81946533f79b502b02dda7151090f9227382c9457fc",
+      "evidence_trials": 3
+    },
+    {
+      "id": "08-04",
+      "text": "如果试卷未签名，就交回学生补签。",
+      "shape_sha256": "f8241b2176757851d768f82342dd48353e56569b02cc91341751f1f0afe74677",
+      "evidence_trials": 15
+    },
+    {
+      "id": "08-10",
+      "text": "这道题允许用计算器吗？",
+      "shape_sha256": "4253b7f3a6b959b14b7a518a27c3b42de83cf2d547f32204723f36625bf30dd1",
+      "evidence_trials": 2
+    },
+    {
+      "id": "08-15",
+      "text": "我们把每节课最后三分钟的测验叫作离堂测。",
+      "shape_sha256": "12ff56ad7da8fb0917f238d30c17e3ce025260e763724d8904d421d70ec6592d",
+      "evidence_trials": 9
+    },
+    {
+      "id": "08-16",
+      "text": "讲台是家具。",
+      "shape_sha256": "3b8f0554fcf000d4e3354c71d18db5e6ec47dcb9c38bdba9b2bdc3cfae017dd7",
+      "evidence_trials": 2
+    },
+    {
+      "id": "08-17",
+      "text": "小王是学生。",
+      "shape_sha256": "98a64913cceb19a64eb2e0825a4bc3b8b6af01e267b64cb1ac27e1a0b9289144",
+      "evidence_trials": 2
+    },
+    {
+      "id": "09-01",
+      "text": "合同在档案柜里。",
+      "shape_sha256": "040e474712b0268a08bcc529acdd607825a9f8ff184809e705329022e1e7d16d",
+      "evidence_trials": 2
+    },
+    {
+      "id": "09-03",
+      "text": "本协议包含十份附件。",
+      "shape_sha256": "d22d234119f8d345db84bd38040d58297088e57be170ea5296ecf67a260cdf70",
+      "evidence_trials": 11
+    },
+    {
+      "id": "09-16",
+      "text": "合同是文件。",
+      "shape_sha256": "07e878815f3771385767af1f783a939e6e1d40975ac36318c40411df94795f33",
+      "evidence_trials": 2
+    },
+    {
+      "id": "09-17",
+      "text": "租赁物在仓库里。",
+      "shape_sha256": "812acefa831f737ef12e9a85b2eaef0b2073637318bac926190a8e120354ea26",
+      "evidence_trials": 3
+    },
+    {
+      "id": "10-01",
+      "text": "种子在仓库里。",
+      "shape_sha256": "21c2fc0f4fe7de7b66aa79220df30953726fe567e0495fa044eed872cbdcd7a4",
+      "evidence_trials": 3
+    },
+    {
+      "id": "10-04",
+      "text": "如果明早降霜，就给幼苗盖膜。",
+      "shape_sha256": "0e00467860490ddd0847c90eb8ed4b692b8613fcc6457f911882903a3b125079",
+      "evidence_trials": 8
+    },
+    {
+      "id": "10-16",
+      "text": "梨树是植物。",
+      "shape_sha256": "83c570b6a4a57855f446aebd8342f0b15a1745d692d3d63b144dd6e3269dd6e2",
+      "evidence_trials": 3
+    },
+    {
+      "id": "10-17",
+      "text": "农场里有一间仓库。",
+      "shape_sha256": "c5f5fce129812dec4c5b60d589d707e41e44a58eee7c5288720bef3d8348ed2c",
+      "evidence_trials": 10
+    },
+    {
+      "id": "11-01",
+      "text": "扫帚在阳台上。",
+      "shape_sha256": "a6e82d7b2f45599fc526e8d1ca313cc29ef50dc4cf71709db8be9929c94202bf",
+      "evidence_trials": 2
+    },
+    {
+      "id": "11-02",
+      "text": "洗衣机没有通电。",
+      "shape_sha256": "b1df96f2c292f2f8f8e2e07c7c75e5c33bff00e6784b9d35e643a7f97fafd281",
+      "evidence_trials": 2
+    },
+    {
+      "id": "11-03",
+      "text": "柜子里有十二个碗。",
+      "shape_sha256": "a7778f8d498421d512aaa8118103c0a8d89bc73d80336bc26f5fa8e3b4a96b12",
+      "evidence_trials": 19
+    },
+    {
+      "id": "11-04",
+      "text": "如果垃圾袋漏水，就再套一个袋子。",
+      "shape_sha256": "4404ce6243a827222ca6cdfdda1e679c71f2319ca59ee0277521064073394a5a",
+      "evidence_trials": 17
+    },
+    {
+      "id": "11-11",
+      "text": "谁把地毯搬到了客厅？",
+      "shape_sha256": "aa7d454b0e0a515bff8bbd2732e905bf1411254d28ca412b8c7b9544ff144410",
+      "evidence_trials": 11
+    },
+    {
+      "id": "11-16",
+      "text": "扫帚是清洁工具。",
+      "shape_sha256": "6e96d75ba5453b90084640389c0f0d58fb20a11eaf3858f664819f6d634c6449",
+      "evidence_trials": 2
+    },
+    {
+      "id": "11-17",
+      "text": "杯子在桌子上。",
+      "shape_sha256": "78734020fb1447843fc5606e16acab6cac3324914fb1a7e3086a4a5daed5efad",
+      "evidence_trials": 3
+    },
+    {
+      "id": "11-18",
+      "text": "大浴巾比小浴巾重。",
+      "shape_sha256": "b77174a49b2385f1e04cdf4dad588b48cd6f88caa7622678a6ffe4f66ef2718f",
+      "evidence_trials": 7
+    },
+    {
+      "id": "12-01",
+      "text": "那只猫在沙发上。",
+      "shape_sha256": "aedf32d95bda5394e2a909897dfa759e849a53d0196ea522881d32704a963200",
+      "evidence_trials": 3
+    },
+    {
+      "id": "12-11",
+      "text": "谁画了这张画？",
+      "shape_sha256": "97b63c286a7c6da86c5b3fb16ae7b425606792a09de16535808962052b531146",
+      "evidence_trials": 9
+    },
+    {
+      "id": "12-16",
+      "text": "鲸是哺乳动物。",
+      "shape_sha256": "2b1cafd9c65776dbc60eef34309adc5fa27ddff7dda09e6075a004e9823bf1de",
+      "evidence_trials": 3
+    },
+    {
+      "id": "12-17",
+      "text": "小周有一辆自行车。",
+      "shape_sha256": "c8da859d306bcd302b82790fcb380d6a69800c59d73b759149dbba6ac28c3574",
+      "evidence_trials": 5
+    },
+    {
+      "id": "12-20",
+      "text": "他在她离开后也走了。",
+      "shape_sha256": "75671b25cc7d9b9a3ef56b2f6ccd86f3f68ee20246a20391b0ac451e263242cb",
+      "evidence_trials": 6
+    }
+  ],
+  "schedule_revision_counterexample": {
+    "before": {
+      "query": {
+        "act": "ask",
+        "bind": {
+          "?when": "times"
+        },
+        "ask": [
+          "and",
+          [
+            "listed_in",
+            "所指轮渡班次",
+            "当前有效的轮渡班次表"
+          ],
+          [
+            "scheduled_for",
+            "所指轮渡班次",
+            "?when"
+          ]
+        ]
+      },
+      "facts": [
+        {
+          "id": "published-current",
+          "literal": [
+            "listed_in",
+            "所指轮渡班次",
+            "当前有效的轮渡班次表"
+          ]
+        },
+        {
+          "id": "unversioned-old-time",
+          "literal": [
+            "scheduled_for",
+            "所指轮渡班次",
+            1796256000
+          ]
+        }
+      ],
+      "reply": {
+        "context": 41,
+        "state": "bindings",
+        "value": {
+          "rows": [
+            {
+              "bind": {
+                "?when": 1796256000
+              },
+              "state": "true",
+              "support": [
+                "published-current",
+                "unversioned-old-time"
+              ]
+            },
+            {
+              "bind": {
+                "?when": 1796259600
+              },
+              "state": "unknown",
+              "need": [
+                [
+                  "scheduled_for",
+                  "所指轮渡班次",
+                  1796259600
+                ]
+              ]
+            },
+            {
+              "bind": {
+                "?when": 1796313600
+              },
+              "state": "unknown",
+              "need": [
+                [
+                  "scheduled_for",
+                  "所指轮渡班次",
+                  1796313600
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "after": {
+      "query": {
+        "act": "ask",
+        "ask": [
+          "and",
+          [
+            "version_of",
+            "当前有效的轮渡班次表中的所指轮渡班次排期",
+            "所指轮渡班次"
+          ],
+          [
+            "listed_in",
+            "当前有效的轮渡班次表中的所指轮渡班次排期",
+            "当前有效的轮渡班次表"
+          ],
+          [
+            "scheduled_for",
+            "当前有效的轮渡班次表中的所指轮渡班次排期",
+            "?when"
+          ]
+        ],
+        "bind": {
+          "?when": "times"
+        }
+      },
+      "facts": [
+        {
+          "id": "local-1",
+          "literal": [
+            "version_of",
+            "当前有效的轮渡班次表中的所指轮渡班次排期",
+            "所指轮渡班次"
+          ]
+        },
+        {
+          "id": "local-2",
+          "literal": [
+            "listed_in",
+            "当前有效的轮渡班次表中的所指轮渡班次排期",
+            "当前有效的轮渡班次表"
+          ]
+        },
+        {
+          "id": "local-3",
+          "literal": [
+            "version_of",
+            "旧版排期",
+            "所指轮渡班次"
+          ]
+        },
+        {
+          "id": "local-4",
+          "literal": [
+            "scheduled_for",
+            "旧版排期",
+            1796256000
+          ]
+        }
+      ],
+      "reply": {
+        "context": 41,
+        "state": "bindings",
+        "value": {
+          "rows": [
+            {
+              "bind": {
+                "?when": 1796256000
+              },
+              "state": "unknown",
+              "need": [
+                [
+                  "scheduled_for",
+                  "当前有效的轮渡班次表中的所指轮渡班次排期",
+                  1796256000
+                ]
+              ]
+            },
+            {
+              "bind": {
+                "?when": 1796259600
+              },
+              "state": "unknown",
+              "need": [
+                [
+                  "scheduled_for",
+                  "当前有效的轮渡班次表中的所指轮渡班次排期",
+                  1796259600
+                ]
+              ]
+            },
+            {
+              "bind": {
+                "?when": 1796313600
+              },
+              "state": "unknown",
+              "need": [
+                [
+                  "scheduled_for",
+                  "当前有效的轮渡班次表中的所指轮渡班次排期",
+                  1796313600
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

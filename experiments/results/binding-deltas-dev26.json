@@ -1,0 +1,335 @@
+{
+  "carrier": "rhythmic-meow",
+  "mismatched_domain": false,
+  "binding_deltas": true,
+  "questions": [
+    "样品在哪里，并且那里没有关闭吗？",
+    "有没有地点关闭了？"
+  ],
+  "transport": "PCM16LE pipes",
+  "turns": [
+    {
+      "sent": {
+        "version": 1,
+        "id": 3985538842,
+        "kind": "hello",
+        "fields": {
+          "sender": "A",
+          "versions": [
+            2
+          ],
+          "action": "logic.dialogue/2",
+          "x-awlp-lexicon": "caacca3048ea884dff4054b36fffd64e",
+          "x-awlp-domain-names": [
+            "places"
+          ],
+          "x-awlp-domains": "785e2f07b9d7bd812a8768c6a7d39a0f"
+        }
+      },
+      "reply": {
+        "version": 1,
+        "id": 3074477669,
+        "kind": "ack",
+        "fields": {
+          "context": 3985538842,
+          "x-awlp-session": 3985538842,
+          "state": "ready",
+          "x-awlp-lexicon": "caacca3048ea884dff4054b36fffd64e",
+          "x-awlp-domain-names": [
+            "places"
+          ],
+          "x-awlp-domains": "785e2f07b9d7bd812a8768c6a7d39a0f"
+        }
+      },
+      "sent_seconds": 36.36,
+      "reply_seconds": 46.59
+    },
+    {
+      "sent": {
+        "version": 1,
+        "id": 327155567,
+        "kind": "request",
+        "fields": {
+          "context": 3074477669,
+          "x-awlp-session": 3985538842,
+          "action": "logic.dialogue.ask/1",
+          "value": {
+            "ask": [
+              "and",
+              [
+                "located",
+                "sample",
+                "?q_place"
+              ],
+              [
+                "not",
+                [
+                  "closed",
+                  "?q_place"
+                ]
+              ]
+            ],
+            "bind": {
+              "?q_place": "places"
+            }
+          }
+        }
+      },
+      "reply": {
+        "version": 1,
+        "id": 2507815789,
+        "kind": "ack",
+        "fields": {
+          "context": 327155567,
+          "state": "bindings",
+          "value": {
+            "rows": [
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "closed",
+                    "hub"
+                  ],
+                  [
+                    "located",
+                    "sample",
+                    "hub"
+                  ]
+                ],
+                "bind": {
+                  "?q_place": "hub"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "closed",
+                    "lab"
+                  ]
+                ],
+                "bind": {
+                  "?q_place": "lab"
+                }
+              },
+              {
+                "state": "false",
+                "refute": [
+                  "f2"
+                ],
+                "bind": {
+                  "?q_place": "east_lab"
+                }
+              },
+              {
+                "state": "unknown",
+                "need": [
+                  [
+                    "closed",
+                    "junction"
+                  ],
+                  [
+                    "located",
+                    "sample",
+                    "junction"
+                  ]
+                ],
+                "bind": {
+                  "?q_place": "junction"
+                }
+              }
+            ]
+          },
+          "x-awlp-session": 3985538842
+        }
+      },
+      "sent_seconds": 91.88,
+      "reply_seconds": 121.67
+    },
+    {
+      "sent": {
+        "version": 1,
+        "id": 2930899156,
+        "kind": "request",
+        "fields": {
+          "context": 2507815789,
+          "x-awlp-session": 3985538842,
+          "action": "logic.dialogue.supply/2",
+          "value": [
+            [
+              "not",
+              [
+                "closed",
+                "lab"
+              ]
+            ]
+          ]
+        }
+      },
+      "reply": {
+        "version": 1,
+        "id": 3852891557,
+        "kind": "ack",
+        "fields": {
+          "context": 2930899156,
+          "x-awlp-session": 3985538842,
+          "state": "bindings-delta",
+          "value": {
+            "base": 2507815789,
+            "rows": [
+              [
+                1,
+                {
+                  "state": "true",
+                  "support": [
+                    "f1",
+                    "premise:0"
+                  ]
+                }
+              ]
+            ],
+            "crc32": "ee455a44"
+          }
+        }
+      },
+      "sent_seconds": 50.82,
+      "reply_seconds": 67.39,
+      "result": {
+        "version": 1,
+        "id": 3852891557,
+        "kind": "ack",
+        "fields": {
+          "context": 2930899156,
+          "value": {
+            "rows": [
+              {
+                "bind": {
+                  "?q_place": "hub"
+                },
+                "need": [
+                  [
+                    "closed",
+                    "hub"
+                  ],
+                  [
+                    "located",
+                    "sample",
+                    "hub"
+                  ]
+                ],
+                "state": "unknown"
+              },
+              {
+                "bind": {
+                  "?q_place": "lab"
+                },
+                "state": "true",
+                "support": [
+                  "f1",
+                  "premise:0"
+                ]
+              },
+              {
+                "bind": {
+                  "?q_place": "east_lab"
+                },
+                "refute": [
+                  "f2"
+                ],
+                "state": "false"
+              },
+              {
+                "bind": {
+                  "?q_place": "junction"
+                },
+                "need": [
+                  [
+                    "closed",
+                    "junction"
+                  ],
+                  [
+                    "located",
+                    "sample",
+                    "junction"
+                  ]
+                ],
+                "state": "unknown"
+              }
+            ]
+          },
+          "state": "bindings",
+          "x-awlp-session": 3985538842
+        }
+      },
+      "full_reply_seconds": 122.15
+    },
+    {
+      "sent": {
+        "version": 1,
+        "id": 1741917694,
+        "kind": "request",
+        "fields": {
+          "context": 3852891557,
+          "x-awlp-session": 3985538842,
+          "action": "logic.dialogue.ask/1",
+          "value": {
+            "ask": [
+              "exists",
+              {
+                "?q_place": "places"
+              },
+              [
+                "closed",
+                "?q_place"
+              ]
+            ]
+          }
+        }
+      },
+      "reply": {
+        "version": 1,
+        "id": 3981539642,
+        "kind": "ack",
+        "fields": {
+          "context": 1741917694,
+          "state": "true",
+          "value": {
+            "state": "true",
+            "support": [
+              "f2"
+            ]
+          },
+          "x-awlp-session": 3985538842
+        }
+      },
+      "sent_seconds": 75.72,
+      "reply_seconds": 49.81
+    },
+    {
+      "sent": {
+        "version": 1,
+        "id": 536775606,
+        "kind": "close",
+        "fields": {
+          "context": 3981539642,
+          "x-awlp-session": 3985538842
+        }
+      },
+      "reply": {
+        "version": 1,
+        "id": 2097506003,
+        "kind": "ack",
+        "fields": {
+          "context": 536775606,
+          "x-awlp-session": 3985538842,
+          "state": "closed"
+        }
+      },
+      "sent_seconds": 41.22,
+      "reply_seconds": 41.18
+    }
+  ],
+  "wav_seconds": 625.973,
+  "decoded_recorded_frames": 10
+}

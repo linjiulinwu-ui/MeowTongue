@@ -1,0 +1,28 @@
+{
+  "Chinese Open Wordnet": {
+    "creators": [
+      "Francis Bond",
+      "Shan Wang"
+    ],
+    "notices": [
+      "COW-LICENSE",
+      "COW-citation.bib"
+    ],
+    "source": "https://github.com/omwn/omw-data/releases/download/v2.0/omw-cmn-2.0.tar.xz",
+    "version": "OMW 2.0"
+  },
+  "Open English WordNet": {
+    "creators": [
+      "Princeton WordNet",
+      "Open English WordNet Team"
+    ],
+    "edition": "2025",
+    "license": "https://github.com/globalwordnet/english-wordnet/blob/main/LICENSE.md",
+    "source": "https://en-word.net/downloads/english-wordnet-2025.xml.gz"
+  },
+  "changes": "AWLP filters normalized Chinese noun labels, deduplicates synonym sets, and records one direct parent.",
+  "source_archives": {
+    "english-wordnet-2025.xml.gz": "9ca6d1dcb75f822fdd66617f7d9da48142ace38dd544d6ad5e2feca1674ad3fe",
+    "omw-cmn-2.0.tar.xz": "7d07af60a6ced0cedc4ca114d0b60a796d3f138df0f3be21f6322e53d004e91c"
+  }
+}

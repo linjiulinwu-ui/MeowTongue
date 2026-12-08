@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-08",
+  "version": "0.2.0.dev113",
+  "model": "local reference tests and archived real AI outputs",
+  "model_tokens": null,
+  "seed": null,
+  "commands": [
+    "python -m unittest discover -s tests -v",
+    "python -X utf8 experiments/verify_meowtongue_evidence.py --plot"
+  ],
+  "tests_passed": 381,
+  "wav_files_decoded_and_hash_verified": 18,
+  "binary_hex": "0010000080300250",
+  "paper_pdf_pages": 3,
+  "unittest_log_sha256": "845006f4161ff7c22316aa507951144481c62e61a9006fd698e326a17b8a55f1"
+}

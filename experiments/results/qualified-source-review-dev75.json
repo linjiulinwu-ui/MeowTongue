@@ -1,0 +1,1940 @@
+{
+  "work_version": "dev75",
+  "runtime_version": "0.2.0.dev75",
+  "generated_at": "2026-12-02T14:14:34.922791+00:00",
+  "command": "python runs/language-dev75/polysemy-review/verify_review.py",
+  "pythonpath": [
+    "src",
+    "."
+  ],
+  "seed": null,
+  "model": null,
+  "pilot_sha256": "07cc8d44d61dd3fec8a17f93895a63b2319a213372dcad9177b698bc542da3ec",
+  "dictionary_version": "2025",
+  "locked_files": 27,
+  "locked_nouns": 7139,
+  "source_aliases": 2,
+  "reviewed_with_source_aliases": 7141,
+  "editorial_ready": 37,
+  "held": 6,
+  "other_batches_detected": [
+    "nature",
+    "society",
+    "tools"
+  ],
+  "detected_cross_batch_overlap": [
+    {
+      "label": "刀锋",
+      "sense": "oewn-03629706-n"
+    },
+    {
+      "label": "材料夹层",
+      "sense": "oewn-03584868-n"
+    },
+    {
+      "label": "流控隔板",
+      "sense": "oewn-02775873-n"
+    },
+    {
+      "label": "古龙水",
+      "sense": "oewn-03075025-n"
+    }
+  ],
+  "results": [
+    {
+      "row": 1,
+      "original": "信箱",
+      "pilot_qualification": "投信口",
+      "final_qualification": "投信口",
+      "outcome": "qualified",
+      "reason": "狭长入口和可以取回所存物品的容器可分；旧邮箱已计入另一 ID。",
+      "english_definition": "a slot (usually in a door) through which mail can be delivered",
+      "english_labels": [
+        "mail slot"
+      ],
+      "source_ids": [
+        "oewn-03715732-n",
+        "oewn-03716358-n"
+      ],
+      "qualified_source_ids": [],
+      "selected_sense": "oewn-03716358-n",
+      "other_source_senses": [
+        {
+          "id": "oewn-03715732-n",
+          "part_of_speech": "n",
+          "english_aliases": [
+            "letter box",
+            "mailbox"
+          ],
+          "definition": "a private box for delivery of mail"
+        }
+      ],
+      "direct_parents": [
+        {
+          "sense": "oewn-04250498-n",
+          "english_definition": "a small slit (as for inserting a coin or depositing mail)",
+          "existing_chinese": null
+        }
+      ],
+      "positive_discriminator": "把信从门板上的窄口推入。",
+      "negative_discriminator": "箱体可积存信件，开盖可逐封取出。",
+      "gloss": "装在门上等处、供向室内投递信件的狭长口"
+    },
+    {
+      "row": 2,
+      "original": "刀刃",
+      "pilot_qualification": "刀锋",
+      "final_qualification": "刀锋",
+      "outcome": "alias",
+      "reason": "COW 单义别名可直接入旧规则；knife edge 为刀刃的锐边，旧刀片指包含边缘的刀具实体。",
+      "english_definition": "the sharp cutting side of the blade of a knife",
+      "english_labels": [
+        "cutting edge",
+        "knife edge"
+      ],
+      "source_ids": [
+        "oewn-03629609-n",
+        "oewn-03629706-n"
+      ],
+      "qualified_source_ids": [
+        "oewn-03629706-n"
+      ],
+      "selected_sense": "oewn-03629706-n",
+      "other_source_senses": [
+        {
+          "id": "oewn-03629609-n",
+          "part_of_speech": "n",
+          "english_aliases": [
+            "knife blade"
+          ],
+          "definition": "the blade of a knife"
+        }
+      ],
+      "direct_parents": [
+        {
+          "sense": "oewn-03269047-n",
+          "english_definition": "a sharp side formed by the intersection of two surfaces of an object",
+          "existing_chinese": null
+        }
+      ],
+      "positive_discriminator": "只打磨刀片与物体接触的锐边。",
+      "negative_discriminator": "从刀柄拆下包括刃口在内的整片金属刀片。",
+      "gloss": "刀的刀片上用来切割的锐利边缘"
+    },
+    {
+      "row": 3,
+      "original": "叶片",
+      "pilot_qualification": "机械叶片",
+      "final_qualification": "转动叶片",
+      "outcome": "hold",
+      "reason": "机械叶片泛称可含固定导叶；即使限定为转动叶片，源直接上位 rotor 被释为整个旋转机构，叶片只是其中部件。另与旧风机叶片形成类属区别，不能凭这一点修复上位。",
+      "english_definition": "flat surface that rotates and pushes against air or water",
+      "english_labels": [
+        "blade",
+        "vane"
+      ],
+      "source_ids": [
+        "oewn-02851761-n",
+        "oewn-13152642-n"
+      ],
+      "qualified_source_ids": [],
+      "selected_sense": "oewn-02851761-n",
+      "other_source_senses": [
+        {
+          "id": "oewn-13152642-n",
+          "part_of_speech": "n",
+          "english_aliases": [
+            "blade",
+            "leaf blade"
+          ],
+          "definition": "especially a leaf of grass or the broad portion of a leaf as distinct from the petiole"
+        }
+      ],
+      "direct_parents": [
+        {
+          "sense": "oewn-04118049-n",
+          "english_definition": "a mechanism that rotates",
+          "existing_chinese": null
+        }
+      ],
+      "positive_discriminator": "转动的叶片将水推向下游。",
+      "negative_discriminator": "只有一片拆下的叶片，整套转动机构尚未安装。",
+      "gloss": "旋转时推动空气或水的平板状构件"
+    },
+    {
+      "row": 4,
+      "original": "吊桶",
+      "pilot_qualification": "矿井吊桶",
+      "final_qualification": "矿井吊桶",
+      "outcome": "hold",
+      "reason": "源上位 bucket 指一般开口圆筒容器，这一边合理，但正式上位的既有中文「水桶」明确限定盛水等液体，容易误读把矿石提升桶判成盛水专用容器。先处理中文上位释义或明确显示原义。",
+      "english_definition": "an iron bucket used for hoisting in wells or mining",
+      "english_labels": [
+        "kibble"
+      ],
+      "source_ids": [
+        "oewn-02913195-n",
+        "oewn-03621196-n"
+      ],
+      "qualified_source_ids": [],
+      "selected_sense": "oewn-03621196-n",
+      "other_source_senses": [
+        {
+          "id": "oewn-02913195-n",
+          "part_of_speech": "n",
+          "english_aliases": [
+            "bucket",
+            "pail"
+          ],
+          "definition": "a roughly cylindrical vessel that is open at the top"
+        }
+      ],
+      "direct_parents": [
+        {
+          "sense": "oewn-02913195-n",
+          "english_definition": "a roughly cylindrical vessel that is open at the top",
+          "existing_chinese": {
+            "label": "水桶",
+            "sense": "oewn-02913195-n",
+            "gloss": "用来盛水等液体的近圆筒形敞口容器"
+          }
+        }
+      ],
+      "positive_discriminator": "用铁质吊桶从井下提升矿石。",
+      "negative_discriminator": "它没有盛水用途，但仍是开口的盛料容器。",
+      "gloss": "在井或矿井里用于提升物料的铁桶"
+    },
+    {
+      "row": 5,
+      "original": "夹层",
+      "pilot_qualification": "材料夹层",
+      "final_qualification": "材料夹层",
+      "outcome": "qualified",
+      "reason": "单独的一层和位于其他层之间的材料层有明确区分；建筑中二楼属于楼层义。",
+      "english_definition": "a layer placed between other layers",
+      "english_labels": [
+        "interlayer"
+      ],
+      "source_ids": [
+        "oewn-03584868-n",
+        "oewn-03763618-n"
+      ],
+      "qualified_source_ids": [],
+      "selected_sense": "oewn-03584868-n",
+      "other_source_senses": [
+        {
+          "id": "oewn-03763618-n",
+          "part_of_speech": "n",
+          "english_aliases": [
+            "entresol",
+            "mezzanine",
+            "mezzanine floor"
+          ],
+          "definition": "intermediate floor just above the ground floor"
+        }
+      ],
+      "direct_parents": [
+        {
+          "sense": "oewn-03655499-n",
+          "english_definition": "single thickness of usually some homogeneous substance",
+          "existing_chinese": null
+        }
+      ],
+      "positive_discriminator": "在两片板材之间增加一层隔热材料。",
+      "negative_discriminator": "底层地面上方空间可搭中二楼供人站立。",
+      "gloss": "置于其他材料层之间的一个中间层"
+    },
+    {
+      "row": 6,
+      "original": "套管",
+      "pilot_qualification": "减摩轴套",
+      "final_qualification": "减摩轴套",
+      "outcome": "qualified",
+      "reason": "依据圆筒形、金属衬里和减小摩擦区分医疗插管与仅仅通管的套管。",
+      "english_definition": "a cylindrical metal lining used to reduce friction",
+      "english_labels": [
+        "bushing",
+        "cylindrical lining"
+      ],
+      "source_ids": [
+        "oewn-02928491-n",
+        "oewn-02954606-n"
+      ],
+      "qualified_source_ids": [],
+      "selected_sense": "oewn-02928491-n",
+      "other_source_senses": [
+        {
+          "id": "oewn-02954606-n",
+          "part_of_speech": "n",
+          "english_aliases": [
+            "cannula"
+          ],
+          "definition": "a small flexible tube inserted into a body cavity for draining off fluid or introducing medication"
+        }
+      ],
+      "direct_parents": [
+        {
+          "sense": "oewn-03679093-n",
+          "english_definition": "a protective covering that protects an inside surface",
+          "existing_chinese": null
+        }
+      ],
+      "positive_discriminator": "在机器轴承部位增加金属圆筒衬里以减摩。",
+      "negative_discriminator": "导流软管可以伸入体腔，却不承受机械轴的摩擦。",
+      "gloss": "用于减少摩擦的圆筒形金属衬里"
+    },
+    {
+      "row": 7,
+      "original": "客厅",
+      "pilot_qualification": "会客厅",
+      "final_qualification": "会客厅",
+      "outcome": "qualified",
+      "reason": "会客用途的正式房间与日常家庭起居可以同时存在，空间或功能类型不同。",
+      "english_definition": "a formal room where visitors can be received and entertained",
+      "english_labels": [
+        "drawing room",
+        "withdrawing room"
+      ],
+      "source_ids": [
+        "oewn-03239745-n",
+        "oewn-03685038-n"
+      ],
+      "qualified_source_ids": [],
+      "selected_sense": "oewn-03239745-n",
+      "other_source_senses": [
+        {
+          "id": "oewn-03685038-n",
+          "part_of_speech": "n",
+          "english_aliases": [
+            "front room",
+            "living room",
+            "living-room",
+            "parlor",
+            "parlour",
+            "sitting room"
+          ],
+          "definition": "a room in a private house or establishment where people can sit and talk and relax"
+        }
+      ],
+      "direct_parents": [
+        {
+          "sense": "oewn-04068905-n",
+          "english_definition": "a room for receiving and entertaining visitors (as in a private house or hotel)",
+          "existing_chinese": null
+        }
+      ],
+      "positive_discriminator": "专门用一间正式房间招待来宾。",
+      "negative_discriminator": "家人每天在平常起居室放松，但不作正式接待。",
+      "gloss": "用于正式接待及招待来宾的房间"
+    },
+    {
+      "row": 8,
+      "original": "指板",
+      "pilot_qualification": "弦乐器指板",
+      "final_qualification": "弦乐器指板",
+      "outcome": "qualified",
+      "reason": "术语的部件身份与用手按弦取音的功能一致；门面防污板只用于护面。",
+      "english_definition": "a narrow strip of wood on the neck of some stringed instruments (violin or cello or guitar etc.) where the strings are held against the wood with the fingers",
+      "english_labels": [
+        "fingerboard"
+      ],
+      "source_ids": [
+        "oewn-03346242-n",
+        "oewn-03347207-n"
+      ],
+      "qualified_source_ids": [],
+      "selected_sense": "oewn-03346242-n",
+      "other_source_senses": [
+        {
+          "id": "oewn-03347207-n",
+          "part_of_speech": "n",
+          "english_aliases": [
+            "escutcheon",
+            "finger plate",
+            "scutcheon"
+          ],
+          "definition": "a flat protective covering (on a door or wall etc.) to prevent soiling by dirty fingers"
+        }
+      ],
+      "direct_parents": [
+        {
+          "sense": "oewn-04346716-n",
+          "english_definition": "thin piece of wood or metal",
+          "existing_chinese": null
+        }
+      ],
+      "positive_discriminator": "琴弦被手指压在提琴琴颈的木条上。",
+      "negative_discriminator": "推门时触摸的是门上的护面板。",
+      "gloss": "某些弦乐器的琴颈上用来按弦取音的狭长木板"
+    },
+    {
+      "row": 9,
+      "original": "指针",
+      "pilot_qualification": "钟表指针",
+      "final_qualification": "钟表指针",
+      "outcome": "qualified",
+      "reason": "以指示时刻区分测量仪表的细针；二者同为盘上指示件而不共享词义。",
+      "english_definition": "a rotating pointer on the face of a timepiece",
+      "english_labels": [
+        "hand"
+      ],
+      "source_ids": [
+        "oewn-03487606-n",
+        "oewn-03821934-n"
+      ],
+      "qualified_source_ids": [],
+      "selected_sense": "oewn-03487606-n",
+      "other_source_senses": [
+        {
+          "id": "oewn-03821934-n",
+          "part_of_speech": "n",
+          "english_aliases": [
+            "needle"
+          ],
+          "definition": "a slender pointer for indicating the reading on the scale of a measuring instrument"
+        }
+      ],
+      "direct_parents": [
+        {
+          "sense": "oewn-03981590-n",
+          "english_definition": "an indicator as on a dial",
+          "existing_chinese": null
+        }
+      ],
+      "positive_discriminator": "两根盘针显示十二点整。",
+      "negative_discriminator": "压力表示值五千帕，细针不表示时刻。",
+      "gloss": "在钟表盘面上转动以显示时间的指针"
+    },
+    {
+      "row": 10,
+      "original": "指针",
+      "pilot_qualification": "仪表指针",
+      "final_qualification": "仪表指针",
+      "outcome": "qualified",
+      "reason": "仪表读数不是钟表时刻，例句改正压力读数无量纲的问题。",
+      "english_definition": "a slender pointer for indicating the reading on the scale of a measuring instrument",
+      "english_labels": [
+        "needle"
+      ],
+      "source_ids": [
+        "oewn-03487606-n",
+        "oewn-03821934-n"
+      ],
+      "qualified_source_ids": [],
+      "selected_sense": "oewn-03821934-n",
+      "other_source_senses": [
+        {
+          "id": "oewn-03487606-n",
+          "part_of_speech": "n",
+          "english_aliases": [
+            "hand"
+          ],
+          "definition": "a rotating pointer on the face of a timepiece"
+        }
+      ],
+      "direct_parents": [
+        {
+          "sense": "oewn-03981590-n",
+          "english_definition": "an indicator as on a dial",
+          "existing_chinese": null
+        }
+      ],
+      "positive_discriminator": "仪表的细针对准五千帕刻度。",
+      "negative_discriminator": "三根针用来指示时、分、秒。",
+      "gloss": "在测量仪器刻度上指示读数的细针"
+    },
+    {
+      "row": 11,
+      "original": "挡板",
+      "pilot_qualification": "导流挡板",
+      "final_qualification": "流控隔板",
+      "outcome": "rewrite",
+      "reason": "旧导流板侧重改变方向而未限定结构；此义要求为平板，能够控制或导引流体或能量。烟道件是特定可动铁板，可进一步区分。",
+      "english_definition": "a flat plate that controls or directs the flow of fluid or energy",
+      "english_labels": [
+        "baffle",
+        "baffle board"
+      ],
+      "source_ids": [
+        "oewn-02775873-n",
+        "oewn-03166391-n"
+      ],
+      "qualified_source_ids": [],
+      "selected_sense": "oewn-02775873-n",
+      "other_source_senses": [
+        {
+          "id": "oewn-03166391-n",
+          "part_of_speech": "n",
+          "english_aliases": [
+            "damper"
+          ],
+          "definition": "a movable iron plate that regulates the draft in a stove or chimney or furnace"
+        }
+      ],
+      "direct_parents": [
+        {
+          "sense": "oewn-03966230-n",
+          "english_definition": "a sheet of metal or wood or glass or plastic",
+          "existing_chinese": null
+        }
+      ],
+      "positive_discriminator": "固定薄板阻碍局部水流、调节水量。",
+      "negative_discriminator": "曲面导流构件能改变方向，却不是平板式隔板。",
+      "gloss": "用于控制或导引流体或能量流动的平板"
+    },
+    {
+      "row": 12,
+      "original": "挡板",
+      "pilot_qualification": "烟道调风板",
+      "final_qualification": "烟道调风板",
+      "outcome": "qualified",
+      "reason": "源判据是炉具、烟囱或炉膛上可动来调抽力的铁板，无需把普通导流板同义重复。",
+      "english_definition": "a movable iron plate that regulates the draft in a stove or chimney or furnace",
+      "english_labels": [
+        "damper"
+      ],
+      "source_ids": [
+        "oewn-02775873-n",
+        "oewn-03166391-n"
+      ],
+      "qualified_source_ids": [],
+      "selected_sense": "oewn-03166391-n",
+      "other_source_senses": [
+        {
+          "id": "oewn-02775873-n",
+          "part_of_speech": "n",
+          "english_aliases": [
+            "baffle",
+            "baffle board"
+          ],
+          "definition": "a flat plate that controls or directs the flow of fluid or energy"
+        }
+      ],
+      "direct_parents": [
+        {
+          "sense": "oewn-03966230-n",
+          "english_definition": "a sheet of metal or wood or glass or plastic",
+          "existing_chinese": null
+        }
+      ],
+      "positive_discriminator": "转动烟道里的可动铁板以改变抽力。",
+      "negative_discriminator": "固定水渠板引流，却不能用来调节炉内抽风。",
+      "gloss": "安装于火炉、烟囱或炉膛以调节抽力的可动铁板"
+    },
+    {
+      "row": 13,
+      "original": "插座",
+      "pilot_qualification": "信号插座",
+      "final_qualification": "信号插座",
+      "outcome": "hold",
+      "reason": "固定 jack 定义泛称可插插头的电连接器，未限定必须处理信号；无源连接器通常既不产电也不由电力驱动，直接上位也不宜原样接受。",
+      "english_definition": "an electrical device consisting of a connector socket designed for the insertion of a plug",
+      "english_labels": [
+        "jack"
+      ],
+      "source_ids": [
+        "oewn-03594700-n",
+        "oewn-04556057-n"
+      ],
+      "qualified_source_ids": [],
+      "selected_sense": "oewn-03594700-n",
+      "other_source_senses": [
+        {
+          "id": "oewn-04556057-n",
+          "part_of_speech": "n",
+          "english_aliases": [
+            "electric outlet",
+            "electric receptacle",
+            "electrical outlet",
+            "outlet",
+            "wall plug",
+            "wall socket"
+          ],
+          "definition": "receptacle providing a place in a wiring system where current can be taken to run electrical devices"
+        }
+      ],
+      "direct_parents": [
+        {
+          "sense": "oewn-03274312-n",
+          "english_definition": "a device that produces or is powered by electricity",
+          "existing_chinese": null
+        }
+      ],
+      "positive_discriminator": "连接耳机信号线的插孔用来插入配套插头。",
+      "negative_discriminator": "只承接电源插头的接口亦可满足源定义，所以不能将信号用途当作界限。",
+      "gloss": "用来容纳电气插头的连接器插座"
+    },
+    {
+      "row": 14,
+      "original": "搭扣",
+      "pilot_qualification": "箱盖搭扣",
+      "final_qualification": "铰接搭扣",
+      "outcome": "rewrite",
+      "reason": "hasp 同时适用于门或盖。以带铰链的板扣套卡环并可加销或锁，比「箱盖」适用对象更精确。",
+      "english_definition": "a fastener for a door or lid; a hinged metal plate is fitted over a staple and is locked with a pin or padlock",
+      "english_labels": [
+        "hasp"
+      ],
+      "source_ids": [
+        "oewn-02913678-n",
+        "oewn-03502477-n"
+      ],
+      "qualified_source_ids": [],
+      "selected_sense": "oewn-03502477-n",
+      "other_source_senses": [
+        {
+          "id": "oewn-02913678-n",
+          "part_of_speech": "n",
+          "english_aliases": [
+            "buckle"
+          ],
+          "definition": "fastener that fastens together two ends of a belt or strap; often has loose prong"
+        }
+      ],
+      "direct_parents": [
+        {
+          "sense": "oewn-02986054-n",
+          "english_definition": "a fastener that fastens or locks a door or window",
+          "existing_chinese": null
+        }
+      ],
+      "positive_discriminator": "把带铰链的五金片折到门上的锁环，再插上锁销。",
+      "negative_discriminator": "腰带扣连接带子两端，不要求门框或盖上的卡环。",
+      "gloss": "带铰链的金属片可套过卡环并用销或挂锁固定的门盖扣件"
+    },
+    {
+      "row": 15,
+      "original": "木槌",
+      "pilot_qualification": "木工短槌",
+      "final_qualification": "木工短槌",
+      "outcome": "qualified",
+      "reason": "短柄、木头槌头与凿子、楔子同时出现支持区别；旧大头锤是允许夯石等更多任务的直接上位。",
+      "english_definition": "a short-handled mallet with a wooden head used to strike a chisel or wedge",
+      "english_labels": [
+        "carpenter's mallet"
+      ],
+      "source_ids": [
+        "oewn-02970394-n",
+        "oewn-03720925-n"
+      ],
+      "qualified_source_ids": [],
+      "selected_sense": "oewn-02970394-n",
+      "other_source_senses": [
+        {
+          "id": "oewn-03720925-n",
+          "part_of_speech": "n",
+          "english_aliases": [
+            "beetle",
+            "mallet"
+          ],
+          "definition": "a tool resembling a hammer but with a large head (usually wooden); used to drive wedges or ram down paving stones or for crushing or beating or flattening or smoothing"
+        }
+      ],
+      "direct_parents": [
+        {
+          "sense": "oewn-03720925-n",
+          "english_definition": "a tool resembling a hammer but with a large head (usually wooden); used to drive wedges or ram down paving stones or for crushing or beating or flattening or smoothing",
+          "existing_chinese": {
+            "label": "大头锤",
+            "sense": "oewn-03720925-n",
+            "gloss": "有大型锤头、用于顶入楔子或夯实表面的手锤"
+          }
+        }
+      ],
+      "positive_discriminator": "用短木槌敲凿子修木榫。",
+      "negative_discriminator": "用于夯铺路石的大头槌不必是短柄木工槌。",
+      "gloss": "用来敲击木工凿或楔子、带木质槌头的短柄槌"
+    },
+    {
+      "row": 16,
+      "original": "机械",
+      "pilot_qualification": "机械机构",
+      "final_qualification": "机械机构",
+      "outcome": "qualified",
+      "reason": "源 mechanism 有相对运动部件并执行规定功能，区别 machines collectively。",
+      "english_definition": "device consisting of a piece of machinery; has moving parts that perform some function",
+      "english_labels": [
+        "mechanism"
+      ],
+      "source_ids": [
+        "oewn-03706974-n",
+        "oewn-03743963-n"
+      ],
+      "qualified_source_ids": [],
+      "selected_sense": "oewn-03743963-n",
+      "other_source_senses": [
+        {
+          "id": "oewn-03706974-n",
+          "part_of_speech": "n",
+          "english_aliases": [
+            "machinery"
+          ],
+          "definition": "machines or machine systems collectively"
+        }
+      ],
+      "direct_parents": [
+        {
+          "sense": "oewn-03187746-n",
+          "english_definition": "an instrumentality invented for a particular purpose",
+          "existing_chinese": null
+        }
+      ],
+      "positive_discriminator": "由连杆、滑块等相对运动把转动变成直线运动。",
+      "negative_discriminator": "整车间操作的多台机器统称机械设备。",
+      "gloss": "由活动零件组成并借其相对运动执行一项功能的装置"
+    },
+    {
+      "row": 17,
+      "original": "机身",
+      "pilot_qualification": "航空器机体",
+      "final_qualification": "飞行器机体",
+      "outcome": "rewrite",
+      "reason": "源定义明确包括 airplane or rocket；名称换成飞行器以免把火箭从榜样中排除。其范围仍不同于飞机中央机身。",
+      "english_definition": "the framework and covering of an airplane or rocket (excluding the engines)",
+      "english_labels": [
+        "airframe"
+      ],
+      "source_ids": [
+        "oewn-02692003-n",
+        "oewn-03412964-n"
+      ],
+      "qualified_source_ids": [],
+      "selected_sense": "oewn-02692003-n",
+      "other_source_senses": [
+        {
+          "id": "oewn-03412964-n",
+          "part_of_speech": "n",
+          "english_aliases": [
+            "fuselage"
+          ],
+          "definition": "the central body of an airplane that is designed to accommodate the crew and passengers (or cargo)"
+        }
+      ],
+      "direct_parents": [
+        {
+          "sense": "oewn-03396616-n",
+          "english_definition": "a structure supporting or containing something",
+          "existing_chinese": {
+            "label": "框架",
+            "sense": "oewn-03396616-n",
+            "gloss": "用于支撑或容纳物件的骨架结构"
+          }
+        }
+      ],
+      "positive_discriminator": "火箭拆下发动机后仍保留承力框架和外覆壳体。",
+      "negative_discriminator": "客机中央容纳乘员的那一段属于飞机机身，不能代表整架机体。",
+      "gloss": "飞机或火箭不含发动机的承力框架及外覆结构"
+    },
+    {
+      "row": 18,
+      "original": "机身",
+      "pilot_qualification": "飞机机身",
+      "final_qualification": "飞机机身",
+      "outcome": "qualified",
+      "reason": "fuselage 检查是否是中央容纳构件，不能从框架材料、发动机缺席等条件推出。",
+      "english_definition": "the central body of an airplane that is designed to accommodate the crew and passengers (or cargo)",
+      "english_labels": [
+        "fuselage"
+      ],
+      "source_ids": [
+        "oewn-02692003-n",
+        "oewn-03412964-n"
+      ],
+      "qualified_source_ids": [],
+      "selected_sense": "oewn-03412964-n",
+      "other_source_senses": [
+        {
+          "id": "oewn-02692003-n",
+          "part_of_speech": "n",
+          "english_aliases": [
+            "airframe"
+          ],
+          "definition": "the framework and covering of an airplane or rocket (excluding the engines)"
+        }
+      ],
+      "direct_parents": [
+        {
+          "sense": "oewn-02865226-n",
+          "english_definition": "the external structure of a vehicle",
+          "existing_chinese": {
+            "label": "车身",
+            "sense": "oewn-02865226-n",
+            "gloss": "形成车辆乘员空间、货位与外部轮廓的主体结构"
+          }
+        }
+      ],
+      "positive_discriminator": "客机把乘客安排在中央机体的客舱区域。",
+      "negative_discriminator": "双翼和尾翼是机体结构部分，却不构成中央机身。",
+      "gloss": "飞机中央主体中供机组、乘客或货物等使用的部分"
+    },
+    {
+      "row": 19,
+      "original": "模具",
+      "pilot_qualification": "金属成形模",
+      "final_qualification": "金属成形模",
+      "outcome": "qualified",
+      "reason": "限定给金属成形，可与塑料、橡胶等通用模具区分。",
+      "english_definition": "a device used for shaping metal",
+      "english_labels": [
+        "die"
+      ],
+      "source_ids": [
+        "oewn-03197474-n",
+        "oewn-03784903-n"
+      ],
+      "qualified_source_ids": [],
+      "selected_sense": "oewn-03197474-n",
+      "other_source_senses": [
+        {
+          "id": "oewn-03784903-n",
+          "part_of_speech": "n",
+          "english_aliases": [
+            "cast",
+            "mold",
+            "mould"
+          ],
+          "definition": "container into which liquid is poured to create a given shape when it hardens"
+        }
+      ],
+      "direct_parents": [
+        {
+          "sense": "oewn-04191643-n",
+          "english_definition": "a tool for shaping metal",
+          "existing_chinese": null
+        }
+      ],
+      "positive_discriminator": "将金属片压成指定轮廓的模具。",
+      "negative_discriminator": "塑料浇铸的模具也成形，但不加工金属。",
+      "gloss": "用来使金属获得指定形状的成形模具"
+    },
+    {
+      "row": 20,
+      "original": "水壶",
+      "pilot_qualification": "随身水壶",
+      "final_qualification": "随身水壶",
+      "outcome": "qualified",
+      "reason": "canteen 用于携带饮水，通常窄颈；源上位 flask 用标准瓶形义理解，既有烧瓶标签的实验室联想不进入该义。",
+      "english_definition": "a flask for carrying water; used by soldiers or travelers",
+      "english_labels": [
+        "canteen"
+      ],
+      "source_ids": [
+        "oewn-02955810-n",
+        "oewn-03618023-n"
+      ],
+      "qualified_source_ids": [],
+      "selected_sense": "oewn-02955810-n",
+      "other_source_senses": [
+        {
+          "id": "oewn-03618023-n",
+          "part_of_speech": "n",
+          "english_aliases": [
+            "boiler",
+            "kettle"
+          ],
+          "definition": "a metal pot for stewing or boiling; usually has a lid"
+        }
+      ],
+      "direct_parents": [
+        {
+          "sense": "oewn-03364412-n",
+          "english_definition": "bottle that has a narrow neck",
+          "existing_chinese": {
+            "label": "烧瓶",
+            "sense": "oewn-03364412-n",
+            "gloss": "有窄颈的瓶形器皿"
+          }
+        }
+      ],
+      "positive_discriminator": "徒步时背着装饮用水的便携瓶壶。",
+      "negative_discriminator": "架在炉上炖煮的金属壶没有携行用途。",
+      "gloss": "供行军或旅行者随身携带饮水的瓶壶"
+    },
+    {
+      "row": 21,
+      "original": "水壶",
+      "pilot_qualification": "金属煮壶",
+      "final_qualification": "金属煮壶",
+      "outcome": "qualified",
+      "reason": "金属和用于加热炖煮都来自原定义；改正盖子从有时为通常。",
+      "english_definition": "a metal pot for stewing or boiling; usually has a lid",
+      "english_labels": [
+        "boiler",
+        "kettle"
+      ],
+      "source_ids": [
+        "oewn-02955810-n",
+        "oewn-03618023-n"
+      ],
+      "qualified_source_ids": [],
+      "selected_sense": "oewn-03618023-n",
+      "other_source_senses": [
+        {
+          "id": "oewn-02955810-n",
+          "part_of_speech": "n",
+          "english_aliases": [
+            "canteen"
+          ],
+          "definition": "a flask for carrying water; used by soldiers or travelers"
+        }
+      ],
+      "direct_parents": [
+        {
+          "sense": "oewn-03996832-n",
+          "english_definition": "metal or earthenware cooking vessel that is usually round and deep; often has a handle and lid",
+          "existing_chinese": null
+        }
+      ],
+      "positive_discriminator": "有盖金属壶放在炉具上烧水。",
+      "negative_discriminator": "随行水壶装水饮用，不需要承受炉具加热。",
+      "gloss": "用于炖煮或煮沸、通常带盖的金属壶具"
+    },
+    {
+      "row": 22,
+      "original": "浮子",
+      "pilot_qualification": "钓鱼浮子",
+      "final_qualification": "钓鱼浮子",
+      "outcome": "qualified",
+      "reason": "需连钓线，和不特定用途的漂浮构件有可靠区别。原义软木是通常而非必要。",
+      "english_definition": "a small float usually made of cork; attached to a fishing line",
+      "english_labels": [
+        "bob",
+        "bobber",
+        "bobfloat",
+        "cork"
+      ],
+      "source_ids": [
+        "oewn-02863403-n",
+        "oewn-03369186-n"
+      ],
+      "qualified_source_ids": [],
+      "selected_sense": "oewn-02863403-n",
+      "other_source_senses": [
+        {
+          "id": "oewn-03369186-n",
+          "part_of_speech": "n",
+          "english_aliases": [
+            "float"
+          ],
+          "definition": "something that floats on the surface of water"
+        }
+      ],
+      "direct_parents": [
+        {
+          "sense": "oewn-03369186-n",
+          "english_definition": "something that floats on the surface of water",
+          "existing_chinese": null
+        }
+      ],
+      "positive_discriminator": "鱼拉住钓线，水面上的小浮子随之下沉。",
+      "negative_discriminator": "为标明水域边界而漂浮的大浮标没有连在钓线上。",
+      "gloss": "连在钓线上的小浮件，常用软木等易浮材料制作"
+    },
+    {
+      "row": 23,
+      "original": "灯笼",
+      "pilot_qualification": "中式纸灯笼",
+      "final_qualification": "中式纸灯笼",
+      "outcome": "hold",
+      "reason": "源子义的亮色、纸制、可收折可以限定；固定上位要求透明保护外罩，旧中文提灯还限定可手持。装饰纸灯笼可只透光且悬挂，两条限制均不能直接推出。",
+      "english_definition": "a collapsible paper lantern in bright colors; used for decorative purposes",
+      "english_labels": [
+        "Chinese lantern"
+      ],
+      "source_ids": [
+        "oewn-03022366-n",
+        "oewn-03646302-n"
+      ],
+      "qualified_source_ids": [],
+      "selected_sense": "oewn-03022366-n",
+      "other_source_senses": [
+        {
+          "id": "oewn-03646302-n",
+          "part_of_speech": "n",
+          "english_aliases": [
+            "lantern"
+          ],
+          "definition": "light in a transparent protective case"
+        }
+      ],
+      "direct_parents": [
+        {
+          "sense": "oewn-03646302-n",
+          "english_definition": "light in a transparent protective case",
+          "existing_chinese": {
+            "label": "提灯",
+            "sense": "oewn-03646302-n",
+            "gloss": "灯源装有保护外壳、可以手持移动的灯"
+          }
+        }
+      ],
+      "positive_discriminator": "折叠式彩纸灯笼展开放在门廊悬挂装饰。",
+      "negative_discriminator": "厚彩纸可漫透光，却不透明，也未设计手持。",
+      "gloss": "彩色纸制、可收折的装饰灯笼"
+    },
+    {
+      "row": 24,
+      "original": "烟囱",
+      "pilot_qualification": "建筑烟囱",
+      "final_qualification": "建筑烟囱",
+      "outcome": "qualified",
+      "reason": "定在建筑内且排烟经墙或屋顶，不与船用烟囱混同。",
+      "english_definition": "a vertical flue that provides a path through which smoke from a fire is carried away through the wall or roof of a building",
+      "english_labels": [
+        "chimney"
+      ],
+      "source_ids": [
+        "oewn-03021082-n",
+        "oewn-03408346-n"
+      ],
+      "qualified_source_ids": [],
+      "selected_sense": "oewn-03021082-n",
+      "other_source_senses": [
+        {
+          "id": "oewn-03408346-n",
+          "part_of_speech": "n",
+          "english_aliases": [
+            "funnel"
+          ],
+          "definition": "(nautical) smokestack consisting of a shaft for ventilation or the passage of smoke (especially the smokestack of a ship)"
+        }
+      ],
+      "direct_parents": [
+        {
+          "sense": "oewn-03373724-n",
+          "english_definition": "a conduit to carry off smoke",
+          "existing_chinese": null
+        }
+      ],
+      "positive_discriminator": "火炉烟气顺房屋内的竖烟道排出屋顶。",
+      "negative_discriminator": "船上烟囱的排气不穿过房屋墙壁或屋顶。",
+      "gloss": "把烟气从建筑屋顶或墙向外排出的竖烟道"
+    },
+    {
+      "row": 25,
+      "original": "烟囱",
+      "pilot_qualification": "船用烟囱",
+      "final_qualification": "船用烟囱",
+      "outcome": "qualified",
+      "reason": "源允许通风或烟气通过，需明确以船舶上的烟道筒为适用范围。",
+      "english_definition": "(nautical) smokestack consisting of a shaft for ventilation or the passage of smoke (especially the smokestack of a ship)",
+      "english_labels": [
+        "funnel"
+      ],
+      "source_ids": [
+        "oewn-03021082-n",
+        "oewn-03408346-n"
+      ],
+      "qualified_source_ids": [],
+      "selected_sense": "oewn-03408346-n",
+      "other_source_senses": [
+        {
+          "id": "oewn-03021082-n",
+          "part_of_speech": "n",
+          "english_aliases": [
+            "chimney"
+          ],
+          "definition": "a vertical flue that provides a path through which smoke from a fire is carried away through the wall or roof of a building"
+        }
+      ],
+      "direct_parents": [
+        {
+          "sense": "oewn-04254303-n",
+          "english_definition": "a large tall chimney through which combustion gases and smoke can be evacuated",
+          "existing_chinese": null
+        }
+      ],
+      "positive_discriminator": "轮船烟道筒从上部排出燃烧后废气。",
+      "negative_discriminator": "住宅屋内烟囱固定于建筑并从屋顶排烟。",
+      "gloss": "安装在船上、供烟气排出或通风使用的筒状烟道"
+    },
+    {
+      "row": 26,
+      "original": "熨斗",
+      "pilot_qualification": "炉热熨斗",
+      "final_qualification": "炉热熨斗",
+      "outcome": "qualified",
+      "reason": "炉上加热是源区别。删除只有燃烧炉具才属于的额外限定，又与普通电加热熨斗区分。",
+      "english_definition": "an iron that was heated by placing it on a stove",
+      "english_labels": [
+        "flatiron"
+      ],
+      "source_ids": [
+        "oewn-03366040-n",
+        "oewn-03589998-n"
+      ],
+      "qualified_source_ids": [],
+      "selected_sense": "oewn-03366040-n",
+      "other_source_senses": [
+        {
+          "id": "oewn-03589998-n",
+          "part_of_speech": "n",
+          "english_aliases": [
+            "iron",
+            "smoothing iron"
+          ],
+          "definition": "home appliance consisting of a flat metal base that is heated and used to smooth cloth"
+        }
+      ],
+      "direct_parents": [
+        {
+          "sense": "oewn-03589998-n",
+          "english_definition": "home appliance consisting of a flat metal base that is heated and used to smooth cloth",
+          "existing_chinese": null
+        }
+      ],
+      "positive_discriminator": "把传统熨斗搁到已热的炉面上加热再熨衣。",
+      "negative_discriminator": "直接插电加热底板的现代熨斗无需置于炉面。",
+      "gloss": "置于炉具上加热后用来熨平衣物的熨斗"
+    },
+    {
+      "row": 27,
+      "original": "球门",
+      "pilot_qualification": "冰球球门",
+      "final_qualification": "冰球球门",
+      "outcome": "qualified",
+      "reason": "明确冰球比赛和门网。普通带网球门不因外形相同就自动落入冰球球门专义。",
+      "english_definition": "the net that is the goal in ice hockey",
+      "english_labels": [
+        "cage"
+      ],
+      "source_ids": [
+        "oewn-02940305-n",
+        "oewn-03447680-n"
+      ],
+      "qualified_source_ids": [],
+      "selected_sense": "oewn-02940305-n",
+      "other_source_senses": [
+        {
+          "id": "oewn-03447680-n",
+          "part_of_speech": "n",
+          "english_aliases": [
+            "goal"
+          ],
+          "definition": "game equipment consisting of the place toward which players of a game try to advance a ball or puck in order to score points"
+        }
+      ],
+      "direct_parents": [
+        {
+          "sense": "oewn-03825858-n",
+          "english_definition": "a goal lined with netting (as in soccer or hockey)",
+          "existing_chinese": null
+        }
+      ],
+      "positive_discriminator": "冰球穿过门线进入门网。",
+      "negative_discriminator": "足球球门也有网，却不是冰球比赛的得分目标。",
+      "gloss": "冰球比赛中作为进球目标的球门与门网"
+    },
+    {
+      "row": 28,
+      "original": "电池",
+      "pilot_qualification": "单体电池",
+      "final_qualification": "单体电池",
+      "outcome": "qualified",
+      "reason": "电化学单元可与包含多个单体的电池组件分开核数。源可供电即可，勿要求不可充电。",
+      "english_definition": "a device that delivers an electric current as the result of a chemical reaction",
+      "english_labels": [
+        "cell",
+        "electric cell"
+      ],
+      "source_ids": [
+        "oewn-02813606-n",
+        "oewn-02994503-n"
+      ],
+      "qualified_source_ids": [],
+      "selected_sense": "oewn-02994503-n",
+      "other_source_senses": [
+        {
+          "id": "oewn-02813606-n",
+          "part_of_speech": "n",
+          "english_aliases": [
+            "battery",
+            "electric battery"
+          ],
+          "definition": "a device that produces electricity; may have several primary or secondary cells arranged in parallel or series"
+        }
+      ],
+      "direct_parents": [
+        {
+          "sense": "oewn-03274312-n",
+          "english_definition": "a device that produces or is powered by electricity",
+          "existing_chinese": null
+        }
+      ],
+      "positive_discriminator": "把两颗独立电化学单元串联形成电池组。",
+      "negative_discriminator": "整个电池组提供输出，不等于一颗单体。",
+      "gloss": "通过内部化学反应向外供应电流的单个电化学单元"
+    },
+    {
+      "row": 29,
+      "original": "电表",
+      "pilot_qualification": "电度表",
+      "final_qualification": "电度表",
+      "outcome": "qualified",
+      "reason": "源为累计用电的仪表，不是电压读数；加入电能而非瞬时功率的中文说明。",
+      "english_definition": "a meter for measuring the amount of electric power used",
+      "english_labels": [
+        "electric meter",
+        "power meter"
+      ],
+      "source_ids": [
+        "oewn-02705848-n",
+        "oewn-03277721-n"
+      ],
+      "qualified_source_ids": [],
+      "selected_sense": "oewn-03277721-n",
+      "other_source_senses": [
+        {
+          "id": "oewn-02705848-n",
+          "part_of_speech": "n",
+          "english_aliases": [
+            "ammeter"
+          ],
+          "definition": "a meter that measures the flow of electrical current in amperes"
+        }
+      ],
+      "direct_parents": [
+        {
+          "sense": "oewn-03758568-n",
+          "english_definition": "any of various measuring instruments for measuring a quantity",
+          "existing_chinese": {
+            "label": "计量器",
+            "sense": "oewn-03758568-n",
+            "gloss": "测量通过的数量或物理量的仪表"
+          }
+        }
+      ],
+      "positive_discriminator": "结算时记录电度表上显示的累计千瓦时。",
+      "negative_discriminator": "伏特表显示某一时刻的电压，不能量累计用电。",
+      "gloss": "记录累计电能使用量的计量仪表"
+    },
+    {
+      "row": 30,
+      "original": "电视",
+      "pilot_qualification": "电视传输系统",
+      "final_qualification": "电视传输系统",
+      "outcome": "qualified",
+      "reason": "源指图像远程通信系统、并非仅终端；可包含静止或活动图像。",
+      "english_definition": "a telecommunication system that transmits images of objects (stationary or moving) between distant points",
+      "english_labels": [
+        "television",
+        "television system"
+      ],
+      "source_ids": [
+        "oewn-04411547-n",
+        "oewn-04413042-n"
+      ],
+      "qualified_source_ids": [],
+      "selected_sense": "oewn-04411547-n",
+      "other_source_senses": [
+        {
+          "id": "oewn-04413042-n",
+          "part_of_speech": "n",
+          "english_aliases": [
+            "boob tube",
+            "goggle box",
+            "idiot box",
+            "television",
+            "television receiver",
+            "television set",
+            "telly",
+            "tv",
+            "tv set"
+          ],
+          "definition": "an electronic device that receives television signals and displays them on a screen"
+        }
+      ],
+      "direct_parents": [
+        {
+          "sense": "oewn-04407424-n",
+          "english_definition": "a communication system for communicating at a distance",
+          "existing_chinese": null
+        }
+      ],
+      "positive_discriminator": "用一组发射接收设施在远地点传输画面。",
+      "negative_discriminator": "客厅里的电视机仅是显示和接收设备。",
+      "gloss": "在相距较远地点之间传输静止或运动图像的电信系统"
+    },
+    {
+      "row": 31,
+      "original": "纱布",
+      "pilot_qualification": "医用纱布",
+      "final_qualification": "医用纱布",
+      "outcome": "qualified",
+      "reason": "漂白、平纹、棉质及包扎用途均可与各类纱制罩面和普通棉布分开。",
+      "english_definition": "(medicine) bleached cotton cloth of plain weave used for bandages and dressings",
+      "english_labels": [
+        "gauze",
+        "gauze bandage"
+      ],
+      "source_ids": [
+        "oewn-03434824-n",
+        "oewn-03435001-n"
+      ],
+      "qualified_source_ids": [],
+      "selected_sense": "oewn-03435001-n",
+      "other_source_senses": [
+        {
+          "id": "oewn-03434824-n",
+          "part_of_speech": "n",
+          "english_aliases": [
+            "gauze",
+            "netting",
+            "veiling"
+          ],
+          "definition": "a net of transparent fabric with a loose open weave"
+        }
+      ],
+      "direct_parents": [
+        {
+          "sense": "oewn-03119831-n",
+          "english_definition": "fabric woven from cotton fibers",
+          "existing_chinese": {
+            "label": "棉布",
+            "sense": "oewn-03119831-n",
+            "gloss": "由棉纤维制成的纱线织造出的布料"
+          }
+        }
+      ],
+      "positive_discriminator": "以漂白平纹棉纱布做包扎材料。",
+      "negative_discriminator": "覆盖家具的薄纱布没有上述医用用途要求。",
+      "gloss": "用作包扎用品或敷料的漂白平纹棉纱布"
+    },
+    {
+      "row": 32,
+      "original": "补丁",
+      "pilot_qualification": "布补丁",
+      "final_qualification": "布补丁",
+      "outcome": "qualified",
+      "reason": "patch 是一片用作覆盖、修补或装饰的布；织补是针线直接填补。",
+      "english_definition": "a piece of cloth used as decoration or to mend or cover a hole",
+      "english_labels": [
+        "patch"
+      ],
+      "source_ids": [
+        "oewn-03750776-n",
+        "oewn-03903640-n"
+      ],
+      "qualified_source_ids": [],
+      "selected_sense": "oewn-03903640-n",
+      "other_source_senses": [
+        {
+          "id": "oewn-03750776-n",
+          "part_of_speech": "n",
+          "english_aliases": [
+            "darn",
+            "mend",
+            "patch"
+          ],
+          "definition": "sewing that repairs a worn or torn hole (especially in a garment)"
+        }
+      ],
+      "direct_parents": [
+        {
+          "sense": "oewn-03938946-n",
+          "english_definition": "a separate part consisting of fabric",
+          "existing_chinese": null
+        }
+      ],
+      "positive_discriminator": "在破洞上缝一片不同颜色的布。",
+      "negative_discriminator": "只用原色线交织修补破洞，没有额外布片。",
+      "gloss": "覆盖、修补织物破口或用来装饰的一小片布"
+    },
+    {
+      "row": 33,
+      "original": "跳板",
+      "pilot_qualification": "跳水跳板",
+      "final_qualification": "跳水板",
+      "outcome": "rewrite",
+      "reason": "用更自然独立的专业称呼；保留 springboard 的弹性，避免把固定跳台计入。",
+      "english_definition": "a springboard from which swimmers can dive",
+      "english_labels": [
+        "diving board"
+      ],
+      "source_ids": [
+        "oewn-03220783-n",
+        "oewn-03420396-n"
+      ],
+      "qualified_source_ids": [],
+      "selected_sense": "oewn-03220783-n",
+      "other_source_senses": [
+        {
+          "id": "oewn-03420396-n",
+          "part_of_speech": "n",
+          "english_aliases": [
+            "gangboard",
+            "gangplank",
+            "gangway"
+          ],
+          "definition": "a temporary bridge for getting on and off a vessel at dockside"
+        }
+      ],
+      "direct_parents": [
+        {
+          "sense": "oewn-04295811-n",
+          "english_definition": "a flexible board for jumping upward",
+          "existing_chinese": null
+        }
+      ],
+      "positive_discriminator": "选手借有弹性的板起跳入水。",
+      "negative_discriminator": "架在船岸之间的硬板承重通行，不为了弹跳。",
+      "gloss": "供游泳者借弹性起跳入水的跳板"
+    },
+    {
+      "row": 34,
+      "original": "跳板",
+      "pilot_qualification": "登船跳板",
+      "final_qualification": "登船跳板",
+      "outcome": "qualified",
+      "reason": "需连接停靠船与岸，功能是人员上下船。",
+      "english_definition": "a temporary bridge for getting on and off a vessel at dockside",
+      "english_labels": [
+        "gangboard",
+        "gangplank",
+        "gangway"
+      ],
+      "source_ids": [
+        "oewn-03220783-n",
+        "oewn-03420396-n"
+      ],
+      "qualified_source_ids": [],
+      "selected_sense": "oewn-03420396-n",
+      "other_source_senses": [
+        {
+          "id": "oewn-03220783-n",
+          "part_of_speech": "n",
+          "english_aliases": [
+            "diving board"
+          ],
+          "definition": "a springboard from which swimmers can dive"
+        }
+      ],
+      "direct_parents": [
+        {
+          "sense": "oewn-03384674-n",
+          "english_definition": "a bridge designed for pedestrians",
+          "existing_chinese": {
+            "label": "人行桥",
+            "sense": "oewn-03384674-n",
+            "gloss": "主要供行人通过的桥"
+          }
+        }
+      ],
+      "positive_discriminator": "船泊好后用临时桥板让游客从码头上船。",
+      "negative_discriminator": "泳池边有弹性的运动跳板不连通岸船。",
+      "gloss": "船停靠时搭在船与岸之间供人上下船的临时桥板"
+    },
+    {
+      "row": 35,
+      "original": "键盘",
+      "pilot_qualification": "电脑键盘",
+      "final_qualification": "电脑键盘",
+      "outcome": "qualified",
+      "reason": "包括键盘与计算机输入的双重约束；亲缘上位没有错。打字机式布局指布局基本来源。",
+      "english_definition": "a keyboard that is a data input device for computers; arrangement of keys is modelled after the typewriter keyboard",
+      "english_labels": [
+        "computer keyboard",
+        "keypad"
+      ],
+      "source_ids": [
+        "oewn-03089055-n",
+        "oewn-03619216-n"
+      ],
+      "qualified_source_ids": [],
+      "selected_sense": "oewn-03089055-n",
+      "other_source_senses": [
+        {
+          "id": "oewn-03619216-n",
+          "part_of_speech": "n",
+          "english_aliases": [
+            "keyboard"
+          ],
+          "definition": "device consisting of a set of keys on a piano or organ or typewriter or typesetting machine or computer or the like"
+        }
+      ],
+      "direct_parents": [
+        {
+          "sense": "oewn-03168639-n",
+          "english_definition": "a device that can be used to insert data into a computer or other computational device",
+          "existing_chinese": {
+            "label": "数据输入装置",
+            "sense": "oewn-03168639-n",
+            "gloss": "用于把外部数据送入计算机处理的外围设备"
+          }
+        },
+        {
+          "sense": "oewn-03619216-n",
+          "english_definition": "device consisting of a set of keys on a piano or organ or typewriter or typesetting machine or computer or the like",
+          "existing_chinese": null
+        }
+      ],
+      "positive_discriminator": "按电脑键盘输入文本并在软件中接收。",
+      "negative_discriminator": "按钢琴键盘奏音，键没有用于计算机数据录入。",
+      "gloss": "采用打字机式键位、用来向计算机输入数据的键盘"
+    },
+    {
+      "row": 36,
+      "original": "镜头",
+      "pilot_qualification": "电影镜头",
+      "final_qualification": "电影镜头",
+      "outcome": "hold",
+      "reason": "名称及与光学透镜的区别成立，但当前直接上位是单张图像，连续图像构成的动作单元不能整体推出是一幅图。",
+      "english_definition": "a consecutive series of pictures that constitutes a unit of action in a film",
+      "english_labels": [
+        "scene",
+        "shot"
+      ],
+      "source_ids": [
+        "oewn-03661810-n",
+        "oewn-06627082-n"
+      ],
+      "qualified_source_ids": [],
+      "selected_sense": "oewn-06627082-n",
+      "other_source_senses": [
+        {
+          "id": "oewn-03661810-n",
+          "part_of_speech": "n",
+          "english_aliases": [
+            "lens",
+            "lens system",
+            "lense"
+          ],
+          "definition": "a transparent optical device used to converge or diverge transmitted light and to form images"
+        }
+      ],
+      "direct_parents": [
+        {
+          "sense": "oewn-03931348-n",
+          "english_definition": "a representation of a person or scene in the form of a print or transparent slide or in digital format",
+          "existing_chinese": null
+        }
+      ],
+      "positive_discriminator": "一组连续画面构成电影中的一个完整动作单元。",
+      "negative_discriminator": "只抽取其中一个静止画格时，所得已经不是这一连续镜头。",
+      "gloss": "电影中由连续画面构成的一个动作片段"
+    },
+    {
+      "row": 37,
+      "original": "香水",
+      "pilot_qualification": "古龙水",
+      "final_qualification": "古龙水",
+      "outcome": "alias",
+      "reason": "COW 查得同一单义源 ID，可按旧规则直接审核；不从源推出配比或香水浓度。",
+      "english_definition": "a perfumed liquid made of essential oils and alcohol",
+      "english_labels": [
+        "cologne",
+        "cologne water",
+        "eau de cologne"
+      ],
+      "source_ids": [
+        "oewn-03075025-n",
+        "oewn-03922150-n"
+      ],
+      "qualified_source_ids": [
+        "oewn-03075025-n"
+      ],
+      "selected_sense": "oewn-03075025-n",
+      "other_source_senses": [
+        {
+          "id": "oewn-03922150-n",
+          "part_of_speech": "n",
+          "english_aliases": [
+            "essence",
+            "perfume"
+          ],
+          "definition": "a toiletry that emits and diffuses a fragrant odor"
+        }
+      ],
+      "direct_parents": [
+        {
+          "sense": "oewn-03922150-n",
+          "english_definition": "a toiletry that emits and diffuses a fragrant odor",
+          "existing_chinese": null
+        }
+      ],
+      "positive_discriminator": "选择古龙水这种芳香液体。",
+      "negative_discriminator": "其他能散发香气的香氛并不都叫古龙水。",
+      "gloss": "用芳香精油与酒精调制的一类香水"
+    },
+    {
+      "row": 38,
+      "original": "龙头",
+      "pilot_qualification": "自行车龙头",
+      "final_qualification": "自行车车把",
+      "outcome": "rewrite",
+      "reason": "大陆普通用语更自然且显式限定所操纵的车辆。原 COW 龙头另有水龙头释义；不混用。",
+      "english_definition": "the shaped bar used to steer a bicycle",
+      "english_labels": [
+        "handlebar"
+      ],
+      "source_ids": [
+        "oewn-03330033-n",
+        "oewn-03492173-n"
+      ],
+      "qualified_source_ids": [],
+      "selected_sense": "oewn-03492173-n",
+      "other_source_senses": [
+        {
+          "id": "oewn-03330033-n",
+          "part_of_speech": "n",
+          "english_aliases": [
+            "faucet",
+            "spigot"
+          ],
+          "definition": "a regulator for controlling the flow of a liquid from a reservoir"
+        }
+      ],
+      "direct_parents": [
+        {
+          "sense": "oewn-02791712-n",
+          "english_definition": "a rigid piece of metal or wood; usually used as a fastening or obstruction or weapon",
+          "existing_chinese": null
+        }
+      ],
+      "positive_discriminator": "骑车人握住成形横把来改变行进方向。",
+      "negative_discriminator": "拧转出水阀来调节液体流量。",
+      "gloss": "用来操纵自行车方向的成形把杆"
+    },
+    {
+      "row": 39,
+      "original": "衣架",
+      "pilot_qualification": "肩形衣架",
+      "final_qualification": "肩形衣架",
+      "outcome": "qualified",
+      "reason": "明确属于穿入单件衣物并悬挂的肩形支架，结构与卖场陈列架不同。",
+      "english_definition": "a hanger that is shaped like a person's shoulders and used to hang garments on",
+      "english_labels": [
+        "clothes hanger",
+        "coat hanger",
+        "dress hanger"
+      ],
+      "source_ids": [
+        "oewn-03061905-n",
+        "oewn-03243465-n",
+        "oewn-03701283-n"
+      ],
+      "qualified_source_ids": [],
+      "selected_sense": "oewn-03061905-n",
+      "other_source_senses": [
+        {
+          "id": "oewn-03243465-n",
+          "part_of_speech": "n",
+          "english_aliases": [
+            "dress rack"
+          ],
+          "definition": "a rack used primarily to display dresses for sale in a store"
+        },
+        {
+          "id": "oewn-03701283-n",
+          "part_of_speech": "n",
+          "english_aliases": [
+            "luggage carrier"
+          ],
+          "definition": "carrier (as behind a bicycle seat) for luggage"
+        }
+      ],
+      "direct_parents": [
+        {
+          "sense": "oewn-03495985-n",
+          "english_definition": "anything from which something can be hung",
+          "existing_chinese": {
+            "label": "悬挂工具",
+            "sense": "oewn-03495985-n",
+            "gloss": "用吊挂方式托住物品的支承件"
+          }
+        }
+      ],
+      "positive_discriminator": "外套的两肩由肩形小架撑住。",
+      "negative_discriminator": "卖场固定架体上可并排陈列一排衣物。",
+      "gloss": "形状近似人的双肩、用来撑挂衣物的架具"
+    },
+    {
+      "row": 40,
+      "original": "衣架",
+      "pilot_qualification": "陈列衣架",
+      "final_qualification": "陈列衣架",
+      "outcome": "qualified",
+      "reason": "原义主要在商店陈列待售连衣裙，明确该中心用途。并不必然固定在墙上。",
+      "english_definition": "a rack used primarily to display dresses for sale in a store",
+      "english_labels": [
+        "dress rack"
+      ],
+      "source_ids": [
+        "oewn-03061905-n",
+        "oewn-03243465-n",
+        "oewn-03701283-n"
+      ],
+      "qualified_source_ids": [],
+      "selected_sense": "oewn-03243465-n",
+      "other_source_senses": [
+        {
+          "id": "oewn-03061905-n",
+          "part_of_speech": "n",
+          "english_aliases": [
+            "clothes hanger",
+            "coat hanger",
+            "dress hanger"
+          ],
+          "definition": "a hanger that is shaped like a person's shoulders and used to hang garments on"
+        },
+        {
+          "id": "oewn-03701283-n",
+          "part_of_speech": "n",
+          "english_aliases": [
+            "luggage carrier"
+          ],
+          "definition": "carrier (as behind a bicycle seat) for luggage"
+        }
+      ],
+      "direct_parents": [
+        {
+          "sense": "oewn-04044916-n",
+          "english_definition": "a support for displaying or holding various articles",
+          "existing_chinese": null
+        }
+      ],
+      "positive_discriminator": "服装店用一组架体陈列多件准备售出的连衣裙。",
+      "negative_discriminator": "一只肩形衣架撑起一件外套，但不是商店的陈列架体。",
+      "gloss": "商店用来陈列待售连衣裙等衣物的架体"
+    },
+    {
+      "row": 41,
+      "original": "货车",
+      "pilot_qualification": "铁路货车",
+      "final_qualification": "铁路货车",
+      "outcome": "qualified",
+      "reason": "在铁路车辆中运货，区别行驶道路的自行货车及以畜力牵引的运货车。",
+      "english_definition": "a railway car that carries freight",
+      "english_labels": [
+        "freight car"
+      ],
+      "source_ids": [
+        "oewn-03398748-n",
+        "oewn-04497386-n",
+        "oewn-04527465-n",
+        "oewn-04550444-n"
+      ],
+      "qualified_source_ids": [],
+      "selected_sense": "oewn-03398748-n",
+      "other_source_senses": [
+        {
+          "id": "oewn-04497386-n",
+          "part_of_speech": "n",
+          "english_aliases": [
+            "motortruck",
+            "truck"
+          ],
+          "definition": "an automotive vehicle suitable for hauling"
+        },
+        {
+          "id": "oewn-04527465-n",
+          "part_of_speech": "n",
+          "english_aliases": [
+            "van"
+          ],
+          "definition": "a truck with an enclosed cargo space"
+        },
+        {
+          "id": "oewn-04550444-n",
+          "part_of_speech": "n",
+          "english_aliases": [
+            "waggon",
+            "wagon"
+          ],
+          "definition": "any of various kinds of wheeled vehicles drawn by an animal or a tractor"
+        }
+      ],
+      "direct_parents": [
+        {
+          "sense": "oewn-02963378-n",
+          "english_definition": "a wheeled vehicle adapted to the rails of railroad",
+          "existing_chinese": null
+        }
+      ],
+      "positive_discriminator": "货物装入列车编组中的货车厢。",
+      "negative_discriminator": "装着包裹的货车从公路开到仓库。",
+      "gloss": "在铁路上运行、用于载运货物的车厢"
+    },
+    {
+      "row": 42,
+      "original": "货车",
+      "pilot_qualification": "厢式货车",
+      "final_qualification": "厢式货车",
+      "outcome": "qualified",
+      "reason": "源 van 为有封闭货厢的卡车义。不能由同名乘用厢车推出。",
+      "english_definition": "a truck with an enclosed cargo space",
+      "english_labels": [
+        "van"
+      ],
+      "source_ids": [
+        "oewn-03398748-n",
+        "oewn-04497386-n",
+        "oewn-04527465-n",
+        "oewn-04550444-n"
+      ],
+      "qualified_source_ids": [],
+      "selected_sense": "oewn-04527465-n",
+      "other_source_senses": [
+        {
+          "id": "oewn-03398748-n",
+          "part_of_speech": "n",
+          "english_aliases": [
+            "freight car"
+          ],
+          "definition": "a railway car that carries freight"
+        },
+        {
+          "id": "oewn-04497386-n",
+          "part_of_speech": "n",
+          "english_aliases": [
+            "motortruck",
+            "truck"
+          ],
+          "definition": "an automotive vehicle suitable for hauling"
+        },
+        {
+          "id": "oewn-04550444-n",
+          "part_of_speech": "n",
+          "english_aliases": [
+            "waggon",
+            "wagon"
+          ],
+          "definition": "any of various kinds of wheeled vehicles drawn by an animal or a tractor"
+        }
+      ],
+      "direct_parents": [
+        {
+          "sense": "oewn-04497386-n",
+          "english_definition": "an automotive vehicle suitable for hauling",
+          "existing_chinese": null
+        }
+      ],
+      "positive_discriminator": "包裹装在封闭货厢内随车上路。",
+      "negative_discriminator": "敞开车斗的货车能运货，但是没有封闭货厢。",
+      "gloss": "有封闭货厢、用来在道路上载运货物的汽车"
+    },
+    {
+      "row": 43,
+      "original": "会议室",
+      "pilot_qualification": "董事会议室",
+      "final_qualification": "委员会会议室",
+      "outcome": "rewrite",
+      "reason": "源委员会包括例如公司董事会，而不是只准董事会使用；名称在现有二到六字限度内。",
+      "english_definition": "a room where a committee meets (such as the board of directors of a company)",
+      "english_labels": [
+        "boardroom",
+        "council chamber"
+      ],
+      "source_ids": [
+        "oewn-02860924-n",
+        "oewn-03094335-n"
+      ],
+      "qualified_source_ids": [],
+      "selected_sense": "oewn-02860924-n",
+      "other_source_senses": [
+        {
+          "id": "oewn-03094335-n",
+          "part_of_speech": "n",
+          "english_aliases": [
+            "conference room"
+          ],
+          "definition": "a room in which a conference can be held"
+        }
+      ],
+      "direct_parents": [
+        {
+          "sense": "oewn-04112987-n",
+          "english_definition": "an area within a building enclosed by walls and floor and ceiling",
+          "existing_chinese": {
+            "label": "房间",
+            "sense": "oewn-04112987-n",
+            "gloss": "建筑物内由地面、墙壁及天花板围出的空间"
+          }
+        }
+      ],
+      "positive_discriminator": "委员会在专用集会房间举行例会。",
+      "negative_discriminator": "任何小组都临时借用的会议室，不一定服务专设委员会。",
+      "gloss": "为委员会等固定议事团体开会而设置的房间"
+    },
+    {
+      "row": 44,
+      "original": "升降机",
+      "pilot_qualification": "餐用小电梯",
+      "final_qualification": "小型传菜梯",
+      "outcome": "hold",
+      "reason": "源义是楼层间转运食物等货物的小升降机；最直接父词的定义却明确载人，子项无法满足。改称也不能修复固定关系，可存作候补。",
+      "english_definition": "a small elevator used to convey food (or other goods) from one floor of a building to another",
+      "english_labels": [
+        "dumbwaiter",
+        "food elevator"
+      ],
+      "source_ids": [
+        "oewn-03260025-n",
+        "oewn-03286056-n"
+      ],
+      "qualified_source_ids": [],
+      "selected_sense": "oewn-03260025-n",
+      "other_source_senses": [
+        {
+          "id": "oewn-03286056-n",
+          "part_of_speech": "n",
+          "english_aliases": [
+            "elevator",
+            "lift"
+          ],
+          "definition": "lifting device consisting of a platform or cage that is raised and lowered mechanically in a vertical shaft in order to move people from one floor to another in a building"
+        }
+      ],
+      "direct_parents": [
+        {
+          "sense": "oewn-03286056-n",
+          "english_definition": "lifting device consisting of a platform or cage that is raised and lowered mechanically in a vertical shaft in order to move people from one floor to another in a building",
+          "existing_chinese": null
+        }
+      ],
+      "positive_discriminator": "供厨房把食物送到另一层的小升降设备。",
+      "negative_discriminator": "载客设备可安全带人升降，传菜设备没有载客功能。",
+      "gloss": "在楼层间运送食物或小件货品的小型升降机"
+    },
+    {
+      "row": 45,
+      "original": "安全帽",
+      "pilot_qualification": "工地安全帽",
+      "final_qualification": "工地安全帽",
+      "outcome": "qualified",
+      "reason": "直接上位硬质防护头具与子义一致；明确建筑施工人员，避免扩到所有工业及骑行。",
+      "english_definition": "a lightweight protective helmet (plastic or metal) worn by construction workers",
+      "english_labels": [
+        "hard hat",
+        "safety hat",
+        "tin hat"
+      ],
+      "source_ids": [
+        "oewn-03132398-n",
+        "oewn-03498023-n"
+      ],
+      "qualified_source_ids": [],
+      "selected_sense": "oewn-03498023-n",
+      "other_source_senses": [
+        {
+          "id": "oewn-03132398-n",
+          "part_of_speech": "n",
+          "english_aliases": [
+            "crash helmet"
+          ],
+          "definition": "a padded helmet worn by people riding bicycles or motorcycles; protects the head in case of accidents"
+        }
+      ],
+      "direct_parents": [
+        {
+          "sense": "oewn-03518281-n",
+          "english_definition": "a protective headgear made of hard material to resist blows",
+          "existing_chinese": null
+        }
+      ],
+      "positive_discriminator": "施工人员入场时戴轻型硬壳防护帽。",
+      "negative_discriminator": "自行车骑行佩戴有软衬的防撞头盔，应用场景不同。",
+      "gloss": "供建筑施工人员佩戴的轻型硬质防护帽，通常为塑料或金属"
+    }
+  ]
+}

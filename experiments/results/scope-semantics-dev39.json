@@ -1,0 +1,114 @@
+{
+  "version": "0.2.0.dev39",
+  "python": "3.13.7",
+  "platform": "Windows",
+  "domains": {
+    "actors": [
+      "maya",
+      "mei",
+      "courier"
+    ],
+    "items": [
+      "sample",
+      "folder"
+    ]
+  },
+  "evidence_assignments": 4096,
+  "outcome_checks": 8192,
+  "wall_seconds": 0.9037373999599367,
+  "queries": [
+    [
+      "forall",
+      {
+        "?q_scope": "actors"
+      },
+      [
+        "exists",
+        {
+          "?q_scope2": "items"
+        },
+        [
+          "owns",
+          "?q_scope",
+          "?q_scope2"
+        ]
+      ]
+    ],
+    [
+      "exists",
+      {
+        "?q_scope": "items"
+      },
+      [
+        "forall",
+        {
+          "?q_scope2": "actors"
+        },
+        [
+          "owns",
+          "?q_scope2",
+          "?q_scope"
+        ]
+      ]
+    ]
+  ],
+  "each_has_an_item": {
+    "both": 999,
+    "false": 1369,
+    "true": 729,
+    "unknown": 999
+  },
+  "one_item_for_everyone": {
+    "both": 735,
+    "false": 2401,
+    "true": 225,
+    "unknown": 735
+  },
+  "outcome_pairs": [
+    {
+      "each": "both",
+      "common": "both",
+      "assignments": 555
+    },
+    {
+      "each": "both",
+      "common": "false",
+      "assignments": 444
+    },
+    {
+      "each": "false",
+      "common": "false",
+      "assignments": 1369
+    },
+    {
+      "each": "true",
+      "common": "both",
+      "assignments": 180
+    },
+    {
+      "each": "true",
+      "common": "false",
+      "assignments": 144
+    },
+    {
+      "each": "true",
+      "common": "true",
+      "assignments": 225
+    },
+    {
+      "each": "true",
+      "common": "unknown",
+      "assignments": 180
+    },
+    {
+      "each": "unknown",
+      "common": "false",
+      "assignments": 444
+    },
+    {
+      "each": "unknown",
+      "common": "unknown",
+      "assignments": 555
+    }
+  ]
+}

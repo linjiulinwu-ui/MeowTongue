@@ -1,0 +1,1052 @@
+{
+  "version": "0.2.0.dev78",
+  "date": "2026-12-02",
+  "seed": null,
+  "model": "local AWLP reference engine",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "experiments/logic_checkpoint.py"
+  ],
+  "audited_gate": 20,
+  "examined_count": 48,
+  "evidence_trials": 166,
+  "audio_evidence_trials": 20,
+  "duplicate_expressions": 0,
+  "duplicate_statements": 0,
+  "review_counts": {
+    "qualified": 14,
+    "retain": 23,
+    "facility": 2,
+    "qualified-selector": 1,
+    "fix-class": 3,
+    "fix-space": 5
+  },
+  "frozen_corpus_sha256": "894b49179e04033348b25b33c14fb091b3e8024f365bef9da3eb0a8a3e50909c",
+  "review_sha256": "1192ba73f4534904f0f7ea98e7a126abef0941a12e49ed984f64c09a5cf1670c",
+  "audio_report_sha256": "8a4a5eeb9b07fb1f26fd296fa68327c5808424f8e54712c3d52a02a5cbd5d7c8",
+  "examined": [
+    {
+      "id": "01-05",
+      "text": "先签到，再领钥匙。",
+      "decision": "qualified",
+      "review": "命令目标是先签到后领取钥匙，before 方向正确。双方须已把两个事件指认到这项流程；若要求核验具体受话者完成两件事，另加两项施事事实。语气在 request 中。",
+      "utterance": {
+        "act": "request",
+        "goal": [
+          "before",
+          "签到",
+          "领取钥匙"
+        ]
+      },
+      "fixture_count": 2
+    },
+    {
+      "id": "01-08",
+      "text": "请把钥匙交给前台。",
+      "decision": "retain",
+      "review": "deliver 的角色为交付者、物件、接收者。听话者交钥匙给前台，与前台交回钥匙可区分；这是请求回执。",
+      "utterance": {
+        "act": "request",
+        "goal": [
+          "deliver",
+          "听话者",
+          "钥匙",
+          "前台"
+        ]
+      },
+      "fixture_count": 2
+    },
+    {
+      "id": "01-16",
+      "text": "小林是访客。",
+      "decision": "retain",
+      "review": "小林是可指认者；访客是类别，instance_of 方向保留。",
+      "utterance": {
+        "act": "assert",
+        "claim": [
+          "instance_of",
+          "小林",
+          "访客"
+        ]
+      },
+      "fixture_count": 2
+    },
+    {
+      "id": "01-17",
+      "text": "备用钥匙在抽屉里。",
+      "decision": "retain",
+      "review": "contains(抽屉,备用钥匙) 保留容器内部；放在抽屉顶部或附近不足。",
+      "utterance": {
+        "act": "assert",
+        "claim": [
+          "contains",
+          "抽屉",
+          "备用钥匙"
+        ]
+      },
+      "fixture_count": 2
+    },
+    {
+      "id": "01-20",
+      "text": "他把那张表交给她了。",
+      "decision": "qualified",
+      "review": "旧近似式只描述整个句子，现用真正交付关系保留交付者和接收者；他、她和表须由会话事先指认，交付方向的反例已过。",
+      "utterance": {
+        "act": "assert",
+        "claim": [
+          "deliver",
+          "上述交付者",
+          "那张表",
+          "上述接收者"
+        ]
+      },
+      "fixture_count": 7
+    },
+    {
+      "id": "02-16",
+      "text": "南京是一个城市。",
+      "decision": "retain",
+      "review": "南京指具体城市，城市是类别；一并非全局仅一个城市。",
+      "utterance": {
+        "act": "assert",
+        "claim": [
+          "instance_of",
+          "南京",
+          "城市"
+        ]
+      },
+      "fixture_count": 2
+    },
+    {
+      "id": "02-17",
+      "text": "护照在背包里。",
+      "decision": "retain",
+      "review": "contains(背包,护照) 为内部关系；护照在外部口袋旁时不足。",
+      "utterance": {
+        "act": "assert",
+        "claim": [
+          "contains",
+          "背包",
+          "护照"
+        ]
+      },
+      "fixture_count": 2
+    },
+    {
+      "id": "03-01",
+      "text": "预约单在护士站。",
+      "decision": "retain",
+      "review": "护士站是地点。“在护士站”无需选择护士站某一表面或房间部件。",
+      "utterance": {
+        "act": "assert",
+        "claim": [
+          "located",
+          "预约单",
+          "护士站"
+        ]
+      },
+      "fixture_count": 2
+    },
+    {
+      "id": "03-16",
+      "text": "陈医生是儿科医生。",
+      "decision": "retain",
+      "review": "一个有明确名字的人属于儿科医生类别，未把类别对象当个体。",
+      "utterance": {
+        "act": "assert",
+        "claim": [
+          "instance_of",
+          "陈医生",
+          "儿科医生"
+        ]
+      },
+      "fixture_count": 2
+    },
+    {
+      "id": "03-17",
+      "text": "医院里有一间药房。",
+      "decision": "facility",
+      "review": "药房在所指医院的实际围界内。医院配药室可以作见证，专设售药处也可以。异地经营、单纯药品仓储、就近及分属不同处所的类型和位置证据都不足。一间不限定只有一间。",
+      "utterance": {
+        "act": "assert",
+        "claim": [
+          "exists.open",
+          "?room",
+          [
+            "within_region",
+            "?room",
+            "所指医院围界"
+          ],
+          [
+            "instance_of",
+            "?room",
+            "pharmacy-premises@61f148d47aaafe961c1862a9"
+          ]
+        ]
+      },
+      "fixture_count": 10
+    },
+    {
+      "id": "04-01",
+      "text": "发票在文件夹里。",
+      "decision": "retain",
+      "review": "文件夹为容器，发票为所含物；相关性或在同一办公地点不足。",
+      "utterance": {
+        "act": "assert",
+        "claim": [
+          "contains",
+          "文件夹",
+          "发票"
+        ]
+      },
+      "fixture_count": 2
+    },
+    {
+      "id": "04-05",
+      "text": "退款发生在结账之后。",
+      "decision": "retain",
+      "review": "箭头为结账早于退款；公共 before 指前一事件结束后后一事件才开始。两事件为所指交易事实。",
+      "utterance": {
+        "act": "assert",
+        "claim": [
+          "before",
+          "结账",
+          "退款"
+        ]
+      },
+      "fixture_count": 2
+    },
+    {
+      "id": "04-16",
+      "text": "这是一张发票。",
+      "decision": "qualified",
+      "review": "“这”需要双方指认一件物品；instance_of 核对类型，一张在此是单个指认物，不表示只有这一张发票。",
+      "utterance": {
+        "act": "assert",
+        "claim": [
+          "instance_of",
+          "当前指示对象",
+          "发票"
+        ]
+      },
+      "fixture_count": 2
+    },
+    {
+      "id": "04-17",
+      "text": "张敏拥有这张银行卡。",
+      "decision": "qualified",
+      "review": "张敏在 owns 第一位、那张银行卡在第二位；仍需要双方确认银行卡1即指示对象。",
+      "utterance": {
+        "act": "assert",
+        "claim": [
+          "owns",
+          "张敏",
+          "银行卡1"
+        ]
+      },
+      "fixture_count": 2
+    },
+    {
+      "id": "04-18",
+      "text": "退款金额少于原付款的一半。",
+      "decision": "qualified",
+      "review": "同笔交易、同币种同口径的实际总退款和原付款；对非负整数 r < p-r 等价于小于付款一半。不同币种、分期退款、无效负退款不能支持。",
+      "utterance": {
+        "act": "assert",
+        "claim": [
+          "exists.open",
+          "?paid",
+          [
+            "measured",
+            "这笔交易",
+            "原付款总额",
+            "?paid",
+            "人民币分"
+          ],
+          [
+            "exists.open",
+            "?back",
+            [
+              "measured",
+              "这笔交易",
+              "实际退款总额",
+              "?back",
+              "人民币分"
+            ],
+            [
+              "and",
+              [
+                "ge",
+                "?paid",
+                0
+              ],
+              [
+                "ge",
+                "?back",
+                0
+              ],
+              [
+                "lt",
+                "?back",
+                [
+                  "sub",
+                  "?paid",
+                  "?back"
+                ]
+              ]
+            ]
+          ]
+        ]
+      },
+      "fixture_count": 8
+    },
+    {
+      "id": "05-01",
+      "text": "日志文件在服务器上。",
+      "decision": "retain",
+      "review": "软件运维语境下是文件存放在服务器，located 保留承载位置；无桌面式的物理表面要求。",
+      "utterance": {
+        "act": "assert",
+        "claim": [
+          "located",
+          "日志文件",
+          "服务器"
+        ]
+      },
+      "fixture_count": 2
+    },
+    {
+      "id": "05-02",
+      "text": "备份任务没有运行。",
+      "decision": "retain",
+      "review": "明确否认备份任务运行，与计划过、没有证据或否认执行成功都不同。",
+      "utterance": {
+        "act": "assert",
+        "claim": [
+          "not",
+          [
+            "happens",
+            "备份任务运行"
+          ]
+        ]
+      },
+      "fixture_count": 2
+    },
+    {
+      "id": "05-05",
+      "text": "重启发生在更新之前。",
+      "decision": "retain",
+      "review": "重启是更早的事件，更新是更晚事件；reverse world 不支持旧公式。",
+      "utterance": {
+        "act": "assert",
+        "claim": [
+          "before",
+          "重启",
+          "更新"
+        ]
+      },
+      "fixture_count": 2
+    },
+    {
+      "id": "05-06",
+      "text": "网关超时是因为数据库连接池耗尽了。",
+      "decision": "retain",
+      "review": "两个事件分别有发生、类型及受影响对象；只有耗尽事件指向超时事件的因果支持，交换箭头会失去支持。",
+      "utterance": {
+        "act": "assert",
+        "claim": [
+          "and",
+          [
+            "happens",
+            "事件1"
+          ],
+          [
+            "happens",
+            "事件2"
+          ],
+          [
+            "instance_of",
+            "事件1",
+            "耗尽"
+          ],
+          [
+            "instance_of",
+            "事件2",
+            "超时"
+          ],
+          [
+            "patient_of",
+            "数据库连接池",
+            "事件1"
+          ],
+          [
+            "patient_of",
+            "网关",
+            "事件2"
+          ],
+          [
+            "causes",
+            "事件1",
+            "事件2"
+          ]
+        ]
+      },
+      "fixture_count": 2
+    },
+    {
+      "id": "05-16",
+      "text": "日志文件是文件。",
+      "decision": "qualified",
+      "review": "本次软件运维场景里的这份日志文件是一个文件实例。若读成“日志文件”整个子类，则应使用 subclass_of。",
+      "utterance": {
+        "act": "assert",
+        "claim": [
+          "instance_of",
+          "日志文件",
+          "文件"
+        ]
+      },
+      "fixture_count": 2
+    },
+    {
+      "id": "06-01",
+      "text": "样本在冰箱里。",
+      "decision": "retain",
+      "review": "样本为冰箱内部所含物；室温台面、冰箱附近不支持。",
+      "utterance": {
+        "act": "assert",
+        "claim": [
+          "contains",
+          "冰箱",
+          "样本"
+        ]
+      },
+      "fixture_count": 2
+    },
+    {
+      "id": "06-05",
+      "text": "读数在加热结束三分钟后取得。",
+      "decision": "retain",
+      "review": "同次加热的真正结束与读数的真正取得，相差精确180秒；仅计划时点、错读数、错次加热、开始不支持。",
+      "utterance": {
+        "act": "assert",
+        "claim": [
+          "exists.open",
+          "?end",
+          [
+            "ends_at",
+            "同次加热",
+            "?end"
+          ],
+          [
+            "exists.open",
+            "?taken",
+            [
+              "occurs_at",
+              "本次取得读数",
+              "?taken"
+            ],
+            [
+              "eq",
+              "?taken",
+              [
+                "add",
+                "?end",
+                180
+              ]
+            ]
+          ]
+        ]
+      },
+      "fixture_count": 8
+    },
+    {
+      "id": "06-10",
+      "text": "测量误差低于百分之一吗？",
+      "decision": "qualified",
+      "review": "实测误差幅值以同一整数 ppm 尺度给值，严格小于10000。正负两侧来自实测记录，精确阈值不算 below；如果原语境要的是绝对单位或带符号偏差，需另选属性。",
+      "utterance": {
+        "act": "ask",
+        "ask": [
+          "or",
+          [
+            "and",
+            [
+              "eq",
+              "?side",
+              "below"
+            ],
+            [
+              "exists.open",
+              "?amount",
+              [
+                "measured",
+                "所指测量",
+                "相对测量误差幅值",
+                "?amount",
+                "ppm"
+              ],
+              [
+                "and",
+                [
+                  "ge",
+                  "?amount",
+                  0
+                ],
+                [
+                  "lt",
+                  "?amount",
+                  10000
+                ]
+              ]
+            ]
+          ],
+          [
+            "and",
+            [
+              "eq",
+              "?side",
+              "at_or_above"
+            ],
+            [
+              "exists.open",
+              "?amount",
+              [
+                "measured",
+                "所指测量",
+                "相对测量误差幅值",
+                "?amount",
+                "ppm"
+              ],
+              [
+                "and",
+                [
+                  "ge",
+                  "?amount",
+                  0
+                ],
+                [
+                  "ge",
+                  "?amount",
+                  10000
+                ]
+              ]
+            ]
+          ]
+        ],
+        "bind": {
+          "?side": "comparison_sides"
+        }
+      },
+      "fixture_count": 11
+    },
+    {
+      "id": "06-16",
+      "text": "冰箱是设备。",
+      "decision": "qualified",
+      "review": "若“冰箱”是场景所指的那台冰箱，明确设备分类即可。若单独读作所有冰箱这一类都属设备，应以 subclass_of 问类型。",
+      "utterance": {
+        "act": "assert",
+        "claim": [
+          "instance_of",
+          "冰箱",
+          "设备"
+        ]
+      },
+      "fixture_count": 2
+    },
+    {
+      "id": "06-20",
+      "text": "剩下那份样本和昨天取的是同一批。",
+      "decision": "qualified-selector",
+      "review": "两份样本共用同一已分类采样批次。若预先指认确为“剩余”且“昨日取”的对象可成立；若听者还须在不同采样日的记录中自行筛选，句内表达缺取样时间选择。",
+      "utterance": {
+        "act": "assert",
+        "claim": [
+          "exists.open",
+          "?lot",
+          [
+            "member_of",
+            "剩余样本",
+            "?lot"
+          ],
+          [
+            "and",
+            [
+              "member_of",
+              "昨取样本",
+              "?lot"
+            ],
+            [
+              "instance_of",
+              "?lot",
+              "采样批次"
+            ]
+          ]
+        ]
+      },
+      "fixture_count": 5
+    },
+    {
+      "id": "07-01",
+      "text": "鸡蛋在冰箱里。",
+      "decision": "retain",
+      "review": "蛋是冰箱的内部所含物；数量未指定，所指的一批蛋可作一个指称。",
+      "utterance": {
+        "act": "assert",
+        "claim": [
+          "contains",
+          "冰箱",
+          "鸡蛋"
+        ]
+      },
+      "fixture_count": 2
+    },
+    {
+      "id": "07-08",
+      "text": "请把葱切碎。",
+      "decision": "qualified",
+      "review": "独立保留 request、葱的受事和受话者这一施事，并借固定义项区分切碎与粗切；须双方约定受话者和葱。回执不表示完成。",
+      "utterance": {
+        "act": "request",
+        "goal": [
+          "and",
+          [
+            "happens",
+            "切碎葱的任务事件"
+          ],
+          [
+            "instance_of",
+            "切碎葱的任务事件",
+            "oewn-01563365-v"
+          ],
+          [
+            "agent_of",
+            "受话方",
+            "切碎葱的任务事件"
+          ],
+          [
+            "patient_of",
+            "葱",
+            "切碎葱的任务事件"
+          ]
+        ]
+      },
+      "fixture_count": 7
+    },
+    {
+      "id": "07-16",
+      "text": "土豆是蔬菜。",
+      "decision": "fix-class",
+      "review": "烹饪题是食材类关系。仅给一个所指土豆归类，不能证明土豆作为一类属于蔬菜；冻结索引食用块茎至食用蔬菜存在两跳路径。",
+      "utterance": {
+        "act": "assert",
+        "claim": [
+          "subclass_of",
+          "食用土豆类",
+          "蔬菜类"
+        ]
+      },
+      "fixture_count": 3
+    },
+    {
+      "id": "07-17",
+      "text": "盐在罐子里。",
+      "decision": "retain",
+      "review": "盐在罐子内部用 contains 保留，原文无盐重量或包装标签前提。",
+      "utterance": {
+        "act": "assert",
+        "claim": [
+          "contains",
+          "罐子",
+          "盐"
+        ]
+      },
+      "fixture_count": 2
+    },
+    {
+      "id": "08-01",
+      "text": "作业本在讲台上。",
+      "decision": "fix-space",
+      "review": "讲台地点可包含台体里的抽屉；只记录位于讲台处不保留“在台面上”。可加台面归属与具体位置。",
+      "utterance": {
+        "act": "assert",
+        "claim": [
+          "and",
+          [
+            "part_of",
+            "讲台上表面",
+            "讲台"
+          ],
+          [
+            "located",
+            "作业本",
+            "讲台上表面"
+          ]
+        ]
+      },
+      "fixture_count": 3
+    },
+    {
+      "id": "08-10",
+      "text": "这道题允许用计算器吗？",
+      "decision": "retain",
+      "review": "询问答题者这道题用计算器的许可，题目为作用范围。许可不推出实际使用，未载许可不能作拒绝。",
+      "utterance": {
+        "act": "ask",
+        "ask": [
+          "authorized",
+          "答题者",
+          "使用计算器",
+          "本题"
+        ]
+      },
+      "fixture_count": 2
+    },
+    {
+      "id": "08-16",
+      "text": "讲台是家具。",
+      "decision": "qualified",
+      "review": "若指当前讲台，instance_of 保留类型。若读成讲台这一类，则需 subclass_of；讲台还需指家具意义的讲桌或讲台，不能任择舞台。",
+      "utterance": {
+        "act": "assert",
+        "claim": [
+          "instance_of",
+          "讲台",
+          "家具"
+        ]
+      },
+      "fixture_count": 2
+    },
+    {
+      "id": "08-17",
+      "text": "小王是学生。",
+      "decision": "retain",
+      "review": "小王是具体受指的人，学生为角色类型。未把对方是否有学籍当作协议回执可证明的事件。",
+      "utterance": {
+        "act": "assert",
+        "claim": [
+          "instance_of",
+          "小王",
+          "学生"
+        ]
+      },
+      "fixture_count": 2
+    },
+    {
+      "id": "09-01",
+      "text": "合同在档案柜里。",
+      "decision": "retain",
+      "review": "保护合同与档案柜的方向；原冻结独审同样要求柜内。",
+      "utterance": {
+        "act": "assert",
+        "claim": [
+          "contains",
+          "档案柜",
+          "合同"
+        ]
+      },
+      "fixture_count": 2
+    },
+    {
+      "id": "09-16",
+      "text": "合同是文件。",
+      "decision": "qualified",
+      "review": "若指这份合同，instance_of 保留判断；若是在解释合同这一类，则 app 需要 subtype 关系，不以同名实体事实代替。",
+      "utterance": {
+        "act": "assert",
+        "claim": [
+          "instance_of",
+          "合同",
+          "文件"
+        ]
+      },
+      "fixture_count": 2
+    },
+    {
+      "id": "09-17",
+      "text": "租赁物在仓库里。",
+      "decision": "fix-space",
+      "review": "仓库广义地点可含未进屋的装卸区；旧 located 允许假阳性，contains(仓库,租赁物) 保留仓库内部。",
+      "utterance": {
+        "act": "assert",
+        "claim": [
+          "contains",
+          "仓库",
+          "租赁物"
+        ]
+      },
+      "fixture_count": 3
+    },
+    {
+      "id": "10-01",
+      "text": "种子在仓库里。",
+      "decision": "fix-space",
+      "review": "法律场景同一结构误差也出现在农业；种子在仓库外装卸区而未入库时不能成立。",
+      "utterance": {
+        "act": "assert",
+        "claim": [
+          "contains",
+          "仓库",
+          "种子"
+        ]
+      },
+      "fixture_count": 3
+    },
+    {
+      "id": "10-16",
+      "text": "梨树是植物。",
+      "decision": "fix-class",
+      "review": "“梨树是植物”通常是类型判断。固定本地词义树有梨树到植物的六跳路径；同名一棵树的 instance_of 事实只能覆盖实例。",
+      "utterance": {
+        "act": "assert",
+        "claim": [
+          "subclass_of",
+          "梨树类",
+          "植物类"
+        ]
+      },
+      "fixture_count": 3
+    },
+    {
+      "id": "10-17",
+      "text": "农场里有一间仓库。",
+      "decision": "facility",
+      "review": "同一处所必须是专为储物的可识别实体房间或建筑，并位于所指农场围界内。农具和粮食仓储都能作见证，异地库房、牲畜棚及普通存物器皿不支持。未知名单不证明没有。",
+      "utterance": {
+        "act": "assert",
+        "claim": [
+          "exists.open",
+          "?room",
+          [
+            "within_region",
+            "?room",
+            "所指农场围界"
+          ],
+          [
+            "instance_of",
+            "?room",
+            "goods-storehouse@0462166f94aa47d82035443f"
+          ]
+        ]
+      },
+      "fixture_count": 10
+    },
+    {
+      "id": "11-01",
+      "text": "扫帚在阳台上。",
+      "decision": "retain",
+      "review": "阳台上通常就是阳台所在的位置区域，不要求证明扫帚底部与地板直接接触；若是阳台邻近应另用 near。",
+      "utterance": {
+        "act": "assert",
+        "claim": [
+          "located",
+          "扫帚",
+          "阳台"
+        ]
+      },
+      "fixture_count": 2
+    },
+    {
+      "id": "11-02",
+      "text": "洗衣机没有通电。",
+      "decision": "retain",
+      "review": "否定通电状态而非否定电机正在运行；单有缺失记录仍未知。",
+      "utterance": {
+        "act": "assert",
+        "claim": [
+          "not",
+          [
+            "powered",
+            "洗衣机"
+          ]
+        ]
+      },
+      "fixture_count": 2
+    },
+    {
+      "id": "11-16",
+      "text": "扫帚是清洁工具。",
+      "decision": "qualified",
+      "review": "“扫帚”若指当前这把，归类正确。若是扫帚作为一种清洁工具的词典式说明，用 subclass_of。",
+      "utterance": {
+        "act": "assert",
+        "claim": [
+          "instance_of",
+          "扫帚",
+          "清洁工具"
+        ]
+      },
+      "fixture_count": 2
+    },
+    {
+      "id": "11-17",
+      "text": "杯子在桌子上。",
+      "decision": "fix-space",
+      "review": "桌面可由 part_of 锚定桌子，杯子应 located 到桌面。仅位于桌子处同时明确处于抽屉时为假阳性。",
+      "utterance": {
+        "act": "assert",
+        "claim": [
+          "and",
+          [
+            "part_of",
+            "桌面",
+            "桌子"
+          ],
+          [
+            "located",
+            "杯子",
+            "桌面"
+          ]
+        ]
+      },
+      "fixture_count": 3
+    },
+    {
+      "id": "11-18",
+      "text": "大浴巾比小浴巾重。",
+      "decision": "qualified",
+      "review": "在相同对象、同语境、同一可比较毫克质量尺度上检验严格大于。缺另一读数、相等、反向均不给正证；需要极端值或异单位时另声明有效域和换算。",
+      "utterance": {
+        "act": "assert",
+        "claim": [
+          "exists.open",
+          "?left",
+          [
+            "measured",
+            "大浴巾",
+            "质量",
+            "?left",
+            "毫克"
+          ],
+          [
+            "exists.open",
+            "?right",
+            [
+              "measured",
+              "小浴巾",
+              "质量",
+              "?right",
+              "毫克"
+            ],
+            [
+              "gt",
+              "?left",
+              "?right"
+            ]
+          ]
+        ]
+      },
+      "fixture_count": 7
+    },
+    {
+      "id": "12-01",
+      "text": "那只猫在沙发上。",
+      "decision": "fix-space",
+      "review": "“那只”依赖共同指认；沙发表面仍需明确。沙发内部并非沙发上，旧公式未区分。",
+      "utterance": {
+        "act": "assert",
+        "claim": [
+          "and",
+          [
+            "part_of",
+            "沙发上表面",
+            "沙发"
+          ],
+          [
+            "located",
+            "猫1",
+            "沙发上表面"
+          ]
+        ]
+      },
+      "fixture_count": 3
+    },
+    {
+      "id": "12-16",
+      "text": "鲸是哺乳动物。",
+      "decision": "fix-class",
+      "review": "闲聊事实陈述没有具体鲸的指认；鲸到哺乳动物是类属关系，词义树有四跳。",
+      "utterance": {
+        "act": "assert",
+        "claim": [
+          "subclass_of",
+          "鲸类",
+          "哺乳动物类"
+        ]
+      },
+      "fixture_count": 3
+    },
+    {
+      "id": "12-17",
+      "text": "小周有一辆自行车。",
+      "decision": "retain",
+      "review": "沿既有拥有读法：同一见证必须既被小周拥有又是自行车。两端可以不共享完整的车名单；单个见证的冲突可独立核问。",
+      "utterance": {
+        "act": "assert",
+        "claim": [
+          "exists.open",
+          "?w",
+          [
+            "owns",
+            "小周",
+            "?w"
+          ],
+          [
+            "instance_of",
+            "?w",
+            "oewn-02837983-n"
+          ]
+        ]
+      },
+      "fixture_count": 5
+    },
+    {
+      "id": "12-20",
+      "text": "他在她离开后也走了。",
+      "decision": "qualified",
+      "review": "两个实际发生的离开事件使用同一动作义项，分别绑定她/他并要求她先离开；两人同作“离开”保留此处的“也”。身份须事先指认。",
+      "utterance": {
+        "act": "assert",
+        "claim": [
+          "and",
+          [
+            "happens",
+            "她先前离开"
+          ],
+          [
+            "happens",
+            "他实际离开"
+          ],
+          [
+            "instance_of",
+            "她先前离开",
+            "oewn-02013448-v"
+          ],
+          [
+            "instance_of",
+            "他实际离开",
+            "oewn-02013448-v"
+          ],
+          [
+            "agent_of",
+            "她",
+            "她先前离开"
+          ],
+          [
+            "agent_of",
+            "他",
+            "他实际离开"
+          ],
+          [
+            "before",
+            "她先前离开",
+            "他实际离开"
+          ]
+        ]
+      },
+      "fixture_count": 6
+    }
+  ]
+}

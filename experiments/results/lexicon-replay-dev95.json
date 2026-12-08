@@ -1,0 +1,77 @@
+{
+  "version": "0.2.0.dev95",
+  "date": "2026-12-04",
+  "seed": null,
+  "model": "local AWLP reference engine",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "runs/language-dev95/verify_replay.py"
+  ],
+  "volume": {
+    "numerator": 18399,
+    "denominator": 69000,
+    "percent": 26.665217,
+    "reached_gates": [
+      10,
+      20
+    ],
+    "audited_gates": [
+      10,
+      20
+    ],
+    "pending_gates": []
+  },
+  "logic_quality_gate": {
+    "numerator": 120,
+    "denominator": 240,
+    "percent": 50.0,
+    "reached_gates": [
+      10,
+      20,
+      30,
+      40,
+      50
+    ],
+    "audited_gates": [
+      10,
+      20,
+      30,
+      40,
+      50
+    ],
+    "pending_gates": []
+  },
+  "previous_counts_preserved": {
+    "nouns": 15057,
+    "actions": 2767
+  },
+  "retained_checkpoints": [
+    10,
+    20
+  ],
+  "reproduced_evidence_evaluations": 90945,
+  "reproduced_sampled_wav_hashes": 40,
+  "editorial": {
+    "candidates": 397,
+    "accepted_by_shard": {
+      "mapped-everyday": 275,
+      "translated-actions": 90
+    },
+    "held": 32,
+    "editorial_holds": 32,
+    "targeted_context_utf8_bytes": 323585,
+    "old_catalog_pairs_checked": 1588,
+    "within_batch_close_pairs": 32,
+    "full_context_utf8_bytes": 3727819,
+    "byte_reduction_percent": 91.31972340931789
+  },
+  "compound_acoustic_reply_states": {
+    "matching-measurements-and-action": "true",
+    "swapped-reference-frames": "unknown",
+    "only-scheduled": "unknown",
+    "other-reading-supports-adjustment": "unknown",
+    "airspeed-measurement-refuted": "false",
+    "airspeed-measurement-disputed": "both"
+  }
+}

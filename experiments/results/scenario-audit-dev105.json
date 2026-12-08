@@ -1,0 +1,67 @@
+{
+  "version": "0.2.0.dev105",
+  "date": "2026-12-04",
+  "seed": null,
+  "model": "local AWLP reference engine",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "runs/language-dev105/verify_scenarios.py"
+  ],
+  "volume": {
+    "numerator": 20913,
+    "denominator": 69000,
+    "percent": 30.308696,
+    "reached_gates": [
+      10,
+      20,
+      30
+    ],
+    "audited_gates": [
+      10,
+      20,
+      30
+    ],
+    "pending_gates": []
+  },
+  "logic_quality_gate": {
+    "numerator": 221,
+    "denominator": 240,
+    "percent": 92.083333,
+    "reached_gates": [
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90
+    ],
+    "audited_gates": [
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90
+    ],
+    "pending_gates": []
+  },
+  "preserved_readings": 216,
+  "recordings": 80,
+  "canonical_packet_bytes": 17757,
+  "original_speed_seconds": 9968.64,
+  "examined_readings": 221,
+  "new_readings": 5,
+  "primary_evidence_trials": 1614,
+  "new_acoustic_replies": 40,
+  "actual_world_isolation_checks": 10,
+  "scope_refusals": 5,
+  "corpus_sha256": "894b49179e04033348b25b33c14fb091b3e8024f365bef9da3eb0a8a3e50909c",
+  "recording_report_sha256": "b8ac0a65f40c2f4290fbb2c584765b5db648ebdf4f2d69cfc957aa84c35dbc8d"
+}

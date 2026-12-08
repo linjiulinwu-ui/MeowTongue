@@ -1,0 +1,694 @@
+{
+  "version": "0.2.0.dev49",
+  "python": "3.13.7",
+  "platform": "Windows",
+  "carrier": "brief-meow",
+  "comparisons": [
+    {
+      "source": "open-session-dev47.json",
+      "case": "sensor",
+      "frames": 10,
+      "new_format_frames": 7,
+      "legacy_seconds": 392.04,
+      "compact_seconds": 333.96,
+      "rows": [
+        {
+          "direction": "request",
+          "id": 4053511229,
+          "kind": "logic.dialogue/1",
+          "legacy": {
+            "mode": 8,
+            "payload_bytes": 32,
+            "calls": 49,
+            "seconds": 32.34
+          },
+          "compact": {
+            "mode": 14,
+            "payload_bytes": 9,
+            "calls": 17,
+            "seconds": 11.22
+          }
+        },
+        {
+          "direction": "reply",
+          "id": 4053511230,
+          "kind": "ready",
+          "legacy": {
+            "mode": 8,
+            "payload_bytes": 32,
+            "calls": 49,
+            "seconds": 32.34
+          },
+          "compact": {
+            "mode": 14,
+            "payload_bytes": 9,
+            "calls": 17,
+            "seconds": 11.22
+          }
+        },
+        {
+          "direction": "request",
+          "id": 4053511231,
+          "kind": "logic.dialogue.define/1",
+          "legacy": {
+            "mode": 9,
+            "payload_bytes": 85,
+            "calls": 121,
+            "seconds": 79.86
+          },
+          "compact": {
+            "mode": 15,
+            "payload_bytes": 84,
+            "calls": 117,
+            "seconds": 77.22
+          }
+        },
+        {
+          "direction": "reply",
+          "id": 4053511232,
+          "kind": "defined",
+          "legacy": {
+            "mode": 8,
+            "payload_bytes": 31,
+            "calls": 49,
+            "seconds": 32.34
+          },
+          "compact": {
+            "mode": 14,
+            "payload_bytes": 29,
+            "calls": 45,
+            "seconds": 29.7
+          }
+        },
+        {
+          "direction": "request",
+          "id": 4053511233,
+          "kind": "logic.dialogue.ask-indexed/1",
+          "legacy": {
+            "mode": 8,
+            "payload_bytes": 49,
+            "calls": 73,
+            "seconds": 48.18
+          },
+          "compact": {
+            "mode": 14,
+            "payload_bytes": 45,
+            "calls": 65,
+            "seconds": 42.9
+          }
+        },
+        {
+          "direction": "reply",
+          "id": 4053511234,
+          "kind": "unknown",
+          "legacy": {
+            "mode": 10,
+            "payload_bytes": 42,
+            "calls": 61,
+            "seconds": 40.26
+          },
+          "compact": {
+            "mode": 10,
+            "payload_bytes": 42,
+            "calls": 61,
+            "seconds": 40.26
+          }
+        },
+        {
+          "direction": "request",
+          "id": 4053511235,
+          "kind": "logic.dialogue.supply/1",
+          "legacy": {
+            "mode": 8,
+            "payload_bytes": 43,
+            "calls": 65,
+            "seconds": 42.9
+          },
+          "compact": {
+            "mode": 8,
+            "payload_bytes": 43,
+            "calls": 65,
+            "seconds": 42.9
+          }
+        },
+        {
+          "direction": "reply",
+          "id": 4053511236,
+          "kind": "true",
+          "legacy": {
+            "mode": 8,
+            "payload_bytes": 54,
+            "calls": 77,
+            "seconds": 50.82
+          },
+          "compact": {
+            "mode": 8,
+            "payload_bytes": 54,
+            "calls": 77,
+            "seconds": 50.82
+          }
+        },
+        {
+          "direction": "request",
+          "id": 4053511237,
+          "kind": "close",
+          "legacy": {
+            "mode": 8,
+            "payload_bytes": 13,
+            "calls": 25,
+            "seconds": 16.5
+          },
+          "compact": {
+            "mode": 14,
+            "payload_bytes": 10,
+            "calls": 21,
+            "seconds": 13.86
+          }
+        },
+        {
+          "direction": "reply",
+          "id": 4053511238,
+          "kind": "closed",
+          "legacy": {
+            "mode": 8,
+            "payload_bytes": 13,
+            "calls": 25,
+            "seconds": 16.5
+          },
+          "compact": {
+            "mode": 14,
+            "payload_bytes": 10,
+            "calls": 21,
+            "seconds": 13.86
+          }
+        }
+      ]
+    },
+    {
+      "source": "open-session-dev47.json",
+      "case": "access",
+      "frames": 10,
+      "new_format_frames": 8,
+      "legacy_seconds": 341.88,
+      "compact_seconds": 281.16,
+      "rows": [
+        {
+          "direction": "request",
+          "id": 1371997911,
+          "kind": "logic.dialogue/1",
+          "legacy": {
+            "mode": 8,
+            "payload_bytes": 32,
+            "calls": 49,
+            "seconds": 32.34
+          },
+          "compact": {
+            "mode": 14,
+            "payload_bytes": 9,
+            "calls": 17,
+            "seconds": 11.22
+          }
+        },
+        {
+          "direction": "reply",
+          "id": 1371997912,
+          "kind": "ready",
+          "legacy": {
+            "mode": 8,
+            "payload_bytes": 32,
+            "calls": 49,
+            "seconds": 32.34
+          },
+          "compact": {
+            "mode": 14,
+            "payload_bytes": 9,
+            "calls": 17,
+            "seconds": 11.22
+          }
+        },
+        {
+          "direction": "request",
+          "id": 1371997913,
+          "kind": "logic.dialogue.define/1",
+          "legacy": {
+            "mode": 9,
+            "payload_bytes": 85,
+            "calls": 121,
+            "seconds": 79.86
+          },
+          "compact": {
+            "mode": 15,
+            "payload_bytes": 84,
+            "calls": 117,
+            "seconds": 77.22
+          }
+        },
+        {
+          "direction": "reply",
+          "id": 1371997914,
+          "kind": "defined",
+          "legacy": {
+            "mode": 8,
+            "payload_bytes": 31,
+            "calls": 49,
+            "seconds": 32.34
+          },
+          "compact": {
+            "mode": 14,
+            "payload_bytes": 29,
+            "calls": 45,
+            "seconds": 29.7
+          }
+        },
+        {
+          "direction": "request",
+          "id": 1371997915,
+          "kind": "logic.dialogue.ask-indexed/1",
+          "legacy": {
+            "mode": 8,
+            "payload_bytes": 49,
+            "calls": 73,
+            "seconds": 48.18
+          },
+          "compact": {
+            "mode": 14,
+            "payload_bytes": 45,
+            "calls": 65,
+            "seconds": 42.9
+          }
+        },
+        {
+          "direction": "reply",
+          "id": 1371997916,
+          "kind": "unknown",
+          "legacy": {
+            "mode": 10,
+            "payload_bytes": 27,
+            "calls": 41,
+            "seconds": 27.06
+          },
+          "compact": {
+            "mode": 10,
+            "payload_bytes": 27,
+            "calls": 41,
+            "seconds": 27.06
+          }
+        },
+        {
+          "direction": "request",
+          "id": 1371997917,
+          "kind": "logic.dialogue.supply/1",
+          "legacy": {
+            "mode": 8,
+            "payload_bytes": 27,
+            "calls": 41,
+            "seconds": 27.06
+          },
+          "compact": {
+            "mode": 14,
+            "payload_bytes": 24,
+            "calls": 37,
+            "seconds": 24.42
+          }
+        },
+        {
+          "direction": "reply",
+          "id": 1371997918,
+          "kind": "true",
+          "legacy": {
+            "mode": 10,
+            "payload_bytes": 28,
+            "calls": 45,
+            "seconds": 29.7
+          },
+          "compact": {
+            "mode": 10,
+            "payload_bytes": 28,
+            "calls": 45,
+            "seconds": 29.7
+          }
+        },
+        {
+          "direction": "request",
+          "id": 1371997919,
+          "kind": "close",
+          "legacy": {
+            "mode": 8,
+            "payload_bytes": 13,
+            "calls": 25,
+            "seconds": 16.5
+          },
+          "compact": {
+            "mode": 14,
+            "payload_bytes": 10,
+            "calls": 21,
+            "seconds": 13.86
+          }
+        },
+        {
+          "direction": "reply",
+          "id": 1371997920,
+          "kind": "closed",
+          "legacy": {
+            "mode": 8,
+            "payload_bytes": 13,
+            "calls": 25,
+            "seconds": 16.5
+          },
+          "compact": {
+            "mode": 14,
+            "payload_bytes": 10,
+            "calls": 21,
+            "seconds": 13.86
+          }
+        }
+      ]
+    },
+    {
+      "source": "open-draft-dev48.json",
+      "case": "seal",
+      "frames": 10,
+      "new_format_frames": 9,
+      "legacy_seconds": 307.56,
+      "compact_seconds": 238.92,
+      "rows": [
+        {
+          "direction": "request",
+          "id": 2529666915,
+          "kind": "logic.dialogue/1",
+          "legacy": {
+            "mode": 8,
+            "payload_bytes": 32,
+            "calls": 49,
+            "seconds": 32.34
+          },
+          "compact": {
+            "mode": 14,
+            "payload_bytes": 9,
+            "calls": 17,
+            "seconds": 11.22
+          }
+        },
+        {
+          "direction": "reply",
+          "id": 2529666916,
+          "kind": "ready",
+          "legacy": {
+            "mode": 8,
+            "payload_bytes": 32,
+            "calls": 49,
+            "seconds": 32.34
+          },
+          "compact": {
+            "mode": 14,
+            "payload_bytes": 9,
+            "calls": 17,
+            "seconds": 11.22
+          }
+        },
+        {
+          "direction": "request",
+          "id": 2529666917,
+          "kind": "logic.dialogue.define/1",
+          "legacy": {
+            "mode": 8,
+            "payload_bytes": 65,
+            "calls": 93,
+            "seconds": 61.38
+          },
+          "compact": {
+            "mode": 14,
+            "payload_bytes": 58,
+            "calls": 85,
+            "seconds": 56.1
+          }
+        },
+        {
+          "direction": "reply",
+          "id": 2529666918,
+          "kind": "defined",
+          "legacy": {
+            "mode": 8,
+            "payload_bytes": 31,
+            "calls": 49,
+            "seconds": 32.34
+          },
+          "compact": {
+            "mode": 14,
+            "payload_bytes": 29,
+            "calls": 45,
+            "seconds": 29.7
+          }
+        },
+        {
+          "direction": "request",
+          "id": 2529666919,
+          "kind": "logic.dialogue.ask-indexed/1",
+          "legacy": {
+            "mode": 8,
+            "payload_bytes": 28,
+            "calls": 45,
+            "seconds": 29.7
+          },
+          "compact": {
+            "mode": 14,
+            "payload_bytes": 24,
+            "calls": 37,
+            "seconds": 24.42
+          }
+        },
+        {
+          "direction": "reply",
+          "id": 2529666920,
+          "kind": "unknown",
+          "legacy": {
+            "mode": 10,
+            "payload_bytes": 25,
+            "calls": 41,
+            "seconds": 27.06
+          },
+          "compact": {
+            "mode": 14,
+            "payload_bytes": 23,
+            "calls": 37,
+            "seconds": 24.42
+          }
+        },
+        {
+          "direction": "request",
+          "id": 2529666921,
+          "kind": "logic.dialogue.supply/1",
+          "legacy": {
+            "mode": 8,
+            "payload_bytes": 25,
+            "calls": 41,
+            "seconds": 27.06
+          },
+          "compact": {
+            "mode": 14,
+            "payload_bytes": 19,
+            "calls": 33,
+            "seconds": 21.78
+          }
+        },
+        {
+          "direction": "reply",
+          "id": 2529666922,
+          "kind": "true",
+          "legacy": {
+            "mode": 10,
+            "payload_bytes": 33,
+            "calls": 49,
+            "seconds": 32.34
+          },
+          "compact": {
+            "mode": 10,
+            "payload_bytes": 33,
+            "calls": 49,
+            "seconds": 32.34
+          }
+        },
+        {
+          "direction": "request",
+          "id": 2529666923,
+          "kind": "close",
+          "legacy": {
+            "mode": 8,
+            "payload_bytes": 13,
+            "calls": 25,
+            "seconds": 16.5
+          },
+          "compact": {
+            "mode": 14,
+            "payload_bytes": 10,
+            "calls": 21,
+            "seconds": 13.86
+          }
+        },
+        {
+          "direction": "reply",
+          "id": 2529666924,
+          "kind": "closed",
+          "legacy": {
+            "mode": 8,
+            "payload_bytes": 13,
+            "calls": 25,
+            "seconds": 16.5
+          },
+          "compact": {
+            "mode": 14,
+            "payload_bytes": 10,
+            "calls": 21,
+            "seconds": 13.86
+          }
+        }
+      ]
+    },
+    {
+      "source": "open-draft-dev48.json",
+      "case": "prints",
+      "frames": 8,
+      "new_format_frames": 7,
+      "legacy_seconds": 303.6,
+      "compact_seconds": 232.32,
+      "rows": [
+        {
+          "direction": "request",
+          "id": 3317748766,
+          "kind": "logic.dialogue/2",
+          "legacy": {
+            "mode": 8,
+            "payload_bytes": 59,
+            "calls": 85,
+            "seconds": 56.1
+          },
+          "compact": {
+            "mode": 14,
+            "payload_bytes": 36,
+            "calls": 53,
+            "seconds": 34.98
+          }
+        },
+        {
+          "direction": "reply",
+          "id": 3317748767,
+          "kind": "ready",
+          "legacy": {
+            "mode": 8,
+            "payload_bytes": 59,
+            "calls": 85,
+            "seconds": 56.1
+          },
+          "compact": {
+            "mode": 14,
+            "payload_bytes": 36,
+            "calls": 53,
+            "seconds": 34.98
+          }
+        },
+        {
+          "direction": "request",
+          "id": 3317748768,
+          "kind": "logic.dialogue.ask/1",
+          "legacy": {
+            "mode": 8,
+            "payload_bytes": 54,
+            "calls": 77,
+            "seconds": 50.82
+          },
+          "compact": {
+            "mode": 14,
+            "payload_bytes": 43,
+            "calls": 65,
+            "seconds": 42.9
+          }
+        },
+        {
+          "direction": "reply",
+          "id": 3317748769,
+          "kind": "unknown",
+          "legacy": {
+            "mode": 10,
+            "payload_bytes": 34,
+            "calls": 53,
+            "seconds": 34.98
+          },
+          "compact": {
+            "mode": 14,
+            "payload_bytes": 26,
+            "calls": 41,
+            "seconds": 27.06
+          }
+        },
+        {
+          "direction": "request",
+          "id": 3317748770,
+          "kind": "logic.dialogue.supply/1",
+          "legacy": {
+            "mode": 8,
+            "payload_bytes": 33,
+            "calls": 49,
+            "seconds": 32.34
+          },
+          "compact": {
+            "mode": 14,
+            "payload_bytes": 22,
+            "calls": 37,
+            "seconds": 24.42
+          }
+        },
+        {
+          "direction": "reply",
+          "id": 3317748771,
+          "kind": "true",
+          "legacy": {
+            "mode": 10,
+            "payload_bytes": 40,
+            "calls": 61,
+            "seconds": 40.26
+          },
+          "compact": {
+            "mode": 10,
+            "payload_bytes": 40,
+            "calls": 61,
+            "seconds": 40.26
+          }
+        },
+        {
+          "direction": "request",
+          "id": 3317748772,
+          "kind": "close",
+          "legacy": {
+            "mode": 8,
+            "payload_bytes": 13,
+            "calls": 25,
+            "seconds": 16.5
+          },
+          "compact": {
+            "mode": 14,
+            "payload_bytes": 10,
+            "calls": 21,
+            "seconds": 13.86
+          }
+        },
+        {
+          "direction": "reply",
+          "id": 3317748773,
+          "kind": "closed",
+          "legacy": {
+            "mode": 8,
+            "payload_bytes": 13,
+            "calls": 25,
+            "seconds": 16.5
+          },
+          "compact": {
+            "mode": 14,
+            "payload_bytes": 10,
+            "calls": 21,
+            "seconds": 13.86
+          }
+        }
+      ]
+    }
+  ]
+}

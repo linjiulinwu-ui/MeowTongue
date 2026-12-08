@@ -1,0 +1,750 @@
+{
+  "environment": {
+    "python": "3.13.7",
+    "system": "Windows",
+    "numpy": "2.2.6"
+  },
+  "channel": {
+    "codec": "G.711 mu-law",
+    "sample_rate": 8000,
+    "band_hz": [
+      300,
+      3400
+    ],
+    "uneven_chunk_samples": [
+      1913,
+      317,
+      2048,
+      863
+    ]
+  },
+  "frames": [
+    {
+      "carrier": "short-meow",
+      "message": {
+        "version": 1,
+        "id": 3922846751,
+        "kind": "data",
+        "fields": {
+          "media": "text/plain; charset=utf-8",
+          "content": "不下雨就等我。"
+        }
+      }
+    },
+    {
+      "carrier": "natural-meow",
+      "message": {
+        "version": 1,
+        "id": 3922846753,
+        "kind": "data",
+        "fields": {
+          "media": "text/plain; charset=utf-8",
+          "content": "收到。等門磁為 open 再進去。🐈\r\nTime 17:35.",
+          "context": 3922846751
+        }
+      }
+    },
+    {
+      "carrier": "natural-meow",
+      "message": {
+        "version": 1,
+        "id": 430,
+        "kind": "request",
+        "fields": {
+          "action": "logic.perform/1",
+          "value": {
+            "do": "room.reserve/1",
+            "args": {
+              "room": "studio",
+              "hour": 17
+            },
+            "when": [
+              "and",
+              [
+                "quiet",
+                "studio"
+              ],
+              [
+                "not",
+                [
+                  "occupied",
+                  "studio"
+                ]
+              ]
+            ]
+          }
+        }
+      }
+    },
+    {
+      "carrier": "protected-meow",
+      "message": {
+        "version": 1,
+        "id": 3922846752,
+        "kind": "data",
+        "fields": {
+          "media": "text/plain; charset=utf-8",
+          "content": "Meet Zoë at gate 27."
+        }
+      }
+    }
+  ],
+  "fixed_clock": [
+    {
+      "snr_db": 10,
+      "seed": 391,
+      "clock_ppm": 120,
+      "input_seconds": 379.2,
+      "processing_seconds": 4.2174,
+      "peak_retained_bytes": 157436,
+      "exact_before_eof": 2,
+      "decoded_ids": [
+        3922846751,
+        3922846752
+      ],
+      "time_ranges": [
+        [
+          0.645,
+          22.475
+        ],
+        [
+          342.945,
+          377.755
+        ]
+      ]
+    },
+    {
+      "snr_db": 10,
+      "seed": 815,
+      "clock_ppm": -120,
+      "input_seconds": 379.291,
+      "processing_seconds": 4.1979,
+      "peak_retained_bytes": 157436,
+      "exact_before_eof": 2,
+      "decoded_ids": [
+        3922846751,
+        3922846752
+      ],
+      "time_ranges": [
+        [
+          0.645,
+          22.475
+        ],
+        [
+          343.025,
+          377.835
+        ]
+      ]
+    },
+    {
+      "snr_db": 16,
+      "seed": 391,
+      "clock_ppm": 120,
+      "input_seconds": 379.2,
+      "processing_seconds": 4.2114,
+      "peak_retained_bytes": 157436,
+      "exact_before_eof": 4,
+      "decoded_ids": [
+        3922846751,
+        3922846753,
+        430,
+        3922846752
+      ],
+      "time_ranges": [
+        [
+          0.645,
+          22.475
+        ],
+        [
+          22.925,
+          176.185
+        ],
+        [
+          176.615,
+          342.515
+        ],
+        [
+          342.945,
+          377.755
+        ]
+      ]
+    },
+    {
+      "snr_db": 16,
+      "seed": 815,
+      "clock_ppm": -120,
+      "input_seconds": 379.291,
+      "processing_seconds": 4.2157,
+      "peak_retained_bytes": 157436,
+      "exact_before_eof": 2,
+      "decoded_ids": [
+        3922846751,
+        3922846752
+      ],
+      "time_ranges": [
+        [
+          0.645,
+          22.475
+        ],
+        [
+          343.025,
+          377.835
+        ]
+      ]
+    }
+  ],
+  "clock_candidates": [
+    {
+      "snr_db": 10,
+      "seed": 391,
+      "clock_ppm": 120,
+      "input_seconds": 379.2,
+      "processing_seconds": 14.7188,
+      "peak_retained_bytes": 157436,
+      "exact_before_eof": 4,
+      "decoded_ids": [
+        3922846751,
+        3922846753,
+        430,
+        3922846752
+      ],
+      "time_ranges": [
+        [
+          0.645,
+          22.475
+        ],
+        [
+          22.925,
+          176.17
+        ],
+        [
+          176.615,
+          342.498
+        ],
+        [
+          342.945,
+          377.755
+        ]
+      ]
+    },
+    {
+      "snr_db": 10,
+      "seed": 815,
+      "clock_ppm": -120,
+      "input_seconds": 379.291,
+      "processing_seconds": 13.4559,
+      "peak_retained_bytes": 157436,
+      "exact_before_eof": 4,
+      "decoded_ids": [
+        3922846751,
+        3922846753,
+        430,
+        3922846752
+      ],
+      "time_ranges": [
+        [
+          0.645,
+          22.475
+        ],
+        [
+          22.925,
+          176.2
+        ],
+        [
+          176.655,
+          342.572
+        ],
+        [
+          343.025,
+          377.835
+        ]
+      ]
+    },
+    {
+      "snr_db": 16,
+      "seed": 391,
+      "clock_ppm": 120,
+      "input_seconds": 379.2,
+      "processing_seconds": 14.0159,
+      "peak_retained_bytes": 157436,
+      "exact_before_eof": 4,
+      "decoded_ids": [
+        3922846751,
+        3922846753,
+        430,
+        3922846752
+      ],
+      "time_ranges": [
+        [
+          0.645,
+          22.475
+        ],
+        [
+          22.925,
+          176.185
+        ],
+        [
+          176.615,
+          342.515
+        ],
+        [
+          342.945,
+          377.755
+        ]
+      ]
+    },
+    {
+      "snr_db": 16,
+      "seed": 815,
+      "clock_ppm": -120,
+      "input_seconds": 379.291,
+      "processing_seconds": 16.2743,
+      "peak_retained_bytes": 157436,
+      "exact_before_eof": 4,
+      "decoded_ids": [
+        3922846751,
+        3922846753,
+        430,
+        3922846752
+      ],
+      "time_ranges": [
+        [
+          0.645,
+          22.475
+        ],
+        [
+          22.925,
+          176.2
+        ],
+        [
+          176.655,
+          342.572
+        ],
+        [
+          343.025,
+          377.835
+        ]
+      ]
+    }
+  ],
+  "independent_pipe": {
+    "capture_sha256": "d77fc55dbac34fb50b9f461afe2194f8c1861db757901e9b85e8668d5b3d3614",
+    "decoded_before_eof": 4,
+    "elapsed_seconds": 21.88,
+    "output": [
+      {
+        "start_seconds": 0.645,
+        "end_seconds": 22.475,
+        "carrier": "short-meow",
+        "message": {
+          "version": 1,
+          "id": 3922846751,
+          "kind": "data",
+          "fields": {
+            "media": "text/plain; charset=utf-8",
+            "content": "不下雨就等我。"
+          }
+        }
+      },
+      {
+        "start_seconds": 22.925,
+        "end_seconds": 176.16966666666667,
+        "carrier": "natural-meow",
+        "message": {
+          "version": 1,
+          "id": 3922846753,
+          "kind": "data",
+          "fields": {
+            "media": "text/plain; charset=utf-8",
+            "content": "收到。等門磁為 open 再進去。🐈\r\nTime 17:35.",
+            "context": 3922846751
+          }
+        }
+      },
+      {
+        "start_seconds": 176.615,
+        "end_seconds": 342.4984166666667,
+        "carrier": "natural-meow",
+        "message": {
+          "version": 1,
+          "id": 430,
+          "kind": "request",
+          "fields": {
+            "action": "logic.perform/1",
+            "value": {
+              "do": "room.reserve/1",
+              "args": {
+                "hour": 17,
+                "room": "studio"
+              },
+              "when": [
+                "and",
+                [
+                  "quiet",
+                  "studio"
+                ],
+                [
+                  "not",
+                  [
+                    "occupied",
+                    "studio"
+                  ]
+                ]
+              ]
+            }
+          }
+        }
+      },
+      {
+        "start_seconds": 342.945,
+        "end_seconds": 377.755,
+        "carrier": "protected-meow",
+        "message": {
+          "version": 1,
+          "id": 3922846752,
+          "kind": "data",
+          "fields": {
+            "media": "text/plain; charset=utf-8",
+            "content": "Meet Zoë at gate 27."
+          }
+        }
+      }
+    ]
+  },
+  "bidirectional_pipes": [
+    {
+      "transport": "PCM16LE pipes",
+      "word_ids": true,
+      "tx_clock_ppm": -160,
+      "states": [
+        "ready",
+        "unknown",
+        "false",
+        "closed"
+      ],
+      "turns": [
+        {
+          "sent": {
+            "version": 1,
+            "id": 2208546391,
+            "kind": "hello",
+            "fields": {
+              "sender": "A",
+              "versions": [
+                1
+              ],
+              "action": "logic.dialogue/1",
+              "x-awlp-lexicon": "caacca3048ea884dff4054b36fffd64e"
+            }
+          },
+          "reply": {
+            "version": 1,
+            "id": 507859493,
+            "kind": "ack",
+            "fields": {
+              "context": 2208546391,
+              "x-awlp-session": 2208546391,
+              "state": "ready",
+              "x-awlp-lexicon": "caacca3048ea884dff4054b36fffd64e"
+            }
+          },
+          "carrier": "natural-meow",
+          "erased_slots": 0,
+          "before_eof": true
+        },
+        {
+          "sent": {
+            "version": 1,
+            "id": 1634703550,
+            "kind": "request",
+            "fields": {
+              "context": 507859493,
+              "x-awlp-session": 2208546391,
+              "action": "logic.dialogue.ask/1",
+              "value": {
+                "ask": [
+                  "and",
+                  [
+                    "reachable",
+                    "hub",
+                    "lab"
+                  ],
+                  [
+                    "authorized",
+                    "lab"
+                  ],
+                  [
+                    "not",
+                    [
+                      "closed",
+                      "lab"
+                    ]
+                  ]
+                ]
+              }
+            }
+          },
+          "reply": {
+            "version": 1,
+            "id": 3823137582,
+            "kind": "ack",
+            "fields": {
+              "context": 1634703550,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "authorized",
+                    "lab"
+                  ]
+                ]
+              },
+              "x-awlp-session": 2208546391
+            }
+          },
+          "carrier": "natural-meow",
+          "erased_slots": 0,
+          "before_eof": true
+        },
+        {
+          "sent": {
+            "version": 1,
+            "id": 299563569,
+            "kind": "request",
+            "fields": {
+              "context": 3823137582,
+              "x-awlp-session": 2208546391,
+              "action": "logic.dialogue.supply/1",
+              "value": [
+                [
+                  "not",
+                  [
+                    "authorized",
+                    "lab"
+                  ]
+                ]
+              ]
+            }
+          },
+          "reply": {
+            "version": 1,
+            "id": 1170154605,
+            "kind": "ack",
+            "fields": {
+              "context": 299563569,
+              "state": "false",
+              "value": {
+                "state": "false",
+                "refute": [
+                  "premise:0"
+                ]
+              },
+              "x-awlp-session": 2208546391
+            }
+          },
+          "carrier": "protected-meow",
+          "erased_slots": 6,
+          "before_eof": true
+        },
+        {
+          "sent": {
+            "version": 1,
+            "id": 3978649575,
+            "kind": "close",
+            "fields": {
+              "context": 1170154605,
+              "x-awlp-session": 2208546391
+            }
+          },
+          "reply": {
+            "version": 1,
+            "id": 1930374094,
+            "kind": "ack",
+            "fields": {
+              "context": 3978649575,
+              "x-awlp-session": 2208546391,
+              "state": "closed"
+            }
+          },
+          "carrier": "natural-meow",
+          "erased_slots": 0,
+          "before_eof": true
+        }
+      ],
+      "wall_seconds": 21.149,
+      "audio_seconds": {
+        "a": 257.83095833333334,
+        "b": 229.15
+      }
+    },
+    {
+      "transport": "PCM16LE pipes",
+      "word_ids": true,
+      "tx_clock_ppm": 140,
+      "states": [
+        "ready",
+        "unknown",
+        "true",
+        "closed"
+      ],
+      "turns": [
+        {
+          "sent": {
+            "version": 1,
+            "id": 1336908341,
+            "kind": "hello",
+            "fields": {
+              "sender": "A",
+              "versions": [
+                1
+              ],
+              "action": "logic.dialogue/1",
+              "x-awlp-lexicon": "caacca3048ea884dff4054b36fffd64e"
+            }
+          },
+          "reply": {
+            "version": 1,
+            "id": 243507701,
+            "kind": "ack",
+            "fields": {
+              "context": 1336908341,
+              "x-awlp-session": 1336908341,
+              "state": "ready",
+              "x-awlp-lexicon": "caacca3048ea884dff4054b36fffd64e"
+            }
+          },
+          "carrier": "natural-meow",
+          "erased_slots": 0,
+          "before_eof": true
+        },
+        {
+          "sent": {
+            "version": 1,
+            "id": 3492247667,
+            "kind": "request",
+            "fields": {
+              "context": 243507701,
+              "x-awlp-session": 1336908341,
+              "action": "logic.dialogue.ask/1",
+              "value": {
+                "ask": [
+                  "and",
+                  [
+                    "reachable",
+                    "hub",
+                    "lab"
+                  ],
+                  [
+                    "authorized",
+                    "lab"
+                  ],
+                  [
+                    "not",
+                    [
+                      "closed",
+                      "lab"
+                    ]
+                  ]
+                ]
+              }
+            }
+          },
+          "reply": {
+            "version": 1,
+            "id": 836902526,
+            "kind": "ack",
+            "fields": {
+              "context": 3492247667,
+              "state": "unknown",
+              "value": {
+                "state": "unknown",
+                "need": [
+                  [
+                    "authorized",
+                    "lab"
+                  ]
+                ]
+              },
+              "x-awlp-session": 1336908341
+            }
+          },
+          "carrier": "natural-meow",
+          "erased_slots": 0,
+          "before_eof": true
+        },
+        {
+          "sent": {
+            "version": 1,
+            "id": 2758848416,
+            "kind": "request",
+            "fields": {
+              "context": 836902526,
+              "x-awlp-session": 1336908341,
+              "action": "logic.dialogue.supply/1",
+              "value": [
+                [
+                  "authorized",
+                  "lab"
+                ]
+              ]
+            }
+          },
+          "reply": {
+            "version": 1,
+            "id": 308438451,
+            "kind": "ack",
+            "fields": {
+              "context": 2758848416,
+              "state": "true",
+              "value": {
+                "state": "true",
+                "support": [
+                  "f1",
+                  "f2",
+                  "f3",
+                  "premise:0",
+                  "r1",
+                  "r2"
+                ]
+              },
+              "x-awlp-session": 1336908341
+            }
+          },
+          "carrier": "protected-meow",
+          "erased_slots": 6,
+          "before_eof": true
+        },
+        {
+          "sent": {
+            "version": 1,
+            "id": 564724858,
+            "kind": "close",
+            "fields": {
+              "context": 308438451,
+              "x-awlp-session": 1336908341
+            }
+          },
+          "reply": {
+            "version": 1,
+            "id": 3993511563,
+            "kind": "ack",
+            "fields": {
+              "context": 564724858,
+              "x-awlp-session": 1336908341,
+              "state": "closed"
+            }
+          },
+          "carrier": "natural-meow",
+          "erased_slots": 0,
+          "before_eof": true
+        }
+      ],
+      "wall_seconds": 21.375,
+      "audio_seconds": {
+        "a": 255.39433333333332,
+        "b": 231.51
+      }
+    }
+  ]
+}

@@ -1,0 +1,466 @@
+{
+  "version": "0.2.0.dev42",
+  "python": "3.13.7",
+  "platform": "Windows",
+  "ffmpeg": "ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+  "seed": 42042,
+  "conditions": {
+    "band_hz": [
+      300,
+      3400
+    ],
+    "snr_db": 20,
+    "padding_samples": [
+      8723,
+      6000
+    ],
+    "opus_bitrates": [
+      8000,
+      12000
+    ]
+  },
+  "durations": [
+    {
+      "case": "text",
+      "carrier": "rhythmic-meow",
+      "seconds": 65.28,
+      "calls": 57
+    },
+    {
+      "case": "text",
+      "carrier": "brief-meow",
+      "seconds": 37.62,
+      "calls": 57
+    },
+    {
+      "case": "ownership",
+      "carrier": "rhythmic-meow",
+      "seconds": 41.26,
+      "calls": 37
+    },
+    {
+      "case": "ownership",
+      "carrier": "brief-meow",
+      "seconds": 24.42,
+      "calls": 37
+    },
+    {
+      "case": "bindings",
+      "carrier": "rhythmic-meow",
+      "seconds": 40.27,
+      "calls": 37
+    },
+    {
+      "case": "bindings",
+      "carrier": "brief-meow",
+      "seconds": 24.42,
+      "calls": 37
+    },
+    {
+      "case": "missing-evidence",
+      "carrier": "rhythmic-meow",
+      "seconds": 40.07,
+      "calls": 37
+    },
+    {
+      "case": "missing-evidence",
+      "carrier": "brief-meow",
+      "seconds": 24.42,
+      "calls": 37
+    },
+    {
+      "case": "conflict",
+      "carrier": "rhythmic-meow",
+      "seconds": 68.9,
+      "calls": 65
+    },
+    {
+      "case": "conflict",
+      "carrier": "brief-meow",
+      "seconds": 42.9,
+      "calls": 65
+    },
+    {
+      "case": "dialogue-open",
+      "carrier": "rhythmic-meow",
+      "seconds": 31.76,
+      "calls": 29
+    },
+    {
+      "case": "dialogue-open",
+      "carrier": "brief-meow",
+      "seconds": 19.14,
+      "calls": 29
+    }
+  ],
+  "trials": [
+    {
+      "case": "text",
+      "carrier": "rhythmic-meow",
+      "condition": "clean",
+      "direct": true,
+      "scan": true,
+      "live": true
+    },
+    {
+      "case": "text",
+      "carrier": "rhythmic-meow",
+      "condition": "band-noise",
+      "direct": true,
+      "scan": true
+    },
+    {
+      "case": "text",
+      "carrier": "rhythmic-meow",
+      "condition": "opus8k",
+      "direct": true,
+      "scan": true,
+      "live": true
+    },
+    {
+      "case": "text",
+      "carrier": "rhythmic-meow",
+      "condition": "opus12k",
+      "direct": true,
+      "scan": true
+    },
+    {
+      "case": "text",
+      "carrier": "brief-meow",
+      "condition": "clean",
+      "direct": true,
+      "scan": true,
+      "live": true
+    },
+    {
+      "case": "text",
+      "carrier": "brief-meow",
+      "condition": "band-noise",
+      "direct": true,
+      "scan": true
+    },
+    {
+      "case": "text",
+      "carrier": "brief-meow",
+      "condition": "opus8k",
+      "direct": true,
+      "scan": true,
+      "live": true
+    },
+    {
+      "case": "text",
+      "carrier": "brief-meow",
+      "condition": "opus12k",
+      "direct": true,
+      "scan": true
+    },
+    {
+      "case": "ownership",
+      "carrier": "rhythmic-meow",
+      "condition": "clean",
+      "direct": true,
+      "scan": true,
+      "live": true
+    },
+    {
+      "case": "ownership",
+      "carrier": "rhythmic-meow",
+      "condition": "band-noise",
+      "direct": true,
+      "scan": true
+    },
+    {
+      "case": "ownership",
+      "carrier": "rhythmic-meow",
+      "condition": "opus8k",
+      "direct": true,
+      "scan": true,
+      "live": true
+    },
+    {
+      "case": "ownership",
+      "carrier": "rhythmic-meow",
+      "condition": "opus12k",
+      "direct": true,
+      "scan": true
+    },
+    {
+      "case": "ownership",
+      "carrier": "brief-meow",
+      "condition": "clean",
+      "direct": true,
+      "scan": true,
+      "live": true
+    },
+    {
+      "case": "ownership",
+      "carrier": "brief-meow",
+      "condition": "band-noise",
+      "direct": true,
+      "scan": true
+    },
+    {
+      "case": "ownership",
+      "carrier": "brief-meow",
+      "condition": "opus8k",
+      "direct": true,
+      "scan": true,
+      "live": true
+    },
+    {
+      "case": "ownership",
+      "carrier": "brief-meow",
+      "condition": "opus12k",
+      "direct": true,
+      "scan": true
+    },
+    {
+      "case": "bindings",
+      "carrier": "rhythmic-meow",
+      "condition": "clean",
+      "direct": true,
+      "scan": true,
+      "live": true
+    },
+    {
+      "case": "bindings",
+      "carrier": "rhythmic-meow",
+      "condition": "band-noise",
+      "direct": true,
+      "scan": true
+    },
+    {
+      "case": "bindings",
+      "carrier": "rhythmic-meow",
+      "condition": "opus8k",
+      "direct": true,
+      "scan": true,
+      "live": true
+    },
+    {
+      "case": "bindings",
+      "carrier": "rhythmic-meow",
+      "condition": "opus12k",
+      "direct": true,
+      "scan": true
+    },
+    {
+      "case": "bindings",
+      "carrier": "brief-meow",
+      "condition": "clean",
+      "direct": true,
+      "scan": true,
+      "live": true
+    },
+    {
+      "case": "bindings",
+      "carrier": "brief-meow",
+      "condition": "band-noise",
+      "direct": true,
+      "scan": true
+    },
+    {
+      "case": "bindings",
+      "carrier": "brief-meow",
+      "condition": "opus8k",
+      "direct": true,
+      "scan": true,
+      "live": true
+    },
+    {
+      "case": "bindings",
+      "carrier": "brief-meow",
+      "condition": "opus12k",
+      "direct": true,
+      "scan": true
+    },
+    {
+      "case": "missing-evidence",
+      "carrier": "rhythmic-meow",
+      "condition": "clean",
+      "direct": true,
+      "scan": true,
+      "live": true
+    },
+    {
+      "case": "missing-evidence",
+      "carrier": "rhythmic-meow",
+      "condition": "band-noise",
+      "direct": true,
+      "scan": true
+    },
+    {
+      "case": "missing-evidence",
+      "carrier": "rhythmic-meow",
+      "condition": "opus8k",
+      "direct": true,
+      "scan": true,
+      "live": true
+    },
+    {
+      "case": "missing-evidence",
+      "carrier": "rhythmic-meow",
+      "condition": "opus12k",
+      "direct": true,
+      "scan": true
+    },
+    {
+      "case": "missing-evidence",
+      "carrier": "brief-meow",
+      "condition": "clean",
+      "direct": true,
+      "scan": true,
+      "live": true
+    },
+    {
+      "case": "missing-evidence",
+      "carrier": "brief-meow",
+      "condition": "band-noise",
+      "direct": true,
+      "scan": true
+    },
+    {
+      "case": "missing-evidence",
+      "carrier": "brief-meow",
+      "condition": "opus8k",
+      "direct": true,
+      "scan": true,
+      "live": true
+    },
+    {
+      "case": "missing-evidence",
+      "carrier": "brief-meow",
+      "condition": "opus12k",
+      "direct": true,
+      "scan": true
+    },
+    {
+      "case": "conflict",
+      "carrier": "rhythmic-meow",
+      "condition": "clean",
+      "direct": true,
+      "scan": true,
+      "live": true
+    },
+    {
+      "case": "conflict",
+      "carrier": "rhythmic-meow",
+      "condition": "band-noise",
+      "direct": true,
+      "scan": true
+    },
+    {
+      "case": "conflict",
+      "carrier": "rhythmic-meow",
+      "condition": "opus8k",
+      "direct": true,
+      "scan": true,
+      "live": true
+    },
+    {
+      "case": "conflict",
+      "carrier": "rhythmic-meow",
+      "condition": "opus12k",
+      "direct": true,
+      "scan": true
+    },
+    {
+      "case": "conflict",
+      "carrier": "brief-meow",
+      "condition": "clean",
+      "direct": true,
+      "scan": true,
+      "live": true
+    },
+    {
+      "case": "conflict",
+      "carrier": "brief-meow",
+      "condition": "band-noise",
+      "direct": true,
+      "scan": true
+    },
+    {
+      "case": "conflict",
+      "carrier": "brief-meow",
+      "condition": "opus8k",
+      "direct": true,
+      "scan": true,
+      "live": true
+    },
+    {
+      "case": "conflict",
+      "carrier": "brief-meow",
+      "condition": "opus12k",
+      "direct": true,
+      "scan": true
+    },
+    {
+      "case": "dialogue-open",
+      "carrier": "rhythmic-meow",
+      "condition": "clean",
+      "direct": true,
+      "scan": true,
+      "live": true
+    },
+    {
+      "case": "dialogue-open",
+      "carrier": "rhythmic-meow",
+      "condition": "band-noise",
+      "direct": true,
+      "scan": true
+    },
+    {
+      "case": "dialogue-open",
+      "carrier": "rhythmic-meow",
+      "condition": "opus8k",
+      "direct": true,
+      "scan": true,
+      "live": true
+    },
+    {
+      "case": "dialogue-open",
+      "carrier": "rhythmic-meow",
+      "condition": "opus12k",
+      "direct": true,
+      "scan": true
+    },
+    {
+      "case": "dialogue-open",
+      "carrier": "brief-meow",
+      "condition": "clean",
+      "direct": true,
+      "scan": true,
+      "live": true
+    },
+    {
+      "case": "dialogue-open",
+      "carrier": "brief-meow",
+      "condition": "band-noise",
+      "direct": true,
+      "scan": true
+    },
+    {
+      "case": "dialogue-open",
+      "carrier": "brief-meow",
+      "condition": "opus8k",
+      "direct": true,
+      "scan": true,
+      "live": true
+    },
+    {
+      "case": "dialogue-open",
+      "carrier": "brief-meow",
+      "condition": "opus12k",
+      "direct": true,
+      "scan": true
+    }
+  ],
+  "symbol_trial": {
+    "items": 64,
+    "bitrate": 8000,
+    "known_alignment_at_source": true,
+    "correct": 64,
+    "rejected": 0,
+    "wrong": 0
+  }
+}

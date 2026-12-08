@@ -1,0 +1,60 @@
+{
+  "version": "0.2.0.dev108",
+  "date": "2026-12-04",
+  "seed": null,
+  "model": "deterministic translation-review preparation",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "experiments/translation_review.py",
+    "prepare",
+    "runs/language-dev107/next-translations.jsonl",
+    "--baseline",
+    "dev108",
+    "--resume-stage",
+    "experiments/results/editorial-staging-dev108.json",
+    "--out",
+    "runs/language-dev108/next",
+    "--report",
+    "experiments/results/translation-review-next-dev108.json",
+    "--tokenizer",
+    "C:/Users/Administrator/.cache/huggingface\\hub\\models--ResembleAI--chatterbox\\snapshots\\5bb1f6ee58e50c3b8d408bc82a6d3740c2db6e18\\tokenizer.json",
+    "--packet-size",
+    "36",
+    "--max-input-tokens",
+    "1800"
+  ],
+  "source_sha256": "55b6210266f7e01f41cb75b36cfe30c1b053b4c998406260d7856b0265f1ff9a",
+  "not_queued_from_baseline_or_holds": 1010,
+  "staged_holds": 310,
+  "not_queued_from_previous_replies": 0,
+  "queued": 5890,
+  "review_limit_per_packet": 36,
+  "proxy_input_token_cap": 1800,
+  "admitted_fixed_entries": 0,
+  "evidence_round_trip_equal": true,
+  "variants": {
+    "source_json": {
+      "requests": 258,
+      "utf8_bytes": 1711648,
+      "input_tokens": 1115005,
+      "largest_request_tokens": 6719
+    },
+    "compact_inline_parents": {
+      "requests": 258,
+      "utf8_bytes": 966198,
+      "input_tokens": 511173,
+      "largest_request_tokens": 3136
+    },
+    "shared_parents": {
+      "requests": 258,
+      "utf8_bytes": 814105,
+      "input_tokens": 446480,
+      "largest_request_tokens": 1800
+    }
+  },
+  "proxy_tokenizer": {
+    "name": "tokenizer.json",
+    "sha256": "d71e3a44eabb1784df9a68e9f95b251ecbf1a7af6a9f50835856b2ca9d8c14a5"
+  }
+}

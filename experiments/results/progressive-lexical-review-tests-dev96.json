@@ -1,0 +1,35 @@
+{
+  "version": "0.2.0.dev96",
+  "date": "2026-12-04",
+  "seed": null,
+  "model": "local unit-test runner",
+  "model_tokens": null,
+  "command": [
+    "python",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-v"
+  ],
+  "tests": 349,
+  "elapsed_seconds": 233.902,
+  "status": "OK",
+  "log": "runs/progressive-lexical-review/unittest.log",
+  "log_sha256": "ee97e37a78524d9a10da4c2d84c6bfeeef01c4cdc6c00210d183fbbe10862add",
+  "sdist": {
+    "command": [
+      "python",
+      "-m",
+      "build",
+      "--no-isolation",
+      "--sdist",
+      "--outdir",
+      "runs/progressive-lexical-review/dist"
+    ],
+    "path": "runs/progressive-lexical-review/dist/awlp-0.2.0.dev96.tar.gz",
+    "sha256": "e188c18dfd5029403e9256b52b1f30af9aa6ff7f73ac39f68abd044eed176c20",
+    "verified_member": "experiments/progressive_lexical_review.py"
+  }
+}
