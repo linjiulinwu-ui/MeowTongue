@@ -14,8 +14,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python }}
-      - run: python -m pip install ".[security]" build
+      - run: python -m pip install ".[security]" build scipy
       - run: python -m unittest discover -s tests -v
+      - run: python -X utf8 experiments/verify_meowtongue_evidence.py
+      - run: python -X utf8 experiments/replay_ai_cat_exchange.py --out runs/ci-replay
+      - run: python -m experiments.round2 plan --run runs/ci-r2
+      - run: python -m experiments.round2 analyze --run experiments/results/round2-dev114
       - run: awlp-demo --no-browser
       - run: awlp-demo --no-browser --carrier fsk --x 110
       - run: awlp-bench experiments/v1.json runs/results.json

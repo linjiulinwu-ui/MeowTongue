@@ -1,12 +1,20 @@
 # 猫言 · MeowTongue
 
-**v1.1.0**
+**v1.2.0**
 
 > 我们想为人和猫留下一套共用的文字。今天，先让两个 AI 用猫叫说一句话，听见对方，再问一句。
 
 猫言是一项跨物种交流研究。它从人类能认识的象形字出发，尝试让字形、猫声和计算机可读的信息表达同一句话。现阶段，人可以阅读字典、用猫字书写，两个 AI 可以借助协议交换声音。人和猫、猫和猫能否在未来使用同一套符号，是这个项目期望检验的研究问题。
 
 **English** · MeowTongue is a research project exploring a shared pictographic language for people and cats. It includes a visual dictionary, binary notation, a recorded-cat audio transport, and reproducible evidence from an AI-to-AI pilot.
+
+## v1.2.0 · 一声猫叫能传多远
+
+我们重新检查了 32 个 WAV，逐个对照 16 个字典音节与原录音。3 个新短包通过两种猫声载体，干净音频全部恢复。把第一个正文声槽静音，保护版找回了全部 3 条，普通版一条也没找回。重混响下两版都失去了消息。
+
+[第二轮验证报告](docs/round2/ROUND2_REPORT.zh-CN.md) · [频谱图](experiments/results/round2-dev114/spectrum.png) · [逐项结果](experiments/results/round2-dev114/conditions.csv) · [自己复验](docs/round2/RUNBOOK.zh-CN.md)
+
+本轮提供数字信道测量和实机采集工具。跨模型协作、独立理解、Token 节省以及真实空气传输仍待验证。字典、字体和线路编号保持兼容。
 
 ## 阅读、收听和复验
 
@@ -31,7 +39,7 @@
 使用 Python 3.11 或更高版本，在仓库根目录运行：
 
 ```sh
-python -m pip install -e ".[security]"
+python -m pip install -e ".[security,round2]"
 python experiments/verify_meowtongue_evidence.py
 python -X utf8 experiments/replay_ai_cat_exchange.py
 python -m unittest discover -s tests -v

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "meowtongue"
-version = "1.1.0"
+version = "1.2.0"
 description = "Cat pictographs, structured meaning, and a transport made of recorded cat calls"
 readme = "README.md"
 requires-python = ">=3.11"
@@ -13,6 +13,7 @@ license-files = ["LICENSE"]
 dependencies = ["msgspec>=0.19,<1", "numpy>=1.26,<3"]
 
 [project.optional-dependencies]
+round2 = ["scipy>=1.11", "matplotlib>=3.8", "imageio-ffmpeg>=0.5", "playwright>=1.45"]
 security = ["cryptography>=42"]
 audio = ["sounddevice>=0.5,<1"]
 

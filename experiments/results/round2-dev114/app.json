@@ -1,0 +1,293 @@
+{
+  "emotion": {
+    "command": "python -m experiments.round2 audit --sdk",
+    "examples": [
+      {
+        "bits": "000000000011000001010001",
+        "carrier_seconds": 103.62,
+        "carrier_wav_sha256": "31da3a1a79be8ad94c5d337f56f67e30bae3ced864e6731c2ef3394f35e993f6",
+        "expressive_seconds": 5.23,
+        "id": "afraid",
+        "payload": {
+          "glyphs": "",
+          "intensity": 2,
+          "intent": "express",
+          "schema": "meowtongue.emotion/1",
+          "state": "fear",
+          "voice": "meow"
+        },
+        "terms": [
+          "我",
+          "怕"
+        ],
+        "text": "我怕。",
+        "utf8_json_bytes": 114
+      },
+      {
+        "bits": "000000000011000111110001",
+        "carrier_seconds": 108.9,
+        "carrier_wav_sha256": "676edaba6f571477f4e947712accc25684b2557a0b1f5c94cbbffc917c2bd359",
+        "expressive_seconds": 7.285,
+        "id": "angry",
+        "payload": {
+          "glyphs": "",
+          "intensity": 2,
+          "intent": "express",
+          "schema": "meowtongue.emotion/1",
+          "state": "anger",
+          "voice": "growl"
+        },
+        "terms": [
+          "我",
+          "愤怒"
+        ],
+        "text": "我生气。",
+        "utf8_json_bytes": 116
+      },
+      {
+        "bits": "000000000011000111110001100011011101000101000000",
+        "carrier_seconds": 111.54,
+        "carrier_wav_sha256": "c1d96cb00ce1ca1b7afc80a90aaa30858f3fdffb9e0be10755091d311e05c1f7",
+        "expressive_seconds": 12.871,
+        "id": "angry-warn",
+        "payload": {
+          "glyphs": "",
+          "intensity": 3,
+          "intent": "warn",
+          "schema": "meowtongue.emotion/1",
+          "state": "anger",
+          "voice": "growl"
+        },
+        "terms": [
+          "我",
+          "愤怒",
+          "禁止",
+          "靠近"
+        ],
+        "text": "我生气，别靠近。",
+        "utf8_json_bytes": 119
+      },
+      {
+        "bits": "000000000011000001010001000000000100000000101111",
+        "carrier_seconds": 119.46,
+        "carrier_wav_sha256": "a03f73b9eb16d65821850f6e08f350e0566f51b1e636869929ad6b7db603e1ef",
+        "expressive_seconds": 10.245,
+        "id": "afraid-distance",
+        "payload": {
+          "glyphs": "",
+          "intensity": 2,
+          "intent": "request-distance",
+          "schema": "meowtongue.emotion/1",
+          "state": "fear",
+          "voice": "hiss"
+        },
+        "terms": [
+          "我",
+          "怕",
+          "你",
+          "远"
+        ],
+        "text": "我害怕，请离远一点。",
+        "utf8_json_bytes": 129
+      },
+      {
+        "bits": "100011011101000101000000",
+        "carrier_seconds": 106.26,
+        "carrier_wav_sha256": "340e53b18870f421c53df4df87df93a79e87e24f935051ecd86f575c7a05c19b",
+        "expressive_seconds": 6.356,
+        "id": "boundary",
+        "payload": {
+          "glyphs": "",
+          "intensity": 1,
+          "intent": "warn",
+          "schema": "meowtongue.emotion/1",
+          "state": "unknown",
+          "voice": "hiss"
+        },
+        "terms": [
+          "禁止",
+          "靠近"
+        ],
+        "text": "别靠近。",
+        "utf8_json_bytes": 114
+      },
+      {
+        "bits": "000000000011000001010011000110101000",
+        "carrier_seconds": 114.18,
+        "carrier_wav_sha256": "001a9b61b02efc66c286e734668fb8fa591d2cd3e068d6ae3b9e4408c0b2db70",
+        "expressive_seconds": 8.702,
+        "id": "hurt-help",
+        "payload": {
+          "glyphs": "",
+          "intensity": 3,
+          "intent": "ask-help",
+          "schema": "meowtongue.emotion/1",
+          "state": "distress",
+          "voice": "yowl"
+        },
+        "terms": [
+          "我",
+          "痛",
+          "求救"
+        ],
+        "text": "我疼，来帮我。",
+        "utf8_json_bytes": 122
+      },
+      {
+        "bits": "000000000011000010110011001001000001000010011100000000101000",
+        "carrier_seconds": 116.82,
+        "carrier_wav_sha256": "f65b4a000a06708b670333e447e289464a73d28e5309e76eef01144a94d348f5",
+        "expressive_seconds": 11.96,
+        "id": "lonely",
+        "payload": {
+          "glyphs": "",
+          "intensity": 1,
+          "intent": "express",
+          "schema": "meowtongue.emotion/1",
+          "state": "loneliness",
+          "voice": "meow"
+        },
+        "terms": [
+          "我",
+          "孤单",
+          "想",
+          "伙伴",
+          "来"
+        ],
+        "text": "我觉得孤单，想要伙伴来。",
+        "utf8_json_bytes": 129
+      },
+      {
+        "bits": "000000000011000111101111001001000001000010101010",
+        "carrier_seconds": 119.46,
+        "carrier_wav_sha256": "44ceb1627f89ff9b49883aaaf73ce52eff4f48b1d1bfa965312f7ca586e56030",
+        "expressive_seconds": 9.495,
+        "id": "sad",
+        "payload": {
+          "glyphs": "",
+          "intensity": 1,
+          "intent": "request-distance",
+          "schema": "meowtongue.emotion/1",
+          "state": "sadness",
+          "voice": "meow"
+        },
+        "terms": [
+          "我",
+          "难过",
+          "想",
+          "独处"
+        ],
+        "text": "我难过，想独处。",
+        "utf8_json_bytes": 132
+      },
+      {
+        "bits": "000000000011100011011010",
+        "carrier_seconds": 106.26,
+        "carrier_wav_sha256": "d260e96d94002157b27f740ca5d78cec320d6ac9fb1c60bfd818ff5006247b62",
+        "expressive_seconds": 4.513,
+        "id": "refusal",
+        "payload": {
+          "glyphs": "",
+          "intensity": 2,
+          "intent": "refuse",
+          "schema": "meowtongue.emotion/1",
+          "state": "unknown",
+          "voice": "meow"
+        },
+        "terms": [
+          "我",
+          "不同意"
+        ],
+        "text": "我不同意。",
+        "utf8_json_bytes": 116
+      },
+      {
+        "bits": "000001010100000000000011000111110010",
+        "carrier_seconds": 108.9,
+        "carrier_wav_sha256": "cd3edf68dfbffd506d68b7a19558923eb91dd5f23ef2d0b7deadba827efedc0e",
+        "expressive_seconds": 7.335,
+        "id": "relieved",
+        "payload": {
+          "glyphs": "",
+          "intensity": 1,
+          "intent": "reassure",
+          "schema": "meowtongue.emotion/1",
+          "state": "relief",
+          "voice": "meow"
+        },
+        "terms": [
+          "安",
+          "我",
+          "安心"
+        ],
+        "text": "没事了，我安心了。",
+        "utf8_json_bytes": 120
+      },
+      {
+        "bits": "000000000011000001010000000000000100",
+        "carrier_seconds": 108.9,
+        "carrier_wav_sha256": "15dc32a584c61c5854fe07edced92b122dfda8259270ee389094dec069028cd7",
+        "expressive_seconds": 6.22,
+        "id": "affection",
+        "payload": {
+          "glyphs": "",
+          "intensity": 2,
+          "intent": "express",
+          "schema": "meowtongue.emotion/1",
+          "state": "affection",
+          "voice": "meow"
+        },
+        "terms": [
+          "我",
+          "喜",
+          "你"
+        ],
+        "text": "我喜欢你。",
+        "utf8_json_bytes": 122
+      }
+    ],
+    "model": "deterministic reference encoder and decoder",
+    "model_tokens": null,
+    "profile_date": "2026-12-08",
+    "same_glyphs_with_different_delivery": true,
+    "seed": null,
+    "version": "meowtongue.emotion/1"
+  },
+  "sdk": {
+    "archive": {
+      "bytes": 2025111,
+      "name": "sdk.zip",
+      "sha256": "7654d36e3db2963a08e64e947e584a551aa85163cdcb20a28be385600eb3cae6",
+      "validated_payload_files": 11
+    },
+    "chromium": {
+      "example_glyphs": 5,
+      "example_hex": "0010000080300250",
+      "example_serialized_bytes": 8,
+      "font_loaded": true,
+      "offline": true,
+      "playback_loaded": true,
+      "version": "145.0.7632.6"
+    },
+    "commands": [
+      "python -m experiments.round2 audit --sdk"
+    ],
+    "date": "2026-12-12",
+    "environment": {
+      "PYTHONPATH": "src;."
+    },
+    "model": "deterministic Python reference and JS runtime",
+    "model_tokens": null,
+    "node": {
+      "bit_pack_and_pcm_comparisons": 3091,
+      "entrypoints": [
+        "ESM",
+        "CommonJS"
+      ],
+      "version": "v24.14.1"
+    },
+    "sdk_version": "1.0.0",
+    "seed": null,
+    "version": "0.2.0.dev113"
+  }
+}

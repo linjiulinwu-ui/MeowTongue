@@ -1,0 +1,36 @@
+{
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.13.7",
+  "steps": [
+    {
+      "command": "git rev-parse HEAD",
+      "exit": 0,
+      "sha256": "9446b542fc68d11a5b38f6ddb8fa01e188f8714fce24d173b4714bf9cd48412e"
+    },
+    {
+      "command": "git status --porcelain",
+      "exit": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": "python -m pip install -e .[security]",
+      "exit": 0,
+      "sha256": "f702578f094a4aecb4c3fc57b0d612eae2f61c3476d0e8836567886f1b96d363"
+    },
+    {
+      "command": "python experiments/verify_meowtongue_evidence.py",
+      "exit": 0,
+      "sha256": "8ed5bd1ddf10da63c5f50b01b196ec54049535c7977e81d4e57e08c4da638252"
+    },
+    {
+      "command": "python -X utf8 experiments/replay_ai_cat_exchange.py --out runs/round2/baseline-replay",
+      "exit": 0,
+      "sha256": "6b8e89aff01524194c736be9dd728d4ae81b817597273e2853308d4eb9fc6dd6"
+    },
+    {
+      "command": "python -m unittest discover -s tests -v",
+      "exit": 0,
+      "sha256": "6b33822fed59f5c2dc2cf490540995b0f5a1abe7fd611b9da5342558bc9b6d62"
+    }
+  ]
+}

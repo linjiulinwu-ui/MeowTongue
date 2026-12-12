@@ -1,0 +1,61 @@
+{
+  "air": {
+    "active_windows": 6,
+    "blocks": 96,
+    "core_seconds": 11532.3,
+    "files": 233,
+    "full_seconds": 17364.3,
+    "gap": 3,
+    "integration_tasks": "BLOCKED (12, separate budget)",
+    "lead": 4,
+    "negative_seconds": 2419.98,
+    "negative_windows": 60,
+    "playback_seconds": 11550.3,
+    "prep": 40,
+    "reason": "independent device and on-site originals required",
+    "selected": "full",
+    "selected_seconds": 17364.3,
+    "status": "BLOCKED",
+    "tail": 5,
+    "timeout": 5,
+    "tx_wav_bytes": 431537932,
+    "tx_wav_seconds": 8990.16
+  },
+  "all_api_upper": 90102,
+  "api_upper": {
+    "counterfactual": 12288,
+    "extra_replicates": 12288,
+    "integration": 192,
+    "negative_probes": 102,
+    "pilot": 3072,
+    "primary": 61440,
+    "probes": 720
+  },
+  "blocked_by": [
+    "BLOCKED_BUDGET cap_micros",
+    "missing currency",
+    "unverified model or rate A",
+    "unverified model or rate B",
+    "two verified model families required"
+  ],
+  "budget_micros": null,
+  "core_api_upper": 65334,
+  "core_upper_micros": null,
+  "currency": null,
+  "estimated_cost": null,
+  "extensions": "deferred",
+  "max_parallel": 1,
+  "network_retries": 0,
+  "pilot_power": null,
+  "prices": [
+    null,
+    null
+  ],
+  "sessions": {
+    "counterfactual": 576,
+    "extra_replicates": 576,
+    "integration": 12,
+    "pilot": 144,
+    "primary": 2880
+  }
+}

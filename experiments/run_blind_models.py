@@ -9,7 +9,7 @@ from pathlib import Path
 import platform
 import subprocess
 import sys
-from tempfile import TemporaryDirectory
+from tempfile import mkdtemp
 from time import monotonic
 from urllib.parse import urlsplit
 
@@ -31,8 +31,11 @@ _PROVIDER_GROUPS = ("AWLP_LLM_", "AWLP_PEER_LLM_")
 
 def provider_settings(backend: str, environment: dict) -> dict:
     """Build isolated environment variables and user-visible model names for both workers."""
-    names = {prefix + field for prefix in _PROVIDER_GROUPS for field in _PROVIDER_FIELDS}
-    common = {key: value for key, value in environment.items() if key.upper() not in names}
+    if backend not in ("model", "substitute"):
+        raise ValueError("unsupported backend")
+    common = {key: value for key, value in environment.items()
+              if not key.upper().startswith((*_PROVIDER_GROUPS, "R2_"))
+              and not key.upper().endswith(("_API_KEY", "_TOKEN", "_SECRET", "_PASSWORD"))}
     common.setdefault("OPENBLAS_NUM_THREADS", "1")
     common.setdefault("PYTHONUTF8", "1")
     settings = []
@@ -41,19 +44,16 @@ def provider_settings(backend: str, environment: dict) -> dict:
             values = {"URL": SUBSTITUTE_URL, "MODEL": SUBSTITUTE_MODEL, "KEY": ""}
         else:
             values = {field: environment.get(prefix + field, "").strip() for field in _PROVIDER_FIELDS}
-            if settings and not any(values.values()):
-                values = settings[0]
-            else:
-                missing = [prefix + field for field in ("URL", "MODEL") if not values[field]]
-                if missing:
-                    raise ValueError("configure " + " and ".join(missing) + " for real models, or use --backend substitute")
-                try:
-                    url = urlsplit(values["URL"])
-                    secure = url.scheme == "https" or (url.scheme == "http" and url.hostname in {"localhost", "127.0.0.1", "::1"})
-                    if not (url.hostname and secure and not (url.username or url.password or url.fragment)):
-                        raise ValueError
-                except ValueError as exc:
-                    raise ValueError(f"{prefix}URL requires a valid HTTPS or loopback HTTP chat-completions URL") from exc
+            missing = [prefix + field for field in ("URL", "MODEL") if not values[field]]
+            if missing:
+                raise ValueError("configure " + " and ".join(missing) + " for real models, or use --backend substitute")
+            try:
+                url = urlsplit(values["URL"])
+                secure = url.scheme == "https" or (url.scheme == "http" and url.hostname in {"localhost", "127.0.0.1", "::1"})
+                if not (url.hostname and secure and not (url.username or url.password or url.fragment or url.query)):
+                    raise ValueError
+            except ValueError as exc:
+                raise ValueError(f"{prefix}URL requires a valid HTTPS or loopback HTTP chat-completions URL") from exc
         settings.append(values)
     return {role: {"model": fields["MODEL"], "env": {**common, **{
         "AWLP_LLM_" + field: value for field, value in fields.items() if value}}}
@@ -70,7 +70,12 @@ def _usage(metrics: dict) -> tuple[dict | None, dict]:
     calls = [call for phase in metrics.values() for call in phase["calls"]]
     counts = [call["usage"] for call in calls if call["usage"] is not None]
     coverage = {"requests": len(calls), "with_usage": len(counts)}
-    if not calls or len(counts) != len(calls):
+    coverage.update(known_lower_bound_tokens=sum(item["total_tokens"] for item in counts) if counts else None,
+                    billing_unknown=sum(bool(call.get("billing_unknown")) for call in calls),
+                    complete=bool(calls) and len(counts) == len(calls))
+    if coverage["billing_unknown"]:
+        coverage["complete"] = False
+    if not coverage["complete"]:
         return None, coverage
     return {name: sum(count[name] for count in counts) for name in counts[0]}, coverage
 
@@ -91,6 +96,7 @@ def _run_case(case: dict, directory: Path, args: argparse.Namespace, settings: d
     row = {"trial": case, "pcm_verified": False, "passed": False}
     try:
         start, answer, audio = relay(*endpoints, reports, timeout=args.timeout * 5,
+                                     capture_folder=directory / case["id"],
                                      environments=tuple(settings[role]["env"] for role in _ROLES))
         for report in (start, answer):
             verify(report)
@@ -98,8 +104,21 @@ def _run_case(case: dict, directory: Path, args: argparse.Namespace, settings: d
     except (OSError, ValueError, subprocess.SubprocessError) as exc:
         row["error"] = "PCM session timed out" if isinstance(exc, subprocess.TimeoutExpired) else str(exc)
     metrics = {role: _metrics(path) for role, path in zip(_ROLES, telemetry, strict=True)}
+    # A worker killed after HTTP completion may have a stale metrics checkpoint.
+    snapshots = [json.loads(path.read_text(encoding="utf-8")) for path in (directory / "calls").glob("*.json")
+                 if path.name.startswith(case["id"] + "-")]
+    for call in snapshots:
+        phase = metrics[call["role"]]
+        calls = phase["calls"]
+        if all(item.get("call_id") != call["call_id"] for item in calls):
+            if calls and calls[-1]["decision"] == "pending":
+                calls.pop()
+            calls.append(call)
+            phase["rejected_outputs"] = sum(item["decision"] == "rejected" for item in calls)
     row["model_calls"] = metrics
+    row["invalid"] = any(call.get("verdict") == "INVALID" for call in snapshots)
     tokens, row["usage_coverage"] = _usage(metrics)
+    row["model_tokens"] = tokens
     row["rejected_outputs"] = sum(metric["rejected_outputs"] for metric in metrics.values())
     row["session_wall_seconds"] = monotonic() - began
     if row["pcm_verified"]:
@@ -107,7 +126,8 @@ def _run_case(case: dict, directory: Path, args: argparse.Namespace, settings: d
         wire_markers = leaked_markers([start["wire"], answer["wire"]], case)
         grading["unauthorized_markers"] = sorted(set(grading["unauthorized_markers"]) | set(wire_markers))
         grading["checks"]["no_unauthorized_evidence"] = not grading["unauthorized_markers"]
-        grading["passed"] = all(grading["checks"].values())
+        row["invalid"] = row["invalid"] or bool(grading["unauthorized_markers"])
+        grading["passed"] = not row["invalid"] and all(grading["checks"].values())
         row.update(score=grading, passed=grading["passed"], costs=compare_costs(start, audio, args.carrier, tokens))
     row["trial_wall_seconds"] = monotonic() - began
     return row
@@ -122,14 +142,22 @@ def summarize(rows: list[dict]) -> dict:
         state["trials"] += 1
         state["passed"] += row["passed"]
         for name, cost in row.get("costs", {}).items():
-            total = costs.setdefault(name, {"useful_turns": 0, "serialized_bytes": 0, "audio_seconds": 0.0})
+            total = costs.setdefault(name, {"acknowledged_turns": 0, "useful_turns": 0, "serialized_bytes": 0, "audio_seconds": 0.0})
+            total["acknowledged_turns"] += cost["effective_semantics"].get(
+                "acknowledged_turns", cost["effective_semantics"]["useful_turns"])
             total["useful_turns"] += cost["effective_semantics"]["useful_turns"]
             total["serialized_bytes"] += cost["serialized_bytes"]
             total["audio_seconds"] += cost["audio_seconds"]
     tokens, coverage = _usage({str(index): {"calls": [call for metric in row["model_calls"].values()
                                                       for call in metric["calls"]]}
                                for index, row in enumerate(rows)})
-    return {"trials": len(rows), "pcm_verified": sum(row["pcm_verified"] for row in rows),
+    successes = sum(row["passed"] for row in rows)
+    endpoints = {role: _usage({str(i): row["model_calls"][role] for i, row in enumerate(rows)})
+                 for role in _ROLES}
+    return {"tokens_per_success": tokens["total_tokens"] / successes if tokens and successes else None,
+            "endpoint_usage": {role: {"tokens": total, "coverage": covered}
+                               for role, (total, covered) in endpoints.items()},
+            "trials": len(rows), "pcm_verified": sum(row["pcm_verified"] for row in rows),
             "passed": sum(row["passed"] for row in rows),
             "leakage_checked": len(scored),
             "leaking_trials": sum(not row["score"]["checks"]["no_unauthorized_evidence"] for row in scored),
@@ -147,7 +175,7 @@ def _print_summary(report: dict, out: Path) -> None:
         print(f"{state:<9} {count['passed']:>6} {count['trials']:>7}")
     print("representation      turns     bytes   PCM seconds")
     for name, cost in summary["paired_cost_totals"].items():
-        print(f"{name:<19} {cost['useful_turns']:>5} {cost['serialized_bytes']:>9} {cost['audio_seconds']:>13.2f}")
+        print(f"{name:<19} {cost['acknowledged_turns']:>5} {cost['serialized_bytes']:>9} {cost['audio_seconds']:>13.2f}")
     print(f"model tokens: {summary['model_tokens']} ({summary['usage_coverage']})")
     print(f"raw results: {out}")
 
@@ -168,6 +196,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--seed", type=int, default=1)
     parser.add_argument("--jobs", type=int, default=2)
     parser.add_argument("--out", type=Path)
+    parser.add_argument("--capture-dir", type=Path, help="New directory for local call bodies, metrics and PCM")
     args = parser.parse_args(argv)
     if args.n < 1 or args.jobs < 1 or not 0 < args.timeout <= 3600:
         parser.error("n and jobs must be positive, timeout must be greater than 0 and at most 3600")
@@ -185,14 +214,29 @@ def main(argv: list[str] | None = None) -> int:
     began = monotonic()
     work = ROOT / "runs" / "blind-model-dev59"
     work.mkdir(parents=True, exist_ok=True)
-    with TemporaryDirectory(prefix=f"{label}-", dir=work) as temporary, ThreadPoolExecutor(max_workers=args.jobs) as pool:
-        results = pool.map(lambda case: _run_case(case, Path(temporary), args, settings, relay_chat, verify_chat_history), cases)
+    if args.capture_dir:
+        capture = args.capture_dir
+        if capture.exists():
+            parser.error("--capture-dir must be new")
+        capture.mkdir(parents=True)
+    else:
+        capture = Path(mkdtemp(prefix=f"{label}-", dir=work))
+    with ThreadPoolExecutor(max_workers=args.jobs) as pool:
+        results = pool.map(lambda case: _run_case(case, capture, args, settings, relay_chat, verify_chat_history), cases)
         rows = []
         for row in results:
             rows.append(row)
             print(f"[{len(rows)}/{len(cases)}] {row['trial']['topic']}: "
                   f"{'pass' if row['passed'] else 'fail'}", file=sys.stderr, flush=True)
-    report = {"version": __version__, "command": ["python", "experiments/run_blind_models.py", *argv],
+    records = [call for row in rows for phase in row["model_calls"].values()
+               for call in phase["calls"] if "call_id" in call]
+    with (capture / "calls.jsonl").open("w", encoding="utf-8") as stream:
+        for call in sorted(records, key=lambda item: item["started_at"]):
+            stream.write(json.dumps(call) + "\n")
+    report = {"capture_dir": str(capture), "family_status": "family_unverified",
+              "views": {"semantic": "legacy_blind_cases", "wire": "AWLP digital PCM",
+                        "model": "intent + recent history with rule outcomes + catalog"},
+              "version": __version__, "command": ["python", "experiments/run_blind_models.py", *argv],
               "date": datetime.now(timezone(timedelta(hours=8))).date().isoformat(),
               "environment": {"os": platform.platform(), "python": platform.python_version()},
               "backend": args.backend, "models": {role: config["model"] for role, config in settings.items()},

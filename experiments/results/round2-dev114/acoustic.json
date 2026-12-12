@@ -1,0 +1,6007 @@
+{
+  "version": "R2-dev",
+  "seed": 623071,
+  "model": "reference codec",
+  "date": "2026-12-12T07:10:05.304409+00:00",
+  "command": "python -m experiments.round2.acoustic 'runs/round2/release'",
+  "grid": {
+    "clean": [
+      0
+    ],
+    "snr_db": [
+      30,
+      20,
+      10,
+      0
+    ],
+    "gain_db": [
+      -12,
+      -6,
+      0,
+      6
+    ],
+    "echo": [
+      "light",
+      "medium",
+      "heavy"
+    ],
+    "clock_ppm": [
+      -500,
+      -200,
+      -100,
+      0,
+      100,
+      200,
+      500
+    ],
+    "roundtrip_hz": [
+      44100,
+      48000
+    ],
+    "prefix": [
+      6789
+    ],
+    "preamble_mute": [
+      2
+    ],
+    "slot_mute": [
+      1
+    ],
+    "insert": [
+      480
+    ],
+    "delete": [
+      480
+    ]
+  },
+  "ir_taps": {
+    "light": [
+      [
+        384,
+        0.18
+      ],
+      [
+        960,
+        0.07
+      ]
+    ],
+    "medium": [
+      [
+        720,
+        0.38
+      ],
+      [
+        2112,
+        0.22
+      ],
+      [
+        4272,
+        0.14
+      ]
+    ],
+    "heavy": [
+      [
+        1440,
+        0.67
+      ],
+      [
+        3552,
+        0.52
+      ],
+      [
+        6096,
+        0.42
+      ],
+      [
+        8400,
+        0.35
+      ]
+    ]
+  },
+  "rate": 24000,
+  "numpy": "2.2.6",
+  "algorithms": "PCG64 Gaussian RMS whole frame, float64 LE hashes, sparse FIR truncated, linear interpolation at n/scale, first body slot edits, nearest even PCM16 saturation",
+  "sources": [
+    {
+      "packet": {
+        "version": 1,
+        "kind": "fact",
+        "id": 34940,
+        "fields": {
+          "context": 60353,
+          "subject": "D00",
+          "value": {
+            "wet": true
+          }
+        }
+      },
+      "carrier": "brief-meow",
+      "symbols": 45,
+      "seconds": 29.7,
+      "wav_bytes": 1425644,
+      "wav_sha256": "8d7b4da41b1034e583ad908e6300450164ba3f5d1cc7985033959f9adeac9b10",
+      "frame_sha256": "7180775a2423e067096a85a4893b7555a247d40f20cfaca9babdc36b05b7ea8a",
+      "frame_bytes": 32,
+      "app_bytes": 38,
+      "fsk_seconds": 1.024,
+      "fsk_pcm_bytes": 16384,
+      "file": "0-brief-meow.wav"
+    },
+    {
+      "packet": {
+        "version": 1,
+        "kind": "fact",
+        "id": 34940,
+        "fields": {
+          "context": 60353,
+          "subject": "D00",
+          "value": {
+            "wet": true
+          }
+        }
+      },
+      "carrier": "protected-brief-meow",
+      "symbols": 59,
+      "seconds": 38.94,
+      "wav_bytes": 1869164,
+      "wav_sha256": "0623a2579812ddf27823d839be6c554556c26a4716f89cfd309455d6b1e51c0d",
+      "frame_sha256": "7180775a2423e067096a85a4893b7555a247d40f20cfaca9babdc36b05b7ea8a",
+      "frame_bytes": 32,
+      "app_bytes": 38,
+      "fsk_seconds": 1.024,
+      "fsk_pcm_bytes": 16384,
+      "file": "0-protected-brief-meow.wav"
+    },
+    {
+      "packet": {
+        "version": 1,
+        "kind": "fact",
+        "id": 37623,
+        "fields": {
+          "context": 13274,
+          "subject": "D01",
+          "value": {
+            "wet": false,
+            "open": true
+          }
+        }
+      },
+      "carrier": "brief-meow",
+      "symbols": 53,
+      "seconds": 34.98,
+      "wav_bytes": 1679084,
+      "wav_sha256": "1ef6181e581e150bbd2960d5f711c37c574f67d54c7ea6f650e5a244bc6a4335",
+      "frame_sha256": "f550d8ecbcd8adaf16cbc2e6b571fa1bc60d06ea80cefe444db82675497047e3",
+      "frame_bytes": 38,
+      "app_bytes": 51,
+      "fsk_seconds": 1.216,
+      "fsk_pcm_bytes": 19456,
+      "file": "1-brief-meow.wav"
+    },
+    {
+      "packet": {
+        "version": 1,
+        "kind": "fact",
+        "id": 37623,
+        "fields": {
+          "context": 13274,
+          "subject": "D01",
+          "value": {
+            "wet": false,
+            "open": true
+          }
+        }
+      },
+      "carrier": "protected-brief-meow",
+      "symbols": 67,
+      "seconds": 44.22,
+      "wav_bytes": 2122604,
+      "wav_sha256": "f8ec22350d0bb01554b1a43e9815e84c8cfd37954999d0c1954a416a7a11e7d7",
+      "frame_sha256": "f550d8ecbcd8adaf16cbc2e6b571fa1bc60d06ea80cefe444db82675497047e3",
+      "frame_bytes": 38,
+      "app_bytes": 51,
+      "fsk_seconds": 1.216,
+      "fsk_pcm_bytes": 19456,
+      "file": "1-protected-brief-meow.wav"
+    },
+    {
+      "packet": {
+        "version": 1,
+        "kind": "fact",
+        "id": 14041,
+        "fields": {
+          "context": 55212,
+          "subject": "D02",
+          "value": {
+            "wet": false,
+            "open": false,
+            "warm": true
+          }
+        }
+      },
+      "carrier": "brief-meow",
+      "symbols": 61,
+      "seconds": 40.26,
+      "wav_bytes": 1932524,
+      "wav_sha256": "5fa626a95a7c30939a7c1064aa23500df3512d5f67d202040379a80dc3d7487e",
+      "frame_sha256": "6088af0dd2b4aa47e5b6e432df9de63dc3b097bf72d60fa6d9d80ab9dd80fe28",
+      "frame_bytes": 44,
+      "app_bytes": 64,
+      "fsk_seconds": 1.408,
+      "fsk_pcm_bytes": 22528,
+      "file": "2-brief-meow.wav"
+    },
+    {
+      "packet": {
+        "version": 1,
+        "kind": "fact",
+        "id": 14041,
+        "fields": {
+          "context": 55212,
+          "subject": "D02",
+          "value": {
+            "wet": false,
+            "open": false,
+            "warm": true
+          }
+        }
+      },
+      "carrier": "protected-brief-meow",
+      "symbols": 87,
+      "seconds": 57.42,
+      "wav_bytes": 2756204,
+      "wav_sha256": "2b1209b68e5579a53075fc5df4f44ee7fea876d79b0d7161c2dae46415c63966",
+      "frame_sha256": "6088af0dd2b4aa47e5b6e432df9de63dc3b097bf72d60fa6d9d80ab9dd80fe28",
+      "frame_bytes": 44,
+      "app_bytes": 64,
+      "fsk_seconds": 1.408,
+      "fsk_pcm_bytes": 22528,
+      "file": "2-protected-brief-meow.wav"
+    }
+  ],
+  "trials": [
+    {
+      "source": "0-brief-meow.wav",
+      "file": "0000.wav",
+      "wav_sha256": "8d7b4da41b1034e583ad908e6300450164ba3f5d1cc7985033959f9adeac9b10",
+      "carrier": "brief-meow",
+      "factor": "clean",
+      "value": 0,
+      "seconds": 29.7,
+      "layer": "digital_reference",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 45,
+        "bit_errors": 0,
+        "decided_bits": 270
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 29.7,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 34940,
+            "kind": "fact",
+            "fields": {
+              "subject": "D00",
+              "context": 60353,
+              "value": {
+                "wet": true
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.41180549999990035,
+      "clipped": 0
+    },
+    {
+      "source": "0-brief-meow.wav",
+      "file": "0001.wav",
+      "wav_sha256": "730c5b2fbf4765dcd1a490bb442f686c52df3c626b991d0bacf49658ea750f22",
+      "carrier": "brief-meow",
+      "factor": "snr_db",
+      "value": 30,
+      "seconds": 29.7,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 45,
+        "bit_errors": 0,
+        "decided_bits": 270
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 29.7,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 34940,
+            "kind": "fact",
+            "fields": {
+              "subject": "D00",
+              "context": 60353,
+              "value": {
+                "wet": true
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.11875349999991158,
+      "seed": 623072,
+      "sigma": 36.11002343293952,
+      "noise_sha256": "3d589e794d1e9fe4b9e417ff082eac0701cb61698abbd25dc32e30ae5a6ce050",
+      "clipped": 0
+    },
+    {
+      "source": "0-brief-meow.wav",
+      "file": "0002.wav",
+      "wav_sha256": "2512bef86c864624bc5fd66792c1718bac75a5cd8a1397e7c14b28050e2e3f75",
+      "carrier": "brief-meow",
+      "factor": "snr_db",
+      "value": 20,
+      "seconds": 29.7,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 45,
+        "bit_errors": 0,
+        "decided_bits": 270
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 29.7,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 34940,
+            "kind": "fact",
+            "fields": {
+              "subject": "D00",
+              "context": 60353,
+              "value": {
+                "wet": true
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.12392280000017308,
+      "seed": 623073,
+      "sigma": 114.18992041014133,
+      "noise_sha256": "9391ae9b2d9d0d3aca1a44db740c655ae24f0bf531413776694e16d45175c680",
+      "clipped": 0
+    },
+    {
+      "source": "0-brief-meow.wav",
+      "file": "0003.wav",
+      "wav_sha256": "e82c7824368fb5300e68550531e3deeee6152da711683de623299fc49009bd19",
+      "carrier": "brief-meow",
+      "factor": "snr_db",
+      "value": 10,
+      "seconds": 29.7,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 45,
+        "bit_errors": 0,
+        "decided_bits": 270
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 29.7,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 34940,
+            "kind": "fact",
+            "fields": {
+              "subject": "D00",
+              "context": 60353,
+              "value": {
+                "wet": true
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.1197320999999647,
+      "seed": 623074,
+      "sigma": 361.10023432939516,
+      "noise_sha256": "a5e40d7712dc0b2cf912d25b2dfdf1fa6bdd3b63612914b5865afb6feebd9228",
+      "clipped": 0
+    },
+    {
+      "source": "0-brief-meow.wav",
+      "file": "0004.wav",
+      "wav_sha256": "dc1ed5041deb2eaca27c5dda981ba2aeb12521813f4f2310d24475ccb85c4664",
+      "carrier": "brief-meow",
+      "factor": "snr_db",
+      "value": 0,
+      "seconds": 29.7,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 45,
+        "bit_errors": 0,
+        "decided_bits": 270
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 29.7,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 34940,
+            "kind": "fact",
+            "fields": {
+              "subject": "D00",
+              "context": 60353,
+              "value": {
+                "wet": true
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.12601259999996728,
+      "seed": 623075,
+      "sigma": 1141.8992041014133,
+      "noise_sha256": "6deb15bcbc9092b12ed366f575fd2f561cc26312ffa79b5ea3dc9336d371cd57",
+      "clipped": 0
+    },
+    {
+      "source": "0-brief-meow.wav",
+      "file": "0005.wav",
+      "wav_sha256": "c50a12e9e6891c5b90206eaed8a309c2890a1633f7af53f956e38ffaf150912c",
+      "carrier": "brief-meow",
+      "factor": "gain_db",
+      "value": -12,
+      "seconds": 29.7,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 45,
+        "bit_errors": 0,
+        "decided_bits": 270
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 29.7,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 34940,
+            "kind": "fact",
+            "fields": {
+              "subject": "D00",
+              "context": 60353,
+              "value": {
+                "wet": true
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.12758579999990616,
+      "clipped": 0
+    },
+    {
+      "source": "0-brief-meow.wav",
+      "file": "0006.wav",
+      "wav_sha256": "fdaab5a018bbd9a77ed9408f55b6b7fbbdbd47a53c2e27bfa0d2d46ef15ccb4c",
+      "carrier": "brief-meow",
+      "factor": "gain_db",
+      "value": -6,
+      "seconds": 29.7,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 45,
+        "bit_errors": 0,
+        "decided_bits": 270
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 29.7,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 34940,
+            "kind": "fact",
+            "fields": {
+              "subject": "D00",
+              "context": 60353,
+              "value": {
+                "wet": true
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.1260095000000092,
+      "clipped": 0
+    },
+    {
+      "source": "0-brief-meow.wav",
+      "file": "0007.wav",
+      "wav_sha256": "8d7b4da41b1034e583ad908e6300450164ba3f5d1cc7985033959f9adeac9b10",
+      "carrier": "brief-meow",
+      "factor": "gain_db",
+      "value": 0,
+      "seconds": 29.7,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 45,
+        "bit_errors": 0,
+        "decided_bits": 270
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 29.7,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 34940,
+            "kind": "fact",
+            "fields": {
+              "subject": "D00",
+              "context": 60353,
+              "value": {
+                "wet": true
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.11986290000004374,
+      "clipped": 0
+    },
+    {
+      "source": "0-brief-meow.wav",
+      "file": "0008.wav",
+      "wav_sha256": "bc01dc8689218f1c37d05bd7d4f382c0b0fa28be0ee7c6a40bacc15c00f8759c",
+      "carrier": "brief-meow",
+      "factor": "gain_db",
+      "value": 6,
+      "seconds": 29.7,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 45,
+        "bit_errors": 0,
+        "decided_bits": 270
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 29.7,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 34940,
+            "kind": "fact",
+            "fields": {
+              "subject": "D00",
+              "context": 60353,
+              "value": {
+                "wet": true
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.12224289999994653,
+      "clipped": 0
+    },
+    {
+      "source": "0-brief-meow.wav",
+      "file": "0009.wav",
+      "wav_sha256": "3b20a095b68823c37fbefc799f8bea3f87236c9f1da5e41a9e37a89711c8bf69",
+      "carrier": "brief-meow",
+      "factor": "echo",
+      "value": "light",
+      "seconds": 29.7,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 45,
+        "bit_errors": 0,
+        "decided_bits": 270
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 29.7,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 34940,
+            "kind": "fact",
+            "fields": {
+              "subject": "D00",
+              "context": 60353,
+              "value": {
+                "wet": true
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.11432469999999739,
+      "ir_sha256": "1c127433fb56c6254ad9a15036e7a37ad1113df44f65870355e94808d5e6ebb6",
+      "clipped": 0
+    },
+    {
+      "source": "0-brief-meow.wav",
+      "file": "0010.wav",
+      "wav_sha256": "f7b822a01436ff34e9fe17db16bd0bb6dde90c96428568e9aabc3cb0f27158ca",
+      "carrier": "brief-meow",
+      "factor": "echo",
+      "value": "medium",
+      "seconds": 29.7,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 45,
+        "bit_errors": 0,
+        "decided_bits": 270
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 29.7,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 34940,
+            "kind": "fact",
+            "fields": {
+              "subject": "D00",
+              "context": 60353,
+              "value": {
+                "wet": true
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.1166069000000789,
+      "ir_sha256": "be6194ce1ef9f61b2df71ca30145875cddde109ec4bb2f695802d9de6449ef02",
+      "clipped": 0
+    },
+    {
+      "source": "0-brief-meow.wav",
+      "file": "0011.wav",
+      "wav_sha256": "2eb7a320b1be8df5c8e086347da32b5ea1c9579ee5a01656ac4b3a341888fa97",
+      "carrier": "brief-meow",
+      "factor": "echo",
+      "value": "heavy",
+      "seconds": 29.7,
+      "layer": "simulated_channel",
+      "exact": false,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 9,
+        "erasures": 9,
+        "symbols": 45,
+        "bit_errors": 0,
+        "decided_bits": 216
+      },
+      "frames": [],
+      "offline_scan_seconds": 4.568790300000046,
+      "ir_sha256": "597707263af27dae3354df1f50cbe88fb8829ac44a44c1d0ece7d4d1616ddb4f",
+      "clipped": 0
+    },
+    {
+      "source": "0-brief-meow.wav",
+      "file": "0012.wav",
+      "wav_sha256": "edeec29bd1c9c92504f525e3712f628b8e0599824d737320c3648f5fa347c826",
+      "carrier": "brief-meow",
+      "factor": "clock_ppm",
+      "value": -500,
+      "seconds": 29.685166666666667,
+      "layer": "simulated_channel",
+      "exact": false,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": null,
+      "frames": [],
+      "offline_scan_seconds": 1.936901300000045,
+      "clipped": 0
+    },
+    {
+      "source": "0-brief-meow.wav",
+      "file": "0013.wav",
+      "wav_sha256": "d0f72ca88f8ccdedc9778ce2143bc25f837ba45536b0f5fbe70627a09a6063b3",
+      "carrier": "brief-meow",
+      "factor": "clock_ppm",
+      "value": -200,
+      "seconds": 29.694041666666667,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": null,
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 29.694041666666667,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 34940,
+            "kind": "fact",
+            "fields": {
+              "subject": "D00",
+              "context": 60353,
+              "value": {
+                "wet": true
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.1345820999999887,
+      "clipped": 0
+    },
+    {
+      "source": "0-brief-meow.wav",
+      "file": "0014.wav",
+      "wav_sha256": "64e0f202321888bdc77a485c4b80313c66015d79f88ac3750b1016c3777a5da3",
+      "carrier": "brief-meow",
+      "factor": "clock_ppm",
+      "value": -100,
+      "seconds": 29.697041666666667,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": null,
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 29.697041666666667,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 34940,
+            "kind": "fact",
+            "fields": {
+              "subject": "D00",
+              "context": 60353,
+              "value": {
+                "wet": true
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.12577580000015587,
+      "clipped": 0
+    },
+    {
+      "source": "0-brief-meow.wav",
+      "file": "0015.wav",
+      "wav_sha256": "8d7b4da41b1034e583ad908e6300450164ba3f5d1cc7985033959f9adeac9b10",
+      "carrier": "brief-meow",
+      "factor": "clock_ppm",
+      "value": 0,
+      "seconds": 29.7,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": null,
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 29.7,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 34940,
+            "kind": "fact",
+            "fields": {
+              "subject": "D00",
+              "context": 60353,
+              "value": {
+                "wet": true
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.12113529999987804,
+      "clipped": 0
+    },
+    {
+      "source": "0-brief-meow.wav",
+      "file": "0016.wav",
+      "wav_sha256": "06a2d3bd0a719f887a2d176354b46ad3a10c76c232d2bc9c1bc1d1ea88dddab9",
+      "carrier": "brief-meow",
+      "factor": "clock_ppm",
+      "value": 100,
+      "seconds": 29.702958333333335,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": null,
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 29.7,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 34940,
+            "kind": "fact",
+            "fields": {
+              "subject": "D00",
+              "context": 60353,
+              "value": {
+                "wet": true
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.1281607000000804,
+      "clipped": 0
+    },
+    {
+      "source": "0-brief-meow.wav",
+      "file": "0017.wav",
+      "wav_sha256": "8e475ce445aa1a0d5a56154ef5ea3c7412315cb01be81d9b7c32db006a769e8c",
+      "carrier": "brief-meow",
+      "factor": "clock_ppm",
+      "value": 200,
+      "seconds": 29.705958333333335,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": null,
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 29.7,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 34940,
+            "kind": "fact",
+            "fields": {
+              "subject": "D00",
+              "context": 60353,
+              "value": {
+                "wet": true
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.12593410000022232,
+      "clipped": 0
+    },
+    {
+      "source": "0-brief-meow.wav",
+      "file": "0018.wav",
+      "wav_sha256": "5d0a6d310ed6ef354028f114f41798e31182c583596042816c1fec9567bc746d",
+      "carrier": "brief-meow",
+      "factor": "clock_ppm",
+      "value": 500,
+      "seconds": 29.714833333333335,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": null,
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 29.702958333333335,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 34940,
+            "kind": "fact",
+            "fields": {
+              "subject": "D00",
+              "context": 60353,
+              "value": {
+                "wet": true
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.18540189999998802,
+      "clipped": 0
+    },
+    {
+      "source": "0-brief-meow.wav",
+      "file": "0019.wav",
+      "wav_sha256": "313786c4c9223dc4027e05cccd8f45baa12c823cbfadba4e7fae038ca9ae79d8",
+      "carrier": "brief-meow",
+      "factor": "roundtrip_hz",
+      "value": 44100,
+      "seconds": 29.7,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 45,
+        "bit_errors": 0,
+        "decided_bits": 270
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 29.7,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 34940,
+            "kind": "fact",
+            "fields": {
+              "subject": "D00",
+              "context": 60353,
+              "value": {
+                "wet": true
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.14421999999990476,
+      "clipped": 0
+    },
+    {
+      "source": "0-brief-meow.wav",
+      "file": "0020.wav",
+      "wav_sha256": "8d7b4da41b1034e583ad908e6300450164ba3f5d1cc7985033959f9adeac9b10",
+      "carrier": "brief-meow",
+      "factor": "roundtrip_hz",
+      "value": 48000,
+      "seconds": 29.7,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 45,
+        "bit_errors": 0,
+        "decided_bits": 270
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 29.7,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 34940,
+            "kind": "fact",
+            "fields": {
+              "subject": "D00",
+              "context": 60353,
+              "value": {
+                "wet": true
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.1251867000000857,
+      "clipped": 0
+    },
+    {
+      "source": "0-brief-meow.wav",
+      "file": "0021.wav",
+      "wav_sha256": "8cc55b7fb1a841a5046681c3e2b7164bde16dabbb63e2c9ad2d38e310529f780",
+      "carrier": "brief-meow",
+      "factor": "prefix",
+      "value": 6789,
+      "seconds": 29.982875,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 45,
+        "bit_errors": 0,
+        "decided_bits": 270
+      },
+      "frames": [
+        {
+          "start_seconds": 0.28,
+          "end_seconds": 29.98,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 34940,
+            "kind": "fact",
+            "fields": {
+              "subject": "D00",
+              "context": 60353,
+              "value": {
+                "wet": true
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.20987379999996847,
+      "clipped": 0
+    },
+    {
+      "source": "0-brief-meow.wav",
+      "file": "0022.wav",
+      "wav_sha256": "86bd9c3927c15d24df4b06afac00f544a22e765a219e601e971f640087181378",
+      "carrier": "brief-meow",
+      "factor": "preamble_mute",
+      "value": 2,
+      "seconds": 29.7,
+      "layer": "simulated_channel",
+      "exact": false,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 2,
+        "erasures": 2,
+        "symbols": 45,
+        "bit_errors": 0,
+        "decided_bits": 258
+      },
+      "frames": [],
+      "offline_scan_seconds": 2.780815999999959,
+      "clipped": 0
+    },
+    {
+      "source": "0-brief-meow.wav",
+      "file": "0023.wav",
+      "wav_sha256": "e2e84b8b771f493cb4b5226f051a2b5b24434e822153d9a2f3db3a88d06c6e8f",
+      "carrier": "brief-meow",
+      "factor": "slot_mute",
+      "value": 1,
+      "seconds": 29.7,
+      "layer": "simulated_channel",
+      "exact": false,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 1,
+        "erasures": 1,
+        "symbols": 45,
+        "bit_errors": 0,
+        "decided_bits": 264
+      },
+      "frames": [],
+      "offline_scan_seconds": 3.3611218999999437,
+      "clipped": 0
+    },
+    {
+      "source": "0-brief-meow.wav",
+      "file": "0024.wav",
+      "wav_sha256": "0fa910d6a50c6060aaf231d5d02b2c8e0e01d3c53f75568d24920e00ee7e22f5",
+      "carrier": "brief-meow",
+      "factor": "insert",
+      "value": 480,
+      "seconds": 29.72,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": null,
+      "frames": [
+        {
+          "start_seconds": 0.01,
+          "end_seconds": 29.71,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 34940,
+            "kind": "fact",
+            "fields": {
+              "subject": "D00",
+              "context": 60353,
+              "value": {
+                "wet": true
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.28962479999995594,
+      "clipped": 0
+    },
+    {
+      "source": "0-brief-meow.wav",
+      "file": "0025.wav",
+      "wav_sha256": "af8016fd23eaa509da7be2cd32d40ea2eb93ab63309120631527e042ae8266a6",
+      "carrier": "brief-meow",
+      "factor": "delete",
+      "value": 480,
+      "seconds": 29.68,
+      "layer": "simulated_channel",
+      "exact": false,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": null,
+      "frames": [],
+      "offline_scan_seconds": 2.1413446999999906,
+      "clipped": 0
+    },
+    {
+      "source": "0-protected-brief-meow.wav",
+      "file": "0026.wav",
+      "wav_sha256": "0623a2579812ddf27823d839be6c554556c26a4716f89cfd309455d6b1e51c0d",
+      "carrier": "protected-brief-meow",
+      "factor": "clean",
+      "value": 0,
+      "seconds": 38.94,
+      "layer": "digital_reference",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 59,
+        "bit_errors": 0,
+        "decided_bits": 354
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 38.94,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 34940,
+            "kind": "fact",
+            "fields": {
+              "subject": "D00",
+              "context": 60353,
+              "value": {
+                "wet": true
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.1350675000001047,
+      "clipped": 0
+    },
+    {
+      "source": "0-protected-brief-meow.wav",
+      "file": "0027.wav",
+      "wav_sha256": "8aa2953b485b29238b80f3c4900532197774f398e0460574e3c17967ff53b4c4",
+      "carrier": "protected-brief-meow",
+      "factor": "snr_db",
+      "value": 30,
+      "seconds": 38.94,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 59,
+        "bit_errors": 0,
+        "decided_bits": 354
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 38.94,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 34940,
+            "kind": "fact",
+            "fields": {
+              "subject": "D00",
+              "context": 60353,
+              "value": {
+                "wet": true
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.15216340000006312,
+      "seed": 623098,
+      "sigma": 35.48164655813867,
+      "noise_sha256": "4aa3a24c8bab49a2819d532019a33bdd51f53a42484d4251aff6194e81856b7b",
+      "clipped": 0
+    },
+    {
+      "source": "0-protected-brief-meow.wav",
+      "file": "0028.wav",
+      "wav_sha256": "a7ad9541adb6815fbc933704ba7bc527a6510cddd3bd929c733fb730b3de4a3f",
+      "carrier": "protected-brief-meow",
+      "factor": "snr_db",
+      "value": 20,
+      "seconds": 38.94,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 59,
+        "bit_errors": 0,
+        "decided_bits": 354
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 38.94,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 34940,
+            "kind": "fact",
+            "fields": {
+              "subject": "D00",
+              "context": 60353,
+              "value": {
+                "wet": true
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.1430359999999382,
+      "seed": 623099,
+      "sigma": 112.20281825679218,
+      "noise_sha256": "74b6cbdd78dea17f1e11257f73adee3addd5a3a1732b01f97e6c7dbad4f56e12",
+      "clipped": 0
+    },
+    {
+      "source": "0-protected-brief-meow.wav",
+      "file": "0029.wav",
+      "wav_sha256": "5bbfebf15735cfa53f4ecfb8dfcccb7867a05b33f5ec20149d104d946376f6f1",
+      "carrier": "protected-brief-meow",
+      "factor": "snr_db",
+      "value": 10,
+      "seconds": 38.94,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 59,
+        "bit_errors": 0,
+        "decided_bits": 354
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 38.94,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 34940,
+            "kind": "fact",
+            "fields": {
+              "subject": "D00",
+              "context": 60353,
+              "value": {
+                "wet": true
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.14661739999996826,
+      "seed": 623100,
+      "sigma": 354.8164655813867,
+      "noise_sha256": "afef3239b5ea754a3a45bbf803880bc1f4822af549e5185cadb521a6363123a1",
+      "clipped": 0
+    },
+    {
+      "source": "0-protected-brief-meow.wav",
+      "file": "0030.wav",
+      "wav_sha256": "1cf26f84551b1d732341ca6d6ca9a5f6e2703ca07428e8399d1b1438c0a9a508",
+      "carrier": "protected-brief-meow",
+      "factor": "snr_db",
+      "value": 0,
+      "seconds": 38.94,
+      "layer": "simulated_channel",
+      "exact": false,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 3,
+        "erasures": 3,
+        "symbols": 59,
+        "bit_errors": 0,
+        "decided_bits": 336
+      },
+      "frames": [],
+      "offline_scan_seconds": 10.950321300000041,
+      "seed": 623101,
+      "sigma": 1122.0281825679217,
+      "noise_sha256": "26c4d8bfc5bec5bc6bf1f74d8100eba6f807973a297c7f40647b2a6c602ae39e",
+      "clipped": 0
+    },
+    {
+      "source": "0-protected-brief-meow.wav",
+      "file": "0031.wav",
+      "wav_sha256": "4069ba550949eb44cc48585c098e764d5398f297d5288463e6096e9ec8aa157e",
+      "carrier": "protected-brief-meow",
+      "factor": "gain_db",
+      "value": -12,
+      "seconds": 38.94,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 59,
+        "bit_errors": 0,
+        "decided_bits": 354
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 38.94,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 34940,
+            "kind": "fact",
+            "fields": {
+              "subject": "D00",
+              "context": 60353,
+              "value": {
+                "wet": true
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.14811070000018844,
+      "clipped": 0
+    },
+    {
+      "source": "0-protected-brief-meow.wav",
+      "file": "0032.wav",
+      "wav_sha256": "850d435e172e2afd5226384b340f31dff6ba78b163c8a0fe9ceb5f5de6740212",
+      "carrier": "protected-brief-meow",
+      "factor": "gain_db",
+      "value": -6,
+      "seconds": 38.94,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 59,
+        "bit_errors": 0,
+        "decided_bits": 354
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 38.94,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 34940,
+            "kind": "fact",
+            "fields": {
+              "subject": "D00",
+              "context": 60353,
+              "value": {
+                "wet": true
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.1602120999998533,
+      "clipped": 0
+    },
+    {
+      "source": "0-protected-brief-meow.wav",
+      "file": "0033.wav",
+      "wav_sha256": "0623a2579812ddf27823d839be6c554556c26a4716f89cfd309455d6b1e51c0d",
+      "carrier": "protected-brief-meow",
+      "factor": "gain_db",
+      "value": 0,
+      "seconds": 38.94,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 59,
+        "bit_errors": 0,
+        "decided_bits": 354
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 38.94,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 34940,
+            "kind": "fact",
+            "fields": {
+              "subject": "D00",
+              "context": 60353,
+              "value": {
+                "wet": true
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.14892699999995784,
+      "clipped": 0
+    },
+    {
+      "source": "0-protected-brief-meow.wav",
+      "file": "0034.wav",
+      "wav_sha256": "c48c04e54f5d2c507b7e6a2616bc9e73304246b72021375bd5282183909cb2e5",
+      "carrier": "protected-brief-meow",
+      "factor": "gain_db",
+      "value": 6,
+      "seconds": 38.94,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 59,
+        "bit_errors": 0,
+        "decided_bits": 354
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 38.94,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 34940,
+            "kind": "fact",
+            "fields": {
+              "subject": "D00",
+              "context": 60353,
+              "value": {
+                "wet": true
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.14372240000011516,
+      "clipped": 0
+    },
+    {
+      "source": "0-protected-brief-meow.wav",
+      "file": "0035.wav",
+      "wav_sha256": "38a2056b693e26e22f4d3e3a8e9fe4e06ad14a7e04a6ea4512e5223441316f70",
+      "carrier": "protected-brief-meow",
+      "factor": "echo",
+      "value": "light",
+      "seconds": 38.94,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 59,
+        "bit_errors": 0,
+        "decided_bits": 354
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 38.94,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 34940,
+            "kind": "fact",
+            "fields": {
+              "subject": "D00",
+              "context": 60353,
+              "value": {
+                "wet": true
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.14508829999999762,
+      "ir_sha256": "1c127433fb56c6254ad9a15036e7a37ad1113df44f65870355e94808d5e6ebb6",
+      "clipped": 0
+    },
+    {
+      "source": "0-protected-brief-meow.wav",
+      "file": "0036.wav",
+      "wav_sha256": "abcddba7b3bc43b3add098bbec110a84346771d3dda03f3d6dc0be29e0c9dbf7",
+      "carrier": "protected-brief-meow",
+      "factor": "echo",
+      "value": "medium",
+      "seconds": 38.94,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 59,
+        "bit_errors": 0,
+        "decided_bits": 354
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 38.94,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 34940,
+            "kind": "fact",
+            "fields": {
+              "subject": "D00",
+              "context": 60353,
+              "value": {
+                "wet": true
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.14663420000010774,
+      "ir_sha256": "be6194ce1ef9f61b2df71ca30145875cddde109ec4bb2f695802d9de6449ef02",
+      "clipped": 0
+    },
+    {
+      "source": "0-protected-brief-meow.wav",
+      "file": "0037.wav",
+      "wav_sha256": "417906989dbd79b1b2aa4eec3c68568b3432352403e7207fed27219d4e82165b",
+      "carrier": "protected-brief-meow",
+      "factor": "echo",
+      "value": "heavy",
+      "seconds": 38.94,
+      "layer": "simulated_channel",
+      "exact": false,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 13,
+        "erasures": 13,
+        "symbols": 59,
+        "bit_errors": 0,
+        "decided_bits": 276
+      },
+      "frames": [],
+      "offline_scan_seconds": 8.394177200000058,
+      "ir_sha256": "597707263af27dae3354df1f50cbe88fb8829ac44a44c1d0ece7d4d1616ddb4f",
+      "clipped": 0
+    },
+    {
+      "source": "0-protected-brief-meow.wav",
+      "file": "0038.wav",
+      "wav_sha256": "f24a009041546869bc794f4e375d3c6ed2ef8219bc38af1d7d3b041f735b1b34",
+      "carrier": "protected-brief-meow",
+      "factor": "clock_ppm",
+      "value": -500,
+      "seconds": 38.920541666666665,
+      "layer": "simulated_channel",
+      "exact": false,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": null,
+      "frames": [],
+      "offline_scan_seconds": 4.135799700000007,
+      "clipped": 0
+    },
+    {
+      "source": "0-protected-brief-meow.wav",
+      "file": "0039.wav",
+      "wav_sha256": "43a5b79b39395c446a5ce7b198bdadd5a23396101fdc203b0892c0a889317655",
+      "carrier": "protected-brief-meow",
+      "factor": "clock_ppm",
+      "value": -200,
+      "seconds": 38.932208333333335,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": null,
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 38.932208333333335,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 34940,
+            "kind": "fact",
+            "fields": {
+              "subject": "D00",
+              "context": 60353,
+              "value": {
+                "wet": true
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.2174017999998341,
+      "clipped": 0
+    },
+    {
+      "source": "0-protected-brief-meow.wav",
+      "file": "0040.wav",
+      "wav_sha256": "de5abf2331dd4a3c9e4028fc645a365c8fdd573f536233359e3e927fccdec918",
+      "carrier": "protected-brief-meow",
+      "factor": "clock_ppm",
+      "value": -100,
+      "seconds": 38.936125,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": null,
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 38.936125,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 34940,
+            "kind": "fact",
+            "fields": {
+              "subject": "D00",
+              "context": 60353,
+              "value": {
+                "wet": true
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.1971026000001075,
+      "clipped": 0
+    },
+    {
+      "source": "0-protected-brief-meow.wav",
+      "file": "0041.wav",
+      "wav_sha256": "0623a2579812ddf27823d839be6c554556c26a4716f89cfd309455d6b1e51c0d",
+      "carrier": "protected-brief-meow",
+      "factor": "clock_ppm",
+      "value": 0,
+      "seconds": 38.94,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": null,
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 38.94,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 34940,
+            "kind": "fact",
+            "fields": {
+              "subject": "D00",
+              "context": 60353,
+              "value": {
+                "wet": true
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.20215280000002167,
+      "clipped": 0
+    },
+    {
+      "source": "0-protected-brief-meow.wav",
+      "file": "0042.wav",
+      "wav_sha256": "b92dd58a24498acc271ca7029a8d3b647d3f9d3d3b0856aa8a980587b28cc58c",
+      "carrier": "protected-brief-meow",
+      "factor": "clock_ppm",
+      "value": 100,
+      "seconds": 38.943875,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": null,
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 38.94,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 34940,
+            "kind": "fact",
+            "fields": {
+              "subject": "D00",
+              "context": 60353,
+              "value": {
+                "wet": true
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.18917289999990317,
+      "clipped": 0
+    },
+    {
+      "source": "0-protected-brief-meow.wav",
+      "file": "0043.wav",
+      "wav_sha256": "68352bcc44dd7d566dd1bf98a815d91293f4d306954bea20e4d329c1e87b098b",
+      "carrier": "protected-brief-meow",
+      "factor": "clock_ppm",
+      "value": 200,
+      "seconds": 38.94779166666667,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": null,
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 38.94,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 34940,
+            "kind": "fact",
+            "fields": {
+              "subject": "D00",
+              "context": 60353,
+              "value": {
+                "wet": true
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.20732270000007702,
+      "clipped": 0
+    },
+    {
+      "source": "0-protected-brief-meow.wav",
+      "file": "0044.wav",
+      "wav_sha256": "9f3dd0241ce570b47fc874860541ad8090ea718bad6d9e8b23f43e4b0c4a4400",
+      "carrier": "protected-brief-meow",
+      "factor": "clock_ppm",
+      "value": 500,
+      "seconds": 38.95945833333333,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": null,
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 38.943875,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 34940,
+            "kind": "fact",
+            "fields": {
+              "subject": "D00",
+              "context": 60353,
+              "value": {
+                "wet": true
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.2858426000000236,
+      "clipped": 0
+    },
+    {
+      "source": "0-protected-brief-meow.wav",
+      "file": "0045.wav",
+      "wav_sha256": "c5cd2055efbb14255b05f9979da4a68c1f85416582218dda637fdc28859df083",
+      "carrier": "protected-brief-meow",
+      "factor": "roundtrip_hz",
+      "value": 44100,
+      "seconds": 38.94,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 59,
+        "bit_errors": 0,
+        "decided_bits": 354
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 38.94,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 34940,
+            "kind": "fact",
+            "fields": {
+              "subject": "D00",
+              "context": 60353,
+              "value": {
+                "wet": true
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.1497074999999768,
+      "clipped": 0
+    },
+    {
+      "source": "0-protected-brief-meow.wav",
+      "file": "0046.wav",
+      "wav_sha256": "0623a2579812ddf27823d839be6c554556c26a4716f89cfd309455d6b1e51c0d",
+      "carrier": "protected-brief-meow",
+      "factor": "roundtrip_hz",
+      "value": 48000,
+      "seconds": 38.94,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 59,
+        "bit_errors": 0,
+        "decided_bits": 354
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 38.94,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 34940,
+            "kind": "fact",
+            "fields": {
+              "subject": "D00",
+              "context": 60353,
+              "value": {
+                "wet": true
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.15623900000014146,
+      "clipped": 0
+    },
+    {
+      "source": "0-protected-brief-meow.wav",
+      "file": "0047.wav",
+      "wav_sha256": "7057fb6b7a62272dd2bbd0ec88af57f46eb1866f1e562f71121632bbaf29739d",
+      "carrier": "protected-brief-meow",
+      "factor": "prefix",
+      "value": 6789,
+      "seconds": 39.222875,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 59,
+        "bit_errors": 0,
+        "decided_bits": 354
+      },
+      "frames": [
+        {
+          "start_seconds": 0.28,
+          "end_seconds": 39.22,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 34940,
+            "kind": "fact",
+            "fields": {
+              "subject": "D00",
+              "context": 60353,
+              "value": {
+                "wet": true
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.23971849999998085,
+      "clipped": 0
+    },
+    {
+      "source": "0-protected-brief-meow.wav",
+      "file": "0048.wav",
+      "wav_sha256": "739b55bf9eaf8ac14e99a8682919fbc77360e33cf171bb09163842b4ae7b12d3",
+      "carrier": "protected-brief-meow",
+      "factor": "preamble_mute",
+      "value": 2,
+      "seconds": 38.94,
+      "layer": "simulated_channel",
+      "exact": false,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 2,
+        "erasures": 2,
+        "symbols": 59,
+        "bit_errors": 0,
+        "decided_bits": 342
+      },
+      "frames": [],
+      "offline_scan_seconds": 4.105648299999984,
+      "clipped": 0
+    },
+    {
+      "source": "0-protected-brief-meow.wav",
+      "file": "0049.wav",
+      "wav_sha256": "8c9412f7c64ff9fe02c5d96c7404bf04b46964c7fa6dc1f2947fe1178008dc97",
+      "carrier": "protected-brief-meow",
+      "factor": "slot_mute",
+      "value": 1,
+      "seconds": 38.94,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 1,
+        "erasures": 1,
+        "symbols": 59,
+        "bit_errors": 0,
+        "decided_bits": 348
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 38.94,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 34940,
+            "kind": "fact",
+            "fields": {
+              "subject": "D00",
+              "context": 60353,
+              "value": {
+                "wet": true
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.2529131999999663,
+      "clipped": 0
+    },
+    {
+      "source": "0-protected-brief-meow.wav",
+      "file": "0050.wav",
+      "wav_sha256": "6de483bcd4eb111d593cdbb31eda2538c96651e3941d5b3f0853c18280fb311f",
+      "carrier": "protected-brief-meow",
+      "factor": "insert",
+      "value": 480,
+      "seconds": 38.96,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": null,
+      "frames": [
+        {
+          "start_seconds": 0.005,
+          "end_seconds": 38.95279166666667,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 34940,
+            "kind": "fact",
+            "fields": {
+              "subject": "D00",
+              "context": 60353,
+              "value": {
+                "wet": true
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.9518262999999934,
+      "clipped": 0
+    },
+    {
+      "source": "0-protected-brief-meow.wav",
+      "file": "0051.wav",
+      "wav_sha256": "14086aeb21420f57ccc603030fe1422ebbb79bd5bc4ac724ebbe1740ca6cd598",
+      "carrier": "protected-brief-meow",
+      "factor": "delete",
+      "value": 480,
+      "seconds": 38.92,
+      "layer": "simulated_channel",
+      "exact": false,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": null,
+      "frames": [],
+      "offline_scan_seconds": 4.513108599999896,
+      "clipped": 0
+    },
+    {
+      "source": "1-brief-meow.wav",
+      "file": "0052.wav",
+      "wav_sha256": "1ef6181e581e150bbd2960d5f711c37c574f67d54c7ea6f650e5a244bc6a4335",
+      "carrier": "brief-meow",
+      "factor": "clean",
+      "value": 0,
+      "seconds": 34.98,
+      "layer": "digital_reference",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 53,
+        "bit_errors": 0,
+        "decided_bits": 318
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 34.98,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 37623,
+            "kind": "fact",
+            "fields": {
+              "subject": "D01",
+              "context": 13274,
+              "value": {
+                "open": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.1710485000000972,
+      "clipped": 0
+    },
+    {
+      "source": "1-brief-meow.wav",
+      "file": "0053.wav",
+      "wav_sha256": "579ad04ee9dda05f7664436e3a50d8370c16bf948ffd74be74f595fa756a2443",
+      "carrier": "brief-meow",
+      "factor": "snr_db",
+      "value": 30,
+      "seconds": 34.98,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 53,
+        "bit_errors": 0,
+        "decided_bits": 318
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 34.98,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 37623,
+            "kind": "fact",
+            "fields": {
+              "subject": "D01",
+              "context": 13274,
+              "value": {
+                "open": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.17742730000009033,
+      "seed": 623124,
+      "sigma": 34.32926816754947,
+      "noise_sha256": "07e5eb1378dc148a0c1ec7c5676a2877a140a56e8db7a474dd3315fe59d4a622",
+      "clipped": 0
+    },
+    {
+      "source": "1-brief-meow.wav",
+      "file": "0054.wav",
+      "wav_sha256": "d3115bb9d17d4cd1503d80f4f485df31dfd0399659cd7bbb6587de5fc2594165",
+      "carrier": "brief-meow",
+      "factor": "snr_db",
+      "value": 20,
+      "seconds": 34.98,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 53,
+        "bit_errors": 0,
+        "decided_bits": 318
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 34.98,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 37623,
+            "kind": "fact",
+            "fields": {
+              "subject": "D01",
+              "context": 13274,
+              "value": {
+                "open": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.16417719999981273,
+      "seed": 623125,
+      "sigma": 108.55867781617117,
+      "noise_sha256": "ee6169e06d08a707717f6d3bcfc5f9822a687a66e14f2d381dca6c9ea2819d3a",
+      "clipped": 0
+    },
+    {
+      "source": "1-brief-meow.wav",
+      "file": "0055.wav",
+      "wav_sha256": "8f5d4fe2b07ea4ed924c05d83d2f62628af927e49277a48e342c6d67df981baf",
+      "carrier": "brief-meow",
+      "factor": "snr_db",
+      "value": 10,
+      "seconds": 34.98,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 53,
+        "bit_errors": 0,
+        "decided_bits": 318
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 34.98,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 37623,
+            "kind": "fact",
+            "fields": {
+              "subject": "D01",
+              "context": 13274,
+              "value": {
+                "open": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.1857748999998421,
+      "seed": 623126,
+      "sigma": 343.29268167549475,
+      "noise_sha256": "13e5a12360d5b0869b8d570286c03871da33781ecad5bc96e61fca680cc827f6",
+      "clipped": 0
+    },
+    {
+      "source": "1-brief-meow.wav",
+      "file": "0056.wav",
+      "wav_sha256": "1d583b26483de4f070a60c1c47020e7df54eb5d99df072960eda1e58ad7ac50d",
+      "carrier": "brief-meow",
+      "factor": "snr_db",
+      "value": 0,
+      "seconds": 34.98,
+      "layer": "simulated_channel",
+      "exact": false,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 4,
+        "erasures": 4,
+        "symbols": 53,
+        "bit_errors": 0,
+        "decided_bits": 294
+      },
+      "frames": [],
+      "offline_scan_seconds": 9.76448430000005,
+      "seed": 623127,
+      "sigma": 1085.5867781617117,
+      "noise_sha256": "ea00b942368cac0a1d3624ffb9fcaada218cbb2ddacecf297e08935b34cc674e",
+      "clipped": 0
+    },
+    {
+      "source": "1-brief-meow.wav",
+      "file": "0057.wav",
+      "wav_sha256": "291317d7254362db95b6fc47697a4390a69f65d4fee1777f309f33998bed6e0a",
+      "carrier": "brief-meow",
+      "factor": "gain_db",
+      "value": -12,
+      "seconds": 34.98,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 53,
+        "bit_errors": 0,
+        "decided_bits": 318
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 34.98,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 37623,
+            "kind": "fact",
+            "fields": {
+              "subject": "D01",
+              "context": 13274,
+              "value": {
+                "open": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.13194900000007692,
+      "clipped": 0
+    },
+    {
+      "source": "1-brief-meow.wav",
+      "file": "0058.wav",
+      "wav_sha256": "4c6dfc75ecf38fb819bb6ec39a5f926c6c389d62fc507a46a21ad8f776a37e09",
+      "carrier": "brief-meow",
+      "factor": "gain_db",
+      "value": -6,
+      "seconds": 34.98,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 53,
+        "bit_errors": 0,
+        "decided_bits": 318
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 34.98,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 37623,
+            "kind": "fact",
+            "fields": {
+              "subject": "D01",
+              "context": 13274,
+              "value": {
+                "open": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.12639160000003358,
+      "clipped": 0
+    },
+    {
+      "source": "1-brief-meow.wav",
+      "file": "0059.wav",
+      "wav_sha256": "1ef6181e581e150bbd2960d5f711c37c574f67d54c7ea6f650e5a244bc6a4335",
+      "carrier": "brief-meow",
+      "factor": "gain_db",
+      "value": 0,
+      "seconds": 34.98,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 53,
+        "bit_errors": 0,
+        "decided_bits": 318
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 34.98,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 37623,
+            "kind": "fact",
+            "fields": {
+              "subject": "D01",
+              "context": 13274,
+              "value": {
+                "open": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.12694820000001528,
+      "clipped": 0
+    },
+    {
+      "source": "1-brief-meow.wav",
+      "file": "0060.wav",
+      "wav_sha256": "b1ab9dbc337857acff124d86fa39c5a01a3b6c7b7db91cedd04d94955fa20c63",
+      "carrier": "brief-meow",
+      "factor": "gain_db",
+      "value": 6,
+      "seconds": 34.98,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 53,
+        "bit_errors": 0,
+        "decided_bits": 318
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 34.98,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 37623,
+            "kind": "fact",
+            "fields": {
+              "subject": "D01",
+              "context": 13274,
+              "value": {
+                "open": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.1309132999999747,
+      "clipped": 0
+    },
+    {
+      "source": "1-brief-meow.wav",
+      "file": "0061.wav",
+      "wav_sha256": "7d41013ca923d611594d8953948ef51c88ab7338de43f1232bbbc8dffb0c20a1",
+      "carrier": "brief-meow",
+      "factor": "echo",
+      "value": "light",
+      "seconds": 34.98,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 53,
+        "bit_errors": 0,
+        "decided_bits": 318
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 34.98,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 37623,
+            "kind": "fact",
+            "fields": {
+              "subject": "D01",
+              "context": 13274,
+              "value": {
+                "open": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.1430009999999129,
+      "ir_sha256": "1c127433fb56c6254ad9a15036e7a37ad1113df44f65870355e94808d5e6ebb6",
+      "clipped": 0
+    },
+    {
+      "source": "1-brief-meow.wav",
+      "file": "0062.wav",
+      "wav_sha256": "1dce5f3dea7d26a09bb213763121e1dd54a3d7de8a42ccf0c197ce59ea8b5b1a",
+      "carrier": "brief-meow",
+      "factor": "echo",
+      "value": "medium",
+      "seconds": 34.98,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 53,
+        "bit_errors": 0,
+        "decided_bits": 318
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 34.98,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 37623,
+            "kind": "fact",
+            "fields": {
+              "subject": "D01",
+              "context": 13274,
+              "value": {
+                "open": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.1355343999998695,
+      "ir_sha256": "be6194ce1ef9f61b2df71ca30145875cddde109ec4bb2f695802d9de6449ef02",
+      "clipped": 0
+    },
+    {
+      "source": "1-brief-meow.wav",
+      "file": "0063.wav",
+      "wav_sha256": "a406ffa3f0c047d42ea7a5ce6f5e1be95ef70fe5b83a075cfc9ee3f09e1bc78b",
+      "carrier": "brief-meow",
+      "factor": "echo",
+      "value": "heavy",
+      "seconds": 34.98,
+      "layer": "simulated_channel",
+      "exact": false,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 10,
+        "erasures": 10,
+        "symbols": 53,
+        "bit_errors": 0,
+        "decided_bits": 258
+      },
+      "frames": [],
+      "offline_scan_seconds": 5.890782400000035,
+      "ir_sha256": "597707263af27dae3354df1f50cbe88fb8829ac44a44c1d0ece7d4d1616ddb4f",
+      "clipped": 0
+    },
+    {
+      "source": "1-brief-meow.wav",
+      "file": "0064.wav",
+      "wav_sha256": "d5112c32980d76ae3ed719f28b085067a16e46e74016c087f744a3fd24a95e6c",
+      "carrier": "brief-meow",
+      "factor": "clock_ppm",
+      "value": -500,
+      "seconds": 34.9625,
+      "layer": "simulated_channel",
+      "exact": false,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": null,
+      "frames": [],
+      "offline_scan_seconds": 2.5664641999999276,
+      "clipped": 0
+    },
+    {
+      "source": "1-brief-meow.wav",
+      "file": "0065.wav",
+      "wav_sha256": "54655c813d0c8c9483875d91f123a36ee70b090a7412c1a52a7312f655b38d75",
+      "carrier": "brief-meow",
+      "factor": "clock_ppm",
+      "value": -200,
+      "seconds": 34.973,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": null,
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 34.973,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 37623,
+            "kind": "fact",
+            "fields": {
+              "subject": "D01",
+              "context": 13274,
+              "value": {
+                "open": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.145709399999987,
+      "clipped": 0
+    },
+    {
+      "source": "1-brief-meow.wav",
+      "file": "0066.wav",
+      "wav_sha256": "6ae958905f9e195672ab9f0c2fac994c5124ac705095f006996728c6822e4906",
+      "carrier": "brief-meow",
+      "factor": "clock_ppm",
+      "value": -100,
+      "seconds": 34.9765,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": null,
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 34.9765,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 37623,
+            "kind": "fact",
+            "fields": {
+              "subject": "D01",
+              "context": 13274,
+              "value": {
+                "open": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.13688389999992978,
+      "clipped": 0
+    },
+    {
+      "source": "1-brief-meow.wav",
+      "file": "0067.wav",
+      "wav_sha256": "1ef6181e581e150bbd2960d5f711c37c574f67d54c7ea6f650e5a244bc6a4335",
+      "carrier": "brief-meow",
+      "factor": "clock_ppm",
+      "value": 0,
+      "seconds": 34.98,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": null,
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 34.98,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 37623,
+            "kind": "fact",
+            "fields": {
+              "subject": "D01",
+              "context": 13274,
+              "value": {
+                "open": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.13708279999991646,
+      "clipped": 0
+    },
+    {
+      "source": "1-brief-meow.wav",
+      "file": "0068.wav",
+      "wav_sha256": "f359aeaeb1a08114b7e66826a01de7c82540c7770907e795abc5a8d571273ce4",
+      "carrier": "brief-meow",
+      "factor": "clock_ppm",
+      "value": 100,
+      "seconds": 34.9835,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": null,
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 34.98,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 37623,
+            "kind": "fact",
+            "fields": {
+              "subject": "D01",
+              "context": 13274,
+              "value": {
+                "open": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.14297129999999925,
+      "clipped": 0
+    },
+    {
+      "source": "1-brief-meow.wav",
+      "file": "0069.wav",
+      "wav_sha256": "97dfc447dfcf1ef5ae57a1c6d4c270548d36c680e3f9ca87b00fcaffc43df0d2",
+      "carrier": "brief-meow",
+      "factor": "clock_ppm",
+      "value": 200,
+      "seconds": 34.987,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": null,
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 34.98,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 37623,
+            "kind": "fact",
+            "fields": {
+              "subject": "D01",
+              "context": 13274,
+              "value": {
+                "open": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.14262339999982032,
+      "clipped": 0
+    },
+    {
+      "source": "1-brief-meow.wav",
+      "file": "0070.wav",
+      "wav_sha256": "6b1b06f8114a80fa872c8705d664295004dca59918821d783187669bad335c9c",
+      "carrier": "brief-meow",
+      "factor": "clock_ppm",
+      "value": 500,
+      "seconds": 34.9975,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": null,
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 34.9835,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 37623,
+            "kind": "fact",
+            "fields": {
+              "subject": "D01",
+              "context": 13274,
+              "value": {
+                "open": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.21902589999990596,
+      "clipped": 0
+    },
+    {
+      "source": "1-brief-meow.wav",
+      "file": "0071.wav",
+      "wav_sha256": "6890014fe25d8aa83df26c40b10eb9d74eb123fd24f8a8c24cc21403dc79c6a1",
+      "carrier": "brief-meow",
+      "factor": "roundtrip_hz",
+      "value": 44100,
+      "seconds": 34.98,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 53,
+        "bit_errors": 0,
+        "decided_bits": 318
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 34.98,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 37623,
+            "kind": "fact",
+            "fields": {
+              "subject": "D01",
+              "context": 13274,
+              "value": {
+                "open": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.15152389999980187,
+      "clipped": 0
+    },
+    {
+      "source": "1-brief-meow.wav",
+      "file": "0072.wav",
+      "wav_sha256": "1ef6181e581e150bbd2960d5f711c37c574f67d54c7ea6f650e5a244bc6a4335",
+      "carrier": "brief-meow",
+      "factor": "roundtrip_hz",
+      "value": 48000,
+      "seconds": 34.98,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 53,
+        "bit_errors": 0,
+        "decided_bits": 318
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 34.98,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 37623,
+            "kind": "fact",
+            "fields": {
+              "subject": "D01",
+              "context": 13274,
+              "value": {
+                "open": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.16019319999986692,
+      "clipped": 0
+    },
+    {
+      "source": "1-brief-meow.wav",
+      "file": "0073.wav",
+      "wav_sha256": "65d20efdd7fce0c2b38e9cdc31213fe71d92ef842d900acf22c7e71375821280",
+      "carrier": "brief-meow",
+      "factor": "prefix",
+      "value": 6789,
+      "seconds": 35.262875,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 53,
+        "bit_errors": 0,
+        "decided_bits": 318
+      },
+      "frames": [
+        {
+          "start_seconds": 0.28,
+          "end_seconds": 35.26,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 37623,
+            "kind": "fact",
+            "fields": {
+              "subject": "D01",
+              "context": 13274,
+              "value": {
+                "open": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.24501850000001468,
+      "clipped": 0
+    },
+    {
+      "source": "1-brief-meow.wav",
+      "file": "0074.wav",
+      "wav_sha256": "32e3cd2b9848034d3f07adbd1917c87b4d61a5a54722842c3c01725155f940c3",
+      "carrier": "brief-meow",
+      "factor": "preamble_mute",
+      "value": 2,
+      "seconds": 34.98,
+      "layer": "simulated_channel",
+      "exact": false,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 2,
+        "erasures": 2,
+        "symbols": 53,
+        "bit_errors": 0,
+        "decided_bits": 306
+      },
+      "frames": [],
+      "offline_scan_seconds": 2.6266865000000053,
+      "clipped": 0
+    },
+    {
+      "source": "1-brief-meow.wav",
+      "file": "0075.wav",
+      "wav_sha256": "66d2e246c3a525a9e9bc384fc7e54bcc68e0b75522ecbcfc64d797d65bb5dc6f",
+      "carrier": "brief-meow",
+      "factor": "slot_mute",
+      "value": 1,
+      "seconds": 34.98,
+      "layer": "simulated_channel",
+      "exact": false,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 1,
+        "erasures": 1,
+        "symbols": 53,
+        "bit_errors": 0,
+        "decided_bits": 312
+      },
+      "frames": [],
+      "offline_scan_seconds": 2.7111942999999883,
+      "clipped": 0
+    },
+    {
+      "source": "1-brief-meow.wav",
+      "file": "0076.wav",
+      "wav_sha256": "194f811f0ed6869992220fe7f393e9aa6e6ade2c96d47985b40369a2e806b562",
+      "carrier": "brief-meow",
+      "factor": "insert",
+      "value": 480,
+      "seconds": 35.0,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": null,
+      "frames": [
+        {
+          "start_seconds": 0.01,
+          "end_seconds": 34.99,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 37623,
+            "kind": "fact",
+            "fields": {
+              "subject": "D01",
+              "context": 13274,
+              "value": {
+                "open": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.31368829999996706,
+      "clipped": 0
+    },
+    {
+      "source": "1-brief-meow.wav",
+      "file": "0077.wav",
+      "wav_sha256": "8012c0464ae30d960bb517676ac5a34265c44f54750ed661c654ce9393cbd0d4",
+      "carrier": "brief-meow",
+      "factor": "delete",
+      "value": 480,
+      "seconds": 34.96,
+      "layer": "simulated_channel",
+      "exact": false,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": null,
+      "frames": [],
+      "offline_scan_seconds": 2.746161400000119,
+      "clipped": 0
+    },
+    {
+      "source": "1-protected-brief-meow.wav",
+      "file": "0078.wav",
+      "wav_sha256": "f8ec22350d0bb01554b1a43e9815e84c8cfd37954999d0c1954a416a7a11e7d7",
+      "carrier": "protected-brief-meow",
+      "factor": "clean",
+      "value": 0,
+      "seconds": 44.22,
+      "layer": "digital_reference",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 67,
+        "bit_errors": 0,
+        "decided_bits": 402
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 44.22,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 37623,
+            "kind": "fact",
+            "fields": {
+              "subject": "D01",
+              "context": 13274,
+              "value": {
+                "open": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.15917300000000978,
+      "clipped": 0
+    },
+    {
+      "source": "1-protected-brief-meow.wav",
+      "file": "0079.wav",
+      "wav_sha256": "6f3bdc5705e30f3d6af80d31fcdaf06c3604ee974b343264086ab02e1146c5e1",
+      "carrier": "protected-brief-meow",
+      "factor": "snr_db",
+      "value": 30,
+      "seconds": 44.22,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 67,
+        "bit_errors": 0,
+        "decided_bits": 402
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 44.22,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 37623,
+            "kind": "fact",
+            "fields": {
+              "subject": "D01",
+              "context": 13274,
+              "value": {
+                "open": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.15762130000007346,
+      "seed": 623150,
+      "sigma": 33.29992462914592,
+      "noise_sha256": "d7f05e47ff314ce932b38426bdfeead3f14fe7e52f8df49f86255dbb00249944",
+      "clipped": 0
+    },
+    {
+      "source": "1-protected-brief-meow.wav",
+      "file": "0080.wav",
+      "wav_sha256": "e748fffc1e4fba039d3a6fdeef33beca9cbe95a8a372612f62892a4e60eb75ca",
+      "carrier": "protected-brief-meow",
+      "factor": "snr_db",
+      "value": 20,
+      "seconds": 44.22,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 67,
+        "bit_errors": 0,
+        "decided_bits": 402
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 44.22,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 37623,
+            "kind": "fact",
+            "fields": {
+              "subject": "D01",
+              "context": 13274,
+              "value": {
+                "open": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.16109629999982644,
+      "seed": 623151,
+      "sigma": 105.30360774003896,
+      "noise_sha256": "43f9d790d0cdc3893001c0108e4de691f3180389de23065ac64c9abf7317f5a2",
+      "clipped": 0
+    },
+    {
+      "source": "1-protected-brief-meow.wav",
+      "file": "0081.wav",
+      "wav_sha256": "fefcc8b1bdf504c3973417039658559a8a1feac4581c59fa11a33fdc05414542",
+      "carrier": "protected-brief-meow",
+      "factor": "snr_db",
+      "value": 10,
+      "seconds": 44.22,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 67,
+        "bit_errors": 0,
+        "decided_bits": 402
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 44.22,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 37623,
+            "kind": "fact",
+            "fields": {
+              "subject": "D01",
+              "context": 13274,
+              "value": {
+                "open": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.1605494999998882,
+      "seed": 623152,
+      "sigma": 332.99924629145926,
+      "noise_sha256": "49bc0ba5093773eacb9c4f482d99fcbacb33f45b73997055b2d538f7552a2507",
+      "clipped": 0
+    },
+    {
+      "source": "1-protected-brief-meow.wav",
+      "file": "0082.wav",
+      "wav_sha256": "5dbc83a4667fac553a05030bd1263d5df461a39a8d406b491f0c38b7c9e32adb",
+      "carrier": "protected-brief-meow",
+      "factor": "snr_db",
+      "value": 0,
+      "seconds": 44.22,
+      "layer": "simulated_channel",
+      "exact": false,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 6,
+        "erasures": 6,
+        "symbols": 67,
+        "bit_errors": 0,
+        "decided_bits": 366
+      },
+      "frames": [],
+      "offline_scan_seconds": 13.272241799999847,
+      "seed": 623153,
+      "sigma": 1053.0360774003896,
+      "noise_sha256": "bf72bcb463d61a42979271fa56247cbf1189c0fdea463df07f864ba877e97fff",
+      "clipped": 0
+    },
+    {
+      "source": "1-protected-brief-meow.wav",
+      "file": "0083.wav",
+      "wav_sha256": "5376305cf0c333c9a0c4c5ddfa6e65d6078dc46ce571a1654cf4798451195213",
+      "carrier": "protected-brief-meow",
+      "factor": "gain_db",
+      "value": -12,
+      "seconds": 44.22,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 67,
+        "bit_errors": 0,
+        "decided_bits": 402
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 44.22,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 37623,
+            "kind": "fact",
+            "fields": {
+              "subject": "D01",
+              "context": 13274,
+              "value": {
+                "open": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.15742769999997108,
+      "clipped": 0
+    },
+    {
+      "source": "1-protected-brief-meow.wav",
+      "file": "0084.wav",
+      "wav_sha256": "86f16b47c4065dc24a3e16aeb77c40d9cd51d6c70ae97c1660efc087703d2511",
+      "carrier": "protected-brief-meow",
+      "factor": "gain_db",
+      "value": -6,
+      "seconds": 44.22,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 67,
+        "bit_errors": 0,
+        "decided_bits": 402
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 44.22,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 37623,
+            "kind": "fact",
+            "fields": {
+              "subject": "D01",
+              "context": 13274,
+              "value": {
+                "open": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.17709320000017215,
+      "clipped": 0
+    },
+    {
+      "source": "1-protected-brief-meow.wav",
+      "file": "0085.wav",
+      "wav_sha256": "f8ec22350d0bb01554b1a43e9815e84c8cfd37954999d0c1954a416a7a11e7d7",
+      "carrier": "protected-brief-meow",
+      "factor": "gain_db",
+      "value": 0,
+      "seconds": 44.22,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 67,
+        "bit_errors": 0,
+        "decided_bits": 402
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 44.22,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 37623,
+            "kind": "fact",
+            "fields": {
+              "subject": "D01",
+              "context": 13274,
+              "value": {
+                "open": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.17700779999995575,
+      "clipped": 0
+    },
+    {
+      "source": "1-protected-brief-meow.wav",
+      "file": "0086.wav",
+      "wav_sha256": "1dad318dfed4f792dbe0d4f3a19dbb492c137bf44aca49883ff70634f700cc9a",
+      "carrier": "protected-brief-meow",
+      "factor": "gain_db",
+      "value": 6,
+      "seconds": 44.22,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 67,
+        "bit_errors": 0,
+        "decided_bits": 402
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 44.22,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 37623,
+            "kind": "fact",
+            "fields": {
+              "subject": "D01",
+              "context": 13274,
+              "value": {
+                "open": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.2704407999999603,
+      "clipped": 0
+    },
+    {
+      "source": "1-protected-brief-meow.wav",
+      "file": "0087.wav",
+      "wav_sha256": "b0ad933e9dc949b780556a8d20067cc23f31fe2f427a28b630ecb69a5268ba8e",
+      "carrier": "protected-brief-meow",
+      "factor": "echo",
+      "value": "light",
+      "seconds": 44.22,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 67,
+        "bit_errors": 0,
+        "decided_bits": 402
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 44.22,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 37623,
+            "kind": "fact",
+            "fields": {
+              "subject": "D01",
+              "context": 13274,
+              "value": {
+                "open": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.1598908000000847,
+      "ir_sha256": "1c127433fb56c6254ad9a15036e7a37ad1113df44f65870355e94808d5e6ebb6",
+      "clipped": 0
+    },
+    {
+      "source": "1-protected-brief-meow.wav",
+      "file": "0088.wav",
+      "wav_sha256": "9e7e88f56613e99eaffcb18fa7004b945972bda24a092b32725bdd2dda4e9cfc",
+      "carrier": "protected-brief-meow",
+      "factor": "echo",
+      "value": "medium",
+      "seconds": 44.22,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 67,
+        "bit_errors": 0,
+        "decided_bits": 402
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 44.22,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 37623,
+            "kind": "fact",
+            "fields": {
+              "subject": "D01",
+              "context": 13274,
+              "value": {
+                "open": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.16723320000005515,
+      "ir_sha256": "be6194ce1ef9f61b2df71ca30145875cddde109ec4bb2f695802d9de6449ef02",
+      "clipped": 0
+    },
+    {
+      "source": "1-protected-brief-meow.wav",
+      "file": "0089.wav",
+      "wav_sha256": "0d3aade0f368558d70bf9b274ba31f1a64e7719cc98f68c3621921e7835e8ed5",
+      "carrier": "protected-brief-meow",
+      "factor": "echo",
+      "value": "heavy",
+      "seconds": 44.22,
+      "layer": "simulated_channel",
+      "exact": false,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 11,
+        "erasures": 11,
+        "symbols": 67,
+        "bit_errors": 0,
+        "decided_bits": 336
+      },
+      "frames": [],
+      "offline_scan_seconds": 7.518385999999964,
+      "ir_sha256": "597707263af27dae3354df1f50cbe88fb8829ac44a44c1d0ece7d4d1616ddb4f",
+      "clipped": 0
+    },
+    {
+      "source": "1-protected-brief-meow.wav",
+      "file": "0090.wav",
+      "wav_sha256": "59fe2477e1f6f6f3e87a71e5d458f3848920eb6b7fc64809878354eeaac8f81b",
+      "carrier": "protected-brief-meow",
+      "factor": "clock_ppm",
+      "value": -500,
+      "seconds": 44.197875,
+      "layer": "simulated_channel",
+      "exact": false,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": null,
+      "frames": [],
+      "offline_scan_seconds": 3.972239400000035,
+      "clipped": 0
+    },
+    {
+      "source": "1-protected-brief-meow.wav",
+      "file": "0091.wav",
+      "wav_sha256": "275563376e05c45a45be6d9dcde4ca0f670ec67432f1929b94d08d25f3dae6dd",
+      "carrier": "protected-brief-meow",
+      "factor": "clock_ppm",
+      "value": -200,
+      "seconds": 44.211166666666664,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": null,
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 44.211166666666664,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 37623,
+            "kind": "fact",
+            "fields": {
+              "subject": "D01",
+              "context": 13274,
+              "value": {
+                "open": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.22353419999990365,
+      "clipped": 0
+    },
+    {
+      "source": "1-protected-brief-meow.wav",
+      "file": "0092.wav",
+      "wav_sha256": "74f4d168189e61a462f3d53898956507e3e3cc5c7690453188cda36464b59711",
+      "carrier": "protected-brief-meow",
+      "factor": "clock_ppm",
+      "value": -100,
+      "seconds": 44.215583333333335,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": null,
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 44.215583333333335,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 37623,
+            "kind": "fact",
+            "fields": {
+              "subject": "D01",
+              "context": 13274,
+              "value": {
+                "open": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.19752089999997224,
+      "clipped": 0
+    },
+    {
+      "source": "1-protected-brief-meow.wav",
+      "file": "0093.wav",
+      "wav_sha256": "f8ec22350d0bb01554b1a43e9815e84c8cfd37954999d0c1954a416a7a11e7d7",
+      "carrier": "protected-brief-meow",
+      "factor": "clock_ppm",
+      "value": 0,
+      "seconds": 44.22,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": null,
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 44.22,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 37623,
+            "kind": "fact",
+            "fields": {
+              "subject": "D01",
+              "context": 13274,
+              "value": {
+                "open": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.21282320000000254,
+      "clipped": 0
+    },
+    {
+      "source": "1-protected-brief-meow.wav",
+      "file": "0094.wav",
+      "wav_sha256": "611d0667d3e2eeceef8d31f9eeb33cbae8ee99bc2271842ab77c7fbf92623c0f",
+      "carrier": "protected-brief-meow",
+      "factor": "clock_ppm",
+      "value": 100,
+      "seconds": 44.22441666666667,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": null,
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 44.22,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 37623,
+            "kind": "fact",
+            "fields": {
+              "subject": "D01",
+              "context": 13274,
+              "value": {
+                "open": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.20024540000008528,
+      "clipped": 0
+    },
+    {
+      "source": "1-protected-brief-meow.wav",
+      "file": "0095.wav",
+      "wav_sha256": "84008d490de84834a2a74419f8cdc0c50e03fa4351d5c98e3c37648a1fe554d5",
+      "carrier": "protected-brief-meow",
+      "factor": "clock_ppm",
+      "value": 200,
+      "seconds": 44.228833333333334,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": null,
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 44.22,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 37623,
+            "kind": "fact",
+            "fields": {
+              "subject": "D01",
+              "context": 13274,
+              "value": {
+                "open": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.19375300000001516,
+      "clipped": 0
+    },
+    {
+      "source": "1-protected-brief-meow.wav",
+      "file": "0096.wav",
+      "wav_sha256": "e9cd621282be6f66ffb0af5a9241274bd62544ae958a9a77d2e684aed5fc0a50",
+      "carrier": "protected-brief-meow",
+      "factor": "clock_ppm",
+      "value": 500,
+      "seconds": 44.242125,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": null,
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 44.228833333333334,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 37623,
+            "kind": "fact",
+            "fields": {
+              "subject": "D01",
+              "context": 13274,
+              "value": {
+                "open": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.453233199999886,
+      "clipped": 0
+    },
+    {
+      "source": "1-protected-brief-meow.wav",
+      "file": "0097.wav",
+      "wav_sha256": "f8d759cff66df9fc49be93257956bba2f3d3b30166b75c94a7e39ece8cf156ea",
+      "carrier": "protected-brief-meow",
+      "factor": "roundtrip_hz",
+      "value": 44100,
+      "seconds": 44.22,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 67,
+        "bit_errors": 0,
+        "decided_bits": 402
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 44.22,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 37623,
+            "kind": "fact",
+            "fields": {
+              "subject": "D01",
+              "context": 13274,
+              "value": {
+                "open": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.1843177000000651,
+      "clipped": 0
+    },
+    {
+      "source": "1-protected-brief-meow.wav",
+      "file": "0098.wav",
+      "wav_sha256": "f8ec22350d0bb01554b1a43e9815e84c8cfd37954999d0c1954a416a7a11e7d7",
+      "carrier": "protected-brief-meow",
+      "factor": "roundtrip_hz",
+      "value": 48000,
+      "seconds": 44.22,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 67,
+        "bit_errors": 0,
+        "decided_bits": 402
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 44.22,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 37623,
+            "kind": "fact",
+            "fields": {
+              "subject": "D01",
+              "context": 13274,
+              "value": {
+                "open": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.19015960000001542,
+      "clipped": 0
+    },
+    {
+      "source": "1-protected-brief-meow.wav",
+      "file": "0099.wav",
+      "wav_sha256": "a334df38ac79d200f4628b939d97dc5e3c15a1edb4821fda63967a50a97b9366",
+      "carrier": "protected-brief-meow",
+      "factor": "prefix",
+      "value": 6789,
+      "seconds": 44.502875,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 67,
+        "bit_errors": 0,
+        "decided_bits": 402
+      },
+      "frames": [
+        {
+          "start_seconds": 0.28,
+          "end_seconds": 44.5,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 37623,
+            "kind": "fact",
+            "fields": {
+              "subject": "D01",
+              "context": 13274,
+              "value": {
+                "open": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.29280480000011266,
+      "clipped": 0
+    },
+    {
+      "source": "1-protected-brief-meow.wav",
+      "file": "0100.wav",
+      "wav_sha256": "8ddbb12bdcfcfe289f89f92f18f6c728f9d6edb4adbce1fe01fbfda57158e0a8",
+      "carrier": "protected-brief-meow",
+      "factor": "preamble_mute",
+      "value": 2,
+      "seconds": 44.22,
+      "layer": "simulated_channel",
+      "exact": false,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 2,
+        "erasures": 2,
+        "symbols": 67,
+        "bit_errors": 0,
+        "decided_bits": 390
+      },
+      "frames": [],
+      "offline_scan_seconds": 4.118143700000019,
+      "clipped": 0
+    },
+    {
+      "source": "1-protected-brief-meow.wav",
+      "file": "0101.wav",
+      "wav_sha256": "9eb71e6450ef81d913618aeb445544e1e73bd4a005796c48365de24c7e7b4b9e",
+      "carrier": "protected-brief-meow",
+      "factor": "slot_mute",
+      "value": 1,
+      "seconds": 44.22,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 1,
+        "erasures": 1,
+        "symbols": 67,
+        "bit_errors": 0,
+        "decided_bits": 396
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 44.22,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 37623,
+            "kind": "fact",
+            "fields": {
+              "subject": "D01",
+              "context": 13274,
+              "value": {
+                "open": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.19933390000005602,
+      "clipped": 0
+    },
+    {
+      "source": "1-protected-brief-meow.wav",
+      "file": "0102.wav",
+      "wav_sha256": "212d178b428cc8555fc2f0657243445037efd37840c07fcb26abb3662345294d",
+      "carrier": "protected-brief-meow",
+      "factor": "insert",
+      "value": 480,
+      "seconds": 44.24,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": null,
+      "frames": [
+        {
+          "start_seconds": 0.005,
+          "end_seconds": 44.23383333333334,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 37623,
+            "kind": "fact",
+            "fields": {
+              "subject": "D01",
+              "context": 13274,
+              "value": {
+                "open": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.8376693999998679,
+      "clipped": 0
+    },
+    {
+      "source": "1-protected-brief-meow.wav",
+      "file": "0103.wav",
+      "wav_sha256": "45b0ddc59e6268b3dbcaaf8962ad62dac846a328b9e51549871ae60811e08672",
+      "carrier": "protected-brief-meow",
+      "factor": "delete",
+      "value": 480,
+      "seconds": 44.2,
+      "layer": "simulated_channel",
+      "exact": false,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": null,
+      "frames": [],
+      "offline_scan_seconds": 4.556963199999927,
+      "clipped": 0
+    },
+    {
+      "source": "2-brief-meow.wav",
+      "file": "0104.wav",
+      "wav_sha256": "5fa626a95a7c30939a7c1064aa23500df3512d5f67d202040379a80dc3d7487e",
+      "carrier": "brief-meow",
+      "factor": "clean",
+      "value": 0,
+      "seconds": 40.26,
+      "layer": "digital_reference",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 61,
+        "bit_errors": 0,
+        "decided_bits": 366
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 40.26,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 14041,
+            "kind": "fact",
+            "fields": {
+              "subject": "D02",
+              "context": 55212,
+              "value": {
+                "open": false,
+                "warm": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.22826770000006036,
+      "clipped": 0
+    },
+    {
+      "source": "2-brief-meow.wav",
+      "file": "0105.wav",
+      "wav_sha256": "3164e495a4376dd8a12baffe296c258d0534a8d93c69cbd673ec3ec32df5430b",
+      "carrier": "brief-meow",
+      "factor": "snr_db",
+      "value": 30,
+      "seconds": 40.26,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 61,
+        "bit_errors": 0,
+        "decided_bits": 366
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 40.26,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 14041,
+            "kind": "fact",
+            "fields": {
+              "subject": "D02",
+              "context": 55212,
+              "value": {
+                "open": false,
+                "warm": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.20228450000013254,
+      "seed": 623176,
+      "sigma": 35.682922565850674,
+      "noise_sha256": "0034f9e6cf18365e943b91e2a7070899e6078a44ee4fa264cd3073cb839fc9de",
+      "clipped": 0
+    },
+    {
+      "source": "2-brief-meow.wav",
+      "file": "0106.wav",
+      "wav_sha256": "cdf627c4ebee3a13d6a8b982fe4082e46bac588d01d60482b745405e2eb93f7d",
+      "carrier": "brief-meow",
+      "factor": "snr_db",
+      "value": 20,
+      "seconds": 40.26,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 61,
+        "bit_errors": 0,
+        "decided_bits": 366
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 40.26,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 14041,
+            "kind": "fact",
+            "fields": {
+              "subject": "D02",
+              "context": 55212,
+              "value": {
+                "open": false,
+                "warm": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.2084517999999207,
+      "seed": 623177,
+      "sigma": 112.83930887950773,
+      "noise_sha256": "578318999ca2d41c9434dfbdce09977c276f8e48faf2c29d0215c35b7dc9f971",
+      "clipped": 0
+    },
+    {
+      "source": "2-brief-meow.wav",
+      "file": "0107.wav",
+      "wav_sha256": "69349d9614a0752279eda80ae3ced10ae2514f56c804bbca0d2398b9a3a85eab",
+      "carrier": "brief-meow",
+      "factor": "snr_db",
+      "value": 10,
+      "seconds": 40.26,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 61,
+        "bit_errors": 0,
+        "decided_bits": 366
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 40.26,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 14041,
+            "kind": "fact",
+            "fields": {
+              "subject": "D02",
+              "context": 55212,
+              "value": {
+                "open": false,
+                "warm": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.2308023000000503,
+      "seed": 623178,
+      "sigma": 356.82922565850674,
+      "noise_sha256": "2b0b1d1fb9cee145dc9e76f6f98719bf581128942ff5d5922fe256cd7bd57632",
+      "clipped": 0
+    },
+    {
+      "source": "2-brief-meow.wav",
+      "file": "0108.wav",
+      "wav_sha256": "54b2cd6dfd64275efe3b150bd51d44a21710900e27b14e3b8e3dd0445b6d272c",
+      "carrier": "brief-meow",
+      "factor": "snr_db",
+      "value": 0,
+      "seconds": 40.26,
+      "layer": "simulated_channel",
+      "exact": false,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 2,
+        "erasures": 2,
+        "symbols": 61,
+        "bit_errors": 0,
+        "decided_bits": 354
+      },
+      "frames": [],
+      "offline_scan_seconds": 20.09307119999994,
+      "seed": 623179,
+      "sigma": 1128.3930887950773,
+      "noise_sha256": "aa2ef46e11c368454f2bdaef7563d671b4eec634928a3501aababc14ad78cb68",
+      "clipped": 0
+    },
+    {
+      "source": "2-brief-meow.wav",
+      "file": "0109.wav",
+      "wav_sha256": "205e575337c9c56c3b7d16765d4b7c70321ac3ef5475b256e34aff5c83e5500b",
+      "carrier": "brief-meow",
+      "factor": "gain_db",
+      "value": -12,
+      "seconds": 40.26,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 61,
+        "bit_errors": 0,
+        "decided_bits": 366
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 40.26,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 14041,
+            "kind": "fact",
+            "fields": {
+              "subject": "D02",
+              "context": 55212,
+              "value": {
+                "open": false,
+                "warm": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.2787640999999894,
+      "clipped": 0
+    },
+    {
+      "source": "2-brief-meow.wav",
+      "file": "0110.wav",
+      "wav_sha256": "7c5c0d9743c1538ef3c6e31161abf5c71d3d20590575afd169f4da3777a93690",
+      "carrier": "brief-meow",
+      "factor": "gain_db",
+      "value": -6,
+      "seconds": 40.26,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 61,
+        "bit_errors": 0,
+        "decided_bits": 366
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 40.26,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 14041,
+            "kind": "fact",
+            "fields": {
+              "subject": "D02",
+              "context": 55212,
+              "value": {
+                "open": false,
+                "warm": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.259926299999961,
+      "clipped": 0
+    },
+    {
+      "source": "2-brief-meow.wav",
+      "file": "0111.wav",
+      "wav_sha256": "5fa626a95a7c30939a7c1064aa23500df3512d5f67d202040379a80dc3d7487e",
+      "carrier": "brief-meow",
+      "factor": "gain_db",
+      "value": 0,
+      "seconds": 40.26,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 61,
+        "bit_errors": 0,
+        "decided_bits": 366
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 40.26,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 14041,
+            "kind": "fact",
+            "fields": {
+              "subject": "D02",
+              "context": 55212,
+              "value": {
+                "open": false,
+                "warm": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.2345105000001695,
+      "clipped": 0
+    },
+    {
+      "source": "2-brief-meow.wav",
+      "file": "0112.wav",
+      "wav_sha256": "90e55872f45eb42c43471711bfca2246eb98c6329ee175102a19cf4846bc0b87",
+      "carrier": "brief-meow",
+      "factor": "gain_db",
+      "value": 6,
+      "seconds": 40.26,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 61,
+        "bit_errors": 0,
+        "decided_bits": 366
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 40.26,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 14041,
+            "kind": "fact",
+            "fields": {
+              "subject": "D02",
+              "context": 55212,
+              "value": {
+                "open": false,
+                "warm": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.24480450000010023,
+      "clipped": 0
+    },
+    {
+      "source": "2-brief-meow.wav",
+      "file": "0113.wav",
+      "wav_sha256": "aba74645d7037ea732109ad4d3e28fa87f04d1aa894cdd732212008b7e2c0d65",
+      "carrier": "brief-meow",
+      "factor": "echo",
+      "value": "light",
+      "seconds": 40.26,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 61,
+        "bit_errors": 0,
+        "decided_bits": 366
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 40.26,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 14041,
+            "kind": "fact",
+            "fields": {
+              "subject": "D02",
+              "context": 55212,
+              "value": {
+                "open": false,
+                "warm": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.26085459999990235,
+      "ir_sha256": "1c127433fb56c6254ad9a15036e7a37ad1113df44f65870355e94808d5e6ebb6",
+      "clipped": 0
+    },
+    {
+      "source": "2-brief-meow.wav",
+      "file": "0114.wav",
+      "wav_sha256": "606c05a34514bebd29c4deb269243ee609d204cd3b2a0b6ce4377b74bc3cc65e",
+      "carrier": "brief-meow",
+      "factor": "echo",
+      "value": "medium",
+      "seconds": 40.26,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 61,
+        "bit_errors": 0,
+        "decided_bits": 366
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 40.26,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 14041,
+            "kind": "fact",
+            "fields": {
+              "subject": "D02",
+              "context": 55212,
+              "value": {
+                "open": false,
+                "warm": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.28577289999998357,
+      "ir_sha256": "be6194ce1ef9f61b2df71ca30145875cddde109ec4bb2f695802d9de6449ef02",
+      "clipped": 0
+    },
+    {
+      "source": "2-brief-meow.wav",
+      "file": "0115.wav",
+      "wav_sha256": "281722ff7b37b10fecb3946853387d71f6618d9ee9db772706cbc40b5d732bc5",
+      "carrier": "brief-meow",
+      "factor": "echo",
+      "value": "heavy",
+      "seconds": 40.26,
+      "layer": "simulated_channel",
+      "exact": false,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 11,
+        "erasures": 11,
+        "symbols": 61,
+        "bit_errors": 0,
+        "decided_bits": 300
+      },
+      "frames": [],
+      "offline_scan_seconds": 13.719637499999862,
+      "ir_sha256": "597707263af27dae3354df1f50cbe88fb8829ac44a44c1d0ece7d4d1616ddb4f",
+      "clipped": 0
+    },
+    {
+      "source": "2-brief-meow.wav",
+      "file": "0116.wav",
+      "wav_sha256": "57fa10f7785860b923f61866423a1273aede6f5bf14737f55ecc6150ed0976af",
+      "carrier": "brief-meow",
+      "factor": "clock_ppm",
+      "value": -500,
+      "seconds": 40.239875,
+      "layer": "simulated_channel",
+      "exact": false,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": null,
+      "frames": [],
+      "offline_scan_seconds": 5.89139780000005,
+      "clipped": 0
+    },
+    {
+      "source": "2-brief-meow.wav",
+      "file": "0117.wav",
+      "wav_sha256": "abbe6e463b8dc959f6a0480a5459054d67a94455d64cad6fc7cbbb553f6862ca",
+      "carrier": "brief-meow",
+      "factor": "clock_ppm",
+      "value": -200,
+      "seconds": 40.251958333333334,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": null,
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 40.251958333333334,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 14041,
+            "kind": "fact",
+            "fields": {
+              "subject": "D02",
+              "context": 55212,
+              "value": {
+                "open": false,
+                "warm": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.21204030000012608,
+      "clipped": 0
+    },
+    {
+      "source": "2-brief-meow.wav",
+      "file": "0118.wav",
+      "wav_sha256": "69064973ecafc8b831e0fde200e15899d87fa72fbb2664454ef042a82fd80c72",
+      "carrier": "brief-meow",
+      "factor": "clock_ppm",
+      "value": -100,
+      "seconds": 40.25595833333333,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": null,
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 40.25595833333333,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 14041,
+            "kind": "fact",
+            "fields": {
+              "subject": "D02",
+              "context": 55212,
+              "value": {
+                "open": false,
+                "warm": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.21448499999996784,
+      "clipped": 0
+    },
+    {
+      "source": "2-brief-meow.wav",
+      "file": "0119.wav",
+      "wav_sha256": "5fa626a95a7c30939a7c1064aa23500df3512d5f67d202040379a80dc3d7487e",
+      "carrier": "brief-meow",
+      "factor": "clock_ppm",
+      "value": 0,
+      "seconds": 40.26,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": null,
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 40.26,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 14041,
+            "kind": "fact",
+            "fields": {
+              "subject": "D02",
+              "context": 55212,
+              "value": {
+                "open": false,
+                "warm": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.19577890000005027,
+      "clipped": 0
+    },
+    {
+      "source": "2-brief-meow.wav",
+      "file": "0120.wav",
+      "wav_sha256": "7f566eb4095b916ce773cbbfb3874e1fcf00716296b8a390eed6a28bb79ba5f1",
+      "carrier": "brief-meow",
+      "factor": "clock_ppm",
+      "value": 100,
+      "seconds": 40.264041666666664,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": null,
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 40.26,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 14041,
+            "kind": "fact",
+            "fields": {
+              "subject": "D02",
+              "context": 55212,
+              "value": {
+                "open": false,
+                "warm": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.19337780000000748,
+      "clipped": 0
+    },
+    {
+      "source": "2-brief-meow.wav",
+      "file": "0121.wav",
+      "wav_sha256": "f84af1da8a866c4b93a80126a07939033a7e3179411cf1d15d5b3ccff36be261",
+      "carrier": "brief-meow",
+      "factor": "clock_ppm",
+      "value": 200,
+      "seconds": 40.26804166666667,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": null,
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 40.26,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 14041,
+            "kind": "fact",
+            "fields": {
+              "subject": "D02",
+              "context": 55212,
+              "value": {
+                "open": false,
+                "warm": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.1888050000000021,
+      "clipped": 0
+    },
+    {
+      "source": "2-brief-meow.wav",
+      "file": "0122.wav",
+      "wav_sha256": "a9eda67346694bf4d6ba1d750558fea7760f621388a9e1640f08bb0335f574f1",
+      "carrier": "brief-meow",
+      "factor": "clock_ppm",
+      "value": 500,
+      "seconds": 40.280125,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": null,
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 40.26804166666667,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 14041,
+            "kind": "fact",
+            "fields": {
+              "subject": "D02",
+              "context": 55212,
+              "value": {
+                "open": false,
+                "warm": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.3644696000001204,
+      "clipped": 0
+    },
+    {
+      "source": "2-brief-meow.wav",
+      "file": "0123.wav",
+      "wav_sha256": "a71bb5406dd9952d804f773d82ec85b4b8726fcfd41baee93a1c89b10195e54c",
+      "carrier": "brief-meow",
+      "factor": "roundtrip_hz",
+      "value": 44100,
+      "seconds": 40.26,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 61,
+        "bit_errors": 0,
+        "decided_bits": 366
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 40.26,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 14041,
+            "kind": "fact",
+            "fields": {
+              "subject": "D02",
+              "context": 55212,
+              "value": {
+                "open": false,
+                "warm": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.19056219999993118,
+      "clipped": 0
+    },
+    {
+      "source": "2-brief-meow.wav",
+      "file": "0124.wav",
+      "wav_sha256": "5fa626a95a7c30939a7c1064aa23500df3512d5f67d202040379a80dc3d7487e",
+      "carrier": "brief-meow",
+      "factor": "roundtrip_hz",
+      "value": 48000,
+      "seconds": 40.26,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 61,
+        "bit_errors": 0,
+        "decided_bits": 366
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 40.26,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 14041,
+            "kind": "fact",
+            "fields": {
+              "subject": "D02",
+              "context": 55212,
+              "value": {
+                "open": false,
+                "warm": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.1796179000000393,
+      "clipped": 0
+    },
+    {
+      "source": "2-brief-meow.wav",
+      "file": "0125.wav",
+      "wav_sha256": "c1496f8e5b7a2421b8b23852712c6fec1a5fc97178d27abcdf2048aa818f8a7e",
+      "carrier": "brief-meow",
+      "factor": "prefix",
+      "value": 6789,
+      "seconds": 40.542875,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 61,
+        "bit_errors": 0,
+        "decided_bits": 366
+      },
+      "frames": [
+        {
+          "start_seconds": 0.28,
+          "end_seconds": 40.54,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 14041,
+            "kind": "fact",
+            "fields": {
+              "subject": "D02",
+              "context": 55212,
+              "value": {
+                "open": false,
+                "warm": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.32105120000005627,
+      "clipped": 0
+    },
+    {
+      "source": "2-brief-meow.wav",
+      "file": "0126.wav",
+      "wav_sha256": "a315eae9f0726a1a9e7e0af2922fae5a7a629ac00faa9bdd0dfcce6da92f7bf1",
+      "carrier": "brief-meow",
+      "factor": "preamble_mute",
+      "value": 2,
+      "seconds": 40.26,
+      "layer": "simulated_channel",
+      "exact": false,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 2,
+        "erasures": 2,
+        "symbols": 61,
+        "bit_errors": 0,
+        "decided_bits": 354
+      },
+      "frames": [],
+      "offline_scan_seconds": 4.965321600000152,
+      "clipped": 0
+    },
+    {
+      "source": "2-brief-meow.wav",
+      "file": "0127.wav",
+      "wav_sha256": "cd48127cbdd1bd0adc0b2be689c58e0b5e04b38bd0df51cca46da75598b867d4",
+      "carrier": "brief-meow",
+      "factor": "slot_mute",
+      "value": 1,
+      "seconds": 40.26,
+      "layer": "simulated_channel",
+      "exact": false,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 1,
+        "erasures": 1,
+        "symbols": 61,
+        "bit_errors": 0,
+        "decided_bits": 360
+      },
+      "frames": [],
+      "offline_scan_seconds": 4.638978700000052,
+      "clipped": 0
+    },
+    {
+      "source": "2-brief-meow.wav",
+      "file": "0128.wav",
+      "wav_sha256": "c95ae789dd3ea494386aa29491f1cee978537ffa4e052f86e448d3f9fc901b44",
+      "carrier": "brief-meow",
+      "factor": "insert",
+      "value": 480,
+      "seconds": 40.28,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": null,
+      "frames": [
+        {
+          "start_seconds": 0.01,
+          "end_seconds": 40.27,
+          "carrier": "brief-meow",
+          "message": {
+            "version": 1,
+            "id": 14041,
+            "kind": "fact",
+            "fields": {
+              "subject": "D02",
+              "context": 55212,
+              "value": {
+                "open": false,
+                "warm": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.4113300999999865,
+      "clipped": 0
+    },
+    {
+      "source": "2-brief-meow.wav",
+      "file": "0129.wav",
+      "wav_sha256": "e5fbc4155d1032790f3940e5c098687aa9e3376debd2bc2430dd0b9a33af0fb6",
+      "carrier": "brief-meow",
+      "factor": "delete",
+      "value": 480,
+      "seconds": 40.24,
+      "layer": "simulated_channel",
+      "exact": false,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": null,
+      "frames": [],
+      "offline_scan_seconds": 4.886668299999883,
+      "clipped": 0
+    },
+    {
+      "source": "2-protected-brief-meow.wav",
+      "file": "0130.wav",
+      "wav_sha256": "2b1209b68e5579a53075fc5df4f44ee7fea876d79b0d7161c2dae46415c63966",
+      "carrier": "protected-brief-meow",
+      "factor": "clean",
+      "value": 0,
+      "seconds": 57.42,
+      "layer": "digital_reference",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 87,
+        "bit_errors": 0,
+        "decided_bits": 522
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 57.42,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 14041,
+            "kind": "fact",
+            "fields": {
+              "subject": "D02",
+              "context": 55212,
+              "value": {
+                "open": false,
+                "warm": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.23859330000004775,
+      "clipped": 0
+    },
+    {
+      "source": "2-protected-brief-meow.wav",
+      "file": "0131.wav",
+      "wav_sha256": "7fad5755713d3d89894bec5fd3110bb6448c527b11ccb1f9afd325d5b6fd71d8",
+      "carrier": "protected-brief-meow",
+      "factor": "snr_db",
+      "value": 30,
+      "seconds": 57.42,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 87,
+        "bit_errors": 0,
+        "decided_bits": 522
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 57.42,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 14041,
+            "kind": "fact",
+            "fields": {
+              "subject": "D02",
+              "context": 55212,
+              "value": {
+                "open": false,
+                "warm": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.2325338999999076,
+      "seed": 623202,
+      "sigma": 35.17072333539825,
+      "noise_sha256": "12779ff5a5251cb15ee4fb7c20bcf0eaa51d2067cf3879a28d9c62b41853ff29",
+      "clipped": 0
+    },
+    {
+      "source": "2-protected-brief-meow.wav",
+      "file": "0132.wav",
+      "wav_sha256": "c24025e865014ec689e08c573962f6cfed9a1dac5964402fc18c5d71a8a5a184",
+      "carrier": "protected-brief-meow",
+      "factor": "snr_db",
+      "value": 20,
+      "seconds": 57.42,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 87,
+        "bit_errors": 0,
+        "decided_bits": 522
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 57.42,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 14041,
+            "kind": "fact",
+            "fields": {
+              "subject": "D02",
+              "context": 55212,
+              "value": {
+                "open": false,
+                "warm": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.24175590000004377,
+      "seed": 623203,
+      "sigma": 111.21959269549261,
+      "noise_sha256": "7be5b36d9f87b165c3d92cae779ac11af162e48b73047a110b39dbeead3ec0d3",
+      "clipped": 0
+    },
+    {
+      "source": "2-protected-brief-meow.wav",
+      "file": "0133.wav",
+      "wav_sha256": "05affabb1b6646e44ddbf17839986d0c5683e8bf03b21de0e5f9e95512b1bfa5",
+      "carrier": "protected-brief-meow",
+      "factor": "snr_db",
+      "value": 10,
+      "seconds": 57.42,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 87,
+        "bit_errors": 0,
+        "decided_bits": 522
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 57.42,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 14041,
+            "kind": "fact",
+            "fields": {
+              "subject": "D02",
+              "context": 55212,
+              "value": {
+                "open": false,
+                "warm": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.24942650000002686,
+      "seed": 623204,
+      "sigma": 351.70723335398253,
+      "noise_sha256": "c96a3897d6f168b401dd11343f922b947b3d0a6907b8059e36e5f2d99cbc5847",
+      "clipped": 0
+    },
+    {
+      "source": "2-protected-brief-meow.wav",
+      "file": "0134.wav",
+      "wav_sha256": "57d96d0ea6a5d6e3c5b5eb5ad1c2fd5d650c2ac3aad3b696722942d6a4cd5335",
+      "carrier": "protected-brief-meow",
+      "factor": "snr_db",
+      "value": 0,
+      "seconds": 57.42,
+      "layer": "simulated_channel",
+      "exact": false,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 6,
+        "erasures": 6,
+        "symbols": 87,
+        "bit_errors": 0,
+        "decided_bits": 486
+      },
+      "frames": [],
+      "offline_scan_seconds": 21.803140399999847,
+      "seed": 623205,
+      "sigma": 1112.195926954926,
+      "noise_sha256": "d3daa8ff5a82af73290eaf134053fb37b0981f16dc37e2b0ab9cf84d0637f480",
+      "clipped": 0
+    },
+    {
+      "source": "2-protected-brief-meow.wav",
+      "file": "0135.wav",
+      "wav_sha256": "66e31f9699550461ded9b68408e718d18df7afb1fe631366432d68ae59455e3f",
+      "carrier": "protected-brief-meow",
+      "factor": "gain_db",
+      "value": -12,
+      "seconds": 57.42,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 87,
+        "bit_errors": 0,
+        "decided_bits": 522
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 57.42,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 14041,
+            "kind": "fact",
+            "fields": {
+              "subject": "D02",
+              "context": 55212,
+              "value": {
+                "open": false,
+                "warm": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.1866646999999375,
+      "clipped": 0
+    },
+    {
+      "source": "2-protected-brief-meow.wav",
+      "file": "0136.wav",
+      "wav_sha256": "501717b3a8a8bd6ef9f93866eb42a055f932ef4b007f75f369be1d42afeddab0",
+      "carrier": "protected-brief-meow",
+      "factor": "gain_db",
+      "value": -6,
+      "seconds": 57.42,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 87,
+        "bit_errors": 0,
+        "decided_bits": 522
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 57.42,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 14041,
+            "kind": "fact",
+            "fields": {
+              "subject": "D02",
+              "context": 55212,
+              "value": {
+                "open": false,
+                "warm": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.1890633999998954,
+      "clipped": 0
+    },
+    {
+      "source": "2-protected-brief-meow.wav",
+      "file": "0137.wav",
+      "wav_sha256": "2b1209b68e5579a53075fc5df4f44ee7fea876d79b0d7161c2dae46415c63966",
+      "carrier": "protected-brief-meow",
+      "factor": "gain_db",
+      "value": 0,
+      "seconds": 57.42,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 87,
+        "bit_errors": 0,
+        "decided_bits": 522
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 57.42,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 14041,
+            "kind": "fact",
+            "fields": {
+              "subject": "D02",
+              "context": 55212,
+              "value": {
+                "open": false,
+                "warm": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.18213730000002215,
+      "clipped": 0
+    },
+    {
+      "source": "2-protected-brief-meow.wav",
+      "file": "0138.wav",
+      "wav_sha256": "d78367b7ac02088eaa22e1907460c5de3831ba7a2591ac1c491b654bec97aa55",
+      "carrier": "protected-brief-meow",
+      "factor": "gain_db",
+      "value": 6,
+      "seconds": 57.42,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 87,
+        "bit_errors": 0,
+        "decided_bits": 522
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 57.42,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 14041,
+            "kind": "fact",
+            "fields": {
+              "subject": "D02",
+              "context": 55212,
+              "value": {
+                "open": false,
+                "warm": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.17460690000007162,
+      "clipped": 0
+    },
+    {
+      "source": "2-protected-brief-meow.wav",
+      "file": "0139.wav",
+      "wav_sha256": "01df666487931e1a114e141deaac0786b73f6633263ba3d749a7496841021ae6",
+      "carrier": "protected-brief-meow",
+      "factor": "echo",
+      "value": "light",
+      "seconds": 57.42,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 87,
+        "bit_errors": 0,
+        "decided_bits": 522
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 57.42,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 14041,
+            "kind": "fact",
+            "fields": {
+              "subject": "D02",
+              "context": 55212,
+              "value": {
+                "open": false,
+                "warm": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.18222079999986818,
+      "ir_sha256": "1c127433fb56c6254ad9a15036e7a37ad1113df44f65870355e94808d5e6ebb6",
+      "clipped": 0
+    },
+    {
+      "source": "2-protected-brief-meow.wav",
+      "file": "0140.wav",
+      "wav_sha256": "1199a1165432d8fd40b927917605d51782d77a63ceaf752867873ae6f23f250d",
+      "carrier": "protected-brief-meow",
+      "factor": "echo",
+      "value": "medium",
+      "seconds": 57.42,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 87,
+        "bit_errors": 0,
+        "decided_bits": 522
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 57.42,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 14041,
+            "kind": "fact",
+            "fields": {
+              "subject": "D02",
+              "context": 55212,
+              "value": {
+                "open": false,
+                "warm": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.20001750000005813,
+      "ir_sha256": "be6194ce1ef9f61b2df71ca30145875cddde109ec4bb2f695802d9de6449ef02",
+      "clipped": 0
+    },
+    {
+      "source": "2-protected-brief-meow.wav",
+      "file": "0141.wav",
+      "wav_sha256": "7c47464c6477b9089e0a809c962dc25fe951d4a3c3fd1f3911ba1af7ab435ef2",
+      "carrier": "protected-brief-meow",
+      "factor": "echo",
+      "value": "heavy",
+      "seconds": 57.42,
+      "layer": "simulated_channel",
+      "exact": false,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 17,
+        "erasures": 17,
+        "symbols": 87,
+        "bit_errors": 0,
+        "decided_bits": 420
+      },
+      "frames": [],
+      "offline_scan_seconds": 13.377344999999877,
+      "ir_sha256": "597707263af27dae3354df1f50cbe88fb8829ac44a44c1d0ece7d4d1616ddb4f",
+      "clipped": 0
+    },
+    {
+      "source": "2-protected-brief-meow.wav",
+      "file": "0142.wav",
+      "wav_sha256": "6349c180761627fb77025e1b532db5bf762ed90f31b765bfaf2f584b6db7aa2c",
+      "carrier": "protected-brief-meow",
+      "factor": "clock_ppm",
+      "value": -500,
+      "seconds": 57.39129166666667,
+      "layer": "simulated_channel",
+      "exact": false,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": null,
+      "frames": [],
+      "offline_scan_seconds": 6.374733200000037,
+      "clipped": 0
+    },
+    {
+      "source": "2-protected-brief-meow.wav",
+      "file": "0143.wav",
+      "wav_sha256": "0530047c882578ec7a99f3415556d935551f78e0100758e0a0032a4cc352a924",
+      "carrier": "protected-brief-meow",
+      "factor": "clock_ppm",
+      "value": -200,
+      "seconds": 57.4085,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": null,
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 57.4085,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 14041,
+            "kind": "fact",
+            "fields": {
+              "subject": "D02",
+              "context": 55212,
+              "value": {
+                "open": false,
+                "warm": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.29454789999999775,
+      "clipped": 0
+    },
+    {
+      "source": "2-protected-brief-meow.wav",
+      "file": "0144.wav",
+      "wav_sha256": "a871d744682a8c2031b834baddf8fecc440a4e6935571d9d57420583b9aec8f9",
+      "carrier": "protected-brief-meow",
+      "factor": "clock_ppm",
+      "value": -100,
+      "seconds": 57.41425,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": null,
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 57.41425,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 14041,
+            "kind": "fact",
+            "fields": {
+              "subject": "D02",
+              "context": 55212,
+              "value": {
+                "open": false,
+                "warm": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.28878979999990406,
+      "clipped": 0
+    },
+    {
+      "source": "2-protected-brief-meow.wav",
+      "file": "0145.wav",
+      "wav_sha256": "2b1209b68e5579a53075fc5df4f44ee7fea876d79b0d7161c2dae46415c63966",
+      "carrier": "protected-brief-meow",
+      "factor": "clock_ppm",
+      "value": 0,
+      "seconds": 57.42,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": null,
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 57.42,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 14041,
+            "kind": "fact",
+            "fields": {
+              "subject": "D02",
+              "context": 55212,
+              "value": {
+                "open": false,
+                "warm": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.2800841999999193,
+      "clipped": 0
+    },
+    {
+      "source": "2-protected-brief-meow.wav",
+      "file": "0146.wav",
+      "wav_sha256": "e514fef83509a159307cddbd06db5e8ff0a5756e5517c5fa97871b5fe942f498",
+      "carrier": "protected-brief-meow",
+      "factor": "clock_ppm",
+      "value": 100,
+      "seconds": 57.42575,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": null,
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 57.42,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 14041,
+            "kind": "fact",
+            "fields": {
+              "subject": "D02",
+              "context": 55212,
+              "value": {
+                "open": false,
+                "warm": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.2567573999999695,
+      "clipped": 0
+    },
+    {
+      "source": "2-protected-brief-meow.wav",
+      "file": "0147.wav",
+      "wav_sha256": "bd98f167e4a53ba06d68ce12c0556ae0d26dd6bc25a8cdf9440343c2c1f1dc27",
+      "carrier": "protected-brief-meow",
+      "factor": "clock_ppm",
+      "value": 200,
+      "seconds": 57.4315,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": null,
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 57.42,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 14041,
+            "kind": "fact",
+            "fields": {
+              "subject": "D02",
+              "context": 55212,
+              "value": {
+                "open": false,
+                "warm": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.24891780000007202,
+      "clipped": 0
+    },
+    {
+      "source": "2-protected-brief-meow.wav",
+      "file": "0148.wav",
+      "wav_sha256": "6f8afe01a07a404dfcd26b873f90d035740c3918bb876ef17f5d417a3f1c6c35",
+      "carrier": "protected-brief-meow",
+      "factor": "clock_ppm",
+      "value": 500,
+      "seconds": 57.448708333333336,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": null,
+      "frames": [
+        {
+          "start_seconds": 0.005,
+          "end_seconds": 57.4365,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 14041,
+            "kind": "fact",
+            "fields": {
+              "subject": "D02",
+              "context": 55212,
+              "value": {
+                "open": false,
+                "warm": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.9923367000001235,
+      "clipped": 0
+    },
+    {
+      "source": "2-protected-brief-meow.wav",
+      "file": "0149.wav",
+      "wav_sha256": "f53bd1d747011c57e64fbe289ca2c0465995dc23edaf75d151f6831ac0664042",
+      "carrier": "protected-brief-meow",
+      "factor": "roundtrip_hz",
+      "value": 44100,
+      "seconds": 57.42,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 87,
+        "bit_errors": 0,
+        "decided_bits": 522
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 57.42,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 14041,
+            "kind": "fact",
+            "fields": {
+              "subject": "D02",
+              "context": 55212,
+              "value": {
+                "open": false,
+                "warm": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.22498880000011923,
+      "clipped": 0
+    },
+    {
+      "source": "2-protected-brief-meow.wav",
+      "file": "0150.wav",
+      "wav_sha256": "2b1209b68e5579a53075fc5df4f44ee7fea876d79b0d7161c2dae46415c63966",
+      "carrier": "protected-brief-meow",
+      "factor": "roundtrip_hz",
+      "value": 48000,
+      "seconds": 57.42,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 87,
+        "bit_errors": 0,
+        "decided_bits": 522
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 57.42,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 14041,
+            "kind": "fact",
+            "fields": {
+              "subject": "D02",
+              "context": 55212,
+              "value": {
+                "open": false,
+                "warm": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.24376999999981308,
+      "clipped": 0
+    },
+    {
+      "source": "2-protected-brief-meow.wav",
+      "file": "0151.wav",
+      "wav_sha256": "38ed4812664ee9c3bd9ebbeb294ab5a820c4ae6a80024274379cb9faf8bbbee0",
+      "carrier": "protected-brief-meow",
+      "factor": "prefix",
+      "value": 6789,
+      "seconds": 57.702875,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 0,
+        "erasures": 0,
+        "symbols": 87,
+        "bit_errors": 0,
+        "decided_bits": 522
+      },
+      "frames": [
+        {
+          "start_seconds": 0.28,
+          "end_seconds": 57.7,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 14041,
+            "kind": "fact",
+            "fields": {
+              "subject": "D02",
+              "context": 55212,
+              "value": {
+                "open": false,
+                "warm": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.33056120000014744,
+      "clipped": 0
+    },
+    {
+      "source": "2-protected-brief-meow.wav",
+      "file": "0152.wav",
+      "wav_sha256": "4c3694acb487b64da50edf2bbc87598e96f7eda8233887e063925f08894b54a7",
+      "carrier": "protected-brief-meow",
+      "factor": "preamble_mute",
+      "value": 2,
+      "seconds": 57.42,
+      "layer": "simulated_channel",
+      "exact": false,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 2,
+        "erasures": 2,
+        "symbols": 87,
+        "bit_errors": 0,
+        "decided_bits": 510
+      },
+      "frames": [],
+      "offline_scan_seconds": 6.553900000000112,
+      "clipped": 0
+    },
+    {
+      "source": "2-protected-brief-meow.wav",
+      "file": "0153.wav",
+      "wav_sha256": "248648bba7b0b98f77d065886e0008f29c535a3eb6b9f5413968f37116f0401f",
+      "carrier": "protected-brief-meow",
+      "factor": "slot_mute",
+      "value": 1,
+      "seconds": 57.42,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": {
+        "symbol_errors": 1,
+        "erasures": 1,
+        "symbols": 87,
+        "bit_errors": 0,
+        "decided_bits": 516
+      },
+      "frames": [
+        {
+          "start_seconds": 0.0,
+          "end_seconds": 57.42,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 14041,
+            "kind": "fact",
+            "fields": {
+              "subject": "D02",
+              "context": 55212,
+              "value": {
+                "open": false,
+                "warm": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 0.2749920999999631,
+      "clipped": 0
+    },
+    {
+      "source": "2-protected-brief-meow.wav",
+      "file": "0154.wav",
+      "wav_sha256": "fb131fb95afc027c1d5a01c2d136547aa94a355e19ce9393ec8d43537c8ac384",
+      "carrier": "protected-brief-meow",
+      "factor": "insert",
+      "value": 480,
+      "seconds": 57.44,
+      "layer": "simulated_channel",
+      "exact": true,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": null,
+      "frames": [
+        {
+          "start_seconds": 0.005,
+          "end_seconds": 57.4365,
+          "carrier": "protected-brief-meow",
+          "message": {
+            "version": 1,
+            "id": 14041,
+            "kind": "fact",
+            "fields": {
+              "subject": "D02",
+              "context": 55212,
+              "value": {
+                "open": false,
+                "warm": true,
+                "wet": false
+              }
+            }
+          }
+        }
+      ],
+      "offline_scan_seconds": 1.082011599999987,
+      "clipped": 0
+    },
+    {
+      "source": "2-protected-brief-meow.wav",
+      "file": "0155.wav",
+      "wav_sha256": "3bf31579915dbb425eda53e5e9a4f65c2f12e020dac859ac1cfa5c619bd768d4",
+      "carrier": "protected-brief-meow",
+      "factor": "delete",
+      "value": 480,
+      "seconds": 57.4,
+      "layer": "simulated_channel",
+      "exact": false,
+      "wrong": 0,
+      "duplicate": 0,
+      "alignment_diagnostic": null,
+      "frames": [],
+      "offline_scan_seconds": 6.486830700000155,
+      "clipped": 0
+    }
+  ],
+  "summary": {
+    "digital_reference": {
+      "exact": 6,
+      "total": 6,
+      "wrong": 0
+    },
+    "simulated_channel": {
+      "exact": 118,
+      "total": 150,
+      "wrong": 0
+    },
+    "physical_air": {
+      "status": "BLOCKED",
+      "reason": "independent device and on-site originals required",
+      "selected": "full",
+      "full_seconds": 17364.3,
+      "core_seconds": 11532.3,
+      "selected_seconds": 17364.3,
+      "tx_wav_seconds": 8990.16,
+      "tx_wav_bytes": 431537932,
+      "files": 233,
+      "playback_seconds": 11550.3,
+      "negative_seconds": 2419.98,
+      "negative_windows": 60,
+      "active_windows": 6,
+      "integration_tasks": "BLOCKED (12, separate budget)",
+      "blocks": 96,
+      "prep": 40,
+      "gap": 3,
+      "timeout": 5,
+      "lead": 4,
+      "tail": 5
+    }
+  }
+}

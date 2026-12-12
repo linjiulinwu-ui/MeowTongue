@@ -119,7 +119,9 @@ def _resolved_frames(report: dict) -> Iterator[codec.Message]:
 
 def compare_costs(report: dict, audio: dict, carrier: str, tokens: dict | None) -> dict:
     """Measure matched serializations and same-carrier PCM over an acoustically verified chat."""
-    common = {"effective_semantics": {"useful_turns": len(report["history"])}, "carrier": carrier}
+    turns = len(report["history"])
+    # The old key remains a compatibility alias. Neither count measures task success.
+    common = {"effective_semantics": {"acknowledged_turns": turns, "useful_turns": turns}, "carrier": carrier}
     costs = {}
     for name, render in (("natural_language", natural_text), ("compact_json", _compact_json)):
         serialized = pcm_bytes = frames = 0
@@ -128,14 +130,14 @@ def compare_costs(report: dict, audio: dict, carrier: str, tokens: dict | None) 
             serialized += len(payload.encode("utf-8"))
             frames += (len(payload) + _TEXT_CHUNK - 1) // _TEXT_CHUNK
             pcm_bytes += sum(len(block) for block in text_pcm(payload, message["id"], carrier))
-        costs[name] = {**common, "serialized_bytes": serialized, "pcm_bytes": pcm_bytes,
+        costs[name] = {**common, "measurement_kind": "serialization_replay", "serialized_bytes": serialized, "pcm_bytes": pcm_bytes,
                        "audio_seconds": pcm_bytes / _PCM_BYTES_PER_SECOND, "acoustic_frames": frames,
                        "model_tokens": None, "model_tokens_reason": "Replay does not invoke models.",
                        "measurement": {"serialization": "UTF-8, before AWLP text envelope",
                                        "audio": "Rendered PCM using existing lossless text envelope",
                                        "scope": "Acknowledged acts, responses and session controls"}}
     costs["awlp_binary"] = {
-        **common,
+        **common, "measurement_kind": "observed_pcm_exchange",
         "serialized_bytes": sum(len(codec.encode(event["message"])) for event in report["wire"]),
         "pcm_bytes": sum(row.get("pcm_bytes", round(row["seconds"] * _PCM_BYTES_PER_SECOND))
                          for row in audio.values()),

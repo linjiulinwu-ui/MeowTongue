@@ -4,7 +4,9 @@ graft docs
 graft examples
 graft data
 graft experiments
-graft evidence/emotion
+graft evidence
+graft paper
 graft sdk
 graft tests
 global-exclude *.py[cod]
+include round2_config.template.json

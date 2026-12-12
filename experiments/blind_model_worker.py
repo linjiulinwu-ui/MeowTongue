@@ -1,12 +1,10 @@
 """One blind-trial endpoint. Its stdin and stdout carry only cat PCM."""
 
 from collections.abc import Callable
-from contextlib import nullcontext
 from io import BytesIO
 import json
 from pathlib import Path
 import sys
-from unittest.mock import patch
 
 from awlp import agents, codec
 from awlp.chat_definitions import CATALOG_FIELD, Definitions
@@ -14,6 +12,7 @@ from awlp.live_chat import chat_pcm, model_policy
 from awlp.logic import Language
 from awlp.meow_compact import COMPACT_PROFILES
 from awlp.open_language import lexicon, packet
+from experiments.round2.telemetry import BudgetExceeded, InvalidCall, Meter
 from experiments.blind_model_cases import parse_substitute_definition
 from experiments.blind_model_score import leaked_markers
 
@@ -34,7 +33,9 @@ class ProviderFailure(ValueError):
 class EndpointModel:
     """Validate a model decision locally and allow one repair before closing the trial."""
 
-    def __init__(self, card: dict, domains: dict, *, checkpoint: Callable[[dict], None] | None = None):
+    def __init__(self, card: dict, domains: dict, *, meter: Meter | None = None,
+                 checkpoint: Callable[[dict], None] | None = None):
+        self._meter = meter
         self.domains = domains
         self._scope = {"domains": domains, "roles": {"local": card}}
         self._allowed = [fact["literal"] for fact in card["facts"]]
@@ -56,6 +57,8 @@ class EndpointModel:
             call["usage"] = usage
 
         try:
+            if self._meter:
+                return self._meter.chat(instructions + _POLICY, payload, call)
             return agents.llm_chat(instructions + _POLICY, payload, observe_usage=observe)
         except OSError as exc:
             raise ProviderFailure("model API request failed") from exc
@@ -81,15 +84,20 @@ class EndpointModel:
                 act = self._select(history, catalog)
                 if act is not None:
                     self._validate(act, catalog)
+            except (InvalidCall, BudgetExceeded):
+                raise
             except ProviderFailure:
                 call["decision"] = "provider_error"
                 raise
             except (ValueError, RecursionError):
                 call["decision"] = "rejected"
+                call["error"] = call.get("error") or "DRAFT_SCHEMA"
             else:
                 call["decision"] = "accepted"
                 return act
             finally:
+                if self._meter and "call_id" in call:
+                    self._meter.finish(call)
                 if self._checkpoint is not None:
                     self._checkpoint(self.metrics())
         raise ValueError("model output rejected twice on one turn")
@@ -148,16 +156,20 @@ def run_worker(card_path: Path, report: Path, metrics: Path, *, role: str, backe
     card = json.loads(card_path.read_text(encoding="utf-8"))
     domains = card["domains"]
     knowledge = Language({"domains": domains, "facts": card["facts"]}, lexicon=lexicon())
-    policy = EndpointModel(card, domains, checkpoint=lambda value: write_json(metrics, value))
+    case_id = card_path.parent.parent.name
+    forbidden = tuple(item for record in card["withheld"]
+                      for item in (record["id"], *record["literal"][1:]) if isinstance(item, str))
+    meter = Meter(card_path.parent.parent.parent, case_id=case_id, cluster_id=case_id,
+                  pair="start_to_answer", arm="legacy_pcm", role=role, forbidden=forbidden,
+                  backend="legacy_model" if backend == "model" else backend,
+                  transport=_substitute(role) if backend == "substitute" else None)
+    policy = EndpointModel(card, domains, meter=meter, checkpoint=lambda value: write_json(metrics, value))
     source = getattr(sys.stdin.buffer, "raw", sys.stdin.buffer)
-    provider = (patch("awlp.agents.urllib.request.urlopen", side_effect=_substitute(role))
-                if backend == "substitute" else nullcontext())
     try:
-        with provider:
-            result = chat_pcm(lambda _: None, knowledge, source, sys.stdout.buffer, starts=role == "start",
-                              profile=COMPACT_PROFILES[carrier], timeout=timeout, max_turns=8,
-                              public_domains=domains, shared_definitions=True, select_shared=policy)
-            write_json(report, result)
+        result = chat_pcm(lambda _: None, knowledge, source, sys.stdout.buffer, starts=role == "start",
+                          profile=COMPACT_PROFILES[carrier], timeout=timeout, max_turns=8,
+                          public_domains=domains, shared_definitions=True, select_shared=policy)
+        write_json(report, result)
     except (ValueError, OSError) as exc:
         if isinstance(exc, ProviderFailure):
             error = "model API request failed"

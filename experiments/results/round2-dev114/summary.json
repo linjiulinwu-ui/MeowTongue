@@ -1,0 +1,221 @@
+{
+  "air_plan": {
+    "active_windows": 6,
+    "blocks": 96,
+    "core_seconds": 11532.3,
+    "files": 233,
+    "full_seconds": 17364.3,
+    "gap": 3,
+    "integration_tasks": "BLOCKED (12, separate budget)",
+    "lead": 4,
+    "negative_seconds": 2419.98,
+    "negative_windows": 60,
+    "playback_seconds": 11550.3,
+    "prep": 40,
+    "reason": "independent device and on-site originals required",
+    "selected": "full",
+    "selected_seconds": 17364.3,
+    "status": "BLOCKED",
+    "tail": 5,
+    "timeout": 5,
+    "tx_wav_bytes": 431537932,
+    "tx_wav_seconds": 8990.16
+  },
+  "baseline": "198b96a07bbdf408b16811eadf572c9dff9f001b",
+  "by_profile": {
+    "brief-meow": {
+      "clean_seconds": 104.94,
+      "k": 58,
+      "n": 75
+    },
+    "protected-brief-meow": {
+      "clean_seconds": 140.57999999999998,
+      "k": 60,
+      "n": 75
+    }
+  },
+  "claims": {
+    "H1": {
+      "assigned_observations": null,
+      "evidence": null,
+      "execution_status": "BLOCKED",
+      "scope": "collaboration",
+      "verdict": "NOT_TESTED"
+    },
+    "H2": {
+      "assigned_observations": null,
+      "evidence": null,
+      "execution_status": "BLOCKED",
+      "scope": "independent understanding",
+      "verdict": "NOT_TESTED"
+    },
+    "H3": {
+      "assigned_observations": null,
+      "evidence": null,
+      "execution_status": "BLOCKED",
+      "scope": "provider tokens per success",
+      "verdict": "NOT_TESTED"
+    },
+    "H4": {
+      "assigned_observations": null,
+      "evidence": null,
+      "execution_status": "BLOCKED",
+      "scope": "two-device air path",
+      "verdict": "NOT_TESTED"
+    }
+  },
+  "corpus": {
+    "categories": {
+      "ambiguity": 30,
+      "correction": 30,
+      "count": 30,
+      "evidence": 30,
+      "lexicon": 30,
+      "roles": 30,
+      "scope": 30,
+      "source": 30
+    },
+    "confirmatory": 240,
+    "controls": 24,
+    "counterfactuals": 48,
+    "pilot": 24,
+    "probes": 120,
+    "sha256": {
+      "answer": "674bcc255ee9cceaddb4fdc62be7b89ec899d68fa1354aac8c064ef62d94fa9b",
+      "corpus.json": "a6c83e5291f518a201af780e2b20592dea4a1f408c37b779b7065fbeb25b9c39",
+      "randomization.json": "1aaf2256365a178b544ecfcee37eb0988bb46fd21e1f9c0ea8bde72d9dfaf12f",
+      "start": "06e1bfb796c12018ae7aab7cbf214aabdd26a78a0b59f81ade7fa518f30f7e37"
+    },
+    "splits": {
+      "holdout": 120,
+      "iid": 120,
+      "pilot": 24
+    },
+    "stability": 24
+  },
+  "digital_reference": {
+    "exact": 6,
+    "total": 6,
+    "wrong": 0
+  },
+  "emotion_examples": 11,
+  "sdk_entries": 3091,
+  "simulated_channel": {
+    "exact": 118,
+    "total": 150,
+    "wrong": 0
+  },
+  "spectrum": {
+    "files": 32,
+    "improved": 16,
+    "median_distance": {
+      "clean": 0.0020715,
+      "previous": 0.1990915
+    },
+    "noise_change_db": [
+      -14.22,
+      -9.45,
+      -12.26,
+      -33.02
+    ],
+    "pitch_floor": 1.0,
+    "rail_samples": 0,
+    "syllables": 16
+  },
+  "substitute": {
+    "by_expected_state": {
+      "both": {
+        "passed": 1,
+        "trials": 1
+      },
+      "false": {
+        "passed": 0,
+        "trials": 0
+      },
+      "true": {
+        "passed": 1,
+        "trials": 1
+      },
+      "unknown": {
+        "passed": 0,
+        "trials": 0
+      }
+    },
+    "endpoint_usage": {
+      "answer": {
+        "coverage": {
+          "billing_unknown": 0,
+          "complete": false,
+          "known_lower_bound_tokens": null,
+          "requests": 4,
+          "with_usage": 0
+        },
+        "tokens": null
+      },
+      "start": {
+        "coverage": {
+          "billing_unknown": 0,
+          "complete": false,
+          "known_lower_bound_tokens": null,
+          "requests": 8,
+          "with_usage": 0
+        },
+        "tokens": null
+      }
+    },
+    "leakage_checked": 2,
+    "leaking_trials": 0,
+    "model_tokens": null,
+    "paired_cost_totals": {
+      "awlp_binary": {
+        "acknowledged_turns": 8,
+        "audio_seconds": 858.0,
+        "serialized_bytes": 2289,
+        "useful_turns": 8
+      },
+      "compact_json": {
+        "acknowledged_turns": 8,
+        "audio_seconds": 3735.6000000000004,
+        "serialized_bytes": 5152,
+        "useful_turns": 8
+      },
+      "natural_language": {
+        "acknowledged_turns": 8,
+        "audio_seconds": 4522.32,
+        "serialized_bytes": 6294,
+        "useful_turns": 8
+      }
+    },
+    "passed": 2,
+    "pcm_verified": 2,
+    "rejected_outputs": 2,
+    "tokens_per_success": null,
+    "trials": 2,
+    "usage_coverage": {
+      "billing_unknown": 0,
+      "complete": false,
+      "known_lower_bound_tokens": null,
+      "requests": 12,
+      "with_usage": 0
+    }
+  },
+  "transport": {
+    "model_tokens": null,
+    "reference_tasks": 24,
+    "rejections": 120,
+    "totals": {
+      "frame_bytes": 6044,
+      "pcm_bytes": 229236480,
+      "seconds": 4775.76,
+      "symbols": 7236,
+      "wav_bytes": 229237536
+    },
+    "utf8_bytes": {
+      "J": 7533,
+      "J0": 8370,
+      "N_reference": 10764,
+      "script": 34860
+    }
+  },
+  "version": "1.2.0"
+}

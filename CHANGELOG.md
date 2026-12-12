@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.2.0 · 2026-12-12
+
+- Audit the published dictionary audio, compare source spectra, replay the historical frames and check new packets under 25 digital channel conditions.
+- Add a local Round 2 corpus, semantic probes, paired analysis, telemetry, budget checks and separate air-path tooling. Real family comparisons, token efficiency and physical reliability remain untested.
+- Require explicit peer configuration in the blind model runner. Preserve first attempts and both directions of PCM. No changes to AWLP framing or dictionary glyph assignments.
+- [Chinese research report](docs/round2/ROUND2_REPORT.zh-CN.md) and [reproduction guide](docs/round2/RUNBOOK.zh-CN.md).
+
 ## 0.2.0.dev108 · Batched vocabulary review
 
 - Admit 697 source-checked noun senses, bringing the fixed inventory to 22,584 entries.
